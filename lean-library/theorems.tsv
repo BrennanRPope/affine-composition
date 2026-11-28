@@ -3580,6 +3580,7 @@ FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.spherical_radial_stiffn
 FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.spherical_vertical_stiffness	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.square_dial_perihelion	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.square_from_three_sources	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.square_symmetric_form	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.strut_push	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.third_level_phase_weight	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.SpinningRiver	CircleOp.SpinningRiver.time_part_circle	propext, Classical.choice, Quot.sound

@@ -565,6 +565,13 @@ theorem nordtvedt_weight (g b T : K) :
     (2 * g + 1) * T + 2 * (2 * b - 1) * (-2 * T) - (T + -2 * T) = -2 * T * (4 * b - g - 3) := by
   grind
 
+/-- **A square-symmetric quadratic form is round** (round 36): a rank-2 law in the plane, A x² + 2B xy + C y², that
+keeps its form under a quarter turn (A = C, B = 0) is the same in every direction. So a square or cubic grid can only
+show up at fourth order in direction, the kind of direction-dependent entropy per area that breaks Jacobson's last step. -/
+theorem square_symmetric_form (A B C x y : K) (h1 : A = C) (h2 : B = 0) :
+    A * x ^ 2 + 2 * B * x * y + C * y ^ 2 = A * (x ^ 2 + y ^ 2) := by
+  subst h1; subst h2; grind
+
 end Field
 
 end CircleOp.SpinningRiver
