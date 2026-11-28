@@ -193,5 +193,50 @@
   "name": "C39 real flow, bent tube pair, Euler: 256\u00b3 follows it much further than 128\u00b3 (no closing in), and the singularity distance shrinks more slowly over time",
   "ok": true,
   "note": "threshold 2: stops at 0.84, 0.88, 1.18 on 64\u00b3/128\u00b3/256\u00b3; \u03b4 shrinks at rate 2.91 early and 1.13 late on 256\u00b3"
+ },
+ {
+  "name": "C40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function",
+  "ok": true,
+  "note": "largest errors 3.3e-14 (solve), 1.3e-14 (derivative), 32 \u00d7 64 grid"
+ },
+ {
+  "name": "C41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved",
+  "ok": true,
+  "note": "largest change 0.004 over 5 runs"
+ },
+ {
+  "name": "C42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid",
+  "ok": true,
+  "note": "largest relative gap in peak spin up to t = 0.0025: 3.5e-06"
+ },
+ {
+  "name": "C43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3%",
+  "ok": true,
+  "note": "256: T = 3.4176 (known 3.5056), power 2.44, misfit 0.0008 vs 0.085; 384: T = 3.4360 (known 3.5056), power 2.52, misfit 0.0008 vs 0.081; 512: T = 3.4342 (known 3.5056), power 2.54, misfit 0.0006 vs 0.073"
+ },
+ {
+  "name": "C44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8)",
+  "ok": true,
+  "note": "threshold 2: stops at 2.8534, 3.0072, 3.1071 (thousandths), step ratio 0.65; threshold 4: stops at 2.6824, 2.8721, 3.0039 (thousandths), step ratio 0.70"
+ },
+ {
+  "name": "C45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power))",
+  "ok": true,
+  "note": "predicted 3.10856, found 3.10708 (thousandths)"
+ },
+ {
+  "name": "C46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it",
+  "ok": true,
+  "note": "\u03b8 0: T = 2.324, power 1.54, misfit ratio 634, \u03b8 0.5: T = 2.738, power 1.75, misfit ratio 186, \u03b8 0.8: T = 3.087, power 2.09, misfit ratio 410, \u03b8 0.9: T = 3.241, power 2.27, misfit ratio 1128, \u03b8 0.95: T = 3.330, power 2.37, misfit ratio 653, \u03b8 1: T = 3.429, power 2.50, misfit ratio 464"
+ },
+ {
+  "name": "C47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at \u03b8 = 1 the two solvers agree on 512",
+  "ok": true,
+  "note": "\u03b8 0: step ratio 0.49, closes in on 2.292, \u03b8 0.5: step ratio 0.54, closes in on 2.691, \u03b8 0.8: step ratio 0.59, closes in on 2.992, \u03b8 1: step ratio 0.65, closes in on 3.293; last trusted time on 512, dial vs first solver: differ by 1.8e-10"
+ },
+ {
+  "name": "C48 the same power-law fit in the box (real flow, 256\u00b3) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6)",
+  "ok": true,
+  "note": "Taylor\u2013Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21"
  }
 ]

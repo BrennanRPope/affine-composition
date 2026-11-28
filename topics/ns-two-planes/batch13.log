@@ -1,0 +1,4 @@
+512 1024 0 done 512 1024 0.0 t_end 0.00228 unresolved (strip width below one grid spacing) 580s
+512 1024 0.5 done 512 1024 0.5 t_end 0.0026629 unresolved (strip width below one grid spacing) 835s
+512 1024 0.8 done 512 1024 0.8 t_end 0.0029469 unresolved (strip width below one grid spacing) 1064s
+512 1024 1 done 512 1024 1.0 t_end 0.0031864 unresolved (strip width below one grid spacing) 1271s

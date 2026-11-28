@@ -207,6 +207,52 @@ if os.path.exists('runs/hunt2'):
     r0 = -(dk[m] - dk[0])/(tk[m] - tk[0]); r1 = -(dk[-1] - dk[-m])/(tk[-1] - tk[-m])
     check('C39 real flow, bent tube pair, Euler: 256³ follows it much further than 128³ (no closing in), and the singularity distance shrinks more slowly over time',
           gk['t'][2] - gk['t'][1] > 0.2 and r1 < 0.6*r0, f"threshold 2: stops at {', '.join(f'{x:.2f}' for x in gk['t'])} on 64³/128³/256³; δ shrinks at rate {r0:.2f} early and {r1:.2f} late on 256³")
+# ---- Blow-up with a wall: the Luo-Hou setup (wall.py, wall_dial.py, batch11-13.sh) ----
+if os.path.exists('runs/wall'):
+    import wall as WL, wall_an as WA, sympy as sp
+    s_ = WL.Wall(32, 64); Rr = s_.R; Zz = s_.z[None, :]; kz_ = 2*np.pi/WL.L
+    rr, zz = sp.symbols('r z'); p_ = (1 - rr**2)*sp.cos(rr**2)*sp.sin(kz_*zz)
+    w_ = -(sp.diff(p_, rr, 2) + 3/rr*sp.diff(p_, rr) + sp.diff(p_, zz, 2))
+    e1 = np.abs(s_.psi(sp.lambdify((rr, zz), w_)(Rr, Zz)) - sp.lambdify((rr, zz), p_)(Rr, Zz)).max()
+    e2 = np.abs(s_.De @ sp.lambdify((rr, zz), p_)(Rr, Zz) - sp.lambdify((rr, zz), sp.diff(p_, rr))(Rr, Zz)).max()
+    check('C40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function',
+          e1 < 1e-10 and e2 < 1e-10, f'largest errors {e1:.1e} (solve), {e2:.1e} (derivative), 32 × 64 grid')
+    WW = WA.load('w'); DD = WA.load('d')
+    gm = max(abs(q['gam'] - 100) for r in WW.values() for q in r['rows'] if WA.width(q) >= 2)
+    check('C41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved',
+          gm < 0.5, f'largest change {gm:.3f} over {len(WW)} runs')
+    a_, b_ = WW[(64, 1.0)], DD[(64, 1.0)]
+    ta = np.array([q['t'] for q in b_['rows']]); wa = np.array([q['wmax'] for q in b_['rows']])
+    dv = max(abs(np.interp(q['t'], ta, wa) - q['wmax'])/q['wmax'] for q in a_['rows'] if q['t'] < 0.0025)
+    check('C42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid',
+          dv < 1e-3, f'largest relative gap in peak spin up to t = 0.0025: {dv:.1e}')
+    ff = {g: WA.fit_width(WW[(g, 1.0)], 0.0022) for g in (256, 384, 512)}
+    tgf = H_ = None
+    check('C43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3%',
+          all(f['misfit_exp'] > 50*f['misfit_power'] and abs(f['T'] - WA.T_LUO_HOU) < 0.03*WA.T_LUO_HOU for f in ff.values())
+          and max(f['alpha'] for f in ff.values()) - min(f['alpha'] for f in ff.values()) < 0.15,
+          '; '.join(f"{g}: T = {f['T']*1e3:.4f} (known {WA.T_LUO_HOU*1e3:.4f}), power {f['alpha']:.2f}, misfit {f['misfit_power']:.4f} vs {f['misfit_exp']:.3f}" for g, f in ff.items()))
+    gc = [WA.grid_close(WW, 1.0, grids=(128, 256, 512), c=c) for c in (2, 4)]
+    check('C44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8)',
+          all(g['ratio'] < 0.8 for g in gc), '; '.join(f"threshold {c}: stops at {', '.join(f'{x*1e3:.4f}' for x in g['t'])} (thousandths), step ratio {g['ratio']:.2f}" for c, g in zip((2, 4), gc)))
+    f2 = ff[256]; t256 = WA.t_trust(WW[(256, 1.0)], 2); pr = f2['T'] - (f2['T'] - t256)*2**(-1/f2['alpha']); t512 = WA.t_trust(WW[(512, 1.0)], 2)
+    check('C45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power))',
+          abs(pr - t512) < 1e-5, f'predicted {pr*1e3:.5f}, found {t512*1e3:.5f} (thousandths)')
+    thd = sorted(th for (g, th) in DD if g == 256)
+    fd = [WA.fit_width(DD[(256, th)], 0.0015) for th in thd]
+    check('C46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it',
+          all(f['misfit_exp'] > 50*f['misfit_power'] for f in fd) and all(b['T'] > a['T'] for a, b in zip(fd, fd[1:])),
+          ', '.join(f"θ {th:g}: T = {f['T']*1e3:.3f}, power {f['alpha']:.2f}, misfit ratio {f['misfit_exp']/f['misfit_power']:.0f}" for th, f in zip(thd, fd)))
+    th5 = sorted(th for (g, th) in DD if g == 512)
+    g5 = [WA.grid_close(DD, th, grids=(128, 256, 512)) for th in th5]
+    same = abs(WA.t_trust(DD[(512, 1.0)], 2) - WA.t_trust(WW[(512, 1.0)], 2))
+    check('C47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at θ = 1 the two solvers agree on 512',
+          all(g['ratio'] < 0.75 for g in g5) and same < 1e-6,
+          ', '.join(f"θ {th:g}: step ratio {g['ratio']:.2f}, closes in on {g['T']*1e3:.3f}" for th, g in zip(th5, g5)) + f'; last trusted time on 512, dial vs first solver: differ by {same:.1e}')
+    if 'HR' in dir():
+        fb = [H_fit for H_fit in [HA.fit_blowup(HR[('tg', 256, 0.0, 1.0)]), HA.fit_blowup(HR[('klein', 256, 0.0, 1.0)])]]
+        check('C48 the same power-law fit in the box (real flow, 256³) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6)',
+              all(f['alpha'] > 10 for f in fb), f"Taylor–Green: power {fb[0]['alpha']:.0f}, blow-up time {fb[0]['T']:.0f}; tube pair: power {fb[1]['alpha']:.0f}, blow-up time {fb[1]['T']:.0f}")
 lines = [f"{'PASS' if r['ok'] else 'FAIL'} {r['name']}: {r['note']}" for r in res]
 lines.append(f"{sum(r['ok'] for r in res)} of {len(res)} pass")
 open('checks_output.txt', 'w').write('\n'.join(lines) + '\n'); json.dump(res, open('checks_results.json', 'w'), indent=1)

@@ -1,4 +1,4 @@
-# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt)
+# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -8,9 +8,10 @@ in the Klein bottle work" and "The idea that reality itself is twisted might be 
 "On navier stokes it might be three orthagonal planes". Round 3 (section 9): Brennan said yes to looking for a limit on how
 fast two planes can feed each other's spin. Round 4 (section 10): "What if there was a limit because we are only looking at
 a cross section of the real three dimensional behavior", then yes to testing whether a 3D view of a 4D flow is limited. Round 5 (section 11): "Let's look for a counter example where it
-clearly blows up in certain situations", with a dial from gravity's collapse to real flow.
+clearly blows up in certain situations", with a dial from gravity's collapse to real flow. Round 6 (section 12): yes to building a solver with a wall, to try the
+one setup where Euler blow-up is proved, with the same dial.
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **39 of 39 pass** (seconds; reads the run files). Exact algebra:
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **48 of 48 pass** (seconds; reads the run files). Exact algebra:
 [`algebra.py`](algebra.py) (sympy). Runs: [`twoplanes.py`](twoplanes.py) (solver, with the k setting on the crossing),
 [`batch1.sh`](batch1.sh), [`batch2.sh`](batch2.sh), [`batch3.sh`](batch3.sh), [`klein_planes.py`](klein_planes.py) (Klein pair),
 [`twist_sectors.py`](twist_sectors.py). Round 2: [`algebra3.py`](algebra3.py) (exact three-plane algebra),
@@ -18,8 +19,9 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 [`batch5.sh`](batch5.sh), [`batch6.sh`](batch6.sh), [`feed_summary.json`](feed_summary.json). Round 4: [`feedd.py`](feedd.py) (the same search in any
 number of dimensions), [`batch7.sh`](batch7.sh), [`drain.py`](drain.py) (hidden 4th-direction motion), [`feedd_summary.json`](feedd_summary.json). Round 5:
 [`hunt.py`](hunt.py) and [`hunt2.py`](hunt2.py) (solvers with the push-back dial), [`hunt_an.py`](hunt_an.py) (analysis), [`batch8.sh`](batch8.sh), [`batch10.sh`](batch10.sh),
-[`hunt_summary.json`](hunt_summary.json).
-Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py) → [`figures/`](figures/).
+[`hunt_summary.json`](hunt_summary.json). Round 6: [`wall.py`](wall.py) (cylinder with a wall), [`wall_dial.py`](wall_dial.py) (the dial there),
+[`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json).
+Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py) → [`figures/`](figures/).
 Everything is known mathematics unless marked **ours**; the "ours" items are readings, exact identities and runs, not
 theorems about blow-up.
 
@@ -59,6 +61,10 @@ theorems about blow-up.
   folds at a known time) to real flow. With no push-back, finer grids close in on the exact blow-up time. As push-back
   rises the closing-in fades, and in real flow it is gone on both starts we can resolve. No counterexample, and the
   route gravity takes (folding) is closed by incompressibility. Any blow-up would have to come from stretching.
+- **Round 6, with a wall (section 12):** in the one setup where Euler blow-up is proved (a cylinder with a wall, Luo
+  and Hou's start), the same tests find it clearly. Finer grids close in, the singularity's distance plunges like a power
+  of the time left, and the fit lands within 2% of the known time. The dial doesn't remove it: every setting blows up,
+  and push-back only delays it. The wall gives the flow something to pile up against, and that is what the box lacks.
 - **Klein link:** the Klein antiparallel pair is one flat flow (the straight pair) plus a bend, and all its stretching
   comes from the bend crossing the flat part (figure 6). What settled there was the **total** spin across grids, never
   the peak.
@@ -456,10 +462,107 @@ starts is the least likely place to find one.
 **Is it a lead?** Not toward a counterexample. Our resolvable starts show no blow-up in real flow. What it does give is
 a clear picture of why gravity's route is closed: the fold needs squeeze, and full push-back removes squeeze entirely.
 A real hunt would have to target stretching. The best-studied place is the Luo–Hou wall scenario, which needs a different
-solver (axisymmetric, with a wall).
+solver (axisymmetric, with a wall). Section 12 builds it.
 
 ![figure 15](figures/fig15-push-back-dial.png)
 ![figure 16](figures/fig16-real-flow-candidates.png)
+
+## 12. Round 6: the blow-up hunt with a wall
+
+**Short answer: with a wall, the same tests find the known blow-up clearly, and the push-back dial doesn't remove it.
+Every setting blows up; push-back only delays it.** So the test does see a real blow-up of fluid that can't be squeezed,
+which makes section 11's "nothing in the box" more trustworthy. It is not a new blow-up: this one is Euler's (no
+viscosity), already proved by Chen and Hou. It does show what the box is missing: something to push against.
+
+**The setup (known; Luo and Hou 2014).**
+
+- **Domain:** a cylinder of radius 1 with a solid wall, repeating every 1/6 along its axis. The flow is the same at every
+  angle around the axis (axisymmetric).
+- **Start:** a swirl hugging the wall, u_θ = 100·r·exp(−30(1 − r²)⁴)·sin(12πz). It turns one way in one band along the
+  axis and the other way in the next.
+- **What happens:** spinning fluid is flung outward, and the bands push on the wall unequally. That drives a flow along
+  the wall into the point where two bands meet. There the fluid is squeezed against the wall, and spin is stretched into a
+  thinner and thinner ring.
+- **What's known:** Luo and Hou estimated blow-up at t = 0.0035056, using very fine adaptive grids. Chen and Hou later
+  proved it with computer help (2022–23).
+
+**The solver (ours, using Hou and Li's variables): [`wall.py`](wall.py).**
+
+- Chebyshev points across the radius, which crowd toward the wall, and Fourier modes along the axis.
+- The pieces are exact on a test function to 10⁻¹⁴ (C40).
+- Euler carries the spin around the axis along with the fluid, so its top value must stay at 100. It does, to 0.004% (C41).
+
+**Real flow (figure 17).**
+
+| grid (radius × axis) | last trusted time (threshold 2) | power-law fit: blow-up at | power | misfit, power vs steady shrink |
+|---|---|---|---|---|
+| 64 × 128 | 2.7192 | (spectrum not yet in the fitted stretch) | | |
+| 128 × 256 | 2.8534 | (spectrum not yet in the fitted stretch) | | |
+| 256 × 512 | 3.0072 | 3.4176 | 2.44 | 0.0008 vs 0.085 |
+| 384 × 768 | 3.0712 | 3.4360 | 2.52 | 0.0008 vs 0.081 |
+| 512 × 1024 | 3.1071 | 3.4342 | 2.54 | 0.0006 vs 0.073 |
+
+Times are in thousandths. Luo and Hou: 3.5056.
+
+- **The width plunges like a power of the time left.** On every fine grid the power law fits about 100 times better than a
+  steady (exponential) shrink. The fitted blow-up time stays at 0.00342–0.00344, within 2% of Luo and Hou's, and the power
+  stays at 2.4–2.5 (C43).
+- **Finer grids close in.** From 128 to 256 to 512 points the step ratio is 0.65 (0.70 at threshold 4) (C44).
+- **A prediction came true.** The 256 fit said where the 512 grid would give out, and it was off by 1.5 millionths of a time
+  unit (C45).
+- **The contrast with the box.** On Taylor–Green in the box, the same fits gave powers of 20 to 40, which can't be told
+  apart from a steady shrink, and the step ratio was 0.98–1.14. Here the power is 2.5 and the grids close in.
+- **Why we read 2% early:** our grids give out at t ≈ 0.0031, before the last stage that Luo and Hou followed. The law
+  may steepen in that last stretch, so our blow-up time is an estimate from earlier on.
+
+**The dial with a wall (ours, [`wall_dial.py`](wall_dial.py); figure 18).**
+
+- **How the dial works here:** it uses the same push-back setting θ, written for velocity (C42: at θ = 1 it matches
+  wall.py to 3.5·10⁻⁶).
+- **The wall's own push stays on at every setting:** otherwise fluid would be flung straight through the wall.
+- **What the dial scales:** only the push-back against squeezing inside the fluid. So θ = 0 is dust in a container: the
+  wall holds it, but nothing in the dust pushes back.
+
+| push-back θ | blow-up at (256 fit) | power | power law better by | grids 128/256/512 step ratio |
+|---|---|---|---|---|
+| 0 (dust in a container) | 2.324 | 1.54 | 634 to 1 | 0.49 (closes in on 2.292) |
+| 0.5 | 2.738 | 1.75 | 186 to 1 | 0.54 (closes in on 2.691) |
+| 0.8 | 3.087 | 2.09 | 410 to 1 | 0.59 (closes in on 2.992) |
+| 0.9 | 3.241 | 2.27 | 1128 to 1 | not run on 512 |
+| 0.95 | 3.330 | 2.37 | 653 to 1 | not run on 512 |
+| 1 (real flow) | 3.429 | 2.50 | 464 to 1 | 0.65 (closes in on 3.293) |
+
+Times are in thousandths. The grid-extrapolated time comes out below the fit's because the step ratios haven't settled
+to their final value yet (2^(−1/power), about 0.76 for real flow): both point at a finite time, and the fit is the
+better estimate.
+
+- **Every setting blows up (C46), and on 512 the grids close in at every setting run (C47).** The blow-up time rises smoothly, from 0.0023 for dust to 0.0034 for real flow.
+- **The blow-up also sharpens as push-back rises:** the power goes from 1.5 to 2.5.
+- **This is the opposite of the box.** There, push-back made the grids stop closing in (figure 18, right). Here they close
+  in at every setting.
+
+**What it means.** In the box, the only way to blow up was folding, and push-back stops folding. With a wall, the wall gives
+the flow something to pile up against and a fixed point where the flows meet. The wall's own push, which never turns off,
+keeps feeding the squeeze, and the fluid's own push-back can slow it but not stop it.
+
+In Brennan's gravity picture: a cloud with nothing to fall onto spreads out, but a cloud falling onto a surface piles up.
+
+The Clay problem has no walls (it is set in all of space or in the box). With viscosity and a no-slip wall, whether this
+blow-up survives is open. Hou has reported numerical evidence for a related Navier–Stokes candidate, which is not a proof.
+
+**Grades.**
+
+- The setup and the variables are known (Luo–Hou, Hou–Li). The solvers and the dial are ours.
+- Grids are uniform along the axis, up to 512 × 1024. Luo and Hou's adaptive grids went far finer.
+- The fits cover the stretch before t ≈ 0.0031, not the final approach.
+- With the dial, below θ = 1 the equation is a made-up bridge, as in section 11.
+
+**Is it a lead?** It is a lead about *where* to look, not a counterexample. Every blow-up we can see needs a wall to push
+against. That points at boundaries, or something that acts like one, as the ingredient any blow-up in the open box would have
+to make for itself. It also makes the "no blow-up in the box" result firmer, because the same test catches a real one.
+
+![figure 17](figures/fig17-wall-blow-up.png)
+![figure 18](figures/fig18-wall-dial.png)
 
 ## Checks
 
@@ -504,3 +607,12 @@ solver (axisymmetric, with a wall).
 | C37 real flow (full push-back), Taylor–Green, Euler: the grids do not close in on a blow-up time (step ratio at least 0.95) | pass | threshold 2: stops at 1.88, 2.24, 2.60 on 64³/128³/256³, step ratio 0.98; threshold 4: stops at 1.46, 1.82, 2.24 on 64³/128³/256³, step ratio 1.14 |
 | C38 the closing-in fades as push-back rises: on Taylor–Green the step ratio (threshold 2) rises from dust to real flow | pass | θ 0: 0.53, θ 0.5: 0.55, θ 0.8: 0.72, θ 0.9: 0.80, θ 0.95: 0.91, θ 1: 0.98 |
 | C39 real flow, bent tube pair, Euler: 256³ follows it much further than 128³ (no closing in), and the singularity distance shrinks more slowly over time | pass | threshold 2: stops at 0.84, 0.88, 1.18 on 64³/128³/256³; δ shrinks at rate 2.91 early and 1.13 late on 256³ |
+| C40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function | pass | largest errors 3.3e-14 (solve), 1.3e-14 (derivative), 32 × 64 grid |
+| C41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved | pass | largest change 0.004 over 5 runs |
+| C42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid | pass | largest relative gap in peak spin up to t = 0.0025: 3.5e-06 |
+| C43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3% | pass | 256: T = 3.4176 (known 3.5056), power 2.44, misfit 0.0008 vs 0.085; 384: T = 3.4360 (known 3.5056), power 2.52, misfit 0.0008 vs 0.081; 512: T = 3.4342 (known 3.5056), power 2.54, misfit 0.0006 vs 0.073 |
+| C44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8) | pass | threshold 2: stops at 2.8534, 3.0072, 3.1071 (thousandths), step ratio 0.65; threshold 4: stops at 2.6824, 2.8721, 3.0039 (thousandths), step ratio 0.70 |
+| C45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power)) | pass | predicted 3.10856, found 3.10708 (thousandths) |
+| C46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it | pass | θ 0: T = 2.324, power 1.54, misfit ratio 634, θ 0.5: T = 2.738, power 1.75, misfit ratio 186, θ 0.8: T = 3.087, power 2.09, misfit ratio 410, θ 0.9: T = 3.241, power 2.27, misfit ratio 1128, θ 0.95: T = 3.330, power 2.37, misfit ratio 653, θ 1: T = 3.429, power 2.50, misfit ratio 464 |
+| C47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at θ = 1 the two solvers agree on 512 | pass | θ 0: step ratio 0.49, closes in on 2.292, θ 0.5: step ratio 0.54, closes in on 2.691, θ 0.8: step ratio 0.59, closes in on 2.992, θ 1: step ratio 0.65, closes in on 3.293; last trusted time on 512, dial vs first solver: differ by 1.8e-10 |
+| C48 the same power-law fit in the box (real flow, 256³) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6) | pass | Taylor–Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21 |
