@@ -37,6 +37,7 @@ LG: field energy with the light-speed lag makes no pi^2 (round 32, lagged_field_
 PI: what relativity's pi^2 is, and which meetings of the river's pieces can make it (round 33, pi2_channels.py).
 FX: whether the river's own rules fix the moving meetings' strength (round 34, rules_fix_strength.py).
 NE: whether the river's own energy rides the river, and what that fixes (round 35, own_energy_falls.py).
+HP: whether every small patch of horizon holds the same entropy per area (round 36, horizon_patches.py).
 TH: two bodies at the third level, where the rules must stop matching (round 30, third_level_predict.py,
     then third_level_compare.py against GWTC-4.0).
 EC: the radar echo past the Sun piece by piece, predicted before comparing (round 29, echo_predict.py ->
@@ -1929,6 +1930,31 @@ check("NE2 a bound pair falling past a far mass weighs m + (2 gamma + 1) T + 2 (
 check("NE3 measured: lunar laser ranging eta = (4.4 +/- 4.5)e-4 (Will 2014) with Cassini gamma - 1 = (2.1 +/- 2.3)e-5 "
       "gives beta - 1 = (1.2 +/- 1.1)e-4, within 2 sigma of the river's beta = 1",
       ne_out_["measured"]["beta_minus_1_within_2sigma_of_0"])
+
+
+# ---------------------------------------------------------------- HP: does every horizon patch hold the same entropy per area (round 36)
+import horizon_patches as hp_  # noqa: E402
+hpj_ = json.load(open(os.path.join(HERE, "horizon_patches.json")))
+hp_rows_ = {(r_["steps"], r_["m"]): r_ for r_ in hpj_["rows"]}
+hp_live_ = hp_.grid_strip_eta(48, 0.45, 1, 1, 13)/hp_.grid_strip_eta(48, 0.45, 1, 0, 9)
+check("HP1 what's around changes the entropy per length only through mass x step: from m = 0.3 to 0.6 it falls "
+      "smoothly with nearly the same slope in every direction (spread under 10%), so with real masses (~1e-20 of the "
+      "step) every place with the same step size gets the same eta",
+      all(v_ < 0 for v_ in hpj_["mass_slopes"].values()) and hpj_["mass_slope_spread"] < 0.10)
+check("HP2 on a square grid eta depends on the edge's direction: a diagonal edge holds more entropy per length than "
+      "one along the grid (ratio 1.13 at m = 0.45, recomputed live; 1.11 at m = 0.2), and refining the grid (m -> 0) "
+      "leaves about 1.09, so the gap is set at the step size and doesn't go away",
+      abs(hp_live_ - hp_rows_[("nearest", 0.45)]["diag_over_axis"]) < 1e-9 and hp_live_ > 1.10
+      and hpj_["extrapolated_diag_over_axis"]["nearest"] > 1.05)
+check("HP3 rounder steps (2/3 along the grid, 1/6 on diagonals, so long waves travel alike in every direction) shrink "
+      "the gap only to about 1.08: matching long waves doesn't make the step-size entropy round",
+      hpj_["extrapolated_diag_over_axis"]["rounder"] > 1.05
+      and hpj_["extrapolated_diag_over_axis"]["rounder"] < hpj_["extrapolated_diag_over_axis"]["nearest"])
+check("HP4 a grid-free chain (points scattered at random, coupled within a fixed distance) holds the same entropy per "
+      "length in every direction: diagonal / straight = 1.017 +/- 0.013 over 60 scatterings, within 2 sigma of 1 and "
+      "more than 5 sigma below the grid's 1.13 at the same mass",
+      abs(hpj_["random_chain"]["ratio"] - 1) < 2*hpj_["random_chain"]["err"]
+      and (hp_rows_[("nearest", 0.45)]["diag_over_axis"] - hpj_["random_chain"]["ratio"]) > 5*hpj_["random_chain"]["err"])
 
 
 n_pass = sum(1 for v_ in results.values() if isinstance(v_, dict) and v_.get("pass"))

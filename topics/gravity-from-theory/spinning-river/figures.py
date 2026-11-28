@@ -2297,6 +2297,78 @@ def fig43():
     save(fig, "fig43_own_energy_falls.png")
 
 
-for f in (fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43):
+def fig44():
+    hp = json.load(open(os.path.join(HERE, "horizon_patches.json")))
+    rows = {(r["steps"], r["m"]): r for r in hp["rows"]}
+    fig, axs = plt.subplots(2, 2, figsize=(14.5, 12.5))
+    # (a) entropy per length against the edge's direction, m = 0.45
+    ax = axs[0, 0]
+    ang = {"1,0": 0.0, "2,1": np.degrees(np.arctan2(1, 2)), "1,1": 45.0}
+    for steps, c, lab in (("nearest", RED, "square grid, nearest neighbours"),
+                          ("rounder", ORANGE, "square grid, rounder steps (+ diagonals)")):
+        e = rows[(steps, 0.45)]["eta"]; base = e["1,0"]
+        xs = [ang[k] for k in ("1,0", "2,1", "1,1")]; ys = [e[k]/base for k in ("1,0", "2,1", "1,1")]
+        ax.plot(xs, ys, "o-", color=c, ms=10, lw=2.2, label=lab)
+    rc = hp["random_chain"]
+    ax.errorbar([0, 45], [1.0, rc["ratio"]], yerr=[0, rc["err"]], fmt="s--", color=GREEN, ms=10, lw=2.2, capsize=6,
+                label="grid-free chain (random points), 60 scatterings")
+    ax.axhline(1, color="k", lw=0.8, ls=":")
+    ax.set_xlabel("direction of the horizon's edge, degrees from the grid")
+    ax.set_ylabel("entropy per length, relative to an edge along the grid")
+    ax.set_xticks([0, 26.6, 45]); ax.set_ylim(0.95, 1.18)
+    ax.legend(loc="upper left", fontsize=10)
+    ax.set_title("(a) On a grid, a diagonal patch holds ~13% more entropy\nper length; on a grid-free chain, the same")
+    # (b) refining the grid doesn't close the gap
+    ax = axs[0, 1]
+    for steps, c in (("nearest", RED), ("rounder", ORANGE)):
+        ms = [0.2, 0.3, 0.45, 0.6]; ys = [rows[(steps, m)]["diag_over_axis"] for m in ms]
+        ax.plot(ms, ys, "o", color=c, ms=10)
+        cfit = np.polyfit(ms, ys, 1); xx = np.linspace(0, 0.65, 50)
+        ax.plot(xx, np.polyval(cfit, xx), "--", color=c, lw=1.6)
+        ax.plot([0], [hp["extrapolated_diag_over_axis"][steps]], "*", color=c, ms=16,
+                label=f"{steps} steps: refined limit {hp['extrapolated_diag_over_axis'][steps]:.3f}")
+    ax.axhspan(rc["ratio"] - 2*rc["err"], rc["ratio"] + 2*rc["err"], color=GREEN, alpha=0.2, label="grid-free chain, 2$\\sigma$")
+    ax.axhline(1, color="k", lw=0.8, ls=":")
+    ax.set_xlabel("mass × step size  (→ 0 means a finer and finer grid)")
+    ax.set_ylabel("diagonal ÷ along-the-grid entropy per length")
+    ax.set_xlim(-0.03, 0.66); ax.set_ylim(0.95, 1.18)
+    ax.legend(loc="lower right", fontsize=10)
+    ax.set_title("(b) A finer grid doesn't fix it: the gap lives at the step size")
+    # (c) the grid with a straight and a diagonal strip
+    ax = axs[1, 0]
+    n = 14
+    I, J = np.meshgrid(range(n), range(n), indexing="ij")
+    ax.scatter(I, J, s=14, color=GREY)
+    a_ = I < 4; d_ = ((I + J) >= 15) & ((I + J) < 21)
+    ax.scatter(I[a_], J[a_], s=40, color=BLUE, label="strip along the grid")
+    ax.scatter(I[d_], J[d_], s=40, color=PURPLE, label="diagonal strip")
+    ax.plot([3.5, 3.5], [-0.5, n - 0.5], color=BLUE, lw=2)
+    ax.plot([14.5 - 0.5 - 0.5, 0.5 + 13.5 - 13], [0.5, 13.5], alpha=0)
+    xx = np.linspace(1, 13.5, 2); ax.plot(xx, 14.5 - xx, color=PURPLE, lw=2); ax.plot(xx, 20.5 - xx, color=PURPLE, lw=2)
+    ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([]); ax.set_xlim(-1, n); ax.set_ylim(-1, n)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.01), ncol=2, fontsize=10)
+    ax.set_title("(c) The square grid: a straight edge cuts one link per step,\na diagonal edge is a staircase")
+    # (d) a grid-free chain with a diagonal strip
+    ax = axs[1, 1]
+    rng = np.random.default_rng(3); Lb = 14
+    pts = rng.random((rng.poisson(Lb*Lb), 2))*Lb
+    u = pts[:, 0] + pts[:, 1]
+    inside = (u >= 15) & (u < 21)
+    ax.scatter(pts[~inside, 0], pts[~inside, 1], s=14, color=GREY)
+    ax.scatter(pts[inside, 0], pts[inside, 1], s=40, color=PURPLE)
+    for i in np.where(inside)[0][:60]:
+        for j in range(len(pts)):
+            if 0 < np.hypot(*(pts[i] - pts[j])) < 1.6:
+                ax.plot(*zip(pts[i], pts[j]), color=PURPLE, lw=0.4, alpha=0.4)
+    xx = np.linspace(1.5, 13.5, 2); ax.plot(xx, 15 - xx, color=PURPLE, lw=2); ax.plot(xx, 21 - xx, color=PURPLE, lw=2)
+    ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([]); ax.set_xlim(0, Lb); ax.set_ylim(0, Lb)
+    ax.set_title("(d) A grid-free chain: points scattered at random, linked within\na fixed distance; no direction is special")
+    fig.suptitle("Fig 44. Same entropy per area on every patch? Every place yes; every direction only without a grid (DRAFT, 2D slice)",
+                 fontsize=13)
+    fig.tight_layout()
+    save(fig, "fig44_horizon_patches.png")
+
+
+for f in (fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44):
     f()
 print("figures:", sorted(os.listdir(FIG)))

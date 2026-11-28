@@ -112,6 +112,9 @@ How it got here:
    by hand (Nordtvedt's η = 4β − γ − 3 = 0 with the push's γ = 1), and the Moon's orbit measures it to about 10⁻⁴.
    For every level, the time study's Jacobson route gives the same rule and so 41/16, assuming the same entropy per
    area on every patch.
+29. **The same entropy per area on every patch? (Part 30):** at every place, yes: what's around a patch enters only
+   through mass × step size. In every direction, only if the chain has no grid: a square grid's diagonal patches hold
+   about 9% more even when refined, while randomly scattered points hold the same in every direction.
 
 The turn shows up in a measurable place. The cell's clock leg doesn't close around the spin axis: after one lap at
 the equator it is off by 2πa. That is exactly the shift in Kerr's orbital periods: prograde orbits take 2πa longer,
@@ -136,7 +139,7 @@ three outside-gravity look-alikes:
 Right: a spinning hole. The radial leg is also pushed by −v·α along the azimuth leg: the turn, a second shear. The
 two shears commute. Both sit at the dial's flat middle, where boosts and turns both become shears.*
 
-All numbers are from `checks.py` (**155/155 pass**, about 25 minutes). Curvature is computed with exact symbolic
+All numbers are from `checks.py` (**159/159 pass**, about 25 minutes). Curvature is computed with exact symbolic
 derivatives and 50-digit arithmetic at sample points (`numgr.py`).
 
 ---
@@ -2782,6 +2785,78 @@ lab tests check separately.)
   bounds, Jacobson's derivation (1995), and Will's conjecture that only Einstein's theory satisfies the strong
   equivalence principle fully.
 
+## Part 30. Does every small patch of horizon hold the same entropy per area? (round 36)
+
+*DRAFT, round 36 (Nov 28, 2026). Script: `horizon_patches.py` → `horizon_patches.json` (about a minute, under 1 GB).
+Checks HP1–HP4. Lean: `square_symmetric_form`. Model: the time study's own chain (`../../time-study/einstein/`, J5),
+neighbour-only coupled oscillators in their ground state, here in a flat 2D slice to keep it cheap.*
+
+![Fig 44](figures/fig44_horizon_patches.png)
+
+*Fig 44. (a) Entropy per length of a horizon's edge against the edge's direction, relative to an edge along the grid.
+On a square grid a diagonal edge holds about 13% more (red); rounder steps help a little (orange); a grid-free chain
+of randomly scattered points holds the same in every direction (green, 60 scatterings). (b) The diagonal-to-straight
+ratio as the grid is refined (mass × step size → 0): it settles near 1.09, not 1, so a finer grid doesn't fix it.
+(c) The square grid, with a strip along it and a diagonal strip whose edge is a staircase. (d) The grid-free chain.*
+
+**Result:** every place yes, every direction no, unless the chain has no grid. With the same step size everywhere,
+what's around a patch changes its entropy per area only through mass × step size, which is about 10⁻²⁰ for real
+particles. But on a square grid the entropy per area depends on which way the patch faces, by about 9% even in the
+finest-grid limit, and smoothing the steps barely helps. A chain made of randomly scattered points has the same
+entropy per area in every direction.
+
+### 30.1 How it's measured
+
+Entropy per unit edge length is read off strips, which have straight edges and no corners, so only the edge itself
+counts. A strip of sites with (p·i + q·j) mod N < w on an N × N torus has two edges of length N√(p² + q²) at angle
+atan(q/p) to the grid. Widths are large enough that adding more changes the entropy by under 10⁻⁴.
+
+### 30.2 Place (HP1)
+
+From mass × step = 0.3 to 0.6 the entropy per length falls smoothly, with the same slope in every direction to within
+7%. What's around a patch (matter, fields, how strongly things pull) enters only through numbers like that, so for real
+particles, at about 10⁻²⁰ of the step, two patches anywhere get the same entropy per area as long as the chain's step
+size is the same there. That last part (the same step size in each place's own units) is an assumption about the chain,
+not something tested here.
+
+### 30.3 Direction (HP2, HP3)
+
+On a square grid a diagonal edge holds 13% more entropy per length than an edge along the grid at mass × step = 0.45,
+and 11% more at 0.2. Fitting the four masses and running to 0 leaves 9%: the gap lives at the step size, which is where
+entropy per area is set, so a finer grid doesn't remove it. Adding diagonal neighbours (weights 2/3 and 1/6, which
+makes long waves travel alike in every direction) only brings it to 8%: matching the long waves doesn't make the
+step-size entropy round.
+
+### 30.4 A grid-free chain (HP4)
+
+Scatter points at random and couple each to every neighbour within a fixed distance. Over 60 scatterings the diagonal
+to straight ratio is 1.017 ± 0.013, within 2σ of 1 and more than 5σ below the grid's 1.13 at the same mass. No direction
+is special, so every patch faces the same way as far as entropy goes.
+
+### 30.5 Why direction matters for gravity
+
+Jacobson's last step (the time study's J8) uses the heat law along every light direction k and concludes a tensor
+equation. If entropy per area depends on k, the law reads R_ab k^a k^b = (2π/η(k)) T_ab k^a k^b, which isn't a tensor
+equation, so it isn't Einstein's, and gravity's strength would depend on direction. A square or cubic grid can't show
+up in a rank-2 law, because a quarter turn forces any such law to be round (Lean `square_symmetric_form`), but it does
+show up at fourth order in direction, which is exactly the η(k) measured here.
+
+### 30.6 What this means, on its own merits
+
+- **What it shows:** the chain gives the same entropy per area at every place for free, but the same in every
+  direction only if its steps have no grid. A cube-shaped chain fails by about 9%; a randomly scattered one passes.
+- **Lead?** Yes, and a pointed one. It says what kind of chain Jacobson's route needs: grid-free. Randomly scattered
+  points are also what keeps a discrete spacetime from picking a frame (Bombelli, Henson and Sorkin 2009), so the two
+  requirements point the same way.
+- **Not tested yet:** moving horizons. The grid-free chain here is scattered in space only, so it is round under
+  turns but not under boosts. Scattering in spacetime (as causal sets do) is the known answer for boosts, and whether
+  the chain's entropy per area then stays the same for a horizon moving at any speed is the open question. It is also a
+  2D slice; 3D is expected to behave the same way but wasn't run.
+- **Ours, not lit-checked:** the strip measurement of direction-dependent entropy per area on the time study's chain,
+  the refined-limit gap, and tying it to Jacobson's last step. **Known:** the area law and its cutoff dependence
+  (Bombelli et al. 1986, Srednicki 1993), Jacobson 1995, and that random sprinkling keeps discreteness from breaking
+  boost symmetry (Bombelli, Henson, Sorkin 2009).
+
 ## Verdict, on its own merits
 
 - **Holds:** full Kerr comes out of a flat lattice plus cells that each carry a velocity and a turn. The equations
@@ -2868,9 +2943,9 @@ lab tests check separately.)
 
 ## Files
 
-- `checks.py`: 155 checks (K1–K7 the spinning river, F1–F3 frames, D1–D6 deriving the turn, S1–S4 deriving the
+- `checks.py`: 159 checks (K1–K7 the spinning river, F1–F3 frames, D1–D6 deriving the turn, S1–S4 deriving the
   speed law, T1–T5 the turn from the shift, C1–C5 charge, B1–B5 two bodies, O1–O6 two bodies in orbit, O7–O8 the
-  next level of detail, O9–O12 the fourth rule, KS1–KS7 Kerr's orbit factor split, TW1–TW5 why only one −3, TL1–TL5 tilted orbits, PL1–PL4 Kerr's orbits over the poles, PX1–PX4 Kerr's polar orbit split, JB1–JB4 push and twist as one jet, WL1–WL4 one law for both wobbles, PC1–PC4 Kerr as Newton's ring plus one term, RT1–RT4 the one term piece by piece, EQ1–EQ3 the equator split three ways, KN1–KN4 charge piece by piece, SH1–SH4 the shadow piece by piece, EC1–EC4 the radar echo predicted then compared, TH1–TH5 two bodies at the third level, FE1–FE5 a fifth rule, field energy on field energy, LG1–LG5 field energy with the light-speed lag, PI1–PI5 what relativity's π² is, FX1–FX3 what fixes its strength, NE1–NE3 whether the river's own energy rides the river), writes `checks_output.txt`, `results.json`.
+  next level of detail, O9–O12 the fourth rule, KS1–KS7 Kerr's orbit factor split, TW1–TW5 why only one −3, TL1–TL5 tilted orbits, PL1–PL4 Kerr's orbits over the poles, PX1–PX4 Kerr's polar orbit split, JB1–JB4 push and twist as one jet, WL1–WL4 one law for both wobbles, PC1–PC4 Kerr as Newton's ring plus one term, RT1–RT4 the one term piece by piece, EQ1–EQ3 the equator split three ways, KN1–KN4 charge piece by piece, SH1–SH4 the shadow piece by piece, EC1–EC4 the radar echo predicted then compared, TH1–TH5 two bodies at the third level, FE1–FE5 a fifth rule, field energy on field energy, LG1–LG5 field energy with the light-speed lag, PI1–PI5 what relativity's π² is, FX1–FX3 what fixes its strength, NE1–NE3 whether the river's own energy rides the river, HP1–HP4 the same entropy per area on every patch), writes `checks_output.txt`, `results.json`.
 - `next_order.py`: the 2PN test of Part 9, body 1's clock rate from the rules and from the first law, exact fractions;
   `python3 next_order.py` writes `next_order.json` (seven mass ratios, the fit, the held-out ratio, the two rule
   swaps; about 5 minutes).
@@ -2934,6 +3009,8 @@ lab tests check separately.)
   `rules_fix_strength.json` (seconds).
 - `own_energy_falls.py`: Part 29's weights, the bound pair's η and the measured bounds; writes
   `own_energy_falls.json` (seconds).
+- `horizon_patches.py`: Part 30's strip entropies on the grid and on the grid-free chain; writes
+  `horizon_patches.json` (about a minute).
 - `fourth_rule_closed.py`: the closed-form field-energy pieces (Fock's function) and their finite parts at each body.
 - `fourth_rule_integrals.py`: the four field-on-field integrals; writes `fourth_rule_integrals.json`; `--cross` adds
   the cross-checks (about 2 minutes, a few more with `--cross`).
@@ -2941,8 +3018,8 @@ lab tests check separately.)
   about 5 minutes on 4 cores).
 - `numgr.py`: curvature at a point, exact derivatives and 50-digit arithmetic.
 - `grtools.py`: symbolic helper shared with the earlier pages.
-- `figures.py`: the forty-three figures in `figures/` (Figs 19–21 need `orbits.json`, Fig 22 `next_order.json`,
-  Fig 23 `fourth_rule.json`, Fig 24 `kerr_split.json`, Fig 25 `tower.json`, Fig 26 `tilt.json`, Fig 27 `polar.json`, Fig 28 `polar_split.json` and `polar.json`, Fig 29 `jet_boost.json`, Fig 30 `wobble_law.json`, Fig 31 `polar_coupling.json`, Fig 33 `river_term.json`, Fig 34 `equator_split.json`, Fig 35 `kn_split.json`, Fig 36 `shadow_split.json`, Fig 37 `echo_prediction.json` and `echo_compare.json`, Fig 38 `third_level_prediction.json` and `third_level_compare.json`, Fig 39 `fifth_rule.json`, Fig 40 `lagged_field_energy.json`, Fig 41 `pi2_channels.json`, Fig 42 `rules_fix_strength.json`, Fig 43 `own_energy_falls.json`).
+- `figures.py`: the forty-four figures in `figures/` (Figs 19–21 need `orbits.json`, Fig 22 `next_order.json`,
+  Fig 23 `fourth_rule.json`, Fig 24 `kerr_split.json`, Fig 25 `tower.json`, Fig 26 `tilt.json`, Fig 27 `polar.json`, Fig 28 `polar_split.json` and `polar.json`, Fig 29 `jet_boost.json`, Fig 30 `wobble_law.json`, Fig 31 `polar_coupling.json`, Fig 33 `river_term.json`, Fig 34 `equator_split.json`, Fig 35 `kn_split.json`, Fig 36 `shadow_split.json`, Fig 37 `echo_prediction.json` and `echo_compare.json`, Fig 38 `third_level_prediction.json` and `third_level_compare.json`, Fig 39 `fifth_rule.json`, Fig 40 `lagged_field_energy.json`, Fig 41 `pi2_channels.json`, Fig 42 `rules_fix_strength.json`, Fig 43 `own_energy_falls.json`, Fig 44 `horizon_patches.json`).
 - `lean/SpinningRiver.lean`: `shear_sq`, `cellMap_mul`, `shear_layers`, `kerr_period`; round 7 adds `area_law`,
   `rim_at_light`, `tphi_block`, `horizon_rate`; round 8 adds `complex_distance`, `conj_product`; round 9 adds `ray_norm`; round 11 adds `velocity_addition`, `strut_push`; round 12 adds `clock_multiply`; round 13 adds `two_pn_miss`; round 14 adds `fourth_rule_residual`, `fourth_rule_point_term`; round 15 adds `own_field_squared`; round 16 adds `kerr_factor_pieces`, `boost_push`, `ring_speed`; round 17 adds `shifted_orbit_factor`; round 18 adds `shifted_laplace`, `kerr_laplace_sum`; round 19 adds `kerr_polar_prefactor_newton`, `kerr_polar_prefactor_schwarzschild`; round 20 adds `ee_alone_polar_prefactor`, `ee_alone_polar_modulus`, `equator_push_twist_cancel`, `polar_push_total`; round 21 adds `jet_minus_two_velocities`, `jet_push_on_orbit`, `two_velocity_spin_factor`, `polar_turning_ratio`; round 22 adds `kerr_radial_wobble`, `kerr_vertical_wobble`, `circular_binding`, `mino_radial_stiffness`, `mino_vertical_stiffness` (these two now take
   `(2 : K) ≠ 0`, as in the library's copy: in characteristic 2 both orbit conditions lose their M terms); round 23 adds
@@ -2956,7 +3033,7 @@ lab tests check separately.)
   `push_shadow_radius`; round 29 adds `push_null_term`, `one_dial_beta_gamma`, `square_dial_perihelion`; round 30 adds `third_level_phase_weight`, `pi_floor_phase`;
   round 31 adds `boost_safe_shape`, `time_part_circle`; round 32 adds `lag_cancels_shape`,
   `lagged_sum_is_time_derivative`; round 33 adds `pi_forms_differ_by_time_derivative`, `adm_pi_circle`; round 34
-  adds `boost_drops_out`; round 35 adds `nordtvedt_weight`. Rounds 27–28's were checked in sympy; rounds 29–35's have compiled in the library (round 32's
+  adds `boost_drops_out`; round 35 adds `nordtvedt_weight`; round 36 adds `square_symmetric_form` (round 36's not yet compiled). Rounds 27–28's were checked in sympy; rounds 29–35's have compiled in the library (round 32's
   ported there in grind style, so the library's copy differs from this file's).
   Rounds 18–26's theorems have compiled in the library (as `Topics.SpinningRiver`). It builds on `FusedAlgebra.Topics.JetFields`.
 
@@ -3028,3 +3105,4 @@ lab tests check separately.)
 | what relativity's π² is: one term, (41/16)(a·∇)F, pinned by the circle energy and the periastron advance; static meetings of the time part and the push can't make it, so it must come from moving meetings with the push or the twist | **ours** in the river's terms (PI1–PI5); DJS's Hamiltonian, the 3PN periastron advance and the Kaluza–Klein split known |
 | what fixes the moving meetings' strength: the river's rules give κ = 0, boosts and the jet rule leave it free, and only the consistency rule (field energy pulls, pushes and drags like mass) fixes it at 41/16 | **ours** in the river's terms (FX1–FX3); the bootstrap derivation of Einstein's equations (Kraichnan, Deser) known |
 | the river's own energy rides the river: Nordtvedt's η rederived from the river's two strengths, so universality with the push's γ = 1 forces field energy's pull β = 1; the time study's Jacobson and Bianchi results joined to the consistency rule | **ours** in the river's terms (NE1–NE3); Nordtvedt's formula, the lunar laser ranging and Cassini bounds, Jacobson 1995 and Will's strong-equivalence conjecture known |
+| the same entropy per area on every patch: every place yes (only mass × step enters), every direction only without a grid (square grid's refined gap about 9%, rounder steps 8%, randomly scattered points 1.017 ± 0.013) | **ours**, not lit-checked (HP1–HP4); the area law and its cutoff dependence, Jacobson 1995, and random sprinkling keeping boost symmetry (Bombelli, Henson, Sorkin 2009) known |

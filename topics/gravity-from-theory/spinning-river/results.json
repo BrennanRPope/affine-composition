@@ -7700,5 +7700,21 @@
   "NE3 measured: lunar laser ranging eta = (4.4 +/- 4.5)e-4 (Will 2014) with Cassini gamma - 1 = (2.1 +/- 2.3)e-5 gives beta - 1 = (1.2 +/- 1.1)e-4, within 2 sigma of the river's beta = 1": {
     "pass": true,
     "detail": ""
+  },
+  "HP1 what's around changes the entropy per length only through mass x step: from m = 0.3 to 0.6 it falls smoothly with nearly the same slope in every direction (spread under 10%), so with real masses (~1e-20 of the step) every place with the same step size gets the same eta": {
+    "pass": true,
+    "detail": ""
+  },
+  "HP2 on a square grid eta depends on the edge's direction: a diagonal edge holds more entropy per length than one along the grid (ratio 1.13 at m = 0.45, recomputed live; 1.11 at m = 0.2), and refining the grid (m -> 0) leaves about 1.09, so the gap is set at the step size and doesn't go away": {
+    "pass": true,
+    "detail": ""
+  },
+  "HP3 rounder steps (2/3 along the grid, 1/6 on diagonals, so long waves travel alike in every direction) shrink the gap only to about 1.08: matching long waves doesn't make the step-size entropy round": {
+    "pass": true,
+    "detail": ""
+  },
+  "HP4 a grid-free chain (points scattered at random, coupled within a fixed distance) holds the same entropy per length in every direction: diagonal / straight = 1.017 +/- 0.013 over 60 scatterings, within 2 sigma of 1 and more than 5 sigma below the grid's 1.13 at the same mass": {
+    "pass": true,
+    "detail": ""
   }
 }
