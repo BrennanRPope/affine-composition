@@ -1,4 +1,4 @@
-# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall)
+# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -9,9 +9,11 @@ in the Klein bottle work" and "The idea that reality itself is twisted might be 
 fast two planes can feed each other's spin. Round 4 (section 10): "What if there was a limit because we are only looking at
 a cross section of the real three dimensional behavior", then yes to testing whether a 3D view of a 4D flow is limited. Round 5 (section 11): "Let's look for a counter example where it
 clearly blows up in certain situations", with a dial from gravity's collapse to real flow. Round 6 (section 12): yes to building a solver with a wall, to try the
-one setup where Euler blow-up is proved, with the same dial.
+one setup where Euler blow-up is proved, with the same dial. Round 7 (section 13): "I wanted the viscosity on the sticky wall", to
+investigate the "nothing in the box" result more, then "turn the dial of stickiness down to lower and lower". Round 8 (section 14):
+"Try the NS candidate", to see whether our box test would catch the known Navier–Stokes candidate.
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **48 of 48 pass** (seconds; reads the run files). Exact algebra:
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **57 of 57 pass** (seconds; reads the run files). Exact algebra:
 [`algebra.py`](algebra.py) (sympy). Runs: [`twoplanes.py`](twoplanes.py) (solver, with the k setting on the crossing),
 [`batch1.sh`](batch1.sh), [`batch2.sh`](batch2.sh), [`batch3.sh`](batch3.sh), [`klein_planes.py`](klein_planes.py) (Klein pair),
 [`twist_sectors.py`](twist_sectors.py). Round 2: [`algebra3.py`](algebra3.py) (exact three-plane algebra),
@@ -20,8 +22,10 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 number of dimensions), [`batch7.sh`](batch7.sh), [`drain.py`](drain.py) (hidden 4th-direction motion), [`feedd_summary.json`](feedd_summary.json). Round 5:
 [`hunt.py`](hunt.py) and [`hunt2.py`](hunt2.py) (solvers with the push-back dial), [`hunt_an.py`](hunt_an.py) (analysis), [`batch8.sh`](batch8.sh), [`batch10.sh`](batch10.sh),
 [`hunt_summary.json`](hunt_summary.json). Round 6: [`wall.py`](wall.py) (cylinder with a wall), [`wall_dial.py`](wall_dial.py) (the dial there),
-[`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json).
-Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py) → [`figures/`](figures/).
+[`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json). Round 7:
+[`wall_visc.py`](wall_visc.py) (viscosity and a stickiness setting), [`visc_an.py`](visc_an.py), [`batch14.sh`](batch14.sh), [`batch15.sh`](batch15.sh), [`visc_summary.json`](visc_summary.json). Round 8:
+[`wall_visc.py`](wall_visc.py) with the `hou` start, [`batch16.sh`](batch16.sh), [`hou_summary.json`](hou_summary.json).
+Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py) → [`figures/`](figures/).
 Everything is known mathematics unless marked **ours**; the "ours" items are readings, exact identities and runs, not
 theorems about blow-up.
 
@@ -65,6 +69,14 @@ theorems about blow-up.
   and Hou's start), the same tests find it clearly. Finer grids close in, the singularity's distance plunges like a power
   of the time left, and the fit lands within 2% of the known time. The dial doesn't remove it: every setting blows up,
   and push-back only delays it. The wall gives the flow something to pile up against, and that is what the box lacks.
+- **Round 7, viscosity and a sticky wall (section 13):** a sticky wall stops that blow-up. The peak spin grows only 3–5
+  times, long past the time Euler blows up, and the finest grid follows it the whole way. Turning the stickiness down
+  switches the growth back on; on a perfectly slippery wall with viscosity 0.001 it grows about 30 times and levels off.
+  The blow-up needs the fluid to slide along a curved surface. The box's only slippery surfaces are flat mirror planes.
+- **Round 8, the known Navier–Stokes candidate (section 14):** with a sticky wall far away and the spin running into the
+  axis (Hou 2021), our box test flags it: finer grids close in, on a time near where Hou's own runs stopped. So the test
+  that found nothing in the box does catch this kind of candidate, at grids like the box's. That makes "nothing in the
+  box" firmer.
 - **Klein link:** the Klein antiparallel pair is one flat flow (the straight pair) plus a bend, and all its stretching
   comes from the bend crossing the flat part (figure 6). What settled there was the **total** spin across grids, never
   the peak.
@@ -549,6 +561,7 @@ In Brennan's gravity picture: a cloud with nothing to fall onto spreads out, but
 
 The Clay problem has no walls (it is set in all of space or in the box). With viscosity and a no-slip wall, whether this
 blow-up survives is open. Hou has reported numerical evidence for a related Navier–Stokes candidate, which is not a proof.
+Section 13 adds viscosity and a sticky wall.
 
 **Grades.**
 
@@ -563,6 +576,116 @@ to make for itself. It also makes the "no blow-up in the box" result firmer, bec
 
 ![figure 17](figures/fig17-wall-blow-up.png)
 ![figure 18](figures/fig18-wall-dial.png)
+
+## 13. Round 7: viscosity and a sticky wall
+
+**Short answer: a sticky wall stops the blow-up.** With the wall gripping the fluid, the peak spin grows only 3–5 times
+by t = 0.006, long past the time Euler blows up (0.0035), and the finest grid follows it the whole way. Turning the
+stickiness down switches the growth back on. On a perfectly slippery wall with viscosity 0.001 it grows about 30 times and
+then levels off.
+
+Brennan's words: "I wanted the viscosity on the sticky wall", to see whether the "nothing in the box" result can be
+investigated more, then "turn the dial of stickiness down to lower and lower ... then kind of just move the walls away or
+make them permeable or semi permeable". This round is the first step of that plan.
+
+**Setup (ours, built from known pieces).**
+
+- **Equation:** Navier–Stokes with viscosity ν in the same Luo–Hou cylinder (section 12).
+- **Stickiness setting:** the slip length ℓ, from Navier's slip condition: the fluid slides along the wall by ℓ times the
+  shear there. ℓ = 0 is a sticky wall (no slip, the condition Hou uses); ℓ = ∞ is perfectly slippery. In Hou–Li variables
+  this is u1 + ℓ u1_r = 0 and psi1_r = ℓ w1 at the wall (derived in [`wall_visc.py`](wall_visc.py)).
+- **Start:** Luo and Hou's spin, brought to the wall condition inside a layer of width 0.02, because a sticky wall
+  can't hold spin at the wall itself.
+- **Numerics:** viscosity handled implicitly (a second-order IMEX scheme), the wall vorticity set by the classic
+  influence-matrix step, grids 64 to 256 points across the radius.
+
+| slip length | viscosity 0.001: growth of peak spin by t = 0.006 | viscosity 0.0001 |
+|---|---|---|
+| 0 (sticky) | ×3.3 (256 grid, resolved throughout) | ×5.0 (256 grid, resolved throughout) |
+| 0.001 | ×3.3 (128) | ×5.0 (128) |
+| 0.01 | ×4.6 (256) | ×8.4 (256) |
+| 0.1 | ×23.5 (128) | at least ×54 (128 grid gave out early) |
+| ∞ (slippery) | ×28.7, then levels off (256, resolved) | at least ×90 (256 grid gave out at t ≈ 0.0033) |
+
+Without viscosity and with a slippery wall (section 12), the same start blows up at 0.0035.
+
+- **Sticky wall (C51):** smooth all the way to t = 0.006 on the 256 grid, and grids 128 and 256 agree. The vorticity peaks
+  in the thin layer the wall holds still.
+- **Slippery wall, viscosity 0.001 (C52):** the growth follows Euler's at first, then levels off by t = 0.005. Viscosity wins.
+- **Slippery wall, viscosity 0.0001:** it tracks Euler's blow-up curve until the 256 grid gives out at t ≈ 0.0033. Whether it
+  levels off needs a finer grid.
+- **Where the growth switches on moves (C53).** With a thinner spinning layer at the start (0.005 instead of 0.02), less
+  slip is enough: slip length 0.01 gives ×9.2 instead of ×4.6. So "slippery enough" means slip length compared with the
+  thickness of the spinning layer at the wall, not a fixed number.
+
+**What it means.** The blow-up needs the fluid to slide along the wall. The spin is flung outward against the curved wall
+and piles up where the flows meet on it. When the wall grips, the spin can't reach the wall, and that engine stops.
+
+**What it says about the box.** A box has no walls, but it does have mirror planes, and a mirror plane acts exactly like a
+perfectly slippery flat wall. Taylor–Green (round 5) has such planes and stayed smooth. The Luo–Hou wall is curved, and
+the spin is flung against it. Our reading, which is an inference and not yet tested: what the box lacks is a *curved*
+slippery surface for the spin to be flung against. The known Navier–Stokes candidate (Hou 2021, numerical, not a proof) moves
+the action off the wall onto the axis, with the wall far away and sticky. That is Brennan's "move the walls away" taken to
+its end. It needed meshes near 10⁻⁸ to follow, far finer than our box grids. Section 14 runs it through our test.
+
+**Grades.**
+
+- Navier slip, no slip, the IMEX scheme and the influence-matrix step are known. The stickiness sweep, the start layer and
+  the runs are ours.
+- Grids go up to 256 × 512. The slippery case at viscosity 0.0001 outruns them.
+- The start layer sets where the growth switches on, so that point belongs to this start, not to the equations.
+
+**Is it a lead?** Yes, about the mechanism. A sticky wall turns the proved blow-up off, and slip turns it back on, so the
+blow-up we can see needs the fluid to slide along a curved surface. It is not a step toward a counterexample in the box,
+which has neither walls nor curved mirror surfaces. It sharpens what a box blow-up would have to build for itself.
+
+![figure 19](figures/fig19-stickiness.png)
+
+## 14. Round 8: does the box test catch the known Navier–Stokes candidate?
+
+**Short answer: yes.** On Hou's Navier–Stokes candidate, finer grids close in on a time near where Hou's own runs
+stopped, just as they did on the proved wall blow-up, and unlike the box. Our grids can't follow it to the end, but the
+test flags it.
+
+Brennan's words: "Try the NS candidate". The question it answers: could the box hunt (round 5) have missed a real
+candidate because our grids are too coarse?
+
+**Setup (known start, our runs).** Hou (2021, published 2022) reported numerical evidence of a possible blow-up in real
+Navier–Stokes: a cylinder of radius 1 with a sticky (no-slip) wall, period 1 along the axis, viscosity 0.0005, start
+u1 = 12000 (1 − r²)¹⁸ sin(2πz) / (1 + 12.5 sin²(πz)). The spin runs off the wall onto the axis. Hou followed it to
+t = 0.0022868 with adaptive meshes near 10⁻⁸ and fitted no blow-up time. It is evidence, not a proof. We ran it with the
+round 7 solver on grids 64 to 384 points across the radius. Our spacing next to the axis is about 1/250 of the radius,
+close to the box's 1/256 of its width.
+
+- **The grids agree early (C55):** 128, 256 and 384 agree within 1% until t ≈ 0.0019–0.0021. The peak spin grows 10
+  times while they agree and over 200 times by t = 0.00227.
+- **The spin heads for the axis (C54):** its peak moves from radius 0.16 to about 0.01, three grid points from the
+  axis. That is where the grids give out (figure 20, right).
+- **Finer grids close in (C56):** the time each pair of neighbouring grids stops agreeing moves out by less each
+  doubling. The step ratio per doubling is 0.57 (1% agreement) or 0.14 (3%), closing in on 0.0026 or 0.0022. Those bracket
+  Hou's last time, 0.0022868. For comparison, Taylor–Green in the box gave 0.98 (no closing in) and the proved wall
+  blow-up gave 0.65.
+- **Checks on accuracy:** the wall conditions hold to round-off. The circulation r²u1, which can never rise above its
+  start in real flow, rises by less than 0.1% while the grids agree (C57).
+
+**What it means for the box.** The worry with "nothing in the box" was that our grids might be too coarse to see a real
+candidate. Here is the best-known Navier–Stokes candidate, at a comparable resolution, and the same kind of test flags it.
+So the box result is not just a blind spot. It doesn't prove nothing is there: a candidate that shrinks faster or starts
+smaller could still slip past.
+
+**Grades.**
+
+- The start, the setup and the viscosity are Hou's. The runs and the test are ours.
+- Three grid pairs only, and the 256 → 384 step is not a full doubling (the fit allows for that). The 512 run was
+  skipped to keep this round lean.
+- The two agreement levels give blow-up estimates that differ by 15%. Both say "closing in"; neither pins a time.
+- The agreement test here stands in for the strip-width test of rounds 5–6, which gets noisy without the radial filter.
+
+**Is it a lead?** It's a check on our own tool, not a new lead on the problem. It answers whether the box hunt could have
+missed something like Hou's candidate: at these grids, probably not. The open question stays where round 7 left it: what
+would a box flow have to build for itself to do what the wall and the axis do here.
+
+![figure 20](figures/fig20-ns-candidate.png)
 
 ## Checks
 
@@ -616,3 +739,12 @@ to make for itself. It also makes the "no blow-up in the box" result firmer, bec
 | C46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it | pass | θ 0: T = 2.324, power 1.54, misfit ratio 634, θ 0.5: T = 2.738, power 1.75, misfit ratio 186, θ 0.8: T = 3.087, power 2.09, misfit ratio 410, θ 0.9: T = 3.241, power 2.27, misfit ratio 1128, θ 0.95: T = 3.330, power 2.37, misfit ratio 653, θ 1: T = 3.429, power 2.50, misfit ratio 464 |
 | C47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at θ = 1 the two solvers agree on 512 | pass | θ 0: step ratio 0.49, closes in on 2.292, θ 0.5: step ratio 0.54, closes in on 2.691, θ 0.8: step ratio 0.59, closes in on 2.992, θ 1: step ratio 0.65, closes in on 3.293; last trusted time on 512, dial vs first solver: differ by 1.8e-10 |
 | C48 the same power-law fit in the box (real flow, 256³) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6) | pass | Taylor–Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21 |
+| C49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order) | pass | errors 1.4e-09, 3.5e-10; ratio 4.00 |
+| C50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run | pass | largest misses 3.4e-08 (spin), 5.1e-12 (slide); the 64 grid at viscosity 0.0001 with a sticky wall diverged at t = 0.0019 and is left out |
+| C51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045 | pass | viscosity 0.001: smallest width 9.9, growth ×3.3, grids agree to t = 4.83 thousandths; viscosity 0.0001: smallest width 7.3, growth ×5.0, grids agree to t = 5.98 thousandths |
+| C52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins) | pass | smallest width 8.3; peak at 0.005 → 0.006 changes by ×1.021; growth ×28.7 |
+| C53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts | pass | viscosity 0.001: growth ×3.3, ×3.3, ×4.6, ×23.5, ×28.7 (sticky → slippery); viscosity 0.0001: growth ×5.0, ×5.0, ×8.4, ×53.6, ×89.8 (sticky → slippery); thinner start layer (0.005 vs 0.02), viscosity 0.001: slip 0.01 ×9.2 vs ×4.6, slip 0.03 ×22.7 vs ×13.6 |
+| C54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis | pass | largest wall miss 3.6e-12; closest approach to the axis: 256 grid 0.0092, 384 grid 0.0102 |
+| C55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227 | pass | 64/128: 1.450, 128/256: 1.932, 256/384: 2.111 (thousandths); growth ×10.0 while 256 and 384 agree, ×229 by 0.00227 |
+| C56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in) | pass | 1%: ratio 0.57, closing in on 2.565; 3%: ratio 0.14, closing in on 2.227 (thousandths) |
+| C57 the circulation r² u1 obeys its maximum principle (never rises above its start) while the grids agree | pass | largest rise 5.6e-04 |

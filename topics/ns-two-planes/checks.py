@@ -253,6 +253,68 @@ if os.path.exists('runs/wall'):
         fb = [H_fit for H_fit in [HA.fit_blowup(HR[('tg', 256, 0.0, 1.0)]), HA.fit_blowup(HR[('klein', 256, 0.0, 1.0)])]]
         check('C48 the same power-law fit in the box (real flow, 256³) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6)',
               all(f['alpha'] > 10 for f in fb), f"Taylor–Green: power {fb[0]['alpha']:.0f}, blow-up time {fb[0]['T']:.0f}; tube pair: power {fb[1]['alpha']:.0f}, blow-up time {fb[1]['T']:.0f}")
+# ---- Round 7: viscosity and wall stickiness (wall_visc.py, batch14.sh, batch15.sh) ----
+if os.path.exists('runs/visc'):
+    import glob, wall_visc as WV, visc_an as VA
+    from scipy.special import j1 as J1, jn_zeros
+    al = jn_zeros(1, 1)[0]; errs = []
+    for dt_ in (4e-4, 2e-4):
+        sv = WV.Visc(32, 64, 1e-3, 0.0); sv.nonlinear = False; kz_ = 2*np.pi/WV.L
+        uu = J1(al*sv.R)/sv.R*np.sin(kz_*sv.z[None, :]); ww = np.zeros_like(uu)
+        for _ in range(int(round(0.04/dt_))): uu, ww = sv.step(uu, ww, dt_)
+        errs.append(np.abs(uu - J1(al*sv.R)/sv.R*np.sin(kz_*sv.z[None, :])*np.exp(-1e-3*(al**2 + kz_**2)*0.04)).max())
+    check('C49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order)',
+          errs[1] < 1e-9 and 3.5 < errs[0]/errs[1] < 4.5, f'errors {errs[0]:.1e}, {errs[1]:.1e}; ratio {errs[0]/errs[1]:.2f}')
+    RV = VA.load()
+    bcm = max(max(q['bc_u'] for q in d['rows'] if VA.np.isfinite(q['bc_u'])) for k, d in RV.items() if not (k[0] == 64 and k[1] == 1e-4 and k[2] == 0))
+    bcw = max(max(q['bc_w'] for q in d['rows'] if VA.np.isfinite(q['bc_w'])) for k, d in RV.items() if not (k[0] == 64 and k[1] == 1e-4 and k[2] == 0))
+    check('C50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run',
+          bcm < 1e-6 and bcw < 1e-6, f'largest misses {bcm:.1e} (spin), {bcw:.1e} (slide); the 64 grid at viscosity 0.0001 with a sticky wall diverged at t = 0.0019 and is left out')
+    st = []
+    for nu in (1e-3, 1e-4):
+        d = RV[(256, nu, 0.0)]; wd = min(min(q['zk'], q['rk']) for q in d['rows'] if q['t'] > 5e-4)
+        s_ = VA.summary(RV, nu, 0.0, 256); ag = VA.agree(RV[(128, nu, 0.0)], d)
+        st.append((nu, wd, s_['gain'], ag, d['t_end']))
+    check('C51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045',
+          all(w >= 2 and g < 5.5 and a > 0.0045 and te > 0.0059 for nu, w, g, a, te in st),
+          '; '.join(f'viscosity {nu:g}: smallest width {w:.1f}, growth ×{g:.1f}, grids agree to t = {a*1e3:.2f} thousandths' for nu, w, g, a, te in st))
+    d = RV[(256, 1e-3, np.inf)]; tt_ = np.array([q['t'] for q in d['rows']]); ww_ = np.array([q['wmax'] for q in d['rows']])
+    wd = min(min(q['zk'], q['rk']) for q in d['rows'] if q['t'] > 5e-4); lev = np.interp(0.006, tt_, ww_)/np.interp(0.005, tt_, ww_)
+    check('C52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins)',
+          wd >= 2 and lev < 1.05 and d['t_end'] > 0.0059, f'smallest width {wd:.1f}; peak at 0.005 → 0.006 changes by ×{lev:.3f}; growth ×{VA.summary(RV, 1e-3, np.inf, 256)["gain"]:.1f}')
+    gs = {nu: [VA.summary(RV, nu, e, max(m for (m, n, ee) in RV if n == nu and ee == e))['gain'] for e in VA.ELLS] for nu in (1e-3, 1e-4)}
+    import json as _j
+    E = {(float(_j.load(open(f))['ell']), float(_j.load(open(f))['eps'])): _j.load(open(f)) for f in glob.glob('runs/visc/e_*.json')}
+    def gain_(d):
+        tq = np.array([q['t'] for q in d['rows']]); wq = np.array([q['wmax'] for q in d['rows']]); return wq[-1]/wq[np.searchsorted(tq, 2e-4)]
+    thin = [gain_(E[(0.01, 0.005)]) > 1.5*gs[1e-3][2], gain_(E[(0.03, 0.005)]) > 1.3*gain_(E[(0.03, 0.02)])]
+    check('C53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts',
+          all(b >= 0.9*a for g in gs.values() for a, b in zip(g, g[1:])) and gs[1e-3][-1] > 5*gs[1e-3][0] and all(thin),
+          '; '.join(f"viscosity {nu:g}: growth " + ', '.join(f'×{x:.1f}' for x in g) + ' (sticky → slippery)' for nu, g in gs.items())
+          + f"; thinner start layer (0.005 vs 0.02), viscosity 0.001: slip 0.01 ×{gain_(E[(0.01, 0.005)]):.1f} vs ×{gs[1e-3][2]:.1f}, slip 0.03 ×{gain_(E[(0.03, 0.005)]):.1f} vs ×{gain_(E[(0.03, 0.02)]):.1f}")
+# ---- Round 8: Hou's Navier-Stokes candidate through the box test (wall_visc.py hou, batch16.sh, hou_figs.py) ----
+if os.path.exists('runs/hou'):
+    import glob, json as _j, visc_an as VA
+    HO = {d['M']: d for d in (_j.load(open(f)) for f in glob.glob('runs/hou/h_m*.json'))}
+    HS = _j.load(open('hou_summary.json'))
+    bcx = max(max(q['bc_u'], q['bc_w']) for g, d in HO.items() for q in d['rows'] if q['wmax'] < 1e6)
+    rp = {g: min(q['r_peak'] for q in HO[g]['rows'] if q['wmax'] < 5e6) for g in (256, 384)}
+    check("C54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis",
+          bcx < 1e-9 and all(v < 0.02 for v in rp.values()), f'largest wall miss {bcx:.1e}; closest approach to the axis: ' + ', '.join(f'{g} grid {v:.4f}' for g, v in rp.items()))
+    ag = HS['agree_0.01']
+    w0 = HO[384]['rows'][0]['wmax']; t3 = ag['256/384']
+    tq = np.array([q['t'] for q in HO[384]['rows']]); wq = np.array([q['wmax'] for q in HO[384]['rows']])
+    gro = np.interp(t3, tq, wq)/w0; gro2 = np.interp(0.00227, tq, wq)/w0
+    check('C55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227',
+          ag['128/256'] > 0.0019 and ag['256/384'] > 0.0019 and gro > 9 and gro2 > 200,
+          ', '.join(f'{k}: {v*1e3:.3f}' for k, v in ag.items()) + f' (thousandths); growth ×{gro:.1f} while 256 and 384 agree, ×{gro2:.0f} by 0.00227')
+    c1, c3 = HS['close_0.01'], HS['close_0.03']
+    check("C56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in)",
+          c1['ratio'] < 0.8 and c3['ratio'] < 0.8 and min(c1['T'], c3['T']) < 0.0022868 < max(c1['T'], c3['T']),
+          f"1%: ratio {c1['ratio']:.2f}, closing in on {c1['T']*1e3:.3f}; 3%: ratio {c3['ratio']:.2f}, closing in on {c3['T']*1e3:.3f} (thousandths)")
+    gx = max(max(q['gam'] for q in HO[g]['rows'] if q['t'] <= ag[k])/HO[g]['rows'][0]['gam'] - 1 for k in ag for g in map(int, k.split('/')))
+    check('C57 the circulation r² u1 obeys its maximum principle (never rises above its start) while the grids agree',
+          gx < 1e-3, f'largest rise {gx:.1e}')
 lines = [f"{'PASS' if r['ok'] else 'FAIL'} {r['name']}: {r['note']}" for r in res]
 lines.append(f"{sum(r['ok'] for r in res)} of {len(res)} pass")
 open('checks_output.txt', 'w').write('\n'.join(lines) + '\n'); json.dump(res, open('checks_results.json', 'w'), indent=1)

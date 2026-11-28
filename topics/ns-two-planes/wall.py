@@ -33,8 +33,9 @@ def cheb(N):
 
 
 class Wall:
-    def __init__(s, M, Nz, theta=1.0):
+    def __init__(s, M, Nz, theta=1.0, Lz=L):
         N = 2*M - 1; x, D = cheb(N); mir = N - np.arange(M)
+        s.L = Lz
         s.M, s.Nz, s.N, s.theta = M, Nz, N, theta
         s.r = x[:M]
         D2 = D @ D
@@ -44,8 +45,8 @@ class Wall:
         s.Ti = np.linalg.inv(s.Tm)
         sig_r = np.exp(-36*(2*np.arange(M)/N)**36)
         s.Fr = s.Tm @ np.diag(sig_r) @ s.Ti
-        s.z = L*np.arange(Nz)/Nz
-        m = np.arange(Nz//2 + 1); s.k = 2*np.pi/L*m
+        s.z = Lz*np.arange(Nz)/Nz
+        m = np.arange(Nz//2 + 1); s.k = 2*np.pi/Lz*m
         s.sig_z = np.exp(-36*(m/(Nz//2))**36)
         A = -(s.D2e + np.diag(3/s.r) @ s.De)
         Ainv = np.empty((len(m), M, M))
@@ -98,7 +99,7 @@ class Wall:
         (1e-12 of its top) inside that band, the field is resolved to round-off and the width is reported as inf."""
         out = {}
         def fit(A, kk):
-            low = np.nonzero(A < 1e-12*A.max())[0]
+            low = np.nonzero(A < getattr(s, 'floor', 1e-12)*A.max())[0]
             if len(low):
                 return np.inf, int(low[0])
             X = np.c_[np.ones(len(A)), -np.log(kk), -kk]

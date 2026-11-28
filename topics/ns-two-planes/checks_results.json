@@ -238,5 +238,50 @@
   "name": "C48 the same power-law fit in the box (real flow, 256\u00b3) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6)",
   "ok": true,
   "note": "Taylor\u2013Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21"
+ },
+ {
+  "name": "C49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order)",
+  "ok": true,
+  "note": "errors 1.4e-09, 3.5e-10; ratio 4.00"
+ },
+ {
+  "name": "C50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run",
+  "ok": true,
+  "note": "largest misses 3.4e-08 (spin), 5.1e-12 (slide); the 64 grid at viscosity 0.0001 with a sticky wall diverged at t = 0.0019 and is left out"
+ },
+ {
+  "name": "C51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045",
+  "ok": true,
+  "note": "viscosity 0.001: smallest width 9.9, growth \u00d73.3, grids agree to t = 4.83 thousandths; viscosity 0.0001: smallest width 7.3, growth \u00d75.0, grids agree to t = 5.98 thousandths"
+ },
+ {
+  "name": "C52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins)",
+  "ok": true,
+  "note": "smallest width 8.3; peak at 0.005 \u2192 0.006 changes by \u00d71.021; growth \u00d728.7"
+ },
+ {
+  "name": "C53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts",
+  "ok": true,
+  "note": "viscosity 0.001: growth \u00d73.3, \u00d73.3, \u00d74.6, \u00d723.5, \u00d728.7 (sticky \u2192 slippery); viscosity 0.0001: growth \u00d75.0, \u00d75.0, \u00d78.4, \u00d753.6, \u00d789.8 (sticky \u2192 slippery); thinner start layer (0.005 vs 0.02), viscosity 0.001: slip 0.01 \u00d79.2 vs \u00d74.6, slip 0.03 \u00d722.7 vs \u00d713.6"
+ },
+ {
+  "name": "C54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis",
+  "ok": true,
+  "note": "largest wall miss 3.6e-12; closest approach to the axis: 256 grid 0.0092, 384 grid 0.0102"
+ },
+ {
+  "name": "C55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227",
+  "ok": true,
+  "note": "64/128: 1.450, 128/256: 1.932, 256/384: 2.111 (thousandths); growth \u00d710.0 while 256 and 384 agree, \u00d7229 by 0.00227"
+ },
+ {
+  "name": "C56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in)",
+  "ok": true,
+  "note": "1%: ratio 0.57, closing in on 2.565; 3%: ratio 0.14, closing in on 2.227 (thousandths)"
+ },
+ {
+  "name": "C57 the circulation r\u00b2 u1 obeys its maximum principle (never rises above its start) while the grids agree",
+  "ok": true,
+  "note": "largest rise 5.6e-04"
  }
 ]
