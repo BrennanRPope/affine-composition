@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: antisymmetry (A1) from stability
-  (topics/why-i/rotations-force-i, paper Proposition "antisymmetry from stability").
+  (topics/physics/why-i/rotations-force-i, paper Proposition "antisymmetry from stability").
   Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/Stability.lean.
 

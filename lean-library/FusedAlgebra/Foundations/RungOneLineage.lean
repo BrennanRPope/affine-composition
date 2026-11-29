@@ -13,7 +13,7 @@
   follows from the unified law `RungOne.circ_sadd_distrib`.
 
   Names are given as they are in the library now; the name before the 1.0 rename
-  (Nov 25, 2026) follows in brackets where it changed. NAMING-COLLISIONS.md has the full table.
+  (Nov 25, 2026) follows in brackets where it changed. docs/NAMING-COLLISIONS.md has the full table.
 
   | Older name                                | Introduced in (library copy)                                 | Standard name                                  |
   |-------------------------------------------|--------------------------------------------------------------|------------------------------------------------|

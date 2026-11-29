@@ -3,7 +3,7 @@
   ===========================================================================
 
   Part of Fused Hyperoperation Algebra. Companion: math-theory/names-review/
-  NAMING-COLLISIONS.md ("path theory" section). Core Lean 4.37 only, no `sorry`.
+  docs/NAMING-COLLISIONS.md ("path theory" section). Core Lean 4.37 only, no `sorry`.
 
   Over a NON-commutative ring (for example, the free algebra on the steps of a
   chain, or matrices), the circle operation keeps the order of a chain, and the

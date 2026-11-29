@@ -88,7 +88,7 @@ def build():
         "",
         "What Lean cannot see: each theorem's own hypotheses (such as k ≠ 0 or x > −1) are written in its statement, "
         "and modeling assumptions (that a physical system is described by a given equation, that data are "
-        "representative) live in each topic's write-up. Numeric checks in `topics/*/checks.py` are evidence, not proofs.",
+        "representative) live in each topic's write-up. Numeric checks in `topics/**/checks.py` are evidence, not proofs.",
         "",
         "## Axiom combinations",
         "",

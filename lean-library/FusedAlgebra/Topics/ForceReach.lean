@@ -1,15 +1,15 @@
 /-
-DRAFT (Nov 26, 2026). Force reach: the algebra behind topics/force-reach/README.md, compiled in the
+DRAFT (Nov 26, 2026). Force reach: the algebra behind topics/physics/force-reach/README.md, compiled in the
 shared library on Nov 26 as FusedAlgebra.Topics.ForceReach.
 
 The law a ∘ b = (a + b + k·a·b)/(1 − d·a·b) has generator v(x) = 1 + k x + d x², a Riccati flow.
 Its linear form u'' − k u' + d u = 0 has exponents with λ² − kλ + d = 0; Δ = k² − 4d.
 
-The session that wrote this stated it against Mathlib over ℝ (topics/force-reach/lean/ForceReach.lean,
+The session that wrote this stated it against Mathlib over ℝ (topics/physics/force-reach/lean/ForceReach.lean,
 eight statements). Six are pure algebra and are proved here in core Lean, over any field of
 characteristic 0 (or any commutative ring where no division is needed). The other two need Mathlib:
 `rung_mass` uses √ and π, and `yukawa_reduced` uses derivatives (HasDerivAt). They are left out of
-the library and checked by topics/force-reach/lean/check_statements.py instead.
+the library and checked by topics/physics/force-reach/lean/check_statements.py instead.
 -/
 import FusedAlgebra.Base
 

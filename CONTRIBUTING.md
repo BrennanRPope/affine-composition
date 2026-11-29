@@ -10,10 +10,10 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 ## The other design principles (Brennan, Nov 26, 2026)
 
 - **New facts go to the goals.** Try each not-in-print result against quantum gravity and the theory of everything
-  first, then the Millennium problems, and record the outcome in `topics/new-facts-levers/`.
-- **Look at the dial map first.** For any problem, find the neighbouring work on `topics/dial-map/` before starting.
+  first, then the Millennium problems, and record the outcome in `topics/reviews/new-facts-levers/`.
+- **Look at the dial map first.** For any problem, find the neighbouring work on `topics/framework/dial-map/` before starting.
 - **Neighbours include Mathlib.** Search Mathlib's Lean proofs, not just papers, for lemmas to depend on or borrow;
-  record useful links in `topics/mathlib-map/`.
+  record useful links in `topics/reviews/mathlib-map/`.
 - **Watch for new dials** in the affine-composition vein, and add any you find to the dial map.
 
 ## What every change needs
@@ -23,7 +23,7 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 2. **Cite sources.** Give author, year and where it appeared (journal, book, arXiv number, or mathlib name) for every
    result the change rests on.
 3. **Known vs new, for every result the change adds:** either a "Known vs new" section in the write-up, next to its
-   Assumptions section, or a row in the running tally [KNOWN-VS-YOURS.md](KNOWN-VS-YOURS.md). Either way:
+   Assumptions section, or a row in the running tally [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md). Either way:
    - *Known*: what is already in the literature, with citations.
    - *New*: what this change adds, labeled plainly, with how sure we are ("proved in Lean", "checked numerically",
      "not found stated in the literature", and so on). If nothing is new, say so. A clean re-derivation of known math
@@ -32,7 +32,7 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
    anything taken on trust.
 5. **Follow existing names.** Use the standard name and symbol for a thing when one exists. For example, the circle
    operation is written ∘ₖ on the page, always with its subscript, because a bare ∘ is function composition. If a
-   name you use means something else elsewhere, add a row to [NAMING-COLLISIONS.md](NAMING-COLLISIONS.md).
+   name you use means something else elsewhere, add a row to [NAMING-COLLISIONS.md](docs/NAMING-COLLISIONS.md).
 6. **Lean proofs: no `sorry`, standard axioms only** (propext, Classical.choice, Quot.sound). `lean-library/build.sh`
    checks this for the core library through `Check.lean`, and the CI workflow runs it on every push and pull request,
    along with every topic's `checks.py`. The Mathlib build workflow checks the mathlib edition on GitHub.
@@ -43,12 +43,12 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 
 - One folder per topic under `topics/`, with the write-up, scripts, saved script output and figures together.
 - New Lean files go under `lean-library/FusedAlgebra/` and in the library list.
-- Update INDEX.md when you add a topic or page. Add any new naming collision to NAMING-COLLISIONS.md.
+- Update INDEX.md when you add a topic or page. Add any new naming collision to docs/NAMING-COLLISIONS.md.
 - Don't change VERSION in a pull request. Releases are Brennan's call.
 
 ## Forking
 
-See [FORKING.md](FORKING.md) for what forking or reusing this work involves: licenses, credit, naming, citation,
+See [FORKING.md](docs/FORKING.md) for what forking or reusing this work involves: licenses, credit, naming, citation,
 and how to stay compatible.
 
 ## Before you push

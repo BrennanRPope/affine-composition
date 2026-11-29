@@ -8,7 +8,7 @@ axiom beyond Lean's three standard ones.
 
 ## The Tate curve (Nov 27, 2026)
 
-Asked for by Brennan after the FLT tracking work ([`topics/flt-tracking/`](../../topics/flt-tracking/)):
+Asked for by Brennan after the FLT tracking work ([`topics/big-problems/flt-tracking/`](../../topics/big-problems/flt-tracking/)):
 the Tate curve was the one lead there that Mathlib had no definitions for.
 
 | File | What is proved |
@@ -58,7 +58,7 @@ merged before either goes to Mathlib.
 - Tate's uniformisation `K^×/q^ℤ ≅ E_q(K)`.
 - Where the circle operation meets this: at `q = 0` the curve is the node, whose smooth points
   form the multiplicative group with chord law the circle operation ∘₁ (`FLTLeads/SplitNode.lean`
-  in `topics/flt-tracking/lean/`). The Tate curve deforms that group into `K^×/q^ℤ`. Stating this
+  in `topics/big-problems/flt-tracking/lean/`). The Tate curve deforms that group into `K^×/q^ℤ`. Stating this
   needs the uniformisation, so it stays a lead.
 
 ## Build

@@ -18,7 +18,7 @@ rev = "v4.37.0-rc1"
 [[lean_lib]]
 name = "FusedAlgebra"
 
-# The proof-complexity study (topics/proof-complexity/ on main). Same Lean and Mathlib versions.
+# The proof-complexity study (topics/reviews/proof-complexity/ on main). Same Lean and Mathlib versions.
 # Its options match the scratch project it was first compiled in, which used Lean's defaults.
 [[lean_lib]]
 name = "ProofComplexity"
@@ -34,9 +34,9 @@ maxSynthPendingDepth = 1
 [[lean_lib]]
 name = "MathlibCandidates"
 
-# The one topic file that imports Mathlib directly (topics/tesseract/TesseractCoords.lean), built
+# The one topic file that imports Mathlib directly (topics/shapes/tesseract/TesseractCoords.lean), built
 # from where it lives. Not a default target: CI builds it in its own report-only step.
 [[lean_lib]]
 name = "Tesseract"
-srcDir = "../topics/tesseract"
+srcDir = "../topics/shapes/tesseract"
 roots = ["TesseractCoords"]

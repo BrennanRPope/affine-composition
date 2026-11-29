@@ -2,7 +2,7 @@
   FusedAlgebra.Topics.DialAudit: which dials are fundamental, which derived (DRAFT, Nov 26 2026)
   ==========================================================================================
 
-  The exact identities behind topics/dial-audit/. Core Lean 4 only, no `sorry`.
+  The exact identities behind topics/framework/dial-audit/. Core Lean 4 only, no `sorry`.
   The unit change of the plane law itself is already proved as LandscapeMap.units_num and
   LandscapeMap.units_den (k ↦ λk, d ↦ λ²d); this file adds what the audit leans on.
 

@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: the running of G beyond one loop
-  (topics/why-i/e-i-pi/asymptotic-safety/beyond-one-loop).
+  (topics/physics/why-i/e-i-pi/asymptotic-safety/beyond-one-loop).
   Core Lean 4 only (no mathlib), no `sorry`, no imports.
 
   Compiled Nov 25 with the library toolchain (v4.37.0-rc1), unchanged, as

@@ -2,14 +2,14 @@
 """Compile every topic Lean file that imports Mathlib, against the pinned Mathlib (report only).
 
 tools/topic_lean.py skips files that import Mathlib, because core Lean can't build them. This script
-builds the ones it can, one file at a time, inside the Lake environment of topics/mathlib-map (same
+builds the ones it can, one file at a time, inside the Lake environment of topics/reviews/mathlib-map (same
 Lean 4.37.0-rc1 and Mathlib v4.37.0-rc1 as lean-library-mathlib, plus the core library FusedAlgebra).
 
 A file is built here when every import is Mathlib.* or FusedAlgebra.*. Files that import their own
 sibling modules (multi-file drafts such as proof-complexity or flt-tracking) are listed as skipped:
-they need their own Lake project. topics/mathlib-map itself is built by its own CI steps.
+they need their own Lake project. topics/reviews/mathlib-map itself is built by its own CI steps.
 
-Run from the repository root after `lake exe cache get` in topics/mathlib-map:
+Run from the repository root after `lake exe cache get` in topics/reviews/mathlib-map:
     python3 tools/mathlib_topic_files.py [files...]
 Prints OK, FAIL (with the compiler's errors) or SKIP per file and a summary. Exit code is 1 if any
 file failed, so CI can show the step as failed; the CI step is continue-on-error and does not block.
@@ -21,7 +21,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LAKE_DIR = ROOT / "topics" / "mathlib-map"
+LAKE_DIR = ROOT / "topics" / "reviews" / "mathlib-map"
 TIMEOUT = 1800
 
 

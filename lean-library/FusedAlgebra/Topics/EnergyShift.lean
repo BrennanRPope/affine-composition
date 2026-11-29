@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: the "only energy differences matter" theorem, algebraic core
-  (topics/why-i/rotations-force-i, paper Theorem 1).
+  (topics/physics/why-i/rotations-force-i, paper Theorem 1).
   Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/EnergyShift.lean.
 

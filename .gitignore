@@ -4,10 +4,10 @@ __pycache__/
 lean-library/build/
 *.olean
 *.ilean
-topics/*/lean/build/
-topics/three-body/libtb.so
-topics/three-body-word-formula/libtbw.so
-topics/three-body-word-formula/libhyp.so
-topics/three-body-word-formula/libtbm.so
-topics/three-body-conley/libtbvar.so
-topics/three-body-conley/meanindex.jsonl
+topics/*/*/lean/build/
+topics/big-problems/three-body/libtb.so
+topics/big-problems/three-body-word-formula/libtbw.so
+topics/big-problems/three-body-word-formula/libhyp.so
+topics/big-problems/three-body-word-formula/libtbm.so
+topics/big-problems/three-body-conley/libtbvar.so
+topics/big-problems/three-body-conley/meanindex.jsonl

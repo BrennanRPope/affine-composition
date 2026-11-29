@@ -1,0 +1,7 @@
+# Algebra atlas
+
+Published page: [page](https://claude.ai/artifact/DTBbDjwUepJAUmU9AQEAhV)
+
+Start with [index.html](index.html), [NOTES.md](NOTES.md) in this folder.
+
+Listed in [INDEX.md](../../../INDEX.md) under Other branches and fields.

@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: Feynman's checkerboard and Kac's telegraph as one
-  weighted-circle chain (topics/why-i/checkerboard).
+  weighted-circle chain (topics/physics/why-i/checkerboard).
   Core Lean 4 only (no mathlib), no `sorry`, no imports.
   Library path: FusedAlgebra/Topics/Checkerboard.lean (compiled, 4 theorems, standard axioms only).
 

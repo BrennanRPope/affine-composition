@@ -1,5 +1,5 @@
 /-
-  Reflection positivity for the weighted-circle chain (topics/why-i/reflection-positivity).
+  Reflection positivity for the weighted-circle chain (topics/physics/why-i/reflection-positivity).
   Core Lean 4 only (no mathlib), no `sorry`. Library path: FusedAlgebra/Topics/ReflectionPositivity.lean.
 
   The exact facts behind the pictures:

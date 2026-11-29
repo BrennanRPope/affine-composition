@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: the shift rule (A4) from "shifting the energy zero changes no
-  measured average" (topics/why-i/rotations-force-i, paper Proposition "(A4) from measured averages").
+  measured average" (topics/physics/why-i/rotations-force-i, paper Proposition "(A4) from measured averages").
   Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/Averages.lean.
 

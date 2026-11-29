@@ -4,4 +4,4 @@
 # run again". The script, its saved output and its results file stay unchanged; rerun one by hand
 # (python3 tools/run_checks.py <path>) only to reproduce it.
 # Each line: a path from the repo root, then a short reason.
-topics/klein-flow/periodic-box/blowup/checks_blowup.py  closed: B9 records that peak spin does not settle between 192^3 and 256^3
+topics/big-problems/klein-flow/periodic-box/blowup/checks_blowup.py  closed: B9 records that peak spin does not settle between 192^3 and 256^3

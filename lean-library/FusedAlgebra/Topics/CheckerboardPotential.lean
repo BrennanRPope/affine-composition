@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: adding a potential to the checkerboard / telegraph
-  chain (topics/why-i/checkerboard-potential).
+  chain (topics/physics/why-i/checkerboard-potential).
   Core Lean 4 only (no mathlib), no `sorry`, no imports.
   Library path: FusedAlgebra/Topics/CheckerboardPotential.lean (compiled, 3 theorems, standard axioms only).
 

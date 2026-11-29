@@ -7,24 +7,24 @@
 # Each line: a path, then what it tests.
 #
 # The cube
-topics/boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
-topics/cube-weights/checks.py                          which parts of the n-cube can carry a weight
-topics/cube-weighting-names/checks.py                  the k^(m-1) cube weighting
-topics/corner-weights/lean/identities_sympy_check.py   every identity in CornerWeights.lean, by sympy
-topics/lucas-weights/checks.py                         the Lucas corner formula
+topics/framework/boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
+topics/framework/cube-weights/checks.py                          which parts of the n-cube can carry a weight
+topics/framework/cube-weighting-names/checks.py                  the k^(m-1) cube weighting
+topics/framework/corner-weights/lean/identities_sympy_check.py   every identity in CornerWeights.lean, by sympy
+topics/framework/lucas-weights/checks.py                         the Lucas corner formula
 # The rungs
-topics/hyperoperation-ladder/checks.py                 the hyperoperation ladder (HyperLadder.lean)
-topics/fractional-rungs/regular_iteration.py           the s-ladder at real rung height
-topics/rung-shape/symbolic_checks.py                   every statement in RungShape.lean, by sympy
-topics/rung-shape/rung_shape.py                        the smooth shape through every rung
-topics/rung-shape/sheet_vs_flow.py                     the rung sheet as a slice of the flow surface
+topics/framework/hyperoperation-ladder/checks.py                 the hyperoperation ladder (HyperLadder.lean)
+topics/framework/fractional-rungs/regular_iteration.py           the s-ladder at real rung height
+topics/framework/rung-shape/symbolic_checks.py                   every statement in RungShape.lean, by sympy
+topics/framework/rung-shape/rung_shape.py                        the smooth shape through every rung
+topics/framework/rung-shape/sheet_vs_flow.py                     the rung sheet as a slice of the flow surface
 # The dials
-topics/repetition-dial/checks.py                       the repetition dial (1.0 checklist item 1)
-topics/zoom-dial/checks.py                             the zoom dial (1.0 checklist item 2)
-topics/order-dial/checks.py                            the order axis of the circle operation
-topics/shape-directions/checks.py                      the shape's directions
-topics/shape-directions/lean_mirror.py                 every statement in ShapeDirections.lean, by sympy
+topics/framework/repetition-dial/checks.py                       the repetition dial (1.0 checklist item 1)
+topics/framework/zoom-dial/checks.py                             the zoom dial (1.0 checklist item 2)
+topics/framework/order-dial/checks.py                            the order axis of the circle operation
+topics/shapes/shape-directions/checks.py                      the shape's directions
+topics/shapes/shape-directions/lean_mirror.py                 every statement in ShapeDirections.lean, by sympy
 # The operation itself
-topics/operations-catalog/checks.py                    the moves the theory keeps using
-topics/shape-set-operations/checks.py                  set operations on shapes, a core technique
-topics/semiring-audit/checks.py                        where the proofs already use semirings
+topics/framework/operations-catalog/checks.py                    the moves the theory keeps using
+topics/shapes/shape-set-operations/checks.py                  set operations on shapes, a core technique
+topics/framework/semiring-audit/checks.py                        where the proofs already use semirings

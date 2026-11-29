@@ -1,5 +1,5 @@
 /-
-  Fused Hyperoperation Algebra: e, i and π from one dial (topics/why-i/e-i-pi).
+  Fused Hyperoperation Algebra: e, i and π from one dial (topics/physics/why-i/e-i-pi).
   Core Lean 4 only (no mathlib), no `sorry`, no imports.
   Library path: FusedAlgebra/Topics/EIPi.lean (compiled, 17 theorems, standard axioms only).
 

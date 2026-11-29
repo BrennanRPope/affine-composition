@@ -9,8 +9,8 @@ script in its own folder and fails if:
     "101 PASS") and the new run does not reach the same count.
 Scripts with no saved output still have to run cleanly with no FAIL line.
 Some scripts name their working folder as /mnt/project-files/math-theory/<topic> (to import a
-helper such as topics/gr-bridges/ga.py, or to write their output). Those paths are rewritten to
-the repo's topics/<topic> before the script runs, so the repo copy is what gets checked.
+helper such as topics/physics/gr-bridges/ga.py, or to write their output). Those paths are rewritten to
+the topic's folder in the repo (topics/<group>/<topic>) before the script runs, so the repo copy is what gets checked.
 Numeric checks are evidence, not proofs; the Lean library is where proofs live.
 With --framework (what CI runs on every push) only the framework checks listed in
 tools/checks_framework.txt run: the checks of the framework itself. --research runs every other quick
@@ -44,8 +44,13 @@ PASS_LINE = re.compile(r"^\s*(PASS|OK)\b")
 WORK_PREFIX = "/mnt/project-files/math-theory/"
 RUNNER = (
     "import sys\n"
+    "import os, re\n"
     "path, prefix, topics = sys.argv[1], sys.argv[2], sys.argv[3]\n"
-    "src = open(path, encoding='utf-8').read().replace(prefix, topics)\n"
+    "where = {t: os.path.join(topics, g, t) for g in os.listdir(topics) if os.path.isdir(os.path.join(topics, g))\n"
+    "         for t in os.listdir(os.path.join(topics, g)) if os.path.isdir(os.path.join(topics, g, t))}\n"
+    "src = open(path, encoding='utf-8').read()\n"
+    "src = re.sub(re.escape(prefix) + r'([A-Za-z0-9._-]+)', lambda m: where.get(m.group(1), topics + m.group(1)), src)\n"
+    "src = src.replace(prefix, topics)\n"
     "sys.argv = [path]\n"
     "exec(compile(src, path, 'exec'), {'__name__': '__main__', '__file__': path})\n"
 )

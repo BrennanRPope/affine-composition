@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: Planck–Einstein from "shifting the energy zero changes no measured
-  average" (topics/why-i/rotations-force-i, paper Proposition "Planck–Einstein from measured
+  average" (topics/physics/why-i/rotations-force-i, paper Proposition "Planck–Einstein from measured
   averages"). Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/AveragesPE.lean.
 

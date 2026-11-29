@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: Planck–Einstein from "the rate depends only on the energy"
-  (topics/why-i/rotations-force-i, paper Proposition "Planck–Einstein from the energy zero").
+  (topics/physics/why-i/rotations-force-i, paper Proposition "Planck–Einstein from the energy zero").
   Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/PlanckEinstein.lean.
 

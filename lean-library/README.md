@@ -332,7 +332,7 @@ is W3⁴ and evaluates to −2; it now has w3 * w3 * w3 (W3³), and the conjunct
 
 ## Dial names in prose and in code
 
-The notes now use affine-geometry names for the dials (see `topics/affine-names/`).
+The notes now use affine-geometry names for the dials (see `topics/framework/affine-names/`).
 The Lean names stay as they are; this table maps one to the other. The notes use no κ for a dial;
 in the code, `κ` keeps its existing local meanings (the k dial in `Behaviour`, e² = κ in `CliffordW`).
 

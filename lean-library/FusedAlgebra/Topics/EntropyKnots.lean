@@ -1,7 +1,7 @@
 /-
   Fused Hyperoperation Algebra: entropy, knots and zeros (DRAFT, Nov 27 2026).
   Core Lean 4.37 only (no mathlib), no `sorry`.
-  Library path: FusedAlgebra/Topics/EntropyKnots.lean. Write-up: topics/entropy-knots/README.md.
+  Library path: FusedAlgebra/Topics/EntropyKnots.lean. Write-up: topics/framework/entropy-knots/README.md.
 
   1. The Cartier–Foata polynomial of the trace monoid whose letters commute unless neighbours
      (the Temperley–Lieb generators e₁, …, e_m, dependence graph a path) is the independence

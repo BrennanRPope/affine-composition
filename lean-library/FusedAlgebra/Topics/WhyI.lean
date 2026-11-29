@@ -1,5 +1,5 @@
 /-
-  Fused Hyperoperation Algebra: why quantum mechanics needs i (topics/why-i).
+  Fused Hyperoperation Algebra: why quantum mechanics needs i (topics/physics/why-i).
   Core Lean 4 only (no mathlib), no `sorry`, no imports.
   Library path: FusedAlgebra/Topics/WhyI.lean (compiled, 21 theorems, standard axioms only).
 
@@ -17,7 +17,7 @@ namespace WhyI
 
 /-! ## 1. The twist -/
 
-/-- Order gap of (a, c) and (b, d), where (a, c) is x ↦ (1 + a)x + c (topics/order-dial). -/
+/-- Order gap of (a, c) and (b, d), where (a, c) is x ↦ (1 + a)x + c (topics/framework/order-dial). -/
 def wedge (a c b d : Int) : Int := a * d - b * c
 
 theorem wedge_antisymm (a c b d : Int) : wedge a c b d = - wedge b d a c := by

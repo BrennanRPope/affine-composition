@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: the energy-zero shift is unseen, so observables commute with J
-  (topics/why-i/rotations-force-i, paper assumption (A0')).
+  (topics/physics/why-i/rotations-force-i, paper assumption (A0')).
   Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/Unseen.lean.
 

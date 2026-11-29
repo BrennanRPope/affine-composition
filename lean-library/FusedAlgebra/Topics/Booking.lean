@@ -1,6 +1,6 @@
 /-
   Fused Hyperoperation Algebra: the shift rule (A4) from composite systems
-  (topics/why-i/rotations-force-i, paper Proposition "shift from composites").
+  (topics/physics/why-i/rotations-force-i, paper Proposition "shift from composites").
   Core Lean 4 only (no mathlib), no `sorry`.
   Library path: FusedAlgebra/Topics/Booking.lean.
 

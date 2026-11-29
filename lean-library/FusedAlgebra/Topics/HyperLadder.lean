@@ -2,7 +2,7 @@
   FusedAlgebra.Topics.HyperLadder: the fused hyperoperation ladder, made complete  (DRAFT, Nov 26 2026)
   ======================================================================================================
 
-  Companion: topics/hyperoperation-ladder/README.md and checks.py. Core Lean 4.37.0-rc1 only
+  Companion: topics/framework/hyperoperation-ladder/README.md and checks.py. Core Lean 4.37.0-rc1 only
   (no mathlib), no `sorry`, standard axioms only.
 
   The repo uses the word "rung" for two different ladders. This file proves what each one is.
