@@ -15,5 +15,7 @@
 [PASS] G1 frame dragging 2J/r^3: r^3 * omega -> 2*M*a = 2J with J = M a
 [PASS] G2 the shift by i*a gives Kerr r: sqrt((x,y,z - i a)^2) = r_K - i a z/r_K at a sample point: r_K = 1.555787
 [PASS] U1 upstream outputs show no failures, bridges-study hashes verify: 6 recorded outputs read, 0 [FAIL] lines; bridges-study SHA256SUMS verified
+[SKIP] U2 the fit page and its data are not in the repo yet; this check runs where they are present
+[PASS] U3 the rotation test holds: hashes verify, its checks all pass, one shared turn = complex = 6 sqrt 2, a turn per system < 7.66: SHA256SUMS verified; '12/12 pass'; shared 8.4853; per system best 6.8284
 
-17/17 checks pass
+18/18 checks pass

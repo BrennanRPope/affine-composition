@@ -1,0 +1,13 @@
+PASS  C1 one turn reproduces complex evolution: error 9.7e-15
+PASS  C2 two turns split a pair into two equal sectors: [2, 2]
+PASS  C3 phases add where turns agree, subtract where opposite: 1e-16
+PASS  C4 complex theory reaches 6 sqrt 2: 8.485281
+PASS  C5 one shared turn, real numbers only, reaches 6 sqrt 2: 8.485281
+PASS  C6 turn per system, natural strategy, under the real limit: 5.6569
+PASS  C7 turn per system, best found, under the real limit: 6.8284
+PASS  C8 any real local measurement, best found, under the real limit: 6.8284
+PASS  C9 the search can find 6 sqrt 2 when it is there (shared-turn state): 8.4853
+PASS  C10 Alice and Charlie act only on their own factors: 8e-16
+PASS  C11 turn-per-system model is a real quantum network model: largest error 9e-16
+PASS  C12 no search result above the complex value: ok
+12/12 pass

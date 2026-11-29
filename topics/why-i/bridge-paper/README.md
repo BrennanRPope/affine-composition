@@ -5,14 +5,16 @@
 Asked by Brennan on a voice call: "I want to expand the scope of that paper to this whole discussion we've had", "I feel like
 the discussion is about quantum gravity at its heart", "definitely don't think it's been reached", and "I feel like there's a
 little bridge here". Then, in the thread: "Is there a concept of action at work here? Whenever we're saying that gravity weighs
-it, is that action, or is that just because it's an aggregate?" and "Please be sure to explore those ideas in the paper".
+it, is that action, or is that just because it's an aggregate?" and "Please be sure to explore those ideas in the paper". Then (Nov 29) "Yes" to writing the data tests of the unimodular lead into Part 5. Then (Nov 29, voice call) "I think the real
+question is does quantum require rotation?" and "Add it" to putting the rotation test in this paper (Part 1.1).
 
 This paper widens the short why-i paper ([`../rotations-force-i/arxiv/main.tex`](../rotations-force-i/arxiv/main.tex)), which
 stays as it is for arXiv. Part 1 is that paper, summarized. Parts 2 to 5 are new to this write-up.
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **17 of 17 pass** (about 10 seconds; numpy, scipy,
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **19 checks; all pass where the fit data is present. In the repository U2 skips, because the fit page is not in this
+version, so 18 of 18 run and pass** (about 10 seconds; numpy, scipy,
 sympy). Check P1 re-runs the theorem's own 32 checks. Numbers are in [`results.json`](results.json). Pictures:
-[`figures.py`](figures.py) → [`figures/`](figures/) w1 to w7. Hashes: [`SHA256SUMS`](SHA256SUMS).
+[`figures.py`](figures.py) → [`figures/`](figures/) w1 to w9. Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 **Colour key on every picture: green = proved (a theorem, or derived from stated assumptions), blue = observed, orange = assumed
 or put in by hand, magenta = ours (a reading, not a unification), grey = open.**
@@ -32,7 +34,17 @@ different volumes, so the constant pushes on the geometry.
 energy zero is weighed? One known corner of gravity fixes the total volume of spacetime (unimodular gravity), and there a
 constant energy is a convention again and ordinary time evolution comes back. **That opens a lead worth testing, on its own
 merits:** it is the one place we found where why-i's key assumption is restored inside gravity rather than lost. The physics
-there is known (Unruh 1989; Henneaux and Teitelboim 1989). The tie to the derivation of i is ours and untested.
+there is known (Unruh 1989; Henneaux and Teitelboim 1989). The tie to the derivation of i is ours.
+
+**Update (Nov 29): the lead was tested both ways.** In a model universe the theorem goes through: the constant is a shared
+phase there. Against the sky, plain unimodular gravity, a constant that stays constant, fits as well as anything. Every
+quantum source we could test for a constant that changes (a leak from collapse, causal-set diffusion, Sorkin's two
+fluctuating models) is ruled out by supernovae, DESI and the CMB together (Part 5, w8). So the lead stands as a statement about
+i and time, not as a source of new cosmology.
+
+**Update (Nov 29): does quantum need rotation rather than i? Same thing.** Quantum needs a rotation, but one quarter turn shared
+by every system, and a shared quarter turn is i under another name. Giving each system its own turn is real quantum mechanics,
+which the 2022 network experiments rule out (Part 1.1, w9).
 
 ![w1](figures/w1-the-bridge-map.png)
 
@@ -64,6 +76,37 @@ This is the short paper, and it is the foundation for everything after it.
 **Status: proved.** 32 checks (re-run here as P1), with the algebraic steps also checked in Lean 4. The paper is not yet
 peer-reviewed. Our search found no prior statement of the energy-zero argument (Adler's 1995 book on quaternionic quantum
 mechanics is unchecked).
+
+### 1.1 Does quantum need rotation, or i? A test (Nov 29; the models and experiments are known, the test is ours)
+
+**Result: same thing.** Quantum mechanics can be written with no number i at all, only turns (Madelung 1926 for the polar form;
+Stueckelberg 1960 for the whole theory on real vectors with a quarter turn J). What it can't drop is that the turn is **shared**.
+Giving each system its own turn is real quantum mechanics, and a network experiment rules that out. A quarter turn that every
+system shares is i. Full write-up, 12 checks and pictures r1 to r3: [`../rotation-test/`](../rotation-test/README.md).
+
+![w9](figures/w9-rotation-or-i.png)
+
+*w9. Scores in the network game of Renou et al. (2021). Green: complex quantum mechanics (proved value 6√2). Magenta: our
+real-number models. Blue: the measured score of Chen et al. (2022). A turn per system stays under the real limit; the
+experiment is above it.*
+
+- **Two systems, two turns (ours, standard algebra).** If systems A and B each bring a turn, the pair splits into two equal
+  halves: one where the turns agree, so phases add (ordinary complex quantum mechanics), and one where they turn opposite ways,
+  so phases subtract. Part 1's theorem already says A4 forces the turns to agree. The test asks whether experiment says so too.
+- **The game (known).** Two independent sources, Alice and Charlie at the ends, Bob in the middle making a Bell measurement.
+  Complex quantum mechanics scores 6√2 ≈ 8.49. Real quantum mechanics with independent sources and the usual combining rule
+  can't pass about 7.66 (Renou et al., numerical). Chen et al. measured 8.09 ± 0.01; Li et al., with a related score, beat the
+  real limit by 4.7 standard deviations.
+- **The test (ours).** One turn shared by all four systems, written with real numbers only, scores 6√2, exactly the complex
+  value. A turn per system is a special case of real quantum mechanics with independent sources (checked), so it is capped near
+  7.66; our models score 5.66 with the complex strategy and 6.83 at best after a search that does find 6√2 when it is there.
+- **The way out is still i (known).** Real quantum mechanics matches complex if every system shares one extra "universal rebit"
+  (McKague, Mosca and Gisin 2009; Aleksandrova, Borish and Wootters 2013). That universal rebit is the shared turn.
+
+**What it adds to the paper (ours).** Part 1 derives one shared turn from the energy-zero rule. This section shows the same
+fact is measured: the rotation has to be the same for every system, and a rotation that is the same everywhere and squares to
+−1 is i. It opens no new physics lead. It gives the paper a sentence: *quantum mechanics doesn't need the number i; it needs one
+quarter turn that every system shares, and network experiments rule out the alternative.*
 
 ---
 
@@ -266,9 +309,47 @@ answer.
    assumption gravity actually breaks. Caveat: I have read only the abstract of Unruh's paper, not the paper itself, and the
    physics is well studied, so any result has to be judged against that literature first.
 
+   **Update (Nov 28): tested.** In a unimodular model universe the vacuum energy is exactly a shared phase, A4 holds and the
+   theorem goes through, while the Wheeler–DeWitt form keeps no time and a real state. See [`../unimodular/`](../unimodular/README.md)
+   (8 of 8 checks).
+
+   **Update (Nov 28 to 29): tested against data.** See "The lead against the sky" below.
+
 ![w7](figures/w7-scorecard.png)
 
 *w7. Scorecard. Green: proved. Blue: observed. Orange: put in by hand and then checked. Magenta: our reading. Grey: open.*
+
+### The lead against the sky (Nov 28 to 29; the fits are ours, the models are known)
+
+Unimodular gravity makes Λ a constant of integration: the energy conjugate to four-volume time. That invites a question with
+data behind it. If Λ is quantum in origin, can it change, and does DESI's hint of evolving dark energy want it to? Full
+details, 30 checks and figures f1 to f11 are on a separate fit page, which is not in this version of the repository (its
+data files are not added yet).
+
+![w8](figures/w8-lead-vs-sky.png)
+
+*w8. Left: letting Λ leak into matter (three known shapes) helps supernovae + DESI by about 4 to 5 in χ², as much as DESI's
+own w0-wa; adding Planck's CMB erases it. Right: Sorkin's fluctuating Λ fits only where today's value sits far out on its
+own bell curve; the natural band, where a real explanation would sit, is empty.*
+
+1. **One-way leaks (Josset, Perez and Sudarsky 2017; Gómez, Palma and Cruz 2026).** Supernovae and DESI DR2 alone like a
+   leak of about 20% of matter's energy per age of the universe (s = 0.19 ± 0.10). With Planck's distance priors added it
+   drops to s = 0.00 ± 0.03, and the old best value is out by more than 7σ. A leak makes matter, so matter today would
+   exceed what the CMB fixes early on. Collapse models and causal-set diffusion were already 10¹¹ and 10⁶ times too weak.
+2. **Sorkin's Model 1 (Ahmed, Dodelson, Greene and Sorkin 2004).** Λ = S/V with S a random walk in four-volume V. Our exact
+   form pins each history to today's value: Ω_Λ(a) = Ω_Λ,0[1 + b(s)/(z s)] with b a Brownian bridge and z today's walk value
+   in units of its own spread (ours). The same walk puts about 3.45/z of all the energy into Λ in the radiation era (ours,
+   exact, check S4 on the fit page). Of 3584 simulated histories, none at z = 1 to 5 survives; fits start near z ≈ 30 and
+   need z ≈ 100 for most, a chance far below 10⁻³⁰⁰. This agrees with Das, Nasiri and Yazdi (2023).
+3. **Sorkin's Model 2 (Zwane, Afshordi and Sorkin 2018).** Ω_de = tanh of a smooth Gaussian curve in ln a. Pinned to today
+   and run at 15 settings, 512 histories each, none of 7680 fits as well as ΛCDM (best +6.1; at the paper's own values, best
+   +312). Big swings put 40 to 55% dark energy at the CMB; small ones freeze a shape ΛCDM doesn't have and make today a fluke.
+   The paper reported a good fit with older data, the full CMB spectrum and the seed varied in its fit; we can't reproduce it.
+
+**What it means for the bridge (ours).** The data leave unimodular gravity's Λ acting as a true constant, which is what
+the plain theory says and what the shared-phase reading needs. They give no sign of a quantum process feeding or shaking
+it. Probability loss, the last candidate on our list, is untested. DESI's preference for a dark energy that rises and then
+falls (w0-wa, Δχ² −5.3 with the CMB) is still unexplained here; none of these candidates can produce it.
 
 ---
 
@@ -284,9 +365,15 @@ answer.
   starting point for gravity, which is itself unsettled (the conformal-factor problem).
 - **Part 4:** the Newman–Janis shift is put in, not derived. The river model assumes a flat cell lattice. The bridges-study
   results are taken from that page.
-- **Part 5:** unimodular gravity fixes a background volume element. Whether that is physical is debated.
+- **Part 5:** unimodular gravity fixes a background volume element. Whether that is physical is debated. The data tests in
+  Part 5 use Planck's compressed distance priors, not the full CMB spectrum, DESI DR2 BAO and Pantheon+ (DES-SN5YR for the
+  leaks too), a smooth background with no dark-energy perturbations, and finite samples of random histories (256 or 512
+  per setting). Their full assumption list is on the fit page.
+- **Part 1.1:** our version of the network score (Renou's CHSH3 with Alice relabelling by Bob's result) is assumed to be the
+  same game, so 7.66 applies; its complex value matches theirs. 7.66 is a numerical bound. Independent sources and the usual
+  combining rule are assumed, as in the experiments. Our search is a lower bound, not a maximum.
 
-## Checks (17 of 17 pass)
+## Checks (19; U2 skips in the repository)
 
 | Check | What it shows |
 |---|---|
@@ -307,19 +394,25 @@ answer.
 | G1 | Frame dragging far from Kerr is 2J/r³ |
 | G2 | The shift by i·a gives Kerr's radius |
 | U1 | Six upstream outputs show no failures; bridges-study hashes verify |
+| U2 | The fit page's hashes verify, its 30 checks pass, the leak is s ≈ 0 with the CMB, and no natural Sorkin history fits (skips in the repository, where the fit page is not in this version) |
+| U3 | The rotation test's hashes verify, its 12 checks pass, one shared turn scores 6√2 like complex, a turn per system stays under 7.66 |
 
 U1 records the SHA-256 of each upstream output in `results.json`. One note: the theorem folder's stored `checks_output.txt` is out
 of date (it says SymPy was missing). P1 re-runs the script instead, and it passes 32 of 32.
 
 ## Files
 
-`README.md` (this write-up), `checks.py`, `checks_output.txt`, `results.json`, `figures.py`, `figures/w1` to `w7`, `SHA256SUMS`.
+`README.md` (this write-up), `checks.py`, `checks_output.txt`, `results.json`, `figures.py`, `figures/w1` to `w9`, `SHA256SUMS`.
 
 ## Sources
 
 - Ashtekar and Magnon, Proc. R. Soc. Lond. A 346, 375 (1975).
 - Hoffreumon and Woods, arXiv:2504.02808; Barrios Hita et al., Phys. Rev. Lett. 136, 240202 (2026), arXiv:2503.17307;
   Maioli, Curado and Gazeau, arXiv:2604.19482. Full list in the short paper.
+- Madelung, Z. Phys. 40, 322 (1927); Stueckelberg, Helv. Phys. Acta 33, 727 (1960).
+- Renou et al., Nature 600, 625 (2021); Chen et al., Phys. Rev. Lett. 128, 040403 (2022); Li et al., Phys. Rev. Lett. 128,
+  040402 (2022).
+- McKague, Mosca and Gisin, Phys. Rev. Lett. 102, 020505 (2009); Aleksandrova, Borish and Wootters, Phys. Rev. A 87, 052106 (2013).
 - Osterwalder and Schrader, Commun. Math. Phys. 31, 83 (1973) and 42, 281 (1975).
 - Tsallis, J. Stat. Phys. 52, 479 (1988). Faddeev, Uspekhi Mat. Nauk 11, 227 (1956).
 - Sorkin, Mod. Phys. Lett. A 9, 3119 (1994). Sinha et al., Science 329, 418 (2010), arXiv:1007.4193. Kauten et al., New J. Phys.
@@ -330,6 +423,11 @@ of date (it says SymPy was missing). P1 re-runs the script instead, and it passe
   Van der Bij and Radu, gr-qc/0111046.
 - Weinberg, Rev. Mod. Phys. 61, 1 (1989).
 - Newman and Janis, J. Math. Phys. 6, 915 (1965).
+- Josset, Perez and Sudarsky, Phys. Rev. Lett. 118, 021102 (2017), arXiv:1604.04183. Gómez, Palma and Cruz, arXiv:2609.10574.
+- Ahmed, Dodelson, Greene and Sorkin, Phys. Rev. D 69, 103523 (2004). Zwane, Afshordi and Sorkin, arXiv:1703.06265. Das,
+  Nasiri and Yazdi, arXiv:2307.13743.
+- DESI Collaboration, arXiv:2503.14738 (DR2 BAO). Brout et al., ApJ 938, 110 (2022) (Pantheon+). Chen, Huang and Wang,
+  JCAP 02 (2019) 028, arXiv:1808.05724 (Planck distance priors).
 - Arnowitt, Deser and Misner (1959); see gr-qc/0405109.
 - Bekenstein, Phys. Rev. D 7, 2333 (1973). Hawking, Commun. Math. Phys. 43, 199 (1975). Unruh, Phys. Rev. D 14, 870 (1976).
   Jacobson, Phys. Rev. Lett. 75, 1260 (1995). Ryu and Takayanagi, Phys. Rev. Lett. 96, 181602 (2006). Dong, Nat. Commun. 7,

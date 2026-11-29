@@ -1,4 +1,4 @@
-"""Figures w1-w7 for the widened paper (DRAFT). Run: python3 figures.py -> figures/*.png"""
+"""Figures w1-w9 for the widened paper (DRAFT). Run: python3 figures.py -> figures/*.png"""
 import os, numpy as np, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Ellipse, Rectangle
@@ -109,7 +109,8 @@ rows = [('A single shared i from the energy-zero convention', 'proved', 'theorem
         ('One shift rule read in three places', 'ours', 'our reading of textbook facts'),
         ('Gravity weighs a constant energy (rho x volume)', 'proved', 'textbook; Weinberg 1989'),
         ('Spin from a shift by i a (Newman-Janis)', 'assumed', 'checked to 50 digits, unexplained'),
-        ('Fixed 4-volume restores the convention and a clock', 'open', 'Unruh 1989 known; the tie to i is ours, untested'),
+        ('Fixed 4-volume restores the convention and a clock', 'proved', 'in a model universe (Nov 28); Unruh 1989 known'),
+        ('A changing constant from a quantum source', 'observed', 'none tested survives SN + DESI + CMB (Nov 29)'),
         ('Quantum gravity', 'open', 'not reached')]
 fig, ax = plt.subplots(figsize=(11.5, 5.2)); ax.axis('off')
 ax.text(0, 1.02, 'w7. Scorecard: what is proved, observed, put in, ours and open', weight='bold', fontsize=12, transform=ax.transAxes)
@@ -120,4 +121,49 @@ for i, (claim, st, src) in enumerate(rows):
     ax.text(0.62, y, st, va='center', color=C[st], weight='bold', transform=ax.transAxes, fontsize=9)
     ax.text(0.72, y, src, va='center', transform=ax.transAxes, fontsize=8.5)
 fig.savefig(f'{D}/w7-scorecard.png', dpi=150, bbox_inches='tight'); plt.close()
+import json, math
+if not os.path.isdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'unimodular-fit')):
+    print('w8 kept as saved: the fit page is not in the repo yet')
+else:
+    # w8 the unimodular lead against the sky (numbers read from ../unimodular-fit/)
+    UF = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'unimodular-fit')
+    R0 = json.load(open(os.path.join(UF, 'fit_results.json'))); RC = json.load(open(os.path.join(UF, 'cmb_results.json')))
+    R1 = json.load(open(os.path.join(UF, 'sorkin_results.json'))); R2 = json.load(open(os.path.join(UF, 'sorkin2_results.json')))
+    fig, axs = plt.subplots(1, 2, figsize=(13, 4.9), gridspec_kw={'width_ratios': [1, 1.25]})
+    ax = axs[0]; ms = ['P', 'CC', 'M', 'W']; nm = ['leak,\npower law', 'leak, const.\ncurvature', 'leak tied\nto matter', 'w0-wa\n(reference)']
+    sn = 'DESI+Pantheon+'; x = np.arange(4)
+    b0 = [R0[sn][m]['chi2'] - R0[sn]['L0']['chi2'] for m in ms]; b1 = [RC[sn][m]['chi2'] - RC[sn]['L0']['chi2'] for m in ms]
+    ax.bar(x - 0.2, b0, 0.38, color=C['observed'], alpha=0.45, label='supernovae + DESI')
+    ax.bar(x + 0.2, b1, 0.38, color=C['observed'], label='+ Planck CMB')
+    for i in range(4): ax.text(x[i] + 0.2, b1[i] - 0.25, f'{b1[i]:.1f}', ha='center', va='top', fontsize=8)
+    ax.axhline(0, color='k', lw=0.8); ax.set(xticks=x, xticklabels=nm, ylabel='Δχ² against plain unimodular gravity', ylim=(-7, 1))
+    ax.set_title('One-way leaks of the constant: the CMB erases them', fontsize=10); ax.legend(frameon=False, fontsize=8, loc='lower left'); ax.grid(alpha=0.25, axis='y')
+    ax = axs[1]
+    k1 = [k for k in R1 if k not in ('P', 'seed', 'z', 'lcdm', 'bayes_factor_vs_lcdm', 'NG_sub')]
+    import math
+    c1 = [float(k) for k in k1]; f1 = [R1[k]['frac_within_4'] for k in k1]
+    c2 = [math.atanh(0.69)/s_['sigma'] for s_ in R2['sets']]; f2 = [s_['frac_within_4'] for s_ in R2['sets']]
+    ax.axvspan(0.4, 3, color=C['open'], alpha=0.18)
+    ax.text(1.1, 0.55, 'natural:\ntoday within\n3 sigma\n\nno model\nthat fits\nsits here', fontsize=8.5, color='#555555', ha='center')
+    ax.plot(c1, f1, 'o', color=C['observed'], ms=7, label="Sorkin Model 1 (random walk), 14 sizes")
+    ax.plot(c2, f2, 's', color=C['ours'], ms=7, mfc='none', mew=1.8, label='Sorkin Model 2 (tanh curve), 15 settings')
+    ax.set(xscale='log', xlim=(0.4, 5000), ylim=(-0.04, 1.05), xlabel="how far out today's value sits under the model, in sigma",
+           ylabel='share of histories that fit as well as ΛCDM')
+    ax.set_title("Sorkin's fluctuating constant: it fits only where today is a fluke", fontsize=10); ax.legend(frameon=False, fontsize=8, loc='upper left', bbox_to_anchor=(0.2, 1)); ax.grid(alpha=0.25)
+    fig.suptitle('w8. The unimodular lead against the sky: no tested quantum source of a changing constant survives', weight='bold')
+    fig.tight_layout(); fig.savefig(f'{D}/w8-lead-vs-sky.png', dpi=150, bbox_inches='tight'); plt.close()
+# w9 does quantum need rotation, or i? (numbers read from ../rotation-test/)
+RT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'rotation-test', 'results.json')))
+fig, ax = plt.subplots(figsize=(12, 4.6))
+labs = ['complex quantum mechanics', 'one quarter turn shared by every system\n(real numbers only)', 'a turn per system, natural strategy',
+        'a turn per system, best found by search', 'experiment: Chen et al. 2022']
+vals = [RT['T_complex'], RT['T_one_shared_turn'], RT['T_turn_per_system_natural'], RT['T_turn_per_system_best_found'], 8.09]
+cols = [C['proved'], C['ours'], C['ours'], C['ours'], C['observed']]; y = np.arange(5)
+ax.barh(y, vals, color=cols, alpha=0.85)
+for yy, v in zip(y, vals): ax.text(v + 0.04, yy, f'{v:.2f}', va='center', fontsize=9)
+for xv, lab in ((6, 'classical limit 6'), (7.66, 'real quantum limit ~7.66\n(Renou et al. 2021)'), (6*math.sqrt(2), 'complex best 6√2')):
+    ax.axvline(xv, color='#555555', ls=':', lw=1.2); ax.text(xv + 0.03, -0.75, lab, fontsize=8, color='#555555', va='bottom')
+ax.set(yticks=y, yticklabels=labs, xlim=(5, 9.2), ylim=(4.6, -1.2), xlabel='score in the network game (CHSH3)'); ax.grid(alpha=0.25, axis='x')
+fig.suptitle('w9. Quantum needs rotation, but one shared rotation, and that is i: a turn per system stays under the real limit the experiment beats', weight='bold', fontsize=10.5)
+fig.tight_layout(); fig.savefig(f'{D}/w9-rotation-or-i.png', dpi=150, bbox_inches='tight'); plt.close()
 print('wrote', sorted(os.listdir(D)))

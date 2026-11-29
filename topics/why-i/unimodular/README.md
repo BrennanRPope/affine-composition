@@ -135,9 +135,12 @@ al.) and check that A4 and the shared J survive, or take Smolin's (2010) full-th
 is read as evolution in four-volume time, and check whether the energy-zero shift is still a shared phase once space has many
 independent regions.
 
-**Update (Nov 28): fitted to data.** See [`../unimodular-fit/`](../unimodular-fit/README.md): a small leak of the constant into
+**Update (Nov 28): fitted to data.** The fit page itself is not in this version of the repository (its
+data files are not added yet). a small leak of the constant into
 matter fits DESI and supernovae about 2σ better than plain unimodular gravity (BIC still prefers plain), and of the quantum
-origins only Sorkin's uncertainty has the right size.
+origins only Sorkin's uncertainty has the right size. Adding Planck's CMB (Nov 29) pushes the leak to zero. Sorkin's
+fluctuating constant, fitted as 3584 simulated histories (Nov 29), fits only if today's value is a fluke of 100σ or more, so
+it fails in its natural form too. Its softened Model 2 also fails: none of 7680 histories fits as well as ΛCDM.
 
 ## Assumptions
 

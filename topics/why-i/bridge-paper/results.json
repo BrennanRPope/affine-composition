@@ -70,7 +70,7 @@
  "upstream": {
   "rotations-force-i": {
    "file": "why-i/rotations-force-i/checks_output.txt",
-   "sha256": "3001e226346730b0fdfd8571f8089c55213f517048adf2cd14ba47ec570ca030",
+   "sha256": "725c3d3c111233e52faac9dbdcd9117bed4c7573f529054d8aff075176244671",
    "fail_lines": 0
   },
   "spin-i-tie": {
@@ -85,7 +85,7 @@
   },
   "spinning-river": {
    "file": "gravity-from-theory/spinning-river/checks_output.txt",
-   "sha256": "095123762d70888fcdda9a852806b1baa3a2afcd274055131bbbf2b992d1ddce",
+   "sha256": "e10379b9058d50e74bb5a66de7976d17e87da0ee614cf59f3a2af154e2374a6a",
    "fail_lines": 0
   },
   "bridges-study": {
@@ -98,5 +98,10 @@
    "sha256": "fc9b965545fff37a6365da9f3e7f0953a3e5bc198b19ef538d54d80816d5a62f",
    "fail_lines": 0
   }
- }
+ },
+ "U3 the rotation test holds: hashes verify, its checks all pass, one shared turn = complex = 6 sqrt 2, a turn per system < 7.66": {
+  "pass": true,
+  "msg": "SHA256SUMS verified; '12/12 pass'; shared 8.4853; per system best 6.8284"
+ },
+ "rotation_test_sha256sums": "26d83e12b238f99b06ff133a77c9e49b4b2f54caa45915928a5a3e214b241abb"
 }

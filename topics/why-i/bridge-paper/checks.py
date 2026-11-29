@@ -1,7 +1,7 @@
 """Checks for the widened paper 'Why quantum needs i, and a small bridge toward gravity' (DRAFT).
 Run: python3 checks.py  -> prints PASS/FAIL per check, writes results.json.
 Upstream pages are not re-run here; their recorded outputs are hash-checked (U*)."""
-import re, json, hashlib, subprocess, os, itertools
+import json, re, hashlib, subprocess, os, itertools
 import numpy as np, sympy as sp
 from scipy.linalg import expm
 from scipy.optimize import minimize
@@ -167,6 +167,33 @@ bok = all(sha(os.path.join(MT, 'bridges-study', l.split()[1])) == l.split()[0] f
 check('U1 upstream outputs show no failures, bridges-study hashes verify', okU and bok,
       f"{len(upres)} recorded outputs read, 0 [FAIL] lines; bridges-study SHA256SUMS {'verified' if bok else 'MISMATCH'}")
 res['upstream'] = upres
+
+# U2: the data tests of the unimodular lead (../unimodular-fit), read not re-run
+UFD = os.path.join(MT, 'why-i', 'unimodular-fit')
+if not os.path.isfile(os.path.join(UFD, 'SHA256SUMS')):
+    out.append('[SKIP] U2 the fit page and its data are not in the repo yet; this check runs where they are present')
+else:
+    ufok = all(sha(os.path.join(UFD, l.split()[1])) == l.split()[0] for l in open(os.path.join(UFD, 'SHA256SUMS')) if l.strip())
+    uft = open(os.path.join(UFD, 'checks_output.txt')).read().strip().splitlines()[-1]
+    RCu = json.load(open(os.path.join(UFD, 'cmb_results.json'))); R1u = json.load(open(os.path.join(UFD, 'sorkin_results.json')))
+    R2u = json.load(open(os.path.join(UFD, 'sorkin2_results.json')))
+    nat1 = max(R1u[str(float(z))]['frac_within_4'] for z in (1, 2, 3, 5)); any2 = max(st['frac_within_4'] for st in R2u['sets'])
+    sM = RCu['DESI+Pantheon+']['M']['params'][1]
+    check('U2 the data tests hold: fit-page hashes verify, its checks all pass, leak s ~ 0 with CMB, no natural Sorkin history fits',
+          ufok and uft.startswith('30/30') and abs(sM) < 0.03 and nat1 == 0 and any2 == 0,
+          f"SHA256SUMS {'verified' if ufok else 'MISMATCH'}; '{uft}'; s = {sM:.3f}; Model 1 natural fits {nat1}; Model 2 fits {any2}")
+    res['unimodular_fit_sha256sums'] = sha(os.path.join(UFD, 'SHA256SUMS'))
+
+# U3: the rotation-or-i test (../rotation-test), read not re-run
+RTD = os.path.join(MT, 'why-i', 'rotation-test')
+rtok = all(sha(os.path.join(RTD, l.split()[1])) == l.split()[0] for l in open(os.path.join(RTD, 'SHA256SUMS')) if l.strip())
+rtt = open(os.path.join(RTD, 'checks_output.txt')).read().strip().splitlines()[-1]; RTr = json.load(open(os.path.join(RTD, 'results.json')))
+s6 = 6*np.sqrt(2)
+check('U3 the rotation test holds: hashes verify, its checks all pass, one shared turn = complex = 6 sqrt 2, a turn per system < 7.66',
+      rtok and rtt.startswith('12/12') and abs(RTr['T_one_shared_turn'] - s6) < 1e-9 and abs(RTr['T_complex'] - s6) < 1e-9
+      and RTr['T_turn_per_system_best_found'] < 7.66,
+      f"SHA256SUMS {'verified' if rtok else 'MISMATCH'}; '{rtt}'; shared {RTr['T_one_shared_turn']:.4f}; per system best {RTr['T_turn_per_system_best_found']:.4f}")
+res['rotation_test_sha256sums'] = sha(os.path.join(RTD, 'SHA256SUMS'))
 
 npass = sum(v['pass'] for k_, v in res.items() if isinstance(v, dict) and 'pass' in v)
 ntot = sum(1 for k_, v in res.items() if isinstance(v, dict) and 'pass' in v)
