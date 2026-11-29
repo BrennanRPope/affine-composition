@@ -1,4 +1,4 @@
-# DRAFT · Polishing step on every number search (Nov 26)
+# Polishing step on every number search (Nov 26)
 
 > **Names:** some words or symbols on this page (rung, wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 

@@ -1,4 +1,4 @@
-# DRAFT · Is the Riemann hypothesis a least-energy statement? Potential energy of the zeros under heat flow (Nov 27, 2026)
+# Is the Riemann hypothesis a least-energy statement? Potential energy of the zeros under heat flow (Nov 27, 2026)
 
 Asked for by Brennan on a voice call: "I think it's action minimization." … "Well, I think maybe it's potential
 energy." Script: `potential.py` → `potential.json`, `ring_traj.npz`, `toy_traj.npz`. Pictures: `figs.py` →

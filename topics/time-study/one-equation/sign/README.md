@@ -1,6 +1,6 @@
-# DRAFT · Are the sign of k and the sign of E the same fact? (Nov 28, 2026)
+# Are the sign of k and the sign of E the same fact? (Nov 28, 2026)
 
-**DRAFT. Not versioned, not proved in Lean, not pushed.** Brennan said "Yes" on Nov 28 to this follow-up from `../` (one
+**Not versioned, not proved in Lean, not pushed.** Brennan said "Yes" on Nov 28 to this follow-up from `../` (one
 equation, 1 + k·A = exp(−k·E·t/ħ)). That page found the arrow's direction comes from E ≥ 0, while `../../../bridges-study/horizon-inside/`
 put it in the sign of k. This page asks whether those are two facts or one.
 

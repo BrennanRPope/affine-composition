@@ -1,8 +1,8 @@
-# Set operations on shapes, as a core technique (DRAFT)
+# Set operations on shapes, as a core technique
 
 > **Names:** some words or symbols on this page (fused, wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
+*Nov 26 2026.* Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
 Asked for by Brennan: "Intersections of shapes seems like fertile ground and should be a core technique I think",
 "Or really set operations on the shapes", "So the fused hyperoperation is in fact a union at it core in the most
 atomic way", and "I think there might be some interesting work where we try other set operations at the most granular /
@@ -253,7 +253,7 @@ law at k < 0 lives there. The quantum world needs sizes that can go negative, an
 the union rule already needs a signed size (section 2, Euler characteristic). **Inferred, unchecked:** that this is
 more than a shared word, i.e. that the k > 0 side of the dial supplies the negative sizes quantum correlations need.
 
-## 6. Leads, judged on their own merits
+## 6. Leads, judged on their own merits (DRAFT)
 
 1. **Union as the foundation, with k = −1/(size of the ambient) and k > 0 as signed size.** Worth following. It turns
    the dial from a free number into a property of where the shapes sit, and it locates the classical/quantum split at

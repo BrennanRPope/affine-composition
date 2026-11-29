@@ -1,4 +1,4 @@
-# DRAFT — Round 15: the coin-rule chain as a Lean file
+# Round 15: the coin-rule chain as a Lean file
 
 **Result:** `CoinRule.lean` states and proves, for Lean 4 with Mathlib: the law's lift, that the law is commutative and associative, that Tsallis entropy composes independent parts by the law with k = 1 − q, and that every Tsallis entropy with q ≠ 1 breaks the coin rule. **It compiles:** the repo's CI (run 145) compiled it against the pinned Mathlib with no errors. The same five steps also pass a symbolic check in sympy (`checks.py`, 5 of 5).
 

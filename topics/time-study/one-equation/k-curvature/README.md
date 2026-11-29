@@ -1,6 +1,6 @@
-# DRAFT: is the law's dial k a curvature?
+# Is the law's dial k a curvature?
 
-**Status: DRAFT. Not peer reviewed. No claim of unification.** Follows `../curvature-start`. Checks: `python3 -I checks.py` (5 of 5 pass). Figure: `python3 -I figures.py` → `figures/kc1_k_curvature.png`.
+**Status: Not peer reviewed. No claim of unification.** Follows `../curvature-start`. Checks: `python3 -I checks.py` (5 of 5 pass). Figure: `python3 -I figures.py` → `figures/kc1_k_curvature.png`.
 
 ## The result first
 **Yes, in the law's own geometry.** The law's chain, A(u) = (e^(ku) − 1)/k, the shadow of the time helix, bends by exactly k. Fully Wick-rotated, it is a circle of radius 1/|k| centred on −1/k. As k → 0 it straightens into plain addition, the flat case. Whenever the chain grows, its curvature falls toward zero and never reaches it: his limit at zero.

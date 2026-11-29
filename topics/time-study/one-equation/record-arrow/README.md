@@ -1,6 +1,6 @@
-# DRAFT · Can records only form in the arrow's direction? (Nov 28, 2026)
+# Can records only form in the arrow's direction? (Nov 28, 2026)
 
-**DRAFT. Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28: "Yes" to testing whether records can only form in the
+**Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28: "Yes" to testing whether records can only form in the
 arrow's direction, which would tie decoherence's arrow to time's arrow; then "That would be a truly impressive find".
 Builds on `../decohere/` (records compose by the law at k = −1; full decoherence is −1/k) and `../sign/` (stable matter).
 

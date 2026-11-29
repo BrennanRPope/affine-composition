@@ -1,4 +1,4 @@
-# DRAFT: Precession through the circle operation (Nov 25, 2026)
+# Precession through the circle operation (Nov 25, 2026)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -179,7 +179,7 @@ with X = 1 − d(u·v), Y = d(u × v); ω = d × area; Thomas precession 2π(γ 
 were rerun here: 36/36, 21/21, 13/13 pass. Standard names: Thomas precession (Thomas 1926), Wigner rotation (Wigner
 1939), Ungar's gyrogroups (the twist is Ungar's gyration), Borel 1913.
 
-## Verdict on each lead, on its own merits
+## Verdict on each lead, on its own merits (DRAFT)
 
 1. **Thomas–Wigner (boosts, d = −1).** The strongest of the three: exact, and matched to two independent measured
    precessions. It doesn't open a new path beyond what that page already found.

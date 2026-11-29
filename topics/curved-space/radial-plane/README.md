@@ -1,6 +1,6 @@
-# Counting in a black hole's radial plane (DRAFT)
+# Counting in a black hole's radial plane
 
-> **DRAFT, 26 Nov 2026.** Exploratory note under `curved-space/`. Nothing here is published, versioned or proved in Lean.
+> *26 Nov 2026.* Exploratory note under `curved-space/`. Nothing here is published, versioned or proved in Lean.
 > Every number below comes from `checks.py` (10 of 10 checks pass, output in `checks_output.txt`).
 
 **Verdict first.** If you count the spheres inside a small spherical diamond around a body falling into a black hole,

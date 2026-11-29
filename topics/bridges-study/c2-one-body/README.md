@@ -1,6 +1,6 @@
-# DRAFT · One spinning body: do the river's rules give the moved mass and the helix?
+# One spinning body: do the river's rules give the moved mass and the helix?
 
-Status: DRAFT, not checked by anyone outside this project. Follows ../c2-two-body/ (which found the "two half-masses" reading fails).
+Status: not checked by anyone outside this project. Follows ../c2-two-body/ (which found the "two half-masses" reading fails).
 
 ## Result: partly yes
 

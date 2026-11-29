@@ -1,4 +1,4 @@
-# DRAFT · The CMB test of the law-based dark-energy rolls
+# The CMB test of the law-based dark-energy rolls
 
 ![cm1](figures/cm1_cmb_test.png)
 

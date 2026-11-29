@@ -1,4 +1,4 @@
-# DRAFT: a three-slit cap on the law's k
+# A three-slit cap on the law's k
 
 ![the cap](ts1_cap.png)
 

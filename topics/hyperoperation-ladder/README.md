@@ -1,4 +1,4 @@
-# The hyperoperation ladder, made complete (DRAFT)
+# The hyperoperation ladder, made complete
 
 *Nov 26, 2026. Brennan asked to make the word "hyperoperation" rigorous and complete. Lean: [`lean-library/FusedAlgebra/Topics/HyperLadder.lean`](../../lean-library/FusedAlgebra/Topics/HyperLadder.lean), **80 theorems, core Lean only, no sorry, standard axioms only**. Checks: [`checks.py`](checks.py), **26 of 26 pass** ([`checks_output.txt`](checks_output.txt)). Pictures: [`figures.py`](figures.py).*
 

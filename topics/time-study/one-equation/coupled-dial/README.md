@@ -1,4 +1,4 @@
-# DRAFT · A dial that trades energy with dark matter
+# A dial that trades energy with dark matter
 
 ![cd1](figures/cd1_coupled_dial.png)
 

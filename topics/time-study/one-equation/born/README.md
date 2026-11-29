@@ -1,6 +1,6 @@
-# DRAFT · Does the law force the Born square, odds = |amplitude|²? (Nov 28, 2026)
+# Does the law force the Born square, odds = |amplitude|²? (Nov 28, 2026)
 
-**DRAFT. Not versioned, not proved in Lean, not pushed.** Brennan said "Yes" on Nov 28 to this follow-up from `../adding/`, which
+**Not versioned, not proved in Lean, not pushed.** Brennan said "Yes" on Nov 28 to this follow-up from `../adding/`, which
 found the adding inside the law and left the square (the Born rule) as an outside piece. Earlier he said "Order does matter".
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **5 of 5 pass** (seconds; numpy). Numbers in

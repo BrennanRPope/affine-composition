@@ -1,4 +1,4 @@
-# DRAFT · A real physical model for ζ's zeros under heat flow (Nov 27, 2026)
+# A real physical model for ζ's zeros under heat flow (Nov 27, 2026)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../NAMING-COLLISIONS.md) says which meaning is in play.
 

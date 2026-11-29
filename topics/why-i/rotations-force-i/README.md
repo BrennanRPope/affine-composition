@@ -1,4 +1,4 @@
-# DRAFT · Do rotations force quantum mechanics to use complex numbers? (Nov 26, 2026)
+# Do rotations force quantum mechanics to use complex numbers? (Nov 26, 2026)
 
 **Verdict.** Rotations on their own don't force it, because real-number quantum mechanics also evolves by rotations. Add two textbook facts, energy = ħ × turning rate and "only energy differences matter", and a five-line proof follows: every Hamiltonian must turn states with one and the same quarter turn J (J² = −1). That J does the job of i in Schrödinger's equation, and it is shared by the whole world, which rules out real quantum mechanics with independent parts.
 

@@ -1,4 +1,4 @@
-# DRAFT: does information causality follow from the coin rule plus no-signalling?
+# Does information causality follow from the coin rule plus no-signalling?
 
 ![PR boxes and the gbit square](ic2_square.png)
 

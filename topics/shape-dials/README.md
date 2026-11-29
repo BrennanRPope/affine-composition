@@ -1,8 +1,8 @@
-# DRAFT · Shape dials: every angular shape as a first-class citizen, reached by dials
+# Shape dials: every angular shape as a first-class citizen, reached by dials
 
 > **Names:** some words or symbols on this page (fused, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan:
+*Nov 26 2026.* Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan:
 "Yes I want these shapes as first class citizens in the model and reaching them as simple dials", then "So is this
 the sixth fundamental dial?" and "I'm unclear on how this will yield the higher order shapes as a dial", and then
 (asked whether depth should join the dial list): "make sure it's really a new dial ... in as rigorous a way as you can
@@ -170,7 +170,7 @@ and so matches the p dial on every other shape.
   polytope is exactly what all the shapes share: the sharp end of the dial), `shape_two` (p = 2 is a ball when the
   normals sum to zero and form a tight frame). Compiles in the Mathlib CI with no sorry (run 45872146091; imported in 9c08a9d).
 
-## 5. Leads, each judged on its own merits
+## 5. Leads, each judged on its own merits (DRAFT)
 
 1. **Quantum: a continuous dial between a classical bit and a quantum bit.** Janotta, Gogolin, Barrett and Brunner
    (2011) used regular n-gons as state spaces: the triangle is a classical system, the disk a real quantum bit, and
@@ -378,7 +378,7 @@ not bear on it directly. The simulation was run on Nov 26 in [klein-flow](../kle
 turbulence ends as one vortex on the Klein bottle (24 of 24 runs) and as a band on the same-size torus (24 of 24). It is
 not a lead for the open problems.
 
-## 8. The 120-cell: section 7's gluing one dimension up
+## 8. The 120-cell: section 7's gluing one dimension up (DRAFT)
 
 Brennan: "Let's see if we can find anything interesting at 120 cells" … "It's empty, as if no one has really looked there
 before". Checks: `cell120.py` → `cell120_output.txt`, **9 of 9 pass** (under 1 s). Pictures: `cell120_figures.py` →

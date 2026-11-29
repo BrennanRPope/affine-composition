@@ -1,6 +1,6 @@
-# DRAFT · Phase winding at E/ħ and gravity's clock slowdown
+# Phase winding at E/ħ and gravity's clock slowdown
 
-Status: DRAFT, not checked by anyone outside this project. Brennan's picture: each clock's line is the centre of a helix; its quantum phase winds around it at E/ħ.
+Status: not checked by anyone outside this project. Brennan's picture: each clock's line is the centre of a helix; its quantum phase winds around it at E/ħ.
 
 ## Result
 

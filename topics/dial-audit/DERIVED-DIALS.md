@@ -1,6 +1,6 @@
-# Derived dials: the mixing chart (DRAFT)
+# Derived dials: the mixing chart
 
-> DRAFT, Nov 26, 2026; updated Nov 29 (see [Since Nov 26](#since-nov-26)). Companion to the [dial audit](README.md). Source list: [derived_dials.py](derived_dials.py); picture: [fig8](figures/fig8-mixing-chart.png).
+> Nov 26, 2026; updated Nov 29 (see [Since Nov 26](#since-nov-26)). Companion to the [dial audit](README.md). Source list: [derived_dials.py](derived_dials.py); picture: [fig8](figures/fig8-mixing-chart.png).
 
 **In one line:** every derived dial we have found is built from one or two primaries, so they are catalogued like secondary colours: one cell per pair of primaries, each dial in the cell of the primaries it comes from.
 

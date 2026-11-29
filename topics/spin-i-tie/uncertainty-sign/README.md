@@ -1,4 +1,4 @@
-# DRAFT — Round 17: does the uncertainty rule for 50/50 readings bring out the flips' sign?
+# Round 17: does the uncertainty rule for 50/50 readings bring out the flips' sign?
 
 **Result:** yes, but it doesn't bring out i. Two flips give the most total uncertainty (a full 1 bit, so any reading of one leaves the other at 50/50) exactly when they anticommute, the sign round 16 needed. This holds for the law's dial too: with Tsallis at k = −1 the peak is in the same place. But real numbers already allow two such flips, X and Z. i only becomes necessary for a **third** fully 50/50 question on the same bit, which is the third axis of 3D spin.
 

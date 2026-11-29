@@ -1,4 +1,4 @@
-# Parabolic fixed points elsewhere: does the rung step's fingerprint show up? (DRAFT)
+# Parabolic fixed points elsewhere: does the rung step's fingerprint show up?
 
 > **Names:** some words or symbols on this page (rung) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -6,7 +6,7 @@
 only critical Poisson branching and tetration at the kiss base e^(1/e) carry its exact fingerprint, and the
 diamond lattice and intermittency do not.
 
-Status: DRAFT, not reviewed, not published. Follows lead R2 in `../closed-leads-revisit/README.md`. The
+Status: not reviewed, not published. Follows lead R2 in `../closed-leads-revisit/README.md`. The
 fingerprint code is copied unchanged from `../height-flow/horn_invariants.py` (`hornlib.py`).
 
 ## The question in plain words

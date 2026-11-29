@@ -1,4 +1,4 @@
-# DRAFT: Spin–orbit resonance applied to the Riemann hypothesis (Nov 27, 2026)
+# Spin–orbit resonance applied to the Riemann hypothesis (Nov 27, 2026)
 
 **Applied to the zeros themselves, spin–orbit resonance fits every piece except the last one, and the last one is RH
 itself. Applied to the primes, it breaks at the coupling.** Under the heat flow the zeros act like spins: they really

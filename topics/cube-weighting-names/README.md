@@ -1,4 +1,4 @@
-# DRAFT: What is the k^(m−1) cube weighting already called? (Nov 27, 2026)
+# What is the k^(m−1) cube weighting already called? (Nov 27, 2026)
 
 **Result in two sentences.** The k^(m−1) corner weighting is not ours: it already has a name in at least six fields,
 including Sugeno's λ-measures, the multiplicative formal group law, the single-box Grothendieck polynomial of K-theory,
@@ -83,7 +83,7 @@ Reading them as one object is ours, as is seeing that our flat coordinate L_k is
 search for it written down for this law, and it is a one-line consequence of Hoffman–Ihara's Theorem 3.1, so it
 should not be claimed as new mathematics.
 
-## 5. What it contributes, and what would make it a lead
+## 5. What it contributes, and what would make it a lead (DRAFT)
 
 - **Record fixed.** `boolean-lattice/` can now say "named" instead of "unchecked", and k^(m−1) should never be
   called ours. The Grothendieck name is new to the project.

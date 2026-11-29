@@ -1,10 +1,10 @@
-# Order-dial survey: which proved laws slide into one another (DRAFT)
+# Order-dial survey: which proved laws slide into one another
 
 > **Names:** some words or symbols on this page (fused, twist, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
 Page: https://claude.ai/artifact/248QgzrTTc2ZUfr2qZWoxy
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan:
+*Nov 26 2026.* Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan:
 "I'd like similar surveys for the other dials as well", after the shape-dial survey ("a survey of all of our laws that
 we've proven to see if the shape dial is able to move from one to another ... really all of them", then "check all laws
 using the shape dial to see if a new law emerges and what it might be for", and "add a polishing step to all of our

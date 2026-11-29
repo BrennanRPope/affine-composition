@@ -1,4 +1,4 @@
-# DRAFT: does "one entropy for mixing and measuring" round a polygon into a disk?
+# Does "one entropy for mixing and measuring" round a polygon into a disk?
 
 ![polygons from 3 to 30 sides](pe1_polygons.png)
 

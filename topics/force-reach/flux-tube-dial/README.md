@@ -1,4 +1,4 @@
-# DRAFT · A dial that makes a flux tube
+# A dial that makes a flux tube
 
 *Nov 26, 2026. Follow-up to the force-reach page. Brennan: "let's try to find a new dial that would create a flux tube".*
 
