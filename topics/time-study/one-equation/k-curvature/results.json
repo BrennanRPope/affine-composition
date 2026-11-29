@@ -1,0 +1,24 @@
+{
+ "res": {
+  "K1 as k -> 0 the law becomes plain addition, and its chain becomes a straight line A = u: the flat limit (a contraction, like a growing sphere becoming a plane)": {
+   "pass": true,
+   "info": "lim op = x + y, lim A = u"
+  },
+  "K2 with k fully Wick-rotated (theta = 90 deg) the chain is a circle of radius 1/|k| centred on -1/k: the -1/k point is the centre (his origin), and the curvature is |k|": {
+   "pass": true,
+   "info": "max distance error from radius 1/|k|: 0.0e+00"
+  },
+  "K3 at any Wick angle theta the chain is a spiral round -1/k. Its curvature is |k| sin(theta) e^(-|k| cos(theta) u): sin(theta) sets the bending, cos(theta) the growth. Only theta = 0 (no rotation) is straight from the start": {
+   "pass": true,
+   "info": "curvature x distance from -1/k = sin(theta) at every point"
+  },
+  "K4 his limit at zero: whenever the chain grows (cos theta > 0) its curvature shrinks exponentially as it moves out, positive at every step, zero only in the limit. Flat is a limit, never a state, except with no Wick rotation at all": {
+   "pass": true,
+   "info": "theta = 0.9: curvature at u = 80 is 2.0e-22 (still above 0)"
+  },
+  "K5 the match with the cosmology pages: in an accelerating universe the closed-curvature share falls like 1/(aH)^2, also toward zero and never to it; on the law's spiral the curvature times distance from -1/k stays sin(theta), and for a round sphere (curvature radius = size) that means theta = 90 deg, the fully Wick-rotated case where the tie held": {
+   "pass": true,
+   "info": "cosmic share: 1.000, 0.135, 0.018, 0.002"
+  }
+ }
+}
