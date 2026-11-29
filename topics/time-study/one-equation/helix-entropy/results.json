@@ -1,0 +1,40 @@
+{
+ "res": {
+  "E1 the censorship floor in 4 dimensions is sqrt(2/3) = 0.816": {
+   "pass": true,
+   "info": "2/sqrt((d-1)(d-2)) at d=4 = sqrt(6)/3 = 0.8165"
+  },
+  "E2 the law's conformal slopes are n*sqrt(2/3); the smallest, n = 1, sits exactly on the floor, so the rule picks 0.816 with nothing fitted": {
+   "pass": true,
+   "info": "n=1: 0.8165 (= floor); n=2: 1.6330 (too steep to accelerate: above sqrt(2))"
+  },
+  "E3 Wick-rotating time near the horizon closes it into a circle of length 2 pi / H: temperature H/2pi, entropy 8 pi^2/H^2. Looking back, H was larger, so the horizon was hotter and held less entropy: the roll runs the way entropy grows": {
+   "pass": true,
+   "info": "entropy now vs z=1: x3.33 (dial), x3.25 (Lambda)"
+  },
+  "E4 with the CMB, the picked slope 0.816 is 2.1 worse than the best slope 0.55 (about 1.5 sigma) and 0.85 worse than a plain constant: allowed, not favoured": {
+   "pass": true,
+   "info": "0.816 vs best: +2.12; vs Lambda: +0.85"
+  },
+  "E5 without the CMB (supernovae + BAO alone) the best slope was 0.82, right on the pick": {
+   "pass": true,
+   "info": "SN+BAO chi2 above best: 0.0:4.85, 0.4:2.88, 0.6:1.10, 0.816:0.00, 1.0:1.41, 1.2:8.23"
+  },
+  "E6 the pick makes a sharp prediction, w0 = -0.90 and wa = -0.15; Euclid-class precision on w0 (0.02 to 0.03) would separate it from a constant at 3 to 5 sigma": {
+   "pass": true,
+   "info": "separation: 3.4 sigma (0.03), 5.1 sigma (0.02)"
+  },
+  "E7 the catch: if this dial also rescales ordinary matter's clocks, it adds a fifth force with gamma = 5/7; Cassini needs |gamma - 1| < 2.3e-5, so it must be hidden (screened) near the Sun or couple only to the dark sector": {
+   "pass": true,
+   "info": "gamma = 5/7, off by 0.286"
+  }
+ },
+ "sn_bao_profile": {
+  "0.0": 1416.1382194103942,
+  "0.4": 1414.1701981178646,
+  "0.6": 1412.3849836097506,
+  "0.816": 1411.287513098388,
+  "1.0": 1412.696724149701,
+  "1.2": 1419.5205521124242
+ }
+}

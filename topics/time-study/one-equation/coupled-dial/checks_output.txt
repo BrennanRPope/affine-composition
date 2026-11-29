@@ -1,0 +1,6 @@
+PASS K1 with no trading the coupled code gives back the rolling dial of the CMB test (slope 0.545, chi2 ~1416.0) | slope 0.545, chi2 1415.99
+PASS K2 the data prefer no trading: best coupling is 0; 1-sigma limit ~0.01, 2-sigma ~0.045 | limits: 1-sigma 0.012, 2-sigma 0.046
+PASS K3 trading and rolling compete: as the coupling grows the best slope falls, reaching 0 (no roll) by coupling 0.03 | best slope by coupling: 0.0:0.55, 0.01:0.45, 0.02:0.28, 0.03:0.00, 0.04:0.00, 0.05:0.00, 0.06:0.00, 0.08:0.00, 0.1:0.00, 0.15:0.00
+PASS K4 a pure trading model with no roll (slope 0) does no better than the rolling dial alone | no-roll models: 0.0:+1.31, 0.03:+2.26, 0.05:+4.60, 0.08:+13.96
+PASS K5 at the largest allowed coupling (~0.02) each dark-matter particle has lost under 1% of its mass since the CMB | mass lost since z = 1100: 0.59%
+5 of 5 pass

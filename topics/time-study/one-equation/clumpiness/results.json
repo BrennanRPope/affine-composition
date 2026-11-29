@@ -1,0 +1,26 @@
+{
+ "T1 timing: the dial changes late, like cluster-scale clumping (half done by z ~ 0.35), not galaxy-scale clumping (half done by z ~ 0.9)": {
+  "pass": true,
+  "info": "half-change redshift: dial slope 0.545 (with CMB) 0.35, slope 0.818 (no CMB) 0.37; clumping galaxies (>1e12 Msun) 0.90, clusters (>1e14 Msun) 0.32"
+ },
+ "T2 the sign is 'clumping relaxes the tension': as matter clumps the dial's energy falls, and a straight line in the cluster-scale clumped fraction tracks the dial better than galaxy-scale does": {
+  "pass": true,
+  "info": "rms miss as % of the dial's change: galaxies (>1e12 Msun) 8.7%, clusters (>1e14 Msun) 3.5%; cluster fit rho = 1.0619 -0.6681 x f_coll"
+ },
+ "T3 a standard clumping-made dark energy would grow as matter clumps (w below -1); the rolling dial shrinks (w above -1), so plain backreaction is the wrong direction for this dial": {
+  "pass": true,
+  "info": "dial lowest w: -0.998, -0.996"
+ },
+ "S1 size: the kinetic energy of everything that has clumped is ~1.5 millionths of matter's rest energy": {
+  "pass": true,
+  "info": "today 1.53e-06; at z = 1 4.02e-07"
+ },
+ "S2 size: the dial's energy dwarfs that. All of dark energy is ~1 million times more, and even the part the dial has given up since z = 3 is ~100,000 times more, so clumping cannot pay for the dial by energy": {
+  "pass": true,
+  "info": "dark energy / clumping energy 1.4e+06; dial's change since z=3 / clumping energy 9.4e+04"
+ },
+ "S3 what's left is the clock route: timescape says clumps and voids keep different time, which changes what we infer without needing energy; it is a known, disputed model, not this law": {
+  "pass": true,
+  "info": "literature pointer (Wiltshire's timescape), not computed here"
+ }
+}
