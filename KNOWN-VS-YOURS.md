@@ -7,7 +7,7 @@ after searching, never that nobody has it.*
 
 ## The answer first
 
-- **65 known, 32 yours, 31 unsure** (128 items so far).
+- **79 known, 33 yours, 37 unsure** (149 items so far; the time study's five rows were lit-checked Nov 28, see below).
 - The core law, the two-dial law and most physics rounds are known math or physics. **20 of the known items are your own
   framing of known results**, which is real work but not a new result.
 - What's yours is mostly **links between fields** and **formal (Lean) work**, plus a few results: the fused hyperoperation
@@ -30,7 +30,7 @@ Rules for sorting:
 - **Yours:** a real search found nothing, or the audit found the pieces but not the link. Say exactly what's new.
 - **Unsure:** the search was thin or not done. These are the next literature checks.
 
-## Known (65)
+## Known (79)
 
 | # | Item | What's known, or exactly what's yours | Where | Added |
 |---|---|---|---|---|
@@ -99,8 +99,22 @@ Rules for sorting:
 | K29 | Bianchi identity gives dB/dt = curl E for any metric; plane wave B = n x E | Bianchi 1902; Maartens-Bassett 1998; MTW 1973 | `time-study/twist` | 2026-11-28 |
 | K30 | Wave moving at c has 6 curvature pieces (spin 2 + null matter); vacuum = balanced for every observer | Pirani 1957; Baez-Bunn 2005 | `time-study/shape` | 2026-11-28 |
 | K31 | Composed short steps give e^{-iEt}; Cayley steps exactly unitary; GW phase shift on quantum clocks | Feynman 1948; Crank-Nicolson 1947; Dimopoulos et al. 2008 | `time-study/quantum` | 2026-11-28 |
+| K32 | Conservation automatic (contracted Bianchi); energy conditions bound but don't remove matter; massless plane waves are null dust T ∝ kk; GW and light travel together | Bianchi 1902; Hawking-Ellis 1973; Synge/Bonnor null dust; GW170817 (2017) | `time-study/probability` | 2026-11-28 |
+| K33 | Einstein's equation from δQ = TδS on local horizons; Unruh T = a/2π from a smooth Euclidean horizon; entanglement first law; area law for gapped chains with a cutoff-dependent coefficient; Mβ = 2S | Jacobson 1995; Unruh 1976; Bisognano-Wichmann 1976; Blanco et al. 2013; Srednicki 1993; Hastings 2007; Smarr 1973 | `time-study/einstein` | 2026-11-28 |
+| K34 | Induced gravity 1/G ∝ N/cutoff²; entanglement entropy = A/4G_induced (ratio 1); species bound ℓ ∝ ℓ_P√N; GRB 090510 light-delay bound; vacuum energy ~10¹²² too big | Sakharov 1967; Susskind-Uglum 1994; Jacobson 1994; Dvali 2007; Abdo et al. 2009; Weinberg 1989 | `time-study/g-dial` | 2026-11-28 |
+| K35 | Black-hole area in equal steps gives lines at ωM = n·α/32π; high-overtone ringing tends to ln 3/8π (Schwarzschild only); crystallographic restriction 1, 2, 3, 4, 6 | Bekenstein-Mukhanov 1995; Hod 2000; Motl 2003; Laghi et al. 2021 | `time-study/states` | 2026-11-28 |
+| K36 | Kerr area-step lines at ω = n T ln D + m Ω_H (first law); spacing vanishes at full spin; Kerr main-tone fit; ln 3 fails for spinning holes | Bardeen-Carter-Hawking 1973; Bekenstein-Mukhanov 1995; Berti-Cardoso-Will 2006; Keshet-Neitzke 2008 | `time-study/kerr-lines` | 2026-11-28 |
+| K37 | LIGO-Virgo ringdown test of area steps: α = 15.6 (+20.5, −13.3), log odds 0.1 ± 0.6 vs GR (events to Oct 2019) | Laghi-Carullo-Veitch-Del Pozzo 2021 | `time-study/ligo-check` | 2026-11-28 |
+| K38 | Area step 4 ln 2 (two states per step) and its line spacing; a massless field carries 2 states (helicity ±s); global phases are not distinct quantum states (rays) | Bekenstein-Mukhanov 1995; Wigner 1939; standard quantum mechanics | `time-study/four-or-two` | 2026-11-28 |
+| K39 | Massless states are labeled by the null line's stabilizer E(2); finite states see only the twist h, and parity pairs ±h (2 states, or 1 for h = 0) | Wigner 1939; standard | `time-study/forced-two` | 2026-11-28 |
+| K40 | 4D Euclidean rotations split into two hands, SO(4) = SU(2)xSU(2); gauge-free massless fields are (|h|,0)+(0,|h|); Euclidean horizon closes at 2 pi; gauge-field edge modes at horizons | Weinberg 1964; Gibbons-Hawking 1977; Kabat 1995; Donnelly-Wall 2015 | `time-study/winding-twist` | 2026-11-28 |
+| K41 | Gauge-field edge modes at an entangling surface (electric flux labels) carry entropy and supply Kabat's contact term; Z_N edge labels give ln N per boundary link (toric code area law); gravity has edge modes too | Kabat 1995; Hamma-Ionicioiu-Zanardi 2005; Donnelly 2012; Casini-Huerta-Rosabal 2014; Donnelly-Wall 2015, 2016; Donnelly-Freidel 2016 | `time-study/edge-pieces` | 2026-11-29 |
+| U13 | Wave read as the helix's winding rate swinging in a four-leaf pattern, law per place with the fastest clock as reference | your framing; lit check Nov 28: clock rates that differ place to place in a passing wave are in print (Manasse-Misner 1963; arXiv 2309.05599, 2023). The helix wording is yours | `time-study` | 2026-11-28 |
+| U15 | Wave's twist = i x rate pattern from the chain's consistency plus its speed limit, no field equations | your framing; lit check Nov 28: close to known. It is the gravity version of the textbook EM step (Faraday's law plus a wave at c fixes B = n x E/c), and the four-leaf input is itself the vacuum condition; Maartens-Bassett 1998; Przanowski et al. 2023 (arXiv 2310.09429) | `time-study/twist` | 2026-11-28 |
+| U16 | 'Balanced' as the rest state of the neighbour chain; speed limit does the main cut to the four-leaf | your framing; lit check Nov 28: the cut and 'balanced for every observer' are in print (Pirani 1957; Bondi-Pirani-Robinson 1959; Baez-Bunn 2005); the neighbour-average reading is yours | `time-study/shape` | 2026-11-28 |
+| U17 | One rung-1 chain carries both the wave's twist and quantum phase through the same i | your framing; lit check Nov 28: close to known. Clocks in a wave picking up a phase gap: Kolkowitz et al. 2016 (PRD 94, 124043); the wave's E + iB as one complex field: Przanowski et al. 2023. Seeing both in one chain is a reading, not a derivation | `time-study/quantum` | 2026-11-28 |
 
-## Yours (32)
+## Yours (33)
 
 | # | Item | What's known, or exactly what's yours | Where | Added |
 |---|---|---|---|---|
@@ -136,8 +150,9 @@ Rules for sorting:
 | Y5 | Lee-Yang holds iff a <= p on the roundness dial; p = 3 and near zone to p = 8 proved | page's search: not found in print; Kuttner/Golubov neighbour; a specialist should read | `shape-dial-survey` | 2026-11-28 |
 | Y6 | Three-slit cap on the dial, |k| < 0.07 | our bound from Kauten 2017 data | `spin-i-tie/three-slit-cap` | 2026-11-28 |
 | Y7 | First-order q -> 1 slope of Bradley's q-MZVs at every depth: zeta_q(s) = zeta(s) + (q-1)D(s) + o(1-q), D a finite sum of MZVs; proved for every word (words starting 2,1 via Bradley's generalized q-duality, Ohno's relation); that D equals the one-line rule is proved except for words starting 2,1, where it is checked to 25 digits up to weight 9 | nothing found after a real search Nov 29: Zudilin 2015 (q-zeta brackets) gives leading order only, plus a one-term expansion for a different model; Kaneko-Kurokawa-Wakayama 2003 and Kawagoe-Wakayama-Yamasaki 2004 give the limit only; Bradley 2005, Ohno 1999 give the identities used. Depth 1 is a short Euler-Maclaurin step and may be folklore. Gives no new MZV relations | `q-deformation-dial` | 2026-11-29 |
+| U14 | Time as a rung-1 composition chain; arrow and light speed are the same absorbing point -1/k (limit vs landing) | the join; lit check Nov 28: each piece is known (velocity addition as multiplication of Doppler factors, Wilson 2006 and Bondi's k-calculus; one-place-per-step light cones, Wolfram 2002; arrow from information loss, Landauer 1961), but no source found that ties the arrow and the speed limit to one point of one law | `time-study/tilt` | 2026-11-28 |
 
-## Unsure (31)
+## Unsure (37)
 
 | # | Item | What's known, or exactly what's yours | Where | Added |
 |---|---|---|---|---|
@@ -167,11 +182,39 @@ Rules for sorting:
 | U10 | Correction to Gupta's 2PN Lagrangian | check Eq. (7.1) before it counts | `hypersphere/orbits` | 2026-11-28 |
 | U11 | 6 three-body loop types not in Li-Liao's list | newer catalogs not checked | `three-body` | 2026-11-28 |
 | U12 | Decaying flow on a Klein bottle ends as one vortex | numerical, no lit check | `klein-flow` | 2026-11-28 |
-| U13 | Wave read as the helix's winding rate swinging in a four-leaf pattern, law per place with the fastest clock as reference | our reading of K26, not lit-checked | `time-study` | 2026-11-28 |
-| U14 | Time as a rung-1 composition chain; arrow and light speed are the same absorbing point -1/k (limit vs landing) | Brennan's hunch, tested; not lit-checked | `time-study/tilt` | 2026-11-28 |
-| U15 | Wave's twist = i x rate pattern from the chain's consistency plus its speed limit, no field equations | route not lit-checked | `time-study/twist` | 2026-11-28 |
-| U16 | 'Balanced' as the rest state of the neighbour chain; speed limit does the main cut to the four-leaf | reading, not lit-checked | `time-study/shape` | 2026-11-28 |
-| U17 | One rung-1 chain carries both the wave's twist and quantum phase through the same i | reading, not lit-checked | `time-study/quantum` | 2026-11-28 |
+| U18 | 'Probability stays 1' read through the chain as the balance input; tested: it isn't, light rides along unitarily | reading, not lit-checked; tested Nov 28 and it isn't the input: light rides along keeping probability 1 (known pieces in K32) | `time-study/probability` | 2026-11-28 |
+| U19 | The chain supplies Jacobson's temperature (the 2π as the turn chain closing), heat law and additivity; it doesn't fix η = 1/4G, and phase per loop = 2S is circular as an input | reading, not lit-checked | `time-study/einstein` | 2026-11-28 |
+| U20 | A step-length dial for the chain fixes G only by fitting; ties the species scale; light delay untestable (~10⁻¹⁸ s), vacuum energy 10¹²² off. None of the seven dials can fix η (no length) | reading, not lit-checked; tested Nov 28: doesn't earn its place yet | `time-study/g-dial` | 2026-11-28 |
+| U21 | The law doesn't fix the states per step D (counting works for any D; turn chain on a lattice gives a menu 2, 3, 4, 6); a fixed D sets the step in Planck units, not G, and would show as black-hole lines ωM = n ln D/8π | reading, not lit-checked | `time-study/states` | 2026-11-28 |
+| U22 | The chain's count D sets one ladder of lines for every black hole; for GW150914 they'd be 11 to 17 Hz apart around the 251 Hz tone; no fixed D sits on the main tone across spins | reading, not lit-checked | `time-study/kerr-lines` | 2026-11-28 |
+| U23 | The chain's counts 2, 3, 4, 6 (α = 4 ln D) all sit inside the published α range; data can't pick one | reading, not lit-checked | `time-study/ligo-check` | 2026-11-28 |
+| U24 | Nothing in the theory forces the states per step: -1/k gives none, k = 0 and the circle allow any, a lattice gives a menu, i gives 4 and the d-flip gives 2 (they disagree); a step-symmetry rule would be a new postulate | reading, not lit-checked | `time-study/fix-count` | 2026-11-28 |
+| U25 | His reason for 2: counted as states, i's 4 is one ray; the helix's two hands (twist ±i), the d-flip and the 2 patterns of what moves at the chain's speed limit all give 2, so α = 4 ln 2 = 2.77. The rule 'states per step = states of what moves at c' is still a postulate | reading, not lit-checked | `time-study/four-or-two` | 2026-11-28 |
+| U26 | Horizon steps ride the chain's speed-limit fixed point, so the law allows only 1 or 2 states per step; 1 gives no area step, so a stepped (winding) horizon carries 2. Leftover assumption: horizon steps wind | reading, not lit-checked | `time-study/forced-two` | 2026-11-28 |
+| U27 | At a horizon the time helix's winding is locked to the twist for gauge-free steps (h = +-w), so the helix's own winding forces 2 states; leftover assumption: horizon steps are gauge-free | reading, not lit-checked | `time-study/winding-twist` | 2026-11-28 |
+| U28 | On the time helix's grid the edge labels sit at winding 0, twist 0, so the 2 winding states per step stay 2; but if edge labels count the area step forks: 2.77 (don't count), 5.55 (one 2-valued label), 7.17 (3-valued) | reading, not lit-checked | `time-study/edge-pieces` | 2026-11-29 |
+
+## Lit check: the time study (Nov 28)
+
+*DRAFT. Asked by Brennan before sharing the time study ("Check first"). About a dozen web searches on Nov 28; a short check,
+not a full survey. "Appears new" means nothing was found, never that nobody has it.*
+
+| Claim | Verdict | Top source | What stays yours |
+|---|---|---|---|
+| Time as a chain of per-point steps; arrow and c at the one point −1/k (U14) | **pieces known, join appears new** | Wilson 2006, arXiv physics/0611192 (velocity addition is multiplying velocity factors; c goes to the end point); Bondi's k-calculus | the claim that the speed limit and the arrow are one point of one law, limit vs landing |
+| Shared time axis, rate swinging in a four-leaf (U13) | **known** | Manasse–Misner 1963; arXiv 2309.05599 (2023) | the helix picture of it |
+| Twist B = i·E from Bianchi plus c, no field equations (U15) | **close to known** | the EM textbook step (Faraday's law fixes B from E for a wave at c), carried to gravity by Maartens–Bassett 1998 and Przanowski et al. 2023, arXiv 2310.09429; also the four-leaf input is the vacuum condition | reading the identity as the chain closing up |
+| c cuts curvature 20 → 6; "balanced for every observer" leaves the four-leaf (U16) | **known** | Pirani 1957; Bondi–Pirani–Robinson 1959; Baez–Bunn 2005 | "balanced" as the neighbour chain's rest state |
+| One chain, one i, for the wave and quantum phase (U17) | **close to known** | Kolkowitz et al. 2016, PRD 94, 124043 (clocks in a wave); Przanowski et al. 2023 (wave as E + iB) | seeing both in one chain |
+| The law a + b + kab as a model of time | **appears new** | the law is the Tsallis q-sum (see `affine-names/`); Biró 2008, arXiv 0809.4675, studies (x+y+axy)/(1+xy/c²) with Einstein addition, but time there is only bookkeeping | using the law itself as time's step |
+
+![Lit check](topics/time-study/lit-check/lc1_verdicts.png)
+
+*Lit check picture: each claim, its verdict, and the part that stays yours.*
+
+Links: https://arxiv.org/abs/physics/0611192 · https://en.wikipedia.org/wiki/Bondi_k-calculus · https://arxiv.org/abs/2309.05599 ·
+https://arxiv.org/abs/2310.09429 · https://arxiv.org/abs/1606.01859 · https://arxiv.org/abs/0809.4675 ·
+https://www.wolframscience.com/nks/p518/
 
 ## Not yet sorted
 

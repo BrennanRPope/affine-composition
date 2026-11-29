@@ -1,0 +1,9 @@
+# DRAFT · Lit check of the time study (Nov 28, 2026)
+
+**DRAFT.** Brennan asked to "Check first" before sharing the time study. The verdicts, sources and what stays
+his are in [`KNOWN-VS-YOURS.md`](../../../KNOWN-VS-YOURS.md), section "Lit check: the time study". A short check (about a dozen searches), not a
+full survey; "appears new" means nothing was found, never that nobody has it.
+
+![lc1](lc1_verdicts.png)
+
+*lc1. Each claim, its verdict, the part that stays his (magenta) and the top source (grey).* Made by [`figures.py`](figures.py).
