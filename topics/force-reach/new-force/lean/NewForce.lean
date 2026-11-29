@@ -227,4 +227,47 @@ theorem three_not_sum_two_squares : ∀ a < 3, ∀ b < 3, a ^ 2 + b ^ 2 ≠ 3 :=
 /-- N = 3 is a cube's body diagonal, 1² + 1² + 1², or a hexagonal torus's long diagonal, 1² + 1·1 + 1². -/
 theorem three_from_cube_or_hexagon : (1 : ℕ) ^ 2 + 1 ^ 2 + 1 ^ 2 = 3 ∧ (1 : ℕ) ^ 2 + 1 * 1 + 1 ^ 2 = 3 := by norm_num
 
+/-! ### Part Q: a reason, a hold and a precision check for the near-hit -/
+
+/-- The electric arrow Q = Kz − (n/2)·circle averages ⟨|Kz|²⟩ + W/4; at the winding's rest (ρ² = 3W/32) that is
+7W/48 + W/4 = 19W/48. -/
+theorem electric_arrow_average (W : ℝ) : (2 / 3) * (3 * W / 32) + W / 12 + W / 4 = 19 * W / 48 := by ring
+
+/-- So the weak angle is sin²θ = (u+1)/(u+4) with u = 8ρ²/W: the ratio of the two averages equals (8ρ² + W)/(8ρ² + 4W),
+written here cross-multiplied. -/
+theorem weak_angle_formula (ρ W : ℝ) :
+    ((2 / 3) * ρ ^ 2 + W / 12) * (8 * ρ ^ 2 + 4 * W) = ((2 / 3) * ρ ^ 2 + W / 3) * (8 * ρ ^ 2 + W) := by ring
+
+/-- At the winding's rest, u = 3/4: sin²θ = 7/19 and tan²θ = (u+1)/3 = 7/12, whatever the winding. -/
+theorem weak_angle_at_rest : ((3 / 4 : ℚ) + 1) / ((3 / 4) + 4) = 7 / 19 ∧ ((3 / 4 : ℚ) + 1) / 3 = 7 / 12 := by norm_num
+
+/-- With the sphere's vacuum energy K/ρ⁹ added, the rest condition 8ρ⁵ − (3/4)Wρ³ − 9K = 0 holds for
+K = ρ³(8ρ² − 3W/4)/9 = ρ³W(u − 3/4)/9: any size can be held. -/
+theorem hold_vacuum_energy (ρ W : ℝ) :
+    8 * ρ ^ 5 - 3 / 4 * W * ρ ^ 3 - 9 * (ρ ^ 3 * (8 * ρ ^ 2 - 3 / 4 * W) / 9) = 0 := by ring
+
+/-- That rest is stable: u·ρ⁶U'' = 40u − 18, positive for every u above 3/4 (indeed above 0.45). -/
+theorem hold_stable (u : ℝ) (hu : 3 / 4 < u) : 0 < 40 * u - 18 := by linarith
+
+/-! ### Part R: the hidden sphere again, with the new pieces -/
+
+/-- The law's round 3-sphere is our sphere-with-circle at u = 2 (winding 1): sin²θ = (u+1)/(u+4) = 1/2 and
+tan²θ = (u+1)/3 = 1, so hypercharge and the weak force are equally strong there. -/
+theorem round_sphere_angle : ((2 : ℚ) + 1) / (2 + 4) = 1 / 2 ∧ ((2 : ℚ) + 1) / 3 = 1 := by norm_num
+
+/-- SO(10)'s 3/8 sits at u = 4/5 on the same curve (a different space, so not counted as a match). -/
+theorem so10_angle_point : ((4 / 5 : ℚ) + 1) / ((4 / 5) + 4) = 3 / 8 := by norm_num
+
+/-- On the 10-sphere the strength rule's coefficient is 2(m+1) = 22 and the curvature pull is m(m−1) = 90. -/
+theorem ten_sphere_numbers : 2 * (10 + 1) = 22 ∧ 10 * (10 - 1) = 90 := by norm_num
+
+/-- The hold U = −90/R¹² + K/R²⁴ is at rest where 12·90·R¹² = 24K, that is K = 45R¹². -/
+theorem ten_sphere_rest (R : ℝ) : 12 * 90 * R ^ 12 - 24 * (45 * R ^ 12) = 0 := by ring
+
+/-- A flux hold U = −90/R¹² + (Nq)²/R³⁰ rests where 1080·R¹⁸ = 30(Nq)², that is R¹⁸ = (Nq)²/36. -/
+theorem flux_rest (Nq : ℝ) : 1080 * (Nq ^ 2 / 36) - 30 * Nq ^ 2 = 0 := by ring
+
+/-- Candelas–Weinberg's list below 16: the dimensions 3 + 4k are 3, 7, 11 and 15 (10 is not among them). -/
+theorem three_plus_four_k : ∀ m < 16, m % 4 = 3 → m = 3 ∨ m = 7 ∨ m = 11 ∨ m = 15 := by decide
+
 end FusedAlgebra.Topics.NewForce

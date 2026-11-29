@@ -117,4 +117,27 @@ ptests = {
 }
 for nm, e in ptests.items():
     g = sp.simplify(e) == 0; ok &= g; print(('PASS ' if g else 'FAIL ') + nm)
+u_ = sp.symbols('u', positive=True)
+qtests = {
+    'electric_arrow_average': R(2, 3)*(3*W_/32) + W_/12 + W_/4 - 19*W_/48,
+    'weak_angle_formula': (R(2, 3)*r_**2 + W_/12)*(8*r_**2 + 4*W_) - (R(2, 3)*r_**2 + W_/3)*(8*r_**2 + W_),
+    'weak_angle_formula (= (u+1)/(u+4))': ((R(2, 3)*r_**2 + W_/12)/(R(2, 3)*r_**2 + W_/3)) - (8*r_**2/W_ + 1)/(8*r_**2/W_ + 4),
+    'weak_angle_at_rest': (R(3, 4) + 1)/(R(3, 4) + 4) - R(7, 19) + (R(3, 4) + 1)/3 - R(7, 12),
+    'hold_vacuum_energy': 8*r_**5 - R(3, 4)*W_*r_**3 - 9*(r_**3*(8*r_**2 - R(3, 4)*W_)/9),
+    'hold_vacuum_energy (= rho^3 W (u - 3/4)/9)': r_**3*(8*r_**2 - R(3, 4)*W_)/9 - r_**3*W_*(8*r_**2/W_ - R(3, 4))/9,
+    'hold_stable (40u - 18 = 12 at u = 3/4, increasing)': 0 if (40*R(3, 4) - 18 == 12) else 1,
+}
+for nm, e in qtests.items():
+    g = sp.simplify(e) == 0; ok &= g; print(('PASS ' if g else 'FAIL ') + nm)
+rtests = {
+    'round_sphere_angle': (R(2) + 1)/(R(2) + 4) - R(1, 2) + (R(2) + 1)/3 - 1,
+    'so10_angle_point': (R(4, 5) + 1)/(R(4, 5) + 4) - R(3, 8),
+    'ten_sphere_numbers': (2*(10 + 1) - 22)**2 + (10*(10 - 1) - 90)**2,
+    'ten_sphere_rest': 12*90*r_**12 - 24*(45*r_**12),
+    'ten_sphere_rest (dU/dR = 0 at K = 45 R^12)': sp.diff(-90/r_**12 + sp.Symbol('K')/r_**24, r_).subs(sp.Symbol('K'), 45*r_**12),
+    'flux_rest': 1080*(W_**2/36) - 30*W_**2,
+    'three_plus_four_k': 0 if [m for m in range(16) if m % 4 == 3] == [3, 7, 11, 15] else 1,
+}
+for nm, e in rtests.items():
+    g = sp.simplify(e) == 0; ok &= g; print(('PASS ' if g else 'FAIL ') + nm)
 print('ALL PASS' if ok else 'SOME FAIL')
