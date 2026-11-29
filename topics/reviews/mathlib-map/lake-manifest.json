@@ -8,7 +8,7 @@
    "name": "FusedAlgebra",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
-   "dir": "../../lean-library",
+   "dir": "../../../lean-library",
    "configFile": "lakefile.toml"
   },
   {
