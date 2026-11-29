@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (fused, rung, twist, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
+**DRAFT, Nov 26 2026; update note Nov 29.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
 Asked for by Brennan (voice, Nov 26): "we should probably look at the other dials to make sure they really are
 fundamental ... what if one is like curvature we found is really K and D together", and "make sure it's really a new
 dial in as rigorous a way as you can do ... I only want to add things, and I also don't want things to be treated as
@@ -30,6 +30,8 @@ two places.**
 | **r** similarity ratio | **Partly derived** | n ratios are exactly (the dimension D, plus n − 1 relative odds between pieces). Only one number, the overall zoom (equivalently D), is r's own. |
 | **q** order | **Partly derived** | For moves built from the (k, d) geometry, the order cost is d × area (Gauss–Bonnet). In counting, q enters only as k = q − 1. It is a new number only when put in by hand (Weyl, Moyal, the quantum plane). |
 
+**Update, Nov 29: the verdict stands.** Work since Nov 26 found three more derived dials and no new primary: torsion is fixed by k (its one extra number breaks grouping), Rényi's n is 1 − k, and the twin bases α, β with k = α + β and d = αβ are new coordinates on the (k, d) plane. The time study, the rolling dial and negative odds all change inputs, not the law. Haldane's g (crowding between elements) is still open and untested here. Details: [DERIVED-DIALS.md, Since Nov 26](DERIVED-DIALS.md#since-nov-26).
+
 The other open dial question, Wythoff depth, was checked in [`shape-dials/`](../shape-dials/) §6 the same day and is
 also derived (odds on a family's corner shapes, joined by a Minkowski sum). This audit does not repeat it.
 
@@ -40,7 +42,7 @@ lines: exact relations, each proved or checked below.*
 
 ## The derived dials, catalogued like secondary colours
 
-Every derived dial found so far is built from one or two primaries, so the catalogue is a mixing table: one cell per pair, tints on the diagonal. A wheel didn't fit because k mixes with five other dials and the mixes piled up. Full list, with how each is built and where it is checked: [DERIVED-DIALS.md](DERIVED-DIALS.md).
+Every derived dial found so far is built from one or two primaries, so the catalogue is a mixing table: one cell per pair, tints on the diagonal. A wheel didn't fit because k mixes with five other dials and the mixes piled up. Full list, with how each is built and where it is checked: [DERIVED-DIALS.md](DERIVED-DIALS.md). Each primary's head is labelled fundamental or partly derived, and every dial inside a cell is derived (Brennan, Nov 29: "clearly label them as fundamental or derived").
 
 ![The mixing chart](figures/fig8-mixing-chart.png)
 
@@ -238,6 +240,9 @@ put in by hand". Whether to show s and p as one height dial is a naming choice f
   log₂ p of the Pythagorean sum (repo, [`named-functions/`](../named-functions/)); Moran's equation (1946); Gentile's
   statistics (1940); Gauss–Bonnet; q-integers (Jackson 1910); quantum-plane isomorphism (Alev and Dumas; Gaddis 2012);
   Stone–von Neumann; Rieffel (1981), Pimsner and Voiculescu (1980).
+  Added Nov 29, for the update note: Rényi's index and its brane (Dong 2016); (p,q)-numbers (Chakrabarti and
+  Jagannathan 1991); q-deformed quasi-shuffle products (Hoffman and Ihara 2017). The readings themselves are the
+  linked topics'.
 - **Ours:** this audit and its verdicts; the rung-s generator coefficients for ∘ₖ in closed form to x⁴ (a direct
   computation from known iteration theory; I did not search for them in print and claim nothing for them); the
   reading "r = odds across pieces + one zoom"; the three-row placement of q.

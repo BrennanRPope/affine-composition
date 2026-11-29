@@ -12,6 +12,6 @@ PASS  Euler characteristic point (2, 1) lies on the parabola Δ = 0
 PASS  the χ_y line d = k − 1 passes through (1, 0), (0, −1) and (2, 1)
 PASS  velocity addition has two real walls (Δ > 0)
 PASS  tan addition has none (Δ < 0)
-PASS  30 results: 16 use ∘k, 6 the plane law or wider, 8 the picture only
+PASS  36 results: 21 use ∘k, 6 the plane law or wider, 9 the picture only
 PASS  polish: oriented-area gap holds to 30 digits
 16 of 16 pass

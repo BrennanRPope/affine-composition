@@ -57,8 +57,8 @@ check("tan addition has none (Δ < 0)", Delta(0, 1) < 0)
 from results import RESULTS
 from collections import Counter
 c = Counter(r[2] for r in RESULTS)
-check("30 results: 16 use ∘k, 6 the plane law or wider, 8 the picture only",
-      len(RESULTS) == 30 and c["op"] == 16 and c["plane"] == 6 and c["pic"] == 8)
+check("36 results: 21 use ∘k, 6 the plane law or wider, 9 the picture only",
+      len(RESULTS) == 36 and c["op"] == 21 and c["plane"] == 6 and c["pic"] == 9)
 
 # polish: the order gap at 30 digits on random numbers
 import random

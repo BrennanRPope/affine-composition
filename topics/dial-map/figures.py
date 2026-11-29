@@ -16,6 +16,11 @@ OUT = os.path.join(HERE, "figures")
 os.makedirs(OUT, exist_ok=True)
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11})
 DCOL = {d[0]: d[2] for d in DIALS}
+# Each primary's verdict from the dial audit (Brennan, Nov 29: "clearly label them as fundamental or derived").
+FUND, PART = "#1b7a33", "#b8860b"
+VERDICT = {"k": ("FUNDAMENTAL", FUND), "d": ("FUNDAMENTAL", FUND), "s": ("FUNDAMENTAL", FUND),
+           "p": ("FUNDAMENTAL", FUND), "t": ("FUNDAMENTAL (an input)", FUND),
+           "r": ("PARTLY DERIVED: odds + zoom", PART), "q": ("PARTLY DERIVED: d × area", PART)}
 NEWCOL = {"new": "#1a7f37", "reading": "#222222", "known": "#8a8a8a"}
 BINNAME = {"op": "Uses ∘k itself (or its cube of corners)",
            "plane": "Uses the plane law, or composition of maps with different centres",
@@ -140,22 +145,26 @@ def fig2():
         ax.text(DX, y + 0.15, name, ha="center", va="center", fontsize=9.6, color="#333", zorder=4)
         ax.text(DX, y - 0.2, sym + "   from " + " + ".join(par), ha="center", va="center", fontsize=8.4, color="#777", zorder=4)
         dpos[name] = y
-    ax.text(DX, n + 0.35, "Derived dials (lighter)", ha="center", fontsize=12.5, weight="bold", color="#666")
-    ax.text(DX, n - 0.15, "each joined to the primaries it is built from", ha="center", fontsize=9.5, color="#888")
+    ax.text(DX, n + 0.35, "DERIVED dials (lighter)", ha="center", fontsize=12.5, weight="bold", color="#666")
+    ax.text(DX, n - 0.15, "not fundamental: each is built from the primaries it joins", ha="center", fontsize=9.5, color="#888")
     ax.text(HX, n + 0.35, "Primaries", ha="center", fontsize=12.5, weight="bold")
+    ax.text(HX, n - 0.15, "each with its verdict", ha="center", fontsize=9.5, color="#888")
     for letter, name, col in DIALS:
         y = hub_y[letter]
         ax.scatter([HX], [y], s=1500, color=col, zorder=5)
         ax.text(HX, y, letter, ha="center", va="center", color="white", fontsize=17, weight="bold", zorder=6)
         ax.text(HX, y - 0.95, name, ha="center", va="center", fontsize=10, color=col, weight="bold", zorder=6,
                 bbox=dict(fc="white", ec="none", pad=1.5))
+        verdict, vcol = VERDICT[letter]
+        ax.text(HX, y - 1.45, verdict, ha="center", va="center", fontsize=8.8, color=vcol, weight="bold", zorder=6,
+                bbox=dict(fc="white", ec=vcol, lw=0.9, boxstyle="round,pad=0.25"))
     # edges: from a primary hub, or from a derived dial's box (drawn lighter, routed below the hubs)
     for r, y in ys.items():
         for letter in r[1]:
             if letter in DERIVED_KEYS:
                 y0 = dpos[DERIVED_KEYS[letter]]
                 xs = [DX - 0.13, -0.50, -0.50, 0.36, 0.40]
-                yv = [y0, y0, -0.55, -0.55, y]
+                yv = [y0, y0, -1.05, -1.05, y]
                 ax.plot(xs, yv, color="#9a9a9a", lw=1.2, alpha=0.7, ls=(0, (4, 3)), zorder=1)
             else:
                 ax.plot([HX, 0.40], [hub_y[letter], y], color=DCOL[letter], lw=1.3, alpha=0.55, zorder=1)

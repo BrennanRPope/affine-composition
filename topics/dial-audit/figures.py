@@ -242,6 +242,8 @@ from derived_dials import PRIMARIES, PRIMARY_NAMES, DERIVED
 import matplotlib.colors as mcolors
 order = ['k', 'd', 's', 'p', 't', 'r', 'q']
 pcol = {'k': '#d62728', 'd': '#ff7f0e', 'q': '#bcbd22', 'r': '#2ca02c', 't': '#17becf', 'p': '#1f5fae', 's': '#9467bd'}
+# each primary's verdict (Brennan, Nov 29: label each dial fundamental or derived)
+VERD = {key: ('partly derived' if key in ('r', 'q') else 'fundamental') for key in order}
 cells = {}
 for name, sym, par, *_ in DERIVED:
     a, b = (par[0], par[0]) if len(par) == 1 else sorted(par, key=order.index)
@@ -254,15 +256,17 @@ for j, key in enumerate(order):   # column heads
     pale = key in ('r', 'q')
     ax.add_patch(FancyBboxPatch((j * W + 0.08, 0.15), W - 0.16, 1.2, boxstyle='round,pad=0.02,rounding_size=0.12',
                                 fc=pcol[key], alpha=0.55 if pale else 0.92, ec='white'))
-    ax.text(j * W + W / 2, 0.92, key, ha='center', va='center', fontsize=22, weight='bold', color='white')
-    ax.text(j * W + W / 2, 0.42, PRIMARY_NAMES[key], ha='center', va='center', fontsize=9, color='white', weight='bold')
+    ax.text(j * W + W / 2, 1.02, key, ha='center', va='center', fontsize=22, weight='bold', color='white')
+    ax.text(j * W + W / 2, 0.64, PRIMARY_NAMES[key], ha='center', va='center', fontsize=9, color='white', weight='bold')
+    ax.text(j * W + W / 2, 0.33, VERD[key], ha='center', va='center', fontsize=8.2, color='white', style='italic')
 for i, key in enumerate(order):   # row heads
     pale = key in ('r', 'q')
     y = -(i + 1) * H
     ax.add_patch(FancyBboxPatch((-2.45, y + 0.08), 2.25, H - 0.16, boxstyle='round,pad=0.02,rounding_size=0.12',
                                 fc=pcol[key], alpha=0.55 if pale else 0.92, ec='white'))
-    ax.text(-1.32, y + H / 2 + 0.22, key, ha='center', va='center', fontsize=22, weight='bold', color='white')
-    ax.text(-1.32, y + H / 2 - 0.42, PRIMARY_NAMES[key], ha='center', va='center', fontsize=9, color='white', weight='bold')
+    ax.text(-1.32, y + H / 2 + 0.36, key, ha='center', va='center', fontsize=22, weight='bold', color='white')
+    ax.text(-1.32, y + H / 2 - 0.16, PRIMARY_NAMES[key], ha='center', va='center', fontsize=9, color='white', weight='bold')
+    ax.text(-1.32, y + H / 2 - 0.5, VERD[key].upper(), ha='center', va='center', fontsize=8.2, color='white', weight='bold')
 for i, a in enumerate(order):
     for j, b in enumerate(order):
         if j < i:
@@ -286,7 +290,7 @@ for i, a in enumerate(order):
                                         fc='#f3f3f3', ec='#dddddd', lw=1))
             ax.text(x + W / 2, y + H / 2, 'none found', ha='center', va='center', fontsize=8, color='#aaaaaa')
 ax.text(-2.45, -n * H - 0.55, 'Diagonal: tints, one primary read another way.  Off the diagonal: secondaries, two primaries mixed, '
-        'coloured as their mix.\nGrey: no derived dial found for that pair.  r and q are paler because they are partly derived '
+        'coloured as their mix.\nEvery dial in a cell is derived.  Grey: no derived dial found for that pair.  r and q are paler because they are partly derived '
         'themselves (README sections 6 and 7).', fontsize=10, va='top')
 ax.set_title('Figure 8. The mixing chart: every derived dial sits in the cell of the one or two primaries it is built from',
              fontsize=14, weight='bold', loc='left')

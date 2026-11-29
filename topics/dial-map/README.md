@@ -13,8 +13,8 @@ polish). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/). The li
 
 ## The short answer
 
-- **Yes, the fused operation is really used.** Of 30 headline results, 16 use a ∘ₖ b = a + b + k·ab itself (or its cube
-  of corners), 6 use its two-dial extension, and 8 use only the dial picture, where the shapes set the question and the
+- **Yes, the fused operation is really used.** Of 36 headline results, 21 use a ∘ₖ b = a + b + k·ab itself (or its cube
+  of corners), 6 use its two-dial extension, and 9 use only the dial picture, where the shapes set the question and the
   proof is other mathematics (figure 6).
 - **Where it sits:** in category language, the fused algebra is one object (a monoid) seen in every set of units, with
   structure-preserving maps out to many fields and one universal property proved. The theory on top is a family of
@@ -47,9 +47,9 @@ The point of the picture: the theory is not a new foundation. It is a well-place
 
 ## 2. The dial map
 
-![Seven primary dials in the middle, derived dials drawn lighter on the left, thirty results on the right](figures/fig2-dial-map.png)
+![Seven primary dials in the middle, derived dials drawn lighter on the left, thirty-six results on the right](figures/fig2-dial-map.png)
 
-*Figure 2. The seven primaries (from the [dial audit](../dial-audit/README.md)) are the hubs. Derived dials are drawn
+*Figure 2. The seven primaries (from the [dial audit](../dial-audit/README.md)) are the hubs. Each hub carries its verdict from the audit: k, d, s, p and t are marked fundamental, r and q partly derived (Brennan, Nov 29: "clearly label them as fundamental or derived"). Derived dials are drawn
 lighter on the left, each joined by dashed lines to the primaries it is built from, so work phrased in derived terms
 (curvature, Tsallis q, dimension, holonomy) still finds its neighbours. Solid lines join a dial to a result it drives;
 a dashed grey line means the result is labelled by a derived dial. Results are grouped by how much of the fused
@@ -61,14 +61,15 @@ known results.*
 neighbouring work, and other fields usually speak in derived terms: physicists say curvature, not k and d. So both are
 shown, the primaries as the axes and the derived dials lighter. The derived list is read from the one catalogue,
 [`../dial-audit/derived_dials.py`](../dial-audit/derived_dials.py) (table in
-[DERIVED-DIALS.md](../dial-audit/DERIVED-DIALS.md)), so the two stay in step. Height s is a hub with no headline result
-on the map yet; it reaches results only through the rung reading.
+[DERIVED-DIALS.md](../dial-audit/DERIVED-DIALS.md)), so the two stay in step. Since Nov 29 it also shows torsion and the Rényi index (both from k) and the twin bases α, β (from k and d), so work on spacetime torsion, Rényi entropy or (p,q)-numbers lands on the right hubs. Height s had no headline result on the map until Nov 29, when Brennan noticed it was linked to nothing. It now drives
+seven: the fused rungs, the height flow's two-loop number, whole rung steps only, e at every height, the rung sheet,
+solitons on the rungs, and the ℓp sum as a rung of Pythagoras (with p).
 
 | Dial | What turning it does | Drives (folders) |
 |---|---|---|
 | **k**, homothety | Moves the wall −1/k that every scaling shares. k = 0 is addition, 1 the circle operation, −1 "A or B". | hyperoperation-ladder, category-theory, mathlib-map, dial-point-processes, dial-survey, relativity, general-relativity, holographic-entropy-cube, tunnelling, rulecraft-history, semiring-audit, lee-yang, landscape |
 | **d**, curvature dial (derived reading: curvature −Δ/4) | Bends ∘ₖ into the plane law (a + b + k·ab)/(1 − d·ab). The sign of Δ picks the kind. | landscape, electromagnetism, gravity-from-theory, tunnelling, elliptic-modulus, force-reach, rulecraft-history §7, riemann/round3, conics |
-| **s**, height | Rung s of a law; leaves the (k, d) plane (dial audit §3). | fractional-rungs, height-flow (no headline result on the map yet) |
+| **s**, height | Rung s of a law; leaves the (k, d) plane (dial audit §3). | hyperoperation-ladder, height-flow, fractional-steps, fractional-rungs, rung-shape, solitons-rungs, named-functions |
 | **p**, ℓp exponent | Slides the shape from cross-polytope (1) through ball (2) to cube (∞). | shape-dial-survey (Lee–Yang on the ℓp ball, Bell's bound) |
 | **C**, cubic form (derived from k and d; drawn as a derived dial) | Slides round to triangle. Zero exactly for ellipses. | simplex, affine-sphere, shape-dial-survey |
 | **t**, odds | How strongly each element takes part. All t = 1 is the plain power set. | fractional-powerset-dials, fractional-powerset, dial-survey, dial-point-processes, decrement-paths, fractal-dials |
@@ -83,9 +84,9 @@ Which of these dials are fundamental, and which derived dials are built from the
 
 ## 3. How much of the work uses the fused operation
 
-![A bar split 16, 6, 8](figures/fig6-how-much-is-used.png)
+![A bar split 21, 6, 9](figures/fig6-how-much-is-used.png)
 
-*Figure 6. The 30 results of figure 2, sorted. Black: proved in Lean. Grey: checked. Light: partly proved.*
+*Figure 6. The 36 results of figure 2, sorted. Black: proved in Lean. Grey: checked. Light: partly proved.*
 
 Read it plainly. In the left block the operation does the work: the result is a statement about ∘ₖ or its corners. In
 the middle block the work is done by its extension (the plane law, or maps with different centres). In the right block
@@ -189,7 +190,8 @@ RH sits on Layer 1 (k = −1 folded over the prime cube gives 1/ζ) and Layer 2 
 
 ## Assumptions
 
-- The 30 results are the headline results of the folders named, read from their READMEs on Nov 26, 2026. Each status
+- The 36 results are the headline results of the folders named, read from their READMEs on Nov 26, 2026 (the six
+  height rows, and s on the fused-rungs row, on Nov 29). Each status
   ("proved in Lean", "checked", "partly proved") is the folder's own; this page re-checks none of them.
 - The sort into three groups is a judgement, made by one rule: does the result's statement or proof run through ∘ₖ (or
   its corners), through the plane law or composition of affine maps, or only through the dial as a label for a family?

@@ -1,6 +1,8 @@
 """The results on the dial map: one row per result, with the dials it uses, how it uses
 the fused operation, its status, how new it is, and the folder it lives in.
-Every row was read off that folder's README on Nov 26, 2026 (see README.md here)."""
+Every row was read off that folder's README on Nov 26, 2026 (see README.md here); the height rows
+were added Nov 29 from their own write-ups (height-flow, fractional-steps, e-every-height, the rung-sheet
+and solitons pages, named-functions)."""
 
 DIALS = [  # the seven primaries (dial audit, Nov 26): letter, name, colour
     ("k", "homothety k", "#1f77b4"),
@@ -27,7 +29,12 @@ DERIVED_KEYS = {"C": "cubic form"}
 #      in the write-up's own search (not a guarantee)
 RESULTS = [
     # --- uses the fused operation itself ---
-    ("Fused rungs: every rung's laws, all rungs at once", "k", "op", "lean", "reading", "hyperoperation-ladder"),
+    ("Fused rungs: every rung's laws, all rungs at once", "ks", "op", "lean", "reading", "hyperoperation-ladder"),
+    ("Height flow: two-loop number exactly 1/(3s); half-rungs split by the horn term", "s", "op", "checked", "new", "height-flow"),
+    ("Only whole rung steps stay real chances (no half step)", "s", "op", "checked", "new", "fractional-steps"),
+    ("e at every height: e_s = 1 + E^s(1), smooth in s", "s", "op", "checked", "reading", "fractional-rungs/e-every-height"),
+    ("Rung sheet: one smooth shape through every rung's unit curve", "s", "op", "lean", "reading", "rung-shape"),
+    ("Solitons: only a whole rung step turns exponentials into a soliton", "s", "op", "checked", "reading", "solitons-rungs"),
     ("∘₁ is the categorical product of partial functions", "k", "op", "lean", "known", "category-theory"),
     ("Every dial k ≠ 0 is one monoid; walls = quasispectrum; Jacobson radical", "k", "op", "lean", "reading", "mathlib-map"),
     ("Sugeno λ-measure and α-determinantal 'no point' law", "kt", "op", "lean", "reading", "dial-point-processes"),
@@ -56,6 +63,7 @@ RESULTS = [
     ("Hidden circle: α = 4G|Δ|, a short-range force at 1/3 gravity", "d", "pic", "partial", "known", "force-reach/new-force"),
     ("Rulecraft: Δ counts anchors; loop product b·c; clash count", "dq", "pic", "checked", "reading", "rulecraft-history"),
     ("Riemann round 3: barrier chain = Euler product; no road", "d", "pic", "checked", "known", "riemann/round3"),
+    ("Rung s of Pythagoras is the ℓp sum: p = 2^s", "sp", "pic", "checked", "reading", "named-functions"),
     ("Lee–Yang on the ℓp ball: real zeros iff n ≤ 1 + p²", "p", "pic", "partial", "new", "shape-dial-survey"),
     ("Bell's bound slides along p: 4 → 2√2 → 4", "p", "pic", "checked", "reading", "shape-dial-survey"),
     ("Cubic form: round to triangle; conics; affine spheres", "Cd", "pic", "checked", "known", "affine-sphere"),
