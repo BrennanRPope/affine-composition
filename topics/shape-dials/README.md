@@ -367,14 +367,16 @@ Gauss–Bonnet step above. Neither framing gives a new prediction there.
 
 *Figure 19. The string-theory sum over surfaces: one more hole, one more factor g_s².*
 
-### 7.4 Lead: twists and fluid flow (not run here)
+### 7.4 Twists and fluid flow (run in klein-flow)
 
 Brennan asked whether a twist yields a result in Navier–Stokes. From known work: on a twisted surface the fluid's
 vorticity has no global sign (it is a pseudo-scalar), so circulation stops matching the integral of vorticity ("Vortex
 dynamics on a Möbius strip", J. Fluid Mech. 2021; a Hamiltonian study of point vortices on the Klein bottle, 2022). The
 number of steady sweeping flows on a flat surface equals the first Betti number: 2 on the torus, 1 on the Klein bottle.
 2D flow stays smooth on any closed surface, and the open 3D problem is posed on ordinary untwisted space, so a twist does
-not bear on it directly. A simulation on the Klein bottle would be its own piece of work.
+not bear on it directly. The simulation was run on Nov 26 in [klein-flow](../klein-flow/README.md): decaying 2D
+turbulence ends as one vortex on the Klein bottle (24 of 24 runs) and as a band on the same-size torus (24 of 24). It is
+not a lead for the open problems.
 
 ## 8. The 120-cell: section 7's gluing one dimension up
 
