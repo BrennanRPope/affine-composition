@@ -1,0 +1,12 @@
+PASS W1 the strong coupling's scale steps compose by the law at k = 1 (q = alpha_before/alpha_after - 1), exactly, symbolic and numeric | q1=-0.1003, q2=-0.1857, q1∘q2=-0.267380, one step=-0.267380
+PASS W2 run down from the Planck mass, the chain's total q heads to -1 = -1/k: the wall, where the strong force becomes strong (Lambda_QCD) | alpha_s(MPl)=0.0191; q_total=-1.0000 when the coupling blows up at 142.5 MeV (closed form 142.5 MeV)
+PASS W3 of the 44.0 e-folds from Planck to proton, the chain to the wall supplies 45.9; the proton sits 1.9 e-folds above the wall | Planck→wall 45.90, wall→proton 1.88 (m_p/Λ = 6.58, one-loop Λ)
+PASS W4 one modest number sets the tiny one: alpha_s(MPl) ≈ 0.019 gives m_p/M_Pl = 7.7e-20; 10% more alpha_s at Planck makes it about 28 times bigger | ×28 for +10%; alpha_G = (m_p/M_Pl)² = 5.906e-39
+PASS W5 inputs still from outside on route W: alpha_s at one scale, the quark masses (thresholds), and m_p/Λ (a bound-state number, lattice QCD) | the law supplies the composition and the wall, not those three
+PASS H1 gravity's weakness is the proton helix's angle per Planck tick, squared: alpha_G = (m_p c² t_P / ħ)² | angle per tick 7.685e-20 rad; squared 5.906e-39
+PASS H2 the hole whose Hawking loop lasts exactly one proton helix turn weighs 1/(4 alpha_G) = 4.2e37 protons | M/m_p = 4.233e+37, about 7.08e+10 kg
+PASS H3 the hole's helix wound once round its Wick loop has phase 2S, so horizon area per radian is 2ħG/c³ for every Kerr–Newman hole (with energy M − 2ΩJ − ΦQ) | worst mismatch 4.4e-16 over 6 holes; this is Smarr's formula, known
+PASS H4 with the area step from winding-twist (4 ln 2 Planck areas per two-state step), G = c³ΔA/(4 ln 2 · ħ): G becomes 'area per quantum step' | ΔA = 7.243e-70 m²; but ΔA is only known in Planck areas, so this is a reading, not a value
+PASS H5 the two routes join (an identity, not a new fact): alpha_G = (m_p/Λ)² × e^(−2 × distance to the wall). Helix supplies the square, wall supplies the exponent | 43.4 × e^(−91.8) = 5.906e-39 (vs (m_p/M_Pl)² 5.906e-39; measured alpha_G 5.906e-39)
+
+10 of 10 pass
