@@ -1,0 +1,2 @@
+PASS H1 in Wick-rotated time the size grows from zero at the origin as L sin(tau/L) and reaches L with zero speed at the waist, where real time takes over as L cosh(t/L): the two join smoothly, so the start is a smooth point (no edge), not a bang | a(0) = 0; at the waist a = L and da = 0 on both sides
+PASS H2 a patch of fixed size ell on a circle of radius a bulges by ell^2/(8a): ten times bigger space, ten times flatter patch (the marshmallow) | bulge for a = 1, 10, 100, 1000: 1.2e-01, 1.3e-02, 1.3e-03, 1.3e-04
