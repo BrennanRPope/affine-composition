@@ -3,8 +3,7 @@
 > **Names:** some words or symbols on this page (fused, wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
 **DRAFT, Nov 28 2026. Not versioned, not proved in Lean.** Asked for by Brennan on a voice call, after asking whether superstring
-theory and M-theory are built on the round 36 result: "Okay, so these um, overlaps, I'd like to show the bridges between the
-different theories."
+theory and M-theory are built on the round 36 result: "For these overlaps, I'd like to show the bridges between the different theories."
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **9 of 9 pass** (about 100 s; numpy, scipy, sympy),
 numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) pb1 to pb8.

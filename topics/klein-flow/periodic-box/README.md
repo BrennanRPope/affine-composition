@@ -2,8 +2,7 @@
 
 > **Names:** some words or symbols on this page (wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../NAMING-COLLISIONS.md) says which meaning is in play.
 
-Nov 27, 2026. Asked for by Brennan, after the Klein bottle flow (`../README.md`): "Let's look at clay's periodic box and
-see if that is something we can dial our way to", then "If so, maybe we can transform ours from the working space" and
+Nov 27, 2026. Asked for by Brennan, after the Klein bottle flow (`../README.md`): "Let's look at Clay's periodic box and see if it is something we can dial our way to", then "If so, maybe we can transform ours from the working space" and
 "Does that make sense to you?"
 
 Checks: `checks.py` → `checks_output.txt` (**11 of 11 pass**, numpy and scipy, about 12 minutes). Runs: `wall.py` (height scan), `wall.py … joint` (same 2D

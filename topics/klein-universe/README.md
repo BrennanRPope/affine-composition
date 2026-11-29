@@ -4,8 +4,7 @@
 
 **DRAFT, Nov 27 2026. Not versioned, not proved in Lean.** Part of Affine Composition Theory. Asked for by Brennan:
 "Did we determine if reality was really a Klein bottle?" / "This is my hypothesis that I want to check". On a call the same
-evening he widened it to any twist of space, "Whether it's a Klein bottle or something else ... or a torsion to space ... that
-kind of explains why everything doesn't fit together quite the way we think", and asked to tie it to "this one clock", time itself.
+evening he widened it to any twist of space, "Whether it's a Klein bottle or something else ... or a torsion to space ... that might explain why everything doesn't fit together quite the way we think", and asked to tie it to "this one clock", time itself.
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **8 of 8 pass** (about 2 s; numpy, plus sympy for the
 exact spinor algebra), results in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/)

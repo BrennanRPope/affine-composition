@@ -1,7 +1,6 @@
 # DRAFT · One equation for the four jobs of the −1/k point (Nov 28, 2026)
 
-**DRAFT. Not versioned, not proved in Lean, not pushed.** Asked by Brennan on a voice call, Nov 28: "Let's look for an equation
-that we can kind of tie all of these different ideas together." His hunches for its shape: c in it, i in it, quantities from
+**DRAFT. Not versioned, not proved in Lean, not pushed.** Asked by Brennan on a voice call, Nov 28: "Let's look for an equation that ties all of these different ideas together." His hunches for its shape: c in it, i in it, quantities from
 quantum mechanics, something that shows "the axis of the helix", and "if we could get mass or energy in there too … but I'm not
 sure". Builds on `../tilt/` (arrow A9, speed limit S2), `../wick/` (W1 to W8), `../wick/hawking/` (H1 to H5) and
 `../wick/signature/`.

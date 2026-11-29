@@ -2,9 +2,7 @@
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../NAMING-COLLISIONS.md) says which meaning is in play.
 
-Asked by Brennan (voice call): "it's this idea of a number being represented by multiple dimensions and so that
-could mean all the different i think of the jet is kind of what we talked about as well maybe", and "there's just
-more structure to it i think than just velocity ... not just the first derivative".
+Asked by Brennan (voice call): "it's this idea of a number being represented by multiple dimensions ... I think the jet may be what we talked about as well", and "there's more structure to it, I think, than just velocity ... not just the first derivative".
 
 Follows `../river-rebuild/` (the river built on the velocity-line rule) and `../dimension-dial/`. Uses the jet
 layers from `../../jet-fields/`.

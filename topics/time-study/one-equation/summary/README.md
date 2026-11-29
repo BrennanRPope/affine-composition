@@ -109,7 +109,7 @@ Not unification of quantum mechanics and gravity: G and the scales still enter f
 
 ## What unification would still need
 
-Brennan asked, Nov 28: "Why is this not a unification of QM and GE? What would it need?"
+Brennan asked, Nov 28: "Why is this not a unification of QM and GR? What would it need?"
 
 **Why not yet.** Gravity goes into the equation instead of coming out of it. The gravity it touches, Hawking's temperature, is
 quantum fields on a curved spacetime that is still classical. That bridge is known physics (Hawking 1975, Unruh 1976,

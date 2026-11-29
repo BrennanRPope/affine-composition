@@ -2,15 +2,14 @@
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 27 2026.** Part of Fused Hyperoperation Algebra. Asked for by Brennan: "We might show that navier stokes
-really is 2D, but that the flows are two intersecting planes", then "remember we found some stable vortex stretching
+**DRAFT, Nov 27 2026.** Part of Fused Hyperoperation Algebra. Asked for by Brennan: "We might show that Navier–Stokes really is 2D, but that the flows are two intersecting planes", then "remember we found some stable vortex stretching
 in the Klein bottle work" and "The idea that reality itself is twisted might be a good tack". Round 2 (section 8):
-"On navier stokes it might be three orthagonal planes". Round 3 (section 9): Brennan said yes to looking for a limit on how
+"On Navier–Stokes it might be three orthogonal planes". Round 3 (section 9): Brennan said yes to looking for a limit on how
 fast two planes can feed each other's spin. Round 4 (section 10): "What if there was a limit because we are only looking at
 a cross section of the real three dimensional behavior", then yes to testing whether a 3D view of a 4D flow is limited. Round 5 (section 11): "Let's look for a counter example where it
 clearly blows up in certain situations", with a dial from gravity's collapse to real flow. Round 6 (section 12): yes to building a solver with a wall, to try the
 one setup where Euler blow-up is proved, with the same dial. Round 7 (section 13): "I wanted the viscosity on the sticky wall", to
-investigate the "nothing in the box" result more, then "turn the dial of stickiness down to lower and lower". Round 8 (section 14):
+investigate the "nothing in the box" result more, then "turn the dial of stickiness lower and lower". Round 8 (section 14):
 "Try the NS candidate", to see whether our box test would catch the known Navier–Stokes candidate. Round 9 (section 15):
 "What if you have two planes with the same starting conditions and then they are pushed closer and closer together?",
 "Parallel planes", "The planes should be able to talk to each other via composition", and "I think they should be very
@@ -413,8 +412,7 @@ exact for the pattern found, and the eigenproblem gives the strongest such patte
 grids close in on the exact blow-up time. As push-back rises the closing-in weakens, and at real flow it is gone on both
 starts we can resolve.** That matches the known picture. It is not a counterexample, and it is not a new lead toward one.
 
-**The question.** Brennan: "Let's look for a counter example where it clearly blows up in certain situations", "If we can
-find all the places it could blow up and prove that it doesn't that could also work", and "If we could turn a dial and use
+**The question.** Brennan: "Let's look for a counter example where it clearly blows up in certain situations", "If we can find all the places it could blow up and prove that it doesn't, that could also work", and "If we could turn a dial and use
 the 'constant flow' of gravitational acceleration turning into black holes and then show same things happen in velocities
 when mapped back".
 
@@ -609,8 +607,7 @@ stickiness down switches the growth back on. On a perfectly slippery wall with v
 then levels off.
 
 Brennan's words: "I wanted the viscosity on the sticky wall", to see whether the "nothing in the box" result can be
-investigated more, then "turn the dial of stickiness down to lower and lower ... then kind of just move the walls away or
-make them permeable or semi permeable". This round is the first step of that plan.
+investigated more, then "turn the dial of stickiness lower and lower ... then move the walls away or make them permeable or semi-permeable". This round is the first step of that plan.
 
 **Setup (ours, built from known pieces).**
 
@@ -790,8 +787,7 @@ far energy drifts at k = 0.*
 sharply.** By t ≈ 1.5 on 128³ the spin direction flips completely from one grid plane to the next. One plane alone keeps
 its twist level while its spin doubles. **Not a lead yet:** whether the twist truly runs away needs finer grids.
 
-Brennan's words: "let's set up the problem like a 3D video. Each plane needs to be connected to the other by reason a pixel
-should show up on one line if it left the other at the same point", then "Yes" to making the video.
+Brennan's words: "let's set up the problem like a 3D video. Each plane needs to be connected to the other, by the reasoning that a pixel should show up on one line if it left the other at the same point", then "Yes" to making the video.
 
 **The connection rule is already in the equations.** "What leaves one plane at a point shows up on the next plane at the same
 point" is incompressibility: whatever spreads out of a plane's flow must flow into its neighbours there. It keeps the frames

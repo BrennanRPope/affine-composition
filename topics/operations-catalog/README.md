@@ -1,6 +1,6 @@
 # Operations catalog: the moves we keep using, and what to call them
 
-*Nov 25, 2026. Brennan asked (timeline, voice): "If there's any other basic operations like this one that we're using that don't have coined names of their own, I'd like to know. They're basically combinations of functions. I would like to be able to start using the shorthand version of them." And: "the shifting and bending and the different dialing, using of the dials. What could be operations?"*
+*Nov 25, 2026. Brennan asked (timeline, voice): "If there are any other basic operations like this one that we're using that don't have coined names of their own, I'd like to know. They're basically combinations of functions. I'd like to start using the shorthand versions of them." And: "the shifting and bending and the different ways of using the dials. What could be operations?"*
 
 Checks: `checks.py` → `checks_output.txt`, **33 of 33 pass** (mpmath). Usage counts: `count_uses.py` → `count_uses_output.txt`, `counts.json`. Pictures: `figures.py` → `figures/`, one per operation. No Lean file is added here; every identity checked below is either already in the library (cited by theorem name) or one line of algebra.
 

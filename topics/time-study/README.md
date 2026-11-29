@@ -2,7 +2,7 @@
 
 **DRAFT. Not versioned, not proved in Lean, not pushed.** Asked by Brennan on Nov 28: study "all the different angles around what
 time could be", the helix as "a direction, a way you could go", and whether one shared time axis still works for something moving:
-"if it doesn't, then let's figure out why, 'cause we know it works."
+"if it doesn't, then let's figure out why, because we know it works."
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **8 of 8 pass** (seconds; numpy, sympy), numbers in
 [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) ts1 to ts4.

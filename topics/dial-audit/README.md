@@ -4,8 +4,7 @@
 
 *Nov 26 2026; update note Nov 29.* Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
 Asked for by Brennan (voice, Nov 26): "we should probably look at the other dials to make sure they really are
-fundamental ... what if one is like curvature we found is really K and D together", and "make sure it's really a new
-dial in as rigorous a way as you can do ... I only want to add things, and I also don't want things to be treated as
+fundamental ... what if one, like the curvature we found, is really k and d together", and "make sure it's really a new dial, in as rigorous a way as you can ... I only want to add things, and I also don't want things to be treated as
 fundamental if they really are derived."
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **37 of 37 pass** (sympy, numpy, scipy,

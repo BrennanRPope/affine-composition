@@ -33,7 +33,7 @@
 
 ## Two rungs, one per direction
 
-Brennan's follow-up on the call: "maybe it's like two different dials that we have been kind of turning at the same rate". So give each direction its own rung n₁, n₂, read each as a count (1 + cos(πn), the Euler number of an n-sphere slid), and multiply.
+Brennan's follow-up on the call: "maybe it's two different dials that we have been turning at the same rate". So give each direction its own rung n₁, n₂, read each as a count (1 + cos(πn), the Euler number of an n-sphere slid), and multiply.
 
 **What works.**
 - **The law does multiply counts, exactly.** count₁ × count₂ − 1 = a + b + ab, with a and b the reduced counts, at every setting, whole or not (C14). So "two rungs multiplied" and "the law on reduced numbers" are the same thing.

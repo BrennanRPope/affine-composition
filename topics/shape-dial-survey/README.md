@@ -1091,7 +1091,7 @@ only place one is needed, because the step identity carries everything below it.
 
 ### N3, pendulum. The pendulum picture against the Lee–Yang work
 
-Asked for by Brennan (Nov 27): "Let's work on the pendulum picture here and then try to translate to Lee yang", sent here
+Asked for by Brennan (Nov 27): "Let's work on the pendulum picture here and then try to translate it to Lee–Yang", sent here
 from the elliptic thread, which worked out the pendulum (`../elliptic-modulus/` section 7). That thread proposed three ideas
 to test. Checks: `pendulum_leeyang_check.py` → `pendulum_leeyang_check_output.txt`, `pendulum_leeyang_check.json`, **13 of
 13 pass** (mpmath 30 digits, 90 for the p-ball zeros; the dial gas data are the torus counts and Fisher zeros already in

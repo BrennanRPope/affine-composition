@@ -12,7 +12,7 @@ A correction to the earlier answer (my own words in the project chat): "the pull
 fail. Spin–orbit locking doesn't need a one-signed pull; Schnittman's couplings aren't ferromagnetic. Between primes
 the pull is exactly zero. Between zeros there is a pull, and it is one-signed (they repel).
 
-Task (Brennan, Nov 27): "Why not? Try applying spin orbit resonance to rh and tell me where it doesn't fit."
+Task (Brennan, Nov 27): "Why not? Try applying spin–orbit resonance to RH and tell me where it doesn't fit."
 
 ## The mechanism being applied
 

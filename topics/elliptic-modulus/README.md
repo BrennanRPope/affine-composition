@@ -4,8 +4,7 @@
 
 **DRAFT, Nov 26 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra (repo: fused-hyperoperation-algebra).
 Asked for by Brennan (timeline, Nov 26, voice): work on the elliptic functions lead reopened in
-[`closed-leads-fresh-look/`](../closed-leads-fresh-look/) (F3), and "just explore … just trying out the model and maybe seeing if
-there's anything that comes of it, that just looks promising as a feature … of the model", "that might be useful in other areas".
+[`closed-leads-fresh-look/`](../closed-leads-fresh-look/) (F3), and "just explore … try out the model and maybe see if anything comes of it that looks promising as a feature … of the model", "that might be useful in other areas".
 So this page plays with the model one parameter off the plane dial and reports what came out, each finding judged on its own.
 Builds on F3, [`elliptic/`](../elliptic/) (Tate's curve, the node), [`named-functions/`](../named-functions/) (generators,
 heights, the hypernatural logarithm), [`height-flow/`](../height-flow/) (the fingerprint), [`corner-weights/`](../corner-weights/).

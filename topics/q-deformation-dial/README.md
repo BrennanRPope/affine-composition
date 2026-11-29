@@ -7,7 +7,7 @@ correction term is exactly the line law, so no q-deformation with number-valued 
 dial's d does have a known home: it switches on a **second base**, and the plane law is the addition law of
 (p,q)-numbers (twin-basic numbers; Chakrabarti and Jagannathan 1991), with d = 0 exactly when one base is 1.
 
-Asked by Brennan (Nov 27, 05:02Z): "Let's prove that the plane dial's d is Hoffman ihara's q-deformation." The
+Asked by Brennan (Nov 27, 05:02Z): "Let's prove that the plane dial's d is Hoffman–Ihara's q-deformation." The
 statement turned out false, so this page proves what is true instead. It follows `cube-weighting-names/`, which named
 k^(m−1) as the weight-k quasi-shuffle and left this as its next test.
 

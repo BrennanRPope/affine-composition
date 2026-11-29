@@ -157,7 +157,7 @@ quantum states and curved geometry are already known to be the same thing.
 
 # Second pass (Nov 25, evening): following it deeper
 
-Brennan: "Whoa that is a great find!!! Follow it deeper." Checks: `checks2.py` → `checks2_output.txt` (32/32 pass),
+Brennan: "Whoa, that is a great find! Follow it deeper." Checks: `checks2.py` → `checks2_output.txt` (32/32 pass),
 helpers in `checks_lib.py`. Pictures: `figures2.py` → figures 7–12. Still DRAFT.
 
 ## The result in plain words

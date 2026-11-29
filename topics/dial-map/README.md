@@ -5,8 +5,7 @@
 *Nov 26 2026.* Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
 Asked for by Brennan: one map of the dials and the results each one drives, to answer two questions from the night
 before: is the fused algebra really used, and how did Rulecraft turn into a math lead. He then added: "I want the map to
-sell the theory to me in terms of how set and category theory order the mathematical landscape", and "please sell it
-in real benefits, not over promises".
+sell the theory to me in terms of how set and category theory order the mathematical landscape", and "please sell it in real benefits, not overpromises".
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **16 of 16 pass** (sympy, with a 30-digit
 polish). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/). The list of results is one file,
 [`results.py`](results.py), read off each folder's README on Nov 26. Nothing new is proved here: this page is a map.
@@ -161,7 +160,7 @@ numbers.
 
 ## 8. Neighbours: finding associated work on the map (DRAFT, Nov 26)
 
-Brennan: "this is how i feel like the map will be most useful is to be able to find associated work". Every problem placed on the map gets a short **Neighbours** table: the other problems on the same layer with the same shape of statement. Proved neighbours come first, because those are the ones we can learn a method from; then false ones, because they rule methods out; then open ones.
+Brennan: "I feel the map will be most useful for finding associated work". Every problem placed on the map gets a short **Neighbours** table: the other problems on the same layer with the same shape of statement. Proved neighbours come first, because those are the ones we can learn a method from; then false ones, because they rule methods out; then open ones.
 
 | Column | What goes in it |
 |---|---|

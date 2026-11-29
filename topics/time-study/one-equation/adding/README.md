@@ -1,7 +1,7 @@
 # DRAFT · Does the law force amplitudes to add? (Nov 28, 2026)
 
 **DRAFT. Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28, after `../quantum/` said the law gives the multiplying
-but not the adding: "That would be quite an insight if that were true", "It's the goiest kind of go", and "Order does matter".
+but not the adding: "That would be quite an insight if that were true"; he gave it the strongest go-ahead and added "Order does matter".
 Builds on `../quantum/` (Q4, Q7), `../../../spin-i-tie/interference-law/`, `../../../spin-i-tie/matrix-law/` and `helix-two-axes/`.
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **5 of 5 pass** (seconds; numpy, sympy). Numbers in

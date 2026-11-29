@@ -6,9 +6,8 @@
 fused-hyperoperation-algebra). The algebra supplies the circle operation a ∘ₖ b = a + b + k·ab (called mult-add before
 1.0); the theory supplies the shapes and dials. The hypersphere is the round setting of the ℓp exponent, **p = 2**
 (between the cross-polytope at p = 1 and the cube at p = ∞).
-Asked for by Brennan on a call: "that hypersphere, that is the what I'd like to look and see if we can derive all of
-the fundamental laws from", and whether polar coordinates are simpler on a hypersphere than on the other shapes. He
-added: "I think I and pie both would be easier to derive that way", and then said yes to adding e.
+Asked for by Brennan on a call: "that hypersphere is what I'd like to look at, to see if we can derive all of the fundamental laws from it", and whether polar coordinates are simpler on a hypersphere than on the other shapes. He
+added: "I think i and π would both be easier to derive that way", and then said yes to adding e.
 
 Builds on `polar-coordinates/` and `polar-recast/` and does not repeat them; compares with `why-i/e-i-pi/` (the k route
 to e, i and π: chaining small steps of the circle operation at homothety k). Checks: `checks.py` → `checks_output.txt`, **57 of 57 pass** (numpy, scipy). Pictures:
