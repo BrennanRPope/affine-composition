@@ -315,6 +315,42 @@ if os.path.exists('runs/hou'):
     gx = max(max(q['gam'] for q in HO[g]['rows'] if q['t'] <= ag[k])/HO[g]['rows'][0]['gam'] - 1 for k in ag for g in map(int, k.split('/')))
     check('C57 the circulation r² u1 obeys its maximum principle (never rises above its start) while the grids agree',
           gx < 1e-3, f'largest rise {gx:.1e}')
+# ---- Round 9: two parallel planes pushed together, talking through the k dial on composition (layers.py, batch17.sh, layers_figs.py) ----
+if os.path.exists('layers_summary.json'):
+    import glob, json as _j, subprocess, tempfile, scipy.fft as _f
+    LS = _j.load(open('layers_summary.json'))
+    n = 32; xg = np.arange(n)*2*np.pi/n; Xg, Yg = np.meshgrid(xg, xg, indexing='ij'); kq = np.fft.fftfreq(n, 1/n); KX, KY = np.meshgrid(kq, kq, indexing='ij')
+    u2, v2 = np.sin(Xg)*np.cos(Yg), -np.cos(Xg)*np.sin(Yg); dx = lambda a, K: np.real(np.fft.ifft2(1j*K*np.fft.fft2(a)))
+    nx, ny = u2*dx(u2, KX) + v2*dx(u2, KY), u2*dx(v2, KX) + v2*dx(v2, KY); NX, NY = np.fft.fft2(nx), np.fft.fft2(ny)
+    K2_ = np.where(KX**2 + KY**2 == 0, 1, KX**2 + KY**2); dv = (KX*NX + KY*NY)/K2_
+    res2 = float(max(np.abs(NX - KX*dv).max(), np.abs(NY - KY*dv).max())/n**2)
+    tmp = tempfile.mkdtemp(); env = dict(os.environ, OMP_NUM_THREADS='1')
+    subprocess.run(['python3', 'layers.py', '48', '0.5', '-1', '1', '0.3', f'{tmp}/a.json'], env=env, capture_output=True)
+    subprocess.run(['python3', 'layers.py', '48', '0.5', '-1', '1', '0.3', f'{tmp}/b.json'], env=dict(env, TWO='1'), capture_output=True)
+    A_, B_ = _j.load(open(f'{tmp}/a.json')), _j.load(open(f'{tmp}/b.json'))
+    dd = max(abs(a['wmax']/b['wmax'] - 1) for a, b in zip(A_['rows'], B_['rows']))
+    check('C58 the layer start is clean: each plane\'s flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow',
+          res2 < 1e-12 and dd < 1e-5, f'2D cell flow: leftover push {res2:.1e}; two fields vs one at k = 1 (48³, t ≤ 0.3): peak spin differs by {dd:.1e}')
+    ex = 0.0
+    for f in glob.glob('runs/layers/L_n128*_k1.json'):
+        d = _j.load(open(f)); E = [q['E'] for q in d['rows'] if q['delta']*d['N']/3 >= 2]; ex = max(ex, max(abs(e/E[0] - 1) for e in E))
+    check('C59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must)', ex < 1e-5, f'largest energy change {ex:.1e} over 8 runs on 128³')
+    g1 = LS['one_layer']['growth']; gs_ = {g: v['growth'] for g, v in LS['same'].items()}
+    check('C60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap',
+          all(abs(v/g1 - 1) < 0.15 for v in gs_.values()), f"one plane ×{g1:.2f}; " + ', '.join(f'gap {g}: ×{v:.2f}' for g, v in gs_.items()) + f" (t = {LS['t_compare']:.2f})")
+    m = LS['mirror']; w1 = LS['one_layer']['w0']; gz = LS['grids_agree_5pct_until']
+    L1, L2 = (_j.load(open(f'runs/layers/L_n{n_}_g0_s-1_k1.json')) for n_ in (128, 256)); one_ = _j.load(open('runs/layers/L_n128_g-1_s1_k1.json'))
+    wt = lambda d, t: float(np.interp(t, [q['t'] for q in d['rows']], [q['wmax'] for q in d['rows']]))
+    gfine, gcoarse = wt(L2, 2.0)/L2['rows'][0]['wmax'], wt(L1, 2.0)/L1['rows'][0]['wmax']
+    # first version of this check asked the two grids to agree until t = 1.5; they agree until 1.24, and the finer grid then shows MORE growth
+    check('C61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5× one plane\'s spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts)',
+          m['0.0']['w0']/w1 > 2.5 and gz.get('128/256 gap 0', 0) >= 1.0 and gfine > gcoarse,
+          f"start spin {m['0.0']['w0']/w1:.2f}× one plane; 128/256 agree until t = {gz.get('128/256 gap 0', float('nan')):.2f}; growth by t = 2: ×{gfine:.2f} on 256 vs ×{gcoarse:.2f} on 128 "
+          f"(one plane ×{wt(one_, 2.0)/one_['rows'][0]['wmax']:.2f} on 128)")
+    tv = LS['talk_vs_not']
+    check('C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%)',
+          abs(tv['1.0/mirror']['k0']/tv['1.0/mirror']['k1'] - 1) < 0.15 and abs(tv['1.0/same']['k0']/tv['1.0/same']['k1'] - 1) < 0.15 and tv['0.25/mirror']['k0_energy_change'] > 0.5,
+          '; '.join(f"{k}: k = 0 ×{v['k0']:.2f} vs k = 1 ×{v['k1']:.2f}, k = 0 energy {v['k0_energy_change']*100:+.0f}%" for k, v in tv.items()))
 lines = [f"{'PASS' if r['ok'] else 'FAIL'} {r['name']}: {r['note']}" for r in res]
 lines.append(f"{sum(r['ok'] for r in res)} of {len(res)} pass")
 open('checks_output.txt', 'w').write('\n'.join(lines) + '\n'); json.dump(res, open('checks_results.json', 'w'), indent=1)

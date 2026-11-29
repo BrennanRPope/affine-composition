@@ -1,0 +1,3 @@
+t=0.53 E=0.02974 wmax=5.50 uz=0.575 delta*kmax=9.36 39s
+t=1.11 E=0.04756 wmax=8.80 uz=2.015 delta*kmax=2.95 93s
+done 128 0.25 -1.0 0.0 t_end 1.603 unresolved (delta*kmax < 1) 183s

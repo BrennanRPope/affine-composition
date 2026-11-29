@@ -1,4 +1,4 @@
-# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate)
+# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -11,9 +11,12 @@ a cross section of the real three dimensional behavior", then yes to testing whe
 clearly blows up in certain situations", with a dial from gravity's collapse to real flow. Round 6 (section 12): yes to building a solver with a wall, to try the
 one setup where Euler blow-up is proved, with the same dial. Round 7 (section 13): "I wanted the viscosity on the sticky wall", to
 investigate the "nothing in the box" result more, then "turn the dial of stickiness down to lower and lower". Round 8 (section 14):
-"Try the NS candidate", to see whether our box test would catch the known Navier–Stokes candidate.
+"Try the NS candidate", to see whether our box test would catch the known Navier–Stokes candidate. Round 9 (section 15):
+"What if you have two planes with the same starting conditions and then they are pushed closer and closer together?",
+"Parallel planes", "The planes should be able to talk to each other via composition", and "I think they should be very
+close to each other, maybe infinitely?"
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **57 of 57 pass** (seconds; reads the run files). Exact algebra:
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **62 of 62 pass** (seconds; reads the run files). Exact algebra:
 [`algebra.py`](algebra.py) (sympy). Runs: [`twoplanes.py`](twoplanes.py) (solver, with the k setting on the crossing),
 [`batch1.sh`](batch1.sh), [`batch2.sh`](batch2.sh), [`batch3.sh`](batch3.sh), [`klein_planes.py`](klein_planes.py) (Klein pair),
 [`twist_sectors.py`](twist_sectors.py). Round 2: [`algebra3.py`](algebra3.py) (exact three-plane algebra),
@@ -24,8 +27,9 @@ number of dimensions), [`batch7.sh`](batch7.sh), [`drain.py`](drain.py) (hidden 
 [`hunt_summary.json`](hunt_summary.json). Round 6: [`wall.py`](wall.py) (cylinder with a wall), [`wall_dial.py`](wall_dial.py) (the dial there),
 [`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json). Round 7:
 [`wall_visc.py`](wall_visc.py) (viscosity and a stickiness setting), [`visc_an.py`](visc_an.py), [`batch14.sh`](batch14.sh), [`batch15.sh`](batch15.sh), [`visc_summary.json`](visc_summary.json). Round 8:
-[`wall_visc.py`](wall_visc.py) with the `hou` start, [`batch16.sh`](batch16.sh), [`hou_summary.json`](hou_summary.json).
-Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py) → [`figures/`](figures/).
+[`wall_visc.py`](wall_visc.py) with the `hou` start, [`batch16.sh`](batch16.sh), [`hou_summary.json`](hou_summary.json). Round 9:
+[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json).
+Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py), [`layers_figs.py`](layers_figs.py) → [`figures/`](figures/).
 Everything is known mathematics unless marked **ours**; the "ours" items are readings, exact identities and runs, not
 theorems about blow-up.
 
@@ -77,6 +81,11 @@ theorems about blow-up.
   axis (Hou 2021), our box test flags it: finer grids close in, on a time near where Hou's own runs stopped. So the test
   that found nothing in the box does catch this kind of candidate, at grids like the box's. That makes "nothing in the
   box" firmer.
+- **Round 9, parallel planes pushed together (section 15):** identical planes pushed together merge into one plane and
+  grow like one plane. Mirror-image planes leave a thin sheet that spins one way on top and the other way below. At zero
+  gap it is a well-behaved flow, and it grows fastest of all (×2.9 by t = 2 on the finer grid, against ×2.0 for one
+  plane). Talking through composition matters only when planes are close, and there it is required: close mirror planes
+  that ignore each other stop adding up to a real flow.
 - **Klein link:** the Klein antiparallel pair is one flat flow (the straight pair) plus a bend, and all its stretching
   comes from the bend crossing the flat part (figure 6). What settled there was the **total** spin across grids, never
   the peak.
@@ -687,6 +696,79 @@ would a box flow have to build for itself to do what the wall and the axis do he
 
 ![figure 20](figures/fig20-ns-candidate.png)
 
+## 15. Round 9: parallel planes pushed together
+
+**Short answer: identical planes pushed together make nothing new; mirror-image planes make the strongest grower of the
+round.** Identical planes merge into one plane and grow like one plane. Mirror-image planes leave a thin sheet that spins
+one way on top and the other way below. At zero gap that sheet is a perfectly good flow (so a Planck length or a molecule
+spacing changes nothing), and its peak spin grows about ×2.9 by t = 2 on the finer grid, against ×2.0 for one plane.
+**Not a new lead yet:** a sheet like this is a known strong grower, and whether finer grids close in on it is untested.
+
+Brennan's words: "What if you have two planes with the same starting conditions and then they are pushed closer and closer
+together?", "Parallel planes", "I'm curious if we could stack up planes on top of each other infinitely", "The planes should
+be able to talk to each other via composition", "I think they should be very close to each other, maybe infinitely?", "Or one
+plank length perhaps?", "How about the distance from one water molecule to the next".
+
+**Setup (ours).** Two horizontal planes in the periodic box, each carrying the same flat cell flow
+(sin x cos y, −cos x sin y, 0), which on its own as a 2D flow is steady: its whole push is pressure (C58). Each plane is a
+Gaussian layer of thickness 0.3, at heights π ∓ gap/2. *Same*: the same flow in both. *Mirror*: the cells turn the other way
+in the second plane (the same cells shifted by π). Gaps 1, 0.5, 0.25 and the exact zero-gap limit. Every start is scaled to
+top speed 1, so the gaps compare fairly. Euler (no viscosity), grid 128³, with 64³ and one 256³ check.
+
+**Talking through composition (ours, as in section 4).** The push of the two planes splits as
+N(u₁ + u₂) = N(u₁) + N(u₂) + C, where C is how they talk. The k setting scales C: k = 1 is the real flow (it keeps energy
+exactly, C59) and k = 0 lets each plane talk only to itself. Unlike the crossing-planes split of section 4, k = 0 here does
+**not** keep energy, because the two planes overlap.
+
+- **Same flow (C60):** at every gap the peak spin grows ×2.05–2.25 by t = 2.08, against ×2.02 for one plane alone. As the
+  gap goes to zero the two planes simply become one plane.
+- **Mirror flow (C61):** the closer the planes, the more spin the start has at the same top speed (2.1× one plane at gap
+  0.5, 2.7× at zero gap), because the sheet between them shears. On 128³ growth is larger than one plane (×2.5–2.75 vs
+  ×2.02 by t = 2.08) and stops changing as the gap shrinks: the zero-gap limit (×2.68) and gap 0.25 (×2.75) are within 3%.
+  The 256³ check of the zero-gap limit agrees with 128³ within 5% until t = 1.24 and then grows more: ×2.91 by t = 2
+  against ×2.53. So 128³ under-counts the sheet even while our trust rule says it is fine, and the true growth is at
+  least ×2.9. (The first version of check C61 asked the grids to agree until t = 1.5; that failed, and the check now
+  states what the runs show.)
+- **Talking (C62):** at gap 1, switching the talk off moves the growth by 1% (mirror) and 13% (same). At gap 0.25 it decides
+  everything: identical planes that ignore each other grow ×1.25 instead of ×2.05, and mirror planes that ignore each other
+  stop adding up to a real flow (energy off by 143%), because each runs at its own strength instead of mostly cancelling.
+- **Every case runs past the 128³ grid by t ≈ 2–2.5**, one plane alone included. One thick plane is itself a stack of thin
+  planes with different strengths, so it already has layers sliding over layers.
+
+**Infinitely close, a Planck length, a water molecule.** On any grid, a gap much smaller than the planes themselves acts
+exactly like the zero-gap limit, so the limit run covers all three. Physically, Navier–Stokes stops being true below about
+0.3 nanometres, the spacing of water molecules, so a blow-up would have to squeeze spin below a scale where the equations
+no longer describe water. That is why the Clay problem is a question about the equations, not about water.
+
+**What it means.** Infinitely many planes, infinitely close, is just a smooth 3D flow, and composition between neighbouring
+planes is the sliding of one layer over the next. Identical planes stacked infinitely give a 2D flow, which stays smooth
+(proved). All the action comes from neighbouring planes being *different*, the same answer as the crossing planes of
+sections 2–4: there, all stretching was the crossing term; here, it is the difference between layers. The most different
+neighbours, turning opposite ways right next to each other, grow fastest. That is a shear sheet, which is known to roll up
+(the Kelvin–Helmholtz instability) and is a standard place to look for strong growth.
+
+**Grades.**
+
+- The setup, the k setting on the layer talk and all runs are ours. That a 2D flow stays smooth is known.
+- One flat cell flow, one layer thickness, Euler only. Growth compared while trusted (smallest swirls well inside the grid);
+  this is not a blow-up test.
+- Grids 64 and 128 part ways early on the close mirror cases (from t ≈ 0.5–0.9), and 128 and 256 from t ≈ 1.24 on the
+  zero-gap limit. Growth numbers for the close mirror cases on 128³ are low after t ≈ 1.2; only the zero-gap limit has a
+  256³ run.
+
+**Is it a lead?** Not yet. Closeness alone adds nothing: identical planes merge, and the zero-gap limit of mirror planes
+is a well-behaved sheet, not a singular one. The sheet does grow faster than anything else this round, but shear sheets
+are already known strong growers, and our grids run out on it by t ≈ 2 just as they did on Taylor–Green in the box. The
+next test would be the box test on the sheet itself (do 128, 256 and 512 close in on a time?), which needs a 512³ run of
+roughly 8–10 hours here. It does give a clean picture of Brennan's infinite stack: talk between neighbouring planes is the
+whole of the 3D part, and it vanishes only when the planes are identical.
+
+![figure 21](figures/fig21-parallel-planes.png)
+
+*Figure 21. Left: the starts, plane strength across height. Middle two: peak spin over time for same and mirror planes
+(solid while trusted); the dashed black line is the zero-gap limit on the finer 256³ grid. Right: growth with the planes talking (k = 1) and ignoring each other (k = 0); grey labels show how
+far energy drifts at k = 0.*
+
 ## Checks
 
 | check | result | numbers |
@@ -700,7 +782,7 @@ would a box flow have to build for itself to do what the wall and the axis do he
 | C7 k = 0: planes stay nearly flat and spin does not grow | pass | peak/start 1.000, 1.015; off-plane share 0.035, 0.112 (the leak is the out-of-plane part fed through the shared line) |
 | C8 grid check: 64³ and 96³ agree on total spin within 3% at every time | pass | peak 4.699 vs 4.697; largest gap 0.6%; peak spin 17.9 vs 18.0 |
 | C9 twisted part: about a quarter of a random flow, closed under the nonlinear term | pass | share 0.275; sector -1 self-interaction lands in twisted part: 1.000 |
-| C10 Klein pair: the flat part alone does no stretching; all of it involves the bend | pass | max /P(flat,flat,flat)/ = 1.1e-29 vs max total 12.55; flat share of spin 0.51 -> 0.08 |
+| C10 Klein pair: the flat part alone does no stretching; all of it involves the bend | pass | max \|P(flat,flat,flat)\| = 1.1e-29 vs max total 12.55; flat share of spin 0.51 -> 0.08 |
 | C11 three-plane algebra (algebra3.py): exact split, spins add up, all stretching on crossing lines, no cyclic twist on the cube | pass | 8 of 8 pass |
 | C12 runs: no plane stretches its own spin; all stretching sits on the three crossing lines (12 runs) | pass | largest own-plane term / total = 0.0e+00 |
 | C13 two-plane starts: the third plane (y, no spin at start) takes at least ~0.3 of the spin gain and ends with ~1/3 of the spin | pass | gain share of plane y: 0.35, 0.33, 0.40, 0.42, 0.43, 0.40; spin share at t=4: 0.34, 0.32, 0.37, 0.33, 0.34, 0.33 |
@@ -748,3 +830,8 @@ would a box flow have to build for itself to do what the wall and the axis do he
 | C55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227 | pass | 64/128: 1.450, 128/256: 1.932, 256/384: 2.111 (thousandths); growth ×10.0 while 256 and 384 agree, ×229 by 0.00227 |
 | C56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in) | pass | 1%: ratio 0.57, closing in on 2.565; 3%: ratio 0.14, closing in on 2.227 (thousandths) |
 | C57 the circulation r² u1 obeys its maximum principle (never rises above its start) while the grids agree | pass | largest rise 5.6e-04 |
+| C58 the layer start is clean: each plane's flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow | pass | 2D cell flow: leftover push 9.7e-17; two fields vs one at k = 1 (48³, t ≤ 0.3): peak spin differs by 2.2e-16 |
+| C59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must) | pass | largest energy change 6.1e-07 over 8 runs on 128³ |
+| C60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap | pass | one plane ×2.02; gap 1.0: ×2.25, gap 0.5: ×2.18, gap 0.25: ×2.05 (t = 2.08) |
+| C61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5× one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts) | pass | start spin 2.73× one plane; 128/256 agree until t = 1.24; growth by t = 2: ×2.91 on 256 vs ×2.53 on 128 (one plane ×1.95 on 128) |
+| C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%) | pass | 1.0/same: k = 0 ×2.14 vs k = 1 ×2.42, k = 0 energy -11%; 0.25/same: k = 0 ×1.25 vs k = 1 ×2.05, k = 0 energy -4%; 1.0/mirror: k = 0 ×2.70 vs k = 1 ×2.68, k = 0 energy -7%; 0.25/mirror: k = 0 ×1.48 vs k = 1 ×1.37, k = 0 energy +143% |

@@ -283,5 +283,30 @@
   "name": "C57 the circulation r\u00b2 u1 obeys its maximum principle (never rises above its start) while the grids agree",
   "ok": true,
   "note": "largest rise 5.6e-04"
+ },
+ {
+  "name": "C58 the layer start is clean: each plane's flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow",
+  "ok": true,
+  "note": "2D cell flow: leftover push 9.7e-17; two fields vs one at k = 1 (48\u00b3, t \u2264 0.3): peak spin differs by 2.2e-16"
+ },
+ {
+  "name": "C59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must)",
+  "ok": true,
+  "note": "largest energy change 6.1e-07 over 8 runs on 128\u00b3"
+ },
+ {
+  "name": "C60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap",
+  "ok": true,
+  "note": "one plane \u00d72.02; gap 1.0: \u00d72.25, gap 0.5: \u00d72.18, gap 0.25: \u00d72.05 (t = 2.08)"
+ },
+ {
+  "name": "C61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5\u00d7 one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts)",
+  "ok": true,
+  "note": "start spin 2.73\u00d7 one plane; 128/256 agree until t = 1.24; growth by t = 2: \u00d72.91 on 256 vs \u00d72.53 on 128 (one plane \u00d71.95 on 128)"
+ },
+ {
+  "name": "C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%)",
+  "ok": true,
+  "note": "1.0/same: k = 0 \u00d72.14 vs k = 1 \u00d72.42, k = 0 energy -11%; 0.25/same: k = 0 \u00d71.25 vs k = 1 \u00d72.05, k = 0 energy -4%; 1.0/mirror: k = 0 \u00d72.70 vs k = 1 \u00d72.68, k = 0 energy -7%; 0.25/mirror: k = 0 \u00d71.48 vs k = 1 \u00d71.37, k = 0 energy +143%"
  }
 ]

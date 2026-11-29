@@ -1,0 +1,5 @@
+t=0.66 E=0.01798 wmax=2.47 uz=0.087 delta*kmax=10.30 50s
+t=1.39 E=0.01771 wmax=2.66 uz=0.215 delta*kmax=9.33 104s
+t=2.12 E=0.01738 wmax=3.05 uz=0.417 delta*kmax=7.89 158s
+t=2.83 E=0.01713 wmax=4.14 uz=0.708 delta*kmax=3.09 213s
+done 128 0.25 1.0 0.0 t_end 3.0  228s
