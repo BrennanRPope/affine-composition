@@ -8,9 +8,40 @@ A version changes only when VERSION is bumped, not with each commit. Every new D
 
 | Version | Released | DOI | What changed |
 |---|---|---|---|
+| [v0.4.0](#v040) | Nov 29, 2026 | (minted on release) | Headline: the law reaches every useful shape (DRAFT): one system of knobs, the law's own equations for Q⁵ and K3, and the law forcing all four knobs. Also one equation for the time helix, the naming pass (NAMES.md), Navier–Stokes rounds 6 to 10 ending at Miller's proved blow-up, spinning-river rounds 35 to 40, the strong-coupling hunt behind gravity's weakness, a Mathlib map of 17 modules, the DRAFT label limited to open work, and a narrower per-push CI. Lean library 3,960 theorems in 183 modules. |
 | [v0.3.0](#v030) | Nov 28, 2026 | [10.5281/zenodo.24622769](https://doi.org/10.5281/zenodo.24622769) | Headline: what time could be (time study, DRAFT). Also the quantum–gravity bridges study, unimodular gravity, the Navier–Stokes blow-up hunt and the known-vs-yours tally. Lean library 3,957 theorems in 183 modules; CI split into three quick jobs. |
 | [v0.2.0](#v020) | Nov 27, 2026 | [10.5281/zenodo.24589932](https://doi.org/10.5281/zenodo.24589932) | Headline: shared-centre fractals (new ties, DRAFT). The two-layer names (Fused Hyperoperation Algebra and Affine Composition Theory), 89 new topic folders, a Mathlib version of the library. Lean library 3,875 theorems in 181 modules. |
 | [v0.1.0](#v010) | Nov 25, 2026 | [10.5281/zenodo.24539305](https://doi.org/10.5281/zenodo.24539305) | First public release: the a + b + k·ab framework, a Lean library of 3,003 theorems in 119 modules, lens results for gravity and electromagnetism, and the licenses. |
+
+## v0.4.0
+
+Fourth release, one day after v0.3.0 (Nov 28 to Nov 29, 2026). Checked by its own scripts, not reviewed by anyone outside the project, and not claimed as a discovery unless proved. From this release on, **DRAFT** marks a page that is still being worked on or holds an open lead; pages whose result is settled, closed leads included, are published without it and listed under "Finished explorations" in [INDEX.md](INDEX.md).
+
+### Headline: the law reaches every useful shape (DRAFT)
+
+- One system of knobs (topics/shapes/shape-knobs/): five topological knobs (rungs, holes, twists, gluing twist, cell attaching), combined by a + b + k·ab, plus the geometry dials, reach the useful shapes; Q⁵, K3 and exotic spheres were left outside.
+- The law reaches the ones the knobs missed (topics/shapes/law-reaches-shapes/): with k read as the degree of the equation that cuts a shape out, −1 composed n + 2 times at k = d gives its Euler number (all 64 shapes with n, d up to 8), and dimension and degree fix Q⁵'s twist list and K3's −E8 ⊕ −E8 ⊕ 3H grid.
+- The law forces all four knobs (topics/shapes/law-forces-knobs/): several equations are divided differences of the same law power (330 shapes; K3 = 24 three ways), cone pinches fill the holes knob between whole counts, Hirzebruch's χ_y gives K3's signature with the plane law, and commuting Adams steps limit the number systems to four. Every useful shape on the list is reached.
+- Along the way: a dial from the sphere to the doughnut (topics/shapes/sphere-to-torus-dial/), where the Euler number moves smoothly from 2 to 0 and composes by the law, and the 120-cell as the unwrapped form of Poincaré's dodecahedral space (topics/shapes/shape-dials/ section 8), now compiled in the Mathlib map.
+
+### Also new since v0.3.0 (all DRAFT unless settled)
+
+- One equation for the time helix (topics/physics/time-study/one-equation/), with six follow-up rounds and a summary, and a corrected Born page: any step that mixes the readings forces the square.
+- Where gravity's weakness could come from (topics/physics/time-study/g-weakness/): the forces meet, what could fix the strong coupling at the Planck scale, whether spacetime's dimension near Planck could (it pins hypercharge, never the strong force; d = 4.021 would work, with no known mechanism), and the last door. No derivation of G yet.
+- Navier–Stokes as crossing flat flows, rounds 6 to 10 (topics/big-problems/ns-two-planes/), ending with Miller's proved blow-up as the far end of a map (section 18).
+- The spinning river, rounds 35 to 40 (topics/physics/gravity-from-theory/spinning-river/), ending with horizons that move.
+- Naming pass: [NAMES.md](docs/NAMES.md), a credit glossary built around the affine dial names (homothety k, curvature dial d, ℓp exponent p, cubic form C); a +⁽ˢ⁾ b replaces B_s; figures relabeled.
+- Known vs new: the running tally [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md) now has 149 items (79 known, 33 yours, 37 unsure), with the time study's rows and its Nov 28 lit check, and row Y7, the q → 1 slope of Bradley's q-MZVs, proved. It now counts toward the 1.0 known-vs-new rule.
+- The bridge paper's Part 1.1, the rotation test, and twelve more time-study folders (probability to edge-pieces). The unimodular fit is not in this release; its pages point to the supernova data it used, on the data teams' own GitHub releases.
+- Also: the q-deformation dial on words that start with 2, 1; new-force sections 16 and 17; spin-i-tie rounds 18 to 21 and a summary of rounds 13 to 17; three-body section 9, where an orbit's word does not fix its mean index; the Riemann chain operator; and the Nov 29 dial audit and dial map.
+
+### The library and the build
+
+- The shared Lean 4 library grew from 3,957 theorems to 3,960 in 183 modules. Still core Lean only, no `sorry`, only Lean's three standard axioms.
+- The Mathlib map grew to 17 modules and 77 theorems with Cell120.lean.
+- The repo is reorganized: the topics are now grouped into six folders (framework, shapes, physics, big problems, branches, reviews), and the extra top-level pages moved to docs/. Old folder addresses changed, and the 26 relative links that were broken now work.
+- Ready for open-source contributors: the repo stands on its own (links to private pages now open copies inside the repo), the README opens by presenting the project as a standard toolkit for tricks people already use, leads are listed only when they clear five boxes (the full list is in [docs/LEADS.md](docs/LEADS.md)), a lens section collects nine settled results with their originators credited, an honest credits section names every originator and tool, and setup and contributor files are added (docs/SETUP.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, docs/GOVERNANCE.md, issue templates).
+- Per-push CI now runs only the Lean builds and the 18 framework checks; the research checks and slow runs are started by hand.
 
 ## v0.3.0
 
