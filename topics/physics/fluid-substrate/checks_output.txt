@@ -1,0 +1,54 @@
+gaussian_in_law_coordinate
+  a_bar                      0.00204117
+  a_eff                      0.005002
+  reynolds_stress_measured   9.6563e-05
+  k_times_cov                9.6563e-05
+  var_phi_closed             2.22024
+  var_phi_measured           2.20409
+  relerr_law_at_Nmax         0.0133759
+  relerr_renorm_at_Nmax      0.125469
+  relerr_naive_at_Nmax       0.776858
+  <A> at N=400: MC 5.6494  law 5.7249  renorm 6.3582  naive 1.2606
+gaussian_in_raw_coordinate
+  a_bar                      0.00200038
+  a_eff                      0.00496114
+  reynolds_stress_measured   9.70139e-05
+  k_times_cov                9.70139e-05
+  var_phi_closed             2.22024
+  var_phi_measured           2.20464
+  relerr_law_at_Nmax         0.0256784
+  relerr_renorm_at_Nmax      0.139458
+  relerr_naive_at_Nmax       0.776454
+  <A> at N=400: MC 5.4758  law 5.6164  renorm 6.2395  naive 1.2241
+raw expansion terms at N=400: 2^400 - 1 ~ 2.6e120; law route: one closed form
+ALL CHECKS PASS
+horizon_from_metric                0.13686
+horizon_from_law                   0.13686
+horizon_v_equals_minus_1_over_k    0.13686
+horizon_bisection                  0.1368703445
+kappa_from_law                     0.3626084683
+kappa_standard                     0.3626084683
+growth_rate_from_k1_chain          0.3626084696
+growth_rate_fit                    0.3626084687
+law_chain_matches_direct_ratio     2.3996351e-14
+hawking_T                          0.05771093014
+ALL CHECKS PASS
+det_max_err                      2.32778e-05
+det_max_u                        1.03297
+k_star                           -10
+k_at_min_residual                -10
+turb_mean_theta_relerr           0.0181524
+turb_mean_u_naive_err_over_max   0.0160424
+turb_mean_theta_sampling_err     0.0206284
+1D CHECKS PASS
+curl_free_rms_err_end                    6.116356085454896e-05
+curl_free_vorticity_direct_end           0.0010859415140218804
+curl_free_vorticity_law_max              2.6978419498391304e-14
+with_swirl_rms_err_end                   0.49182143674713263
+with_swirl_vorticity_direct_end          0.6829011750509193
+with_swirl_vorticity_law_max             2.6978419498391304e-14
+imag_dial_zeros                          4
+imag_dial_circulations_over_2pi          [1.0, -1.0, -1.0, 1.0]
+imag_dial_loop_without_zero              2.6062878639770486e-16
+clebsch_smooth_vortex_peak_vorticity     4.0
+2D CHECKS PASS

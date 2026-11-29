@@ -1,0 +1,9 @@
+{
+ "det_max_err": 2.3277809197128074e-05,
+ "det_max_u": 1.0329667732599452,
+ "k_star": -10.0,
+ "k_at_min_residual": -10.0,
+ "turb_mean_theta_relerr": 0.018152396662819495,
+ "turb_mean_u_naive_err_over_max": 0.016042379559795525,
+ "turb_mean_theta_sampling_err": 0.020628359210159833
+}

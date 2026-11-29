@@ -1,0 +1,12 @@
+{
+ "horizon_from_metric": 0.13686000000000043,
+ "horizon_from_law": 0.13686000000000043,
+ "horizon_v_equals_minus_1_over_k": 0.13686000000000043,
+ "horizon_bisection": 0.13687034445168605,
+ "kappa_from_law": 0.36260846830200044,
+ "kappa_standard": 0.3626084682517572,
+ "growth_rate_from_k1_chain": 0.36260846959523546,
+ "growth_rate_fit": 0.36260846865797075,
+ "law_chain_matches_direct_ratio": 2.399635100215318e-14,
+ "hawking_T": 0.05771093013724422
+}
