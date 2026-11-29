@@ -324,7 +324,9 @@ answer.
 Unimodular gravity makes Λ a constant of integration: the energy conjugate to four-volume time. That invites a question with
 data behind it. If Λ is quantum in origin, can it change, and does DESI's hint of evolving dark energy want it to? Full
 details, 30 checks and figures f1 to f11 are on a separate fit page, which is not in this version of the repository (its
-data files are not added yet).
+data files are not added yet). The fit used the Pantheon+SH0ES data from the [PantheonPlusSH0ES/DataRelease](https://github.com/PantheonPlusSH0ES/DataRelease/tree/c447f0fea703fcd0fff57de5000947b5ca81286b) GitHub repository at
+commit c447f0f, and DES-SN5YR with the Dovekie recalibration from [des-science/DES-SN5YR](https://github.com/des-science/DES-SN5YR/tree/c9a4fcafc4cbd19bd750dee47fc76194a45c181f) at commit
+c9a4fca. Neither has a Zenodo DOI that matches the data the fit used.
 
 ![w8](figures/w8-lead-vs-sky.png)
 

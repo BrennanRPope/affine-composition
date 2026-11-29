@@ -136,7 +136,10 @@ is read as evolution in four-volume time, and check whether the energy-zero shif
 independent regions.
 
 **Update (Nov 28): fitted to data.** The fit page itself is not in this version of the repository (its
-data files are not added yet). a small leak of the constant into
+data files are not added yet). The fit used the Pantheon+SH0ES data from the [PantheonPlusSH0ES/DataRelease](https://github.com/PantheonPlusSH0ES/DataRelease/tree/c447f0fea703fcd0fff57de5000947b5ca81286b) GitHub repository at
+commit c447f0f, and DES-SN5YR with the Dovekie recalibration from [des-science/DES-SN5YR](https://github.com/des-science/DES-SN5YR/tree/c9a4fcafc4cbd19bd750dee47fc76194a45c181f) at commit
+c9a4fca. Neither has a Zenodo DOI that matches the data the fit used.
+In short: a small leak of the constant into
 matter fits DESI and supernovae about 2σ better than plain unimodular gravity (BIC still prefers plain), and of the quantum
 origins only Sorkin's uncertainty has the right size. Adding Planck's CMB (Nov 29) pushes the leak to zero. Sorkin's
 fluctuating constant, fitted as 3584 simulated histories (Nov 29), fits only if today's value is a fluke of 100σ or more, so
