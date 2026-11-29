@@ -1,0 +1,10 @@
+PASS G1 Souriau map is frame-free 
+PASS G2 oscillators: turn = sum w / pi 1.623380 vs 1.623380
+PASS G3 saddle: turn does not grow with time 1.000000 over 10, 1.000000 over 20
+PASS G4 well-converged orbits: Delta - mean_hat is an even integer (to 0.05) 116 orbits, worst miss 0.046
+PASS G5 odd integer parts occur only on poorly converged orbits 621 passing, 51 odd, none well-converged
+PASS G6 live: II.C9 (H-H) mean index is a whole number, as saved Delta 42.00000, saved 41.99997
+PASS G7 runs: sum to word length, even count, invariant under rotating the word 
+PASS G8 saved fit matches the data n = 570, run-model held-out sd 3.444
+PASS G9 headline: best word model within 1/2 on 27% of held-out orbits; stable-fraction miss 0.55 vs blind 0.58 
+9 of 9 pass

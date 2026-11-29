@@ -9,7 +9,8 @@ return map" as worth following (high). Asked for by Brennan on Nov 27 ("Yes" to 
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **21 of 21 pass** (numpy, sympy, gcc;
 a few seconds; it reads the saved JSON and recomputes the key numbers live); section 8 adds
-[`checks_cz.py`](checks_cz.py) → [`checks_cz_output.txt`](checks_cz_output.txt), **10 of 10 pass**. No Lean module. Pictures:
+[`checks_cz.py`](checks_cz.py) → [`checks_cz_output.txt`](checks_cz_output.txt), **10 of 10 pass**, and section 9 adds
+[`checks_mean.py`](checks_mean.py) → [`checks_mean_output.txt`](checks_mean_output.txt), **9 of 9 pass**. No Lean module. Pictures:
 [`figures.py`](figures.py) → [`figures/`](figures/). Colour key where it applies: **orange = known, blue = our reading
 of known pieces, green = not found in print** (nothing on this page is green).
 
@@ -70,7 +71,8 @@ ways. It is computable rigorously (Joung and van Koert 2024 do it for the restri
 the Li–Liao catalog, and a check of whether the per-pair dial sign can be read from it, would be the follow-up.
 **Done in [section 8](#8-follow-up-the-index-pair-by-pair-conleyzehnder-iteration):** it does separate stable from
 unstable on all 692 orbits, but as the known Bott–Long theory, carrying the same information as the multipliers plus
-their Krein signs.
+their Krein signs. **And in [section 9](#9-follow-up-does-the-word-count-the-mean-index):** the word's runs do not
+fix the mean index (held-out miss about 4%, 15 times the period rule's), so they say nothing about stability.
 
 ## 1. The return map
 
@@ -312,8 +314,80 @@ about stability over long times, which still needs KAM. Grades:
 
 **What would make something new here:** the mean index with a frame that comes from the geometry (the shape sphere)
 rather than an arbitrary one, compared with the word. If each close pass adds a fixed rotation, the mean index would
-count runs the way the period rule does ([three-body-word-formula](../three-body-word-formula/README.md)). That is
-a testable question; it was not tested here.
+count runs the way the period rule does ([three-body-word-formula](../three-body-word-formula/README.md)). That
+question is tested in section 9: it does not.
+
+## 9. Follow-up: does the word count the mean index?
+
+*Added Nov 29, on the go-ahead to test the question section 8 ends with.*
+
+**Answer: no, not closely enough to matter. Each orbit's mean index grows by about 1.13 per letter of its word, but
+the word's runs predict it only to about 4% on held-out orbits (a typical miss of 3.4), 15 times looser than they
+predict the period. They get within 1/2 for only 27% of orbits, and for the 71 stable orbits they know the fractional
+part, where the multiplier angles and so the stability live, no better than a blind guess.** The lead is closed.
+
+![Figure 12](figures/fig12-mean-index-vs-letters.png)
+
+*Figure 12. Left: the mean index Δ of 570 catalog orbits against the length of the free-group word, coloured by
+stability class. It grows almost in proportion, along a few straight branches. Right: Δ per letter has a spread of 7%
+(sd 0.080 around 1.125); the green lines are the stable orbits, which sit all across it.*
+
+1. **What was computed.** The mean index Δ = lim μ(m)/m, the Conley–Zehnder index gained per lap on average
+   (Salamon and Zehnder 1992; Long 2002, ch. 10). It equals the rotation number of the linearised flow acting on
+   Lagrangian planes, read through Souriau's map: follow one plane round the orbit and count how often det(X − iY)²
+   turns. The frame is the problem's own: Jacobi coordinates, which split off the centre of mass exactly, with no
+   choice left (a frame turning with the triangle gives the same Δ, since a rotation of the plane has complex
+   determinant 1). The plane is spanned by the flow, the rotation and two vectors carried by the variational flow on
+   the energy and angular-momentum level, with the flow and rotation pinned to their exact values at each point.
+   Pinning matters: the two neutral blocks (time with energy, rotation with angular momentum) are Jordan blocks,
+   round-off splits them into a spurious rotating pair (0.917 ± 0.400i on II.C28), and a plane left free there wanders
+   by whole turns. Close passes get short steps (Kepler time r^1.5), and any step where the plane turns by more than
+   0.3 is halved. `meanindex.py`.
+2. **It is checked against an exact value.** The fractional part of Δ is known exactly from the monodromy, Σθⱼ/π plus
+   the number of inverse-hyperbolic pairs (section 8), so the estimate has to land on that plus a whole number, and by
+   round one's parity law that whole number is even. On the 116 orbits that the catalog gives to high precision it
+   does, every time, to within 0.05 (G4). Over all 692, 570 pass both tests (within 0.25 and even); every odd miss is
+   on a poorly converged catalog orbit (G5), where the monodromy, and so the exact part, is itself unreliable. Orbits
+   with no elliptic pair add exactly the same whole number every lap (II.C9: 42; G6). The fit uses the 570.
+3. **The word misses.** Held out exactly as the period rule was (same folds, same seed):
+
+   | Model | Held-out miss (sd) | Relative | Within 1/2 |
+   |---|---|---|---|
+   | letters only (Δ ≈ 1.15 per letter) | 8.9 | 7.9% | 3% |
+   | letters and reversals | 3.5 | 4.1% | 26% |
+   | a price per run length | 3.4 | 4.2% | 27% |
+   | the period T* (not from the word) | 6.2 | 5.4% | 11% |
+   | run prices and the period together | 3.2 | 4.0% | 26% |
+
+   The same run prices give the period to 0.28%. The run prices for Δ come out near 1.3, 2.0, 3.4, 5.0 and 6.2 for
+   runs of 1 to 5 letters, roughly 1.1 to 1.25 per letter, but orbits with the same runs differ by several units. The
+   miss does not depend on the frame either: changing the frame shifts Δ by an even number per lap, and a frame tied to
+   the word (a fixed turn per close pass or per run) would shift it by an amount the linear fit absorbs. No
+   Li–Liao family (I.A, I.B, II.C) stands apart.
+4. **No stability from the word.** Since Δ − (fractional part) is even, Δ mod 2 carries the angles Σθⱼ/π, which is
+   what decides how near a stable orbit is to its edges. Predicted held out from the runs, it misses the true value
+   on the 71 stable orbits with spread 0.55; a blind guess, uniform on [0, 2), gives 0.58 (figure 14, G9). The word
+   says nothing about the angles.
+
+![Figure 13](figures/fig13-heldout-misses.png)
+
+*Figure 13. Held-out misses of each model: true Δ minus the Δ predicted from orbits the fit never saw. The green band
+is ±1/2, the precision needed before the prediction could say anything about the fractional part.*
+
+![Figure 14](figures/fig14-stable-fraction.png)
+
+*Figure 14. The 71 stable orbits: true Δ mod 2 against the run model's held-out prediction mod 2. A word that knew
+the angles would put every dot on the line; these scatter as a blind guess would.*
+
+**Is it a lead?** No. The mean index is a clean geometric number for each orbit, and it does grow with the word, but
+the period's run law does not carry over to it, and nothing found here ties the word to the angles that decide
+stability. Two things stay useful: a mean-index code for the three-body problem that passes an exact check, and the
+lesson that the neutral directions must be pinned, or the rotation number picks up whole spurious turns. The straight
+branches in figure 12 look like the families of orbits whose periods line up (Dmitrašinović, Hudomal, Shibayama and
+Sugita); whether Δ is exactly linear inside one family was not tested.
+
+- **Worth following: low.** The held-out miss is 15 times the period rule's, and the fractional part is not reached.
+- **Could reach a proof: low.** There is no word formula to prove; the parity fact used in the check is known.
 
 ## Assumptions
 
@@ -335,6 +409,12 @@ a testable question; it was not tested here.
   test systems. Only quantities free of the choice of frame (bend(m), parity, the sawtooth part) are reported. Catalog
   classes are at catalog precision; only 19 of the 71 stable orbits were confirmed by refinement. The decode uses
   60 laps. The local Floer homology statement is quoted from the literature, not computed.
+- **Section 9:** Δ is computed numerically (14 laps, the first 2 dropped; 5 laps for orbits with no elliptic pair once
+  three laps agree to 0.001). Its whole-number part is trusted only where the estimate lands within 0.25 of the exact
+  fractional part plus an even integer; 570 of 692 orbits pass, and the failures are poorly converged catalog orbits.
+  The frame is the flat frame of the plane (Jacobi coordinates); another frame shifts Δ by an even number per lap. The
+  held-out test assumes the same fold split as the period rule and linear models only; a nonlinear word formula was
+  not tried. "Stable" is linear stability, as above.
 
 ## Known vs new
 
@@ -353,6 +433,9 @@ a testable question; it was not tested here.
 | Generic elliptic points accumulated by KAM tori; smooth isolated elliptic exceptions | Known | KAM; Fayad and Saprykina 2016 |
 | Conley–Zehnder index and its iteration | Known | Conley and Zehnder 1984; Bott 1956; Long 2002 |
 | Rigorous Conley–Zehnder indices in the restricted three-body problem | Known | Joung and van Koert 2024 |
+| Mean index as a rotation number; its fractional part from the monodromy | Known | Salamon and Zehnder 1992 (CPAM 45); Long 2002, ch. 10; Souriau's map det(X − iY)² |
+| Period linear in word length; stable progenitors of orbit families | Known | Dmitrašinović, Hudomal, Shibayama and Sugita (arXiv 1705.03728) |
+| Mean indices of 692 Li–Liao orbits with neutral directions pinned; held-out word test (negative: 4% miss, fractional part not reached) | Our computation | section 9; no source found relating the mean index to the free-group word |
 | Reduced 4D section map of the planar problem at L = 0, value-only 4D degree counts on it | Our computation | this page |
 | Catalog tally: 4 E-E among 52 orbits with index +1 at every iterate | Our computation | checks A5, B6 |
 | Floquet pair as a dial point (tangent law / velocity addition); index = product of d-signs | Our reading of known pieces (Chebyshev, half-angle addition) | this page |
@@ -398,3 +481,9 @@ the method, not the numbers, in what I could read.
   orbits and their Krein signs. `cz_summary.py` → `cz_summary.json`.
 - `checks_cz.py` → `checks_cz_output.txt`: 10 checks (F1–F10), a few seconds.
 - `figures_cz.py` → `figures/fig8`–`fig11`.
+- `meanindex.py` → `meanindex.jsonl` (one orbit per line, so a restart loses nothing; not kept in git) → `finalize_mean.py` →
+  `meanindex.json`: the mean index of each orbit, its exact fractional part and the integer check. About 2 hours on
+  4 cores.
+- `meanindex_fit.py` → `meanindex_fit.json`: the held-out word models and the stable-orbit fractional-part test.
+- `checks_mean.py` → `checks_mean_output.txt`: 9 checks (G1–G9), a few seconds.
+- `figures_mean.py` → `figures/fig12`–`fig14`.

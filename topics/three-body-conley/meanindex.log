@@ -1,0 +1,32 @@
+to do 572 already done 120
+1 of 572 I.B39
+21 of 572 I.B23
+41 of 572 II.C70
+61 of 572 II.C73
+81 of 572 II.C243
+101 of 572 I.B28
+121 of 572 II.C84
+141 of 572 I.B76
+161 of 572 II.C216
+181 of 572 I.A93
+201 of 572 II.C88
+221 of 572 II.C125
+241 of 572 II.C226
+261 of 572 I.A168
+281 of 572 I.B107
+301 of 572 II.C101
+321 of 572 II.C277
+341 of 572 I.B91
+361 of 572 II.C107
+381 of 572 I.A73
+401 of 572 I.B177
+421 of 572 I.A119
+441 of 572 I.A182
+461 of 572 I.B188
+481 of 572 II.C262
+501 of 572 II.C186
+521 of 572 II.C297
+541 of 572 I.B136
+561 of 572 I.B191
+692 orbits, 0 failed; integer check: median err 9.30e-03, worst 0.499, within 0.25: 621
+gap parity Counter({0: 570, 1: 51})

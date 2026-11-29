@@ -54,6 +54,7 @@ The rows below describe the v0.1.0 names.
 | E₄, E₆ | `TateCurve.E₄ R`, `TateCurve.E₆ R`: the Eisenstein series 1 + 240s₃ and 1 − 504s₅ as formal power series. | Mathlib: `ModularForm.E₄`, `ModularForm.E₆` are the same series as modular forms (functions on the upper half plane; `TateCurve.qExpansion_E₄` links them), and `E₆` is also a Coxeter–Dynkin type (`CoxeterMatrix.E₆`). The `TateCurve` namespace keeps the Lean names apart. | `MathlibCandidates/` | Nov 27, 2026 |
 | α(n), α_k | The inverse Ackermann function and its hierarchy (each α_k undoes one rung of the ladder), on the union-find page. | Shirai and Takahashi's α for α-determinantal processes (see the k row); Lean's type variable α; fine-structure constant in physics. | `topics/union-find/` | Nov 27, 2026 |
 | a, as a = k^(−1/2) | The Lee–Yang edge coupling, on the union-find page. | Elsewhere in this repo a is the first argument of the fused operation fused_n(a, b) (the same page uses both: Ackermann is fused_n at a = 1). In Lee–Yang papers the coupling is usually written t or e^(−2βJ). | `topics/union-find/` | Nov 27, 2026 |
+| Δ, the mean index | The mean Conley–Zehnder index of a periodic orbit, the index gained per lap on average, on `topics/three-body-conley/` (section 9), following Salamon and Zehnder. | **Inside the project Δ is the dial discriminant** k² − 4d (curvature κ = −Δ/4) on the dial and conic pages. Elsewhere Δ is the Laplacian, a finite difference or a discriminant. The three-body page always says "mean index Δ". | `topics/three-body-conley/` | Nov 29, 2026 |
 
 ## Words
 
