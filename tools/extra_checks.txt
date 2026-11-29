@@ -82,3 +82,6 @@ topics/framework/q-deformation-dial/two_base_checks.py
 topics/framework/q-deformation-dial/border_checks.py
 topics/framework/q-deformation-dial/slope_proof_checks.py
 topics/shapes/shape-dial-survey/hb_check.py
+topics/physics/fluid-substrate/check_horizon.py
+topics/physics/fluid-substrate/check_turbulence.py
+topics/physics/fluid-substrate/check_colehopf_2d.py

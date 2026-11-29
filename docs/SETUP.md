@@ -76,7 +76,7 @@ runs. Run directly, those scripts can fail with a missing-file error that has no
 
 | Run | Command | What it is |
 |---|---|---|
-| Framework | `python3 tools/run_checks.py --framework` | the 18 checks of the cube, the rungs, the dials and the circle operation; CI runs them on every push |
+| Framework | `python3 tools/run_checks.py --framework` | the 18 checks of the cube, the rungs, the dials and the circle operation, plus three light unit tests from the fluid page; CI runs them on every push |
 | Research | `python3 tools/run_checks.py --research` | every other quick check; started by hand in CI |
 | Slow | `python3 tools/run_checks.py --slow-only` | the long numeric runs in [`tools/checks_slow.txt`](../tools/checks_slow.txt), each over about a minute |
 
