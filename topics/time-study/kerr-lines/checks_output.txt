@@ -1,0 +1,6 @@
+PASS K1 for a spinning black hole the lines move to omega = n T ln D + m Omega_H (temperature times ln D, plus spin rate times m); spin 0 gives last round's n ln D/8pi at spin 0.6: T = 0.03537, Omega_H = 0.16667 (from the first law, matches Kerr's formulas)
+PASS K2 as spin nears its limit the temperature drops to 0, so the lines bunch onto m Omega_H (-> 1 for m = 2), where the main tone also goes: fast spinners hide the count line spacing (D=3): j=0.0: 0.0437, j=0.5: 0.0406, j=0.9: 0.0265, j=0.99: 0.0108, j=0.999: 0.0037, j=0.9999: 0.0012
+PASS K3 sanity check: GW150914's remnant (68 suns, spin 0.68) rings at ~250 Hz with these formulas, as LIGO measured main tone 251 Hz
+PASS K4 for GW150914 the m = 2 lines sit just above 2 Omega_H (~187 Hz) and step by T ln D: ~11 Hz apart for D = 2, ~17 Hz for D = 3, crowding the 250 Hz tone edge 187 Hz; D=2: 198, 209, 220, 231, 243 Hz; D=3: 205, 222, 240, 257, 275 Hz
+PASS K5 the count that would put the first line on the main tone falls from ~1e4 at spin 0 to small numbers near spin 1, so each count lands on the tone at only one spin spin where they meet: D=2: j~0.95, D=3: j~0.93, D=4: j~0.91, D=6: j~0.88
+5 of 5 pass

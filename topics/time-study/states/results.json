@@ -1,0 +1,76 @@
+{
+ "H1 at k = 1 the law multiplies state counts and adds their entropies ln D, for every D from 2 to 20: no count is preferred": {
+  "pass": true,
+  "info": "closes on the whole numbers for all 361 pairs"
+ },
+ "H2 the turn chain closes for every number of steps; on a lattice only 1, 2, 3, 4, 6 fit: a short menu, not one number": {
+  "pass": true,
+  "info": "lattice-compatible turns: [1, 2, 3, 4, 6]"
+ },
+ "lattice_N": [
+  1,
+  2,
+  3,
+  4,
+  6
+ ],
+ "H3 with entropy = area/4G, D states per step makes each step's area 4 ln D Planck areas: D sets the step's size, G stays the unit": {
+  "pass": true,
+  "info": "step area = 4*G*log(D)"
+ },
+ "H4 every D from 2 to 10 reproduces G exactly with its own step length (1.7 to 3.0 Planck lengths), so a count alone can't predict G": {
+  "pass": true,
+  "info": "step/l_P: D=2: 1.67, D=3: 2.10, D=4: 2.35, D=5: 2.54, D=6: 2.68, D=7: 2.79, D=8: 2.88, D=9: 2.96, D=10: 3.03"
+ },
+ "ell_over_lP": {
+  "2": 1.6651092223153954,
+  "3": 2.09629414793641,
+  "4": 2.3548200450309493,
+  "5": 2.537272482359039,
+  "6": 2.677132398091701,
+  "7": 2.7899176683589166,
+  "8": 2.884053773201766,
+  "9": 2.9646076147350224,
+  "10": 3.034854258770293
+ },
+ "H5 D shows up in gravitational waves instead: a black hole would absorb and ring only at omega*M = n ln D/(8 pi), no step length needed": {
+  "pass": true,
+  "info": "first line omega*M: D=2: 0.0276, D=3: 0.0437, D=4: 0.0552, D=6: 0.0713"
+ },
+ "line_omegaM": {
+  "2": 0.02757945001908145,
+  "3": 0.04371239407075748,
+  "4": 0.0551589000381629,
+  "6": 0.07129184408983892
+ },
+ "H6 Hod's hint: high-overtone black-hole ringing tends to ln 3/(8 pi), exactly the D = 3 line; 3 is on the lattice menu but the law doesn't pick it": {
+  "pass": true,
+  "info": "ln3/8pi = 0.04371"
+ },
+ "H7 for small D the lines sit far below a black hole's main ringing tone (0.374), so a detector could tell them apart; they meet only at D ~ 1e4": {
+  "pass": true,
+  "info": "D where the first line reaches the main tone: 1.20e+04"
+ },
+ "scorecard": [
+  [
+   "k = 1 counting",
+   "any number of states works (H1)"
+  ],
+  [
+   "d = +1 turn chain",
+   "closes for any number of steps; on a lattice a menu 1, 2, 3, 4, 6 (H2)"
+  ],
+  [
+   "t, s, q, r, p",
+   "continuous settings; no count picked"
+  ],
+  [
+   "a fixed count D",
+   "would set the step in Planck units, not G (H3, H4)"
+  ],
+  [
+   "where D would show",
+   "black-hole lines at omega*M = n ln D/8pi (H5-H7)"
+  ]
+ ]
+}

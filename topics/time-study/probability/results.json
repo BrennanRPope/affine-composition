@@ -1,0 +1,46 @@
+{
+ "checks": {
+  "P0 energy seen by an observer moving at v: a(1 - vz)^2 + b(vx^2 + vy^2) + (1 - vz)(cx vx + cy vy)": {
+   "pass": true,
+   "info": ""
+  },
+  "P1 conservation holds for all four riding-along pieces automatically (removes 0 of 4)": {
+   "pass": true,
+   "info": ""
+  },
+  "P2 positive energy keeps all four pieces (spin 1 allowed if c^2 <= 4ab): it bounds, doesn't remove": {
+   "pass": true,
+   "info": "c=1.5 min 0.001; c=2.5 min -0.534"
+  },
+  "P3 massless scalar and light waves at c both give T = (energy) k k: only the a piece, b = c = 0": {
+   "pass": true,
+   "info": "scalar energy Subs(Derivative(phi(_xi_1), _xi_1), _xi_1, t - z)**2, light energy Subs(Derivative(A(_xi_1), _xi_1), _xi_1, t - z)**2"
+  },
+  "P4 a light mode riding along keeps probability exactly 1 at every step while carrying energy": {
+   "pass": true,
+   "info": "max |prob - 1| = 4.4e-16"
+  }
+ },
+ "funnel": [
+  [
+   "riding-along pieces",
+   4
+  ],
+  [
+   "after keeping probability/energy",
+   4
+  ],
+  [
+   "after positive energy",
+   4
+  ],
+  [
+   "after 'moves at c, so massless'",
+   1
+  ],
+  [
+   "after 'nothing here'",
+   0
+  ]
+ ]
+}

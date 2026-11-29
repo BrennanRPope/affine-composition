@@ -1,0 +1,6 @@
+PASS P0 energy seen by an observer moving at v: a(1 - vz)^2 + b(vx^2 + vy^2) + (1 - vz)(cx vx + cy vy) 
+PASS P1 conservation holds for all four riding-along pieces automatically (removes 0 of 4) 
+PASS P2 positive energy keeps all four pieces (spin 1 allowed if c^2 <= 4ab): it bounds, doesn't remove c=1.5 min 0.001; c=2.5 min -0.534
+PASS P3 massless scalar and light waves at c both give T = (energy) k k: only the a piece, b = c = 0 scalar energy Subs(Derivative(phi(_xi_1), _xi_1), _xi_1, t - z)**2, light energy Subs(Derivative(A(_xi_1), _xi_1), _xi_1, t - z)**2
+PASS P4 a light mode riding along keeps probability exactly 1 at every step while carrying energy max |prob - 1| = 4.4e-16
+5 of 5 pass

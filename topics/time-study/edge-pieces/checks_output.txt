@@ -1,0 +1,7 @@
+PASS E1 the gauge edge label (the field straight through the horizon, E_perp) neither winds nor twists: w = 0, h = 0  winding and twist both leave it unchanged
+PASS E2 gravity's edge analog, the 'Coulomb' curvature through the horizon (E_perp E_perp), also has w = 0, h = 0  invariant under both turns
+PASS E3 the edge sector is w = 0, so it adds no winding states: the winding count per step stays 2 (one per hand)  edge labels live outside the winding sector
+PASS E4 a Z_N gauge field has N^(L-1) edge labels on L boundary links (Gauss's law): ln N of entropy per link, the toric code's whole area law for N = 2  N^(L-1) for N = 2, 3 and L = 1..7
+PASS E5 edge labels that count raise the area step: 2.77 -> 5.55 (2-valued) or 7.17 (3-valued); continuous U(1) labels give no fixed step; all fixed ones sit inside LIGO's 2.3 to 36.1  edge labels don't count: 2.77, one 2-valued edge label per step: 5.55, one 3-valued label: 7.17
+PASS E6 downstream: with 2-valued edge labels the step behaves like 4 states: ringdown x19 cleaner (not x38), lines ~22 Hz apart (not 11); G reads 4 ln 4, not 4 ln 2  sharpen page: x38 for 2 states, x19 for 4
+6 of 6 pass

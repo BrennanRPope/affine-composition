@@ -1,0 +1,35 @@
+{
+ "N1 turning the wave's four-leaf by 45 degrees at a time gives 4 pictures (+, x, -+, -x) and returns after 180; only 2 are independent": {
+  "pass": true,
+  "info": "independent patterns: 2"
+ },
+ "N2 i's orbit of 4 is one quantum state counted four times: psi, i psi, -psi, -i psi all lie on one ray": {
+  "pass": true,
+  "info": "rank of the orbit = 1"
+ },
+ "N3 the two hands of the helix are the wave's two circular patterns; a 45-degree turn multiplies them by -i and +i (the twist's i, both signs); swapping hands has order 2": {
+  "pass": true,
+  "info": "eigenvalues 0-1j, 0+1j"
+ },
+ "N4 things moving at the chain's speed limit carry 2 states each: light 2 (across the beam), the gravitational wave 2 (the four-leaf's + and x)": {
+  "pass": true,
+  "info": "light 2, wave 2"
+ },
+ "N5 once i's orbit counts states, not phases, every time-helix structure says 2: area step 4 ln 2 = 2.77 Planck areas, inside LIGO-Virgo's 2.3 to 36.1": {
+  "pass": true,
+  "info": "alpha = 2.773"
+ },
+ "votes": {
+  "helix's two hands (N3)": 2,
+  "d-flip (fix-count M4)": 2,
+  "wave's patterns (N4)": 2,
+  "light's patterns (N4)": 2,
+  "i's orbit, as pictures (N1)": 2,
+  "i's orbit, raw": 4
+ },
+ "N6 the prediction is one number, area step 2.77 (lines ~11 Hz apart for GW150914's remnant); it differs from Hod's 4.39 by 1.62": {
+  "pass": true,
+  "info": "gap 1.622"
+ },
+ "alpha2": 2.772588722239781
+}

@@ -1,0 +1,7 @@
+PASS N1 turning the wave's four-leaf by 45 degrees at a time gives 4 pictures (+, x, -+, -x) and returns after 180; only 2 are independent independent patterns: 2
+PASS N2 i's orbit of 4 is one quantum state counted four times: psi, i psi, -psi, -i psi all lie on one ray rank of the orbit = 1
+PASS N3 the two hands of the helix are the wave's two circular patterns; a 45-degree turn multiplies them by -i and +i (the twist's i, both signs); swapping hands has order 2 eigenvalues 0-1j, 0+1j
+PASS N4 things moving at the chain's speed limit carry 2 states each: light 2 (across the beam), the gravitational wave 2 (the four-leaf's + and x) light 2, wave 2
+PASS N5 once i's orbit counts states, not phases, every time-helix structure says 2: area step 4 ln 2 = 2.77 Planck areas, inside LIGO-Virgo's 2.3 to 36.1 alpha = 2.773
+PASS N6 the prediction is one number, area step 2.77 (lines ~11 Hz apart for GW150914's remnant); it differs from Hod's 4.39 by 1.62 gap 1.622
+6 of 6 pass

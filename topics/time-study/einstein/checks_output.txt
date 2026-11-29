@@ -1,0 +1,9 @@
+PASS J1 i flips boosts (d=-1) into turns (d=+1); the turn chain closes after one full turn, the boost chain never does flip err 0.0e+00; turn chain end -1.1e-16; boost chain end 0.9963
+PASS J2 the closing at 2pi gives Unruh's T = a/2pi: the detector's correlator repeats in imaginary time 2pi/a, and the disk is smooth only then KMS err 1.7e-13; half period err 25.02
+PASS J3 the chain's real steps build the thermal state e^(-2pi K), and dS = dQ/T holds to first order (gap shrinks like eps^2) chain vs exact 8.3e-08; gaps 1.2e-08, 1.2e-10, 1.2e-12
+PASS J4 entropies of separate horizon patches add only at k = 0, so the chain's k = 0 point is what makes S linear in area extra term at k=+-0.5: +0.52, -0.52
+PASS J5 neighbour-only steps give an area law: a block's entropy stops growing with its size once the chain has a gap last change m=0.8: 2.9e-14, m=0.2: 1.2e-07
+PASS J6 the area-law constant changes with the cutoff, so the chain doesn't fix eta = 1/(4G): G stays an input plateaus 0.999, 0.545, 0.156
+PASS J7 phase per loop = 2S is the integrated form; the 2 is the power in S ~ M^2 (any S ~ M^n gives n S), which already needs G dS/dM = beta = 8 pi G M; M beta = 2S; generic M beta = n S
+PASS J8 a tensor that vanishes on every light direction is a multiple of g, so the riding-along pieces equal matter, plus a free Lambda 10th singular value 5.6e-16; null tensor = g to 4.4e-16
+8 of 8 pass

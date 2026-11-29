@@ -1,0 +1,7 @@
+PASS P1 at the speed limit the composition lands on itself: c (+) v = c for every v, so what moves at c is a fixed point of the chain  max |c(+)v - c| = 0.0e+00
+PASS P2 a horizon step sits on a null line: the boost Killing vector (the Unruh clock) has zero length on the horizon x = t  Killing norm on horizon = 0
+PASS P3 the moves that keep a horizon line fixed are the twist about it plus 2 commuting null shifts: the plane's motions E(2) (Wigner 1939)  stabilizer dimension 3, closes as E(2): True
+PASS P4 finite states force the null shifts to act as nothing; each state is then one twist value h (one ray each)  nonzero shift orbit grows [8, 64, 512]; zero shift orbit 1
+PASS P5 the d-flip pairs h with -h, so a winding step (h != 0) carries exactly 2 states whatever its twist; a non-winding one carries 1  counts by twist {0: 1, 0.5: 2, 1: 2, 1.5: 2, 2: 2}
+PASS P6 the law forces 2-or-1; 1 would give area step 4 ln 1 = 0 (no steps, no lines), so a stepped horizon needs winding and 2  alpha(2) = 2.773, alpha(1) = 0
+6 of 6 pass

@@ -1,0 +1,8 @@
+PASS H1 at k = 1 the law multiplies state counts and adds their entropies ln D, for every D from 2 to 20: no count is preferred closes on the whole numbers for all 361 pairs
+PASS H2 the turn chain closes for every number of steps; on a lattice only 1, 2, 3, 4, 6 fit: a short menu, not one number lattice-compatible turns: [1, 2, 3, 4, 6]
+PASS H3 with entropy = area/4G, D states per step makes each step's area 4 ln D Planck areas: D sets the step's size, G stays the unit step area = 4*G*log(D)
+PASS H4 every D from 2 to 10 reproduces G exactly with its own step length (1.7 to 3.0 Planck lengths), so a count alone can't predict G step/l_P: D=2: 1.67, D=3: 2.10, D=4: 2.35, D=5: 2.54, D=6: 2.68, D=7: 2.79, D=8: 2.88, D=9: 2.96, D=10: 3.03
+PASS H5 D shows up in gravitational waves instead: a black hole would absorb and ring only at omega*M = n ln D/(8 pi), no step length needed first line omega*M: D=2: 0.0276, D=3: 0.0437, D=4: 0.0552, D=6: 0.0713
+PASS H6 Hod's hint: high-overtone black-hole ringing tends to ln 3/(8 pi), exactly the D = 3 line; 3 is on the lattice menu but the law doesn't pick it ln3/8pi = 0.04371
+PASS H7 for small D the lines sit far below a black hole's main ringing tone (0.374), so a detector could tell them apart; they meet only at D ~ 1e4 D where the first line reaches the main tone: 1.20e+04
+7 of 7 pass

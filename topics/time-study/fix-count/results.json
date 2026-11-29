@@ -1,0 +1,66 @@
+{
+ "M1 the -1/k point swallows every input; in count terms it is D = 0, the end of information, so it fixes no positive count": {
+  "pass": true,
+  "info": "x o (-1) = -1 for every x; D = x + 1 = 0"
+ },
+ "M2 entropy adds for every count from 2 to 50, so the k = 0 point allows all of them": {
+  "pass": true,
+  "info": ""
+ },
+ "M3 the circle closes for every number of steps from 2 to 50; a lattice in 2D or 3D cuts it to the menu 1, 2, 3, 4, 6, never one number": {
+  "pass": true,
+  "info": "menu [1, 2, 3, 4, 6]"
+ },
+ "M4 i in each step comes back after 4 steps, the d-flip after 2: two of the theory's own structures give two different counts": {
+  "pass": true,
+  "info": "orbit of i: 4; orbit of the d-flip: 2"
+ },
+ "M5 on a torus or Klein bottle the number of ground states is N^2 or N*gcd(2, N) for a chosen group Z_N: it follows the choice, so topology alone fixes nothing": {
+  "pass": true,
+  "info": "N: (torus, Klein) 2: (4, 4), 3: (9, 3), 4: (16, 8), 5: (25, 5), 6: (36, 12)"
+ },
+ "topology_table": {
+  "2": [
+   4,
+   4
+  ],
+  "3": [
+   9,
+   3
+  ],
+  "4": [
+   16,
+   8
+  ],
+  "5": [
+   25,
+   5
+  ],
+  "6": [
+   36,
+   12
+  ]
+ },
+ "M6 the counts these structures could give (2, 3, 4, 6) map to area steps 2.8, 4.4, 5.5, 7.2, all inside today's LIGO-Virgo range": {
+  "pass": true,
+  "info": "d-flip: 2.77, lattice 3: 4.39, i: 5.55, lattice 6: 7.17"
+ },
+ "candidates": {
+  "d-flip": [
+   2,
+   2.772588722239781
+  ],
+  "lattice 3": [
+   3,
+   4.394449154672439
+  ],
+  "i": [
+   4,
+   5.545177444479562
+  ],
+  "lattice 6": [
+   6,
+   7.16703787691222
+  ]
+ }
+}

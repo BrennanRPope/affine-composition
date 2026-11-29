@@ -1,0 +1,7 @@
+PASS Q1 rung-1 chain with i steps gives e^{-iET}; probability drift falls as 1/N N=10^4: error 1.8e-03; drift*N/(E^2T^2/2) = 1.001
+PASS Q2 on the d = +1 setting the chain is exactly on the circle at every step and gives e^{-iET} exactly N=3 error 1.1e-16
+PASS Q3 same chain with a real step gives decay e^{-E tau} (Wick rotation) 0.002478 vs 0.002479
+PASS Q4 two steps of the quantum chain = the bridges helix: Re = 1 - v^2, Im/Re = 2v/(1 - v^2) 
+PASS Q5 one rate pattern drives the quantum phase gap between two places (gravitational-wave phase shift) gap -1.5708e-05, predicted -1.5708e-05
+PASS Q6 same i: quarter turn of the chain's phase = i = a spin-2 pattern turned 45 deg 
+6 of 6 pass

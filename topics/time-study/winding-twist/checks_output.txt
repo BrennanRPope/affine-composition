@@ -1,0 +1,7 @@
+PASS W1 near a horizon the boost along the horizon line becomes the helix's winding: a rotation in (tE, x) that closes at 2 pi (Unruh T = a/2pi)  exp(2 pi R) = 1, exp(pi R) != 1
+PASS W2 the winding (tE-x) and the twist about the horizon line (y-z) commute, so each state carries a winding number w and a twist number h  [winding, twist] = 0
+PASS W3 light's field (2-forms) splits into two hands; on each hand the winding IS the twist (h = +w on one hand, h = -w on the other: the d-flip)  locked on both hands, opposite signs
+PASS W4 one-handed objects can't wind without twisting; only potentials (A, h_mn), which mix hands, have winding states with zero twist  {'(1/2,0) one-handed spinor': 0, '(1,0) light, one hand': 0, '(2,0) wave, one hand': 0, "(1/2,1/2) light's potential A": 2, "(1,1) wave's potential h_mn": 2}
+PASS W5 for the gauge-free fields of light and the wave, every state that winds also twists (twist = winding), so a winding horizon step has h != 0 and 2 states  twists of winding states {'light F': [1], 'wave Weyl': [1, 2]}
+PASS W6 left to assume: horizon steps are gauge-free (field-strength-like); potentials could wind untwisted but are not states by themselves  alpha = 2.773 if gauge-free
+6 of 6 pass
