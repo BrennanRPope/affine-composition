@@ -21,8 +21,9 @@ notation, its sign conventions and its results. It does not invent its own. Bren
 work to try to figure this out as opposed to just inventing new stuff."
 
 In practice:
-- Every write-up has a **Known vs new** section. It cites the published work each result rests on, and labels plainly
-  anything that goes beyond it.
+- Every claim is marked **known** (with the published work it rests on) or **new**, labeled plainly. The running tally
+  [KNOWN-VS-YOURS.md](KNOWN-VS-YOURS.md) does this for the whole project; a write-up can also carry its own Known vs
+  new section.
 - Names follow the literature, so mult-add is the *circle operation* of ring theory. Where one of our names still
   means something else elsewhere, [NAMING-COLLISIONS.md](NAMING-COLLISIONS.md) says so.
 - When an idea turns out to be a case of an existing theory, we say so and use that theory's language.

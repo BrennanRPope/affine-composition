@@ -22,7 +22,8 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
    papers, textbooks or mathlib. If it exists, build on it and use its language.
 2. **Cite sources.** Give author, year and where it appeared (journal, book, arXiv number, or mathlib name) for every
    result the change rests on.
-3. **A "Known vs new" section** in each write-up, next to its Assumptions section:
+3. **Known vs new, for every result the change adds:** either a "Known vs new" section in the write-up, next to its
+   Assumptions section, or a row in the running tally [KNOWN-VS-YOURS.md](KNOWN-VS-YOURS.md). Either way:
    - *Known*: what is already in the literature, with citations.
    - *New*: what this change adds, labeled plainly, with how sure we are ("proved in Lean", "checked numerically",
      "not found stated in the literature", and so on). If nothing is new, say so. A clean re-derivation of known math
