@@ -16,6 +16,15 @@ Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) 
 
 > **1 + k·A = exp(−k·E·t / ħ),   with k = e^{iθ}**
 
+![eq1](summary/figures/eq1_one_equation.png)
+
+$$1 + k\,A \;=\; \exp\!\left(-\,\frac{k\,E\,t}{\hbar}\right),\qquad k = e^{i\theta}$$
+
+*eq1. The same equation in mathematical type. What A is, and how it matches the T-matrix of S = 1 + iT, is set out in
+[`summary/`](summary/README.md#what-a-is).*
+
+**New to the equation? Start with the step-by-step [explainer](summary/EXPLAINER.md).**
+
 A is a chain of law steps composed with a ∘ₖ b = a + b + k·ab. The point −1/k is where the left side is zero, and zero is the one
 value an exponential never takes. Each job is that zero seen from a different direction:
 

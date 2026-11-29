@@ -1,7 +1,7 @@
 """DRAFT summary picture for one-equation/ (Nov 28, 2026): the one equation, the five jobs of -1/k, what the law gives for
 quantum mechanics, and what still comes from outside. Built from the seven rounds' results.json files."""
 import json, os, matplotlib
-matplotlib.use("Agg"); import matplotlib.pyplot as plt
+matplotlib.use("Agg"); matplotlib.rcParams["mathtext.fontset"] = "cm"; import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
 base = ".."
@@ -22,8 +22,9 @@ def arrow(x1, y1, x2, y2, c="grey"):
 
 ax.text(8, 9.6, "DRAFT · The one equation: what it ties, what it gives, what it still needs", ha="center", fontsize=15, weight="bold")
 # centre
-box(5.3, 4.6, 5.4, 1.5, "1 + k·A = exp(−k·E·t / ħ),   k = e^{iθ}\n\n−1/k: where the lift is 0, the one value exp never takes",
-    "#fce4ec", "#c2185b", fs=12, bold=True)
+box(5.3, 4.6, 5.4, 1.5, "", "#fce4ec", "#c2185b")
+ax.text(8, 5.62, r"$1 + k\,A = \exp\!\left(-\frac{k\,E\,t}{\hbar}\right),\quad k = e^{i\theta}$", ha="center", va="center", fontsize=17)
+ax.text(8, 4.92, r"$-1/k$: where the lift is 0, the one value exp never takes", ha="center", va="center", fontsize=11, weight="bold")
 # five jobs (top row), known physics in green boxes, the tie in magenta arrows
 jobs = [("Arrow of time\none step onto −1/k\nerases for good", 0.4),
         ("Speed of light\nDoppler lift is 0\nonly at v = c", 3.5),

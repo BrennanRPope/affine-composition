@@ -1,0 +1,47 @@
+{
+ "U1": {
+  "pass": true,
+  "detail": "20 random changes of units: hbar, c, G and the masses take new values every time, while alpha = 0.007297353 (1/137.036), alpha_G = 5.906e-39 and m_e/m_p = 5.446170e-04 never change. So the sizes of hbar, c, G and m are unit choices: no theory can derive them, only the pure numbers",
+  "pure": [
+   0.007297352573749259,
+   5.906149417423905e-39,
+   0.000544617021484666
+  ]
+ },
+ "U2": {
+  "pass": true,
+  "detail": "with hbar = c = G = 1 the exponent E t/hbar of a resting proton is (m_p/m_Pl)(t/t_P): it turns 7.685e-20 rad per Planck tick, and that squared is alpha_G. What the one equation really takes in is pure numbers like this one, which the G task traced to the strong coupling at the Planck scale (about 0.019)"
+ },
+ "U3": {
+  "pass": true,
+  "detail": "hydrogen: the quantum energy has a floor at a = 5.2918e-11 m (Bohr radius 5.2918e-11), E = -13.6057 eV (= -alpha^2 m_e c^2/2); without hbar it falls without limit (E(1e-20 m) = -1.4e+11 eV). So 'energy stops on one side' follows for atoms from hbar; for bulk matter it also needs electrons to avoid each other (Pauli; Dyson-Lenard 1967)"
+ },
+ "U4": {
+  "pass": true,
+  "detail": "the photon record of hydrogen's 2p state forms at Gamma = (2/3)^8 alpha^5 m_e c^2/hbar = 6.2683e+08 per second (measured 6.2649e8). Per turn of the electron's helix that is 8.07e-13, a pure number set by alpha alone. Record strength is not a new input once alpha is known"
+ },
+ "U5": {
+  "pass": true,
+  "detail": "the seven outside inputs become 10 entries: 4 unit choices, 3 pure numbers, 2 that already follow, 1 starting condition",
+  "inventory": {
+   "unit choices (no theory derives them)": [
+    "size of hbar",
+    "size of c",
+    "size of G",
+    "one mass scale"
+   ],
+   "pure numbers (derivable in principle, not yet)": [
+    "alpha_s at the Planck scale ~0.019 (gravity's weakness, m_p/m_Pl)",
+    "alpha ~1/137 (atoms, record strength)",
+    "mass ratios, e.g. m_e/m_p"
+   ],
+   "follows from what the model has": [
+    "stable atoms (hbar + Coulomb; bulk also needs Pauli)",
+    "record strength (from alpha)"
+   ],
+   "starting condition": [
+    "a blank past (cosmology)"
+   ]
+  }
+ }
+}

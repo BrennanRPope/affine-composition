@@ -3,7 +3,7 @@
 **DRAFT. Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28: "Yes" to pulling the seven rounds of `../` into one
 picture-led page. Every number here comes from the rounds' own checks; nothing new is claimed. **44 of 44 checks pass** across
 the seven rounds (counts read from each round's `checks_output.txt` by [`figures.py`](figures.py), saved in
-[`summary.json`](summary.json)). Time-helix drawing: [`helix_figure.py`](helix_figure.py) → th1. Hashes: [`SHA256SUMS`](SHA256SUMS).
+[`summary.json`](summary.json)). Time-helix drawing: [`helix_figure.py`](helix_figure.py) → th1. Equation in math type: [`eq_figure.py`](eq_figure.py) → eq1. **New to the equation? Start with the step-by-step [explainer](EXPLAINER.md).** Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 ## In plain sentences
 
@@ -12,6 +12,28 @@ is where the left side is zero, the one value an exponential never takes. That s
 time, the speed of light, the Wick switch, the Hawking temperature, and full decoherence. The same equation gives the quantum
 helix, quantised levels, superposition as a sum over histories, the Born square and horizon entanglement. What it can't give is
 G, the sizes of ħ, c and m, stable matter, how strongly records form, and a blank past.
+
+![eq1](figures/eq1_one_equation.png)
+
+$$1 + k\,A \;=\; \exp\!\left(-\,\frac{k\,E\,t}{\hbar}\right),\qquad k = e^{i\theta}$$
+
+*eq1. The one equation in mathematical type, with what A is and where the jobs come from. Drawn by [`eq_figure.py`](eq_figure.py).*
+
+### What A is
+
+$A$ is the running total of everything that has happened up to time $t$, combined by the law. It starts at $A = 0$ and each tick
+of time $\Delta t$ composes in one more step:
+
+$$A = a_1 \circ_k a_2 \circ_k \cdots \circ_k a_n,\qquad a \circ_k b = a + b + k\,a\,b,\qquad a = \frac{1}{k}\left(e^{-kE\,\Delta t/\hbar} - 1\right),\qquad t = n\,\Delta t .$$
+
+The law adds steps inside $A$; the lift $1 + kA$ on the left just multiplies, $(1 + ka)(1 + kb) = 1 + k\,(a \circ_k b)$.
+
+**A in standard physics.** At $k = i$ the left side is the familiar way of writing a scattering matrix, $S = 1 + iT$, so $A$ is
+the T-matrix, the "something happened" part. The circle $|A + 1/k| = 1/|k|$ that the time helix winds round is the known
+unitarity (Argand) circle; amplitudes that lose some of what comes in sit inside it, and total absorption ($S = 0$) sits exactly
+at its centre, $A = -1/k$. Known: $S = 1 + iT$ and the Argand circle are textbook scattering theory. His: taking the way $A$
+combines as the law itself and tying every job to the point $-1/k$. Checked by the asserts in
+[`eq_figure.py`](eq_figure.py) (200 random partial waves).
 
 ![sm1](figures/sm1_one_equation_summary.png)
 
