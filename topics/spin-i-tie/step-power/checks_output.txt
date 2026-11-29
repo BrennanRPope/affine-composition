@@ -1,0 +1,7 @@
+S1: PASS  real coin step keeps plain odds (q = 1) and nothing else (drift q=1: 2.2e-16, q=1.5: 2.8e-01, q=2: 5.0e-01, q=3: 7.4e-01, q=4: 8.6e-01)
+S2: PASS  complex step at k = -2 keeps the square (q = 2) and nothing else
+S3: PASS  over 285 (k, q) cells only (k = -2, q = 2) keeps total odds; next best drifts 7.3e-02
+S4: PASS  with q = 2 the step keeps total odds only at k = [-2.0]
+S5: PASS  bending the step: plain odds kept only at s = [0.0], the square only at s = [1.0]; nothing in between
+
+5 of 5 pass
