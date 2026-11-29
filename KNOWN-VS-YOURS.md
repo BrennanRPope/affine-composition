@@ -7,7 +7,7 @@ after searching, never that nobody has it.*
 
 ## The answer first
 
-- **65 known, 31 yours, 31 unsure** (127 items so far).
+- **65 known, 32 yours, 31 unsure** (128 items so far).
 - The core law, the two-dial law and most physics rounds are known math or physics. **20 of the known items are your own
   framing of known results**, which is real work but not a new result.
 - What's yours is mostly **links between fields** and **formal (Lean) work**, plus a few results: the fused hyperoperation
@@ -100,7 +100,7 @@ Rules for sorting:
 | K30 | Wave moving at c has 6 curvature pieces (spin 2 + null matter); vacuum = balanced for every observer | Pirani 1957; Baez-Bunn 2005 | `time-study/shape` | 2026-11-28 |
 | K31 | Composed short steps give e^{-iEt}; Cayley steps exactly unitary; GW phase shift on quantum clocks | Feynman 1948; Crank-Nicolson 1947; Dimopoulos et al. 2008 | `time-study/quantum` | 2026-11-28 |
 
-## Yours (31)
+## Yours (32)
 
 | # | Item | What's known, or exactly what's yours | Where | Added |
 |---|---|---|---|---|
@@ -135,6 +135,7 @@ Rules for sorting:
 | Y4 | Lean library, 3,954 theorems | formal work | `lean-library` | 2026-11-28 |
 | Y5 | Lee-Yang holds iff a <= p on the roundness dial; p = 3 and near zone to p = 8 proved | page's search: not found in print; Kuttner/Golubov neighbour; a specialist should read | `shape-dial-survey` | 2026-11-28 |
 | Y6 | Three-slit cap on the dial, |k| < 0.07 | our bound from Kauten 2017 data | `spin-i-tie/three-slit-cap` | 2026-11-28 |
+| Y7 | First-order q -> 1 slope of Bradley's q-MZVs at every depth: zeta_q(s) = zeta(s) + (q-1)D(s) + o(1-q), D a finite sum of MZVs; proved for every word (words starting 2,1 via Bradley's generalized q-duality, Ohno's relation); that D equals the one-line rule is proved except for words starting 2,1, where it is checked to 25 digits up to weight 9 | nothing found after a real search Nov 29: Zudilin 2015 (q-zeta brackets) gives leading order only, plus a one-term expansion for a different model; Kaneko-Kurokawa-Wakayama 2003 and Kawagoe-Wakayama-Yamasaki 2004 give the limit only; Bradley 2005, Ohno 1999 give the identities used. Depth 1 is a short Euler-Maclaurin step and may be folklore. Gives no new MZV relations | `q-deformation-dial` | 2026-11-29 |
 
 ## Unsure (31)
 
