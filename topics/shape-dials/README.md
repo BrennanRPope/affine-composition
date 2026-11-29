@@ -16,6 +16,8 @@ Section 6: `depth_checks.py` → `depth_checks_output.txt`, **20 of 20 pass** (7
 Section 7 (topological shapes, asked for next: "I wonder if we can start adding common topological shapes as well?"):
 `topo_checks.py` → **9 of 9 pass**; `topo_figures.py` → `figures/fig15` … `fig19`; `lean/TopologyShapes.lean` (7 theorems;
 compiles in the Mathlib CI with no proof changed, imported in the Mathlib map, no sorry).
+Section 8 (the 120-cell: "Let's see if we can find anything interesting at 120 cells"): `cell120.py` → **9 of 9 pass**;
+`cell120_figures.py` → `figures/fig20` … `fig22`; `lean/Cell120.lean` (6 theorems, Mathlib CI check pending).
 
 ## The short answer
 
@@ -36,6 +38,9 @@ compiles in the Mathlib CI with no proof changed, imported in the Mathlib map, n
    are counted by holes (torus 1, pretzel 2, …) and twists (projective plane 1, Klein bottle 2, …), built by gluing the
    edges of polygons we already have. p rounds a torus without changing it, and the curvature's sign is forced by the
    count.
+5. **The 120-cell (section 8).** Its cell, a dodecahedron with opposite faces glued by a 36° twist, is Poincaré's
+   dodecahedral space; the same gluing rule forces the curvature, and the 120-cell is a whole-number stop on the
+   dodecahedron's size. Known mathematics; no new dial and no new lead.
 
 ![Two dials on the cube family](figures/fig6-two-dial-map-cube-family.png)
 
@@ -371,6 +376,79 @@ number of steady sweeping flows on a flat surface equals the first Betti number:
 2D flow stays smooth on any closed surface, and the open 3D problem is posed on ordinary untwisted space, so a twist does
 not bear on it directly. A simulation on the Klein bottle would be its own piece of work.
 
+## 8. The 120-cell: section 7's gluing one dimension up
+
+Brennan: "Let's see if we can find anything interesting at 120 cells" … "It's empty, as if no one has really looked there
+before". Checks: `cell120.py` → `cell120_output.txt`, **9 of 9 pass** (under 1 s). Pictures: `cell120_figures.py` →
+`figures/fig20` … `fig22`. Lean: `lean/Cell120.lean` (6 theorems).
+
+**Verdict.** The spot was empty on our map, not in mathematics. The 120-cell is the unwrapped form of Poincaré's
+dodecahedral space (Poincaré 1904; Weber–Seifert 1933). What our map adds is where it sits: section 7's rule (the gluing
+forces the curvature) holds again one dimension up, and the 120-cell's cell is the m = 3 stop on a ladder of
+dodecahedron sizes. Is it a lead worth following? Not as research for us: every fact below is in print, and our dials add
+no new prediction. Its two famous ties (to the shape of the universe and to E8) are known and worth reading, but neither
+is opened further by anything here.
+
+### 8.1 The 120-cell, checked
+
+- **The kaleidoscope already holds it.** The H4 mirror group's four corner orbits are exactly the 120-cell's 600
+  corners, 1200 edge midpoints, 720 face centres and 120 cell centres (C1).
+- **Three cells round every edge** and two on every face, and its surface, a 3-sphere, has 600 − 1200 + 720 − 120 = 0 (C2).
+- **Each cell is a curved dodecahedron.** Measured on the 3-sphere its pentagon corners are 109.47° and its dihedral
+  angles 120°, not the flat 108° and 116.57° (C3).
+
+![The 120-cell](figures/fig20-120-cell-and-its-wrapping.png)
+
+*Figure 20. A: the 120-cell's surface projected into our space, one cell in orange. B: that cell's 12 neighbours, coloured
+in opposite pairs.*
+
+### 8.2 Glue one cell's faces three ways
+
+Glue each face of a dodecahedron to the opposite face with a twist of k × 36°. Three twists close up (D1–D3):
+
+| Twist | Space | Edges glued into one | Dihedral needed | Geometry | Holes count (H₁) |
+|---|---|---|---|---|---|
+| 36° (k = 1) | Poincaré's dodecahedral space | 3 | 120° | spherical: exactly the 120-cell's cell | 0, like a 3-sphere |
+| 108° (k = 3) | Seifert–Weber space | 5 | 72° | hyperbolic | (Z/5)³ |
+| 180° (k = 5) | real projective 3-space | 2 | 180° | a hemisphere of the 3-sphere | Z/2 |
+
+The rule is the same as in figure 17: the corners or edges that glue together must fill 360°, and that fixes the curvature.
+Poincaré's space has trivial homology, so homology can't tell it from a 3-sphere, yet it is not one; that is why Poincaré
+built it (the counterexample behind the Poincaré conjecture's final form).
+
+![Three gluings](figures/fig21-dodecahedron-three-gluings.png)
+
+*Figure 21. Edges of one colour become one edge. The number in each class sets the dihedral angle.*
+
+### 8.3 A dial with whole-number stops
+
+How big a regular dodecahedron is in curved space is a continuous setting, and its dihedral angle runs from 60° (corners
+at infinity, hyperbolic) through the flat 116.57° up to 180° (a hemisphere). Copies fit round an edge only when the angle
+is 360°/m: m = 2 (hemisphere), 3 (the 120-cell), 4 (the right-angled hyperbolic {5,3,4}), 5 ({5,3,5}, Seifert–Weber's
+geometry), 6 (corners at infinity). The flat point is m = 3.09, not a whole number, so no flat space is tiled by regular
+dodecahedra; and m = 4 cannot close from one dodecahedron with every edge alike, since 30 edges don't split into 4s (D4).
+So, as with holes and twists, the whole-number pick decides, and the curvature follows.
+
+![Size ladder](figures/fig22-dodecahedron-size-ladder.png)
+
+*Figure 22. One curve, five stops. The 120-cell is m = 3.*
+
+### 8.4 The group that wraps it up
+
+The 120 unit quaternions of the binary icosahedral group form a group (W1). Its 12 nearest elements to 1 sit at 36°, and
+each moves every point of the 3-sphere by exactly 36° with no fixed point (W2). That is the k = 1 screw: it carries each
+of the 120 cells onto another, so the 3-sphere wrapped up by this group is one dodecahedron glued with a 36° twist.
+
+### 8.5 Against quantum gravity and cosmic topology
+
+- **The shape of the universe.** Poincaré's dodecahedral space was proposed as the shape of space to explain weak
+  large-angle correlations in the cosmic microwave background (Luminet, Weeks, Riazuelo, Lehoucq, Uzan, Nature 2003).
+  Searches for the matched circles it predicts in the sky have not found them, and its standing is debated. Known.
+- **E8.** Poincaré's space is the link of the E8 singularity x² + y³ + z⁵ = 0, and the binary icosahedral group matches
+  the E8 diagram (the McKay correspondence); E8 is also the gauge group of heterotic string theory. Known.
+
+Neither is a new prediction from our dials. They are where the 120-cell already meets physics.
+
 ## What is known and what is ours
 
 | Piece | Status |
@@ -391,6 +469,10 @@ not bear on it directly. A simulation on the Klein bottle would be its own piece
 | Genus expansion with weight g_s^(2g − 2) | known ('t Hooft 1974; Polyakov 1981) |
 | Vorticity as a pseudo-scalar on non-orientable surfaces | known (Möbius-strip and Klein-bottle vortex papers) |
 | Holes and twists read as picks, not dials; 1 − χ composing as the k = −1 step | ours, as a framing of known facts |
+| The 120-cell as the unwrapped Poincaré dodecahedral space; the three dodecahedral gluings and their geometry and homology | known (Poincaré 1904; Weber–Seifert 1933; Threlfall–Seifert) |
+| Regular honeycombs {5,3,m}: 120-cell (m = 3), {5,3,4}, {5,3,5} | known (Coxeter) |
+| Dodecahedral space as cosmic topology; link of the E8 singularity; McKay correspondence | known (Luminet et al. 2003; Klein; McKay 1980) |
+| Reading the dodecahedron's size as a dial with whole-number stops m, the 120-cell as the m = 3 stop | ours, as a framing of known facts |
 
 ## Files
 
@@ -405,6 +487,9 @@ not bear on it directly. A simulation on the Klein bottle would be its own piece
 - `topo_checks.py` → `topo_checks_output.txt`, `topo_results.json`: 9 checks (section 7).
 - `topo_figures.py` → `figures/fig15` … `fig19`.
 - `lean/TopologyShapes.lean`: 7 theorems for section 7.
+- `cell120.py` → `cell120_output.txt`, `cell120_results.json`: 9 checks (section 8).
+- `cell120_figures.py` → `figures/fig20` … `fig22`.
+- `lean/Cell120.lean`: 6 theorems for section 8.
 
 ## References
 
@@ -427,3 +512,9 @@ not bear on it directly. A simulation on the Klein bottle would be its own piece
 - "Vortex dynamics on a Möbius strip", J. Fluid Mech. (2021), arXiv:2102.07697;
   "A Hamiltonian approach for point vortices on non-orientable surfaces II: the Klein bottle",
   arXiv:2202.06175.
+- H. Poincaré, "Cinquième complément à l'analysis situs", Rend. Circ. Mat. Palermo 18 (1904); C. Weber, H. Seifert,
+  "Die beiden Dodekaederräume", Math. Z. 37 (1933).
+- J.-P. Luminet, J. Weeks, A. Riazuelo, R. Lehoucq, J.-P. Uzan, "Dodecahedral space topology as an explanation for weak
+  wide-angle temperature correlations in the cosmic microwave background", Nature 425 (2003).
+- J. McKay, "Graphs, singularities, and finite groups", Proc. Symp. Pure Math. 37 (1980); J. Baez, "From the
+  icosahedron to E8", arXiv:1712.06436.
