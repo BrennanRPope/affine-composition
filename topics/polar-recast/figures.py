@@ -107,7 +107,7 @@ ax.set_title("torus: 2 angles\n(no wall, elliptic law)"); ax.set_aspect("equal")
 ax = axs[1]
 for yy in np.linspace(-1, 1, 7): ax.plot(np.cos(u)*0.6, 0.25*np.sin(u) + yy, color=BL, lw=0.8)
 ax.plot([-0.6, -0.6], [-1, 1], color=BL); ax.plot([0.6, 0.6], [-1, 1], color=BL)
-ax.set_title("cylinder: 1 angle + 1 radius\n(mult-add, ∘ₖ)"); ax.set_aspect("equal"); ax.axis("off")
+ax.set_title("cylinder: 1 angle + 1 radius\n(circle operation ∘ₖ)"); ax.set_aspect("equal"); ax.axis("off")
 ax = axs[2]
 for yy in np.linspace(-1, 1, 7): ax.plot([-1, 1], [yy, yy], color=GR, lw=0.8); ax.plot([yy, yy], [-1, 1], color=GR, lw=0.8)
 ax.set_title("plane: 0 angles\n(addition)"); ax.set_aspect("equal"); ax.axis("off")

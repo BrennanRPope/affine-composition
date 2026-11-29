@@ -24,6 +24,7 @@ its release notes keep the old names, so both columns stay here.
 | ⊛ for the operator circle operation | ◯ₒ in Lean (`opCirc`) | one glyph, one meaning |
 | ⊕ for the two-dial law | ∘ₖ,d on the landscape pages; ⊕ kept only for relativistic velocity addition, which is physics' own symbol | ⊕ is a direct sum in mathematics and `Sum` in Lean |
 | q, the plane's second dial | d | Coleman and McGuinness 1991 |
+| B_s, the height-s operation | a +⁽ˢ⁾ b (picked Nov 25, applied Nov 29) | B_s reads as a Bernoulli number (B₂ = 1/6); Lean names such as `B_one` are unchanged |
 | q = k + 1 | retired; Tsallis's index is written q_T = 1 − k | it clashed with the other q and with Tsallis |
 | d in the zoom dial | s for the exponent (Σ rᵢ^s = 1), D for the dimension | Falconer and Hutchinson; Lapidus and van Frankenhuijsen; frees d for the plane |
 | Lean `multAdd`, `wAdd`, `multAddInv`, `foldMA`, namespace `MultAdd`, module `MultAddRing` | `circ`, `circK`, `circInv`, `foldCirc`, namespace `CircleOp`, module `CircleRing` | the old names still work for one minor release as deprecated aliases (`Deprecated.lean`) |
@@ -65,11 +66,14 @@ The rows below describe the v0.1.0 names.
 | twist | Weight is twist: a ✳ₖ b rescales to mult-add (`wAdd_scale`). Twisted boosts: twist = q × area. | Drinfeld twists, twisted group algebras and cocycle twists in algebra. The twisted-boosts use may be close to a cocycle twist; this is not checked. | v0.1.0 |
 | degree (three meanings in `topics/entropy-topology/`) | **Circle degree**: how many times a self-map of RP¹ wraps round (Brouwer degree; can be negative). **Algebraic degree**: the degree of a polynomial or rational map. **Jensen degree** d (see Letters). | Standard; the page always says which. Graph degree and field-extension degree elsewhere are unrelated. | Nov 27, 2026 |
 | trace (trace monoid) | In `topics/chaos-composition/`: a word of branch maps up to swapping letters that commute (maps that share a centre); the Cartier–Foata trace monoid. | Linear algebra: the trace of a matrix (sum of the diagonal), which the repo also uses (e.g. tr² − 4det). Computer science: Mazurkiewicz traces, the same as ours. | Nov 27, 2026 |
+| lift ℓₖ | The affine chart x ↦ 1 + kx that turns ∘ₖ into multiplication. | In topology and category theory, lifting a map through a cover or a functor. | v0.1.0 |
+| flip φₖ | The map x ↦ x/(1 + kx) carrying ∘ₖ to ∘₋ₖ (odds ↔ probability). | In algebraic geometry, a flip is a kind of birational surgery (minimal model program). | v0.1.0 |
+| bend | Our word for the logarithm Lₖ of the law (whether to switch to Lₖ is still open). | In general relativity, light bending. | v0.1.0 |
 
 ## Not collisions, but private names for known things
 
 Words such as rung (hyperoperation level), dial (parameter) and way back (inverse) name standard ideas in our own
-words. They are mapped to the standard names and first sources in the credit glossary (NAMES.md), not here.
+words. They are mapped to the standard names and first sources in the credit glossary, [NAMES.md](NAMES.md), not here.
 
 ## How to use this page
 

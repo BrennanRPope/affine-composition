@@ -21,9 +21,9 @@ really lives at a slightly different height, using plain e would leave a small e
 Two ways to put a height into the G flow, both tested:
 
 - **A. Swap the base only.** Read every rate as (d − 2) ln e_s instead of (d − 2). Then θ = (d − 2) ln e_s.
-- **B. Swap the whole law.** Use the height-s operation B_s(a, b) = E^s(E^−s(a) + E^−s(b)) on u = 1/g
+- **B. Swap the whole law.** Use the height-s operation (a +⁽ˢ⁾ b) = E^s(E^−s(a) + E^−s(b)) on u = 1/g
   in place of the circle operation (s = 1 gives a + b + ab, the circle operation with k = 1),
-  and also the rescaled (1/k) B_s(ka, kb).
+  and also the rescaled (1/k) (ka +⁽ˢ⁾ kb).
 
 ## 1. Reading A: one height per number
 
@@ -55,7 +55,7 @@ e at the high-energy end and plain e at the low-energy end, which is two dials, 
 
 ![low-energy end](figures/h2-low-energy-end.png)
 
-The law B_s has rate V_s(a) = (E^s)′(E^−s(a)); at s = 1 that is 1 + a. Its two ends:
+The law +⁽ˢ⁾ has rate V_s(a) = (E^s)′(E^−s(a)); at s = 1 that is 1 + a. Its two ends:
 
 - **Finite wall** w_s = E^s(−∞) (−1 at s = 1, −0.94 at s = 1.1, −0.63 at s = 2): rate exactly 1 for every s (H8),
   because E^s = E^(s−1)∘E and E(x) + 1 = e^x.
@@ -64,7 +64,7 @@ The law B_s has rate V_s(a) = (E^s)′(E^−s(a)); at s = 1 that is 1 + a. Its t
 
 So under the law itself the ratio of the two end rates is 1 at s = 1 and not a number otherwise;
 it never equals 23/22. Off s = 1, G would keep creeping at low energy, against its classical constancy.
-The extra dial k in (1/k) B_s(ka, kb) multiplies both rates by k and moves the wall to w_s/k (H10),
+The extra dial k in (1/k) (ka +⁽ˢ⁾ kb) multiplies both rates by k and moves the wall to w_s/k (H10),
 so it changes nothing about the ratio.
 
 ## 3. Complex heights and the spiral
@@ -72,7 +72,7 @@ so it changes nothing about the ratio.
 The full Einstein–Hilbert fixed point spirals: θ = 1.475 ± 3.043 i (Litim cutoff, reproduced in H5).
 
 - A real coupling g with one real law has a real exponent. Reading A gives θ = (d − 2) ln e_s, real for real s.
-- A complex s makes e_s and B_s complex on real inputs, so G stops being real.
+- A complex s makes e_s and +⁽ˢ⁾ complex on real inputs, so G stops being real.
 - Treating g as complex and the flow as holomorphic gives a conjugate pair at **every** fixed point,
   including the Gaussian one, which must be a real saddle (exponents of opposite sign for g and λ). A holomorphic
   2-D flow can't have that. And the wall rate is 1 for every s anyway (H8).
@@ -108,7 +108,7 @@ So the spiral is out of reach of any fixed height, real or complex. This is stru
 | Bonanno–Reuter ω′/ω = 1.18 | Bonanno–Reuter 2000 | used |
 | two-loop 2 + ε | Aida–Kitazawa 1997 | evaluated at ε = 2 and vs d (H4, H6) |
 | large-N exponents 2 and 4 | Donà–Eichhorn–Percacci 2013 setting | used (H12) |
-| e_s, E^s, B_s | — | fractional-rungs work |
+| e_s, E^s, +⁽ˢ⁾ | — | fractional-rungs work |
 | s* = 1.1007, e_s* = 2.8447, the height table, the d-curves | — | this study |
 | only s = 1 has a constant low-energy rate; wall rate 1 for all s | — | this study (H7–H9) |
 | no fixed height reaches the spiral | — | this study (§3) |

@@ -406,10 +406,10 @@ two shapes give one number every time, and rung 2 wobbles.*
 
 Builds on `../fractional-rungs/e-every-height/` (the hypernatural log ln_s(X) = E^−s(X − 1), E = e^x − 1).
 
-- **The hypernatural log is a radius, in exactly our sense.** Each rung operation B_s(x, y) = E^s(E^−s x + E^−s y)
+- **The hypernatural log is a radius, in exactly our sense.** Each rung operation (x +⁽ˢ⁾ y) = E^s(E^−s x + E^−s y)
   is a one-dimensional formal group law, and its logarithm is E^−s. So ln_s is the radius of the height-s operation,
   just as log(1 + kx)/k is the radius of the dial-k operation. The framework is known (Lazard); applying it to
-  B_s is ours.
+  +⁽ˢ⁾ is ours.
 - **No shape carries it.** Every plane-dial shape has an elementary ruler, the log of a fraction of linear terms.
   The best-matching shape at height s has k = s and d = s(s − 1)/4, so k² − 4d = s exactly (ours, exact in sympy).
   It then misses at the fourth term by s(s − 1)/48. Only addition (s = 0) and our operation (s = 1) are shapes; rung 2
@@ -420,7 +420,7 @@ Builds on `../fractional-rungs/e-every-height/` (the hypernatural log ln_s(X) = 
   height-s operation to height s + 1. That is the change from one shape to the next. The hypernatural log is that
   change done s times. What makes "s times" unique for fractional s is the pinch point at zero, the parabolic fixed
   point behind our horn fingerprints (Szekeres, Écalle). That part is known.
-- **A consequence (ours, short argument).** For fractional s the operation B_s has no convergent power series at 0.
+- **A consequence (ours, short argument).** For fractional s the operation +⁽ˢ⁾ has no convergent power series at 0.
   If it had one, its logarithm would converge too, and Baker proved the fractional iterates of e^x − 1 do not. So
   fractional rungs live on the half-line away from 0, never as a shape around 0.
 - **Not examined.** The roundness dial (Maslov's temperature) moves + toward max, which is a different direction
@@ -436,7 +436,7 @@ level-index system in 10c.
 as Gaussian binomials; Musin/Krichever rigidity; Hernández-Cuenca–Hubeny–Jia Proposition 3; the tripartite-form
 conjecture; formal group laws (Lazard); regular iteration and Baker's divergence; level-index arithmetic. Ours: the
 dial-to-q bridge with the swap rule; the corner-interval drawing; the best-fitting shape at height s (k² − 4d = s)
-and its fourth-order gap; the no-convergent-series consequence for B_s; and the reading of the super log as the
+and its fourth-order gap; the no-convergent-series consequence for +⁽ˢ⁾; and the reading of the super log as the
 change between shapes.
 
 **References for this section:** F. Hirzebruch, *Topological Methods in Algebraic Geometry*; O. Musin, "On rigid

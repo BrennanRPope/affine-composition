@@ -136,13 +136,13 @@ ax.plot(z, np.arcsinh(theta), color=GREEN, lw=1.8, label="θ(z) = Σ q^(n(n−1)
 for j in range(0, 3): ax.axvline(-q**(-j), color=RED, ls=":", lw=1)
 ax.text(-13.5, -3.6, "red: the wall −1 and its copies −1/q, −1/q², ...", color=RED, fontsize=8.5)
 ax.axhline(0, color="k", lw=0.5); ax.set_ylim(-4, 5); ax.set_ylabel("arcsinh of value (to fit both)"); ax.set_xlabel("z"); ax.legend(fontsize=8, frameon=False, loc="upper left")
-ax.set_title("(a) Theta = product of lifts (1 + z qʲ):\nmult-add's one wall copied round the torus", fontsize=10)
+ax.set_title("(a) Theta = product of lifts (1 + z qʲ):\nthe circle operation's one wall copied round the torus", fontsize=10)
 ax = axs[1]; ax.axis("off")
 ax.set_title("(b) The corners of an infinite cube, one edge per step of the orbit z, zq, zq², ...", fontsize=10)
 rows = [("{}", "1"), ("{0}", "z"), ("{1}", "z·q"), ("{0,1}", "z²·q"), ("{2}", "z·q²"), ("{0,2}", "z²·q²"), ("{1,2}", "z²·q³"), ("{0,1,2}", "z³·q³")]
 for i, (S, w) in enumerate(rows):
     ax.text(0.05, 0.9 - i*0.105, "corner %s" % S, fontsize=10); ax.text(0.45, 0.9 - i*0.105, "weight %s" % w, fontsize=10, color=GREEN)
-ax.text(0.0, 0.02, "corner weight = zⁿ q^(sum of positions): no pair terms.\nGenus one is pure mult-add; pair weights need two or more waves.", fontsize=9, color="#444")
+ax.text(0.0, 0.02, "corner weight = zⁿ q^(sum of positions): no pair terms.\nGenus one is the pure circle operation; pair weights need two or more waves.", fontsize=9, color="#444")
 ax = axs[2]
 xx = np.linspace(-3, 3, 600)
 for qv, col in [(0.05, BLUE), (1e-3, PURPLE), (1e-6, GREEN), (1e-14, ORANGE)]:

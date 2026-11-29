@@ -148,7 +148,7 @@ ax.plot(Av, Av**2 * (1 - Av), color="#d1495b", lw=2.4, label="pair weight: defec
 ax.axhline(0, color="#2e86ab", lw=2.4, label="chain weight k^(m−1): defect 0 for every k")
 ax.scatter([0, 1], [0, 0], s=70, color="black", zorder=5)
 ax.annotate("A = 0: plain addition", xy=(0, 0), xytext=(-0.55, 0.32), fontsize=9.5, arrowprops=dict(arrowstyle="->"))
-ax.annotate("A = 1: mult-add", xy=(1, 0), xytext=(1.05, 0.32), fontsize=9.5, arrowprops=dict(arrowstyle="->"))
+ax.annotate("A = 1: circle operation", xy=(1, 0), xytext=(1.05, 0.32), fontsize=9.5, arrowprops=dict(arrowstyle="->"))
 ax.set_xlabel("constant pair weight A"); ax.set_ylabel("(x∘y)∘z  −  three-input corner sum")
 ax.set_title("A pair weight on plain numbers is not one associative law", fontsize=11.5)
 ax.legend(frameon=False, fontsize=9.5, loc="lower left"); ax.grid(alpha=0.3)

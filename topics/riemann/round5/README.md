@@ -36,7 +36,7 @@
 There are two dials that bend the logarithm:
 
 - **The homothety log** ℓ_k(X) = (1 − X^(−k))/k. It turns × into the circle operation at −k, and it undoes each prime factor of the prime cube exactly: ℓ_k(Z_k) = (1 − ∏(1 − k p^(−s)))/k.
-- **The hypernatural log at height s**, ln_s(X) = E^(−s)(X − 1) with E(x) = e^x − 1. It turns × into the fused operation at height 1 − s: ln_s(XY) = B_(1−s)(ln_s X, ln_s Y).
+- **The hypernatural log at height s**, ln_s(X) = E^(−s)(X − 1) with E(x) = e^x − 1. It turns × into the fused operation at height 1 − s: ln_s(XY) = (ln_s X) +⁽¹⁻ˢ⁾ (ln_s Y).
 
 Height s = 1 + k gives the same bend at second order. At third order they differ by k(k + 1)/12, so the two bends meet only at k = 0 (both are log) and k = −1 (both are X − 1).
 

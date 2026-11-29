@@ -30,7 +30,7 @@ fig, ax = plt.subplots(figsize=(12, 5.6)); ax.set_xlim(0, 12); ax.set_ylim(0, 5.
 ax.set_title("One semiring read on three rulers: the pair our Lean proves distributive again and again", fontsize=13)
 cols = [(0.4, "Lift ruler  y", "or:   y₁ + y₂\nand:  y₁ × y₂\n\nnothing = 0\none = 1", BLUE,
          "ordinary arithmetic\n(counting, probability)"),
-        (4.4, "Fused ruler  a = y − 1", "or:   a + b + 1   (rung 1, sadd)\nand:  a + b + ab   (∘₁, mult-add)\n\nnothing = −1  (the wall)\none = 0", PURPLE,
+        (4.4, "Fused ruler  a = y − 1", "or:   a + b + 1   (rung 1, sadd)\nand:  a + b + ab   (∘₁)\n\nnothing = −1  (the wall)\none = 0", PURPLE,
          "our FusedPeano, AbstractAlgebra,\nPvsNP, LinearAlgebra, Rungs"),
         (8.4, "Height ruler  a = E(s) = eˢ − 1", "or:   log(eˢ¹ + eˢ²)\nand:  s₁ + s₂\n\nnothing = −∞\none = 0", GREEN,
          "the log semiring; at its cold end\nthe tropical (min, +) semiring")]

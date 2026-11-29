@@ -174,7 +174,7 @@ We measured h* across all 4,900 gaps up to γ = 5,355, from the zeros, and spot-
 
 So on this whole stretch Ξ passes the height-3/4 test: it satisfies Laguerre's inequality as if it were a real-rooted polynomial of degree 4. We don't expect that to hold at every height. Random-matrix spacings allow rare clusters with N_eff as large as you like, so the bound is a measurement of this range, not a law. For evenly spaced zeros (sin), h* = −tan² ≤ 0 everywhere.
 
-Products: ln_s(XY) = B_(1−s)(ln_s X, ln_s Y) (proved in the e-every-height work). Only s = 1 turns the Euler product into a sum of independent pieces, which is what Bohr–Jessen and Selberg's CLT use. At other heights the chain combines by B_(1−s) and no central limit theorem applies directly.
+Products: ln_s(XY) = (ln_s X) +⁽¹⁻ˢ⁾ (ln_s Y) (proved in the e-every-height work). Only s = 1 turns the Euler product into a sum of independent pieces, which is what Bohr–Jessen and Selberg's CLT use. At other heights the chain combines by +⁽¹⁻ˢ⁾ and no central limit theorem applies directly.
 
 ---
 

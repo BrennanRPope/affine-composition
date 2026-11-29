@@ -10,7 +10,7 @@
 
 ![Two ladders that share one step](figures/f1_two_ladders.png)
 
-*Figure 1. Left: the whole-rung ladder, which is the hyperoperation sequence. Right: the height ladder B_s. They agree only at a ∘ b (rung 2 = height 1). Height 0 is + but rung 1 is a + b + 1; height 2 is not rung 3.*
+*Figure 1. Left: the whole-rung ladder, which is the hyperoperation sequence. Right: the height ladder +⁽ˢ⁾. They agree only at a ∘ b (rung 2 = height 1). Height 0 is + but rung 1 is a + b + 1; height 2 is not rung 3.*
 
 ## Every law, every rung
 
@@ -59,11 +59,11 @@ Every claim the repo makes about the ladder, with its status. "Lean" means a the
 | Left and right distributivity over the rung below: exact rung sets above | Lean | `lad_left_dist_iff`, `lad_right_dist_iff` |
 | No rung except 1 and 2 is any commutative operation transported by any maps | Lean | `not_transport_of_comm` |
 | Height ladder, for any flow E_s (E_s E_t = E_(s+t), E_s 0 = 0): commutative, associative, identity 0 at every height; B_0 = +; heights climb by conjugation | Lean (abstract flow) | `Flow.B_comm`, `B_assoc`, `B_id`, `B_zero_height`, `B_climb` |
-| If E_1 turns + into ∘, then B_1 = ∘, the hypernatural log turns ∘ into height 1 − s, logs compose, and B_(s+1) distributes over its partner (E_s)₊(rung 1) | Lean (abstract flow) | `B_one`, `lnh_circ`, `lnh_compose`, `B_partner_dist` |
+| If E_1 turns + into ∘, then +⁽¹⁾ = ∘, the hypernatural log turns ∘ into height 1 − s, logs compose, and +⁽ˢ⁺¹⁾ distributes over its partner (E_s)₊(rung 1) | Lean (abstract flow) | `B_one`, `lnh_circ`, `lnh_compose`, `B_partner_dist` |
 | Neighbouring heights do not distribute (∘ over +) | Lean | `circ_not_dist_add` |
 | Rung 1 (a + b + 1) is no height of any flow | Lean | `sadd_not_height` |
 | The flow E^s for E = eˣ − 1 exists at every real height on [0, ∞) | Literature (Szekeres 1958), numeric | `../fractional-rungs/regular_iteration_output.txt` (16/16) |
-| At heights −1/2, 1/2, 3/2 the concrete B_s is commutative and associative with identity 0 | Numeric | `checks.py` B2 |
+| At heights −1/2, 1/2, 3/2 the concrete +⁽ˢ⁾ is commutative and associative with identity 0 | Numeric | `checks.py` B2 |
 | Height 2 is not rung 3; height 2 is not Bennett's height 2 | Numeric (exact forms differ: B_2(1, 1) = 4e^((ln 2)²) − 1 ≈ 5.467 against 3) | `checks.py` B3 |
 | Every dial k ≠ 0 is the k = 1 ladder rescaled by x ↦ kx (rungs 1 to 3) | Lean | `saddK_scale`, `circK_scale` (Base), `fexpK_scale` |
 | The same for rungs 4 and up at dial k | Follows by the same transport; not stated in Lean | |
@@ -77,7 +77,7 @@ Every claim the repo makes about the ladder, with its status. "Lean" means a the
 | Whole rungs 0, 1, 2, … at k = 1 | **Yes** | Literally Goodstein's sequence in shifted coordinates, every n, with uniqueness |
 | Whole rungs at any dial k ≠ 0 | **Yes** | Rescaling of k = 1 (rungs 1 to 3 in Lean, the rest by the same map) |
 | Whole rungs at k = 0 | **No** | The lift collapses; the ordinary + × ^ ladder is *not* the k = 0 case |
-| Fractional heights B_s | **No, as a hyperoperation; yes, as a commutative ladder** | Every height is commutative and associative; hyperoperations from rung 3 up are neither. It is Bennett's kind of ladder, built with a different conjugating flow |
+| Fractional heights +⁽ˢ⁾ | **No, as a hyperoperation; yes, as a commutative ladder** | Every height is commutative and associative; hyperoperations from rung 3 up are neither. It is Bennett's kind of ladder, built with a different conjugating flow |
 
 **Against the standard ladders.** Goodstein (1947) defines H_0 = successor, H_1 = +, H_2 = ×, H_3 = power, and H_(n+1)(x, y + 1) = H_n(x, H_(n+1)(x, y)), with starting values x, 0, 1, 1, … . Our whole rung n is exactly his H_n conjugated by x ↦ x + 1, with the same index: our rung 2 sits where his multiplication sits. Knuth's arrows (1976) are H_(m+3) = ↑^(m+1), proved here for every m. Mathlib's `Nat.hyperoperation` follows Goodstein's starting values. What the fused version adds is a change of coordinates, not a new ladder: the laws in Figure 2 are Goodstein's laws moved down by one (for example his x # 1 = x becomes our 0 as right identity). We have not found the exact characterizations "commutative iff n ∈ {1, 2}" and "right-distributive over the rung below iff n ≤ 2" stated as theorems in the literature, though each piece is elementary; treat them as a clean formal statement, not a new fact about numbers.
 
@@ -91,7 +91,7 @@ Every claim the repo makes about the ladder, with its status. "Lean" means a the
 
 ![Heights fill in smoothly but never hit rung 3](figures/f5_heights.png)
 
-*Figure 5. B_s(a, 1) for heights −1 to 2 (blue, darker is higher) against rung 3 (orange, dashed). The heights form one smooth family; rung 3 cuts across it, because it is not a height.*
+*Figure 5. a +⁽ˢ⁾ 1 for heights −1 to 2 (blue, darker is higher) against rung 3 (orange, dashed). The heights form one smooth family; rung 3 cuts across it, because it is not a height.*
 
 ## Assumptions
 

@@ -70,7 +70,7 @@ def tree(x, y, w, d):
         ax.text(x+s*w/4-0.03*s, y-0.1, "W", fontsize=7, color="purple")
         tree(x+s*w/2, y-0.22, w/2, d-1)
 tree(0.5, 0.95, 0.5, 3)
-ax.text(0.5, 0.06, "mass of a leaf = Π W along its path,  W = 1 + x\nso each step is mult-add: (1+a)(1+b) − 1 = a ∘₁ b", ha="center", fontsize=8.5)
+ax.text(0.5, 0.06, "mass of a leaf = Π W along its path,  W = 1 + x\nso each step is the circle operation: (1+a)(1+b) − 1 = a ∘₁ b", ha="center", fontsize=8.5)
 ax = axs[1]; ax.set_title("(b) Typical total mass vs depth")
 for key, c in zip(R["cascade"], ["#2a9d8f", "#457b9d", "k", "#e76f51", "#9d0208"]):
     lab = f"σ = {float(key):.2f}" + ("  (critical line)" if abs(float(key)-R["sigma_critical"]) < 1e-3 else "")
