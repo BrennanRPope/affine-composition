@@ -12,6 +12,7 @@ in. The [code of conduct](CODE_OF_CONDUCT.md) applies to every part of the proje
 ## Contents
 
 - [Ways to help](#ways-to-help)
+- [How we work](#how-we-work)
 - [Get set up](#get-set-up)
 - [Design principles](#design-principles)
 - [What every change needs](#what-every-change-needs)
@@ -46,6 +47,20 @@ Roughly from smallest to largest:
 
 Issues labeled `good first issue` are small and self-contained, and `help wanted` marks work the maintainer would like
 help with.
+
+## How we work
+
+Work is tracked in [GitHub Issues](https://github.com/BrennanRPope/fused-hyperoperation-algebra/issues), one issue per
+piece of work, including each lead on the README's short list.
+
+1. **Pick an issue.** Comment on it to say you're taking it, so two people don't do the same work.
+2. **Open a pull request** that says `Closes #N` in its description. Merging it closes the issue.
+3. **Status labels** show where each open issue stands:
+   - `status: backlog`: not started; free to pick up.
+   - `status: running`: someone is working on it.
+   - `status: needs Brennan`: waiting on a decision from the maintainer.
+
+A closed issue is done. If you want to work on something with no issue yet, open one first.
 
 ## Get set up
 
