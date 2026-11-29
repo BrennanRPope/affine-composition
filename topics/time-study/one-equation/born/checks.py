@@ -21,7 +21,7 @@ ph = np.exp(-1j*rng.normal(size=4)*3.0)
 ok2 = all(np.isclose(np.sum(abs(a)**q), np.sum(abs(ph*a)**q)) for q in qs)
 report("B2", ok2, "one axis (phases only): total odds sum |a|^q are kept for every q, so one axis doesn't force the square")
 
-# B3 two axes: the two-axis helix mixes alternatives (order matters). Only q = 2 keeps total odds at 1
+# B3 two axes: the x turn mixes the readings (that, not the order, is what matters; see spin-i-tie/born-needs). Only q = 2 keeps total odds at 1
 sx = np.array([[0, 1], [1, 0]], complex); sz = np.array([[1, 0], [0, -1]], complex)
 def helix_step(th, ax):  # lift of a finite turn on one axis: cos + (-i) sin * flip  (= exp(-i th flip))
     return np.cos(th)*np.eye(2) - 1j*np.sin(th)*ax

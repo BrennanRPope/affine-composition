@@ -60,7 +60,7 @@ rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k
 | [`../sign/`](../sign/README.md) | Are the signs of k and E one fact? | Yes; only k·E counts, and the arrow needs energy to stop on one side | 6/6 | sg1 |
 | [`../quantum/`](../quantum/README.md) | More quantum? | Levels (the helix closes), interference, Hawking heat as entanglement | 7/7 | qt1 |
 | [`../adding/`](../adding/README.md) | Does the two-axis helix force adding? | Yes; the lift 1 + k·a already is a sum over histories; order adds cancelling | 5/5 | ad1 |
-| [`../born/`](../born/README.md) | Does the law force the Born square? | Yes, on two axes: only q = 2 keeps total odds at 1 | 5/5 | bn1 |
+| [`../born/`](../born/README.md) | Does the law force the Born square? | Yes, once a step mixes the readings (the law's single k = −2 step is enough): only q = 2 keeps total odds at 1 | 5/5 | bn1 |
 | [`../decohere/`](../decohere/README.md) | When do histories stop adding? | When they leave records; overlaps compose at k = −1; overlap 0 is −1/k | 5/5 | dc1 |
 | [`../record-arrow/`](../record-arrow/README.md) | Do records form only along the arrow? | No; they point away from a blank moment both ways; the arrow needs a blank past | 6/6 | ra1 |
 
