@@ -3,7 +3,7 @@
 **DRAFT. Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28: "Yes" to pulling the seven rounds of `../` into one
 picture-led page. Every number here comes from the rounds' own checks; nothing new is claimed. **44 of 44 checks pass** across
 the seven rounds (counts read from each round's `checks_output.txt` by [`figures.py`](figures.py), saved in
-[`summary.json`](summary.json)). Hashes: [`SHA256SUMS`](SHA256SUMS).
+[`summary.json`](summary.json)). Time-helix drawing: [`helix_figure.py`](helix_figure.py) → th1. Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 ## In plain sentences
 
@@ -18,6 +18,17 @@ G, the sizes of ħ, c and m, stable matter, how strongly records form, and a bla
 *sm1. Centre: the equation and its point −1/k. Top: the five jobs (green, each known physics; tying them to one point is his).
 Bottom left: what the law gives for quantum mechanics (blue, checked). Bottom right: what still comes from outside (orange).
 Far right: checks by round.*
+
+## The time helix, drawn as the law's own chain
+
+![th1](figures/th1_time_helix_chain.png)
+
+*th1. A: start at the identity 0 and compose one fixed step a again and again by the law, x → x ∘ a = x + a + k·x·a, with
+k = i (24 steps per turn, 3 turns shown). Laid out along time, the dots wind round a straight line, and that line is the point −1/k
+carried along in time: every dot stays exactly 1/|k| from it (largest error 4 × 10⁻¹⁶). After one turn, h/E (h/mc² for a mass at
+rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k·A where −1/k sits at 0. At θ = 90° the chain circles
+−1/k forever (the helix); tilt k to 60° and it spirals in; at 15° it falls straight in (the Wick side). Drawn by
+[`helix_figure.py`](helix_figure.py), which checks both facts before drawing.*
 
 ## The seven rounds, one picture each
 
