@@ -1,0 +1,115 @@
+{
+ "R1 slope 0 is a plain cosmological constant (w = -1 at every redshift)": {
+  "pass": true,
+  "info": "w0 -1.000000"
+ },
+ "R2 the rolling dial predicts w0 = -0.90 (-0.94 to -0.85) and wa = -0.15 (-0.08 to -0.21) across its slope range": {
+  "pass": true,
+  "info": "best w0 -0.897 wa -0.149; low slope -0.943, -0.084; high slope -0.853, -0.209"
+ },
+ "R3 the three points lie on one line through Lambda: wa = about -1.45 (1 + w0)": {
+  "pass": true,
+  "info": "wa/(1+w0) = -1.46, -1.44, -1.42"
+ },
+ "R4 w never goes below -1 for any slope: a single rolling field can't cross it, so data showing a crossing would rule the dial out": {
+  "pass": true,
+  "info": "lowest w: -0.9979, -0.9960, -0.9940"
+ },
+ "R5 on supernovae + DESI BAO the best free (w0, wa) fit sits next to the dial: the dial costs under 0.1 in chi-squared, a cosmological constant costs ~4.9": {
+  "pass": true,
+  "info": "best free fit w0 -0.891 wa -0.215; dial +0.024; Lambda +4.86"
+ },
+ "R6 rolling does NOT untie curvature: the dial's energy fell only 11 to 26% since z = 10, so the literal tie still gives Omega_k near -0.6, far from the measured ~0.002": {
+  "pass": true,
+  "info": "energy now / at z=10: 0.89, 0.82, 0.74; tie today gives Omega_k = -0.68, -0.66, -0.65"
+ },
+ "H1 the law's own tie, Lambda = 3/L^2, is holographic dark energy with its constant c = 1 exactly": {
+  "pass": true,
+  "info": "c = [1]"
+ },
+ "H2 two sizes fail at once: the slice radius gives w = -1/3 and the Hubble radius gives w = 0, and neither speeds the expansion up": {
+  "pass": true,
+  "info": "slice radius: rho ~ a^-2, w = -1/3; Hubble radius: rho ~ H^2, w_eff = 0 (Hsu 2004)"
+ },
+ "H3 sized by the future horizon with c = 1 and nothing fitted but matter, it beats a cosmological constant by ~3.4 and predicts w0 = -0.90, wa = +0.38, matter 0.27": {
+  "pass": true,
+  "info": "chi2 better than Lambda by 3.37; w0 -0.907, wa 0.378, matter 0.272"
+ },
+ "H4 let c float and supernovae + DESI BAO pick c = 0.99, the law's value": {
+  "pass": true,
+  "info": "best c 0.988, matter 0.272"
+ },
+ "H5 the two ways to roll disagree on the sign of wa (rolling dial -0.15, horizon-sized +0.38), so Euclid-class errors (wa to 0.07-0.2) can split them; today's data lean to the rolling dial by 1.5 in chi-squared": {
+  "pass": true,
+  "info": "rolling dial chi2 1411.30, horizon-sized 1412.77, Lambda 1416.14"
+ },
+ "H6 entropic reading: the horizon-sized dial's energy density equals the horizon's heat (temperature x entropy) spread over its volume, so c = 1 is the entropic value": {
+  "pass": true,
+  "info": "T*S/V - 3/(8 pi G L^2) = 0"
+ },
+ "H7 light-speed reading: in conformal time (each tick stretched by the size of the universe) light speed stays exactly c, and distant clocks look slowed by 1+z; this is standard, and the slowdown is seen in supernova light curves": {
+  "pass": true,
+  "info": "arrival spacing / emission spacing = 2.0002, 1+z = 2.0000"
+ },
+ "hde": {
+  "c1": {
+   "Om": 0.27180525984655535,
+   "chi2": 1412.7689630276734,
+   "w0": -0.9071042430400509,
+   "wa": 0.37849425813419973
+  },
+  "free": {
+   "Om": 0.27245348633224165,
+   "c": 0.9878390238697258,
+   "chi2": 1412.7444351044498
+  }
+ },
+ "predictions": {
+  "lcdm": {
+   "lam": 0.0,
+   "Om": 0.30421089988476413,
+   "chi2": 1416.1382194103942,
+   "w0": -1.0,
+   "wa": 1.3868888735388682e-09,
+   "wmin": -1.0,
+   "Vratio": 1.0,
+   "OmV": 0.6957891001152359
+  },
+  "low": {
+   "lam": 0.612,
+   "Om": 0.303251201823151,
+   "chi2": 1412.2864175594136,
+   "w0": -0.9427325728071532,
+   "wa": -0.08381242785687848,
+   "wmin": -0.9979291554586551,
+   "Vratio": 0.8949818925258363,
+   "OmV": 0.6767982926412008
+  },
+  "best": {
+   "lam": 0.818,
+   "Om": 0.3029683866946192,
+   "chi2": 1411.2874207673683,
+   "w0": -0.8968379360294069,
+   "wa": -0.14879084340658513,
+   "wmin": -0.9960320471647706,
+   "Vratio": 0.8154907075104003,
+   "OmV": 0.6610780033647132
+  },
+  "high": {
+   "lam": 0.974,
+   "Om": 0.30314899253920297,
+   "chi2": 1412.2852001095898,
+   "w0": -0.8526636725814017,
+   "wa": -0.2093581579699444,
+   "wmin": -0.9939761996858468,
+   "Vratio": 0.7429429164272945,
+   "OmV": 0.645515273362185
+  }
+ },
+ "cpl_best": {
+  "Om": 0.3051783351231807,
+  "w0": -0.8905688745189464,
+  "wa": -0.21472036193819283,
+  "chi2": 1411.2802730093395
+ }
+}

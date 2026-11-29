@@ -1,0 +1,7 @@
+PASS S1 same ladder as kerr-lines: tone ~251 Hz, m=2 lines from ~187 Hz, ~11 Hz apart for D=2 | tone 250.3 Hz, first line 186.4 Hz, spacing 11.09 Hz
+PASS S2 GR's tone sits at a place on the ladder fixed by spin alone (30 vs 300 Msun agree) | N = 5.508202 and 5.508202
+PASS S3 today GW150914's spin range (0.47 to 0.79) covers 1.5 to 4 line spacings, so it can't tell on-line from off-line | D=2: 3.8 spacings; D=3: 2.4 spacings; D=4: 1.9 spacings; D=6: 1.5 spacings
+PASS S4 telling on-line from off-line needs a ringdown about 15 to 40 times cleaner than GW150914's (illustrative) | D=2: x38, ringdown SNR ~531; D=3: x24, ringdown SNR ~335; D=4: x19, ringdown SNR ~266; D=6: x15, ringdown SNR ~206; today's tone spread 46 Hz
+PASS S5 same order as ligo-check's stacking route (about 20 times tighter) | one loud event, D=3: x24; ligo-check stacking: ~x20
+PASS S6 each clean event leaves a wrong count alive by luck 1 time in 4; three events 1 in 64 | one event 0.25, three events 0.0156
+6 of 6 pass

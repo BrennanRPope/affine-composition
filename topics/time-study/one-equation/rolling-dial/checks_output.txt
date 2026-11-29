@@ -1,0 +1,14 @@
+PASS R1 slope 0 is a plain cosmological constant (w = -1 at every redshift) | w0 -1.000000
+PASS R2 the rolling dial predicts w0 = -0.90 (-0.94 to -0.85) and wa = -0.15 (-0.08 to -0.21) across its slope range | best w0 -0.897 wa -0.149; low slope -0.943, -0.084; high slope -0.853, -0.209
+PASS R3 the three points lie on one line through Lambda: wa = about -1.45 (1 + w0) | wa/(1+w0) = -1.46, -1.44, -1.42
+PASS R4 w never goes below -1 for any slope: a single rolling field can't cross it, so data showing a crossing would rule the dial out | lowest w: -0.9979, -0.9960, -0.9940
+PASS R5 on supernovae + DESI BAO the best free (w0, wa) fit sits next to the dial: the dial costs under 0.1 in chi-squared, a cosmological constant costs ~4.9 | best free fit w0 -0.891 wa -0.215; dial +0.024; Lambda +4.86
+PASS R6 rolling does NOT untie curvature: the dial's energy fell only 11 to 26% since z = 10, so the literal tie still gives Omega_k near -0.6, far from the measured ~0.002 | energy now / at z=10: 0.89, 0.82, 0.74; tie today gives Omega_k = -0.68, -0.66, -0.65
+PASS H1 the law's own tie, Lambda = 3/L^2, is holographic dark energy with its constant c = 1 exactly | c = [1]
+PASS H2 two sizes fail at once: the slice radius gives w = -1/3 and the Hubble radius gives w = 0, and neither speeds the expansion up | slice radius: rho ~ a^-2, w = -1/3; Hubble radius: rho ~ H^2, w_eff = 0 (Hsu 2004)
+PASS H3 sized by the future horizon with c = 1 and nothing fitted but matter, it beats a cosmological constant by ~3.4 and predicts w0 = -0.90, wa = +0.38, matter 0.27 | chi2 better than Lambda by 3.37; w0 -0.907, wa 0.378, matter 0.272
+PASS H4 let c float and supernovae + DESI BAO pick c = 0.99, the law's value | best c 0.988, matter 0.272
+PASS H5 the two ways to roll disagree on the sign of wa (rolling dial -0.15, horizon-sized +0.38), so Euclid-class errors (wa to 0.07-0.2) can split them; today's data lean to the rolling dial by 1.5 in chi-squared | rolling dial chi2 1411.30, horizon-sized 1412.77, Lambda 1416.14
+PASS H6 entropic reading: the horizon-sized dial's energy density equals the horizon's heat (temperature x entropy) spread over its volume, so c = 1 is the entropic value | T*S/V - 3/(8 pi G L^2) = 0
+PASS H7 light-speed reading: in conformal time (each tick stretched by the size of the universe) light speed stays exactly c, and distant clocks look slowed by 1+z; this is standard, and the slowdown is seen in supernova light curves | arrival spacing / emission spacing = 2.0002, 1+z = 2.0000
+13 of 13 pass

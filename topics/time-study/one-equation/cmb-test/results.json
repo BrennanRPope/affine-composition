@@ -1,0 +1,38 @@
+{
+ "C1 our distance formulas reproduce Planck's own LCDM: R and l_A within 0.1%": {
+  "pass": true,
+  "info": "R 1.7497 (1.7502), l_A 301.79 (301.47), z* 1091.9"
+ },
+ "C2 a cosmological constant fits all three data sets together: CMB part under 1": {
+  "pass": true,
+  "info": "total 1417.30, CMB part 0.57, matter 0.310, h 0.679"
+ },
+ "C3 the horizon-sized dial with c = 1 fails once the CMB is added: worse than Lambda by over 100": {
+  "pass": true,
+  "info": "total 1529.42 (+112.1); CMB part 53.1, BAO 58.2; R 1.7167 vs 1.7502 +- 0.0046"
+ },
+ "C4 letting c float doesn't save it: best c drops to about 0.69 and it is still worse than Lambda by over 30": {
+  "pass": true,
+  "info": "best c 0.694, +35.0"
+ },
+ "C5 the failure is not our 0.1% formula error: recalibrating l_A changes the gaps by under 0.5": {
+  "pass": true,
+  "info": "recalibrated gaps +112.2, +35.0"
+ },
+ "C6 why: a horizon-sized dial was bigger when the horizon was smaller, so it carries 2x Lambda's share at z = 2 and ~15x at z = 10, shortening the distance to the CMB": {
+  "pass": true,
+  "info": "dark-energy share z=2: 0.162 vs 0.076; z=10: 0.0261 vs 0.0017"
+ },
+ "C7 the rolling dial survives the CMB: at the slope 0.818 it costs under 1 against Lambda": {
+  "pass": true,
+  "info": "total 1418.15 (+0.85), CMB part 3.19"
+ },
+ "C8 but its edge shrinks: with the CMB the best slope falls to ~0.55 and beats Lambda by only ~1.3 (was 4.8 without it), not significant for one extra number": {
+  "pass": true,
+  "info": "best slope 0.545, -1.31"
+ },
+ "C9 published work agrees: the original holographic dark energy is excluded by CMB + DESI DR2 + supernovae (arXiv:2509.02945)": {
+  "pass": true,
+  "info": "literature cross-check, not computed here"
+ }
+}

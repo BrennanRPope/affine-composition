@@ -1,0 +1,38 @@
+{
+ "S1 same ladder as kerr-lines: tone ~251 Hz, m=2 lines from ~187 Hz, ~11 Hz apart for D=2": {
+  "pass": true,
+  "info": "tone 250.3 Hz, first line 186.4 Hz, spacing 11.09 Hz"
+ },
+ "S2 GR's tone sits at a place on the ladder fixed by spin alone (30 vs 300 Msun agree)": {
+  "pass": true,
+  "info": "N = 5.508202 and 5.508202"
+ },
+ "S3 today GW150914's spin range (0.47 to 0.79) covers 1.5 to 4 line spacings, so it can't tell on-line from off-line": {
+  "pass": true,
+  "info": "D=2: 3.8 spacings; D=3: 2.4 spacings; D=4: 1.9 spacings; D=6: 1.5 spacings"
+ },
+ "S4 telling on-line from off-line needs a ringdown about 15 to 40 times cleaner than GW150914's (illustrative)": {
+  "pass": true,
+  "info": "D=2: x38, ringdown SNR ~531; D=3: x24, ringdown SNR ~335; D=4: x19, ringdown SNR ~266; D=6: x15, ringdown SNR ~206; today's tone spread 46 Hz"
+ },
+ "S5 same order as ligo-check's stacking route (about 20 times tighter)": {
+  "pass": true,
+  "info": "one loud event, D=3: x24; ligo-check stacking: ~x20"
+ },
+ "S6 each clean event leaves a wrong count alive by luck 1 time in 4; three events 1 in 64": {
+  "pass": true,
+  "info": "one event 0.25, three events 0.0156"
+ },
+ "X_needed": {
+  "2": 37.948783468236186,
+  "3": 23.943016601950852,
+  "4": 18.974391734118093,
+  "6": 14.680593415822932
+ },
+ "ringdown_snr_needed": {
+  "2": 531.2829685553066,
+  "3": 335.2022324273119,
+  "4": 265.6414842776533,
+  "6": 205.52830782152105
+ }
+}
