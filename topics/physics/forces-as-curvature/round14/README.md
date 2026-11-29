@@ -61,8 +61,8 @@ How it's computed:
 | A closed Friedmann universe built from Regge slabs over a regular 3-sphere lattice | **Textbook** | Collins & Williams 1973 |
 | Each slab's own share of the spacelike hinges at its ends as the boundary term | **Textbook** | Hartle & Sorkin 1981 |
 | Schläfli's identity for Lorentzian polytopes | **Textbook** (checked here numerically) | |
-| That the space corners, and their refinement, come from the law's kicks and half kicks | **Ours** (rounds 12–13) | |
-| That the curvature at a spacelike hinge is a loop of boosts, the kind of object the twisted-boost law composes | **Ours** (an observation; not yet tested) | |
+| That the space corners, and their refinement, come from the law's kicks and half kicks | **New here** (rounds 12–13) | |
+| That the curvature at a spacelike hinge is a loop of boosts, the kind of object the twisted-boost law composes | **New here** (an observation; not yet tested) | |
 
 So this round reproduces known physics on our corners. It confirms that the space built in rounds 11–13 extends to real spacetime and obeys Einstein's equations with Λ. It does not yet show that the law produces time.
 

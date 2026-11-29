@@ -78,7 +78,7 @@ What's ours is only where things sit on the repo's own map. The one physics limi
 
 ## 6. What's ours, and is it a lead?
 
-- **Ours.**
+- **New here.**
   - The plain statement that collinear massless κ-Poincaré momenta compose by a + b + k·ab with k = −1/κ, with the wall as the maximum momentum.
   - The placement of Magueijo–Smolin's energy law on the repo's merged-wall line, with the Planck energy as the double wall.
   - The reading of the order gap as relative-locality torsion.

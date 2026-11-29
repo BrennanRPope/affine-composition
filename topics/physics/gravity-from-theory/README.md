@@ -249,7 +249,7 @@ bodies (Maxwell 1875, Poincaré 1908); no shielding is seen. Not followed.
 - No Lean file this time: this container has no Lean toolchain. Candidates for a later Lean pass: the box lift layer
   (N1, N2), the boosted-field identity h′_tx = −2Γ²(1+γ)qUu as a rational identity (F1a), and the γ = 0 halving.
 
-## Known vs ours (summary)
+## Already known vs new here (summary)
 
 | Piece | Status | Source |
 |---|---|---|

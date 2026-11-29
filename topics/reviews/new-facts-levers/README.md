@@ -39,7 +39,7 @@ Grepped Nov 26 across `README.md`, `topics/*/README.md`, the survey drafts and `
 | L3 | Fuzzy monogamy: Ising free energies / annealed Rényi-2 entropies of tensor networks obey MMI at every softness; Potts breaks it | `holographic-entropy-cube/` third pass | four searches there + two here | **Not found** |
 | L4 | Lee–Yang on the ℓp ball: all zeros real iff n ≤ 1 + p² (or p even) | `lee-yang/`, `shape-dial-survey/` N3 | searches there | Rule not found; partly proved (breaking side; n ≤ p + 1; p = 4 cases; top strip boxed) |
 | L5 | Fused rewind ladder k = n(n+1) (barrier) and averaged tunnelling composing by ∘ₖ with k = −2K | `tunnelling/` | sources named there | A reading of known pieces (spherical functions; Anderson et al. 1980; Matsui 1993), not a new fact |
-| L6 | e from where the cube meets the corner simplex (Σ 1/n! = e) | `hypersphere/` section 2 | — | **Known**: Freudenthal's staircase triangulation (n! simplices of volume 1/n!) and the random-sum puzzle. Ours is only the sorting "e belongs to the simplex, π and i to the sphere" |
+| L6 | e from where the cube meets the corner simplex (Σ 1/n! = e) | `hypersphere/` section 2 | — | **Already known**: Freudenthal's staircase triangulation (n! simplices of volume 1/n!) and the random-sum puzzle. Ours is only the sorting "e belongs to the simplex, π and i to the sphere" |
 | L7–L10 | Four facts from the set-operations work: e along the k dial, e along p, k = −1/χ, and the Bell negative size | `shape-set-operations/` | section 8 | One general formula not found (L7); the rest known or readings |
 | — | Smaller items: Lucas-weighted (k, d) corner formula; horn-map constant c₁ ≈ −10.75 − 63.25i of e^x − 1; the dependent-cause gap in decrement paths; the (a, b, 0)-class identification; the Mallows reading | `lucas-weights/`, `dynamical-systems/`, `decrement-paths/`, survey pages | searches there | Small; none touches spacetime, so they were not run through the goals below |
 
@@ -222,7 +222,7 @@ space. Bottom right: the least negative size needed to beat Bell, our LP points 
 | L7 | E(k) = (1 + k)^(1/k) + k/(1 + k): mean number of draws until x₁ ∘ₖ x₂ ∘ₖ … passes 1 | Vandervelde 2008 has k = e − 1; Geneson (arXiv:1605.00277) has [1, e] draws at every threshold e^t, exactly for t ≤ 1, and only asymptotics for other draw ranges | **General formula not found.** Elementary: it is the renewal equation for ln(1 + kx), whose kernel is eᵘ/k |
 | L8 | E₁/ₚ(Γ(1 + 1/p)): mean draws until Σ xᵖ passes 1; 3.9258 at p = 2 | The problem itself is Newman and Klamkin, *Expectations for sums of powers*, Amer. Math. Monthly 66 (1959); J. D. Cook (2018) discusses it but gives no closed form | **Problem known.** The Mittag-Leffler form and the p = 2 value e^(π/4)(1 + erf(√π/2)) are one line from Dirichlet's volumes and were not seen stated; treat as elementary, likely in that 1959 paper |
 | L9 | k = −1/χ(whole space); restricting to a set A turns the dial to −1/a | Euler characteristic with open cells counting −1: Schanuel 1991, Propp 2003; restricting is conditioning | **A reading of known facts**, not a new fact |
-| L10 | Beating Bell's 2 needs total negative size at least (S − 2)/4 | Morris, Fiderer, Lang and Goldwater, PRA 105, 032202 (2022), quasiprobabilistic CHSH ≤ 2 + 𝒩 (their witness is 4× the negative mass in this setting); the 2021 "nebit" paper (arXiv:2106.07945) gives (√2 − 1)/2 at Tsirelson | **Known.** Our LP (S7) reproduces the line exactly from 2 to 4 |
+| L10 | Beating Bell's 2 needs total negative size at least (S − 2)/4 | Morris, Fiderer, Lang and Goldwater, PRA 105, 032202 (2022), quasiprobabilistic CHSH ≤ 2 + 𝒩 (their witness is 4× the negative mass in this setting); the 2021 "nebit" paper (arXiv:2106.07945) gives (√2 − 1)/2 at Tsirelson | **Already known.** Our LP (S7) reproduces the line exactly from 2 to 4 |
 
 **Against quantum gravity and the theory of everything.**
 
@@ -323,9 +323,9 @@ quantum root −0.3538307955298137265. Cost under a second.
 | Holographic cone for ≤ 5 regions; perfect tensors as extreme rays | Known | Bao et al. 2015 (arXiv:1505.07839); Hernández-Cuenca 2019 (arXiv:1903.09148) |
 | Symmetrized quantum cone with rays min(k, l); symmetrized holographic cone | Known | Pippenger; Fadel and Hernández-Cuenca 2022; Czech and Shuai 2021 |
 | Reed–Solomon (MDS) states and their entropy vectors | Known (standard coding theory) | — |
-| Corner-sum thresholds √6 − 3, −1/φ², −0.3538 and the five-region geometry window | **Ours as stated; corollaries of the known cones** | this page, checks T1–H5, P1–P3 |
-| Fuzzy monogamy theorem | **Ours (not found in print)** | `holographic-entropy-cube/` |
-| Quenched average obeys monogamy on small random networks | **Ours, numerical** | this page, R1–R3, `rtn_check.json` |
+| Corner-sum thresholds √6 − 3, −1/φ², −0.3538 and the five-region geometry window | **New here as stated; corollaries of the known cones** | this page, checks T1–H5, P1–P3 |
+| Fuzzy monogamy theorem | **New here (not found in print)** | `holographic-entropy-cube/` |
+| Quenched average obeys monogamy on small random networks | **New here, numerical** | this page, R1–R3, `rtn_check.json` |
 | e from the corner simplex | Known | Freudenthal triangulation; random-sum puzzle |
 | Lee–Yang link to the Riemann hypothesis | Known | Newman 1976 (Proc. AMS 61) |
 | E(k) = (1 + k)^(1/k) + k/(1 + k) for every k | **Not found in print** (k = e − 1 known) | Vandervelde 2008; Geneson arXiv:1605.00277; checks S1–S4 |

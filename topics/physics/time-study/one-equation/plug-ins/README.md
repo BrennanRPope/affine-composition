@@ -35,7 +35,7 @@ the fine-structure constant α ≈ 1/137, and the mass ratios. Plus one starting
 (green) and the starting condition (orange). B: the same seven quantities in three unit systems; the sizes jump, the pure numbers
 don't move. C: hydrogen's energy against its size; with ħ there is a floor at −13.6 eV, without ħ there is none.*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|

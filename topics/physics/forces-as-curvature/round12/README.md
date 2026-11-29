@@ -65,8 +65,8 @@ How it's computed:
 | Its distance is the hyperbolic or spherical distance | **Textbook** | Poincaré; Ungar |
 | Regge's action and its continuum limit | **Textbook** | Regge 1961; Cheeger, Müller and Schrader 1984 |
 | Constant curvature K gives deficits ∝ K × size² | **Textbook** | Regge 1961 |
-| That the twisted-boost law, written once with quaternions, supplies every length and midpoint, so one dial q is both the law's setting and spacetime's curvature read back by Regge | **Ours** (a reading, checked numerically) | |
-| That sphere-like (q > 0) and saddle-like (q < 0) spacetimes are the two ends of one law | **Ours**: the same picture as rounds 9–10, now in 3D | |
+| That the twisted-boost law, written once with quaternions, supplies every length and midpoint, so one dial q is both the law's setting and spacetime's curvature read back by Regge | **New here** (a reading, checked numerically) | |
+| That sphere-like (q > 0) and saddle-like (q < 0) spacetimes are the two ends of one law | **New here**: the same picture as rounds 9–10, now in 3D | |
 
 ## What this says about building spacetime
 

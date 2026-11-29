@@ -66,7 +66,7 @@ after a merger, because the hole emits so fast. If they're right, no ringdown ca
 - Next-generation rates: Einstein Telescope science review (2025), ringdowns above SNR 100 yearly and percent-level tests needing
   SNR 150 to 500; Cosmic Explorer design study, median ringdown SNR 120 to 175 for its loudest 100 binaries.
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|

@@ -91,7 +91,7 @@ at 0.
 - **Fresh look.** With the curvature dial, rescaling sends (k, d) to (k/λ, d/λ²) (F1.1). So the number d/k² survives,
   and the height-flow fingerprint reads it: the generator's iterative residue is 1/3 − 4d/(3k²) (F1.2, built from k
   and d as the design rule asks), unchanged by any rescaling (F1.3), and stuck at 1/3 when d = 0 (F1.4).
-- **Known versus ours.** Iterative residues are Écalle's. The formula was already in `height-flow/` after the design-rule
+- **Already known vs new here.** Iterative residues are Écalle's. The formula was already in `height-flow/` after the design-rule
   audit; what is new here is only the remark that it answers this closure.
 - **Verdict: settled by later work; correct one sentence.** The old page is right for k alone. It should say "for k
   alone; with d, one scale-free number survives, and the residue measures it." Not a lead by itself.
@@ -118,7 +118,7 @@ half-plane. Going round the loop f, g, f⁻¹, g⁻¹ does not come home: it end
     120 orders (F2.2).
   - The space of all such reforms is not flat. With the metric that composing reforms leaves unchanged, it is the
     hyperbolic plane, curvature −1 (F2.6, F2.7).
-- **Known versus ours.** All of it is known: the affine group, its commutator, and the fact that the "ax + b" group
+- **Already known vs new here.** All of it is known: the affine group, its commutator, and the fact that the "ax + b" group
   with its invariant metric is the hyperbolic plane (the upper half-plane model). Ours: reading Rulecraft's two closed
   questions, order of reforms and decision gravity, through it.
 - **Verdict: opens a lead, for the book rather than for new math.** The old sentence is right only for pure percentage
@@ -156,7 +156,7 @@ to one of our conic laws.
   - The Clifford torus: the circle operation on complex numbers, taken modulo one multiplicative period q, is Tate's elliptic
     curve, and as q → 0 it opens back into our law. That is the "two commuting dials plus a lattice" the Clifford page
     asked for. (Known; not checked here beyond the j → ∞ pattern above.)
-- **Known versus ours.** Jacobi's and Legendre's functions, Edwards curves (Edwards 2007; Bernstein and Lange's twisted
+- **Already known vs new here.** Jacobi's and Legendre's functions, Edwards curves (Edwards 2007; Bernstein and Lange's twisted
   form), the j-invariant and Tate's curve are all known. Ours: that our whole conic family is the parameter-0 slice,
   and that Jacobi's modulus runs between our round and relativity sides.
 - **Verdict: opens a lead.** The old closure stands as a rung test, but elliptic functions now have an exact home one
@@ -196,7 +196,7 @@ value as the ∘₁ power; dots are simulated barriers.
     localization.
   - The old test lands inside the fixed-phase band, 13% off ∘₁ (F4.10): adjacent slices have one fixed phase and no
     averaging, which is where its edge term came from.
-- **Known versus ours.** The physics is known: Landauer's resistance R/T (1970); Anderson, Thouless, Abrahams and
+- **Already known vs new here.** The physics is known: Landauer's resistance R/T (1970); Anderson, Thouless, Abrahams and
   Fisher's ∘₂ rule for the phase-averaged resistance and the additive log (1980); transfer matrices as hyperbolic
   motions; the product formula for Legendre functions on the hyperbolic plane. Ours: reading the three standard
   averages as three settings of the homothety k on the odds dial, and the composition as a hyperbolic triangle whose
@@ -228,7 +228,7 @@ matrix with points on a line, the distances add, so three equal pair factors are
   artanh√w₁₃ = artanh√w₁₂ + artanh√w₂₃ (F5.2), so exactly equal pair factors cannot come from a line (F5.3). Testing
   that on real acids needs site-by-site constants, which this pass did not have, and nothing physical says a molecule
   should obey a line rule.
-- **Known versus ours.** Pairwise electrostatics and Cauchy determinants are known. Ours: placing the acids in the
+- **Already known vs new here.** Pairwise electrostatics and Cauchy determinants are known. Ours: placing the acids in the
   pair-only corner weights.
 - **Verdict: changes the reading only.** Correct the record: "against the rank-only fold; consistent with the pair-only
   corner weights." Not a lead.

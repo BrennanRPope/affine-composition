@@ -13,7 +13,7 @@ Four switches to standard names are still open and are not applied here: f₊ fo
 "way back" and "class" for "country" (operations catalog, Nov 25).
 
 Names that also mean something else elsewhere are on [NAMING-COLLISIONS.md](NAMING-COLLISIONS.md). Which claims are
-known and which are ours is on [KNOWN-VS-YOURS.md](KNOWN-VS-YOURS.md). The full list of moves, with checks and use
+known and which are ours is on [the running tally](KNOWN-VS-NEW.md). The full list of moves, with checks and use
 counts, is in the [operations catalog](../topics/framework/operations-catalog/README.md).
 
 The "Ours?" column says **known** when both the idea and the name are in print, **symbol ours** when the map is known

@@ -38,15 +38,15 @@ matter are still outside too.
 B: records composing by the law at k = −1; weak ones (blue) creep toward −1/k = 1, while one perfect record (orange) lands on it and
 stays. C: 256 two-axis histories; the interference share of the odds fades as each step's record sharpens and is gone at g = 0.*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Interference weighted by the overlap of environment records; decoherence | known | Zeh 1970; Zurek 1981, 2003; Joos & Zeh 1985 |
 | Consistent / decoherent histories (odds add when the cross terms vanish) | known | Griffiths 1984; Gell-Mann & Hartle 1990 |
 | Overlaps of independent records multiply; many weak ones give exponential decay | known (standard) | as above |
-| Reading the record overlap as the law at k = −1, with full decoherence at −1/k and its irreversibility as the same erasing as the arrow | **yours** (a reading; not lit-checked) | tested here |
-| Decoherence as the decaying (real-exponent) side of 1 + kA = exp(−kEt/ħ) | **yours**, suggestive only; Γ is not derived from E here | D3 |
+| Reading the record overlap as the law at k = −1, with full decoherence at −1/k and its irreversibility as the same erasing as the arrow | **new here** (a reading; not lit-checked) | tested here |
+| Decoherence as the decaying (real-exponent) side of 1 + kA = exp(−kEt/ħ) | **new here**, suggestive only; Γ is not derived from E here | D3 |
 
 ## Does it open a lead?
 

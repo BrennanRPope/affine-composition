@@ -58,7 +58,7 @@ undoes it. B: rung 1 gives one answer however you group the chain; rung 3 spread
 
 *tl4. A: a nudge at the centre spreading through a neighbour-only chain; it fills a cone, one place per step. B: speeds of 0.5c composed again and again approach c (magenta), the law's absorbing point, and never reach it.*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -69,4 +69,4 @@ undoes it. B: rung 1 gives one answer however you group the chain; rung 3 spread
 | Arrow from information loss | known | Landauer 1961 |
 | Top speed in neighbour-only chains | known | light cones in cellular automata; Lieb–Robinson 1972 |
 | c ⊕ v = c; velocity addition as multiplication of Doppler factors | known | Einstein 1905; the two-dial law (Coleman–McGuinness 1991) |
-| Time as a chain of the law's steps, rung 1 forced by grouping, arrow at −1/k, c as the same point | **yours** (a reading; not lit-checked) | Brennan's hunch, tested here |
+| Time as a chain of the law's steps, rung 1 forced by grouping, arrow at −1/k, c as the same point | **new here** (a reading; not lit-checked) | Brennan's hunch, tested here |

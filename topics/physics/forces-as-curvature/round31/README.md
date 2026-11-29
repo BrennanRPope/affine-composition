@@ -60,7 +60,7 @@ This round asks whether either follows from the law's hidden 3-sphere, which the
 | The 3-sphere is a circle bundle over the 2-sphere; its twist is a unit Dirac monopole | **Textbook** | Hopf, Math. Ann. 104, 637 (1931); Trautman, Int. J. Theor. Phys. 16, 561 (1977) |
 | Monopole harmonics; flux n gives |n| one-handed massless modes in spin (|n| − 1)/2 | **Textbook** | Wu and Yang, Nucl. Phys. B 107, 365 (1976); Randjbar-Daemi, Salam and Strathdee, Nucl. Phys. B 214, 491 (1983) |
 | Geometry alone gives no net handedness in this kind of reduction | **Textbook** | Witten, Nucl. Phys. B 186, 412 (1981) |
-| Round 9's 2-sphere is the base of the law's hidden 3-sphere; round 10's charge ½ is weight ½ along its circles; round 9's charge 1 gives a doublet | **Ours** (reading) | |
+| Round 9's 2-sphere is the base of the law's hidden 3-sphere; round 10's charge ½ is weight ½ along its circles; round 9's charge 1 gives a doublet | **New here** (reading) | |
 
 ## What this doesn't do
 

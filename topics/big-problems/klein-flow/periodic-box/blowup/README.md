@@ -113,7 +113,7 @@ of blow-up. Total spin, the measure Kerr's crossing test uses, has settled (chec
 here is a lower bound, these runs also can't say how the true peak grows as viscosity shrinks, so they don't rule out
 a faster rise either.
 
-## 4. Known and ours
+## 4. Already known vs new here
 
 | Piece | Status | Who |
 |---|---|---|

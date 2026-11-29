@@ -33,7 +33,7 @@ sign page, G and stable matter, that is the short list of what the law doesn't s
 (orange) keep only q = 2 because the x turn mixes the readings (the legend's "order matters" predates the Nov 29 correction). B: misfit between the half-loop amplitude to the power q and the full-loop Boltzmann weight. C: the
 largest three-path interference term. All three dip to zero at q = 2 (dotted line).*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -41,7 +41,7 @@ largest three-path interference term. All three dip to zero at q = 2 (dotted lin
 | Born rule | known | Born 1926 |
 | Pairs-only interference | known | Sorkin 1994; Sinha et al. 2010 |
 | Horizon pair state, half Euclidean turn | known | Israel 1976; Bisognano–Wichmann 1975 |
-| Reading it through the law: one axis (phases) leaves the power free; any turn that mixes the readings, including the law's own single k = −2 step, fixes it at 2; the half turn as the square root | **yours** (a reading) | tested here |
+| Reading it through the law: one axis (phases) leaves the power free; any turn that mixes the readings, including the law's own single k = −2 step, fixes it at 2; the half turn as the square root | **new here** (a reading) | tested here |
 
 ## Does it open a lead?
 

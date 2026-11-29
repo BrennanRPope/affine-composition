@@ -44,14 +44,14 @@ The blank moment is A = 0, lift 1, the law's identity. Every record composes awa
 surroundings keep it there. So the arrow of records runs from the identity to −1/k. The law fixes both ends and makes the trip
 one-way in practice; it does not say which end of history is the identity.
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Microscopic laws are reversible; reversal undoes records (Loschmidt's objection; spin echo) | known | Loschmidt 1876; Hahn 1950 |
 | Decay into a field in its lowest state; Fermi's rule | known | Wigner & Weisskopf 1930; Fermi |
 | Records and entropy share one arrow; it needs a low-entropy past | known | Zeh, *The Physical Basis of the Direction of Time*; Albert 2000 (past hypothesis) |
-| Record arrow as the law's trip from its identity to −1/k, stuck there by big surroundings | **yours** (a reading; not lit-checked) | tested here |
+| Record arrow as the law's trip from its identity to −1/k, stuck there by big surroundings | **new here** (a reading; not lit-checked) | tested here |
 
 ## Does it open a lead?
 

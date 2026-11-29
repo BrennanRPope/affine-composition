@@ -18,7 +18,7 @@ As a lead, it stays worth keeping as a **diagnostic lens**, but not as a path to
 
 ![One number decides it](figures/b2-one-number.png)
 
-- **Known math.** A circle-op flow is a Möbius flow. Every Möbius flow, including the plane law a ∘ₖ,d b = (a + b + kab)/(1 − dab), has exponents **+r and −r** at its two walls (check T1). Smooth changes of coordinate cannot change exponents, and in one dimension a hyperbolic fixed point is smoothly linearizable (Sternberg).
+- **Already known math.** A circle-op flow is a Möbius flow. Every Möbius flow, including the plane law a ∘ₖ,d b = (a + b + kab)/(1 − dab), has exponents **+r and −r** at its two walls (check T1). Smooth changes of coordinate cannot change exponents, and in one dimension a hyperbolic fixed point is smoothly linearizable (Sternberg).
 - **So (ours):** the flow of g is a circle-op flow with *both* ends as honest walls exactly when the UV exponent equals G's units: **θ_UV = d − 2**. That makes θ/(d − 2) a coordinate-free test of the lead.
 - **The curvature dial (the plane dial) d cannot rescue it.** d moves the walls around but always keeps the exponents ±r (T1). The correction changes their ratio, which d cannot do.
 
@@ -97,24 +97,24 @@ So graviton loops are what turn the plane elliptic (L7). Λ is not the plane's d
 - The matter hybrid (L8, L9) mixes the Litim graviton part with DEP's type-II matter coefficients. Its normalizations match DEP's (scalar terms agree), but the crossing point is illustrative.
 - "Smoothly conjugate" means C^∞ coordinates. A merely continuous change of coordinate can straighten any 1-D flow, which is why the test is about smooth walls.
 
-## Known vs ours
+## Already known vs new here
 
 | Item | Status |
 |---|---|
 | BR's G(k) = G0/(1 + ωG0k²); β = 2g(1 − ω′g)/(1 − B₂g); ω′/ω ≈ 1.18 | Known (Bonanno–Reuter 2000) |
-| BR's G(k) is exactly the circle op, k = −g\* | **Ours** (reading of a known formula) |
+| BR's G(k) is exactly the circle op, k = −g\* | **New here** (reading of a known formula) |
 | Möbius flows have ±r exponents; 1-D smooth linearization | Known math |
-| θ/(d − 2) = 1 as the exact test for the lead | **Ours** |
-| Litim λ = 0: θ = 23/11, mismatch 1/46 = B₂g\*/2 | **Ours** (computed from the parent page's known equations) |
+| θ/(d − 2) = 1 as the exact test for the lead | **New here** |
+| Litim λ = 0: θ = 23/11, mismatch 1/46 = B₂g\*/2 | **New here** (computed from the parent page's known equations) |
 | Two-lift exact solution with exponents 1/2, 1/θ | Known in substance (BR solve it implicitly); reading **ours** |
-| A flat coordinate exists but turns the wall into a corner | **Ours** |
+| A flat coordinate exists but turns the wall into a corner | **New here** |
 | AK two-loop β; G\* = 24πε/(25 − c) | Known (Aida–Kitazawa 1997) |
-| θ = ε + 15ε²/(25 − c) from that β | **Ours** (AK caution on the physical exponent) |
+| θ = ε + 15ε²/(25 − c) from that β | **New here** (AK caution on the physical exponent) |
 | DEP perturbative β's; large-N_V θ = {4, 2}, λ\* = 3/8 | Known (Donà–Eichhorn–Percacci 2013) |
-| Large N: (1/g, λ/g) are two decoupled circle ops, rates d − 2 and d; projective structure | **Ours** |
-| Pure-gravity EH flow cannot be projective (no-go) | **Ours** |
-| DEP's extra term (5/π)Λ is the same for all matter | **Ours** (from their equations) |
-| Plane type: boost at the Gaussian, elliptic at the EH UV point, hyperbolic at large N | **Ours** (reading) |
+| Large N: (1/g, λ/g) are two decoupled circle ops, rates d − 2 and d; projective structure | **New here** |
+| Pure-gravity EH flow cannot be projective (no-go) | **New here** |
+| DEP's extra term (5/π)Λ is the same for all matter | **New here** (from their equations) |
+| Plane type: boost at the Gaussian, elliptic at the EH UV point, hyperbolic at large N | **New here** (reading) |
 | Additive running of 1/G (k²) and vacuum energy (k⁴) | Known (Sakharov 1967; standard) |
 
 ## Checks

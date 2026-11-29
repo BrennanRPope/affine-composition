@@ -253,23 +253,23 @@ excited states were not.
 
 ---
 
-## Known versus ours
+## Already known vs new here
 
 | Item | Status | Source / check |
 |---|---|---|
 | Alcubierre metric, energy −v²f′²(y²+z²)/(32πr²) | Known | Alcubierre 1994; A1 |
 | Warp drives as flows on flat slices | Known | Natário 2002 |
 | Energy = e2/8π, total = −(1/32π)∫\|curl v\|², NEC violated by all such drives | Known | Santiago, Schuster, Visser, arXiv:2105.03079; A1, A5 |
-| e2 as the corner (cross term) of (1+λ₁)(1+λ₂)(1+λ₃); "stretch + squeeze = negative energy" | **Ours (reading)** | A3, A4; gr-bridges T2 |
-| River = dial 0 between river and coordinates, dial −1 at a point | **Ours (framing)** | A7, A8 |
+| e2 as the corner (cross term) of (1+λ₁)(1+λ₂)(1+λ₃); "stretch + squeeze = negative energy" | **New here (reading)** | A3, A4; gr-bridges T2 |
+| River = dial 0 between river and coordinates, dial −1 at a point | **New here (framing)** | A7, A8 |
 | Horizons above light speed; semiclassical instability | Known | Finazzi, Liberati, Barceló 2009; A9 |
 | Energy scale and Planck-thin walls | Known physics, our numbers | Pfenning–Ford 1997; A10, A11 |
 | Positive-energy subluminal shells | Known | Bobrick–Martire 2021; Fuchs et al. 2024 |
 | Uniform field = vacuum planar river = accelerating floor | Known (Rindler); river phrasing ours | B1–B3 |
 | Throat needs negative null energy | Known | Morris–Thorne 1988; Hochberg–Visser 1998; C1, C2 |
-| Throat as the minimum of 1 + (a ∘ b) | **Ours (reading)** | C3 |
+| Throat as the minimum of 1 + (a ∘ b) | **New here (reading)** | C3 |
 | Thin-shell cost (1.4 Jupiters per metre of throat radius) | Known formula, our number | Visser 1989; C4 |
-| Two-sided cross-ratio = link probability; open iff > 1/2; = 1 at traversability | **Ours (reading)** | C5, C6, C9 |
+| Two-sided cross-ratio = link probability; open iff > 1/2; = 1 at traversability | **New here (reading)** | C5, C6, C9 |
 
 ## Leads, judged on their own merits
 

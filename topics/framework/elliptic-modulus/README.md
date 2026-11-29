@@ -71,7 +71,7 @@ the separatrix like ln(4/√(1 − m)).
   L(t) = ∫₀ᵗ dτ/√(1 + 2κτ² + τ⁴) (A2, checked at complex u and m; Lean `slope_log_quartic`). Our k = 0 conic laws have
   L′ = 1/(1 + κt²) = 1/√((1 + κt²)²): the same formula with t⁴ coefficient κ² instead of 1 (A3; Lean `conic_is_square`).
 - **Wick rotation** u → iu swaps the two sides exactly: G_m(iu) = i·G₁₋ₘ(u), so κ → −κ (A6). Its fixed point is m = 1/2.
-- **Known versus ours.** Jacobi's functions, the Edwards curve and Euler's addition theorem for ∫ dt/√(quartic) are known
+- **Already known vs new here.** Jacobi's functions, the Edwards curve and Euler's addition theorem for ∫ dt/√(quartic) are known
   (Euler 1750s; Edwards 2007). Ours: reading the modulus as κ = 1 − 2m through our curvature reading, and seeing the conic
   laws as the perfect-square quartics.
 - **Verdict: the base fact the rest stands on.** Not a result by itself, but it puts the elliptic family on our map with a
@@ -91,7 +91,7 @@ one imaginary period iπ; every m in between has two, 2K and 2iK′, a torus (A5
 - Elliptic laws have both periods. As m runs from 0 to 1 the imaginary period comes in from infinity and the real one goes
   out to infinity. To get from the circle to relativity inside the plane you must cross the border (κ = 0, the parabola
   class or plain addition). The modulus goes round it: at κ = 0 it is a smooth square torus, not a degenerate law.
-- **Known versus ours.** The periods are textbook. The statement "the period's direction is the country" is ours; it is
+- **Already known vs new here.** The periods are textbook. The statement "the period's direction is the country" is ours; it is
   elementary, and it agrees with the node picture on the `elliptic/` page (two real branches = two walls, complex
   branches = turning).
 - **Verdict: a clean organizing fact; small but worth keeping.** It gives the three countries one sentence and shows the
@@ -122,7 +122,7 @@ the parabola ε = κ² (black), the sine charts the line ε = 0 (dashed), plain 
 - **Normal form (ours).** (Contact order, R) is a complete formal invariant of a map tangent to the identity (Écalle). So
   every odd map x + ax³ + … with R ≠ 6/5 is formally conjugate to an elliptic slope law, with κ² = 9/(12 − 10R) (Lean
   `normal_form_inverse`). Two moduli fit, m and 1 − m: a Wick pair.
-- **Known versus ours.** Écalle's iterative residue, its completeness, and the rule R(fⁿ) = R(f)/n are known. We found
+- **Already known vs new here.** Écalle's iterative residue, its completeness, and the rule R(fⁿ) = R(f)/n are known. We found
   nothing in print computing the residue of Jacobi's functions, or using them as a normal-form family; a short search
   found neither, so treat "ours" as unconfirmed until a fuller literature check.
 - **Verdict: opens a lead.** On the k = 0 line our conic plane gives odd laws only one fingerprint, 3/10, and nothing that
@@ -151,7 +151,7 @@ heads to m = sin²15° as s grows.
 - **Formal only.** The Julia series (the iterative logarithm) of G_m diverges, at m = 0 and 0.2 its terms reach 10²⁶ and
   10¹⁶ by order 137 (B9). So heights live on petals, as for eˣ − 1, and the match between heights and moduli is between
   power series, not yet between functions.
-- **Known versus ours.** Regular iteration (Szekeres, Écalle) is known. "Height and modulus are one dial, formally" is
+- **Already known vs new here.** Regular iteration (Szekeres, Écalle) is known. "Height and modulus are one dial, formally" is
   ours. It is the elliptic twin of `named-functions/`' finding that on ℓp balls height and the p dial are one dial.
 - **Verdict: a lead worth one more step.** The fact is exact at the level of series. The question that decides whether it
   is a real feature is whether the change of chart converges, that is, whether the analytic (Écalle–Voronin) invariants
@@ -174,7 +174,7 @@ heads to m = sin²15° as s grows.
 - **Imaginary time.** Wick rotation sends m to 1 − m (A6): in imaginary time a pendulum is the upside-down pendulum with
   the complementary swing. That is the standard instanton picture of tunnelling. The tunnelling thread may want it; it
   was not followed here.
-- **Known versus ours.** The pendulum's modulus sin²(θ₀/2), its period 4K/ω, and the lemniscatic 90° swing are textbook.
+- **Already known vs new here.** The pendulum's modulus sin²(θ₀/2), its period 4K/ω, and the lemniscatic 90° swing are textbook.
   Ours: the reading κ = cos θ₀, the wall as the turning point, and the separatrix as relativity's wall.
 - **Verdict: opens a lead, mainly for explaining and teaching the theory.** It is the most intuitive face of the elliptic
   road: one physical knob, the swing, runs from our round side through a flat point to our relativity side, and the
@@ -202,7 +202,7 @@ positions. (c) The same τ as a KdV wave, u = 2∂²ₓ log τ: cnoidal for q = 
   yes, and trivially: there is only one wave, so no pair weight to continue. The real question is two or more waves,
   where theta's off-diagonal period entries B_ij become the pair weights ((kᵢ − kⱼ)/(kᵢ + kⱼ))² in the soliton limit.
   That is known (Its and Matveev 1975; Belokolos, Bobenko, Enolski, Its and Matveev 1994) and **not checked here**.
-- **Known versus ours.** All the mathematics is known. Ours: reading theta as the lift's fold over the Tate orbit and its
+- **Already known vs new here.** All the mathematics is known. Ours: reading theta as the lift's fold over the Tate orbit and its
   zeros as copies of our wall.
 - **Verdict: a good picture, not new math.** It ties three earlier pages (the lift, the Tate torus, the soliton corners)
   together in one function. The genus-two check would be the next step if the corner-weight work wants it.
@@ -261,7 +261,7 @@ Dashed green: the halfway lines, where the reading has size exactly 1.
   on the capped band and its Wick image. It equals 1 at exactly two places, the two ends of the swinging band, and those
   are our conic laws: tan at the tiny swing and tanh at the separatrix. So the conic plane is where elliptic laws change
   from one behaviour to the other.
-- **Known versus ours.** The pendulum's phase portrait, its energy, its modulus, the separatrix and the quarter-period
+- **Already known vs new here.** The pendulum's phase portrait, its energy, its modulus, the separatrix and the quarter-period
   shift formulas that give G(u)·G(K − u) = 1 are textbook. Ours, and not found in a short look: the curvature reading as
   the energy, the slope reading drawn as sine curves on the phase sheet, "t = 1 at half the time to the turning point"
   with cos θ\* = 2 cos(θ₀/2) − 1, the cap √m − √(m − 1) as the over-the-top replacement for the wall, and the conic laws as
@@ -322,7 +322,7 @@ at k_c = 3 + 2√2, and the pendulum's time to the top K blows up there.
 - **The two dimensions use the modulus differently.** In 1D, m = 1 − 1/k and the separatrix is k = ∞, the 1D chain's only
   critical point (zero temperature). In 2D, k_O = 4k/(k − 1)² and the separatrix is k_c. Both transitions are separatrices,
   but "swinging" means disordered in 1D and ordered in 2D, so the bands are not one phase map.
-- **Known versus ours.** The ring's zero density is Lee and Yang's own formula (1952); the lattice-gas map, Onsager's
+- **Already known vs new here.** The ring's zero density is Lee and Yang's own formula (1952); the lattice-gas map, Onsager's
   modulus, its logarithm, Kramers–Wannier duality and the Fisher circles are textbook (Onsager 1944; Fisher 1965). Ours:
   reading the ring's zeros as a pendulum (edge = turning point with m = 1 − 1/k, density = cos(θ/2) × dwell time, the
   three regimes as the three energy bands), and writing Onsager's modulus in the dial as 4k/(k − 1)² so the 2D transition

@@ -69,7 +69,7 @@ the line; only the even half can push them off, and it does so at first order.
 | Odd-half rewind keeps every zero on the line to 90° (Fig D1) | **Yes.** Something new to prove: a spin-by-spin circle for the fixed chain, which would make D1 a theorem. | Not by itself: the odd half's share shrinks with chain length. |
 | Even half (Fig B, D2) | **Yes, as the target.** To rewind it we need a symmetry that carries the line through the even half. At 90° the only candidate is ζ's own functional equation (the pendulum's m ↔ 1 − m swap from pendulum-zeta), which finite chains don't have. | Could reach a proof only if such a symmetry can be built into the dial path. We don't have one yet. |
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

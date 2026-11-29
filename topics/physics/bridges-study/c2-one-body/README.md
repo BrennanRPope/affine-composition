@@ -10,7 +10,7 @@ Status: not checked by anyone outside this project. Follows ../c2-two-body/ (whi
 
 So the picture holds together for one body: the moved mass comes from the exact shift, and the helix comes from the horizon shell. The moving-body rules carry the first step only.
 
-## Known vs ours
+## Already known vs new here
 
 - Known: Hansen 1974 (Kerr's moments M(ia)^l); Gibbons–Hawking 1977 (Euclidean Kerr and its helical identification); Newman–Janis shift.
 - Ours: reading these through the river's shell rate and Part 8's rules, and finding where the 1PN rules stop.

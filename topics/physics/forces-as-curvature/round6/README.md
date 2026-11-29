@@ -41,8 +41,8 @@ One fix along the way, so nobody repeats it: the force on a link is read in the 
 | Loop (plaquette) action → Yang–Mills action; link variation → Yang–Mills equation | **Textbook** | Wilson, Phys. Rev. D 10, 2445 (1974) |
 | Einstein's action ∫√−g (R − 2Λ); reduced to a uniform universe it gives Friedmann's equations | **Textbook** | Hilbert 1915; Friedmann 1922; any cosmology text |
 | Einstein's equations from loop deficits on a triangulated spacetime | **Textbook** (not reproduced here) | Regge, Nuovo Cim. 19, 558 (1961) |
-| Each link built as a chain of short pieces joined by the law, so the action and the field equations come from one operation | **Ours** (a reading) | |
-| The self-push of a pure-commutator field read as the k·ab term acting on itself | **Ours as a reading**; the term is textbook | |
+| Each link built as a chain of short pieces joined by the law, so the action and the field equations come from one operation | **New here** (a reading) | |
+| The self-push of a pure-commutator field read as the k·ab term acting on itself | **New here as a reading**; the term is textbook | |
 
 Every match here is a match because the textbook theories (Yang–Mills, GR) match. Nothing tests physics beyond them.
 

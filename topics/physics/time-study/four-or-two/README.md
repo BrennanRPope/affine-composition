@@ -17,8 +17,8 @@
 
 **One sharp number:** α = 2.77. Its lines for GW150914's remnant would be about 11 Hz apart. It differs from Hod's 4 ln 3 = 4.39 by 1.62, so telling the two apart needs roughly 20× tighter α than today (N6).
 
-## Known versus yours
-- **Known:**
+## Already known vs new here
+- **Already known:**
   - Bekenstein-Mukhanov chose 2 states per step (4 ln 2) in 1995.
   - Massless fields carry 2 states (Wigner 1939).
   - Phases are not separate states; this is standard quantum mechanics.

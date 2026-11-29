@@ -46,10 +46,10 @@ One point of the simplex can be written three ways:
 and they are tied together by **v = cos²θ** (check S3). So stick-breaking *is* the polar coordinate system of the
 simplex: each cut is one angle.
 
-**Ours (on known math):** the running total of the pieces is v₁ ∘₋₁ v₂ ∘₋₁ … ∘₋₁ vₘ (check S1), because
+**New here (on known math):** the running total of the pieces is v₁ ∘₋₁ v₂ ∘₋₁ … ∘₋₁ vₘ (check S1), because
 what is left after each cut multiplies: 1 − (a ∘₋₁ b) = (1 − a)(1 − b). The map is one-to-one from the open cube
 onto the open simplex (S2), and the even spread on the simplex comes from independent Beta(1, n − m) cuts (S4).
-**Known:** stick-breaking (Sethuraman 1994, the Dirichlet process), hyperspherical coordinates.
+**Already known:** stick-breaking (Sethuraman 1994, the Dirichlet process), hyperspherical coordinates.
 
 ![Stick-breaking](figures/fig2-stick-breaking-is-the-core-law.png)
 
@@ -75,8 +75,8 @@ equal steps in log-ratio coordinates.*
   radius coordinate, the log-ratio log(pᵢ/pₙ), is **our ruler L₁ applied to odds − 1** (R2). Repeated identical evidence
   is equal steps along a straight line in those coordinates (R3).
 
-**Known:** Aitchison's geometry of compositions (1982–86), Bayes in odds form. The project already knew that the flip
-φ₋₁(x) = x/(1 − x) is the odds and carries ∘₋₁ to ∘₁. **Ours:** reading the three dial settings as build / add / move
+**Already known:** Aitchison's geometry of compositions (1982–86), Bayes in odds form. The project already knew that the flip
+φ₋₁(x) = x/(1 − x) is the odds and carries ∘₋₁ to ∘₁. **New here:** reading the three dial settings as build / add / move
 on one shape. **Verdict: unifies; no new theorem.**
 
 ## 3. The simplex and the sphere: square roots and forgotten phases
@@ -95,8 +95,8 @@ amplitudes (no phase) pile up at the edges, the arcsine law.*
 - **Lévy's arcsine law** for random walks is the same picture: the fraction of time a walk spends ahead has a
   *uniform* simplex angle (F6).
 
-**Known:** Fisher/Rao/Bhattacharyya; Wootters 1981 (statistical distance = angle between states, F7); Archimedes;
-the moment map of complex projective space onto the simplex; Lévy 1939. **Ours:** nothing new; this section is the
+**Already known:** Fisher/Rao/Bhattacharyya; Wootters 1981 (statistical distance = angle between states, F7); Archimedes;
+the moment map of complex projective space onto the simplex; Lévy 1939. **New here:** nothing new; this section is the
 bridge that lets us compare the simplex with the hypersphere page.
 
 ## 4. Constants: e lives here, π is borrowed, i is absent
@@ -119,7 +119,7 @@ quarter circle, and its Fisher length is π.*
 - **i.** Absent. The simplex is what is left of the sphere after the phases (the i's) are forgotten (F4). **Lives on the
   sphere only.**
 
-**Known:** all of these facts. **Ours:** the three-way sorting, and the line from the e page to the corner simplices.
+**Already known:** all of these facts. **New here:** the three-way sorting, and the line from the e page to the corner simplices.
 
 ## 5. One distance rule, three shapes (the main comparison)
 
@@ -139,7 +139,7 @@ Hilbert's distance needs only a convex shape, so it is a fair way to compare sha
   tempering a belief by t multiplies its distance by t (H5). So it is a **flat normed space**, with hexagonal balls.
 - **Square.** Not flat and not a product of the two axis rapidities (H10, H11).
 
-**Known:** Klein model; Foertsch and Karlsson 2005 proved that **the simplex is the only convex shape whose Hilbert
+**Already known:** Klein model; Foertsch and Karlsson 2005 proved that **the simplex is the only convex shape whose Hilbert
 geometry is a normed space**; de la Harpe 1993 for the hexagonal balls.
 
 ### Relativity precesses, Bayes does not
@@ -167,8 +167,8 @@ Right: the polar pass's ℓp dial (the roundness dial) for comparison.*
 - **In two or more dimensions they split** by shape: round velocity space curves and precesses, flat belief space
   doesn't.
 
-**Ours:** putting relativity and Bayes side by side as the ball and the simplex under one rule, and placing the
-Thomas angle on our swap-rule line. **Known:** each half (Rhodes and Semon 2004 for Thomas rotation as hyperbolic
+**New here:** putting relativity and Bayes side by side as the ball and the simplex under one rule, and placing the
+Thomas angle on our swap-rule line. **Already known:** each half (Rhodes and Semon 2004 for Thomas rotation as hyperbolic
 area; Foertsch–Karlsson for the simplex).
 
 ## 6. Laws that come out simpler on the simplex
@@ -273,7 +273,7 @@ How the other names offered compare:
 - **Tropicalization / Maslov dequantization**: names the temperature route only (cooling log-sum-exp into a max), not
   the whole dial.
 
-**Known versus ours.** Known: Hilbert geometry, Vinberg's characteristic function, Benzécri's space, the Pick form and
+**Already known vs new here.** Known: Hilbert geometry, Vinberg's characteristic function, Benzécri's space, the Pick form and
 cubic differentials, Calabi's bound (Blaschke metric), homogeneity only at the ellipse and triangle, Thomas turn as hyperbolic area.
 Ours: reading Brennan's cubic-form dial as that space and the leftover turn as its curvature (Vinberg's metric); the numbers along the blend,
 trim and temperature routes; the cold-tail rate 1.45/β (numerical, not derived); the observation that the temperature

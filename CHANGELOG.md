@@ -31,7 +31,7 @@ Fourth release, one day after v0.3.0 (Nov 28 to Nov 29, 2026). Checked by its ow
 - Navier–Stokes as crossing flat flows, rounds 6 to 10 (topics/big-problems/ns-two-planes/), ending with Miller's proved blow-up as the far end of a map (section 18).
 - The spinning river, rounds 35 to 40 (topics/physics/gravity-from-theory/spinning-river/), ending with horizons that move.
 - Naming pass: [NAMES.md](docs/NAMES.md), a credit glossary built around the affine dial names (homothety k, curvature dial d, ℓp exponent p, cubic form C); a +⁽ˢ⁾ b replaces B_s; figures relabeled.
-- Known vs new: the running tally [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md) now has 149 items (79 known, 33 yours, 37 unsure), with the time study's rows and its Nov 28 lit check, and row Y7, the q → 1 slope of Bradley's q-MZVs, proved. It now counts toward the 1.0 known-vs-new rule.
+- Known vs new: the running tally [KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md) now has 149 items (79 known, 33 yours, 37 unsure), with the time study's rows and its Nov 28 lit check, and row Y7, the q → 1 slope of Bradley's q-MZVs, proved. It now counts toward the 1.0 known-vs-new rule.
 - The bridge paper's Part 1.1, the rotation test, and twelve more time-study folders (probability to edge-pieces). The unimodular fit is not in this release; its pages point to the supernova data it used, on the data teams' own GitHub releases.
 - Also: the q-deformation dial on words that start with 2, 1; new-force sections 16 and 17; spin-i-tie rounds 18 to 21 and a summary of rounds 13 to 17; three-body section 9, where an orbit's word does not fix its mean index; the Riemann chain operator; and the Nov 29 dial audit and dial map.
 
@@ -58,7 +58,7 @@ Third release, one day after v0.2.0 (Nov 27 to Nov 28, 2026). As before, almost 
 - Unimodular gravity as the one place in gravity where the why-i derivation of i goes through unchanged (topics/physics/why-i/unimodular/; the physics is known, the reading is ours), and the why-i paper widened to a small bridge toward gravity (topics/physics/why-i/bridge-paper/).
 - The quantum–gravity bridges as one study (topics/physics/bridges-study/), with its three candidate bridges run and four follow-ups, ending with the clock slowdown and the helix as the real and imaginary parts of one composition.
 - The spinning river, rounds 23 to 34 (topics/physics/gravity-from-theory/spinning-river/), now 152 checks; the spin-i-tie study and its sub-studies (topics/physics/spin-i-tie/); Navier–Stokes as crossing flat flows, rounds 1 to 5, ending in a blow-up hunt that finds no blow-up in real flow (topics/big-problems/ns-two-planes/); every force as curvature (topics/physics/forces-as-curvature/); Riemann studies on the cusp tail, the cusp size and the k dial (topics/big-problems/riemann/); new-ties rounds 14 to 22; torsion as the law's order gap (topics/framework/torsion-dial/); and the physics bridges survey (topics/physics/physics-bridges/).
-- A naming review (topics/reviews/naming-review/) and a running known-vs-yours tally, [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md): 65 known, 31 yours, 31 unsure.
+- A naming review (topics/reviews/naming-review/) and a running known-vs-yours tally, [KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md): 65 known, 31 yours, 31 unsure.
 - The Klein-bottle blow-up check is closed and kept as a one-time record, out of the automatic checks.
 
 ### The library and the build

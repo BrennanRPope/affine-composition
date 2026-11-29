@@ -13,8 +13,8 @@
 - **P5:** the d-flip turns h into −h. Any winding step (h = ½, 1, 3/2, 2, …) carries exactly 2 states. A step with no winding carries 1. The count doesn't depend on which twist, which makes it robust.
 - **P6:** 1 state gives an area step of 4 ln 1 = 0, meaning no steps and no lines. A stepped horizon therefore needs winding, and then 2: α = 4 ln 2 = 2.77.
 
-## Known versus yours
-- **Known:**
+## Already known vs new here
+- **Already known:**
   - Massless states are labeled by the plane's motions E(2), and finite states see only the twist (Wigner 1939).
   - Parity pairs ±h.
   - The Rindler horizon and the Unruh boost.

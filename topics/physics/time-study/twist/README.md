@@ -55,11 +55,11 @@ how far the result misses Einstein's partner relation; zero only at s = c.*
 | B6 | partner relation holds only at s = c | pass |
 | B7 | moving four-leaf has curl E ≠ 0; any rate field has curl E = 0 | pass |
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Bianchi identity; dB/dt = curl E for the Weyl tensor's two halves | known | Bianchi 1902; gravito-electromagnetism (Maartens–Bassett 1998) |
 | Bianchi as "loops of loops close" | known | Misner–Thorne–Wheeler 1973, ch. 15 |
 | Plane wave has B = n × E | known | standard linearised GR |
-| Getting the twist from the chain's consistency plus its speed limit, without the field equations | **yours** (his chain reading; the steps are known, the route is not lit-checked) | Brennan's hunch, tested here |
+| Getting the twist from the chain's consistency plus its speed limit, without the field equations | **new here** (his chain reading; the steps are known, the route is not lit-checked) | Brennan's hunch, tested here |

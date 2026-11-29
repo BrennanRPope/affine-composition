@@ -103,9 +103,9 @@ comes in from infinity as d leaves 0, and the two walls merge at d = 1/4.*
   and its wall exponents ∓2√(−d) shrink to 0 at d = 0 (A8): the marginal "creep like 1/L" of the parabola.
 - **At k ≠ 0.** d = 0 is no longer special: it is the circle operation ∘ₖ, still two walls (A9). The kind changes at
   d = k²/4.
-- **Known (orange):** the Cayley–Klein family and its velocity laws (Yaglom 1979; Herranz, Ortega and Santander 2000;
+- **Already known (orange):** the Cayley–Klein family and its velocity laws (Yaglom 1979; Herranz, Ortega and Santander 2000;
   Lévy-Leblond 1976); Coleman and McGuinness (1991), also Bismuth (1976, unpublished thesis).
-  **Ours (blue):** nothing new here; this is the frame the rest of the survey uses.
+  **New here (blue):** nothing new here; this is the frame the rest of the survey uses.
 - **Verdict: solid, known.** It is the dial's own picture.
 
 ## C2. Corner weights become Lucas numbers — slides
@@ -127,8 +127,8 @@ spreads them; each U_N first vanishes at a finite-clock setting (red dots, secti
   V(a⁽ⁿ⁾)·(den)² = V(a)ⁿ (B5).
 - **q-counting is the same weight.** U_n = αⁿ⁻¹·[n]_q with α + β = k, αβ = d, q = β/α (B6). So the corner weight is a
   q-integer, and d sets q.
-- **Known:** Lucas sequences (Lucas 1878) and their Binet form; the tangent-sum formula with elementary symmetric
-  functions; the norm of a quadratic algebra. **Ours:** the n-fold plane law as a corner sum with Lucas weights, which
+- **Already known:** Lucas sequences (Lucas 1878) and their Binet form; the tangent-sum formula with elementary symmetric
+  functions; the norm of a quadratic algebra. **New here:** the n-fold plane law as a corner sum with Lucas weights, which
   ties the cube's corner expansion, the tangent sum and [n]_q together. **Not found in my search** (queries listed under
   Known vs new).
 - **Verdict: worth following as an organising formula.** It is short, exact for every (k, d), and joins three proved
@@ -147,7 +147,7 @@ spreads them; each U_N first vanishes at a finite-clock setting (red dots, secti
 - **What rides on it** (from `gravity-from-theory/spinning-river/` figure 5, which sorted 17 frame ideas by dial): d = +1,
   Foucault, Coriolis, Larmor and Berry; d = 0, Galilean boosts and river cells, nothing precesses; d = −1, Thomas–Wigner,
   geodetic, Lense–Thirring (checked against Gravity Probe B and the double pulsar in `twisted-boosts/`).
-- **Known:** Thomas (1926), Wigner (1939), Ungar's gyrogroups, Gauss–Bonnet. **Ours (repo):** the twist as the phase of the
+- **Already known:** Thomas (1926), Wigner (1939), Ungar's gyrogroups, Gauss–Bonnet. **New here (repo):** the twist as the phase of the
   split corner, read off the curvature dial.
 - **Verdict: solid, known.** A clean picture of the d dial switching precession on.
 
@@ -168,8 +168,8 @@ the dotted circle |v| = v∞.*
   |v| = v∞ = √(2E): every speed stays above it (D4), as every velocity stays below c in relativity.
   The repo's κ = −1/(2E) (`gravity-from-theory/` N9) is the κ-stereographic chart's parameter; it has the same sign, and
   the size is a unit choice (A6).
-- **Known:** complex, dual and double numbers (Yaglom 1979); Clifford (1873); Hamilton's hodograph (1846), Fock (1935),
-  Moser (1970), Milnor (1983). **Ours:** reading the escape speed v∞ as the wall of the d < 0 chart (a small reading).
+- **Already known:** complex, dual and double numbers (Yaglom 1979); Clifford (1873); Hamilton's hodograph (1846), Fock (1935),
+  Moser (1970), Milnor (1983). **New here:** reading the escape speed v∞ as the wall of the d < 0 chart (a small reading).
 - **Verdict: solid, known.** Kepler is the clearest physical case of all three stops on one dial.
 
 ## C5. Pinched cubics: split node → cusp → non-split node — slides
@@ -182,8 +182,8 @@ the curve between the three kinds.*
 - The pinched cubic y² + a₁xy = x³ + a₂x² sits at (k, d) = (−a₁, −a₂) (Lean `Elliptic.node_param`, `walls_are_branches`).
   Over F_p it has p − 1 smooth points (split node, two walls), p (cusp, the parabola) or p + 1 (non-split node, turning),
   as Δ = a₁² + 4a₂ is a nonzero square, zero or a non-square (E1, all d for p = 7, 11, 13).
-- **Known:** the group of smooth points of a singular cubic is the multiplicative group, the additive group, or a
-  norm-one torus (Silverman, *The Arithmetic of Elliptic Curves*, §III.2). **Ours (repo):** the placement on the dial,
+- **Already known:** the group of smooth points of a singular cubic is the multiplicative group, the additive group, or a
+  norm-one torus (Silverman, *The Arithmetic of Elliptic Curves*, §III.2). **New here (repo):** the placement on the dial,
   already drawn in `elliptic/`.
 - **Verdict: solid, known.** Only the pinched curves ride the dial; smooth elliptic curves are off the plane (C15).
 
@@ -201,8 +201,8 @@ infinity. They merge at d = 1/4 and then vanish.*
   chart plus units (F2): "certainty" is just the moved anchor. No chart reaches d ≥ 1/4, because charts keep Δ and union has
   Δ = 1 > 0 (F3). Bayes in odds form is the same story at k = 1. Past the parabola there is no bounded slider to keep
   (rulecraft-history §7: "Δ < 0 rules have no anchor").
-- **Known:** Möbius maps sorted by the discriminant and commuting exactly when they share fixed points (textbook).
-  **Ours (repo):** Δ as the anchor count, and what it means for odds and rules.
+- **Already known:** Möbius maps sorted by the discriminant and commuting exactly when they share fixed points (textbook).
+  **New here (repo):** Δ as the anchor count, and what it means for odds and rules.
 - **Verdict: solid, known.** A clear "partly": probability lives on one side of the parabola.
 
 ## C7. Waves and light cones need walls — partly (Maxwell, causal-diamond counting)
@@ -220,7 +220,7 @@ cone opens flat; for d > 0 there is no cone, only ellipses (Laplace).*
   Lévy-Leblond (1973). For d > 0 it is the Euclidean (Wick-rotated) theory with no propagation.
 - **Causal-diamond counting (`curved-space/`):** it needs a light cone. Every d < 0 gives the same counting (only units
   change); at d = 0 the cone opens flat and every pair is time-ordered; past it there is no order to count.
-- **Known:** all of it (Le Bellac and Lévy-Leblond 1973; Wick rotation; Myrheim 1978 and Meyer 1988 for counting).
+- **Already known:** all of it (Le Bellac and Lévy-Leblond 1973; Wick rotation; Myrheim 1978 and Meyer 1988 for counting).
   **Verdict: not a lead.** It says plainly where these laws live: on the two-wall side only.
 
 ## C8. At fixed k, d reads as a height — plausible (rungs, Newton's G)
@@ -239,7 +239,7 @@ operation, s → ∞ at the parabola, and negative (a rewind) on the turning sid
   size (`closed-leads-revisit/`) shows rungs carry more. And at k = 0 the conic laws' fingerprint is stuck at 3/10 for every
   d (H4), so d moves nothing formal there. Newton's G (`newton-g/`): the second-loop number 1/3 − 4d/(3k²) can be put
   anywhere by d, so gravity's 3/5 is a choice (d = −k²/5), as that page already concluded.
-- **Known:** iterative residues and their behaviour under iteration (Écalle). **Ours (repo):** the residue formula along
+- **Already known:** iterative residues and their behaviour under iteration (Écalle). **New here (repo):** the residue formula along
   the dial. **Verdict: a tidy reading, not a lead.**
 
 ## C9. One genus, d picks the parameter — slides (Bell/Catalan, q-counting, toric), plausible (cube face weights)
@@ -259,7 +259,7 @@ roots of unity, where the finite clocks of section N1 sit.*
 - **The shape picks the polynomial (I3).** h-vectors at q = −y: simplex [n]_q, cube (1 + q)ⁿ, permutohedron Eulerian,
   associahedron Narayana. All equal 1 at d = 0 (q = 0) and count corners on the parabola (q = 1): 4, 8, 24, 14, as in the
   shape-dial survey's C5. Cube face weights q^area ride the same q, but the law between is not proved.
-- **Known:** Hirzebruch (1966); toric h-vectors (Danilov, Stanley). **Ours:** "at fixed k, d is the χ_y parameter, and the
+- **Already known:** Hirzebruch (1966); toric h-vectors (Danilov, Stanley). **New here:** "at fixed k, d is the χ_y parameter, and the
   turning side is |y| = 1". Likely folklore; treat it as a clean statement.
 - **Verdict: tidy, mostly known.** It is what makes the finite clocks of N1 meet Hirzebruch's level-N genera.
 
@@ -271,7 +271,7 @@ roots of unity, where the finite clocks of section N1 sit.*
 
 - exp(πu/√d) = −1 at d = 0.37 in R[u]/(u² + d) (J1); at d = 0, exp(θu) = 1 + θu never returns; at d < 0 the real part is
   cosh θ ≥ 1. The ruler length is π/√d for d > 0 and diverges for d ≤ 0 (J2).
-- **Known:** all of it. **Verdict: a clean "partly".** Euler's identity is the turning side's statement, not the dial's.
+- **Already known:** all of it. **Verdict: a clean "partly".** Euler's identity is the turning side's statement, not the dial's.
 
 ## C11. Jets: finite difference → derivative → complex step — slides
 
@@ -286,8 +286,8 @@ points are real (finite difference), merge on the parabola (a jet, dual numbers)
 - **Both ends proved.** d = 0 is the jet-fields page's R[e]/(e² − ke), "two sample points k apart" (Lean `JetFields`);
   the parabola is the dual numbers (`GroupsLie.theta_dual`). The jet river (Schwarzschild, Kerr) sits at the flat middle
   (`spinning-river/`, Lean `shear_sq`) and does not slide.
-- **Known:** Hermite interpolation / the Chinese remainder theorem for R[u]/((u − α)(u − β)); dual numbers in automatic
-  differentiation; the complex step (Lyness and Moler 1967; Squire and Trapp 1998). **Ours:** the three methods as three
+- **Already known:** Hermite interpolation / the Chinese remainder theorem for R[u]/((u − α)(u − β)); dual numbers in automatic
+  differentiation; the complex step (Lyness and Moler 1967; Squire and Trapp 1998). **New here:** the three methods as three
   stops of one dial. No source in my search put them on one parameter.
 - **Verdict: a useful explainer.** It is practical (the complex step avoids cancellation) but not a research lead.
 
@@ -306,7 +306,7 @@ d > 0.*
 - **What the repo reads on the turning side.** `force-reach/` reads Δ < 0 as a closed ruler, a circle of length 2π/√(−Δ)
   with a Kaluza–Klein tower of masses n√(−Δ). The open-space oscillating field above is the other reading of the same
   sign; neither is a short-range force.
-- **Known:** Yukawa (1935), Helmholtz's equation, Kaluza–Klein. **Verdict: solid, known.** A good consistency check:
+- **Already known:** Yukawa (1935), Helmholtz's equation, Kaluza–Klein. **Verdict: solid, known.** A good consistency check:
   the massless forces sit exactly on the parabola.
 
 ## C13. Tunnelling: one twist for barrier, free flight and beam splitter — slides
@@ -320,8 +320,8 @@ d > 0.*
 - **The carrying quantity (M1).** Averaged over the angle, half-chords t = (1 − cos√K·D)/(2K) compose by ∘ₖ with k = −2K,
   checked at K = −1, −0.3, 0.5, 1 (Lean `Tunnelling.mean_law_curvature`). Barrier odds ∘₂ at K = −1, plain addition at K = 0,
   the piling-up lemma ∘₋₂ at K = +1.
-- **Known:** SU(1,1) multilayers (Monzón, Sánchez-Soto and coauthors); Anderson, Thouless, Abrahams and Fisher (1980);
-  Matsui (1993). **Ours (repo):** k = −2K, and the barrier as B₋₁. **Verdict: solid.** It is the clearest place where the
+- **Already known:** SU(1,1) multilayers (Monzón, Sánchez-Soto and coauthors); Anderson, Thouless, Abrahams and Fisher (1980);
+  Matsui (1993). **New here (repo):** k = −2K, and the barrier as B₋₁. **Verdict: solid.** It is the clearest place where the
   d dial turns into the k dial (by averaging).
 
 ## C14. Riemann pairs: the heat flow is the d dial — slides (as a reading)
@@ -333,7 +333,7 @@ a complex pair.*
 
 - z² − sz + (P − 2t) solves f_t = −f_zz: the sum (k) is kept and the product (d) slides by −2t (N1, Lean
   `RiemannRound3.heat_pair_disc`). Its discriminant is Δ + 8t, so the collision is the parabola (N2).
-- **Known:** de Bruijn (1950), Newman (1976), Rodgers and Tao (2020, Λ ≥ 0). **Verdict: a clean reading, not a lead**,
+- **Already known:** de Bruijn (1950), Newman (1976), Rodgers and Tao (2020, Λ ≥ 0). **Verdict: a clean reading, not a lead**,
   as `riemann/round3/` already found: the hypothesis needs a sign, and the dial gives none.
 
 ## C15. The elliptic modulus is a second road — disguise
@@ -387,7 +387,7 @@ P5 finds nothing like it on the two-wall side.
 - **Beraha numbers.** At j = 1, k²/d = 4cos²(π/N), the Beraha numbers of Potts and chromatic-polynomial theory. The
   diamond-lattice page tested them and found no clustering in its map, so I claim no link beyond the shared numbers.
 
-**Known vs ours.** Each equivalence is textbook: degenerate Lucas sequences (U_n = 0 exactly when α/β is a root of
+**Already known vs new here.** Each equivalence is textbook: degenerate Lucas sequences (U_n = 0 exactly when α/β is a root of
 unity), finite-order elliptic Möbius maps (trace²/det = 4cos²(πj/N); Beardon 1983), and Hirzebruch's cusp values (1988).
 Ours: bundling them as the special in-between settings of the d dial. **Verdict: a clean explainer, modest lead.** It
 joins three repo modules (finite clocks, Lucas corners, the genus line), but I see no new theorem behind it.

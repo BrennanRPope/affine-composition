@@ -86,8 +86,8 @@ set is closed under ∘ₖ exactly when the corners multiply among themselves. T
   by a 600-cell corner gives a 120-cell corner, and the 600 corners split into **five 600-cells** (B3).
 - **The 600-cell is five 24-cells** (A7).
 
-**Known:** the finite subgroups of the unit quaternions (cyclic, prisms, 2T, 2O, 2I; Klein, Du Val), the compounds of
-five. **Ours:** reading them as the closed corner sets of ∘ₖ, for every k. **Status: proved** (counted, then redone
+**Already known:** the finite subgroups of the unit quaternions (cyclic, prisms, 2T, 2O, 2I; Klein, Du Val), the compounds of
+five. **New here:** reading them as the closed corner sets of ∘ₖ, for every k. **Status: proved** (counted, then redone
 exactly in section 9).
 
 ## 2. The swap rule: Clifford shapes wear down, the 600-cell does not
@@ -117,7 +117,7 @@ can be solved by roots, and the icosahedral group's lack of one is why the quint
 "perfect" is exactly why that space has no loops that can't be undone by swapping (its first homology is zero). It was
 proposed as the shape of the universe (Luminet et al. 2003); Planck's data later found no sign of it.
 
-**Known:** commutator subgroups, Klein's icosahedron, Poincaré's homology sphere. **Ours:** the reading through the
+**Already known:** commutator subgroups, Klein's icosahedron, Poincaré's homology sphere. **New here:** the reading through the
 swap rule, and that the 600-cell is the first shape in our catalog where it never runs down. **Status: proved
 (counted).**
 
@@ -138,7 +138,7 @@ The 24-cell gives the octahedron (6 points) and the tetrahedron (4 points) the s
 600-cell's corners are "an icosahedron vertex plus a phase in steps of 36°", and the golden ratio enters through
 that 36° = π/5.
 
-**Known:** the Hopf fibrations of the 600-cell (Coxeter). **Ours:** that this is our polar split, and that it
+**Already known:** the Hopf fibrations of the 600-cell (Coxeter). **New here:** that this is our polar split, and that it
 explains 3D's extra regular solids as shadows of 4D's closed corner sets. **Status: proved (counted).**
 
 ## 4. Roundness: where they sit on the ℓp dial
@@ -166,7 +166,7 @@ them as positions, not constants.
 centre on the cubic-form dial (the shape dial), and only the triangle is flat. All four new shapes are centrally symmetric, so I expect them
 to look round at their centres too, but I did not run the 4D version.
 
-**Known:** in/out radii, Hölder duality. **Ours:** the placement, and that self-duality means "sits on both sides".
+**Already known:** in/out radii, Hölder duality. **New here:** the placement, and that self-duality means "sits on both sides".
 **Status: measured.**
 
 ## 5. Quantum gates on the 600-cell
@@ -191,7 +191,7 @@ keeps growing, which is what makes a gate set universal. Using the 600-cell's gr
 this way is known: Parzanchevski and Sarnak's icosahedral "super golden gates" (2018), which use a specific
 reflection, not T.
 
-**Known:** the gate angles, golden gates. **Ours:** the placement on our shapes. **Status: proved (counted).**
+**Already known:** the gate angles, golden gates. **New here:** the placement on our shapes. **Status: proved (counted).**
 
 ## 6. E8: the 8D exceptional shape
 
@@ -203,18 +203,18 @@ changes the answer for most triples.*
 - **E8 is the 600-cell doubled by the golden ratio.** Take the 600-cell's 120 corners and the same 120 shrunk by φ.
   Write each as numbers a + b√5, and use as four extra coordinates the "twin" with √5 replaced by −√5. With the right
   scale on each half, the 240 points are an exact E8 root system (H3), and their shadow in the first four coordinates
-  is the two 600-cells, radii in ratio φ (H4). **Known** (Elser and Sloane 1987; Moody and Patera 1993; Conway and
+  is the two 600-cells, radii in ratio φ (H4). **Already known** (Elser and Sloane 1987; Moody and Patera 1993; Conway and
   Sloane's icosians).
 - **As octonion units, closed under our law but grouping matters.** The 240 integral octonions of unit size are closed
   under octonion multiplication (H5), so under ∘ₖ. But (ab)c = a(bc) for only 9.7% of random triples and ab = ba for
   2.9% of pairs; the weaker Moufang law holds throughout (H6). This is the hypersphere page's "S⁷ is not even
   associative" made concrete on 240 corners. In our language: in 8D the swap rule gains a partner, a **grouping rule**.
-  **Known:** integral octonions (Coxeter 1946, correcting Kirmse 1924; Conway and Smith 2003). **Ours:** the swap
+  **Already known:** integral octonions (Coxeter 1946, correcting Kirmse 1924; Conway and Smith 2003). **New here:** the swap
   rule and grouping rule reading.
 - **The cross-polytope is closed in every split dimension.** In 8D, ±1 and the seven ±eᵢ are closed too (H7), so the
   cross-polytope is the one regular shape that is a closed corner set in 1, 2, 4 and 8 dimensions.
 - **E8 is also the densest packing of 8D balls** (Viazovska 2016) and its 240 roots are a perfectly balanced point
-  set on the sphere (Cohn and Kumar 2007, who also proved the same for the 600-cell). **Known.**
+  set on the sphere (Cohn and Kumar 2007, who also proved the same for the 600-cell). **Already known.**
 
 **Verdict: a bridge.** It ties our 4D corners to 8D through the golden ratio, and it shows non-associativity on a
 finite set. Nothing here is a new theorem.
@@ -240,8 +240,8 @@ dodecahedron) and 4D (24-cell, 600-cell, 120-cell), and none in 8D.
   octonion units.
 
 So every exceptional shape traces back to a dimension where our law splits, but "the gaps sit in 4 and 8" is not
-right as stated: 8D's contribution is a lattice, and 3D's extras come through 4D. **Known:** Schläfli 1852,
-Coxeter's *Regular Polytopes*. **Ours:** the tracing. **Status: counted.**
+right as stated: 8D's contribution is a lattice, and 3D's extras come through 4D. **Already known:** Schläfli 1852,
+Coxeter's *Regular Polytopes*. **New here:** the tracing. **Status: counted.**
 
 ## 8. What the 24-cell brings with it
 
@@ -252,11 +252,11 @@ Coxeter's *Regular Polytopes*. **Ours:** the tracing. **Status: counted.**
 - **Four squares.** Our 4D polar split, |uv| = |u||v|, is Euler's four-square identity. With the 24 corners as units,
   the number of Hurwitz integers of size n is exactly 24 × (sum of the odd divisors of n), and Jacobi's count of ways
   to write n as four squares follows (I1, n = 1 to 30). This is Hurwitz's 1919 proof of Lagrange's theorem that every
-  number is a sum of four squares. **Known.** It may be worth linking to the number-theory geometries pass.
+  number is a sum of four squares. **Already known.** It may be worth linking to the number-theory geometries pass.
 - **Tiling and kissing.** The 24-cell is the tile of the D4 lattice, and its 24 neighbours touching one ball give the
-  4D kissing number 24 (I2; proved optimal by Musin 2008). **Known.**
+  4D kissing number 24 (I2; proved optimal by Musin 2008). **Already known.**
 - **Not perfectly balanced.** Unlike the 600-cell and E8, the 24-cell's corners are not a universally optimal point
-  set (Cohn, Conway, Elkies and Kumar 2007). **Known.**
+  set (Cohn, Conway, Elkies and Kumar 2007). **Already known.**
 
 **Verdict: a bridge.** It was already half in the catalog through the Q# page.
 

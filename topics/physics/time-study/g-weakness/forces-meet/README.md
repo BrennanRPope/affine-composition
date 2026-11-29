@@ -62,7 +62,7 @@ law's check from `../`, magenta his helix reading.*
 | E5 | knobs (b, f, partner mass) outnumber the one target | pass |
 | E6 | 0.110 through the wall: proton ×0.65, α_G ×0.42 | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|

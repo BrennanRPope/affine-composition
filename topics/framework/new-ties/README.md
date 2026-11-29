@@ -431,9 +431,9 @@ theorem, which exists for some analytic families); (2) the plane lower bound for
 |---|---|---|
 | Möbius maps with a common fixed point conjugate to affine maps | Known | standard |
 | Bowen's equation / Poincaré critical exponent for conformal IFS | Known | Bowen 1979; Mauldin and Urbański |
-| Laws sharing a wall lie on a tangent line of d = k²/4 | **Ours** (elementary) | T1, `wall_line_tangent` |
-| P1: exact formula on a common tangent line | **Ours** (from round 2 + standard conjugation) | T4–T7 |
-| P2: D* upper bound off the tangent line, numbers and sweep | **Ours** (bound proved, values numerical) | T9–T12 |
+| Laws sharing a wall lie on a tangent line of d = k²/4 | **New here** (elementary) | T1, `wall_line_tangent` |
+| P1: exact formula on a common tangent line | **New here** (from round 2 + standard conjugation) | T4–T7 |
+| P2: D* upper bound off the tangent line, numbers and sweep | **New here** (bound proved, values numerical) | T9–T12 |
 
 ---
 
@@ -565,9 +565,9 @@ plane (complex) lower bound, which needs a different cited theorem.
 | dim = min(1, critical exponent) for free algebraic SL₂ projective systems with an invariant interval | Known | Solomyak and Takahashi, IMRN 2021, Thm 1.7 (statement read, proof not checked) |
 | Finite approximation of pressure for infinite conformal systems | Known | Mauldin and Urbański 1996 |
 | Bounded distortion, cone quasi-multiplicativity, covering upper bound | Known | standard |
-| P3: dim K = min(1, δ) for shared-centre plane laws via free first-return pieces | **Ours** (conditional on the cited theorem and H1–H4) | 7.2 |
+| P3: dim K = min(1, δ) for shared-centre plane laws via free first-return pieces | **New here** (conditional on the cited theorem and H1–H4) | 7.2 |
 | Block stretch formula λ((1−z)/(1−λz))² | Elementary | U1 |
-| P4: proved brackets, strictly below D* off the tangent line | **Ours** (double precision) | U4–U9, `offline.py` |
+| P4: proved brackets, strictly below D* off the tangent line | **New here** (double precision) | U4–U9, `offline.py` |
 
 ---
 
@@ -723,12 +723,12 @@ coverage, random sets) has a union-fractal state space, with the exact count and
 | Item | Status | Source |
 |---|---|---|
 | Ball arithmetic; Collatz–Wielandt test; p-adic ping-pong | Known tools | python-flint/arb; standard |
-| Certified brackets for δ | **Ours** | 8.1, V1, V5 |
-| Two-prime ping-pong criterion for no collisions, and its proof | **Ours** (DRAFT) | 8.2, V2 |
-| Fully covered example: dim between 0.5551 and 0.5585 | **Ours**, resting on Solomyak–Takahashi | 8.2, V5 |
+| Certified brackets for δ | **New here** | 8.1, V1, V5 |
+| Two-prime ping-pong criterion for no collisions, and its proof | **New here** (DRAFT) | 8.2, V2 |
+| Fully covered example: dim between 0.5551 and 0.5585 | **New here**, resting on Solomyak–Takahashi | 8.2, V5 |
 | Lean file builds (16 theorems) | Done | 8.3, V7 |
 | Densities of Boolean combinations of independent sets are affine | Known (elementary probability) | — |
-| The seven fixed-centre Boolean steps; XOR = union in a half box; the Boolean family = union fractals | **Ours** (elementary; not found in one search) | 9.2–9.3, V8–V9 |
+| The seven fixed-centre Boolean steps; XOR = union in a half box; the Boolean family = union fractals | **New here** (elementary; not found in one search) | 9.2–9.3, V8–V9 |
 | Fair coins give binary expansion | Known | classical |
 
 ---
@@ -874,9 +874,9 @@ lower bound at ±3 are ours (DRAFT). The dimension statements still rest on Solo
 | Item | Status | Source |
 |---|---|---|
 | Ping-pong in the reals and p-adics | Known tools | standard |
-| No collisions at walls ±2, ±12 (every even Q) | **Ours** (DRAFT) | 10.3, V3–V4 |
-| No collisions at walls ±3 for the allowed class | **Ours** (DRAFT) | 10.4, V6–V8 |
-| Dimension at ±3 at least 0.426, unconditional | **Ours**, resting on Solomyak–Takahashi | 10.4, V9 |
+| No collisions at walls ±2, ±12 (every even Q) | **New here** (DRAFT) | 10.3, V3–V4 |
+| No collisions at walls ±3 for the allowed class | **New here** (DRAFT) | 10.4, V6–V8 |
+| Dimension at ±3 at least 0.426, unconditional | **New here**, resting on Solomyak–Takahashi | 10.4, V9 |
 | No collisions at ±3 for every word | Open (checked to length 14) | 10.4, V10 |
 
 ---
@@ -1011,9 +1011,9 @@ statements rest on Hochman's Corollary 1.7 (arXiv:1503.09043), whose proof we di
 | Item | Status | Source |
 |---|---|---|
 | Algebraic + irreducible + no exact overlaps ⇒ dim = min(d, s-dim) | Known (Hochman 2015, Cor. 1.7) | cited |
-| Plane formula: dim K = min(2, D*) when no words collide | **Ours** (DRAFT), resting on Hochman | 11.2 |
-| Modified example: no collisions, dim = D* = 1.12928 | **Ours** (DRAFT) | 11.3, W1–W7 |
-| Original example: dim between 1.19061 and 1.19064 | **Ours** (DRAFT) | 11.3, W10–W12 |
+| Plane formula: dim K = min(2, D*) when no words collide | **New here** (DRAFT), resting on Hochman | 11.2 |
+| Modified example: no collisions, dim = D* = 1.12928 | **New here** (DRAFT) | 11.3, W1–W7 |
+| Original example: dim between 1.19061 and 1.19064 | **New here** (DRAFT) | 11.3, W10–W12 |
 | Original example: no collisions for every word | Open (checked to length 11) | 11.3, W5, W11 |
 
 ---
@@ -1193,13 +1193,13 @@ is Bárány and Verma's (2025), with a three-map case in Bárány and Szvák (20
 
 | Item | Status | Source |
 |---|---|---|
-| Line formula for generic parameters | **Known** (Bárány and Verma 2025; three maps: Bárány and Szvák 2021) | 12.2 |
+| Line formula for generic parameters | **Already known** (Bárány and Verma 2025; three maps: Bárány and Szvák 2021) | 12.2 |
 | No exact overlaps ⇒ dim = min(1, s), every line system | Known (Kittle and Kogler 2026, preprint) | 12.2 |
-| Theorem P8: valuation-and-separation test for no collisions | **Ours** (DRAFT) | 12.3, X3–X8 |
-| Lemma A′: separation when ε(4D + δ) < δ | **Ours** (DRAFT, elementary) | 12.3, X1, X2 |
-| Corollary P9: explicit dense family, every pattern, line and plane | **Ours** (DRAFT) | 12.4, X7, X9, X10 |
-| 128 certified family members and G4 | **Ours** (DRAFT) | 12.5, X5–X7 |
-| Plane formula and its proved cases | **Ours** (DRAFT); not found in print | 11, 12.4 |
+| Theorem P8: valuation-and-separation test for no collisions | **New here** (DRAFT) | 12.3, X3–X8 |
+| Lemma A′: separation when ε(4D + δ) < δ | **New here** (DRAFT, elementary) | 12.3, X1, X2 |
+| Corollary P9: explicit dense family, every pattern, line and plane | **New here** (DRAFT) | 12.4, X7, X9, X10 |
+| 128 certified family members and G4 | **New here** (DRAFT) | 12.5, X5–X7 |
+| Plane formula and its proved cases | **New here** (DRAFT); not found in print | 11, 12.4 |
 
 ---
 
@@ -1350,9 +1350,9 @@ their proofs.
 | Item | Status | Source |
 |---|---|---|
 | Exact overlaps lower the dimension of a self-similar set | Known principle | standard |
-| P10: any collision ⇒ dim ≤ s_c < D*, with the block and family bounds | **Ours** (DRAFT) | 13.2, Y3–Y6 |
-| P11: dim = D* exactly when no collision (D* ≤ d); breaking set thin and in normal form | **Ours** (DRAFT), resting on Hochman (and Kittle–Kogler for real parameters) | 13.3, Y7, Y8 |
-| Concrete break inside the separated region, drop at least 0.033 | **Ours** (DRAFT) | 13.4, Y1, Y2, Y5 |
+| P10: any collision ⇒ dim ≤ s_c < D*, with the block and family bounds | **New here** (DRAFT) | 13.2, Y3–Y6 |
+| P11: dim = D* exactly when no collision (D* ≤ d); breaking set thin and in normal form | **New here** (DRAFT), resting on Hochman (and Kittle–Kogler for real parameters) | 13.3, Y7, Y8 |
+| Concrete break inside the separated region, drop at least 0.033 | **New here** (DRAFT) | 13.4, Y1, Y2, Y5 |
 | Its exact size equals the family bound 0.47048 | Conjecture (counts match to length 9). [Round 10 update: still open, now pinned to [0.47048331, 0.47048344]; exact for a dense set of other breaks, section 14] [Round 11 update: still open; no second collision in runs of up to 10,000 copies of λ, gap 1.8 × 10⁻⁴⁸¹¹, section 15] [Round 12 update: still open; settled at once for every bad pair with stretch in ranges covering 72.7% of the windows, section 16] [Round 13 update: still open; no second collision for any bad pair with a ≤ 10⁶, gap 6.0 × 10⁻⁴⁸⁰⁹⁶⁶, section 17] [Round 14 update: still open; reduced to one ratio-free conjecture (14.4), section 18] [Round 15 update: still open; would follow from Conjecture 15.3 (fingerprints), proved for up to two N/K letters, section 19] [Round 16 update: still open; Conjecture 15.3 now proved for all pairs with at most two N/K letters and for three letters against one, section 20] [Round 17 update: still open; Conjecture 15.3 now also proved for three N/K letters against two, section 21] [Round 18 update: still open; Conjecture 15.3 now proved for every pair with at most three N/K letters each, section 22] [Round 19 update: still open; Conjecture 15.3 now proved for every pair with at most four N/K letters each, section 23] [Round 20 update: still open; rounds 18 and 19 independently rechecked, and the 19-adic step for five letters scoped and done for the family that broke the bound, section 24] [Round 21 update: still open; reduced at every length to one statement about 2, 5 and 19 (Conjecture 21.2, searched, open), section 25] [Round 22 update: still open; that reduction independently rechecked, and 21.2 proved for two numbers against one, section 26] | 13.4, Y9 |
 
 ---
@@ -1526,10 +1526,10 @@ original break. Hochman's theorem is used as stated; we did not check its proof.
 | Item | Status | Source |
 |---|---|---|
 | Hochman: algebraic parameters + no exact overlaps ⇒ dim = min(1, similarity dim) | Known | Hochman 2014 |
-| P12: exact size s_F on the collision surface under (I), (II), (P) | **Ours** (DRAFT) | 14.2–14.3, X1–X8 |
-| 3-adic break: exact size 0.4232693 (formula 0.4531865) | **Ours** (DRAFT) | 14.4, X3 |
-| Exactly solved points are dense where (I), (II) hold | **Ours** (DRAFT) | 14.5, X9, X11 |
-| Original break: 0.47048331 ≤ dim ≤ 0.47048344 | **Ours** (DRAFT), not exact | 14.6, X10 |
+| P12: exact size s_F on the collision surface under (I), (II), (P) | **New here** (DRAFT) | 14.2–14.3, X1–X8 |
+| 3-adic break: exact size 0.4232693 (formula 0.4531865) | **New here** (DRAFT) | 14.4, X3 |
+| Exactly solved points are dense where (I), (II) hold | **New here** (DRAFT) | 14.5, X9, X11 |
+| Original break: 0.47048331 ≤ dim ≤ 0.47048344 | **New here** (DRAFT), not exact | 14.6, X10 |
 | Original break: size exactly 0.4704834 | Open (Round 9's conjecture, now within 1.4 × 10⁻⁷) | 14.6 |
 
 ## 15. Round 11 (DRAFT): the original break, closed run by run but not exactly
@@ -1663,9 +1663,9 @@ the reduction of the original break to one equation per bad pair, the exact sett
 | Item | Status | Source |
 |---|---|---|
 | Hochman: algebraic parameters + no exact overlaps ⇒ dim = min(1, similarity dim) | Known | Hochman 2014 |
-| No second collision in runs of up to 10,000 copies of λ (all 1,406 bad pairs) | **Ours** (DRAFT), computer-assisted, exact | 15.3, X2–X6 |
-| Original break: dim within 1.8 × 10⁻⁴⁸¹¹ of 0.47048343986308… | **Ours** (DRAFT), certified | 15.4, X8 |
-| Exactness ⇔ no second collision anywhere among the reduced pieces | **Ours** (DRAFT), from Rounds 9–10 | 15.1 |
+| No second collision in runs of up to 10,000 copies of λ (all 1,406 bad pairs) | **New here** (DRAFT), computer-assisted, exact | 15.3, X2–X6 |
+| Original break: dim within 1.8 × 10⁻⁴⁸¹¹ of 0.47048343986308… | **New here** (DRAFT), certified | 15.4, X8 |
+| Exactness ⇔ no second collision anywhere among the reduced pieces | **New here** (DRAFT), from Rounds 9–10 | 15.1 |
 | Original break: size exactly 0.4704834… | **Open** | 15.5 |
 
 ## 16. Round 12 (DRAFT): whole ranges of bad pairs at once, and where that stops
@@ -1817,9 +1817,9 @@ search this round.
 | Item | Status | Source |
 |---|---|---|
 | Branch-and-bound over a parameter range; König; Weyl; box = Hausdorff for self-similar sets | Known | standard |
-| Theorem 12.1: no second collision for every bad pair with stretch in C (72.7% by log measure), all a | **Ours** (DRAFT), computer-assisted, exact | 16.3, Y1–Y4, Y7 |
-| Corollary 12.1a: in the long run at least 72.7% of bad pairs are settled | **Ours** (DRAFT) | 16.3, Y5 |
-| Theorem 12.2: range searches get stuck only on the closed, measure-zero line-up set R (dim ≤ 2s_F) | **Ours** (DRAFT), by hand | 16.4, Y3, Y6, Y8 |
+| Theorem 12.1: no second collision for every bad pair with stretch in C (72.7% by log measure), all a | **New here** (DRAFT), computer-assisted, exact | 16.3, Y1–Y4, Y7 |
+| Corollary 12.1a: in the long run at least 72.7% of bad pairs are settled | **New here** (DRAFT) | 16.3, Y5 |
+| Theorem 12.2: range searches get stuck only on the closed, measure-zero line-up set R (dim ≤ 2s_F) | **New here** (DRAFT), by hand | 16.4, Y3, Y6, Y8 |
 | Original break: size exactly 0.4704834… | **Open** | 16.5 |
 
 ## 17. Round 13 (DRAFT): how close bad stretches come to the line-up set
@@ -1935,7 +1935,7 @@ where Round 12's ranges already closed.*
 - **Almost every rotation: yes, but not ours.** For a fixed set of measure zero, almost every rotation number gives an
   orbit that never touches it, since the bad rotation numbers form a countable union of null sets. Our rotation number
   is the specific number log λ / log 20, so this is evidence, not proof.
-- **Ours: the same type as known open problems.** Whether one specific multiplicative orbit avoids one specific
+- **New here: the same type as known open problems.** Whether one specific multiplicative orbit avoids one specific
   Cantor-like set is the shape of Erdős's conjecture that 2ⁿ has a digit 2 in base 3 for every n > 8, and of
   Furstenberg's ×2, ×3 questions. The nearest proved results (Shmerkin 2019 and Wu 2019 on Furstenberg's intersection
   conjecture) bound the dimension of intersections of such sets, not whether a single orbit point lands in one.
@@ -1968,9 +1968,9 @@ for R. No fresh literature search this round beyond recalling those standard res
 | Item | Status | Source |
 |---|---|---|
 | Branch and bound; mean value theorem; Baker's theorem; Erdős ternary conjecture (open); Shmerkin, Wu 2019 | Known | standard |
-| Theorem 13.1: a second collision puts the stretch on R; R as shared points of two fractal pieces | **Ours** (DRAFT), by hand | 17.2, Z1, Z2 |
-| Theorem 13.2: no second collision for any bad pair with a ≤ 10⁶; size within 6.0 × 10⁻⁴⁸⁰⁹⁶⁶ | **Ours** (DRAFT), computer-assisted | 17.3–17.4, Z3–Z6 |
-| Bad stretches approach R like random numbers; R behaves like dimension ≈ 0.94 | **Ours** (DRAFT), measured | 17.5, Figures 41–43 |
+| Theorem 13.1: a second collision puts the stretch on R; R as shared points of two fractal pieces | **New here** (DRAFT), by hand | 17.2, Z1, Z2 |
+| Theorem 13.2: no second collision for any bad pair with a ≤ 10⁶; size within 6.0 × 10⁻⁴⁸⁰⁹⁶⁶ | **New here** (DRAFT), computer-assisted | 17.3–17.4, Z3–Z6 |
+| Bad stretches approach R like random numbers; R behaves like dimension ≈ 0.94 | **New here** (DRAFT), measured | 17.5, Figures 41–43 |
 | A uniform safe floor for all a, hence an exact original break | **Open** | 17.6 |
 
 ## 18. Round 14 (DRAFT): looking for an arithmetic reason a second collision can't happen
@@ -3201,10 +3201,10 @@ neighbouring ratios.
 | Piece | Who |
 |---|---|
 | Pointing at the levels 1, 2, 4, 8 and asking whether they cap the problem | **Brennan** |
-| Finding where 1, 2, 4, 8 sits in the numbers (the letters' powers of 2), Proposition 21.1 | **Ours** (DRAFT), by hand, Q1 |
+| Finding where 1, 2, 4, 8 sits in the numbers (the letters' powers of 2), Proposition 21.1 | **New here** (DRAFT), by hand, Q1 |
 | Words of every length behave alike past 8 letters | Proposition 15.2 and Figure 48 (round 15), Q2 here |
-| Conjecture 21.2 and its search | **Ours** (DRAFT), computed, Q3 and Q4 |
-| Lemmas 21.3 and 21.4, Theorem 21.5 (21.2 implies 15.3 at every length) | **Ours** (DRAFT), by hand, with Q5 and Q6 checking the facts used; independently rechecked in round 22 (section 26) |
+| Conjecture 21.2 and its search | **New here** (DRAFT), computed, Q3 and Q4 |
+| Lemmas 21.3 and 21.4, Theorem 21.5 (21.2 implies 15.3 at every length) | **New here** (DRAFT), by hand, with Q5 and Q6 checking the facts used; independently rechecked in round 22 (section 26) |
 | Theorem 14.1, Proposition 15.2, the canonical form, Conjecture 15.3 | Rounds 14 and 15 (sections 18 and 19) |
 | Hurwitz's theorem (1898) | Classical, cited only |
 | The subspace theorem (Evertse, Schlickewei and Schmidt 2002) | Published, cited only |
@@ -3336,8 +3336,8 @@ and 6 are the referee's searches.*
 |---|---|
 | The go-ahead to push on round 21 | **Brennan** |
 | Recheck of Proposition 21.1, Lemmas 21.3 and 21.4, Theorem 21.5 and the 21.2 search, with wording fixes | Independent referee session (DRAFT), `referee22/` |
-| Proposition 22.2 (the cone) | **Ours** (DRAFT), by hand, Q1; not independently refereed |
-| Proposition 22.1 (2 against 1) | **Ours** (DRAFT), by hand, Q2; not independently refereed |
-| 2 against 2 is Theorem 16.2 on the whole cone; searches to 10^300 and (three a side) 10^35 | **Ours** (DRAFT), computed, Q3 and Q4 |
+| Proposition 22.2 (the cone) | **New here** (DRAFT), by hand, Q1; not independently refereed |
+| Proposition 22.1 (2 against 1) | **New here** (DRAFT), by hand, Q2; not independently refereed |
+| 2 against 2 is Theorem 16.2 on the whole cone; searches to 10^300 and (three a side) 10^35 | **New here** (DRAFT), computed, Q3 and Q4 |
 | Theorems 15.5 and 16.2, the 19-adic step | Rounds 15, 16 and 20 |
 | Lifting the exponent; the subspace theorem; Matveev's bound | Classical / published, cited only |

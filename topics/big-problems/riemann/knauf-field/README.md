@@ -77,7 +77,7 @@ hand meets that condition, and the chain then fails the symmetry condition inste
 | Finite-chain zeros (Fig C) | **Yes**, it's the most concrete bridge so far: real finite systems with zeros at the right place. | Only if the wobble is proved to shrink to 0 (Knauf reduced this to spectra of Ramanujan-type graphs). Something new to bound: the wobble, measured here at about 0.02. |
 | Magnetic circle (Fig D) | No: fails for a known reason. | No. |
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

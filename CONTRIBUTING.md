@@ -102,7 +102,7 @@ of, before it counts as a result.
    result the change rests on. Credit prior work by name, and when something turns out to be a rediscovery, say so
    plainly and name who found it first.
 3. **Known vs new, for every result the change adds:** either a "Known vs new" section in the write-up, next to its
-   Assumptions section, or a row in the running tally [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md). Either way:
+   Assumptions section, or a row in the running tally [the running tally](docs/KNOWN-VS-NEW.md). Either way:
    - *Known*: what is already in the literature, with citations.
    - *New*: what this change adds, labeled plainly, with how sure we are ("proved in Lean", "checked numerically",
      "not found stated in the literature", and so on). If nothing is new, say so. A clean re-derivation of known math
@@ -172,7 +172,7 @@ A topic is one question, with its answer and its evidence, in one folder.
    section).
 4. **Add the pictures** and the script that draws them (`figures.py` by convention).
 5. **List it in INDEX.md,** in its group's table, with DRAFT at the start of the row and a one-line verdict.
-6. **Record the novelty.** Known vs new in the README or a row in docs/KNOWN-VS-YOURS.md. If anything is marked new,
+6. **Record the novelty.** Known vs new in the README or a row in docs/KNOWN-VS-NEW.md. If anything is marked new,
    try it against the main goals and add a line to `topics/reviews/new-facts-levers/`.
 7. **Keep large generated data out of git** (see [docs/DATA.md](docs/DATA.md)): commit the script that makes it, and a
    small summary file if the checks need one.

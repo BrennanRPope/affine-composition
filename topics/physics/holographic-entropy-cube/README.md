@@ -119,7 +119,7 @@ This does not give a quantum theory of gravity. It gives a sharp necessary condi
 must meet when they look classical, phrased in our cube's own terms, inside the one framework (holography) where
 quantum states and curved geometry are already known to be the same thing.
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|
@@ -132,10 +132,10 @@ quantum states and curved geometry are already known to be the same thing.
 | Contraction map necessary as well as sufficient | Known (2025 claim, read in full on the second pass; scope and caveats under "Corrections") | Bao, Furuya, Naskar, JHEP 12 (2025) 140 (arXiv:2506.18086) |
 | Einstein's equations from entanglement | Known | Faulkner, Guica, Hartman, Myers, Van Raamsdonk 2013 (arXiv:1312.7856) |
 | Multipartite information as alternating (Möbius) sums over subsets | Known | McGill 1954; standard |
-| I₃ and the other multipartite informations are our cube sum at k = −1 | **Ours (reading)** | this note, checks A1–A2 |
-| k = −1 is the only dial value that removes the one-body (cutoff) part; cube sum of a one-body function is n(1+k)^(n−1)·mean | **Ours (elementary, but stated in our terms)**; the cutoff-freedom of "balanced" inequalities is known | checks A3–A4, Fig 6 |
+| I₃ and the other multipartite informations are our cube sum at k = −1 | **New here (reading)** | this note, checks A1–A2 |
+| k = −1 is the only dial value that removes the one-body (cutoff) part; cube sum of a one-body function is n(1+k)^(n−1)·mean | **New here (elementary, but stated in our terms)**; the cutoff-freedom of "balanced" inequalities is known | checks A3–A4, Fig 6 |
 | MMI's contraction map is unique, and collapses all four non-region corners to one point | Computed here; may be noted in the literature, I didn't find it said | check B |
-| Lean-verified contraction maps as a route into the six-region cone | **Ours (proposal)** | next steps |
+| Lean-verified contraction maps as a route into the six-region cone | **New here (proposal)** | next steps |
 
 ## Next steps (proposals, nothing started)
 
@@ -269,20 +269,20 @@ used. Our corner weights k^rank are distances from the empty corner, and a contr
 corner never increases rank, but I found nothing deeper than that. The curvature dial (the plane dial) d and the soliton pair weights did
 not show up.
 
-## Known vs ours (second pass)
+## Already known vs new here (second pass)
 
 | Piece | Status | Source |
 |---|---|---|
 | Holographic mutual information in AdS₃ as a function of the cross-ratio, with the phase transition at x = ½ | Known | Headrick 2010 (arXiv:1006.0047) |
 | Cross-ratio product identity under gluing | Known (standard cross-ratio algebra) | — |
-| Reading it as x₁ ∘₋₁ x₂, flipping to ∘₁, and MI = log E(t) with E the height-flow generator | **Ours (reading)** | checks H1–H5, Fig 7 |
-| MMI for neighbouring intervals as X ∘₁ Y ≥ XY, slack −log(1 + 1/X + 1/Y) | **Ours (short proof for this family)**; MMI itself known | check H7, Fig 8 |
-| Only k = −1 makes the cube sum sign-definite on geometries | **Ours (numeric, grid)** | check I1 |
-| Soft min cut (Ising free energy, ferromagnetic) obeys MMI and the five-region rules at every h tested | **Ours (numeric observation, unproven, literature not found)** | checks I2, I2c |
+| Reading it as x₁ ∘₋₁ x₂, flipping to ∘₁, and MI = log E(t) with E the height-flow generator | **New here (reading)** | checks H1–H5, Fig 7 |
+| MMI for neighbouring intervals as X ∘₁ Y ≥ XY, slack −log(1 + 1/X + 1/Y) | **New here (short proof for this family)**; MMI itself known | check H7, Fig 8 |
+| Only k = −1 makes the cube sum sign-definite on geometries | **New here (numeric, grid)** | check I1 |
+| Soft min cut (Ising free energy, ferromagnetic) obeys MMI and the five-region rules at every h tested | **New here (numeric observation, unproven, literature not found)** | checks I2, I2c |
 | Random tensor networks: Rényi-2 ↔ Ising free energies | Known | Hayden, Nezami, Qi, Thomas, Walter, Yang 2016 (arXiv:1601.01694) |
 | First law from RT in d dimensions; converse gives linearized Einstein | Known | Blanco, Casini, Hung, Myers 2013; Faulkner et al. 2013 (arXiv:1312.7856) |
 | Relative entropy positivity ↔ positive energy | Known | Lashkari, Lin, Ooguri, Stoica, Van Raamsdonk 2016 (arXiv:1605.01075) |
-| GHZ cube sum = n-fold ∘ₖ of 1 | **Ours (one line)** | check I4 |
+| GHZ cube sum = n-fold ∘ₖ of 1 | **New here (one line)** | check I4 |
 
 ## What looks worth following next
 
@@ -419,17 +419,17 @@ into inverses before `grind`, and `FuzzyFrame.moments_nonneg` uses `decide +kern
 hyperbolic-geometry part of the shadow lemma (core Lean has no hyperbolic plane, logarithms or exponentials), and
 Griffiths' first inequality for general graphs (a real but sizeable formalization; Mathlib would make it feasible).
 
-## Known vs ours (third pass)
+## Already known vs new here (third pass)
 
 | Piece | Status | Source |
 |---|---|---|
 | Ptolemy's relation, cross-ratio invariance, perpendicular feet on a geodesic | Known (classical) | — |
 | Holographic MI in AdS₃ = (c/3) max(0, log odds) | Known | Headrick 2010 (arXiv:1006.0047) |
-| The shadow lemma 1 − x = e^(−t) and the proof of gluing by adding shadows; x = sech²(δ/2) as the ∘₋₁ rung | **Ours (proof; the facts are elementary hyperbolic geometry)** | checks L1–L10, Figs 13–14 |
+| The shadow lemma 1 − x = e^(−t) and the proof of gluing by adding shadows; x = sech²(δ/2) as the ∘₋₁ rung | **New here (proof; the facts are elementary hyperbolic geometry)** | checks L1–L10, Figs 13–14 |
 | Four-copy rotation, Griffiths/Ginibre inequalities | Known | Ellis–Monroe–Newman 1976; Griffiths 1967; Ginibre 1970 |
 | Fuzzy entropies obey SSA | Known in substance (FKG) | — |
-| Fuzzy entropies obey MMI for every graph and softness (J_ABCO ≤ 0) | **Ours (proof; not found in the literature)** | checks K1–K10, Figs 15–16 |
-| 3-state Potts version breaks MMI | **Ours (explicit counterexample)** | check K12b |
+| Fuzzy entropies obey MMI for every graph and softness (J_ABCO ≤ 0) | **New here (proof; not found in the literature)** | checks K1–K10, Figs 15–16 |
+| 3-state Potts version breaks MMI | **New here (explicit counterexample)** | check K12b |
 | Five-party facets for fuzzy cuts | **Open (numerical evidence only)** | check K13, Fig 17 |
 | Rényi-2 of random tensor networks ↔ Ising free energies | Known | Hayden et al. 2016 (arXiv:1601.01694) |
 

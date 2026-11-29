@@ -66,9 +66,9 @@ whose partition functions converge to ξ(½ + h) **at σ = ½**, i.e. below the 
 
 The target in our terms: a dial setting that turns Knauf's temperature into a field (condition 3) while keeping its links ferromagnetic (2). This is the place to try next.
 
-## Known vs ours
+## Already known vs new here
 
-**Known (tools applied):**
+**Already known (tools applied):**
 - Lee–Yang theorem (Lee & Yang 1952), extended to general single spins (Newman, Comm. Pure Appl. Math. 27 (1974)).
 - ζ's spin Lee–Yang ⇔ RH (Newman, Proc. AMS 61 (1976); survey Newman & Wu, Bull. AMS 57 (2020)).
 - Φ as a sum over n and Pólya's work on its first term (Pólya 1926).
@@ -77,7 +77,7 @@ The target in our terms: a dial setting that turns Knauf's temperature into a fi
 - Knauf's ferromagnetic number-theoretic spin chain, Z = ζ(s − 1)/ζ(s) with s the inverse temperature (CMP 153 (1993) 77–115). Its approximation of ζ in the strip implies RH if proved, reduced to Ramanujan-graph spectra (CMP 196 (1998) 703–731).
 - Hurwitz's theorem.
 
-**Ours:**
+**New here:**
 - The 3x/2x rule ruling out every collection of independent simple spins at ζ's first zero (immediate).
 - The symmetric (two-sided) prime spins as a Lee–Yang reading of RH, with RH ⇔ "Lee–Yang at σ = ½".
 - The four-condition table showing that each known model misses a different condition.

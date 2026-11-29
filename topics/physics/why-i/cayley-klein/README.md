@@ -41,7 +41,7 @@ No single-number law can hold two Cayley–Klein dials, because all nine plane g
 
 ## 3. The plane's second dial d is not κ₂ (checks D1–D4)
 
-- **Ours, from two known results:** every law (a + b + kab)/(1 − dab) is the κ-tangent law in disguise, under the same Cayley map, with **κ = d − k²/4 = −Δ/4** (D1).
+- **New here, from two known results:** every law (a + b + kab)/(1 − dab) is the κ-tangent law in disguise, under the same Cayley map, with **κ = d − k²/4 = −Δ/4** (D1).
   - So (k, d) are two coordinates on one dial, and lines of equal κ are the parabolas on which d − k²/4 stays fixed.
   - Coleman and McGuinness's discriminant is k² − 4d = −4κ. It counts the walls: two when κ < 0, none when κ > 0 (D2).
 - **Same geometry, different coordinates (D3):** the repo's relativity point (0, −1/c²), pure ∘ₖ at k = 2/c, and every point on the repo's line d = k²/4 − 1 all have κ = −1/c².
@@ -52,7 +52,7 @@ No single-number law can hold two Cayley–Klein dials, because all nine plane g
 ## 4. Higher dimensions (checks N1–N4)
 
 - **Labels must be products (N1).** The motion generators J_ab (one per pair of directions) close into a Lie algebra only when κ_ac = κ_ab·κ_bc. Then every label is a product of N dials. With an independent label for each pair they don't close, for N = 2, 3 and 4. So the picture of "one dial for each pair of directions" isn't quite right: each pair has a label, but only N of them are free.
-- **Ours (N2).** Each pair's one-parameter group is a scalar ∘ₖ chain with its own dial k_ab, and its label is the reading κ_ab = −k_ab²/4. So a chain across the planes carries all the labels, with the k's tied together by k_ac² = −k_ab²·k_bc²/4. (The check starts from the literature's labels and recovers each k_ab, because it is a bridge into their system; checks K2–K4 run the other way, from k.)
+- **New here (N2).** Each pair's one-parameter group is a scalar ∘ₖ chain with its own dial k_ab, and its label is the reading κ_ab = −k_ab²/4. So a chain across the planes carries all the labels, with the k's tied together by k_ac² = −k_ab²·k_bc²/4. (The check starts from the literature's labels and recovers each k_ab, because it is a bridge into their system; checks K2–K4 run the other way, from k.)
 - **Matrices carry everything (N3).** With matrix elements, ∘ₖ (with A = G − 1) is the group law of every Cayley–Klein group, all dials included.
 - **The i step (N4).** Multiplying k by i flips the sign of that plane's κ. That is the Cayley–Klein analytic continuation, a "Wick rotation" of that one plane.
 

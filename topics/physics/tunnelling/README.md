@@ -44,10 +44,10 @@ the sphere, plain addition on the flat plane, ∘₂ in the hyperbolic plane.
     of polymer physics, where bond correlations multiply.
 - **Only the sign is physics (4.5).** Rescaling lengths changes K and k together, so at d = 0 only the sign of k
   carries meaning. That is F1's "k alone: only the sign survives", now with a reason: the sign is the curvature's.
-- **Known versus ours.** The averages are classical (each field has its own: Anderson, Thouless, Abrahams and
+- **Already known vs new here.** The averages are classical (each field has its own: Anderson, Thouless, Abrahams and
   Fisher 1980 for barriers; Matsui 1993 for the piling-up lemma; Flory for the freely rotating chain). The barrier
   as an SU(1,1) element and a Lorentz-type boost is known (Monzón, Sánchez-Soto and coauthors, multilayer optics).
-  **Ours:** one formula, k = −2K, that puts all four on the homothety dial, and the identification of the barrier
+  **New here:** one formula, k = −2K, that puts all four on the homothety dial, and the identification of the barrier
   with twisted-boosts' B_q at q = −1.
 
 ## 2. One interference, three arithmetics
@@ -73,7 +73,7 @@ stay–stay or switch–switch is likelier sets the typical stay probability; th
   is the cleanest answer yet to why the old T1 test found ∘₋₁ only approximately: it never averaged the phase.
 - **The pair's mean transmission is ∘₀ in both worlds (6.1–6.3).** Barriers: 1/⟨T⟩ − 1 = t₁ + t₂. Mixers:
   ⟨1/(1 − s)⟩ = 1/|1 − (s₁ + s₂)|, which blows up on the same wall. One identity gives both (Lean `pair_identity`).
-- **Known versus ours.** Jensen's formula and the phase averages are known. **Ours:** reading the three averages as
+- **Already known vs new here.** Jensen's formula and the phase averages are known. **New here:** reading the three averages as
   the three arithmetics of one interference, and the wall on the sphere as the reason the hyperbolic law is exact.
   We did not find the mixer wall stated as such, but it is a two-line consequence of Jensen, so it may well be in
   print somewhere.
@@ -93,8 +93,8 @@ barrier triangle (red).
 - **Twist (3.1, 3.2).** The extra transmission phase is ± half the hyperbolic triangle's area for barriers and ± half
   the spherical triangle's area for mixers, to 1e-14. That is twisted-boosts' holonomy ω = q × area, with the phase
   of X + iY equal to ω/2.
-- **Known versus ours.** Known: Wigner's angle as a geometric phase in multilayer stacks (Monzón, Sánchez-Soto and
-  coauthors, around 2001), Pancharatnam's phase on the sphere, and Ungar's gyrogroups. **Ours:** that the same dial
+- **Already known vs new here.** Known: Wigner's angle as a geometric phase in multilayer stacks (Monzón, Sánchez-Soto and
+  coauthors, around 2001), Pancharatnam's phase on the sphere, and Ungar's gyrogroups. **New here:** that the same dial
   boost B_q covers relativity, multilayers and beam splitters, with q read as the curvature.
 - **One honest wrinkle for the design rule.** The edge laws read the curvature through d (K = d). The averaged laws
   sit at d = 0 and read it through k (K = −k/2). The reading −Δ/4 of an averaged law is −k²/4, which is −1 for both
@@ -120,10 +120,10 @@ mean transmission, P₋½(1 + 2t), equals (2/π)·√T·K(|r|) (dots). (c) Mean 
   kind with modulus equal to the reflection amplitude, with the usual N^(−3/2) in front.
 - **Rates 2, 1, ¼ (8.7).** For weak barriers the mean odds run twice as fast as the typical value (the ratio of their
   k's), and the mean transmission a quarter as fast. The ¼ is the bottom of the spectrum of the curvature −1 plane.
-- **Known versus ours.** Known: the product formula, Mel'nikov's equation (1981), the continuum mean transmission
+- **Already known vs new here.** Known: the product formula, Mel'nikov's equation (1981), the continuum mean transmission
   with its e^(−s/4), and Ng and Englert's Legendre-function treatment of phase disorder (2013, arXiv:1212.1951; we
   could not confirm whether they write the per-barrier factor as an elliptic integral). P₋½(cosh η) as an elliptic
-  integral is a standard identity. **Ours:** reading the three averages as three points of one ladder, and the
+  integral is a standard identity. **New here:** reading the three averages as three points of one ladder, and the
   link to the elliptic lead (`closed-leads-fresh-look/` F3): tunnelling reaches Legendre's K through the
   mean transmission, where F3 reached it through Jacobi's addition law.
 
@@ -183,7 +183,7 @@ against rungs used: exact data keeps improving; noisy data turns around where th
 - **Fit with the project.** The Riemann pages found that our exact rewinds are single-number flows. That still holds,
   with a twist: here a whole countable family of single-number flows, one ∘ₖ per rung, carries the full spread. Single
   numbers (9.1, 9.2 in `checks.py`) are rung 1 of it.
-- **Known versus ours.** The product rule ⟨P_n⟩ → ⟨P_n⟩ P_n(1 + 2t₁) is the known spherical-function property of the
+- **Already known vs new here.** The product rule ⟨P_n⟩ → ⟨P_n⟩ P_n(1 + 2t₁) is the known spherical-function property of the
   hyperbolic plane, and Hausdorff's moment theorem is classical. Reading each rung as our fused law with
   k = n(n + 1), the barrier/mixer contrast as walls on the same ladder, and the correction above are ours.
 

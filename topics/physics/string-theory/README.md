@@ -65,8 +65,8 @@ Method (Brennan's rules): built from published work; anything beyond the sources
 
 ![Masses of momentum and winding modes against u = log(R/sqrt(alpha')): mirror-symmetric about u = 0, with a massless state touching zero only at the self-dual radius](figures/b1-t-duality-mirror.png)
 
-- **Known.** On a circle of radius R, a closed string has momentum n/R and winding wR/α′. The spectrum is unchanged by R ↔ α′/R with n ↔ w (T1; Kikkawa–Yamasaki 1984, Sakai–Senda 1986). At the self-dual radius R = √α′ extra states become massless (T2), giving the SU(2) × SU(2) enhancement.
-- **Ours, a restatement.** Write R/√α′ = 1 + a. Then T-duality is exactly the circle-operation inverse at k = 1: 1 + inv(a) = 1/(1 + a), and a ∘₁ inv(a) = 0 (T5). The self-dual radius is the identity a = 0, and the wall a = −1 is R = 0, which T-duality sends to R = ∞ (T6). In the flat coordinate u = log(1 + a), T-duality is the mirror u → −u.
+- **Already known.** On a circle of radius R, a closed string has momentum n/R and winding wR/α′. The spectrum is unchanged by R ↔ α′/R with n ↔ w (T1; Kikkawa–Yamasaki 1984, Sakai–Senda 1986). At the self-dual radius R = √α′ extra states become massless (T2), giving the SU(2) × SU(2) enhancement.
+- **New here, a restatement.** Write R/√α′ = 1 + a. Then T-duality is exactly the circle-operation inverse at k = 1: 1 + inv(a) = 1/(1 + a), and a ∘₁ inv(a) = 0 (T5). The self-dual radius is the identity a = 0, and the wall a = −1 is R = 0, which T-duality sends to R = ∞ (T6). In the flat coordinate u = log(1 + a), T-duality is the mirror u → −u.
 
 ![The momentum-winding lattice in the (p_L, p_R) plane at two radii: each point slides along its hyperbola p_L^2 - p_R^2 = 2nw](figures/b2-radius-is-a-boost.png)
 
@@ -77,8 +77,8 @@ Method (Brennan's rules): built from published work; anything beyond the sources
 
 ![Upper half-plane: dial lines through i ending at walls -1/k, the fundamental domain of SL(2,Z), the vertical line on which S-duality flips g_s, and the point i marked as both the dial's do-nothing point and the self-dual coupling](figures/b3-half-plane-dualities.png)
 
-- **Known.** Type IIB's coupling τ = C₀ + i/g_s lives in the upper half-plane, and S-duality acts by SL(2,ℤ); τ → −1/τ swaps g_s ↔ 1/g_s at C₀ = 0. A torus's shape and its complexified size each live in the same half-plane with their own SL(2,ℤ).
-- **Ours, placement.** The order dial's maps τ → λτ + s are exactly the upper-triangular (Borel) part of SL(2,ℝ) (S1). Those maps all fix the cusp at infinity, which is weak coupling (S5): they are the shifts of C₀ and rescalings of g_s that perturbation theory sees. Our do-nothing point i is S-duality's self-dual coupling g_s = 1 (S2). On the vertical line, S-duality *is* the group inverse (S3), the same shape as T-duality. Off that line it isn't (S4).
+- **Already known.** Type IIB's coupling τ = C₀ + i/g_s lives in the upper half-plane, and S-duality acts by SL(2,ℤ); τ → −1/τ swaps g_s ↔ 1/g_s at C₀ = 0. A torus's shape and its complexified size each live in the same half-plane with their own SL(2,ℤ).
+- **New here, placement.** The order dial's maps τ → λτ + s are exactly the upper-triangular (Borel) part of SL(2,ℝ) (S1). Those maps all fix the cusp at infinity, which is weak coupling (S5): they are the shifts of C₀ and rescalings of g_s that perturbation theory sees. Our do-nothing point i is S-duality's self-dual coupling g_s = 1 (S2). On the vertical line, S-duality *is* the group inverse (S3), the same shape as T-duality. Off that line it isn't (S4).
 - **So:** dualities live in the part of SL(2) that our group lacks. This is the same gap the [path-integral page](../why-i/path-integral-strong/) found: the useful structure needs the full SL(2,ℝ) and a lattice in it.
 
 ### 2.3 Minimum length and the generalized uncertainty principle (ours, coordinate-dependent)
@@ -87,22 +87,22 @@ Method (Brennan's rules): built from published work; anything beyond the sources
 
 ![Log of the Veneziano amplitude at fixed angle falls on a straight line of slope -ln 2, compared with a power-law fall for field theory](figures/b7-strings-are-soft.png)
 
-- **Known.** High-energy string scattering at fixed angle falls exponentially, like e^(−α′s ln 2) for the Veneziano amplitude (L7; Gross–Mende 1987–88). From this comes the string GUP Δx ≳ ħ/Δp + α′Δp/ħ, with a smallest Δx of order ℓ_s (L1; Amati–Ciafaloni–Veneziano 1987–89, Konishi–Paffuti–Provero 1990). The curve is itself T-duality symmetric under Δp → ħ²/(α′Δp) (L2). Kempf–Mangano–Mann (1995) built the algebra [x, p] = iħ(1 + βp²) behind it; x is an ordinary derivative in ρ = arctan(√β p)/√β (L3).
-- **Ours, placement.** If momenta compose so that ρ adds, the law is the tangent law (p + q)/(1 − βpq): the point (k, d) = (0, β) of the repo's plane, κ = β > 0, elliptic, no wall (L4). κ-Poincaré's massless momenta sit at (−1/κ_P, 0), κ < 0, hyperbolic, with a wall at the maximum momentum (L5). They are mirror images: KMM's flat coordinate is bounded while p is not; κ-Poincaré's flat coordinate is unbounded while p is bounded (L6).
+- **Already known.** High-energy string scattering at fixed angle falls exponentially, like e^(−α′s ln 2) for the Veneziano amplitude (L7; Gross–Mende 1987–88). From this comes the string GUP Δx ≳ ħ/Δp + α′Δp/ħ, with a smallest Δx of order ℓ_s (L1; Amati–Ciafaloni–Veneziano 1987–89, Konishi–Paffuti–Provero 1990). The curve is itself T-duality symmetric under Δp → ħ²/(α′Δp) (L2). Kempf–Mangano–Mann (1995) built the algebra [x, p] = iħ(1 + βp²) behind it; x is an ordinary derivative in ρ = arctan(√β p)/√β (L3).
+- **New here, placement.** If momenta compose so that ρ adds, the law is the tangent law (p + q)/(1 − βpq): the point (k, d) = (0, β) of the repo's plane, κ = β > 0, elliptic, no wall (L4). κ-Poincaré's massless momenta sit at (−1/κ_P, 0), κ < 0, hyperbolic, with a wall at the maximum momentum (L5). They are mirror images: KMM's flat coordinate is bounded while p is not; κ-Poincaré's flat coordinate is unbounded while p is bounded (L6).
 - **Caveats.** KMM doesn't specify a composition law; "ρ adds" is our choice. Any one-number law is plain addition after a ruler change (the κ-Poincaré page's K4), so where a law sits is coordinate-dependent. And ℓ_s is not a hard floor: D-branes probe shorter distances (Douglas, Kabat, Pouliot, Shenker 1996). Nice picture, no new physics.
 
 ### 2.4 Modular invariance (needs the lattice we don't have)
 
 ![Left: the strip vs the fundamental domain, with the ultraviolet region near tau2 = 0 never reached. Right: heat map of the bosonic torus weight, repeating under tau -> tau + 1 and tau -> -1/tau](figures/b4-modular-invariance-cuts-the-uv.png)
 
-- **Known.** The one-loop closed-string weight is unchanged by τ → τ + 1 and τ → −1/τ (M1), so the loop integral runs over the fundamental domain F, of area π/3, rather than the strip a field theory would use, whose area diverges as τ₂ → 0 (M2). The ultraviolet region is simply not in F. This is the cleanest known physical use of "the half-plane modulo SL(2,ℤ)".
+- **Already known.** The one-loop closed-string weight is unchanged by τ → τ + 1 and τ → −1/τ (M1), so the loop integral runs over the fundamental domain F, of area π/3, rather than the strip a field theory would use, whose area diverges as τ₂ → 0 (M2). The ultraviolet region is simply not in F. This is the cleanest known physical use of "the half-plane modulo SL(2,ℤ)".
 - **For us:** the order dial's half-plane is the same space as the torus modulus, but our group has no lattice. If the path-integral lead (Selberg trace on the half-plane) is followed, string theory's one-loop integral is the concrete physics benchmark for it. One lead, not two.
 
 ### 2.5 Hagedorn temperature (analogy, already known)
 
 ![Left: log of the state count against mass, matching 4 pi sqrt(alpha') M. Right: log of state count times Boltzmann weight against mass for T below, at and above T_H](figures/b5-hagedorn-wall.png)
 
-- **Known.** The number of string states grows like e^(4π√N) N^(−27/4) (M3; Hardy–Ramanujan, Meinardus), and the 4π comes from η's τ → −1/τ, so modular invariance fixes it. A gas of strings then has a maximum temperature T_H = 1/(4π√α′) for the open bosonic string (M4; Hagedorn 1965; Atick–Witten 1988).
+- **Already known.** The number of string states grows like e^(4π√N) N^(−27/4) (M3; Hardy–Ramanujan, Meinardus), and the 4π comes from η's τ → −1/τ, so modular invariance fixes it. A gas of strings then has a maximum temperature T_H = 1/(4π√α′) for the open bosonic string (M4; Hagedorn 1965; Atick–Witten 1988).
 - **Link to the repo.** The primon gas, which the repo already has, hits the same kind of wall at s = 1 (M6; Julia 1990 noted the parallel). The denominator ∏(1 − qⁿ) is 1 minus the k = −1 chain of the qⁿ (M5), which is bookkeeping, not insight. Analogy only.
 
 ### 2.6 α′ and g_s as dials in our sense (partly)
@@ -114,7 +114,7 @@ Method (Brennan's rules): built from published work; anything beyond the sources
 
 ![Sphere, torus and genus-2 surface weighted g_s^-2, g_s^0, g_s^2; each handle costs g_s^2; the matrix version 2 + 1/N^2](figures/b8-genus-dial.png)
 
-- **Known.** A genus-g worldsheet is weighted by g_s^(2g−2): each handle costs g_s². That weight comes from the worldsheet's own Einstein–Hilbert term: the dilaton multiplies the integrated curvature, which by Gauss–Bonnet is 4πχ, a pure topology count (N4; Polchinski §3.7). So **spacetime's G is built from the worldsheet's "Newton constant"**, raised to the power the handle count needs. The matrix-model version is exact and old: for N×N random matrices, (1/N)E tr X⁴ = 2 + 1/N², (1/N)E tr X⁶ = 5 + 10/N², and so on, planar diagrams plus 1/N² per handle (N1 exact, N2 Monte Carlo; 't Hooft 1974, Harer–Zagier 1986). That is why AdS/CFT's G is π/(2N²) (A7).
+- **Already known.** A genus-g worldsheet is weighted by g_s^(2g−2): each handle costs g_s². That weight comes from the worldsheet's own Einstein–Hilbert term: the dilaton multiplies the integrated curvature, which by Gauss–Bonnet is 4πχ, a pure topology count (N4; Polchinski §3.7). So **spacetime's G is built from the worldsheet's "Newton constant"**, raised to the power the handle count needs. The matrix-model version is exact and old: for N×N random matrices, (1/N)E tr X⁴ = 2 + 1/N², (1/N)E tr X⁶ = 5 + 10/N², and so on, planar diagrams plus 1/N² per handle (N1 exact, N2 Monte Carlo; 't Hooft 1974, Harer–Zagier 1986). That is why AdS/CFT's G is π/(2N²) (A7).
 - **What would give us a G dial (both needed):**
   1. **An independent length dial.** κ-Poincaré's k = −1/E_P won't do on its own, because E_P already contains G; using it as "the G dial" is circular. In string theory the length ℓ_s comes first and the Planck length ℓ_P = g_s^(1/4) ℓ_s is derived (A6).
   2. **A dial that weighs topology: joinings and splittings.** Chains compose in a line; they never branch or merge, so they have no handles to count. The one handle-counting dial within reach is the **1/N of N×N matrix chains**, via 't Hooft.

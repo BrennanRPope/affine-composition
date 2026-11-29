@@ -82,10 +82,10 @@ Brennan's ask (Nov 27, his words): "Test whether q sets k". Round 15 found that,
 | Regge's method, Lorentzian slabs | **Textbook method** | Regge 1961; Collins & Williams 1973 |
 | The cosmological constant problem (Λ·ℓ_P² ≈ 10⁻¹²²) | **Textbook** | Weinberg 1989 |
 | Velocity space hyperbolic for boosts, spherical for rotations | **Textbook** | Thomas 1926; Ungar 2008 |
-| The law's dial as a scale; corners grown at any q | **Ours** (simple, exact) | Q1 |
-| Fixed kicks close space at one dial only, never at q ≤ 0 | **Ours** (computed) | Q2 |
-| Λ fixed from the law-built slice; the universe grown from it reads k = √q through the fused shift | **Ours** (the reading; the physics is textbook) | Q3, Q4 |
-| k² = −q_v·q_s: the space dial sets the size, the velocity dial the sign | **Ours** (bookkeeping of two textbook facts) | Q6 |
+| The law's dial as a scale; corners grown at any q | **New here** (simple, exact) | Q1 |
+| Fixed kicks close space at one dial only, never at q ≤ 0 | **New here** (computed) | Q2 |
+| Λ fixed from the law-built slice; the universe grown from it reads k = √q through the fused shift | **New here** (the reading; the physics is textbook) | Q3, Q4 |
+| k² = −q_v·q_s: the space dial sets the size, the velocity dial the sign | **New here** (bookkeeping of two textbook facts) | Q6 |
 
 ## Caveats
 

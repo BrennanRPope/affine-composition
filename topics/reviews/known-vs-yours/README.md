@@ -1,3 +1,0 @@
-# DRAFT: known vs yours, a running tally (Nov 28): 65 known, 31 yours, 31 unsure (127 items). What's yours is mostly links between fields and the Lean work, plus a few results (the fused hyperoperation ladder with its uniqueness proof, Lee–Yang on the roundness dial, the three-slit cap). One correction: the helix round's "new dial c" is the repo's existing d dial. "Yours" means nothing was found after searching, not a claim of priority.
-
-Listed in [INDEX.md](../../../INDEX.md) under Maps, audits and reviews.

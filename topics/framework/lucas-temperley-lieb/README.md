@@ -81,7 +81,7 @@ defines the curvature dial (`lucas-weights`, `plane_is_circ_eps`).
   Hecke relation, known). For real A it sits outside the parabola (d < 0), and it touches the parabola only at
   A⁴ = −1, the same point where the knot page's walls merge.
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

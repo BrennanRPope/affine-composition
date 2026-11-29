@@ -68,8 +68,8 @@
 | Elliptic, parabolic and hyperbolic Möbius maps | **Textbook** | any complex analysis or hyperbolic geometry text |
 | Null directions need an indefinite form | **Textbook** | linear algebra |
 | Closed time-like curves with two or more times; one time for an ordered world | **Textbook** | Dorling 1970; Tegmark 1997 |
-| "Time" = the law's boosting kind of direction; the four needs checked in the law's terms | **Ours** (a restatement) | W1, W2, W5 |
-| Round 15's fused-shift time needs the boosting kind | **Ours** | W4 |
+| "Time" = the law's boosting kind of direction; the four needs checked in the law's terms | **New here** (a restatement) | W1, W2, W5 |
+| Round 15's fused-shift time needs the boosting kind | **New here** | W4 |
 
 ## What is still open
 

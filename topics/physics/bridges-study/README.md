@@ -55,7 +55,7 @@ Status words: *proved* = a theorem or a derivation from stated assumptions; *obs
 | Time from a clock | a stationary universe, Hψ = 0 | the Wheeler–DeWitt constraint | time = correlation with a clock | proposed; toy lab demo | Page–Wootters 1983; Moreva et al. 2014 |
 | Gravity-made entanglement | two masses in superposition | the Newtonian field between them | entanglement only if gravity is quantum | proposed, not yet done | Bose et al. 2017; Marletto–Vedral 2017 |
 | Non-additive horizon entropy | Tsallis-type entropies | black-hole and cosmological horizons | S ∝ A^δ, non-additive composition | proposed, disputed | Tsallis–Cirto 2013 (comment: Pessoa–Costa 2020) |
-| **Ours** | linear mixing and phase averaging force k = 0; information causality plus the round state shape tie k to quantum structure | none directly; reaches gravity only through the known Tsallis/Rényi → Dong dictionary | the law a + b + k·ab; its lift 1 + kS = Tr ρⁿ | ours: a reading, with small checks | `spin-i-tie/` rounds 1–8 |
+| **New here** | linear mixing and phase averaging force k = 0; information causality plus the round state shape tie k to quantum structure | none directly; reaches gravity only through the known Tsallis/Rényi → Dong dictionary | the law a + b + k·ab; its lift 1 + kS = Tr ρⁿ | ours: a reading, with small checks | `spin-i-tie/` rounds 1–8 |
 | Ours (gravity side) | none | Kerr built from a source shifted by i (the Newman–Janis shift) | the dial's rotation number i | ours: a rebuild of known GR | `spinning-river/` |
 
 The voice assistant on the call named Jacobson 1995 as the closest to Brennan's bridge because both run through entropy. That holds.

@@ -24,7 +24,7 @@ A rank-m cube corner gets weight Uₘ on top and −d·U_(m−1) on the bottom.
 
 With equal entries this reduces to the library's existing `Patterns.iter_lucas` (same recursion, binomial eₘ).
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|

@@ -38,7 +38,7 @@ k = 0, as in `interference-law` Q5).
 all eight are added. B: one axis in real time; the groups of histories by number of kicks alternate in phase and cancel. C: two
 axes; histories with the same number of kicks but different axes and order cancel (orange), while on one axis they never do (green).*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -46,7 +46,7 @@ axes; histories with the same number of kicks but different axes and order cance
 | Real-time evolution as a sum over histories; the Dyson series | known | Dyson 1949; Feynman 1948 |
 | Order of non-commuting kicks matters (time ordering) | known | Dyson 1949 |
 | Quantum interference stops at pairs | known | Sorkin 1994; Sinha et al. 2010 |
-| Reading the law's own lift 1 + k·a as "nothing happens + the step happens", so the law itself is the sum over histories, and the two-axis order as the source of extra cancelling | **yours** (a reading; not lit-checked beyond the pieces above) | tested here |
+| Reading the law's own lift 1 + k·a as "nothing happens + the step happens", so the law itself is the sum over histories, and the two-axis order as the source of extra cancelling | **new here** (a reading; not lit-checked beyond the pieces above) | tested here |
 
 ## Does it open a lead?
 

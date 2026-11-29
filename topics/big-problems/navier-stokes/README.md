@@ -123,7 +123,7 @@ Write u = a + b, with a right-handed and b left-handed. The nonlinearity has cor
 
 ![Left: stretching split by handedness in the 3D Taylor-Green vortex. Right: full Navier-Stokes vs right-handed waves only](figures/f5_handedness.png)
 
-**Why this is the best fit to your framework.** Your helix-via-i picture says curves come from quarter turns. Here, the two handednesses are the two directions of the quarter turn, the safe corners are a × a and b × b, and the open problem sits in a × b. That is the mult-add square with the danger in its ab corner. Known in substance; the corner phrasing is yours.
+**Why this is the best fit to this framework.** Its helix-via-i picture says curves come from quarter turns. Here, the two handednesses are the two directions of the quarter turn, the safe corners are a × a and b × b, and the open problem sits in a × b. That is the mult-add square with the danger in its ab corner. Known in substance; the corner phrasing is yours.
 
 ### Knots: helicity is a linking number
 

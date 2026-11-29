@@ -233,7 +233,7 @@ put in by hand". Whether to show s and p as one height dial is a naming choice f
 
 ## Known vs new
 
-- **Known:** generators of composition laws (Lie; Aczél 1948); the plane law as Lie's projective vector fields and as
+- **Already known:** generators of composition laws (Lie; Aczél 1948); the plane law as Lie's projective vector fields and as
   the rational formal group laws (Coleman and McGuinness 1991); unit changes k → λk (repo, Nov 25); velocity laws by the
   sign of one constant (Ignatowski 1910; Lévy-Leblond 1976); regular iteration (Szekeres 1958; Écalle); ℓp as rung
   log₂ p of the Pythagorean sum (repo, [`named-functions/`](../named-functions/)); Moran's equation (1946); Gentile's
@@ -242,7 +242,7 @@ put in by hand". Whether to show s and p as one height dial is a naming choice f
   Added Nov 29, for the update note: Rényi's index and its brane (Dong 2016); (p,q)-numbers (Chakrabarti and
   Jagannathan 1991); q-deformed quasi-shuffle products (Hoffman and Ihara 2017). The readings themselves are the
   linked topics'.
-- **Ours:** this audit and its verdicts; the rung-s generator coefficients for ∘ₖ in closed form to x⁴ (a direct
+- **New here:** this audit and its verdicts; the rung-s generator coefficients for ∘ₖ in closed form to x⁴ (a direct
   computation from known iteration theory; I did not search for them in print and claim nothing for them); the
   reading "r = odds across pieces + one zoom"; the three-row placement of q.
 

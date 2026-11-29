@@ -6,7 +6,7 @@ Page title: "Give each side a 'nothing' and the circle operation ∘₁ (called 
 
 ## Files
 - index.html: the page (Option grid with wedge/smash, These/align/outer join in code, Par product diagram,
-  the cube as associativity, reduced Euler characteristic line with the circle as wall, known/ours, verdict).
+  the cube as associativity, reduced Euler characteristic line with the circle as wall, already known vs new here, verdict).
 - checks.py -> checks_output.txt: 29/29 pass (enumeration of bijections, pentagon/hexagon, Par universal property
   by brute force, align vs zip_longest, cell polynomials, simplicial homology of a torus and its suspension).
 - lean/CategoryTheory.lean: 36 theorems, compiles clean (see lean/README.md).

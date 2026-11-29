@@ -78,7 +78,7 @@ carries one to the other. Hoffman and Ihara (2017) wrote exp = Ψ_{e^t − 1} an
 - Ψ_{(e^{kt} − 1)/k} goes back (E2), and the two are inverse (E3).
 - L_k is our flat coordinate, the one with L_k(x ∘ₖ y) = L_k x + L_k y (E4).
 
-**Known vs ours.** The weighting, all six names, Hoffman's exp and log and Yamamoto's interpolation are known.
+**Already known vs new here.** The weighting, all six names, Hoffman's exp and log and Yamamoto's interpolation are known.
 Reading them as one object is ours, as is seeing that our flat coordinate L_k is the series in Hoffman's log. I did not
 search for it written down for this law, and it is a one-line consequence of Hoffman–Ihara's Theorem 3.1, so it
 should not be claimed as new mathematics.

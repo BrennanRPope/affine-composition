@@ -179,7 +179,7 @@ Each new prime on the wheel adds a few points, closely following the rule (1/log
 
 ## 8. Known vs new, and honest ratings
 
-Every piece of mathematics here is known. What is yours is the single lens that holds them: one mult-add per prime, read as a cube.
+Every piece of mathematics here is known. What is new here is the single lens that holds them: one mult-add per prime, read as a cube.
 
 | Idea | Status | Rating |
 | --- | --- | --- |

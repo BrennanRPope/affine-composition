@@ -60,8 +60,8 @@ Rounds 18 and 19 found that the law's two signs are two groups: at q > 0 the 3-s
 | The conformally flat chart, metric 4η/(1 + qη)², Ricci = 3q·g, Λ = 3q | **Textbook** | standard |
 | de Sitter's global slicing, radius cosh(kt)/k | **Textbook** | de Sitter 1917 |
 | Möbius addition continued to an indefinite dot product | **Textbook** (in print, found by the prior-art audit; this round first marked it expected, not found written this way) | Nesterov & Sabinin, Phys. Rev. D 62, 081501(R) (2000) |
-| The same law on spacetime giving space +q, time −q, light untouched | **Ours** (computed) | D3 |
-| Round 16's sign rule as the signature; its Λ = 3q matched | **Ours** | D3, D4 |
+| The same law on spacetime giving space +q, time −q, light untouched | **New here** (computed) | D3 |
+| Round 16's sign rule as the signature; its Λ = 3q matched | **New here** | D3, D4 |
 
 ## What is still open
 

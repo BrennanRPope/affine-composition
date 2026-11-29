@@ -81,8 +81,8 @@ quaternions and octonions, dimensions 1, 2, 4 and 8 (Hurwitz 1898). Check H0b fi
 | 8 | S⁷ | not even associative (H0d) |
 | 3, 5, 6, 7, 16 … | — | no size-keeping product, so no clean split |
 
-**Known:** Hurwitz's theorem; Adams's Hopf-invariant-one theorem (our library already has that family) says only
-S⁰, S¹, S³, S⁷ carry any continuous multiplication with a unit. **Ours:** reading it as the exact list of dimensions
+**Already known:** Hurwitz's theorem; Adams's Hopf-invariant-one theorem (our library already has that family) says only
+S⁰, S¹, S³, S⁷ carry any continuous multiplication with a unit. **New here:** reading it as the exact list of dimensions
 where the circle operation has a polar form of "one radius plus one sphere".
 
 ## 1. i and π: Brennan's first test
@@ -119,7 +119,7 @@ What the sphere adds, beyond the circle:
 3. **√π.** The circle's length 2π gives the Gaussian integral: (∫e^(−x²)dx)² = ∫∫e^(−r²) r dr dθ = π (I5, Poisson's
    trick), and the area of every sphere, 2π^(n/2)/Γ(n/2), follows (I5b). The k route never reached this π.
 
-**Known:** all of it (Hamilton; the quadratic identity of composition algebras; Poisson). **Ours:** the comparison with
+**Already known:** all of it (Hamilton; the quadratic identity of composition algebras; Poisson). **New here:** the comparison with
 the k-route page. **Verdict: simpler to state, same content on the circle; real new content only on S³.**
 
 ## 2. e: the cube, the simplex and the sphere
@@ -160,8 +160,8 @@ high-dimensional sphere follows the bell curve.*
 n! pieces are why 1/n! appears; the simplex is the piece. The sphere gives e^π, and its e comes from that simplex. So
 Brennan's sense that e comes from the hypercube is right; the route is the cube's corner simplex, and it is short.
 
-**Known:** the n! simplices of the cube (the "staircase" or Freudenthal triangulation), the random-sum puzzle, ball
-volumes summing to e^π, Poincaré–Borel. **Ours:** the sorting of the three constants by shape: i and π belong to the
+**Already known:** the n! simplices of the cube (the "staircase" or Freudenthal triangulation), the random-sum puzzle, ball
+volumes summing to e^π, Poincaré–Borel. **New here:** the sorting of the three constants by shape: i and π belong to the
 sphere, e to the simplex.
 
 ## 3. The sphere is the simplex with angles; the cube is the polydisc
@@ -180,7 +180,7 @@ with one radius and one angle per complex axis:
 
 The angles are the same torus every time. So **sphere and simplex are one object** (the simplex of squared radii with
 an angle on every axis), and the cube is the other kind (independent axes). This is also the geometry of quantum
-states: the squared radii are probabilities on the simplex, the angles are phases. **Known:** moment maps and
+states: the squared radii are probabilities on the simplex, the angles are phases. **Already known:** moment maps and
 Reinhardt domains; Archimedes' hat-box theorem is the smallest case (Q1). **Verdict: unifies.**
 
 ## 4. The circle operation and the rungs
@@ -209,7 +209,7 @@ In the theory's names (as on `affine-names/`), the curvature is a reading of two
 the curvature dial d. At k = 0 it is d itself, so there **d = 1/R²**. This is simpler than any other starting point:
 the whole curvature is one number, the sphere's radius, including an imaginary radius. It also matches the earlier
 pages: Λ sets the de Sitter radius, d = Λ/3 at k = 0 (G3).
-**Known:** Gauss–Bonnet, Girard, Lambert, Cayley–Klein. **Verdict: simpler, unifies.**
+**Already known:** Gauss–Bonnet, Girard, Lambert, Cayley–Klein. **Verdict: simpler, unifies.**
 
 ## 6. The swap rule is the sphere's curvature
 
@@ -225,7 +225,7 @@ an arrow, for spin ½ at half weight, and for swapping two small turns on S³.*
   fibration S¹ → S³ → S²: the circle above each point of S² is the phase, the i direction.
 
 So the swap rule "turn = curvature × area", which the precession page found, is simply the sphere's curvature, and it comes
-out directly. **Known:** Gauss–Bonnet, Lie brackets, Berry 1984, Hopf 1931. **Verdict: comes out directly.**
+out directly. **Already known:** Gauss–Bonnet, Lie brackets, Berry 1984, Hopf 1931. **Verdict: comes out directly.**
 
 ## 7. Probability
 
@@ -241,7 +241,7 @@ out directly. **Known:** Gauss–Bonnet, Lie brackets, Berry 1984, Hopf 1931. **
 
 A point charge's flux is the same through any closed surface. Through the cube it takes six double integrals that come
 to 4π (EM1); on the sphere it is 4πr² × 1/r², one line. In n space dimensions the field is 1/(|S^(n−1)| r^(n−1))
-(EM2). **Known** (Gauss). **Verdict: simpler.**
+(EM2). **Already known** (Gauss). **Verdict: simpler.**
 
 ### Special relativity: on the sky, a boost is a radius and a turn is an angle (simpler, unifies)
 
@@ -255,8 +255,8 @@ radius by the Doppler factor, and a turn about that line adds to every angle (SR
 their Doppler factors, which is velocity addition; written as x = D − 1 it is the circle operation ∘₁ (SR2). A circle of
 stars stays a circle after any boost (SR3, Penrose–Terrell).
 
-**Known:** the Lorentz group acting on the sky as Möbius maps (Penrose 1959; Penrose–Rindler); Doppler factors
-multiplying (Bondi's k-calculus). **Ours:** that this is exactly our polar split, radius = boost and angle = turn.
+**Already known:** the Lorentz group acting on the sky as Möbius maps (Penrose 1959; Penrose–Rindler); Doppler factors
+multiplying (Bondi's k-calculus). **New here:** that this is exactly our polar split, radius = boost and angle = turn.
 **Verdict: simpler; it puts relativity on the sphere's polar grid.**
 
 ### Gravity: the shape of orbits, yes; G, no
@@ -315,7 +315,7 @@ reals, complex numbers, quaternions and octonions (Hurwitz 1898).
   spacetime size, with 2 + n dimensions: 3, 4, 6, 10 (Fig D1 B, checked). The extra 2 is relativity's plane, the
   time and one space direction whose size is t² − z², the setting our earlier pages reach at k = 0, d = −1/c².
   The superstring also needs one spinor rule (the "3-ψ rule"). It holds exactly in R, C, H, O and fails in the
-  sedenions by about 0.25 (Fig D1 C). **Known:** Baez and Huerta 2009, building on Kugo–Townsend 1983, Sudbery 1984
+  sedenions by about 0.25 (Fig D1 C). **Already known:** Baez and Huerta 2009, building on Kugo–Townsend 1983, Sudbery 1984
   and Evans 1988.
 
 **Brennan's guess, refined.** It is one notch narrower than associativity. Grouping (associativity) is already lost
@@ -333,7 +333,7 @@ sphere's centre, and the same start pulled by the diamond's 1/size.*
 and ∞, the size of a point changes when you turn it (by 12% to 41%), a Kepler orbit loses 14% to 47% of its angular
 momentum in one run, and no product keeps size (D2 B). At p = 2 all three are exact. The orbit picture shows it:
 the sphere's orbit closes, the diamond's wanders (D2 C).
-**Known:** for p ≠ 2 the only size-keeping linear maps are swaps and sign flips of the axes (Banach; Lamperti
+**Already known:** for p ≠ 2 the only size-keeping linear maps are swaps and sign flips of the axes (Banach; Lamperti
 1958), so there are no smooth rotations and no conserved angular momentum. And a size-keeping product with a unit
 forces both the round shape and the sizes 1, 2, 4, 8 at once (Urbanik and Wright 1960). So in the theory's own
 names, **p = 2 and the polar split's 1, 2, 4, 8 are one theorem**, and the superstring's 3, 4, 6, 10 is that theorem

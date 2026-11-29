@@ -77,7 +77,7 @@ independent through additive to Liebig, with Liebig as a reachable end instead o
 data: fit p to published co-limitation experiments (for example the nutrient-addition studies collected by Harpole
 and co-authors, 2011) and see where real systems sit. That needs the data, which we do not have here.
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

@@ -77,9 +77,9 @@ So the viscosity dial is derived (zoom plus clock), and its one physical point i
 
 That page found that reflection positivity holds on the real k axis, fails off it, and that the Wick turn brings in one shared i, its (A4). The quarter turn here is the same kind of move made on the zero plane. In both cases the positive side (reflection positivity there, φ > 0 and Lee–Yang here) lives on one side of the turn. It is linked here, not repeated.
 
-## Known vs ours
+## Already known vs new here
 
-**Known (tools applied):**
+**Already known (tools applied):**
 - Cole–Hopf, and that the poles of viscous Burgers move by dw/dt = −2Σ 1/(w_j − w_k) (Choodnovsky & Choodnovsky 1977; Calogero 1978).
 - G(x) = ∫Φ cosh(xu) du > 0, from Φ > 0 (Pólya 1926).
 - A spin measure is Lee–Yang ⇔ its Fourier transform has only real zeros, and Λ as the threshold of the Gaussian tilt (Newman, Proc. AMS 61 (1976) 245–251). Survey: Newman & Wu, Bull. AMS 57 (2020) 595–614 (arXiv 1901.06596).
@@ -87,7 +87,7 @@ That page found that reflection positivity holds on the real k axis, fails off i
 - In mean-field (Curie–Weiss) models, the magnetisation solves Burgers, and phase transitions are shocks (Genovese & Barra, J. Math. Phys. 50 (2009), arXiv 0812.1978; Barra, Di Lorenzo, Guerra, Moro, arXiv 1407.5009).
 - Wick rotation tan ↔ tanh.
 
-**Ours:**
+**New here:**
 - Reading the d-dial Wick turn as this quarter turn of ζ's zero plane, and so as the bridge from ζ's backward heat to forward, physical Burgers.
 - The observation that this frame is physical at every t, RH or not, so physicality carries nothing back (immediate from the known facts).
 - RH as "all pole columns merged on the centreline", and Λ as the last sideways merger.

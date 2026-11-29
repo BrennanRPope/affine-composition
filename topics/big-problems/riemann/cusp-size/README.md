@@ -32,7 +32,7 @@ still open: the run structure gives a renewal equation whose kernel mixes the cu
 - `figures/figA_limit_recovered.png`: A1, the fitted F on top of |ζ(β−1)/ζ(β)| along the line; A2, the miss for one chain against the cusp fit.
 - `figures/figB_cusp_size.png`: |A| along the line.
 
-## Known vs ours
+## Already known vs new here
 
 Known: Knauf's chain and its limit for β > 2; the Farey map's parabolic point and its role in the
 β = 2 transition (Prellberg, Kleban–Özlük, Fiala–Kleban–Özlük); the Möbius map's flow embedding.

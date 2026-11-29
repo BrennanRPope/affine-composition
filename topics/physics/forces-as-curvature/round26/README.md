@@ -74,8 +74,8 @@ Brennan merged the two threads because he expected them to depend on each other:
 | Chern–Pontryagin invariant of a rotating hole ∝ J M cos θ / r⁷ at first order | **Textbook** | Cherubini, Bini, Capozziello and Ruffini 2002 |
 | Einstein–Yang–Mills in anisotropic (Bianchi) cosmologies | **Textbook** in kind | Darian and Künzle 1996 (Bianchi I); Jin and Maeda 2005 (class A, including IX) |
 | A pure-gauge field (f = 0, 2) has no stress, so its ripples source nothing at first order | **Textbook** | |
-| The lowest wave on the law's de Sitter swings once, then freezes, because of round 22's π of conformal time | **Ours** as a reading only; the mode is solved for every n by Abbassi, Khodagholizadeh and Abbassi 2013 (prior-art audit) (a reading of the textbook mode in the law's terms) | |
-| The couplings (3, −6) at the law's f = 1; the law's meron as the point on the twist line that radiates | **Ours** (computed here) | |
+| The lowest wave on the law's de Sitter swings once, then freezes, because of round 22's π of conformal time | **New here** as a reading only; the mode is solved for every n by Abbassi, Khodagholizadeh and Abbassi 2013 (prior-art audit) (a reading of the textbook mode in the law's terms) | |
+| The couplings (3, −6) at the law's f = 1; the law's meron as the point on the twist line that radiates | **New here** (computed here) | |
 
 ## Corrections to round 25
 

@@ -44,7 +44,7 @@ Everything else here is a renaming: the math is known, and the gain is that we c
 
 ## 2. The map: each hit, what it really is, and its standard name
 
-![A table of sixteen rows: our file and theorem, what it really is, its standard name, and whether it is known or ours](figures/fig2-map-of-hits.png)
+![A table of sixteen rows: our file and theorem, what it really is, its standard name, and whether it is already known vs new here](figures/fig2-map-of-hits.png)
 
 | Our file · theorem | What it really is | Standard name and source |
 |---|---|---|

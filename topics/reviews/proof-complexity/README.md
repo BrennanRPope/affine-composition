@@ -119,11 +119,11 @@ comparison made on this page: 37 checks, all passing (`checks_output.txt`).
 - **Lines are a proxy.** "Route-specific lines" counts the declaration lines of every lemma a route needs, however
   general that lemma is. The proof-term size and lemma counts don't depend on formatting and point the same way.
 
-## Known versus ours
+## Already known vs new here
 
-- **Known:** all six results; Mathlib's proofs; the control proofs (standard textbook inductions and the
+- **Already known:** all six results; Mathlib's proofs; the control proofs (standard textbook inductions and the
   product-of-complements trick, which Mathlib's inclusion–exclusion already uses).
-- **Ours:** the six proofs written through the operation, the general-n chain lemmas (`chain_lift`, `chain_corners`
+- **New here:** the six proofs written through the operation, the general-n chain lemmas (`chain_lift`, `chain_corners`
   for any finite set, not just chains of 3 or 4), and the measurement itself.
 
 ## Files and how to rebuild

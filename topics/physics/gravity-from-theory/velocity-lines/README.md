@@ -147,7 +147,7 @@ atom (quantum).
 - No Lean file: no Lean toolchain in this container. Lean candidates: the dial-addition line identity for a circle
   of power −1/κ (rational), the bracket {A_x, A_y} = −2H·L_z is beyond core Lean without calculus.
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|

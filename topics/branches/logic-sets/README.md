@@ -6,7 +6,7 @@ Page title: "Only two notches on the dial keep true and false: OR and XOR" (sour
 
 ## Files
 - index.html: the page (dial and truth table, wall fans, Hamacher line on the landscape, other t-norm families,
-  Euler-characteristic wall, rung ladder, known/ours, verdict).
+  Euler-characteristic wall, rung ladder, already known vs new here, verdict).
 - checks.py -> checks_output.txt: 67/67 pass (sympy, mpmath, exact fractions).
 - lean/LogicSets.lean: 35 theorems, compiles clean (see lean/README.md).
 

@@ -52,7 +52,7 @@ wall) and the shape-dial survey's N3 pendulum section (the dial gas transition i
 | ζ as a pendulum (Fig A) | **Yes.** It puts ζ's spin into the pendulum language where our curvature reading κ = cos θ₀ lives, and says what the critical line is: the mirror about the 90° swing. | Not by itself: it's a change of variables, so it doesn't tell true from false. |
 | Swing dial on lattice zetas (Fig B) | **Yes.** It's a dial that moves through RH territory, and it shows exactly what makes the 90° swing special: an Euler product, not the shape alone. | No as it stands. The clean swings are clean for arithmetic reasons the dial doesn't see. Something new to bound: how close to 90° the nearest off-line zero comes at each height. |
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

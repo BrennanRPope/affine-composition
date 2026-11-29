@@ -59,7 +59,7 @@ Round 23 found that the law accounts for the direction-blind part of a lump's cu
 | In 3D the curvature is fixed by Ricci; the mass function m(r) and the tide 3M/r³ | **Textbook** | Misner, Thorne and Wheeler, *Gravitation* (1973) |
 | 2 free functions per point on a slice = gravitational-wave data | **Textbook** | York, J. Math. Phys. 14, 456 (1973) |
 | Two lumps at rest | **Textbook** | Brill and Lindquist, Phys. Rev. 131, 471 (1963) |
-| A lump's slice as the law with a direction-dependent dial; round 25's averaging = the Bianchi identity | **Ours** (reading) | |
+| A lump's slice as the law with a direction-dependent dial; round 25's averaging = the Bianchi identity | **New here** (reading) | |
 
 ## What this doesn't do
 

@@ -57,8 +57,8 @@ How it's computed:
 | Deficits of a closed polyhedral sphere add to 4π | **Textbook** | Descartes; Gauss–Bonnet |
 | Σ L dδ = 0, so varying Regge's action gives the deficits | **Textbook** | Schläfli 1858; Regge 1961 |
 | Regge's action tends to ∫R; curvature converges on average but not point by point | **Textbook** | Cheeger, Müller and Schrader 1984 |
-| That the twisted-boost law's twist over a patch carries the same curvature as the glued pieces' deficits | **Ours** (a reading; the numbers are Gauss–Bonnet) | |
-| That round 1's single loop read covers both the smooth and the glued pictures of gravity | **Ours** (a reading) | |
+| That the twisted-boost law's twist over a patch carries the same curvature as the glued pieces' deficits | **New here** (a reading; the numbers are Gauss–Bonnet) | |
+| That round 1's single loop read covers both the smooth and the glued pictures of gravity | **New here** (a reading) | |
 
 ## What this says about building spacetime
 

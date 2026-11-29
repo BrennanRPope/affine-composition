@@ -69,7 +69,7 @@ Here σ is the slide x ↦ x/(1 − (k/2)x), T_κ is the Cayley–Klein tangent 
 
 *Figure 4. ln⁽ˢ⁾ on the growth side (X > 1, grey, the cube's corner sums) and on the share side (X < 1, orange, stick-breaking). Right: both halves give the same bend −s at X = 1.*
 
-On probabilities the circle operation is a + b − ab (the simplex page's stick-breaking), and its climb map is the mirror of eˣ − 1. So the simplex's hypernatural log is the cube's, read on the other side of X = 1. The halves agree in slope (1) and bend (−s) at X = 1 (H7, checked), and in every higher derivative by construction, since both use the same formal series. At fractional heights they are still two different regular iterations glued at 1: by Baker (1958) and the polar-recast page's argument, no single power series covers both. At whole heights they are one analytic function. **Known:** the two-petal picture at a parabolic point. **Ours:** reading the petals as the cube side and the simplex side.
+On probabilities the circle operation is a + b − ab (the simplex page's stick-breaking), and its climb map is the mirror of eˣ − 1. So the simplex's hypernatural log is the cube's, read on the other side of X = 1. The halves agree in slope (1) and bend (−s) at X = 1 (H7, checked), and in every higher derivative by construction, since both use the same formal series. At fractional heights they are still two different regular iterations glued at 1: by Baker (1958) and the polar-recast page's argument, no single power series covers both. At whole heights they are one analytic function. **Already known:** the two-petal picture at a parabolic point. **New here:** reading the petals as the cube side and the simplex side.
 
 ### ℓp: height is the p dial
 
@@ -148,10 +148,10 @@ Not changed here: published pages built from those folders (the e-every-height p
 
 Every flow value is computed at n and 2n steps and the 2n value kept; the difference is the error estimate (C4: 0 at 40 digits for eˣ − 1; about 1e-22 on the k = 0 conics, where walking in is slower). Total cost about 6 seconds.
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** Aczél generators and quasi-sums; regular iteration at a parabolic point (Szekeres, Écalle, Lévy); Baker's divergence of fractional iterates of eˣ − 1; formal group exponentials; Cayley–Klein trig functions; Abel functions and superfunctions; the iterative logarithm; Bell numbers of higher order and Comtet's triangle; the probabilistic sum; q-integers; Lucas sequences; hyperlogarithms of strength γ on surreals.
-- **Ours:** the names hypernatural exponential and ×⁽ˢ⁾; the rule "a shape has a hypernatural log when its generator touches the identity"; the shape-by-shape test (every conic but the origin; simplex = the other half; ℓp height = p dial with p = 2^s); the exact slide flow on the parabola line; reading bₙ(s) as derivatives of exp⁽ˢ⁾; the height-up, dials-down notation rule.
+- **Already known:** Aczél generators and quasi-sums; regular iteration at a parabolic point (Szekeres, Écalle, Lévy); Baker's divergence of fractional iterates of eˣ − 1; formal group exponentials; Cayley–Klein trig functions; Abel functions and superfunctions; the iterative logarithm; Bell numbers of higher order and Comtet's triangle; the probabilistic sum; q-integers; Lucas sequences; hyperlogarithms of strength γ on surreals.
+- **New here:** the names hypernatural exponential and ×⁽ˢ⁾; the rule "a shape has a hypernatural log when its generator touches the identity"; the shape-by-shape test (every conic but the origin; simplex = the other half; ℓp height = p dial with p = 2^s); the exact slide flow on the parabola line; reading bₙ(s) as derivatives of exp⁽ˢ⁾; the height-up, dials-down notation rule.
 - **Not done:** no Lean; the counting meaning at fractional height; whether the left and right halves at X = 1 should be called one function or two in the 1.0 text.
 
 ## Sources

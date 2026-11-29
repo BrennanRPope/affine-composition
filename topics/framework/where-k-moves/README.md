@@ -100,7 +100,7 @@ statistics and Felsenstein's map functions in genetics. Their data and fitted pa
 of a bend. The natural next test is to take published fits of either and place them on the dial. The Haldane question is
 settled as far as "frozen" goes; building its running model is a separate piece of work.
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

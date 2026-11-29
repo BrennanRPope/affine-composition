@@ -44,8 +44,8 @@ This round asks what the glued pieces do with those 2 functions. It builds 4D sp
 ## What is textbook and what is ours
 
 - **Textbook:** Regge calculus (Regge 1961); its linearized form on a hypercubic lattice tends to linearized general relativity (Roček and Williams 1981); the Fierz–Pauli action; 2 polarizations at light speed; the plain lattice wave equation's dispersion; the GW170817 speed bound (Abbott et al. 2017, −3 × 10⁻¹⁵ ≤ Δv/c ≤ 7 × 10⁻¹⁶).
-- **Ours, or at least not found by us in the literature:** the extra flex direction on the Freudenthal gluing, and the exact match of the graviton's cone to the plain lattice wave equation at every wavelength, not only at long ones. Both may well be known; we haven't searched thoroughly.
-- **Ours in the build:** reading the curvature on the joints as the law's loop twist (round 11), and so tying round 30's free data to waves that the gluing makes move at light speed.
+- **New here, or at least not found by us in the literature:** the extra flex direction on the Freudenthal gluing, and the exact match of the graviton's cone to the plain lattice wave equation at every wavelength, not only at long ones. Both may well be known; we haven't searched thoroughly.
+- **New here in the build:** reading the curvature on the joints as the law's loop twist (round 11), and so tying round 30's free data to waves that the gluing makes move at light speed.
 
 ## Limits
 

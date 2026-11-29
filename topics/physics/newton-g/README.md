@@ -156,31 +156,31 @@ g\* = 12π/23 = 1.639092; θ = 23/11 = 2.090909; B1 = −11/(3π); B2 = 1/(12π)
 - RG time t = ln k unless stated. The comparison with E uses one height = one e-fold (r = e; and two e-folds, r = e², as an alternative) only to show what a match would need.
 - Membrane-paradigm numbers in units ħ = c = k_B = 1, Einstein gravity.
 
-## Known vs ours
+## Already known vs new here
 
 | Item | Status |
 |---|---|
 | One-loop flow in 1/g is exactly ∘ₖ, k = −g\* | Ours (earlier today, recovered) |
 | Bonanno–Reuter G(k) = G0/(1 + wG0k²) | Known |
 | ...is Sakharov's additive induced running of 1/G | Known in substance; link to ∘ₖ **ours** |
-| g/g\* = induced share; odds × e^(d−2) per e-fold | **Ours** (reading) |
+| g/g\* = induced share; odds × e^(d−2) per e-fold | **New here** (reading) |
 | Break past one loop: 23/11, order ε, spiral | Ours (earlier today, recovered) |
 | E(x) = eˣ − 1 as Poisson(1) branching; survival ~ 2/n | Known (Kolmogorov) |
 | b₀ and ρ = −b₁/b₀² scheme-free | Known |
 | θ = ε + ρε² near a split double fixed point | Known math; stated here for the comparison |
-| Branching ladder ρ = 1 − 2f‴(1)/(3σ⁴); geometric = circle op = ρ 0 | **Ours to state** (each piece standard) |
-| 2D gravity ρ = 15/(25 − c) from Aida–Kitazawa's β | **Ours** (computed from their β) |
-| Matching E to gravity needs a free clock or c = −20 | **Ours** (negative result) |
+| Branching ladder ρ = 1 − 2f‴(1)/(3σ⁴); geometric = circle op = ρ 0 | **New here to state** (each piece standard) |
+| 2D gravity ρ = 15/(25 − c) from Aida–Kitazawa's β | **New here** (computed from their β) |
+| Matching E to gravity needs a free clock or c = −20 | **New here** (negative result) |
 | Richards curve (Richards 1959) | Known |
-| Power-mean (semiring dial) form of G(k) = Richards; right ends, non-analytic | **Ours** |
-| Two-rates diagnosis of why the dials fail | **Ours** |
+| Power-mean (semiring dial) form of G(k) = Richards; right ends, non-analytic | **New here** |
+| Two-rates diagnosis of why the dials fail | **New here** |
 | Sakharov 1967; Jacobson 1995; membrane η = 1/(16πG); KSS 1/(4π); BKLS NS ↔ Einstein | Known |
-| Species add in 1/G ⇒ G as a parallel sum, the same move as ∘ₖ in 1/g | **Ours** (reading) |
+| Species add in 1/G ⇒ G as a parallel sum, the same move as ∘ₖ in 1/g | **New here** (reading) |
 | Fluid ratios are G-free, so they cannot fix G | Known in substance; stated plainly here |
 | Plane law's rung-step ρ = 1/3 − 4d/(3k²) | Ours, already on height-flow; measured from the flow here |
-| Sign of ρ = conic type; gravity's 3/5 at d = −k²/5; round spheres have the wrong sign | **Ours** (Nov 26) |
-| Curvature slide and clock slide move the same ρ | **Ours** (Nov 26) |
-| E's ρ per e-fold = (ln r)/3; match needs r = e^(9/5); r = 6 near miss is numerology | **Ours** (Nov 26; corrects the first pass's "5/9") |
+| Sign of ρ = conic type; gravity's 3/5 at d = −k²/5; round spheres have the wrong sign | **New here** (Nov 26) |
+| Curvature slide and clock slide move the same ρ | **New here** (Nov 26) |
+| E's ρ per e-fold = (ln r)/3; match needs r = e^(9/5); r = 6 near miss is numerology | **New here** (Nov 26; corrects the first pass's "5/9") |
 | Fatou coordinate carries the residue as its log term | Known (Écalle) |
 | Horn size zero exactly for maps in a continuous flow | Known (Écalle, Voronin) |
 

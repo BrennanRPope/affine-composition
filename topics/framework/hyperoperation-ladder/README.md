@@ -102,8 +102,8 @@ Every claim the repo makes about the ladder, with its status. "Lean" means a the
 
 ## Known vs new
 
-- **Known:** the hyperoperation sequence (Goodstein 1947; Ackermann 1928 for the underlying recursion), up-arrows (Knuth 1976), the circle operation a + b + ab (Perlis 1942, Jacobson 1945), commutative hyperoperations (Bennett 1915, cited in `../operations-catalog/`), regular iteration of eˣ − 1 (Szekeres 1958; Écalle; Lévy 1928), Mathlib's `Mathlib.Data.Nat.Hyperoperation`.
-- **Ours (formal):** the exact law board in Figure 2 as Lean theorems for every rung, the uniqueness statement, the abstract-flow treatment of the height ladder with its partner distributivity, the proof that rung 1 is no height of any flow, and the mod-7 argument that settles right distributivity on the giant rungs. The mod-7 trick (towers mod m via Euler's theorem) is standard; using it for this distributivity question is, as far as we know, new.
+- **Already known:** the hyperoperation sequence (Goodstein 1947; Ackermann 1928 for the underlying recursion), up-arrows (Knuth 1976), the circle operation a + b + ab (Perlis 1942, Jacobson 1945), commutative hyperoperations (Bennett 1915, cited in `../operations-catalog/`), regular iteration of eˣ − 1 (Szekeres 1958; Écalle; Lévy 1928), Mathlib's `Mathlib.Data.Nat.Hyperoperation`.
+- **New here (formal):** the exact law board in Figure 2 as Lean theorems for every rung, the uniqueness statement, the abstract-flow treatment of the height ladder with its partner distributivity, the proof that rung 1 is no height of any flow, and the mod-7 argument that settles right distributivity on the giant rungs. The mod-7 trick (towers mod m via Euler's theorem) is standard; using it for this distributivity question is, as far as we know, new.
 - **Open:** fractional whole rungs in Goodstein's sense.
 
 ## Files

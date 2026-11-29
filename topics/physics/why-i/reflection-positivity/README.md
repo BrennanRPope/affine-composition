@@ -87,16 +87,16 @@ Weil's criterion says RH holds if and only if a certain distribution W satisfies
 
 Connes and Consani (arXiv:2006.13771) prove Weil positivity for the single archimedean place by trace-formula methods. Nothing here bears on RH, and we don't claim it does.
 
-## 8. Known versus ours
+## 8. Already known vs new here
 
-**Known:**
+**Already known:**
 - Reflection positivity and reconstruction: Osterwalder and Schrader, Commun. Math. Phys. 31 (1973) 83; 42 (1975) 281.
 - Transfer-matrix and lattice reflection positivity: Osterwalder and Seiler, Ann. Phys. 110 (1978) 440; Fröhlich, Israel, Lieb and Simon, Commun. Math. Phys. 62 (1978) 1; Glimm and Jaffe, *Quantum Physics* (2nd ed., 1987).
 - Osterwalder–Schrader positive processes and Markov chains: A. Klein, J. Funct. Anal. 27 (1978) 277.
 - Surveys: Jaffe, "Reflection positivity then and now" (arXiv:1802.07880); Neeb and Ólafsson, *Reflection Positivity* (arXiv:1802.09037).
 - The implicit (rewind) step: Chernoff (1968).
 
-**Ours:**
+**New here:**
 - The dial reading: reflection positivity holds exactly on the real k axis, and the link window is the identity's side of the wall −1/k.
 - Rewind slices: positivity at every step size if and only if k·E ≤ 0.
 - The off-axis and Feynman-dial failure as short exact statements.

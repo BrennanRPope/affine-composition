@@ -91,8 +91,8 @@ grow, and the only size that behaves that way is the wall, which in the box pict
 
 **Verdict on "union at the core": yes, with two limits.** (1) It is the union of *independent* slabs: correlated
 shapes need the pair dial of section 3. (2) For k > 0 the sizes must be allowed to be negative, or read as growth.
-**Known:** inclusion–exclusion; independence; homogeneity of volume; Euler characteristic of open cells (Schanuel 1991,
-Propp 2003); k = −1/π in the mixture cure model. **Ours (a reading, not a theorem):** k = −1/(size of the ambient) as
+**Already known:** inclusion–exclusion; independence; homogeneity of volume; Euler characteristic of open cells (Schanuel 1991,
+Propp 2003); k = −1/π in the mixture cure model. **New here (a reading, not a theorem):** k = −1/(size of the ambient) as
 the one rule behind all three stops, and k > 0 as the signed-size side.
 
 ## 3. The five Boolean operations, and correlated shapes
@@ -135,8 +135,8 @@ a defect of 0.24 (E1, E2).*
 Associativity of ∘ₖ forces the triple overlap to be k²abc once the pair overlaps are −k·ab. So the defect of a
 three-shape union from a ∘ b ∘ c is the triple-overlap mismatch. In information theory this centre cell is the
 I-measure of the triple (Yeung 1991), and its sign is the tripartite information I₃, whose holographic version is the
-monogamy rule I₃ ≤ 0 already in `../../physics/holographic-entropy-cube/`. **Known:** all of it (inclusion–exclusion; Yeung's
-I-measure; Hayden–Headrick–Maloney monogamy). **Ours:** the reading that the associativity defect of the fused law is
+monogamy rule I₃ ≤ 0 already in `../../physics/holographic-entropy-cube/`. **Already known:** all of it (inclusion–exclusion; Yeung's
+I-measure; Hayden–Headrick–Maloney monogamy). **New here:** the reading that the associativity defect of the fused law is
 that centre cell.
 
 ## 4. The technique, written down
@@ -172,7 +172,7 @@ is the **average number of uniform draws until x₁ᵖ + x₂ᵖ + … passes 1*
 simulated runs each). Values: e at p = 1; **e^(π/4)(1 + erf(√π/2)) = 3.9258** at p = 2 (F3); 5.1611 at p = 3; it grows
 without bound as p → ∞, because the cube contains itself in every dimension.
 
-**Known:** ℓp ball volumes; John D. Cook's note that the sum of all unit-ball volumes is E₁/₂(√π). **Also in print:** the
+**Already known:** ℓp ball volumes; John D. Cook's note that the sum of all unit-ball volumes is E₁/₂(√π). **Also in print:** the
 general-p draws puzzle with this answer is Newman and Klamkin (1959), per a later literature check on Nov 26 (I could
 not open the paper myself); it follows in one line from the known ball volumes. **Lead?** Small. It shows e is the p = 1 point of a continuous family, and it puts the
 hypersphere (p = 2) and the cube (p = ∞) on the same curve as the simplex, which is the sorting the hypersphere page
@@ -203,7 +203,7 @@ a renewal equation whose kernel is eᵘ/k, and that equation solves in closed fo
   matches it exactly (G3).
 - n = 2 at k = 1: the area under the hyperbola (1 + x)(1 + y) ≤ 2 is 2 ln 2 − 1 (G4).
 
-**Known:** the k = e − 1 case (Vandervelde 2008). **Not found in print (quick search, Nov 26):** the general formula,
+**Already known:** the k = e − 1 case (Vandervelde 2008). **Not found in print (quick search, Nov 26):** the general formula,
 the generating function, and the staircase identity. **Lead?** Yes, a small one: it is an exact one-dial family through
 e with rational stops, cheap to state and prove in Lean, and it ties the two e pages together. It is not by itself a
 physics lead.
@@ -216,7 +216,7 @@ physics lead.
 Right: the 4-cube's intrinsic volumes are the Pascal row 1, 4, 6, 4, 1.*
 
 vol(cube + tB) = Σ_j C(n, j) V_{n−j} t^{n−j}, where V_m is the volume of the m-ball (H1, n = 2 and 3). The cube's
-intrinsic volumes are C(n, j), the same layers as the ∘-corners of the n-cube. **Known:** Steiner 1840, intrinsic
+intrinsic volumes are C(n, j), the same layers as the ∘-corners of the n-cube. **Already known:** Steiner 1840, intrinsic
 volumes of the cube. **Lead?** No new content. It is the bridge that lets curvature (the V_j) into the technique.
 
 ### 5.4 Cube ∩ cross-polytope: one family through e, the cuboctahedron and the 24-cell
@@ -229,7 +229,7 @@ corner volumes by dimension; s = 1 is 1/n! (e), s = 2 in 4D gives the 24-cell, s
 The cube corner cut at Σx ≤ s has volume (1/n!) Σ_j (−1)^j C(n, j)(s − j)₊ⁿ (Irwin–Hall), which is itself
 inclusion–exclusion over the cube's corners (I1). At s = 1 this is the e result; slabs between whole numbers give the
 Eulerian numbers (I4, Laplace). In 3D, {|xᵢ| ≤ 1, Σ|xᵢ| ≤ 2} is the cuboctahedron (12 corners) and in 4D it is the
-24-cell with corners (±1, ±1, 0, 0), volume 8 (I2, I3). **Known:** all of it. **Lead?** No; it is a tidy map showing that
+24-cell with corners (±1, ±1, 0, 0), volume 8 (I2, I3). **Already known:** all of it. **Lead?** No; it is a tidy map showing that
 three results already in the repo are one intersection family.
 
 ### 5.5 The limit: correlated sets cannot reach quantum correlations
@@ -329,7 +329,7 @@ ambient), now saying that **restricting to a set turns the dial**. In probabilit
 
 **Known vs new.** Known: all four laws among the 16 operations (Boolean algebra), De Morgan, the piling-up lemma
 (Matsui 1993), non-distributivity of product and probabilistic sum (fuzzy logic), conditioning, the odds ratio, the
-independence saddle (algebraic statistics). **Ours (readings):** k as the overlap with only k and 2k reachable by Boolean
+independence saddle (algebraic statistics). **New here (readings):** k as the overlap with only k and 2k reachable by Boolean
 operations; difference as the ∘ₖ action whose asymmetry is the odds dial; the distributive law restored by the
 shared-ambient dial −1/a. **Lead?** The shared-ambient rule is worth keeping: it is the same rule as section 2 and the
 mixture cure model, now as an algebraic law, and it gives correlated sets a clean place in the algebra. The rest is a

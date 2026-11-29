@@ -102,8 +102,8 @@ Right: on the unit circle q = e^{iħ} its size is 2|sin(ħ/2)|, largest at ħ = 
   coexist (Lean `anticommute_self_zero`), and Pauli's X and Z anticommute (Lean `pauli`).
 - **Along the dial.** ∘ₖ over the quantum plane is associative for every q and k (A1, symbolic). Its order gap is
   exactly k(1 − q)·ab (A2). At q = −1 the cross terms cancel: (x + y)² = x² + y² (A3, A4).
-- **Known:** the circle operation of any ring is associative (Jacobson's quasi-regular product); the quantum plane is
-  Manin's (1988). **Ours:** the reading that the order dial runs the core law from "order free" to "at most once".
+- **Already known:** the circle operation of any ring is associative (Jacobson's quasi-regular product); the quantum plane is
+  Manin's (1988). **New here:** the reading that the order dial runs the core law from "order free" to "at most once".
 - **Verdict: solid, mostly a reading.** It is the base that every other candidate stands on.
 
 ## C2. Corner expansion → soliton corners — slides
@@ -116,7 +116,7 @@ rank m picks up q^C(m,2), one q for each pair it reversed.*
 - **Both ends.** q = 1: the corner expansion 1 + (x₁ ∘ … ∘ xₙ) = Σ over corners (Lean `Base`, `Cube`). Reversed order
   at general q: the soliton tau function with equal pair weights A = q (Lean `tau3_equal_corner`).
 - **Along the dial.** Every corner weight k^m·q^C(m,2), n = 3, 4 (B1, exact); in sorted order no corner picks up q (B2).
-- **Known:** the vertex-operator picture of solitons (Hirota's pair weights). **Ours:** already in `cube-weights/`
+- **Already known:** the vertex-operator picture of solitons (Hirota's pair weights). **New here:** already in `cube-weights/`
   §3(b); this survey confirms it as a slide with both ends in Lean.
 - **Verdict: worth keeping as the bridge between the corner stream and the soliton stream.** Nothing new beyond
   `cube-weights/`.
@@ -136,10 +136,10 @@ q = e^{2πi/3}. The orange squares are exact zeros, in blocks of 3: the q-Lucas 
   - q → ∞: the top power is q^(m(n−m)), with coefficient 1: only the fully reversed word survives (C4).
   - q a primitive d-th root of unity: [n, m] = C(⌊n/d⌋, ⌊m/d⌋)·[n mod d, m mod d] (C6: exact modulo the cyclotomic
     polynomial, d = 2 to 7, n ≤ 21). The d = 2 case is the repo's Lean `gauss_at_neg_one` (C7).
-- **Known:** Gauss (1808) for the polynomials; Rothe (1811) and Cauchy (1843) for the commutative q-binomial theorem.
+- **Already known:** Gauss (1808) for the polynomials; Rothe (1811) and Cauchy (1843) for the commutative q-binomial theorem.
   The q-commuting form is usually credited to Schützenberger (C. R. Acad. Sci. Paris, 1953). Potter (1950) proved it
   earlier for matrices at a root of unity, and his proof works in general. q-Lucas is Olive (1965) and Désarménien
-  (1982); Sagan (1992) gave a group-action proof. **Ours:** only the placement, with all four stops proved or checked here.
+  (1982); Sagan (1992) gave a group-action proof. **New here:** only the placement, with all four stops proved or checked here.
 - **Verdict: the cleanest slide on this dial, and fully known.** It is the backbone: C4, C5 and C6 are its special cases.
 
 ## C4. q-counting [n]_q — slides (and is also the k dial)
@@ -154,7 +154,7 @@ q = e^{2πi/3}. The orange squares are exact zeros, in blocks of 3: the q-Lucas 
 - **The same numbers are the k dial.** 1 + (q − 1)[n]_q = qⁿ (Lean `qnum_lift`, D2): [n]_q is the circle power of 1
   at k = q − 1. So on this one law the order dial and the homothety dial give the same numbers. The q = 0 stop is the
   union rule (k = −1) and q = −1 is "exclusive or" (k = −2).
-- **Known:** all of it (q-integers; Gauss). **Ours:** that this is where the two dials coincide.
+- **Already known:** all of it (q-integers; Gauss). **New here:** that this is where the two dials coincide.
 - **Verdict: tidy, known.** It is the honest reason the q dial and the k dial are easy to confuse.
 
 ## C5. Face weights q^area, partitions and solitons — slides
@@ -168,9 +168,9 @@ q = e^{2πi/3}. The orange squares are exact zeros, in blocks of 3: the q-Lucas 
 - **Stops.** q = 1 counts the C(n, m) paths (Lean `gauss_at_one`). q → 0 keeps the one path of area 0 and q → ∞ the one
   of area m(n − m) (E3). On the soliton side the theta weight q^C(m,2)·[n, m]_q is the t^m layer of the q-orbit product
   (E4; cube-weights I1), and q = 0 leaves only the cube (Lean `theta2_face`, `orbit_product_q0`).
-- **Known:** partitions in a box and Gaussian binomials (Sylvester, MacMahon); the theta and partition identities in
+- **Already known:** partitions in a box and Gaussian binomials (Sylvester, MacMahon); the theta and partition identities in
   `QAcross.Partitions` (Euler, Jacobi). q → 0 picking the minimum is the idea behind Kashiwara's crystal bases (1990).
-  **Ours:** stating the shape-dial survey's "plausible" link as a proved slide on the order dial. Its weak point was the
+  **New here:** stating the shape-dial survey's "plausible" link as a proved slide on the order dial. Its weak point was the
   middle law, and that law is C3.
 - **Verdict: worth keeping.** It upgrades the shape-dial survey's C5 entry for this group from plausible to slides,
   because the right dial is q, not the shape.
@@ -184,7 +184,7 @@ Right: for six things, the weight slides from sorted (small q) to reversed (larg
 
 - Σ over permutations of q^inv = [n]_q! (F1, n ≤ 7). q = 1 counts n!, q = 0 keeps one route, and at a cube root of 1
   all routes cancel from n = 3 on (F2; cube-weights E2). At q = −1 the signs cancel from n = 2 (F3).
-- **Known:** Rodrigues (1839), MacMahon (1916). **Ours:** nothing beyond `cube-weights/` §5. **Verdict: known; kept
+- **Already known:** Rodrigues (1839), MacMahon (1916). **New here:** nothing beyond `cube-weights/` §5. **Verdict: known; kept
   because C7 uses it.**
 
 ## C7. Rulecraft: the order of reforms under q — plausible
@@ -207,8 +207,8 @@ worst. Right: the weights of the 24 orders of 4 rules, by how many swaps they ar
   Lemma 3.3 in version 2 (Jan 2017) of Ke Jin's arXiv:1611.03840, proved by a coupling of two Markov chains. I could not
   find the statement in the current version 3 (May 2019), and one search summary called it a conjecture. So I treat it
   as not settled: checked here for n ≤ 5.
-- **Known:** the Mallows model; the q-factorial normaliser; agenda power in political science (Romer and Rosenthal 1978).
-  **Ours:** reading the order dial as a noisy agenda setter on Rulecraft's reform packages. q says how hard the order
+- **Already known:** the Mallows model; the q-factorial normaliser; agenda power in political science (Romer and Rosenthal 1978).
+  **New here:** reading the order dial as a noisy agenda setter on Rulecraft's reform packages. q says how hard the order
   leans toward one side's favourite order. I did not find Mallows weights applied to the order of reforms or agendas
   (queries listed in Known vs new).
 - **Verdict: worth using in the book, not new mathematics.** It turns "who controls the agenda" into one number that
@@ -227,8 +227,8 @@ unity (ħ = 2π/m, size m). Everywhere else the relation needs infinite matrices
   q = λ^a (Lean `weyl`).
 - **Along the dial.** The Weyl phase is the area (H1). Moyal's product gives x⋆p − p⋆x = iħ (H2), is associative for
   every ħ (H3) and is the commutative circle operation at ħ = 0 (H4). Clock and shift give C·S = ω·S·C at ħ = 2π/m (H5).
-- **Known:** Weyl (1927), Groenewold (1946), Moyal (1949), Stone–von Neumann, Sylvester's clock and shift (1882).
-  **Ours:** the reading, already made in `order-dial/` §5 and `quantum-action/` §1.
+- **Already known:** Weyl (1927), Groenewold (1946), Moyal (1949), Stone–von Neumann, Sylvester's clock and shift (1882).
+  **New here:** the reading, already made in `order-dial/` §5 and `quantum-action/` §1.
 - **Verdict: the dial's own home; no slide to report.** Its value is as the hub that C1–C7 hang on.
 
 ## C9. Clifford signatures and repetition: only at q = ±1 — partly
@@ -259,8 +259,8 @@ ends (t = 1 counts parts, t = −1 is the determinant). The two marked stops bet
 - **Why only plausible.** The knots' t is the order dial only through the quantum group U_q(sl₂). The repo checked
   that group as the symmetry of the quantum plane (cut-independence Q2–Q3), and Lean proves the loop value is −[2]
   (`loop_value_q`). But the step from the plane's R-matrix to the Jones polynomial is not proved here.
-- **Known:** Jones (1985); Lickorish and Millett (1986) for the special values; Murakami (1986) for the Arf value;
-  Reshetikhin and Turaev (1990) for the quantum-group construction. **Ours:** nothing new.
+- **Already known:** Jones (1985); Lickorish and Millett (1986) for the special values; Murakami (1986) for the Arf value;
+  Reshetikhin and Turaev (1990) for the quantum-group construction. **New here:** nothing new.
 - **Verdict: known, low priority.** It would only become a real slide if the R-matrix step were built from our swap
   rule. That is doable but would re-derive known mathematics.
 
@@ -272,8 +272,8 @@ ends (t = 1 counts parts, t = −1 is the determinant). The two marked stops bet
 
 - e_q(x + y) = e_q(x)·e_q(y) when yx = q·xy (K1: exact through degree 7 for q = 1/3, 2 and symbolic q). At q = 1 it is
   e's own law (Lean `E`: Σ 1/n! = e); at q = 0 the factorials all become 1 (K2).
-- **Known:** this is the identity behind Schützenberger's 1953 note (its title is about solutions of
-  F(x + y) = F(x)F(y)). **Ours:** placing e's module at the q = 1 stop.
+- **Already known:** this is the identity behind Schützenberger's 1953 note (its title is about solutions of
+  F(x + y) = F(x)F(y)). **New here:** placing e's module at the q = 1 stop.
 - **Verdict: plausible here, known in print.** It is cheap to prove in Lean if wanted, but it would re-derive a known
   identity.
 
@@ -345,12 +345,12 @@ exactly the roots of unity, and the known theory there is complete enough that I
 
 ## Known vs new
 
-- **Known (orange):** every theorem on this page. The Gaussian binomials and the q-binomial theorem (Gauss, Rothe,
+- **Already known (orange):** every theorem on this page. The Gaussian binomials and the q-binomial theorem (Gauss, Rothe,
   Cauchy); the q-commuting form (Potter 1950, Schützenberger 1953); q-Lucas (Olive 1965, Désarménien 1982); inversions
   and the q-factorial (Rodrigues 1839, MacMahon 1916); the Mallows model (1957); Weyl, Moyal and Stone–von Neumann;
   clock and shift (Sylvester 1882); the Frobenius collapse at roots of unity; the special values of the Jones
   polynomial; the q-exponential law; the quantum plane (Manin 1988).
-- **Ours (blue):** the sorting of the repo's 65 law groups by what q does, and these readings:
+- **New here (blue):** the sorting of the repo's 65 law groups by what q does, and these readings:
   - out-of-order pairs = area ties C2–C6 into one slide;
   - the order gap of ∘ₖ is k(1 − q)·ab;
   - the five disguises (q = k + 1 and q = β/α);

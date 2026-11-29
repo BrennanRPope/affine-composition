@@ -93,7 +93,7 @@ Brennan asked to merge the two threads because he expected them to depend on eac
 | Moment-of-rest constraint ³R = 16πρ + 2Λ; Misner–Sharp mass; Birkhoff | **Textbook** | ADM; Misner and Sharp 1964; Birkhoff 1923 |
 | Spherical tidal (Weyl) part ∝ m/r³ − (4π/3)ρ | **Textbook** | standard spherical symmetry (e.g. Ψ₂ in the Newman–Penrose formalism) |
 | Purely magnetic round SU(2) field and its energy | **Textbook** | Witten 1977; Bartnik and McKinnon 1988 |
-| The law's transport is Levi-Civita on its 3-sphere; its f = 1 is the meron | **Ours** (a reading of textbook facts; round 18 gave the identification) | |
+| The law's transport is Levi-Civita on its 3-sphere; its f = 1 is the meron | **New here** (a reading of textbook facts; round 18 gave the identification) | |
 | Tide = 3/2 (averaged q − local q); chain twist → q → tide | **Textbook** for the tide formula (moved from ours after the prior-art audit); the chain is our reading of it in the law's terms | Sussman, Class. Quantum Grav. 2013, arXiv:1209.1962, Eqs. 40a/42a |
 
 ## What this doesn't do

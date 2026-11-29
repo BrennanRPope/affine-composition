@@ -24,9 +24,9 @@ We used the 695 orbits that Li and Liao published in 2017, with their starts, pe
 
 ![Period from the word: the known straight line, the run prices, and how much the misses shrink](figures/fig1-period-from-the-word.png)
 
-**Known (Dmitrašinović and Šuvakov, 2015).** Put every orbit at the same energy, and its period grows in step with the word's length: about 2.46 time units per letter. Tested on orbits left out of the fit, that rule misses by 3.3% on a typical orbit, and by up to 31%.
+**Already known (Dmitrašinović and Šuvakov, 2015).** Put every orbit at the same energy, and its period grows in step with the word's length: about 2.46 time units per letter. Tested on orbits left out of the fit, that rule misses by 3.3% on a typical orbit, and by up to 31%.
 
-**Ours: each run has a price.** Split the word (read round in a circle) into runs, a run being letters that all turn the same way before a reversal. aBAb has two runs of 2. Then the period is the sum of a fixed price per run:
+**New here: each run has a price.** Split the word (read round in a circle) into runs, a run being letters that all turn the same way before a reversal. aBAb has two runs of 2. Then the period is the sum of a fixed price per run:
 
 | run length | price | price per letter | runs seen in 695 words |
 |---|---|---|---|

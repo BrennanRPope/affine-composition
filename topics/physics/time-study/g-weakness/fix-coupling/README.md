@@ -60,7 +60,7 @@ couplings in the Standard Model (1/α against scale) never meet, so hypercharge'
 | A5 | with that f, weak and strong run to zero above Planck | pass |
 | A6 | SM couplings never meet: closest gap 3.6 near 2 × 10¹⁴ GeV | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|

@@ -19,7 +19,7 @@ height flow E(x) = eˣ − 1, with E(a + b) = E(a) ∘₁ E(b).
   *how many points* sit in each causal diamond. That count is our ruler of the diamond's corner, with the dial set to
   minus the curvature: V = 2·L₋K(corner). Cut a diamond along a light ray and the corners combine by our operation
   with k = −K (the union rule ∘₋₁ for de Sitter, the circle operation ∘₁ (called mult-add before 1.0) for anti-de Sitter, plain addition when flat).
-  **Ours as a reading; the geometry underneath is known and sure.**
+  **New here as a reading; the geometry underneath is known and sure.**
 - **It is the "same shape" Brennan asked for, and more than a resemblance.** The AdS₃ gluing rule from the holographic
   exploration, x(A, B₁B₂) = x(A,B₁) ∘₋₁ x(A,B₂), is *the same identity*: the curved plane whose points are boundary
   intervals (kinematic space, known) is exactly our de Sitter plane, and gluing regions is cutting a diamond.
@@ -95,7 +95,7 @@ and the gap [a₂,b₁], cut at w = m, has pieces whose invariants are x(A,B₁)
 The invariant x(p,q) is a cross-ratio of four points on one line, (u₁, u₂; 1/(Kv₁), 1/(Kv₂)) (check A6), and the
 AdS₃ gluing law of `../../exploration/` (Part 1) is the same cross-ratio identity (check A9). In kinematic space the
 volume of a causal diamond is known to be a conditional mutual information; the exploration's "t" (a region's width
-in another region's modular time) is our K·V/2. **Known: kinematic space and the volume–entropy link. Ours: reading
+in another region's modular time) is our K·V/2. **Already known: kinematic space and the volume–entropy link. Ours: reading
 both the gluing and the diamond cut as ∘₋₁, with the dial equal to minus the curvature.** This is why the two
 results looked alike: they are one result.
 
@@ -189,23 +189,23 @@ tidy, but no new physics.
 
 ---
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status | Source / check |
 |---|---|---|
 | 2D causal order = product of the two light-cone orders (conformal flatness) | Known | standard; A1 |
 | Diamond volume in 2D de Sitter, small-diamond expansion | Known | Gibbons & Solodukhin 2007; A2–A4b |
-| Volume as the ruler L₋K of the corner; cuts compose by ∘₋K (∘₋₁ on x) | **Ours (reading, exact)** | A2, A7, A8–A8c, A10 |
+| Volume as the ruler L₋K of the corner; cuts compose by ∘₋K (∘₋₁ on x) | **New here (reading, exact)** | A2, A7, A8–A8c, A10 |
 | Kinematic space of a line = 2D de Sitter; diamond volume ↔ conditional mutual information | Known | Czech, Lamprou, McCandlish, Sully 2015 (arXiv:1505.05515); A11 |
-| AdS₃ gluing and diamond cutting are one cross-ratio identity | **Ours (reading)** | A6, A9 |
+| AdS₃ gluing and diamond cutting are one cross-ratio identity | **New here (reading)** | A6, A9 |
 | Curvature from counting (2D d'Alembertian, mean → □φ − ½Rφ) | Known | Benincasa & Dowker 2010 (arXiv:1001.2725); B2, B3 |
 | 2D weights = Laguerre L₂ | Known | Aslanbeigi, Saravani, Sorkin 2014 (arXiv:1403.1622) |
-| 2D weights = 2-cube Möbius weights; curvature enters through the inverse lift | **Ours (reading)** | B1, B3b |
+| 2D weights = 2-cube Möbius weights; curvature enters through the inverse lift | **New here (reading)** | B1, B3b |
 | Cube order ≠ light-cone order above 2D | Ours (check); Myrheim–Meyer values known | Myrheim 1978, Meyer 1988; B4 |
 | River metric, light speeds v ± 1, ΛCDM-form of the Schwarzschild–de Sitter river | Known | Painlevé, Gullstrand, Hamilton & Lisle 2008; C2–C5 |
 | Λ river = E; horizon time translation = boost with factor 1 + E(κt) | Known physics; E reading ours | Kruskal 1960; C3, C6, C7 |
-| Squared drop speeds stack by ∘₋₁ (any static spacetime) | **Ours (reading, exact)** | C1–C1c |
-| Orbit speed² = φ₋₂(M/r) | **Ours (reading, exact)**; the numbers are known | C8–C8c |
+| Squared drop speeds stack by ∘₋₁ (any static spacetime) | **New here (reading, exact)** | C1–C1c |
+| Orbit speed² = φ₋₂(M/r) | **New here (reading, exact)**; the numbers are known | C8–C8c |
 
 Names: no new names were coined. "Kinematic space", "causal diamond", "Möbius function", "river model" are the
 existing terms.

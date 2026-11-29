@@ -22,7 +22,7 @@ Brennan said yes (voice) to all five proposed shorthands, all marked ours, for t
 
 "Uses" counts regex matches of the move's words and formulas across 946 files in math-theory (pages, checks, Lean). It is rough: "wall" and "lift" pick up some other senses, and Lean files are mirrored in two folders, so treat the numbers as an order of magnitude.
 
-| # | Operation | Formula | Existing name | Proposed shorthand | Known / ours | Uses (files) |
+| # | Operation | Formula | Existing name | Proposed shorthand | Already known vs new here | Uses (files) |
 |---|---|---|---|---|---|---|
 | 1 | Transport | f₊(∗)(a,b) = f(f⁻¹a ∗ f⁻¹b) | transport of structure; conjugation; quasi-sum (Aczél) | **f₊** (standard pushforward notation) | known | 305 (126) as "climb/conjugat/transport"; every row below is one |
 | 2 | Lift | ℓₖ(x) = 1 + kx | adjoint-group map a ↦ 1 + a (Jacobson); growth factor 1 + i | **ℓₖ** | map known; symbol ours | 1,515 (340) |
@@ -177,7 +177,7 @@ B_s(a, b) = E^s(E^(−s)a + E^(−s)b) is (E^s)₊(+): addition transported by t
 
 These are recommendations. Nothing in the library, the pages or VERSION is renamed here; if Brennan picks some, the repo thread folds them into the 1.0 rename pass (`names-review/RENAME-PLAN.md`).
 
-## Known vs ours (honest)
+## Already known vs new here (honest)
 
 Every operation and dial move here is known. Ours: the observation that the flip is minus the quasi-inverse (one line), the reading of the dial moves as the Möbius maps fixing 0 acting on the landscape (standard group action, our packaging), and the proposed symbols ℓₖ, φₖ, +⁽ˢ⁾, σ_c and the word "fuse". None of this is a discovery; it is a naming and bookkeeping pass.
 

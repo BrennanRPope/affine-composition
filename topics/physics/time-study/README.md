@@ -22,7 +22,7 @@ the same rate and the wave is all in space stretching (T1, T2); in another (the 
 bends from place to place does not.** That is the physical content.
 
 No new dial. The change is in the input (the rate becomes a field over place and time), not in the law. All of this is known GR;
-reading the wave as the helix's winding is ours (KNOWN-VS-YOURS K25, K26, U13).
+reading the wave as the helix's winding is ours (tally K25, K26, U13).
 
 ![ts1](figures/ts1_shared_axis.png)
 

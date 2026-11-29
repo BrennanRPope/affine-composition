@@ -36,7 +36,7 @@ How the operators are built: functions on SU(2) split into copies of each spin-j
 | Flat twisted (Cartan–Schouten) connections on a group space; parallel spinors | **Textbook** | Cartan and Schouten 1926 |
 | Net handedness is an index, unchanged by twist; zero on a group space | **Textbook** | Atiyah and Singer 1963; Witten 1983 |
 | Flux through a hidden 2-sphere gives one-handed massless matter | **Textbook** | Randjbar-Daemi, Salam and Strathdee 1983 |
-| Asking whether the twisted-boost structure can supply flux, not only twist | **Ours** (an open question, not a result) | |
+| Asking whether the twisted-boost structure can supply flux, not only twist | **New here** (an open question, not a result) | |
 
 These are illustrations of textbook theorems on explicit spectra, not independent tests of the theorems, and nothing here goes beyond known physics.
 

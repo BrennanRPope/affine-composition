@@ -69,9 +69,9 @@ Round 17 found that the law's charge-½ twist is a lowest photon on the 3-sphere
 | √x·y·√x as a gyrogroup (Möbius and Einstein additions) | **Textbook** | Ungar's gyrogroup work; Lawson & Lim on symmetric sets (exact references to confirm) |
 | The 600-cell's vertices as the binary icosahedral group | **Textbook** | Coxeter, *Regular Polytopes* |
 | Left and right Hopf fibrations; conjugation swaps them | **Textbook** | Hopf 1931; standard |
-| This law at q = +1 as that symmetric product under round 13's placement | **Ours** (computed) | G1, G2 |
-| Round 13's grown corners close into the group | **Ours** (computed) | G3 |
-| Round 10's transport as the right Hopf connection; the hand as a choice | **Ours** (computed) | G4, G5 |
+| This law at q = +1 as that symmetric product under round 13's placement | **New here** (computed) | G1, G2 |
+| Round 13's grown corners close into the group | **New here** (computed) | G3 |
+| Round 10's transport as the right Hopf connection; the hand as a choice | **New here** (computed) | G4, G5 |
 
 ## What is still open
 

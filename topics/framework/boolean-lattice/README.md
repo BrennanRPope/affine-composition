@@ -92,9 +92,9 @@ commutator (`circ_swap` in the names review).
 
 ## Known versus new
 
-- **Known:** the shape (Boolean lattice, n-cube), the expansion, inclusion–exclusion, Möbius functions and Hall's
+- **Already known:** the shape (Boolean lattice, n-cube), the expansion, inclusion–exclusion, Möbius functions and Hall's
   theorem, the tangent-of-sum formulas, the path signature, permutohedra.
-- **Ours:** the Lucas-weighted corner formula for the whole (k, d) plane, as stated (not found in the literature
+- **New here:** the Lucas-weighted corner formula for the whole (k, d) plane, as stated (not found in the literature
   searched on 2026-11-25; probably folklore), and putting the dials, inclusion–exclusion, Möbius and orderings on one
   picture of one shape.
 

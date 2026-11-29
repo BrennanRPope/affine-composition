@@ -27,13 +27,13 @@ Known work leans toward counting them. Donnelly–Wall showed edge modes supply 
 
 Note: 5.55 = 4 ln 4, the same number raw i gave. That may be a coincidence; it is flagged, not claimed.
 
-## Known versus yours
-- **Known (K41):**
+## Already known vs new here
+- **Already known (K41):**
   - Gauge edge modes and their entropy: Donnelly 2012; Casini–Huerta–Rosabal 2014; Donnelly–Wall 2015/2016.
   - Gravity's edge modes: Donnelly–Freidel 2016.
   - The toric code's area law: Hamma–Ionicioiu–Zanardi 2005.
   - Kabat's contact term: 1995.
-- **Yours (U28):** placing the edge labels at winding 0, twist 0 on the time helix's grid, and the resulting fork in the area step.
+- **New here (U28):** placing the edge labels at winding 0, twist 0 on the time helix's grid, and the resulting fork in the area step.
 
 ## Caveats
 - Whether edge labels are discrete and how many values they take is open.

@@ -93,7 +93,7 @@ the same curve tanh(β/2) for every γ. Right: γ lives only in the scale layer 
   is zero, because every N shares one J. Writing the same laws as companion matrices does not commute (J4), so the
   shared J is the real content.
 
-Known vs ours: plane laws with the same discriminant are Möbius conjugates of one another, which is standard. Reading
+Already known vs new here: plane laws with the same discriminant are Möbius conjugates of one another, which is standard. Reading
 the Schmiedl–Seifert family as one velocity with a γ-dependent scale layer is ours. Checks: `jet_checks.py`,
 4 of 4 pass; figure from `jet_figure.py`.
 
@@ -106,7 +106,7 @@ Curzon–Ahlborn is a nice picture, and most of it is probably in the literature
 be worth one more check: whether "discriminant 4" (the parabola) has a physical meaning, such as a fixed ratio of
 the two walls' rates in β.
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

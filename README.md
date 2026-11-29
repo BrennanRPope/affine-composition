@@ -68,7 +68,7 @@ work to try to figure this out as opposed to just inventing new stuff."
 
 In practice:
 - Every claim is marked **known** (with the published work it rests on) or **new**, labeled plainly. The running tally
-  [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md) does this for the whole project; a write-up can also carry its own Known vs
+  [the running tally](docs/KNOWN-VS-NEW.md) does this for the whole project; a write-up can also carry its own Known vs
   new section.
 - Names follow the literature, so mult-add is the *circle operation* of ring theory. Where one of our names still
   means something else elsewhere, [NAMING-COLLISIONS.md](docs/NAMING-COLLISIONS.md) says so.
@@ -217,7 +217,7 @@ Releases are made automatically. To cut one, add a `## vX.Y.Z` section to [CHANG
 
 ## Credits
 
-**The tricks come from other people.** The ones this repo leans on most: the circle operation of ring theory and the Jacobson radical; Goodstein's hyperoperation ladder (1947); Cole (1951) and Hopf (1950) for the log move that linearises Burgers' equation; Coleman and McGuinness (1991) for the plane of composition laws; Sugeno (1974), Tsallis (1988) and Shirai and Takahashi (2003) for the probability dials; Lee and Yang (1952) and Asano (1970); Rota (1964) for the Boolean lattice; Moran (1946) for fractal dimension; Mayer (1991) for the Gauss-map transfer operator; Jacobson (1995), Lovelock (1971) and Deser (1970) for routes to Einstein's equations; Painlevé (1921), Gullstrand (1922) and Hamilton and Lisle (2008) for the river picture; Newman and Janis (1965); Gaveau, Jacobson, Kac and Schulman (1984); and Turaev and Viro. Each write-up cites its sources, and [KNOWN-VS-YOURS.md](docs/KNOWN-VS-YOURS.md) sorts what is known from what is ours.
+**The tricks come from other people.** The ones this repo leans on most: the circle operation of ring theory and the Jacobson radical; Goodstein's hyperoperation ladder (1947); Cole (1951) and Hopf (1950) for the log move that linearises Burgers' equation; Coleman and McGuinness (1991) for the plane of composition laws; Sugeno (1974), Tsallis (1988) and Shirai and Takahashi (2003) for the probability dials; Lee and Yang (1952) and Asano (1970); Rota (1964) for the Boolean lattice; Moran (1946) for fractal dimension; Mayer (1991) for the Gauss-map transfer operator; Jacobson (1995), Lovelock (1971) and Deser (1970) for routes to Einstein's equations; Painlevé (1921), Gullstrand (1922) and Hamilton and Lisle (2008) for the river picture; Newman and Janis (1965); Gaveau, Jacobson, Kac and Schulman (1984); and Turaev and Viro. Each write-up cites its sources, and [the running tally](docs/KNOWN-VS-NEW.md) sorts what is known from what is ours.
 
 **Community tools.** The proofs are checked by [Lean 4](https://lean-lang.org/), and the Mathlib folders build on [Mathlib](https://github.com/leanprover-community/mathlib4) and borrow from Buzzard's Lean FLT project where noted. The checks use NumPy, SciPy, SymPy and mpmath.
 

@@ -44,10 +44,10 @@
 | L9 | K3 by two or three equations also gives 24 (needs several k's) | pass |
 | L10 | Brieskorn: k = 1 to 28 gives 28 homotopy 7-spheres, one in each smooth class | pass |
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** the law turning into multiplication via x → 1 + kx; Hirzebruch's Euler number and signature for hypersurfaces; the Lefschetz theorem and Poincaré duality behind the twist list; Serre's classification of indefinite unimodular grids; the Kummer construction; orbifold Euler numbers; the binary icosahedral group SL(2,5); Adams on the four number systems; Brieskorn's exotic spheres.
-- **Ours:** reading the law's k as the degree, and writing the hypersurface count as a difference of law powers; folding holes, twists and cone angles into one quotient knob that is the law with a fractional point; checking the whole list against the framework's shapes.
+- **Already known:** the law turning into multiplication via x → 1 + kx; Hirzebruch's Euler number and signature for hypersurfaces; the Lefschetz theorem and Poincaré duality behind the twist list; Serre's classification of indefinite unimodular grids; the Kummer construction; orbifold Euler numbers; the binary icosahedral group SL(2,5); Adams on the four number systems; Brieskorn's exotic spheres.
+- **New here:** reading the law's k as the degree, and writing the hypersurface count as a difference of law powers; folding holes, twists and cone angles into one quotient knob that is the law with a fractional point; checking the whole list against the framework's shapes.
 
 ## Limits
 

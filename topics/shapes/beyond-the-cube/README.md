@@ -47,7 +47,7 @@ Taken from the notes, most fundamental first.
    stretch-rate cube, carried by the cross-chirality term.
 7. **A new physics prediction.** None yet.
 
-| Shape | Gap it reaches | Verdict | Known or ours |
+| Shape | Gap it reaches | Verdict | Already known vs new here |
 |---|---|---|---|
 | Associahedron (ABHY, u-coordinates) | 1, and doors to 3 and 4 | **Lead worth following** | equations known; union-rule reading and AdS₃ match ours |
 | Elliptope (with the cut polytope) | 2 | **Answers it with known math; small lead beyond** | known (Tsirelson 1980, Pitowsky 1989); placement ours |

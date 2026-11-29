@@ -62,7 +62,7 @@ not LIGO's error bar).*
 | K4 | m = 2 lines start near 187 Hz, ~11 Hz (D = 2) and ~17 Hz (D = 3) apart | pass |
 | K5 | the count on the main tone changes with spin; D = 2, 3, 4, 6 each meet it once | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -71,6 +71,6 @@ not LIGO's error bar).*
 | Main tone fit for Kerr | known | Berti–Cardoso–Will 2006 |
 | ln 3 fails for spinning holes | known | Berti et al. 2003; Keshet–Neitzke 2008 |
 | LIGO–Virgo search for area lines | known | Laghi et al. 2021 |
-| The chain's states per step as the count behind the lines | **his ask; reading not lit-checked** | KNOWN-VS-YOURS U22 |
+| The chain's states per step as the count behind the lines | **his ask; reading not lit-checked** | tally U22 |
 
 Not a unification. No new dial: D is a free count, as last round.

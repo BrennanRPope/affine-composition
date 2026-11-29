@@ -314,11 +314,11 @@ has u_r = −A/r and u_φ = B/r. Sound is trapped inside r = A, and between r = 
 with the spin, as light must inside a spinning hole's ergoregion. Spinning water tanks have shown waves being
 amplified this way (Torres et al., 2017).
 
-- **Ours, the field-law side:** for any 2D flow, the energy density the river's cells measure is the Q layer of the
+- **New here, the field-law side:** for any 2D flow, the energy density the river's cells measure is the Q layer of the
   strain, G_nn = det(sym ∇u) (F2a). For the bathtub that is −(A² + B²)/r⁴, which is negative (F2b). So the vortex
   drags waves like a spinning star, but in gravity's terms it would need negative energy. The analogy is in the
   velocities, not in the field law.
-- **Ours, the Kerr side:** a fluid has only a velocity per point, no turn. By K3a, velocity alone can't make Kerr.
+- **New here, the Kerr side:** a fluid has only a velocity per point, no turn. By K3a, velocity alone can't make Kerr.
   This matches the known result that fluid vortices reproduce Kerr only in the equatorial plane (Visser & Weinfurtner,
   2005). The turn is the reason.
 - **Lead?** Yes, a small one. "Fluids lack the turn" is a sharp, testable statement in our language. A system whose
@@ -620,7 +620,7 @@ centre.
 - **A real test passed.** The shift was built for spin, and charge was not used to set it up. It then gives the
   charged case with no new input except Q. The one new choice, |Q/D|² for the field's energy, is forced: the real
   part fails.
-- **Known vs ours.** The charged spinning black hole was found in 1965 with this same complex trick (Newman and
+- **Already known vs new here.** The charged spinning black hole was found in 1965 with this same complex trick (Newman and
   co-workers), and its g = 2 is known (Carter 1968). Ours: the river form built from the shift, the field-energy term
   as |Q/D|² through the jet river's Gauss law, the field carried on the turned leg, and the rivals failing.
 - **Lead.** The electron's g = 2 is also what Dirac's equation gives, and people have long noticed that Kerr–Newman
@@ -819,11 +819,11 @@ computed here.
 
 ### 8.6 What this means, on its own merits
 
-- **Ours:** the decomposition into three rules, and especially that the clock-multiplication rule found for bodies at
+- **New here:** the decomposition into three rules, and especially that the clock-multiplication rule found for bodies at
   rest (Part 7) carries over to moving bodies and gives the interaction term with nothing added. Reading the light-speed
   lag as "each body's field is sent out" is the obvious picture, but writing the 1PN field as exactly these three rules
   is not something we found stated.
-- **Known:** everything downstream: the 1PN field itself, the motion, the precession, the decay, the pulsar numbers, the
+- **Already known:** everything downstream: the 1PN field itself, the motion, the precession, the decay, the pulsar numbers, the
   resonances and the ringdown. These are textbook general relativity, and they come out because the field is exact at
   this order.
 - **Put in, not derived:** the waves' back-push on the orbit and the quadrupole formula for the wave. Both should
@@ -920,11 +920,11 @@ itself, which this session couldn't fetch.
 - **The three rules as they stand stop at 1PN.** That is an honest limit. The slow-orbit field and everything Part 8
   built on it (orbit turning, spin wobble, pulsar decay with the back-push put in) are untouched. Effects that need 2PN,
   like the last orbits before a merger, are not given by the rules.
-- **Ours:** the test itself (the rules' field run through the clock-rate comparison), the miss formula, and the
+- **New here:** the test itself (the rules' field run through the clock-rate comparison), the miss formula, and the
   finding that rule B drops out of the motion. The extension of the rules to 2PN is also ours, and it involves choices:
   each body's own nonlinear field is a moving black hole's with no acceleration terms, and the parts of the field that
   aren't clock rates add.
-- **Known:** the first law and the clock rate (Le Tiec, Blanchet and Whiting 2012; Detweiler 2008), the 2PN energy and
+- **Already known:** the first law and the clock rate (Le Tiec, Blanchet and Whiting 2012; Detweiler 2008), the 2PN energy and
   angular momentum (Blanchet's review), Hadamard's finite part for point bodies (Blanchet, Faye and Ponsot 1998), and
   that 2PN gravity has field-energy terms spread between the bodies.
 - **The next test:** add gravity's own field energy as a fourth rule (the spread-out term between the bodies) and see
@@ -1070,10 +1070,10 @@ Three checks, the first two exact at m₁ = ⅓, ½, ¼, ⅔, ⅕ and ⅖:
 - **What is still put in:** the shape of the field-energy sources is read from general relativity's 2PN equations, not
   derived from the dial. Deriving that shape, rather than checking it, is the next step for the fourth rule. Orbits
   that aren't circles, spins, and 2.5PN (the back-push of the waves) are untested at this order.
-- **Ours:** the split D = general relativity − rules, the step-by-step closing (1.62 → 0.44 → 0.13 → 0 at m₁ = ⅓),
+- **New here:** the split D = general relativity − rules, the step-by-step closing (1.62 → 0.44 → 0.13 → 0 at m₁ = ⅓),
   the formulas for each stage, the four field-on-field numbers as computed here, the slab-to-ball rule, the finding
   that round 14's leftover was one point-like term, and identifying it as a speeding-up body's own field squared.
-- **Known:** the 2PN harmonic field and its point-body regularization (Blanchet, Faye and Ponsot 1998), Fock's function
+- **Already known:** the 2PN harmonic field and its point-body regularization (Blanchet, Faye and Ponsot 1998), Fock's function
   ln(r₁ + r₂ + r₁₂) (Fock 1939), Hadamard's finite part, and the idea that the field's energy gravitates and rebuilds
   general relativity (Feynman's lectures; Deser 1970).
 - **Checked against the paper:** the field's formulas match Blanchet, Faye and Ponsot's Eqs. (2.4)–(2.5), the
@@ -1185,10 +1185,10 @@ specific to Kerr's shape, and the shift by i·a (Part 4) is what supplies it.
   −3q would differ. The 8, on the other hand, is not new: it is the Lense–Thirring turn, and it would be the same for
   any spinning body.
 - **Not a lead:** the product form and the c/2 landmark are Schwarzschild-only.
-- **Ours:** the piece-by-piece table in the exact Kerr–Schild mass shell, the doubling reading (8 = 2 × 4,
+- **New here:** the piece-by-piece table in the exact Kerr–Schild mass shell, the doubling reading (8 = 2 × 4,
   4 = 2² × 1), the reading of the −3 as the shifted source's Newtonian pull with q = 1 from the shift, the √2·a ring
   at c/√2 (worked out here), and the two failures.
-- **Known:** Kerr's epicyclic frequencies and T (Okazaki, Kato & Fukue 1987; Kato 1990), the Kerr–Schild double copy
+- **Already known:** Kerr's epicyclic frequencies and T (Okazaki, Kato & Fukue 1987; Kato 1990), the Kerr–Schild double copy
   and Kerr's single copy as a spinning charged disk (Monteiro, O'Connell & White 2014), the Lense–Thirring and
   quadrupole terms in an orbit's turn, and the (2 + 2γ)/4 strength of the gravitomagnetic field in the PPN framework
   (Will).
@@ -1289,11 +1289,11 @@ measurements, not about a choice of radius.
   be phrased so a moving body's field keeps Kepler in its own shifted distance. A practical side: for an orbit around
   a spinning object, a measured T that departs from 1 − 6x̃ + 8χx̃^{3/2} − 3χ²x̃² is a sign that its higher shapes
   are not Kerr's.
-- **Ours:** the exact Newtonian orbit factor 1 − 3a²/r² and Kepler in r for the shifted source, the reading of r as
+- **New here:** the exact Newtonian orbit factor 1 − 3a²/r² and Kepler in r for the shifted source, the reading of r as
   the tangent distance to the ring, the staircase, the rivals' series, Kepler-in-r fixing the source, the E·E piece
   being exact, and the clock-gap-corrected frequency that makes Kerr's T finite. We didn't find these in the papers
   we checked, but parts may be known.
-- **Known:** the shifted source as Euler's two fixed centres M/2 at ±i·a, separable in oblate coordinates (Vinti 1959;
+- **Already known:** the shifted source as Euler's two fixed centres M/2 at ±i·a, separable in oblate coordinates (Vinti 1959;
   Keres 1967; Israel 1970), with a Carter-like constant for Kerr's pattern of shapes (Mirshekari & Will, arXiv 2010), and as the
   unique Newtonian potential with Kerr's separability (Glampedakis & Apostolatos 2013); Carter's separation of Kerr geodesics (Carter 1968); the circular-orbit energy,
   angular momentum and period 1/Ω = r^{3/2}/√M + a (Bardeen, Press & Teukolsky 1972).
@@ -1375,11 +1375,11 @@ exactly like Newton's shifted source, in both directions of motion, at every rad
   field is weak, and Kerr's polar orbits mix it with the mass and spin terms. Whether Kerr's polar orbits carry the
   shifted source's elliptic law in their shape terms is the natural test. (Part 14: at Newtonian strength they do, in
   the same radius; beyond Newton Kerr adds terms the equator doesn't have.)
-- **Ours:** the tilt curves at fixed r, the exact polar law (2/π)(2K − E) for the shifted source, Kepler's energy law
+- **New here:** the tilt curves at fixed r, the exact polar law (2/π)(2K − E) for the shifted source, Kepler's energy law
   holding exactly for polar orbits in r, and the reading of Kerr's radial-plus-vertical sum as Laplace's rule with
   both shape terms equal to the shifted source's. We didn't find these stated, but parts may be known, and the polar
   law probably follows from the two-centre literature.
-- **Known:** separability of the two-centre problem in oblate coordinates (Euler; Jacobi), and for this source (Vinti
+- **Already known:** separability of the two-centre problem in oblate coordinates (Euler; Jacobi), and for this source (Vinti
   1959; Israel 1970); Laplace's equation in the equatorial plane, κ² + ν² − 2Ω² = 4πGρ (standard galactic dynamics,
   e.g. Binney & Tremaine); Kerr's vertical and radial epicyclic frequencies (Okazaki, Kato & Fukue 1987; Kato 1990);
   the plane's turning 2J/r³ (Lense & Thirring 1918); Carter's equations (Carter 1968).
@@ -1458,11 +1458,11 @@ twist drops out of these rates entirely.)
   twice (frame dragging, which turns the polar orbit's plane, Fig 27a) or from the shape meeting the mass. That would
   say whether "the shift gives the shape" holds beyond Newton or needs the twist added. (Part 15: the shape meeting the mass, through
   the push.)
-- **Ours:** the comparison itself: Kerr's polar orbit's Newtonian column equal to the shifted source's elliptic law in
+- **New here:** the comparison itself: Kerr's polar orbit's Newtonian column equal to the shifted source's elliptic law in
   the same radius, through (a/r)⁸, the table of extra terms and their absence in the equator, and the independent
   Kerr–Schild flights. The closed forms of E², Q, m and the ratio for L = 0 follow from Carter's equations and are
   probably in the literature on spherical and polar Kerr orbits; we didn't search exhaustively.
-- **Known:** Kerr's spherical orbits (Wilkins 1972) and their frequencies in elliptic integrals (Schmidt 2002;
+- **Already known:** Kerr's spherical orbits (Wilkins 1972) and their frequencies in elliptic integrals (Schmidt 2002;
   Fujita & Hikida 2009); Carter's equations (Carter 1968); the linearized Kerr pull as the shifted source's
   (Israel 1970).
 
@@ -1561,10 +1561,10 @@ the twist takes out −28. Over the poles there is no twist to take it out, and 
   may be the statement that the twist and push combine into a single boost there. That is the kind of combination
   Brennan's jet rule describes, and it's the next thing to test. (Part 16: the one jet is real and does a lot, but this
   cancellation doesn't come from it.)
-- **Ours:** the piece-by-piece split of Kerr's polar orbit; the twist dropping out of r, θ and t for L = 0 and its
+- **New here:** the piece-by-piece split of Kerr's polar orbit; the twist dropping out of r, θ and t for L = 0 and its
   turning rate written by piece; E·E alone giving the shifted source's polar law exactly; the polar and equatorial
   tables of (a/r)²(M/r) by piece and the exact push-twist cancellation in the equator. We didn't find these stated.
-- **Known:** the polar orbit's plane turning (Lense & Thirring 1918; for Kerr, through Carter's equations, Wilkins
+- **Already known:** the polar orbit's plane turning (Lense & Thirring 1918; for Kerr, through Carter's equations, Wilkins
   1972 and Schmidt 2002), the Kerr–Schild form and its separability (Kerr & Schild 1965; Carter 1968).
 
 ## Part 16. Push and twist: one jet, or two velocities? (round 21)
@@ -1670,10 +1670,10 @@ poles.
 - **Lead?** Yes. The jet rule now has a sharp, checked role here, and it says where to look next. One open question is
   left from both rounds: why the push's +28 equals the twist's 28 in the equator, since it isn't the cross piece
   (answered in Part 17).
-- **Ours:** the one-jet versus two-velocities test on the Kerr–Schild pieces; the closed forms (1 − 2u)(1 − 3u),
+- **New here:** the one-jet versus two-velocities test on the Kerr–Schild pieces; the closed forms (1 − 2u)(1 − 3u),
   1 − 4M/r and Δ/(r² + a²); the shape tower +108, −240, +192; the push answering E − Ω_s L; and the reading of P·S as
   the content of the jet rule. We didn't find these stated.
-- **Known:** Kerr–Schild's single null ray and that its square is exact (Kerr & Schild 1965); Kerr's clock effect
+- **Already known:** Kerr–Schild's single null ray and that its square is exact (Kerr & Schild 1965); Kerr's clock effect
   (Cohen & Mashhoon 1993); Kerr's epicyclic frequencies (Okazaki, Kato & Fukue 1987; Kato 1990); the polar plane's
   turning (Lense & Thirring 1918; for Kerr, through Carter's equations, Wilkins 1972 and Schmidt 2002); shears at the
   dial's flat middle composing additively (our earlier pages).
@@ -1762,10 +1762,10 @@ A slightly eccentric orbit integrated with Hamilton's equations of the exact Ker
   poles L = 0, so x = −aE is all spin, and the same coupling 2Mr·x² would put a²M terms in directly. That may be
   what Part 14 found and the equator lacks. Testing it is the natural next round. (Part 18 tested it: only partly;
   the binding part of x² gives 6 of the 15, and the rest comes from the same term's Schwarzschild half.)
-- **Ours, as far as we found:** the rearranged radial form with the stiffnesses M(r ∓ 3x²/r) and their sum 2Mr; the law
+- **New here, as far as we found:** the rearranged radial form with the stiffnesses M(r ∓ 3x²/r) and their sum 2Mr; the law
   D ∓ 3(v − q)² with k·p = 1/√D on the orbit; the reading of round 20's +28 = 28 as its first case; the jet-energy cut.
   A short search didn't turn these up, but they follow quickly from Carter's equations, so they may be known.
-- **Known:** Carter's separation (1968); Kerr's circular orbits (Bardeen, Press & Teukolsky 1972); the epicyclic
+- **Already known:** Carter's separation (1968); Kerr's circular orbits (Bardeen, Press & Teukolsky 1972); the epicyclic
   frequencies themselves (Okazaki, Kato & Fukue 1987; Kato 1990); Mino time (Mino 2003).
 
 ## Part 18. Kerr is Newton's spinning ring plus one mass term (round 23)
@@ -1880,10 +1880,10 @@ The small gap comes from the kick (10⁻⁶ of the speed). It shrinks tenfold wh
   time part alone gives the ring's polar law exactly, and that the push makes the mixed terms. So the natural next
   test is whether the one term 2Mr(K − a²) is exactly what the river's push adds. If it is, the spinning river reads
   plainly: the shifted source is Newton, and the push is all of relativity.
-- **Ours, after the full check in 18.6:** the clock and turning terms and the one-term-per-equation reading; the
+- **New here, after the full check in 18.6:** the clock and turning terms and the one-term-per-equation reading; the
   stiffness law in K form, with W and the sum rule; the polar factorization (1 + m)(2K(m)/π)²·B; the −8u² term and the
   fact that both (a/r)² parts stop there exactly; the splits 15 = 9 + 6, −12 = 12 + 0 − 24, −4 = −21/2 + 13/2.
-- **Known:** Kerr's in-and-out and up-and-down equations as Euler's (Eleni & Apostolatos, arXiv:1912.03499, Eqs. 37–38
+- **Already known:** Kerr's in-and-out and up-and-down equations as Euler's (Eleni & Apostolatos, arXiv:1912.03499, Eqs. 37–38
   and §5.4: the radial ones "differ … only on the linear term"); the ring-shifted source as Euler's two-centre problem,
   separable in oblate coordinates (Vinti 1959; Keres 1967; Israel 1970; Will 2009; Glampedakis & Apostolatos 2013);
   Carter's separation (1968); Mino time (Mino 2003); −R''/2 on spherical orbits in another closed form (Teo 2021);
@@ -2031,10 +2031,10 @@ coordinates (no separation used), in Mino time:
   every term in Kerr's orbit equations, piece by piece. The natural next question is the equator, where the twist
   cancels the push's shape terms (Part 15). That cancellation has to be the same statement with L ≠ 0, which would be
   a short test.
-- **Ours, as far as a short search found:** the three-way split of the one term, the time part as Newton's ring with
+- **New here, as far as a short search found:** the three-way split of the one term, the time part as Newton's ring with
   mass M E², the per-unit-energy statement that Kerr is Newton's ring + push + twist, the push alone setting the polar
   orbit's shape, and the flight check. Each follows in a few lines from the Kerr–Schild form, so parts may be known.
-- **Known:** the Kerr–Schild form and its linearity in M (Kerr & Schild 1965), the river picture (Hamilton & Lisle
+- **Already known:** the Kerr–Schild form and its linearity in M (Kerr & Schild 1965), the river picture (Hamilton & Lisle
   2008), Carter's separation (1968), Mino time (Mino 2003), and that geodesics don't depend on how the momentum is
   normalized.
 
@@ -2106,10 +2106,10 @@ cross term), but in the radial function they add exactly.
 - **Lead?** It closes the river's account of Kerr's orbits rather than opening a new question. Every term in Kerr's
   orbit equations, in both planes and at every strength, now traces to the time part, the push or the twist. What
   is still open is the same as before: why the river has these three pieces at all (the shift itself, Part 4).
-- **Ours, as far as a short search found:** the equatorial three-way split per unit energy, the square closing from
+- **New here, as far as a short search found:** the equatorial three-way split per unit energy, the square closing from
   three sources, and reading each term of the epicyclic ratio as one piece. It follows in a few lines from Part 19, so
   parts may be known. The stiffness law for a quartic radial function is elementary.
-- **Known:** Kerr's epicyclic frequencies (Okazaki, Kato & Fukue 1987; Kato 1990), the Kerr–Schild form (Kerr & Schild
+- **Already known:** Kerr's epicyclic frequencies (Okazaki, Kato & Fukue 1987; Kato 1990), the Kerr–Schild form (Kerr & Schild
   1965) and the river picture (Hamilton & Lisle 2008).
 
 ## Part 21. Charge on the spinning hole, piece by piece (round 27)
@@ -2180,10 +2180,10 @@ The same law, written against Part 17's: D_V − 3(V − q)² + (s²/V²)(1 + q�
   effect on the river, entering each piece the same way.
 - **Lead?** It confirms the picture rather than opening a new question. The one honest open end it points to is the
   same as before: the river's three pieces and the field's energy are read off the shift (Part 4), not derived.
-- **Ours, as far as a short search found:** the piece-by-piece split with charge, the three-source form of the
+- **New here, as far as a short search found:** the piece-by-piece split with charge, the three-source form of the
   equatorial ratio, and charge's leading term as the time part's Newtonian pull of the field's energy. They follow in
   a few lines from Parts 19 and 20, so parts may be known.
-- **Known:** Kerr–Newman (Newman et al. 1965), its Kerr–Schild form and Carter's separation (Carter 1968), the mass
+- **Already known:** Kerr–Newman (Newman et al. 1965), its Kerr–Schild form and Carter's separation (Carter 1968), the mass
   function M − Q²/(2r), and the circular-orbit and epicyclic frequencies of Reissner–Nordström and Kerr–Newman.
 
 ## Part 22. The black hole's shadow, piece by piece (round 28)
@@ -2279,9 +2279,9 @@ calibrated simulations, which is why the shadow's error bar is larger.
 - **Lead?** It confirms the picture rather than opening a new question. All three pieces together are exactly Kerr,
   so the measured shadow can't tell the river from standard general relativity; what it tests is that each piece is
   needed. The far-field half-and-half is the known split of light bending in new clothes.
-- **Ours, as far as a short search found:** the piece-by-piece attribution of the shadow (no time-part shadow, the
+- **New here, as far as a short search found:** the piece-by-piece attribution of the shadow (no time-part shadow, the
   horizon only with the push, the twist's shift and D shape) in the Kerr–Schild shell.
-- **Known:** Soldner's and Einstein's half bending (1801, 1911), Einstein's full bending (1915), the photon sphere
+- **Already known:** Soldner's and Einstein's half bending (1801, 1911), Einstein's full bending (1915), the photon sphere
   and √27 M, Bardeen's Kerr shadow (1973), and the EHT results (2019, 2022).
 
 ## Part 23. The radar echo past the Sun, predicted before comparing (round 29)
@@ -2372,9 +2372,9 @@ the perihelion factor would be (2μ² + ν)/3 and the delay's ν, free to disagr
   river ties the delay, the bending and the perihelion together (β + γ = 2), a relation some rival theories break.
   Measured values fit it, but so does general relativity. A prediction that could separate the river from Kerr has
   to come from somewhere the river is not exactly Kerr, which so far it always is.
-- **Ours, as far as a short search found:** the piece-by-piece split of the delay (time part's slow clocks, push's
+- **New here, as far as a short search found:** the piece-by-piece split of the delay (time part's slow clocks, push's
   extra path, twist's spin term) and the one-dial family k·p = E + λP with its tie β + γ = 2.
-- **Known:** the Shapiro delay (Shapiro 1964), its half from clocks and half from space in Eddington's γ, the
+- **Already known:** the Shapiro delay (Shapiro 1964), its half from clocks and half from space in Eddington's γ, the
   gravitomagnetic delay from a body's spin, and Cassini's measurement.
 
 ## Part 24. Two bodies at the third level: where the rules must stop matching (round 30)
@@ -2466,9 +2466,9 @@ The floor at equal masses, 0.65, is 2.3 to 11 times what these allow.
   end is what turns a linear field into relativity (the Feynman–Deser bootstrap), so this is where the river either
   finds its own reason for that rule or becomes relativity written in its own pieces. The test: add field-on-field-on-
   field terms as a fifth rule and see whether the 41π²/32 comes out at the small end.
-- **Ours, as far as a short search found:** the rationality argument applied to the river's rules, and the π²-only
+- **New here, as far as a short search found:** the rationality argument applied to the river's rules, and the π²-only
   floor held against the GWTC-4.0 bound.
-- **Known:** the 3PN energy and its π² (Blanchet and collaborators; Damour, Jaranowski and Schäfer), the first law,
+- **Already known:** the 3PN energy and its π² (Blanchet and collaborators; Damour, Jaranowski and Schäfer), the first law,
   the self-force value 41π²/32, the stationary-phase phase coefficients and the GWTC-4.0 bounds.
 
 ## Part 25. A fifth rule: field energy acting on its own field energy (round 31)
@@ -2535,9 +2535,9 @@ The 41 is the same 41 as in the self-force value 41π²/32.
   *Correction (round 33):* the boost-safe K v₁₂² form matches circles but not eccentric orbits: its periastron
   advance is 369/64 π²ν x³, relativity's 123/32. Relativity's π² is (41/64)π²G³m₁²m₂²(v₁₂² − 3ṙ²)/r³, or
   equivalently a static (41/64)π²G⁴m₁²m₂²m/r⁴ (Part 27).
-- **Ours, as far as a short search found:** the overlap census as a statement of where π² can come from, the
+- **New here, as far as a short search found:** the overlap census as a statement of where π² can come from, the
   static-zero and boost-shape arguments in the river's terms, and K = 41/16 as the fifth rule's target.
-- **Known:** Riesz's formula, the 3PN energy and its π², the self-force value 41π²/32, and the π² terms of the 3PN
+- **Already known:** Riesz's formula, the 3PN energy and its π², the self-force value 41π²/32, and the π² terms of the 3PN
   two-body Lagrangian (Blanchet and collaborators; Damour, Jaranowski and Schäfer; Foffa and Sturani).
 
 ## Part 26. Field energy with the light-speed lag (round 32)
@@ -2591,9 +2591,9 @@ accelerations kept and read off at random points (LG5).
 - **Lead?** Yes, narrower. Round 31 left the river one number to find; this round rules out the simplest place to
   find it and names the three places left. The next test is to carry the time part, push and twist of field energy
   across each other, which is most of relativity's third-level calculation in the river's pieces.
-- **Ours, as far as a short search found:** the statement in the river's terms, with the four-term bookkeeping and
+- **New here, as far as a short search found:** the statement in the river's terms, with the four-term bookkeeping and
   the correction to round 31.
-- **Known in spirit:** that a single scalar field's two-derivative self-interaction can be removed by a field
+- **Already known in spirit:** that a single scalar field's two-derivative self-interaction can be removed by a field
   redefinition, and that the 3PN π² terms come from non-linear couplings of the different potentials (Blanchet,
   Damour and Esposito-Farèse; Damour, Jaranowski and Schäfer; Foffa and Sturani).
 
@@ -2654,9 +2654,9 @@ dragging g₀ᵢ, push = the spatial part):
 - **Lead?** Yes. It also corrects round 31: the right target is a term felt through acceleration, not a v₁₂² term.
   The next test is whether the river's rules for the moving meetings (the jet rule of Part 16 and the lag) fix their
   strength without input from Einstein's equations.
-- **Ours, as far as a short search found:** the two-invariant test of the π² forms, the even-legs argument in the
+- **New here, as far as a short search found:** the two-invariant test of the π² forms, the even-legs argument in the
   river's split, and the statement of relativity's π² as (41/16)(a·∇)F.
-- **Known:** DJS's ADM Hamiltonian and its π² terms, the 3PN periastron advance, the Kaluza–Klein split of
+- **Already known:** DJS's ADM Hamiltonian and its π² terms, the 3PN periastron advance, the Kaluza–Klein split of
   Einstein's field (Kol and Smolkin), and the use of that split for the 3PN two-body problem (Foffa and Sturani 2011,
   arXiv:1104.1122).
 
@@ -2709,9 +2709,9 @@ rule is known to give exactly Einstein's equations (Kraichnan 1955; Deser 1970),
 - **Lead?** Yes, as a question about foundations rather than a calculation. Carrying the consistency rule through
   the moving meetings by hand would only reproduce relativity's third-level calculation, so it isn't worth doing as
   a test.
-- **Ours, as far as a short search found:** the river-specific framing: κ = 0 from its rules, κ free under its jet
+- **New here, as far as a short search found:** the river-specific framing: κ = 0 from its rules, κ free under its jet
   rule, and the consistency rule as the one thing that fixes it.
-- **Known:** the self-consistency (bootstrap) derivation of Einstein's equations from a field whose energy
+- **Already known:** the self-consistency (bootstrap) derivation of Einstein's equations from a field whose energy
   gravitates (Kraichnan 1955; Gupta; Feynman's lectures on gravitation; Deser 1970), and that boost invariance
   constrains post-Newtonian terms only up to boost-invariant pieces.
 
@@ -2787,10 +2787,10 @@ lab tests check separately.)
 - **Lead?** Yes. The question has narrowed from "why must field energy act like mass?" to "why does every small patch
   of horizon hold the same entropy per area?", and the time study already has the chain's area law (J5) and
   patch-by-patch adding (J4) as starting points.
-- **Ours, as far as a short search found:** reading the strong equivalence principle as "the river's own energy rides
+- **New here, as far as a short search found:** reading the strong equivalence principle as "the river's own energy rides
   the river", rederiving Nordtvedt's η from the river's two strengths, and joining the time study's Jacobson and
   Bianchi results to round 34's consistency rule.
-- **Known:** Nordtvedt's η = 4β − γ − 3 (Nordtvedt 1968; Will's book and reviews), the lunar laser ranging and Cassini
+- **Already known:** Nordtvedt's η = 4β − γ − 3 (Nordtvedt 1968; Will's book and reviews), the lunar laser ranging and Cassini
   bounds, Jacobson's derivation (1995), and Will's conjecture that only Einstein's theory satisfies the strong
   equivalence principle fully.
 
@@ -2861,8 +2861,8 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
   turns but not under boosts. Scattering in spacetime (as causal sets do) is the known answer for boosts, and whether
   the chain's entropy per area then stays the same for a horizon moving at any speed is the open question. It is also a
   2D slice; 3D is expected to behave the same way but wasn't run.
-- **Ours, not lit-checked:** the strip measurement of direction-dependent entropy per area on the time study's chain,
-  the refined-limit gap, and tying it to Jacobson's last step. **Known:** the area law and its cutoff dependence
+- **New here, not lit-checked:** the strip measurement of direction-dependent entropy per area on the time study's chain,
+  the refined-limit gap, and tying it to Jacobson's last step. **Already known:** the area law and its cutoff dependence
   (Bombelli et al. 1986, Srednicki 1993), Jacobson 1995, and that random sprinkling keeps discreteness from breaking
   boost symmetry (Bombelli, Henson, Sorkin 2009).
 
@@ -2962,8 +2962,8 @@ and the two don't simply add.
 - **What the region effect means:** any finite patch of the universe sits inside something with a rest frame, so a
   real chain would show the same kind of region effect; it says the vacuum, not the chain, sets that frame. Jacobson's
   route uses small patches deep inside, where that effect should fade, which this 1+1 test is too small to show.
-- **Known:** the Sorkin–Johnston vacuum and its entanglement entropy (Sorkin and Yazdi 2018), random sprinkling keeping
-  boost symmetry (Bombelli, Henson, Sorkin 2009). **Ours, not lit-checked:** the side-by-side grid-vs-random test of
+- **Already known:** the Sorkin–Johnston vacuum and its entanglement entropy (Sorkin and Yazdi 2018), random sprinkling keeping
+  boost symmetry (Bombelli, Henson, Sorkin 2009). **New here, not lit-checked:** the side-by-side grid-vs-random test of
   moving horizons as the speed half of Jacobson's 'same entropy per area' condition, and the polar-chain test.
 
 ## Part 32. Moving horizons in 2+1 dimensions (rounds 39–40)
@@ -3038,8 +3038,8 @@ any cutoff that counts points only.
 - **Not shown:** at about 17 points across no cutoff gives a clean area law (32.3), so the absolute "entropy per
   area" can't be read off; the counting Green function and the mode-count cutoff are reasonable choices, not the
   only ones (the random points' exact 0 doesn't depend on them, the grid's numbers might). 3+1 wasn't run.
-- **Known:** the Sorkin–Johnston vacuum, spacetime entanglement entropy and its cutoff (Sorkin and Yazdi 2018), causal-
-  set Green functions from counting (Johnston), boost-invariant sprinkling (Bombelli, Henson, Sorkin 2009). **Ours, not
+- **Already known:** the Sorkin–Johnston vacuum, spacetime entanglement entropy and its cutoff (Sorkin and Yazdi 2018), causal-
+  set Green functions from counting (Johnston), boost-invariant sprinkling (Bombelli, Henson, Sorkin 2009). **New here, not
   lit-checked:** the grid-vs-random moving-horizon test in 2+1, with the region at rest and moving along.
 
 ## Verdict, on its own merits
@@ -3229,7 +3229,7 @@ any cutoff that counts points only.
   ported there in grind style, so the library's copy differs from this file's).
   Rounds 18–26's theorems have compiled in the library (as `Topics.SpinningRiver`). It builds on `FusedAlgebra.Topics.JetFields`.
 
-## Known vs ours
+## Already known vs new here
 
 | piece | status |
 |---|---|

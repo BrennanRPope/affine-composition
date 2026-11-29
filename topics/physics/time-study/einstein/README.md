@@ -65,7 +65,7 @@ law), but the value it stops at changes with the cutoff, so the chain doesn't fi
 | J7 | M·β = 2S because S ∝ M²; any S ∝ Mⁿ gives n·S; the step form has factor 1 | pass |
 | J8 | a tensor vanishing on all light directions is a multiple of g | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -76,7 +76,7 @@ law), but the value it stops at changes with the cutoff, so the chain doesn't fi
 | The area coefficient depends on the cutoff | known | Srednicki 1993; Jacobson 1994 on G's renormalization |
 | M·β = 2S (Smarr) | known | Smarr 1973 |
 | k = 0 is where horizon entropy adds | the bridges study's reading (B6, D1) | `../../bridges-study/` |
-| The chain supplies Jacobson's temperature, heat law and additivity; the 2π is the turn chain closing | **his reading**, not lit-checked | KNOWN-VS-YOURS U19 |
+| The chain supplies Jacobson's temperature, heat law and additivity; the 2π is the turn chain closing | **his reading**, not lit-checked | tally U19 |
 
 Not a unification. No new dial: d and k are two of the seven (k, d, p, t, r, q, s).
 

@@ -153,7 +153,7 @@ but on a coil with a dent the twist spikes to 1.1% with 12 mm tape. Held untwist
 
 *Fig 9. Orange: a handy check using a known method. Blue: restates known engineering maths. Grey: nothing.*
 
-## 5. Known versus ours
+## 5. Already known vs new here
 
 | Item | Status |
 |---|---|

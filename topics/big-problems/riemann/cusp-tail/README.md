@@ -37,7 +37,7 @@ zeros above height 32 the cusp explains less of the swing (picture A3).
   and the chain with its cusp tail fitted out.
 - `figures/figC_null_test.png`: the same fit with wrong shapes.
 
-## Known vs ours
+## Already known vs new here
 
 Known: Knauf's chain and its limit ζ(β−1)/ζ(β) for β > 2; its states are Stern–Brocot fractions,
 so length n holds every fraction with denominator up to n+1 exactly φ(q) times (checks.py confirms

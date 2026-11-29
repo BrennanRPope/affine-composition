@@ -62,7 +62,7 @@ ln 3/8π, which lands on the first D = 3 line.*
 | H6 | ln 3/8π = 0.0437 is the D = 3 line | pass |
 | H7 | lines sit below the main tone 0.374; they meet only at D ≈ 1.2 × 10⁴ | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -72,7 +72,7 @@ ln 3/8π, which lands on the first D = 3 line.*
 | Testing area steps with LIGO–Virgo ringdowns | known | Foit–Kleban 2019; Agullo et al. 2021; Laghi et al. 2021 (no sign so far; not re-read here) |
 | Crystallographic restriction 1, 2, 3, 4, 6 | known | classical (Barlow, 19th century) |
 | Reading the law at k = 1 as counting states | known math, the repo's framing | Tsallis composition; `../../bridges-study/` |
-| The chain's states per step set black-hole lines, not G | **his ask; this reading not lit-checked** | KNOWN-VS-YOURS U21 |
+| The chain's states per step set black-hole lines, not G | **his ask; this reading not lit-checked** | tally U21 |
 
 Not a unification. D was checked against the seven dials: it is none of them.
 

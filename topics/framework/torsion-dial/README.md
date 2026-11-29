@@ -73,13 +73,13 @@
 | The family ∇_X Y = f[X,Y]/2; f = 0, 2 flat with torsion, f = 1 Levi-Civita | **Textbook** | Cartan and Schouten 1926; a one-parameter family through all three is Akivis's |
 | Geodesic loops of a connection; on a symmetric space the loop is the "square-root" product | **Textbook** | Kikkawa 1964; Loos 1969; Sabinin, *Smooth Quasigroups and Loops* (1999) |
 | Torsion = non-commutativity, curvature = non-associativity of a composition law | **Textbook** (loop theory; in physics, relative locality) | Akivis; Sabinin; Amelino-Camelia, Freidel, Kowalski-Glikman and Smolin 2011 |
-| κ-Poincaré momentum group: flat, torsion set by 1/κ | **Known** | Majid and Ruegg 1994; repo `why-i/kappa-poincare/` K5b |
+| κ-Poincaré momentum group: flat, torsion set by 1/κ | **Already known** | Majid and Ruegg 1994; repo `why-i/kappa-poincare/` K5b |
 | Quasi-associative (mutation) algebras | **Textbook** | repo `order-dial/` §3 |
 | Einstein–Cartan: torsion fixed algebraically by spin density, zero in vacuum | **Textbook** | Kibble 1961; Sciama 1962; Hehl, von der Heyde, Kerlick and Nester, Rev. Mod. Phys. 48, 393 (1976) |
 | Lab torsion bounds ~10⁻³¹ GeV | **Textbook** (measured) | Kostelecký, Russell and Tasson, PRL 100, 111102 (2008) |
 | The closed form x ⊕_f y = x^(1 − f/2) y x^(f/2) for every f | **Elementary; not found written** in what we searched (the ends and the middle are textbook) | |
-| The repo's 3-sphere sum is exactly x^½ y x^½ | **Ours** (bookkeeping of a textbook fact) | |
-| f = order-dial λ; the law's chains are f = 0 with torsion k; the sphere sum's rule pins f = 1; so torsion is derived | **Ours** (bookkeeping) | |
+| The repo's 3-sphere sum is exactly x^½ y x^½ | **New here** (bookkeeping of a textbook fact) | |
+| f = order-dial λ; the law's chains are f = 0 with torsion k; the sphere sum's rule pins f = 1; so torsion is derived | **New here** (bookkeeping) | |
 
 The prior-art audit (`../../physics/forces-as-curvature/prior-art-audit/README.md`) already places the one-law physics programme in print (Nesterov and Sabinin 2000) and notes that relative locality reads torsion off a composition law. Nothing here changes that: this page sorts where the theory's torsion sits, and none of it is new physics.
 

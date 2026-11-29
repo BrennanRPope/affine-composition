@@ -23,12 +23,12 @@ it grows like a speed from a rapidity and never reaches a full turn.
 the two-body version has no dipole. c2d-b. The frame's turn per imaginary-time period, as a fraction of a full turn. c2d-c. The
 same thing drawn: imaginary time goes round once, and the frame climbs by tanh u each time.*
 
-## Known and ours
+## Already known vs new here
 
-- **Known:** Kerr's Ernst potential ε = 1 − 2M/(r − ia cos θ); its axis form M/(z − ia), "a mass at ia", with moments M(ia)ˡ
+- **Already known:** Kerr's Ernst potential ε = 1 − 2M/(r − ia cos θ); its axis form M/(z − ia), "a mass at ia", with moments M(ia)ˡ
   (Hansen 1974; the Newman–Janis picture). Euclidean Kerr and its rotated identification (Gibbons–Hawking 1977). That a static
   Weyl superposition can't make a stationary spinning solution is standard.
-- **Ours, as a reading:** in imaginary time the spinning hole is one mass moved along its axis plus a helical gluing of time, and
+- **New here, as a reading:** in imaginary time the spinning hole is one mass moved along its axis plus a helical gluing of time, and
   the turn per loop is tanh of the rapidity u with α = M sinh u. I didn't search for the tanh form in print.
 - **Correction:** C2's "two half-masses" is true of the Kerr–Schild scalar only (check E2 in `../candidates/`). It isn't a two-body
   system.

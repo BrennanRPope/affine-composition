@@ -51,8 +51,8 @@ turn equals area/ħ to machine precision (A1, A1b).*
   precession, needs two directions: here they are position and momentum.
 - **Lean.** `swap_costs_area`, `triangle_loop`, `quad_loop`: a closed triangle or quadrilateral of moves returns with
   phase exactly its shoelace area. The moves form the Heisenberg group (`mul_assoc`, `mul_inv`).
-- **Known:** Weyl 1927 (the Weyl relations), the Heisenberg group, Aharonov–Bohm (a magnetic field is the same law with
-  qB in place of 1). **Ours:** nothing new in the math; the reading "ħ is the price of a swap per unit area" ties it to
+- **Already known:** Weyl 1927 (the Weyl relations), the Heisenberg group, Aharonov–Bohm (a magnetic field is the same law with
+  qB in place of 1). **New here:** nothing new in the math; the reading "ħ is the price of a swap per unit area" ties it to
   the swap rule.
 
 ## 2. One swap rule, three readings: precession, spin, ħ
@@ -72,7 +72,7 @@ area/ħ. Right: the three readings.*
   the flattened swap rule (A4).
 - So the three facts are one: **turn = d × area** (Thomas, Foucault, Berry; precession page), **phase = j × turn**, and
   **phase = area/ħ with ħ = 1/(j·d)** in flat phase space.
-- **Known:** Berry 1984; Inönü–Wigner contraction and Holstein–Primakoff (spin → oscillator). **Ours:** stating ħ as
+- **Already known:** Berry 1984; Inönü–Wigner contraction and Holstein–Primakoff (spin → oscillator). **New here:** stating ħ as
   1/(j·d), the same dial d that runs the precession page.
 - **Lead?** Modest. It is a clean bridge for the write-ups, and it makes "ħ" and "curvature" two ends of one number,
   but it predicts nothing new.
@@ -111,8 +111,8 @@ in-and-out part (orange); the total is the same 2π every time. Right: Maxwell's
 rays lifted onto the sphere, where they are great circles.*
 
 - **Three bodies (from the three-body page, not redone here).** With equal masses and period 2π, minimizing the action from 40 random starts found only two orbits: Lagrange's circle (action 19.604) and the figure-eight (action 24.372, Chenciner–Montgomery 2000). See `three-body/`.
-- **Known:** Fermat, Maupertuis, Jacobi; Einstein's proper-time action; possible kinematics (Bacry–Lévy-Leblond 1968);
-  Fock 1935, Moser 1970; Maxwell's fish-eye 1854. **Ours:** the single dial formula tied to our plane law, and the
+- **Already known:** Fermat, Maupertuis, Jacobi; Einstein's proper-time action; possible kinematics (Bacry–Lévy-Leblond 1968);
+  Fock 1935, Moser 1970; Maxwell's fish-eye 1854. **New here:** the single dial formula tied to our plane law, and the
   k-is-a-slide result.
 - **Lead?** The dial formula is a good organizing picture, not new physics. The k-is-a-slide result is small but
   useful: it says which dial setting matters for motion (only d − k²/4), which tidies future physics pages.
@@ -131,9 +131,9 @@ Born weights |ψᵢ|² fill the simplex evenly; the 28 states of three oscillato
 - **Quantum states are the lattice points of that shape**, spaced by ħ: (2j + 1)³ for three spins (C1b), C(n + N − 1,
   N − 1) for N oscillators with n quanta (C2b). The shape's volume counts the states once each oscillator pays its half
   quantum (C2c: 10,660 states vs volume 10,667).
-- So the theory's two main shapes, the cube and the simplex, are the two basic shapes of action. **Known:**
+- So the theory's two main shapes, the cube and the simplex, are the two basic shapes of action. **Already known:**
   Atiyah, Guillemin–Sternberg 1982 (convexity), Delzant 1988, "quantization commutes with reduction"; the polar
-  coordinates page already had the moment maps. **Ours:** the reading of the shape gallery as an action gallery.
+  coordinates page already had the moment maps. **New here:** the reading of the shape gallery as an action gallery.
 - **Lead?** It unifies the gallery's story but adds no new result. Worth one paragraph in the README, not a project.
 
 ## 5. The half quantum is the loop's own turning
@@ -147,7 +147,7 @@ loop turns vertical. Right: error of this rule against the exact levels, with th
   the half it is off by 12 to 43% (C3b).
 - The half is two quarter turns: the loop's tangent turns vertical twice per lap (C3c), and each such turn costs a
   quarter of a cycle (the Maslov index). It shows up again in quantum gravity as the π/4 in section 7.
-- **Known:** Bohr–Sommerfeld; Einstein–Brillouin–Keller (Keller 1958); Maslov 1965. **Ours:** nothing new; included
+- **Already known:** Bohr–Sommerfeld; Einstein–Brillouin–Keller (Keller 1958); Maslov 1965. **New here:** nothing new; included
   because it is the clearest picture of where zero-point energy comes from.
 
 ## 6. Quantum versus least action is one dial
@@ -207,8 +207,8 @@ curved (spherical) tetrahedron plus a volume term, plus π/4. Orange dashed: the
   on a sphere of radius ∝ r, plus a volume term, which is 3D gravity with a positive cosmological constant
   Λ ∝ (2π/r)². Correlation 0.9938 at r = 160 and 0.9994 at r = 400, every sign right; without the volume term or with
   the flat formula it fails (0.03 to 0.75).
-- **Known:** Regge 1961; Ponzano–Regge 1968 (proved by Roberts 1999); Turaev–Viro 1992; Mizoguchi–Tada 1992;
-  Taylor–Woodward 2005. **Ours:** reading the deficit as the swap-rule turn, the spin as an action area, and q as our
+- **Already known:** Regge 1961; Ponzano–Regge 1968 (proved by Roberts 1999); Turaev–Viro 1992; Mizoguchi–Tada 1992;
+  Taylor–Woodward 2005. **New here:** reading the deficit as the swap-rule turn, the spin as an action area, and q as our
   face weight whose curvature dial is 1/R².
 - **Lead: yes, worth following.** Our face weights are q-commuting inputs (yx = q·xy), which is the "quantum plane",
   and the quantum group whose 6j symbols these are is the symmetry of that plane. The identity that makes 3D quantum

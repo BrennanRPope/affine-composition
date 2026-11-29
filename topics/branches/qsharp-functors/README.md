@@ -72,8 +72,8 @@ sizes multiply (B2, for k = ±1, 0.5, 2, 0.1). So **the body is ∘ₖ, restrict
 becomes plain adding: the error falls exactly in half each time k halves (B3). So one dial runs from **Hamiltonians
 that add** (k = 0, flat) to **gates that multiply** (k ≠ 0, round).
 
-**Known:** SU(2) = unit quaternions = S³; the Lie algebra is the flat tangent space at 1 (İnönü–Wigner contraction is
-the same flattening). **Ours:** reading that flattening as our dial k going to 0. **Status: proved.**
+**Already known:** SU(2) = unit quaternions = S³; the Lie algebra is the flat tangent space at 1 (İnönü–Wigner contraction is
+the same flattening). **New here:** reading that flattening as our dial k going to 0. **Status: proved.**
 
 ## 2. The Clifford gates are corners of our shapes
 
@@ -95,8 +95,8 @@ polar-recast page ran cross-polytope → sphere → cube; here those exact shape
 are easy to make. T is 0.39 from the nearest corner (C4), and H with T keeps producing new points (1,398 different
 ones from words up to length 14): leaving the corners is what makes a gate set universal.
 
-**Known:** the Clifford group mod phase is the binary octahedral group, whose 48 elements are the vertices of a
-24-cell and its dual. **Ours:** naming the pieces with our shapes. **Status: proved (counted).**
+**Already known:** the Clifford group mod phase is the binary octahedral group, whose 48 elements are the vertices of a
+24-cell and its dual. **New here:** naming the pieces with our shapes. **Status: proved (counted).**
 
 ## 3. Adjoint: our ∘ₖ inverse, which is a mirror
 
@@ -122,7 +122,7 @@ the core law.
 hypersphere page, the π-turns. There the mirror and the antipode agree. X, Y, Z and H are on it; S and T are not
 (A6). These are the gates Q# marks `adjoint self`.
 
-**Known:** U† = U⁻¹, the quaternion conjugate, the order reversal. **Ours:** that this is our ∘ₖ inverse for every k,
+**Already known:** U† = U⁻¹, the quaternion conjugate, the order reversal. **New here:** that this is our ∘ₖ inverse for every k,
 and the shape reading. **Status: proved.**
 
 ## 4. Controlled: multiply by a corner of the control cube
@@ -146,7 +146,7 @@ corners of the control cube: their projectors never overlap and add to 1, which 
 (P0 + P1)ⁿ (K4). "Control on zero" picks another corner. "Control on a OR b" uses P_a ∘₋₁ P_b =
 P_a + P_b − P_aP_b = 1 − P0 ⊗ P0, our union rule, and it is again a projector (K5).
 
-**Known:** the block form, controlled-on-zero, OR built from projectors. **Ours:** Controlled as "multiply x by a
+**Already known:** the block form, controlled-on-zero, OR built from projectors. **New here:** Controlled as "multiply x by a
 corner projector", and OR as ∘₋₁. **Status: proved.**
 
 ## 5. Why Adjoint and Controlled commute
@@ -165,7 +165,7 @@ Tested one at a time: an oblique projector E (E·E = E, E† ≠ E) still distri
 stops being a gate (D2); half of P1 (Hermitian, but e·e ≠ e) commutes with Adjoint but does not distribute (D3).
 Q#'s control needs both, and that is exactly an orthogonal projector.
 
-**Known:** the commuting is standard. **Ours:** splitting it into the two corner properties. **Status: proved.**
+**Already known:** the commuting is standard. **New here:** splitting it into the two corner properties. **Status: proved.**
 
 ## 6. Controlled and the Hopf circle: testing the hypothesis
 
@@ -192,7 +192,7 @@ sends each fiber to a fiber, keeps the height |q0|² − |q1|², and turns the r
 pole where the control is surely 1, it acts entirely inside one S³ fiber (H7). So "acts on one Hopf fiber" is exactly
 true there and nowhere else.
 
-**Known:** kickback (Cleve, Ekert, Macchiavello and Mosca 1998); the quaternionic Hopf fibration. **Ours:** the S⁴
+**Already known:** kickback (Cleve, Ekert, Macchiavello and Mosca 1998); the quaternionic Hopf fibration. **New here:** the S⁴
 picture of Controlled as a turn about the control axis. **Status: "one fiber" no as stated; kickback and the S⁴ turn
 proved.**
 
@@ -206,13 +206,13 @@ full U(2), the S³ plus its phase circle. That is why Q# keeps track of global p
 *Figure 8. A: turn about x, about y, undo both: a turn about z is left. B: leftover ÷ area goes to 1.*
 
 Rx(a) Ry(b) Rx(−a) Ry(−b) leaves a turn about Z of size a·b (W1: ratio 0.99999 at small sizes). That is the swap rule
-"turn = dial × area" on the Bloch sphere. **Known** (the Lie bracket; it is the trick inside the Solovay–Kitaev
+"turn = dial × area" on the Bloch sphere. **Already known** (the Lie bracket; it is the trick inside the Solovay–Kitaev
 algorithm). **Status: proved.**
 
 **In our law the order cost is exact:** x ∘ₖ y − y ∘ₖ x = k[x, y] (W2). And splitting a Hamiltonian A + B into a
 step of A then a step of B, each of size k, misses the true gate by (k²/2)·|[A, B]| (W3: ratio 1.0000). Read on the
 gate sphere, the step size k is the dial, k² is the sphere's curvature d, and the miss is d times the swap-rule
-commutator. **Known:** first-order Trotter error. **Ours:** that it is the swap rule with d = k². **Status: proved.**
+commutator. **Already known:** first-order Trotter error. **New here:** that it is the swap rule with d = k². **Status: proved.**
 
 ## 8. The k³ and k⁴ error terms: corner terms, not rungs
 
@@ -265,9 +265,9 @@ with a single B has the Bernoulli weights 1/2, 1/12, 0, −1/720 (R1; that is wh
 and that series is exactly the reciprocal of the corner-simplex volumes 1/(n+1)! that gave e on the hypersphere page
 (R2).
 
-**Known:** the descent weights are Solomon's Eulerian idempotent (1968), used for the Magnus expansion by Mielnik and
+**Already known:** the descent weights are Solomon's Eulerian idempotent (1968), used for the Magnus expansion by Mielnik and
 Plebański (1970) and Strichartz (1987); Eulerian numbers as slab volumes go back to Laplace (Stanley 1977); the
-Bernoulli part of BCH is standard. **Ours:** reading the whole error series on the cube (orderings, slabs, corner
+Bernoulli part of BCH is standard. **New here:** reading the whole error series on the cube (orderings, slabs, corner
 simplex). **Status: proved and checked; corner terms yes, rungs no.**
 
 ## 9. Next to the ZX-calculus

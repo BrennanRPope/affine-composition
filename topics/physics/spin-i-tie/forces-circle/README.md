@@ -39,12 +39,12 @@ give more than one bit). The last two are where Pawłowski's proof does its work
 
 ## What's known and what's ours
 
-- **Known:** information causality gives exactly 2√2 for these boxes (Pawłowski et al., Nature 461, 1101, 2009); it
+- **Already known:** information causality gives exactly 2√2 for these boxes (Pawłowski et al., Nature 461, 1101, 2009); it
   also recovers part of the quantum boundary beyond them (Allcock, Brunner, Pawłowski and Scarani, PRA 80, 040103,
   2009). It holds in any theory whose states have an entropy obeying the chain rule and data processing (Al-Safi and
   Short, PRA 84, 042323, 2011). Whether it singles out the whole quantum set is open; it is not known whether the
   "almost quantum" set (Navascués et al. 2015) obeys it. Shannon's uniqueness from the chain rule is Faddeev (1956).
-- **Ours:** the reading in law terms (k = −2 chaining, bit flip as composing with the certain bit) and the exponent scan
+- **New here:** the reading in law terms (k = −2 chaining, bit flip as composing with the certain bit) and the exponent scan
   2^(2 − 1/a). The scan is a simple generalization and may well appear in the literature in some form; I didn't find it.
 
 ## Does it open a lead?

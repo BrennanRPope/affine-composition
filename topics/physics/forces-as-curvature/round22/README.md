@@ -83,8 +83,8 @@
 | de Sitter's event horizon; conformal diagram | **Textbook** | Hawking & Ellis (1973); Gibbons & Hawking (1977) |
 | Geodesics of de Sitter as plane sections; momentum × a fixed | **Textbook** | Hawking & Ellis (1973) |
 | Discrete Maxwell with Whitney forms; 3+1 split | **Textbook** | Whitney 1957; Bossavit (1998) |
-| The conformal factor, light rays and free particles are the law's own operations | **Ours** (from rounds 18–21) | M1, M3, M5 |
-| The law's own field and mesh carry the redshift | **Ours** (a check, textbook in form) | M4 |
+| The conformal factor, light rays and free particles are the law's own operations | **New here** (from rounds 18–21) | M1, M3, M5 |
+| The law's own field and mesh carry the redshift | **New here** (a check, textbook in form) | M4 |
 
 ## What is still open
 

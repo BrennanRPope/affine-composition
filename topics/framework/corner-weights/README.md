@@ -147,7 +147,7 @@ The Lucas thread found that the Lucas weights U_m(k, d) are **known**, and the c
 
 ---
 
-## 6. Known vs ours
+## 6. Already known vs new here
 
 | piece | status |
 |---|---|

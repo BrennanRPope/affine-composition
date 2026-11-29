@@ -60,7 +60,7 @@ If you want your work to merge back cleanly, or to stay readable alongside this 
 - **The naming-collision log:** use the names in [NAMING-COLLISIONS.md](NAMING-COLLISIONS.md), and add a row for any
   new clash.
 - **Assumptions:** every write-up has an Assumptions section, and every claim is marked known or new, in the write-up's
-  own Known vs new section or in the running tally docs/KNOWN-VS-YOURS.md.
+  own Known vs new section or in the running tally docs/KNOWN-VS-NEW.md.
 - **Lean rules:** no `sorry`, standard axioms only (propext, Classical.choice, Quot.sound). `lean-library/build.sh` checks the core library, the CI workflow runs it and every topic's checks on each push, and
   the Mathlib build workflow checks the mathlib edition. [ASSUMPTIONS.md](../ASSUMPTIONS.md) lists which axioms each theorem
   uses.

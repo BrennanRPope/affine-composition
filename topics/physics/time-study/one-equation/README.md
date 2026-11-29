@@ -82,7 +82,7 @@ and what it still takes from outside (bottom right, orange).*
 | O9 | one horizon loop of a mode's helix: lift e^{−E/k_BT}; n loops multiply; average n = 1/(e^{E/k_BT} − 1) | pass, 3 × 10⁻¹⁶ |
 | O10 | E → λE, t → t/λ changes nothing (scales from outside); κ contains G | pass |
 
-## Known and yours
+## Already known vs new here
 
 Quick literature check, Nov 28 (web search; see links).
 
@@ -96,7 +96,7 @@ Quick literature check, Nov 28 (web search; see links).
 | Periodic imaginary time = thermal state | known | KMS condition (Kubo 1957; Martin–Schwinger 1959); Bisognano–Wichmann 1975 |
 | βM = 2S for a black hole | known | Gibbons–Hawking 1977 (Euclidean action) |
 | A mass carries an internal clock at rate mc²/h | known | de Broglie 1924 |
-| Reading all four jobs as the one zero of the law's lift; the helix's axis as −1/k; the Boltzmann factor as one horizon loop of a mode's helix | **yours** (a reading in the law's language) | search found no source that ties these four to one point of one law |
+| Reading all four jobs as the one zero of the law's lift; the helix's axis as −1/k; the Boltzmann factor as one horizon loop of a mode's helix | **new here** (a reading in the law's language) | search found no source that ties these four to one point of one law |
 
 Plainly: every equation on this page is known. What is his is the organisation: the four jobs, the helix and its axis, and where
 mass and energy sit, all read off one equation built from his law, with −1/k as the single point they share.

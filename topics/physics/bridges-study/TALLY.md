@@ -1,6 +1,6 @@
 # Running tally: what the bridges study derives and what it assumes
 
-Kept up to date with each round. Tags follow ../../reviews/dependency-map/assumptions.md: **known** (published), **ours** (a step of ours), **input** (put in by hand). That ledger covers the main path, and ../../KNOWN-VS-YOURS.md covers known-versus-ours across the repo; this one covers derived-versus-assumed in bridges-study/ only.
+Kept up to date with each round. Tags follow ../../reviews/dependency-map/assumptions.md: **known** (published), **ours** (a step of ours), **input** (put in by hand). That ledger covers the main path, and ../../KNOWN-VS-NEW.md covers already-known-versus-new-here across the repo; this one covers derived-versus-assumed in bridges-study/ only.
 
 ## Derived (from the law or the river, with checks)
 

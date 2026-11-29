@@ -210,7 +210,7 @@ open edge of this page.
   larmor_keeps_tilt; drag_coordinate, drag_stack, spinning_bath_drag.
 - Pushed to the repo Nov 25 as a DRAFT. CI runs `checks.py`, and `lean/Precession.lean` is compiled into the library as `FusedAlgebra.Topics.Precession`.
 
-## Known vs ours (summary)
+## Already known vs new here (summary)
 
 | Piece | Status | Source |
 |---|---|---|

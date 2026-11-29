@@ -75,9 +75,9 @@
 | de Sitter is conformally flat (no Weyl curvature) | **Textbook** | Hawking & Ellis (1973) |
 | Dust ball with Λ: Friedmann inside, Schwarzschild–de Sitter outside, edge in free fall | **Textbook** | Oppenheimer & Snyder 1939; with Λ, Nakao 1992, Markovic & Shapiro 2000 |
 | Time-symmetric constraint (scalar curvature = 16πρ + 2Λ); mass (4π/3)ρR³ | **Textbook** | any GR text (Misner–Sharp mass) |
-| Static form = the law's chart placed in 5D | **Ours** (a check of rounds 20–22) | E2 |
-| Matter as the law at a larger dial, q_in − q = 8πρ/3; M = (q_in − q)R³/2 | **Ours** (a restatement) | E4 |
-| The law gives the Ricci part and not the Weyl part; the missing piece is tidal curvature | **Ours** (stated in the law's terms; the facts are textbook) | E1, E5 |
+| Static form = the law's chart placed in 5D | **New here** (a check of rounds 20–22) | E2 |
+| Matter as the law at a larger dial, q_in − q = 8πρ/3; M = (q_in − q)R³/2 | **New here** (a restatement) | E4 |
+| The law gives the Ricci part and not the Weyl part; the missing piece is tidal curvature | **New here** (stated in the law's terms; the facts are textbook) | E1, E5 |
 
 ## What is still open
 

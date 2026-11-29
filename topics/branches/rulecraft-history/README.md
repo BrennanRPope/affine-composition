@@ -47,7 +47,7 @@ width. (c) Two rules with the same target combine to strength a + b − ab.
   nudge toward 1 with strength c (H17). The law's own logarithm, −ln(1 − λ), is a "dose" that simply adds.
 - Full strength (λ = 1, "set it to t") is the absorbing element of ∘₋₁: anything fused with it stays at full strength.
   It is the old page's event horizon, seen from the k = −1 side.
-- **Known versus ours.** Convex combinations and their composition are known. Ours: that every slider rule takes this
+- **Already known vs new here.** Convex combinations and their composition are known. Ours: that every slider rule takes this
   form, and that the same-target family is our law at k = −1, the dial value of `named-functions/` (stick-breaking),
   `bridge-survey/` and the holographic entropy cone.
 
@@ -64,7 +64,7 @@ coloured pieces change. (b) All 120 orders give 120 different outcomes, from 0.4
   that total is shared out among the targets.
 - The shares are **stick-breaking read backward in time**: the last rule takes its λ of the stick, the one before takes
   its λ of what is left, and so on. Later rules get bigger pieces. That is Rulecraft's "history" with an exact size.
-- **Known versus ours.** Stick-breaking (McCloskey 1965; Sethuraman 1994) and exponential smoothing (Brown 1956) are
+- **Already known vs new here.** Stick-breaking (McCloskey 1965; Sethuraman 1994) and exponential smoothing (Brown 1956) are
   known. Ours: the statement "order changes the split, not the total" for rule sequences, and its tie to ∘₋₁.
 
 ## 3. The best order is "sort by target", and orders form a ladder
@@ -86,7 +86,7 @@ Colour is the outcome. Every line goes downhill in colour.
   **½ Σ over pairs λᵢλⱼ (t_later − t_earlier)** (H6), a weighted count of how far the order is from sorted. Small rules
   almost commute; the effect grows like strength squared. This is the commutator term of the Baker–Campbell–Hausdorff
   formula, the same term as the order dial's (`order-dial/`).
-- **Known versus ours.** The exchange argument is the standard tool of scheduling (Smith 1956). Agenda power is well
+- **Already known vs new here.** The exchange argument is the standard tool of scheduling (Smith 1956). Agenda power is well
   studied (Romer and Rosenthal 1978; Ali, Bernheim, Bloedel and Console Battilana, AER 2023, "Who controls the agenda
   controls the legislature"). The plain result "sort by target, strengths never matter for the ends" we did not find
   stated for policy sequences; it is very likely folklore. **Use for the book:** whoever sets the order of a reform
@@ -107,7 +107,7 @@ into a fixed swing.
   if the reforms are interleaved, not run one after the other.
 - **The pendulum.** Two alternating rules end in a 2-cycle whose **swing = λ₁λ₂|t₁ − t₂| / (λ₁ ∘₋₁ λ₂)**: the order gap
   divided by the total pull (H8; P2). Equal strengths λ give λ|t₁ − t₂|/(2 − λ). Policy whiplash has a size.
-- **Known versus ours.** Both are known mathematics (limit cycles of cyclic incremental methods; Trotter). The swing
+- **Already known vs new here.** Both are known mathematics (limit cycles of cyclic incremental methods; Trotter). The swing
   formula as a measure of policy whiplash is our reading.
 
 ## 5. The forbidden middle
@@ -123,7 +123,7 @@ The long-run spread of positions: smooth at 0.25, spiky at 1 − 1/φ ≈ 0.382,
 - Below 1/2 the positions fill in, but not always smoothly: at the golden-ratio strength 1 − 1/φ the spread is singular
   (Erdős 1939; cited, not proved here; H9c only shows the overlaps). Which strengths below 1/2 give smooth spreads is
   still a research question (Solomyak 1995; Hochman 2014; Varjú, JAMS 2019).
-- **Known versus ours.** This exact model is known in opinion dynamics ("stubborn leaders"; Proskurnikov and Tempo's
+- **Already known vs new here.** This exact model is known in opinion dynamics ("stubborn leaders"; Proskurnikov and Tempo's
   tutorial, arXiv 1801.06719; Cao and Cortez, SIAM J. Appl. Dyn. Syst. 2025) and in machine learning, where constant-step
   SGD on a 1-D quadratic has a Cantor-set spread (Camuto et al., arXiv 2106.04881). The `measure-probability/` page closed
   Bernoulli convolutions as "nothing beyond the generic product"; that stands for the algebra. Ours here is only the
@@ -152,7 +152,7 @@ as the notes say of citations and age). Then:
 - The surviving share of the start is ∏(1 − λₙ) = 1 − (∘₋₁ fold of all strengths); it goes to 0 exactly when Σλₙ
   diverges (H12, P4).
 - **A sunset resets the count n**, so it is the one device that moves a society from lock-in back toward a thermostat.
-- **Known versus ours.** The thresholds are the Robbins–Monro conditions (1951) of stochastic approximation; the urn is
+- **Already known vs new here.** The thresholds are the Robbins–Monro conditions (1951) of stochastic approximation; the urn is
   Pólya's. Ours: reading decision gravity as this exponent. A pending suggestion in the Rulecraft notes proposes testing
   decision gravity as "a hypothesis with unknown powers"; this gives that power two meaningful thresholds to test
   against. The letter α is Polyak and Juditsky's; it is not added to our dial list.
@@ -185,7 +185,7 @@ full-strength rules sit on the edge at infinity.
 - So a slider whose rules are all "odds" moves between two fixed ends (Δ > 0, like Bayesian updates, which commute) has
   **no history at all**; history appears exactly when rules with different anchors are mixed. Δ < 0 rules have no anchor
   and cannot keep a bounded slider; they fit a slider that is a circle.
-- **Known versus ours.** Möbius maps commute exactly when they share fixed points, and are sorted into hyperbolic,
+- **Already known vs new here.** Möbius maps commute exactly when they share fixed points, and are sorted into hyperbolic,
   parabolic and elliptic by the same discriminant: textbook. Ours: that our curvature reading Δ is the anchor count,
   and what that means for a society's rules.
 

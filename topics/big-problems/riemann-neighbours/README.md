@@ -196,9 +196,9 @@ The rule for who counts as a neighbour: same layer and same shape of statement (
 
 ## Known vs new
 
-**Known:** every theorem named in Pass 2, with its authors; the Bass and Bartholdi formulas; Hilbert–Pólya; the Davenport–Heilbronn zero; the observation that proved RH-analogues all come from a spectral or positivity interpretation (this is a standard theme, for example in Sarnak's and Connes's surveys).
+**Already known:** every theorem named in Pass 2, with its authors; the Bass and Bartholdi formulas; Hilbert–Pólya; the Davenport–Heilbronn zero; the observation that proved RH-analogues all come from a spectral or positivity interpretation (this is a standard theme, for example in Sarnak's and Connes's surveys).
 
-**Ours:** the computations in this folder; saying all four proved cases on one k̂ ruler; checking the Lee–Yang coupling and Bartholdi weight against our dials (the first is k on each edge, the second is the d dial); the Mathlib inventory against our dial point; the neighbours-table format for the map.
+**New here:** the computations in this folder; saying all four proved cases on one k̂ ruler; checking the Lee–Yang coupling and Bartholdi weight against our dials (the first is k on each edge, the second is the d dial); the Mathlib inventory against our dial point; the neighbours-table format for the map.
 
 ## How to rerun
 

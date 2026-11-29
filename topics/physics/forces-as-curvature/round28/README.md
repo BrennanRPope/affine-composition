@@ -61,8 +61,8 @@ Round 27 left one open, testable item: if matter's resting slices must be the la
 | Einstein–Cartan's spin–torsion coupling | **Textbook** | Kibble 1961; Sciama 1962; Hehl, von der Heyde, Kerlick and Nester, Rev. Mod. Phys. 48, 393 (1976) |
 | Torsion of the Cartan–Schouten family; f = 0, 2 flat, f = 1 Levi-Civita | **Textbook** | Cartan and Schouten 1926 |
 | Laboratory torsion bounds of order 10⁻³¹ GeV | **Textbook** (measured) | Kostelecký, Russell and Tasson, Phys. Rev. Lett. 100, 111102 (2008) |
-| The law's dial on each slicing is q = k/a², any sign; closed space needs an added premise | **Ours** (bookkeeping) | |
-| The law's twist is curvature, not torsion, so C4 has no coupling to fix | **Ours** (bookkeeping) | |
+| The law's dial on each slicing is q = k/a², any sign; closed space needs an added premise | **New here** (bookkeeping) | |
+| The law's twist is curvature, not torsion, so C4 has no coupling to fix | **New here** (bookkeeping) | |
 
 ## What this doesn't do
 

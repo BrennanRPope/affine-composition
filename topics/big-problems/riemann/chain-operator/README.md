@@ -78,7 +78,7 @@ the same zeros rather than making them drum notes.
 - `figures/figA_chain_operator.png`: A, |det(1 ∓ L_s)| along Re s = 1/4, dipping at γₙ/2;
   B, along Re s = 1/2, dipping at the drum notes; C, the two kinds of zeros in the s-plane.
 
-## Known vs ours
+## Already known vs new here
 
 Known: all of the mathematics. Mayer, Bull. AMS 25 (1991) (det(1 − L_s²) = Selberg zeta);
 Lewis and Zagier, Annals 153 (2001); Efrat (1993); Selberg and Hejhal (zeros at ρ/2 from the

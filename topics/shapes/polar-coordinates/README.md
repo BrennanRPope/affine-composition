@@ -36,8 +36,8 @@ grid. So the Cartesian look was not an accident of drawing; it is the cube's own
 three-ray grid (the tropical line), the hexagon brings the braid arrangement (uᵢ = 0 and u₁ = u₂). Each ray
 is perpendicular to an edge of the shape above it.
 
-**Known:** amoebas (Gelfand–Kapranov–Zelevinsky 1994), tropical hypersurfaces, normal fans (each shape's
-grid is its normal fan). **Ours:** reading Brennan's observation through this, and the cube as the Newton
+**Already known:** amoebas (Gelfand–Kapranov–Zelevinsky 1994), tropical hypersurfaces, normal fans (each shape's
+grid is its normal fan). **New here:** reading Brennan's observation through this, and the cube as the Newton
 polytope of the box coordinate.
 
 ---
@@ -55,7 +55,7 @@ the box side 1 + ka is a length, and its logarithm is "log-radius". The composit
 log(1 + a₁∘a₂∘…∘aₙ) = u₁ + … + uₙ (check A3), is the sum of the radii: that sum is the direction that will
 turn out to be the simplex.
 
-**Known:** the logarithm of the multiplicative formal group law. **Ours:** nothing new here; this is the
+**Already known:** the logarithm of the multiplicative formal group law. **New here:** nothing new here; this is the
 foundation the rest stands on.
 
 ---
@@ -83,8 +83,8 @@ trace² − 4·det is exactly a²(k² − 4d)):
 So in a many-dimensional polar system each axis carries its own (k, d), and that choice says whether the axis
 is a radial direction or an angular one.
 
-**Known:** the three kinds of plane numbers and their polar forms (Yaglom, *Complex Numbers in Geometry*,
-1968); the (k, d) family is exactly Coleman–McGuinness 1991. **Ours:** the reading "d picks angle or radius
+**Already known:** the three kinds of plane numbers and their polar forms (Yaglom, *Complex Numbers in Geometry*,
+1968); the (k, d) family is exactly Coleman–McGuinness 1991. **New here:** the reading "d picks angle or radius
 per axis" inside our framework.
 
 ---
@@ -108,7 +108,7 @@ fill:
 
 In both, the angles are a torus and they never change what shape you are in. Only the radial part does.
 
-**Known:** action-angle coordinates; the logarithm map of a torus; Hopf coordinates.
+**Already known:** action-angle coordinates; the logarithm map of a torus; Hopf coordinates.
 
 ---
 
@@ -130,8 +130,8 @@ This is where "switching shapes" lives: the radial part is a choice of shape, th
 For a smooth shape like these, corners ↔ charts ↔ fixed points, which is why our P¹×P¹ gluing had exactly
 four charts.
 
-**Known:** moment maps and Delzant's theorem (Atiyah; Guillemin–Sternberg 1982; Delzant 1988).
-**Ours:** the match with our tesseract corners and ToricCharts.lean.
+**Already known:** moment maps and Delzant's theorem (Atiyah; Guillemin–Sternberg 1982; Delzant 1988).
+**New here:** the match with our tesseract corners and ToricCharts.lean.
 
 ---
 
@@ -153,8 +153,8 @@ Multiplying polynomials adds their shapes (Minkowski sum: corner by corner, ever
 The cube's polynomial is our box coordinate, so composing with ∘ is the same act as stacking segments into
 a cube (check D2).
 
-**Known:** Newton polytopes and Ostrowski's theorem; Loday's associahedron (2004); Postnikov,
-*Permutohedra, associahedra, and beyond* (2009). **Ours:** the cube as Newt(1 + a∘b∘c).
+**Already known:** Newton polytopes and Ostrowski's theorem; Loday's associahedron (2004); Postnikov,
+*Permutohedra, associahedra, and beyond* (2009). **New here:** the cube as Newt(1 + a∘b∘c).
 
 ---
 
@@ -184,9 +184,9 @@ formula with different weights.
 vertex count jumps only when a weight starts or stops being zero: simplex (3) → 5 → associahedron (5) → 6 →
 permutohedron (6) → cube (4).*
 
-**Known:** generalized permutohedra, their y and z coordinates and the Möbius inversion between them
+**Already known:** generalized permutohedra, their y and z coordinates and the Möbius inversion between them
 (Postnikov 2009, sections 6 and 9); they are the same as polymatroids and as cores of convex cooperative games.
-**Ours:** identifying y with our tesseract corner coordinates and z with our box coordinates, so one piece of
+**New here:** identifying y with our tesseract corner coordinates and z with our box coordinates, so one piece of
 our code (`zeta` / `mobius`) runs both the point side and the shape side.
 
 ---
@@ -204,13 +204,13 @@ exp of a soft maximum of log|uᵢ| at temperature 1/p (check H1), and p → ∞ 
 becomes a max (check H2). That is the same limit as the Maslov dequantization page (∘ₖ with ⊕ₖ is a semiring at
 every k).
 
-**Known:** p-norm balls (Lamé curves / superellipses); log-sum-exp → max. **Ours:** linking the ℓp dial to our
+**Already known:** p-norm balls (Lamé curves / superellipses); log-sum-exp → max. **New here:** linking the ℓp dial to our
 Maslov result.
 
 **Where the cross-polytope sits.** It is not in the family of section 6: its edges point along eᵢ + eⱼ, which is
 not a type-A direction (check G2). It does sit in the *signed* version of the family, where both the cube's
 edges (eᵢ) and the cross-polytope's (eᵢ ± eⱼ) are allowed (check G1). In our language, signs are the flip
-φ (u ↦ −u). **Known:** Ardila–Castillo–Eur–Postnikov, *Coxeter submodular functions and deformations of
+φ (u ↦ −u). **Already known:** Ardila–Castillo–Eur–Postnikov, *Coxeter submodular functions and deformations of
 Coxeter permutahedra* (Adv. Math. 2020): for type B the cube and the cross-polytope are both weight polytopes,
 so both live in the type-B family.
 
@@ -229,7 +229,7 @@ check F2). In log-radius coordinates it is one simplex for every k, of size log(
 k-dial's cube-to-simplex switch is not a change of shape at all once you use the right coordinates. The cube
 is the simplex pushed off to infinity.
 
-**Ours** (the budget region is from the beyond-the-cube folder; the log-radius reading is new here).
+**New here** (the budget region is from the beyond-the-cube folder; the log-radius reading is new here).
 
 ---
 

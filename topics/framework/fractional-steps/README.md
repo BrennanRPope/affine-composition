@@ -77,7 +77,7 @@ to a time rescaling, and F_t = α⁻¹(α + t) is the only flow. (The same argum
 
 ## What is known and what is ours
 
-**Known.**
+**Already known.**
 - Embeddability and its test on the rate function: Karlin and McGregor (1968); necessary conditions: Grey
   (1975); fractional iterates of generating functions and embedding: Goryainov (1993, 2002).
 - The same question for distributions is infinite divisibility, and for Markov chains it is Kingman's
@@ -90,7 +90,7 @@ to a time rescaling, and F_t = α⁻¹(α + t) is the only flow. (The same argum
 - Linear-fractional (Möbius) offspring laws *do* embed. So "critical" alone does not forbid a continuous
   clock; the Poisson shape does.
 
-**Ours (as far as we found; not seen in the sources we read).**
+**New here (as far as we found; not seen in the sources we read).**
 - The verdict for the critical Poisson(1) case: not embeddable, with the explicit witness u₃ = −0.2506.
 - No rational step works either: every fractional step tested, including all unit fractions tried, gives a
   negative chance.

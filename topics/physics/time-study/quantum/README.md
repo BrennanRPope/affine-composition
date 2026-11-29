@@ -43,7 +43,7 @@ setting stays exactly on the circle and lands on e^(−iET) (green star). B: the
 *qu3. A: one rate pattern drives both the wave's twist and the quantum phase. B: the phase gap between two quantum clocks in a
 passing wave, in millionths of a radian, growing and shrinking with the wave.*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -51,4 +51,4 @@ passing wave, in millionths of a radian, growing and shrinking with the wave.*
 | Cayley / Crank–Nicolson steps are exactly unitary | known | Cayley 1846; Crank–Nicolson 1947 |
 | Wick rotation | known | Wick 1954 |
 | Gravity in quantum phase; gravitational-wave phase in atom interferometers | known | Colella–Overhauser–Werner 1975; Dimopoulos–Graham–Hogan–Kasevich 2008 |
-| One rung-1 chain carrying both the wave's twist and quantum phase through the same i; plain-law drift as the probability angle | **yours** (a reading; not lit-checked) | Brennan's chain, tested here |
+| One rung-1 chain carrying both the wave's twist and quantum phase through the same i; plain-law drift as the probability angle | **new here** (a reading; not lit-checked) | Brennan's chain, tested here |

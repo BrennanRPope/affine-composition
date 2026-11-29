@@ -112,8 +112,8 @@ One nuance worth keeping: with real light quarks the tube breaks (a quark–anti
 | String breaking at about 1.1–1.25 fm | Bali et al. (SESAM) 2005 | No |
 | **Carrier mass² = Δ/4 = minus our curvature reading; massless forces on the border Δ = 0** | | **Placement, ours** |
 | **Raychaudhuri's equation is our law with k = 0, d = K** | (the Riccati form is known) | **Placement, ours** |
-| **Same reading Δ: gap on the circle side (Yang–Mills page), screening on the line side (here)** | | **Ours (framing)** |
-| **One reading D_eff for all three behaviours; two dials plus a keep/end switch** | the pieces are known | **Ours (framing)** |
+| **Same reading Δ: gap on the circle side (Yang–Mills page), screening on the line side (here)** | | **New here (framing)** |
+| **One reading D_eff for all three behaviours; two dials plus a keep/end switch** | the pieces are known | **New here (framing)** |
 
 Brennan's two-dial guess, checked: right. The weak force's reach is a mass; the quark force's reach is a geometry of the flux (one open direction). In the best-known model they share the mass, and Fradkin–Shenker says the two regimes can be smoothly connected, so "two dials with a link" is the fair description, not "one dial".
 

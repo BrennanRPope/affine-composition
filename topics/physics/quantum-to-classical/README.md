@@ -152,7 +152,7 @@ Karvounarakis and Tannen, PODS 2007): compute one polynomial over the paths and 
 
 ## 7. Scorecard
 
-![Scorecard table: ten questions with answers and whether each piece is known or ours](figures/fig9-scorecard.png)
+![Scorecard table: ten questions with answers and whether each piece is already known vs new here](figures/fig9-scorecard.png)
 
 ## Known work used
 

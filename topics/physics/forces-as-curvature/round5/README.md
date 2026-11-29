@@ -41,8 +41,8 @@ Why the group space and not CP²: Witten's minimal choice for SU(3) is the 4D sp
 | C_A = 3 measured in four-jet events | **Measured** | ALEPH, OPAL (Stenzel, hep-ex/0410064) |
 | 11 dimensions minimum for all three forces; no left-handed matter in plain Kaluza–Klein | **Textbook** | Witten, Nucl. Phys. B 186, 412 (1981) |
 | Net handedness of massless matter fixed by an index that the hidden space's symmetries force to zero | **Textbook** | Witten, in *Shelter Island II* (1983); Atiyah and Hirzebruch (1970) |
-| One chain of our law carrying gravity, light, SU(2) and SU(3) as loops on one ring | **Ours** (a reading) | |
-| The k·ab term read as the twist of the hidden space, and C_A read as its curvature | **Ours as a reading**; the formulas are textbook | |
+| One chain of our law carrying gravity, light, SU(2) and SU(3) as loops on one ring | **New here** (a reading) | |
+| The k·ab term read as the twist of the hidden space, and C_A read as its curvature | **New here as a reading**; the formulas are textbook | |
 
 Nothing here goes beyond GR plus the Standard Model's forces. Every match is a match because the textbook theory matches.
 

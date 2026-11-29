@@ -59,8 +59,8 @@ it once more, at P(a) = (a, a²)/(1 + ka + da²), so the slope a labels every po
   famous wall −1/k is one of the two asymptotes (the other is a = ∞). Relativity (0, −1/c²) and probability
   (k = −1, wall at certainty a = 1) are hyperbolas; the circle needs d or an imaginary k.
 
-**Known:** the group law on a conic by chords (classical; a modern account is Lemmermeyer, "Conics, a poor man's
-elliptic curves", 2003), and the plane law with its discriminant (Coleman and McGuinness 1991). **Ours:** the one
+**Already known:** the group law on a conic by chords (classical; a modern account is Lemmermeyer, "Conics, a poor man's
+elliptic curves", 2003), and the plane law with its discriminant (Coleman and McGuinness 1991). **New here:** the one
 conic per dial setting, x² + kxy + dy² = y, whose chord rule is our law with the walls at infinity. It is the kind of
 fact that may be folklore, so treat it as a clean statement, not a discovery. **Verdict: a real bridge.** It answers
 the question directly: the dial plane is a map of the conics.
@@ -86,8 +86,8 @@ X² + (d − k²/4)Y². Its levels 1, 0 and −1 give every conic centred at the
   asymptotes of the unit hyperbola, the light cone of relativity (B5).
 - **Size −1:** nothing real for Δ ≤ 0 (an "imaginary ellipse"); the other hyperbola for Δ > 0.
 
-**Known:** Yaglom's three kinds of plane numbers and their zero divisors (Yaglom, *Complex Numbers in Geometry*, 1968).
-**Ours:** the full 3 × 3 placement with the walls as the size-0 level. **Verdict: unifies; every degenerate conic has
+**Already known:** Yaglom's three kinds of plane numbers and their zero divisors (Yaglom, *Complex Numbers in Geometry*, 1968).
+**New here:** the full 3 × 3 placement with the walls as the size-0 level. **Verdict: unifies; every degenerate conic has
 a fixed home.**
 
 ## 3. Cayley–Klein: literal for one line, not for the whole geometry
@@ -126,8 +126,8 @@ same plane, with the same circles. A hyperbola gives it only with both branches 
 So the curvature dial picks **one** Cayley–Klein measure, the one on a line. The nine plane geometries need two such
 choices (distance and angle), which the Cayley–Klein page already showed a single scalar law can't carry.
 
-**Known:** Cayley 1859, Klein 1871, Beltrami 1868, Hilbert 1895; absolutes of the nine geometries (Yaglom 1979;
-Struve and Struve 2004). **Ours:** walls = absolute points, ruler = Cayley's distance, stated for our law.
+**Already known:** Cayley 1859, Klein 1871, Beltrami 1868, Hilbert 1895; absolutes of the nine geometries (Yaglom 1979;
+Struve and Struve 2004). **New here:** walls = absolute points, ruler = Cayley's distance, stated for our law.
 **Verdict: a precise version of the hunch, with one correction.**
 
 ## 4. Is the dial the eccentricity? No. It is the affine curvature.
@@ -147,8 +147,8 @@ momentum; energy picks the type.*
   **2^(4/3) · (−Δ/4), with −Δ/4 = d − k²/4, sign and size, smoothly through the parabola** (D1, eight dials, two points each).
   So the dial is a curvature after all, just not the ordinary one.
 
-**Known:** constant affine curvature of conics and its sign (Blaschke 1923; Nomizu and Sasaki, *Affine Differential
-Geometry*, 1994); Kepler, Hamilton's hodograph, Milnor 1983. **Ours:** that this curvature is exactly −Δ/4 of our form.
+**Already known:** constant affine curvature of conics and its sign (Blaschke 1923; Nomizu and Sasaki, *Affine Differential
+Geometry*, 1994); Kepler, Hamilton's hodograph, Milnor 1983. **New here:** that this curvature is exactly −Δ/4 of our form.
 **Verdict: a lead worth following** (section 6).
 
 ## 5. The other dials touch the conics once
@@ -167,7 +167,7 @@ p = 2. On the cubic-form dial (the shape dial), every conic is the same round en
 - **Cubic-form dial** (Benzécri's space): ellipse, parabola and hyperbola are all one point, the round end where the Pick
   cubic form vanishes (Pick–Berwald). The other end is the triangle.
 
-**Known:** all of it. **Ours:** the placement. **Verdict: unifies; no new lead from these three.**
+**Already known:** all of it. **New here:** the placement. **Verdict: unifies; no new lead from these three.**
 
 ## 6. Does this open a lead?
 

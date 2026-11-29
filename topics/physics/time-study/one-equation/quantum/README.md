@@ -44,7 +44,7 @@ Boltzmann curve (green).*
 | Q6 | half a Euclidean loop maps Z → −Z, the mirror across the horizon | pass (symbolic) |
 | Q7 | measured from −1/k: law = multiplying, superposition = adding | pass (symbolic) |
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -53,7 +53,7 @@ Boltzmann curve (green).*
 | Interference from adding amplitudes | known | standard quantum mechanics |
 | Horizon pair state, far side traced out → thermal at Hawking/Unruh T | known | Unruh 1976; Israel 1976 (thermofield double) |
 | Half a Euclidean turn maps one side of a horizon to the other | known | Bisognano–Wichmann 1975 |
-| Reading all three through the one equation with −1/k as the shared centre: closing the helix, adding from −1/k, and the far side as half a turn round −1/k | **yours** (a reading) | tested here; not lit-checked beyond the pieces above |
+| Reading all three through the one equation with −1/k as the shared centre: closing the helix, adding from −1/k, and the far side as half a turn round −1/k | **new here** (a reading) | tested here; not lit-checked beyond the pieces above |
 
 Every result here is known quantum physics, reproduced from the one equation. What's his is that they all read off the same
 picture: the helix round the axis −1/k.

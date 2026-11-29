@@ -105,9 +105,9 @@ to r = 1/2 and part after it. Right: past 1/2, how many deep pieces pile up at e
 - **Where it breaks:** the gap between the two pieces is 1 − 2r (A3). Below 1/2 the box count matches D (0.5000 at
   r = 1/4, 0.757 at r = 0.4; A4). Above 1/2 the set is the whole segment. Its box slope is 1, while Moran gives 1.357 at
   r = 0.6 (A5).
-- **Known:** Moran (1946) for the equation; Hutchinson (1981) for the open set condition, under which D is the
+- **Already known:** Moran (1946) for the equation; Hutchinson (1981) for the open set condition, under which D is the
   Hausdorff dimension. That condition fails exactly past r = 1/2 here.
-- **Ours:** nothing beyond the placement. The other piece counts slide the same way (B1, B2): Sierpinski log 3/log 2,
+- **New here:** nothing beyond the placement. The other piece counts slide the same way (B1, B2): Sierpinski log 3/log 2,
   Koch log 4/log 3, the n-cube's D = n log 2/log(1/r).
 - **Verdict: known structure, correctly sorted.** The interesting part is past 1/2, where the set stops changing but
   its natural measure doesn't (section N4).
@@ -129,7 +129,7 @@ though (1/r)ᴰ = 2 still holds as a number.*
   `half_join_stick` read as Moran. Three 1/3-boxes (2 at 1/8) make 8 at 1/8, D = 1 (`third_join_stick`). A 1/2-box and
   a 3/2-box make a square (`half_and_three_halves`). Checks L6, L7. At unequal ratios the product isn't self-similar,
   so this reading needs a common ratio.
-- **Ours (a reading, checked):** the **Moran box**. Give a box of dimension D the side 1/r. Then (1/r)ᴰ = N exactly
+- **New here (a reading, checked):** the **Moran box**. Give a box of dimension D the side 1/r. Then (1/r)ᴰ = N exactly
   (L4). Its layer series Σ C(D, k)(1/r − 1)ᵏ converges only for r ≥ 1/2. At the Cantor ratio the terms grow like 2ᵏ
   (L5). So the corner-layer picture of a self-similar set works on the overlap side of the dial and fails on the
   dust side. The convergence fact is Newton's and Abel's; the reading is ours.
@@ -144,11 +144,11 @@ though (1/r)ᴰ = 2 still holds as a number.*
 dimension it stays at 1/N (blue). Right: turning one piece alone keeps the two weights on the simplex (they add to 1)
 and trades weight between them.*
 
-- **Known (orange):** a weight w gives w(t ∘_w u) = (wt) ∘₁ (wu). This is `circK_scale` in Base, used as
+- **Already known (orange):** a weight w gives w(t ∘_w u) = (wt) ∘₁ (wu). This is `circK_scale` in Base, used as
   `ZoomDial.zoom_is_twist` and `SizeDialResidual.weight_is_twist` (W1). The weights rᵢᴰ are the natural measure of the
   set. Moran's equation says the free energy is zero: Bowen's equation (1979), the soft maximum of log rᵢ at
   temperature 1/D is exactly 0 (W5).
-- **Ours (blue):** three readings, all checked.
+- **New here (blue):** three readings, all checked.
   - **Uniform turning freezes k.** At the Moran dimension every piece weighs rᴰ = 1/N whatever r is (W2, 90 settings).
     So the uniform r dial moves only the reading D. The weight that acts as k never moves.
   - **At a fixed s, rˢ is k.** Only when the exponent is held at a trial value s does turning r move the weight (W3).
@@ -180,9 +180,9 @@ uniform-ratio measure are Rényi entropies divided by log(1/r). Natural weights 
   weights pᵢ = rᵢᴰ make every D_q equal D (K5). With unequal ratios the multifractal formalism takes over:
   Σ pᵢ^q rᵢ^(−τ) = 1, τ(0) = −D, τ′(1) = the information dimension (K6, Cawley–Mauldin 1992). The repo's Rényi law
   (group 23) is proved; the multifractal law between is not, so this is plausible.
-- **Known:** Kraft (1949), McMillan (1956); Moran (1946); Hentschel–Procaccia (1983), Halsey et al. (1986),
+- **Already known:** Kraft (1949), McMillan (1956); Moran (1946); Hentschel–Procaccia (1983), Halsey et al. (1986),
   Cawley–Mauldin (1992).
-- **Ours:** the one statement that holds `kraft_one` and `wall_every_depth` both. Not found stated in my search (queries
+- **New here:** the one statement that holds `kraft_one` and `wall_every_depth` both. Not found stated in my search (queries
   below); it is close to folklore, since a prefix code is a self-similar tree.
 - **Verdict: worth adding to Lean.** It is small, it joins two proved modules, and it costs little.
 
@@ -203,7 +203,7 @@ first stop at β = 3 is Stefan–Boltzmann's 7/8. Dotted lines join the stops; b
   Σ (1 − m[m | n]) n^(−s) = (1 − m^(1−s)) ζ(s), so m = 2 is η (G4).
 - **Where it breaks:** only r = 1/2, 1/3, 1/4, ... count anything. Between them the integral identity still holds, but
   no occupancy rule gives it. Hence partly.
-- **Known:** Gentile (1940) for the statistics; the 7/8 is textbook. **Ours:** the ratio form 1 − (m + 1)^(−β). It is a
+- **Already known:** Gentile (1940) for the statistics; the 7/8 is textbook. **New here:** the ratio form 1 − (m + 1)^(−β). It is a
   two-line consequence, and I did not find it stated in my search.
 - **Verdict: modest.** It tells you the 7/8 is one stop on a ladder of ratios. That is honest and small. Where the
   growth degree meets r is exactly here: the doubling weight 2^(−β) is ratio 1/2 at D = β (`ZoomDial.halving_weight`).
@@ -220,7 +220,7 @@ first stop at β = 3 is Stefan–Boltzmann's 7/8. Dotted lines join the stops; b
 - **The clock is d in disguise for ρ:** ρ = (ln r)/3 equals the plane law's ρ = 1/3 − 4d/(3k²) at d = k²(1 − ln r)/4,
   for every k (T1; `newton-g/` check P8 has the case k = 1). The parabola d = k²/4 gives ρ = 0 for every clock, the only
   clock-free value (T2; newton-g Q4). Group 63 (two-loop flows) is therefore the curvature dial in disguise.
-- **Known:** the renormalization-group fact that ρ = b₁/b₀² depends on the unit of RG time. **Ours:** already in
+- **Already known:** the renormalization-group fact that ρ = b₁/b₀² depends on the unit of RG time. **New here:** already in
   `newton-g/` §7.3. This survey only sorts it.
 - **Verdict: no new lead.** The fractional rungs and height flow use no similarity ratio of their own.
 

@@ -62,12 +62,12 @@ Z_n(β) = Σ φ^(−β) over the chain's 2^n states. Each Z_n is divided by its 
 zeros are found by Newton's method started at 3/2 + iγ. Chain length here is a setting, not a
 dial; the smoothing is the same idea as the smoothing function on each spin, applied to length.
 
-## Known vs ours
+## Already known vs new here
 
-**Known.** Knauf's chain and its link to ζ(β−1)/ζ(β) (Knauf 1993, 1998; Contucci–Knauf 1997);
+**Already known.** Knauf's chain and its link to ζ(β−1)/ζ(β) (Knauf 1993, 1998; Contucci–Knauf 1997);
 Knauf's reduction of RH to spectra of the chain's operators; Cesàro-style averaging as a way to
 tame sequences that don't converge (classical).
-**Ours (numerical, n ≤ 33).** The wobble measurement (knauf-field); that averaging over length cuts
+**New here (numerical, n ≤ 33).** The wobble measurement (knauf-field); that averaging over length cuts
 it about 4× at a fixed window and about 10× with a growing one; the U-shaped window curve; the
 swing law (turn per length ≈ 0.05 × height); the streaming count of long chains.
 

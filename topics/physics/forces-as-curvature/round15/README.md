@@ -61,11 +61,11 @@ How it's computed:
 | Piece | Status | Who |
 |---|---|---|
 | Composing two boosts gives a boost and a Thomas–Wigner rotation | **Textbook** | Thomas 1926; Wigner 1939 |
-| Möbius addition (our law at q = −1) and its gyration reproduce exactly that composition | **Known** | Ungar (gyrovector spaces), e.g. Ungar 2008 |
+| Möbius addition (our law at q = −1) and its gyration reproduce exactly that composition | **Already known** | Ungar (gyrovector spaces), e.g. Ungar 2008 |
 | That this holds on Regge's glued slabs, hinge by hinge and over pieces, and that the twist is second order there | **Checked here** (expected from the above) | |
 | De Sitter: a = cosh(t √(Λ/3)), horizon √(3/Λ) | **Textbook** | de Sitter 1917 |
-| The fused shift a ↦ 1 + k a and its absorbing centre | **Ours** (riemann/round8, in Lean) | |
-| Reading de Sitter's growth as one shift step run forward plus its inverse run; the bounce as their balance; −1/k's size as de Sitter's length; the slabs leaving the shift at pieces ≈ 1/k | **Ours** (a reading, checked numerically) | |
+| The fused shift a ↦ 1 + k a and its absorbing centre | **New here** (riemann/round8, in Lean) | |
+| Reading de Sitter's growth as one shift step run forward plus its inverse run; the bounce as their balance; −1/k's size as de Sitter's length; the slabs leaving the shift at pieces ≈ 1/k | **New here** (a reading, checked numerically) | |
 
 ## Caveats
 

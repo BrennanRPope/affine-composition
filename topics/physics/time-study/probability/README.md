@@ -46,7 +46,7 @@ energy ≥ 0, so positive energy allows it; outside, some observer sees negative
 | P3 | Massless scalar and light at c give T ∝ kk: only a, b = c = 0 | pass |
 | P4 | Light riding along keeps probability 1 (max error 4.4e-16) | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -55,6 +55,6 @@ energy ≥ 0, so positive energy allows it; outside, some observer sees negative
 | Massless plane waves are null dust, T ∝ kk | known | textbook (null dust; Bonnor, Synge) |
 | Vacuum = balanced for every observer | known | Baez–Bunn 2005 |
 | GW and light travel together | known, observed | GW170817 (LIGO/Virgo, Fermi, 2017) |
-| Probability = 1 through the chain as the balance input | **his reading, tested: it isn't the input** | KNOWN-VS-YOURS U18 |
+| Probability = 1 through the chain as the balance input | **his reading, tested: it isn't the input** | tally U18 |
 
 Not a unification. No new dial: d = +1 is one of the seven (k, d, p, t, r, q, s).

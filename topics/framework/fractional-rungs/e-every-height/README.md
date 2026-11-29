@@ -86,10 +86,10 @@ Each line: what swapping in the height-s version means, whether it is real or a 
 
 ![survey leads](figures/f5_survey_leads.png)
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** regular iteration of e^x − 1 (Szekeres 1958, Écalle, Lévy 1928), divergence of the formal fractional iterates (Baker; Szekeres 1963), Julia's iterative logarithm and its divergent series (Erdős–Jabotinsky 1960), extended Fatou parametrizations, Tsallis q-logarithm and q-product (Tsallis 1988, Borges 2004), resurgence and renormalons.
-- **Ours:** e_s = 1 + E^s(1) from the n-cube build and its 1/n error law; the hypernatural logarithm as a named family with bend −s, the composition law, and ln_s(XY) = (ln_s X) +⁽¹⁻ˢ⁾ (ln_s Y); applying the entire-in-s argument to e_s and its Taylor coefficients; the comparison with Tsallis; the survey readings (entropy family, running-coupling reading, 2π question, Poisson floor).
+- **Already known:** regular iteration of e^x − 1 (Szekeres 1958, Écalle, Lévy 1928), divergence of the formal fractional iterates (Baker; Szekeres 1963), Julia's iterative logarithm and its divergent series (Erdős–Jabotinsky 1960), extended Fatou parametrizations, Tsallis q-logarithm and q-product (Tsallis 1988, Borges 2004), resurgence and renormalons.
+- **New here:** e_s = 1 + E^s(1) from the n-cube build and its 1/n error law; the hypernatural logarithm as a named family with bend −s, the composition law, and ln_s(XY) = (ln_s X) +⁽¹⁻ˢ⁾ (ln_s Y); applying the entire-in-s argument to e_s and its Taylor coefficients; the comparison with Tsallis; the survey readings (entropy family, running-coupling reading, 2π question, Poisson floor).
 - **Not done:** no Lean (the integer-height identities are already covered by `../lean/` and the e page); item 3 is unchecked.
 
 ## Files

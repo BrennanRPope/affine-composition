@@ -59,7 +59,7 @@ Round 18 found that at q = +1 the law is the 3-sphere's group product taken symm
 | Thomas–Wigner rotation and its angle | **Textbook** | Thomas 1926; Wigner 1939 |
 | The Milne form of flat spacetime | **Textbook** | Milne 1935 |
 | S³ and H³ as compact and non-compact partners, Spin(4) and Spin(1,3) | **Textbook** | symmetric spaces (Helgason) |
-| This law with one dial, read at both signs, as both groups under rounds 13 and 18's placements | **Ours** (computed, but a direct consequence of the textbook items) | H1, H4 |
+| This law with one dial, read at both signs, as both groups under rounds 13 and 18's placements | **New here** (computed, but a direct consequence of the textbook items) | H1, H4 |
 
 ## What is still open
 

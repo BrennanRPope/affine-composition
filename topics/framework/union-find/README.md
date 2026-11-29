@@ -158,11 +158,11 @@ So union-find narrows the Riemann search to one kind of construction but makes n
 | Union-find cost O(α(n)), and that it is tight | Known | Tarjan, J. ACM 22 (1975) 215; Tarjan and van Leeuwen, J. ACM 31 (1984) 245; Fredman and Saks, STOC 1989 |
 | The inverse hierarchy α_k | Known | Seidel and Sharir, SIAM J. Comput. 34 (2005) 515 |
 | A(n, m) = 2[n](m + 3) − 3 | Known | Ackermann–Péter; standard |
-| A(n, m) = fused_n(1, m + 2) − 2 | **Ours, trivial** (a renaming of the line above) | checks A1–A2 |
+| A(n, m) = fused_n(1, m + 2) − 2 | **New here, trivial** (a renaming of the line above) | checks A1–A2 |
 | Asano's proof read as a run of union-find unions | **Our reading; not found in print** (one search) | checks C3, C8, C9 |
-| The dial gas edge is the Lee–Yang edge with a = k^(−1/2), so k = 1 is the switch | **Ours as stated**; a restatement of ferromagnetic Lee–Yang | checks C2, C6, C7 |
+| The dial gas edge is the Lee–Yang edge with a = k^(−1/2), so k = 1 is the switch | **New here as stated**; a restatement of ferromagnetic Lee–Yang | checks C2, C6, C7 |
 | Zeros on the circle at every union stage, same gas for every order | Follows from Asano's lemma; checked here | checks C8, C9 |
-| Riemann reading of the four moves | **Ours, a judgement**; builds on spin-build | §6 |
+| Riemann reading of the four moves | **New here, a judgement**; builds on spin-build | §6 |
 
 Search note: one search ("Asano contraction Lee-Yang theorem union-find vertex merging") found [Stier's notes on the
 Lee–Yang property](https://math.berkeley.edu/~zstier/ly), [Liu, Sinclair and Srivastava on the Ising partition

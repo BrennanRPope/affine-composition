@@ -57,8 +57,8 @@ The dial-potential search (`../../dial-potential/`) found one live lead. If the 
 | Breathing mode of a sphere reduction: exponential potential, negative from the sphere's curvature | **Textbook** | Carroll, Geddes, Hoffman and Wald, Phys. Rev. D 66, 024036 (2002) |
 | Flux on a sphere stabilizes it at negative vacuum energy | **Textbook** | Freund and Rubin, Phys. Lett. B 97, 233 (1980) |
 | Exponential quintessence; field-dominated solution w = λ²/3 − 1, accelerating only for λ² < 2 | **Textbook** | Wetterich, Nucl. Phys. B 302, 668 (1988); Ratra and Peebles, Phys. Rev. D 37, 3406 (1988); Copeland, Liddle and Wands, Phys. Rev. D 57, 4686 (1998) |
-| A thawing field matching DESI's 2025 hint | **Known** | dial-potential search (ours); the hint itself is DESI's |
-| Our rounds allow three geometric readings of the dial; their slopes are √(10/3) (V < 0), 7/√(15/2) and √2; all fail; the fitting slope is only chosen | **Ours** (bookkeeping) | |
+| A thawing field matching DESI's 2025 hint | **Already known** | dial-potential search (ours); the hint itself is DESI's |
+| Our rounds allow three geometric readings of the dial; their slopes are √(10/3) (V < 0), 7/√(15/2) and √2; all fail; the fitting slope is only chosen | **New here** (bookkeeping) | |
 
 ## What this doesn't do
 

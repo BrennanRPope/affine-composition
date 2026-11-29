@@ -161,7 +161,7 @@ the dimension dial is ours.
 - `grtools.py`: copied from the general-relativity page.
 - No Lean file: no Lean toolchain in this container. Lean candidate: C(D, D − 1) = D as a ring identity for whole D.
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|

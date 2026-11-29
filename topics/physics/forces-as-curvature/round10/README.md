@@ -48,8 +48,8 @@ How the loop is computed: each loop is a circle round the pole at a fixed angle 
 | Two-component coordinates on a 2-sphere (homogeneous coordinates on CP¹) carry the charge-1 line bundle O(1), which differs from plain spinors by charge ½ | **Textbook** | Hopf 1931; the spin^c structure on S² |
 | Spinors with charge ½ extra under the sphere's own frame-turning have one massless one-handed mode | **Textbook** | Atiyah–Singer index theorem; Randjbar-Daemi, Salam and Strathdee 1983 |
 | Using the hidden space's own frame-turning as the gauge field matter is charged under | **Textbook** in string theory | Candelas, Horowitz, Strominger and Witten 1985 ("standard embedding") |
-| That the twisted-boost law's own division by the complex corner is that bookkeeping, so the law points to charge ½ and to exactly one one-handed mode | **Ours** (a reading) | |
-| A picture where visible spacetime sits at q = −1 and the hidden sphere at q = +1 | **Ours, speculative**: an idea, not a result | |
+| That the twisted-boost law's own division by the complex corner is that bookkeeping, so the law points to charge ½ and to exactly one one-handed mode | **New here** (a reading) | |
+| A picture where visible spacetime sits at q = −1 and the hidden sphere at q = +1 | **New here, speculative**: an idea, not a result | |
 
 ## What this says about "reality is twisted"
 

@@ -77,7 +77,7 @@ of the hole's helix phase is 2ħG/c³ for six holes with and without spin and ch
 | H4 | G = c³ΔA/(4 ln 2 · ħ) with winding-twist's step | pass |
 | H5 | α_G = (m_p/Λ)² e^(−2 × wall distance) (identity) | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|

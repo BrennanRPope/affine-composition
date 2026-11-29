@@ -77,7 +77,7 @@ Read in the radius Lₖ(x) = log(1 + kx)/k:
 - **the flip disappears**: the radius of φₖ(x) = x/(1 + kx), read with −k, is the radius of x (A2). So the flip is
   not a new move in polar terms, only the same radius seen from the other end of the dial.
 
-**Known:** the logarithm of the multiplicative formal group law. **Ours:** that the flip is invisible to the radius
+**Already known:** the logarithm of the multiplicative formal group law. **New here:** that the flip is invisible to the radius
 is a one-line consequence, now checked; it explains why `wAdd_flip` and `wAdd_neg_one_mirror` look like symmetries.
 **Verdict: simpler, no new lead.**
 
@@ -94,7 +94,7 @@ The polar view also names the obstacle the height-flow page met: the radius map 
 with slope exactly 1 (B3), a parabolic fixed point, so fractional rungs are not unique and the two half-rungs differ
 by the Écalle–Voronin horn coefficient, as that page found.
 
-**Known:** iterated logarithms, Abel and Fatou coordinates. **Verdict: simpler; it reorganizes the height-flow
+**Already known:** iterated logarithms, Abel and Fatou coordinates. **Verdict: simpler; it reorganizes the height-flow
 results but adds nothing to them.**
 
 ## 3. Curvature dial: an angle or a radius (gets simpler, unifies)
@@ -117,8 +117,8 @@ k² − 4d < 0, a hyperbola when k² − 4d > 0.
 - **Elliptic:** the torus is two angles. Pinching it once leaves one angle and one radius (the multiplicative group,
   our ∘ₖ), pinching twice leaves none (addition). That is the exact line the shape-dependencies Lean file proved.
 
-**Known:** Yaglom's three kinds of plane numbers; Clifford signatures; degenerations of cubic curves.
-**Ours:** the sentence "the composition-shape order counts angles". **Verdict: unifies the landscape, Clifford,
+**Already known:** Yaglom's three kinds of plane numbers; Clifford signatures; degenerations of cubic curves.
+**New here:** the sentence "the composition-shape order counts angles". **Verdict: unifies the landscape, Clifford,
 relativity and elliptic families under one dial; no new theorem.**
 
 ## 4. Swap rule: one area law for precession, face weights and Planck's constant (unifies; small lead)
@@ -145,7 +145,7 @@ So "swapping costs a turn proportional to area" covers the curvature dial d (cur
 and ħ (quantum phase space). The sphere-to-plane step is the Inönü–Wigner contraction of rotations to the Heisenberg
 group (Holstein–Primakoff), which is known.
 
-**Known:** Gauss–Bonnet; the noncommutative torus; Inönü–Wigner contraction. **Ours:** that our d and our q are the
+**Already known:** Gauss–Bonnet; the noncommutative torus; Inönü–Wigner contraction. **New here:** that our d and our q are the
 same slot, and that ħ sits on the same line. **Verdict: unifies two of our streams. A lead worth following**,
 because it gives the precession stream and the corner-weights stream one shared dial, and the frame-dragging lead
 on the precession page would be a test: frame dragging should appear as a swap phase with its own area law.
@@ -165,7 +165,7 @@ family, one weight per corner).
 - **Bridge (ours, on known math):** corner weights play two different roles. In the shape family they are the sizes
   of simplices added together. In the soliton τ-function they are heights over the cube's corners. Check E2 measures
   the jog of the slow soliton in a KdV two-soliton: −2.1970 against log A / k₂ = −2.1972. The soliton contour plot is
-  the tropical (polar) grid of the cube, lifted by the pair weights. **Known:** Kodama and Williams on KP solitons
+  the tropical (polar) grid of the cube, lifted by the pair weights. **Already known:** Kodama and Williams on KP solitons
   and tropical curves. **Verdict: a small lead**: it puts the corner-weights stream on a geometric footing we are
   sure of, and Kodama's resonant solitons (the next layer named on the corner-weights page) may be where the heights
   stop being generic. Not checked.
@@ -182,7 +182,7 @@ of three items fill the hexagon (check E1).*
 The moment map of the polar pass is the mean of an exponential family. Independent yes/no answers: the cube
 (logistic on each axis). One choice among many: the **simplex** (softmax). Rankings: the **permutohedron** (expected
 ranks of a Plackett–Luce model, E1). So the statistics family uses the simplex, not the cube, for categorical results,
-and the cube only for independent events. **Known:** marginal polytopes (Wainwright and Jordan). **Verdict: unifies
+and the cube only for independent events. **Already known:** marginal polytopes (Wainwright and Jordan). **Verdict: unifies
 statistics with the shape family.**
 
 ### 6b. Entropy as a shape (the strongest lead)
@@ -207,9 +207,9 @@ corner weights are the Möbius inverse of the entropies, the same `zeta` / `mobi
   with weight −1, and none of them a single region or a pair (E6, E7). So holography constrains only the simplices of
   three or more regions; the pair segments are free.
 
-**Known:** entropy is a polymatroid (Fujishige 1978); I3 as the co-information atom (Yeung); "superbalance" of
+**Already known:** entropy is a polymatroid (Fujishige 1978); I3 as the co-information atom (Yeung); "superbalance" of
 holographic inequalities, that they lose all one- and two-party terms (He, Hubeny, Rangamani 2020; set up in He,
-Headrick, Hubeny 2019). **Ours:** the shape
+Headrick, Hubeny 2019). **New here:** the shape
 reading, carved versus added, and its link to the exploration page's cube corner sum at k = −1.
 
 **Why it looked worth following (before the literature pass, see 6b follow-up):** it turns the holographic entropy cone, which the exploration page
@@ -252,7 +252,7 @@ each corner by itself. The perfect tensor has a top-corner weight of +6 and stil
 rules name nets out to zero or less (Figure 13). So the accurate wording is: **every holographic rule is a
 "net carved" condition on a group of higher corners.**
 
-**Known versus ours (corrected Nov 26 after the literature pass).** All of it is known. The complete five-region
+**Already known vs new here (corrected Nov 26 after the literature pass).** All of it is known. The complete five-region
 list is Hernández-Cuenca 2019. "Superbalance", meaning no one- or two-region terms, was proved by He, Hubeny and
 Rangamani (JHEP 2020). And the one-sign pattern itself is **Proposition 3 of Hernández-Cuenca, Hubeny and Jia
 (arXiv:2309.06296)**: in the I-basis every valid rule has coefficients whose sign is fixed by the number of regions,
@@ -277,7 +277,7 @@ one bends.*
 
 **Shape: the elliptope** (from the beyond-the-cube pass), between the local polytope (CHSH ≤ 2) and the no-signalling
 cube (CHSH 4). Taking angles makes the quantum boundary flat: |Σ ± arcsin Eᵢⱼ| ≤ π. Check E4 tested 3,000 random
-two-qubit states and measurements: no excess (largest CHSH seen 2.496). **Known:** Landau 1988, Masanes 2003.
+two-qubit states and measurements: no excess (largest CHSH seen 2.496). **Already known:** Landau 1988, Masanes 2003.
 **Verdict: simpler; this is the polar move doing exactly what it should.**
 
 ### 6d. Lee–Yang: zeros at radius 0 (gets simpler)
@@ -288,7 +288,7 @@ two-qubit states and measurements: no excess (largest CHSH seen 2.496). **Known:
 shrunk by n.*
 
 **Shape: the circle.** Every zero of a ferromagnet's partition function has log-radius 0 (E3): in polar terms the
-Lee–Yang theorem says the zeros are pure angle. **Known.** **Verdict: simpler.**
+Lee–Yang theorem says the zeros are pure angle. **Already known.** **Verdict: simpler.**
 
 ### 6e. Already polar
 
@@ -340,7 +340,7 @@ lead.*
 dial; angle dials put it on the unit circle. Right: the six staircase paths of Gr(2,4), weighted q^area; their sum is
 the genus of that Grassmannian.*
 
-- **Known.** The law (x + y + kxy)/(1 − dxy) is the formal group law of Hirzebruch's two-parameter Todd genus
+- **Already known.** The law (x + y + kxy)/(1 − dxy) is the formal group law of Hirzebruch's two-parameter Todd genus
   (topologists write it (x + y + μ₁xy)/(1 + μ₂xy), so k = μ₁, d = −μ₂). Its special points are named: d = 0 is the
   Todd genus (our core law), k = 0 is the signature, and k² = 4d is the Euler characteristic. The χ_y-genus of a
   Grassmannian is a Gaussian binomial, and Gaussian binomials count staircase paths by area (Pólya 1969). Musin
@@ -349,7 +349,7 @@ the genus of that Grassmannian.*
 - **Checked here.** Write 1 + kx + dx² = (1 + αx)(1 + βx). The genus then gives CP^n the q-number with q = β/α, and
   fixed-point sums on CP², CP³, Gr(2,4) and the flag variety Fl(3) give exactly the q-numbers, q-binomials and
   q-factorials for five dial settings (20 of 20 values).
-- **Ours (a bridge, not a new theorem).** In the angle case (k² < 4d) α and β are complex conjugates, so q sits
+- **New here (a bridge, not a new theorem).** In the angle case (k² < 4d) α and β are complex conjugates, so q sits
   on the unit circle and is a turn. In the radius case q is real, and on the straight line q = 1. That is the swap
   rule's three cases (rotation, boost, Galilean), so **the dial and the swap rule are one number, q = β/α**, and our
   cube face weights at any dial are genera of Grassmannians.
@@ -431,7 +431,7 @@ to the super log, because none of them reaches it. The useful outcome is the cle
 lives in the change between shapes, pinned down by the parabolic point. The one small applied lead is the smooth
 level-index system in 10c.
 
-**Known versus ours, in this section.** Known: Hirzebruch's two-parameter genus and its law; χ_y of Grassmannians
+**Already known vs new here, in this section.** Known: Hirzebruch's two-parameter genus and its law; χ_y of Grassmannians
 as Gaussian binomials; Musin/Krichever rigidity; Hernández-Cuenca–Hubeny–Jia Proposition 3; the tripartite-form
 conjecture; formal group laws (Lazard); regular iteration and Baker's divergence; level-index arithmetic. Ours: the
 dial-to-q bridge with the swap rule; the corner-interval drawing; the best-fitting shape at height s (k² − 4d = s)

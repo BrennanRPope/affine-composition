@@ -1,21 +1,21 @@
-# DRAFT · Known vs yours: a running tally for Affine Composition Theory
+# DRAFT · Already known vs new here: a running tally for Affine Composition Theory
 
 *DRAFT, started Nov 28 2026. Brennan's ask (Nov 28): "we'll just have to keep a running tally". Built from the Nov 27
-prior-art audit (`prior-art-audit/`, 73 claims, about 110 searches) plus the newer write-ups' own "known vs ours"
-sections and a short search today on the hyperoperation ladder. Not a claim of priority: "Yours" means nothing was found
+prior-art audit (`prior-art-audit/`, 73 claims, about 110 searches) plus the newer write-ups' own "already known vs new here"
+sections and a short search today on the hyperoperation ladder. Not a claim of priority: "New here" means nothing was found
 after searching, never that nobody has it.*
 
 ## The answer first
 
-- **79 known, 33 yours, 37 unsure** (149 items so far; the time study's five rows were lit-checked Nov 28, see below).
-- The core law, the two-dial law and most physics rounds are known math or physics. **20 of the known items are your own
-  framing of known results**, which is real work but not a new result.
-- What's yours is mostly **links between fields** and **formal (Lean) work**, plus a few results: the fused hyperoperation
+- **79 known, 33 new here, 37 unsure** (149 items so far; the time study's five rows were lit-checked Nov 28, see below).
+- The core law, the two-dial law and most physics rounds are known math or physics. **20 of the known items are new
+  framings of known results**, which is real work but not a new result.
+- What's new here is mostly **links between fields** and **formal (Lean) work**, plus a few results: the fused hyperoperation
   ladder with its uniqueness proof, the Lee–Yang rule on the roundness dial, and the three-slit cap on the dial.
 - **One correction:** the extended law's "new dial c" from the helix round is the repo's existing d dial (the same
   two-dial family, Coleman–McGuinness 1991). The helix reading on it is still open (U1).
 
-![Counts per group](../topics/reviews/known-vs-yours/fig1-tally.png)
+![Counts per group](../topics/reviews/known-vs-new/fig1-tally.png)
 
 *Figure 1. Items per group. Blue came from the Nov 27 audit, orange was added Nov 28.*
 
@@ -26,20 +26,20 @@ Move a row between tables when a literature check settles it, and say in its lin
 keep its ids (A1, B2, M108 and so on); their sources are in `prior-art-audit/README.md`.
 
 Rules for sorting:
-- **Known:** a source states it. If the project adds a reading of known pieces, the line starts "your framing".
-- **Yours:** a real search found nothing, or the audit found the pieces but not the link. Say exactly what's new.
+- **Already known:** a source states it. If the project adds a reading of known pieces, the line starts "new framing".
+- **New here:** a real search found nothing, or the audit found the pieces but not the link. Say exactly what's new.
 - **Unsure:** the search was thin or not done. These are the next literature checks.
 
 ## Known (79)
 
-| # | Item | What's known, or exactly what's yours | Where | Added |
+| # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
-| A1 | One law makes S3, boosts, dS | your framing; Nesterov-Sabinin 2000-04 | `prior-art-audit` | 2026-11-27 |
+| A1 | One law makes S3, boosts, dS | new framing; Nesterov-Sabinin 2000-04 | `prior-art-audit` | 2026-11-27 |
 | A7 | 3D law = kappa-addition | Bachmann-Becigneul-Ganea 2020 | `prior-art-audit` | 2026-11-27 |
 | A2a | q<0 sandwich = Einstein | Kim 2020 | `prior-art-audit` | 2026-11-27 |
 | A3 | Twist = Thomas-Wigner, excess | Ungar; Nesterov-Sabinin | `prior-art-audit` | 2026-11-27 |
 | A4 | Lorentzian law = de Sitter | Nesterov-Sabinin PRD 2000 | `prior-art-audit` | 2026-11-27 |
-| A5 | Time as the fused shift | your framing; de Sitter 1917 (cosh restated) | `prior-art-audit` | 2026-11-27 |
+| A5 | Time as the fused shift | new framing; de Sitter 1917 (cosh restated) | `prior-art-audit` | 2026-11-27 |
 | A6 | Why one time direction | Tegmark 1997; Dorling 1970 | `prior-art-audit` | 2026-11-27 |
 | B1 | Twist = f=1 meron | Cork et al. 2021; Gibbons-Steif | `prior-art-audit` | 2026-11-27 |
 | B2 | Tide = 3/2(qbar-q) | Sussman 2013 | `prior-art-audit` | 2026-11-27 |
@@ -49,42 +49,42 @@ Rules for sorting:
 | B6 | Dust ball, SdS | Markovic-Shapiro 2000 | `prior-art-audit` | 2026-11-27 |
 | B7 | Lambda = 3q, sign | any GR text | `prior-art-audit` | 2026-11-27 |
 | B8 | Loop identity, frame drag | circle-group commutator; Pereira et al. 2001 | `prior-art-audit` | 2026-11-27 |
-| B9a | 1-6M/r split; (N-4v2)/B | your framing; standard ISCO; a rewrite | `prior-art-audit` | 2026-11-27 |
+| B9a | 1-6M/r split; (N-4v2)/B | new framing; standard ISCO; a rewrite | `prior-art-audit` | 2026-11-27 |
 | B12 | C_A = 3 from curvature | QCD | `prior-art-audit` | 2026-11-27 |
-| B14 | Ricci vs Weyl diagnosis | your framing; textbook diagnosis | `prior-art-audit` | 2026-11-27 |
-| C2 | Closed slices (chosen) | your framing; chosen, not forced (rounds 27-28) | `prior-art-audit` | 2026-11-27 |
-| B10 | Dimension flows as Mobius | your framing; Calcagni 2012; Adler 2011 | `prior-art-audit` | 2026-11-27 |
+| B14 | Ricci vs Weyl diagnosis | new framing; textbook diagnosis | `prior-art-audit` | 2026-11-27 |
+| C2 | Closed slices (chosen) | new framing; chosen, not forced (rounds 27-28) | `prior-art-audit` | 2026-11-27 |
+| B10 | Dimension flows as Mobius | new framing; Calcagni 2012; Adler 2011 | `prior-art-audit` | 2026-11-27 |
 | P153 | Shor threshold box | Rahn-Doherty-Mabuchi 2002 | `prior-art-audit` | 2026-11-27 |
-| M106 | Half power set, choice | your framing; Merimovich (one line) | `prior-art-audit` | 2026-11-27 |
+| M106 | Half power set, choice | new framing; Merimovich (one line) | `prior-art-audit` | 2026-11-27 |
 | M25 | Set model of the dial | Spivak 2022 (Garner) | `prior-art-audit` | 2026-11-27 |
-| S50 | No series for B_s | your framing; folklore level | `prior-art-audit` | 2026-11-27 |
-| M188 | Branching residue | your framing; classical 1-b/a^2 | `prior-art-audit` | 2026-11-27 |
+| S50 | No series for B_s | new framing; folklore level | `prior-art-audit` | 2026-11-27 |
+| M188 | Branching residue | new framing; classical 1-b/a^2 | `prior-art-audit` | 2026-11-27 |
 | M224 | Poisson GW not embeddable | Karlin-McGregor 1968 | `prior-art-audit` | 2026-11-27 |
-| M153 | fma rounding fact | your framing; folklore level | `prior-art-audit` | 2026-11-27 |
-| M09 | Lucas corner weights | your framing; folklore level | `prior-art-audit` | 2026-11-27 |
-| M212 | Path-credit polytope | your framing; folklore level | `prior-art-audit` | 2026-11-27 |
+| M153 | fma rounding fact | new framing; folklore level | `prior-art-audit` | 2026-11-27 |
+| M09 | Lucas corner weights | new framing; folklore level | `prior-art-audit` | 2026-11-27 |
+| M212 | Path-credit polytope | new framing; folklore level | `prior-art-audit` | 2026-11-27 |
 | S44 | Plane law = Todd genus | Buchstaber-Panov (Todd genus) | `prior-art-audit` | 2026-11-27 |
-| WS | Wall-shapes depth law | your framing; folklore level | `prior-art-audit` | 2026-11-27 |
+| WS | Wall-shapes depth law | new framing; folklore level | `prior-art-audit` | 2026-11-27 |
 | NF8 | Bell numbers at height s | OEIS A008826; Comtet 1974 | `prior-art-audit` | 2026-11-27 |
 | A76 | Discounting family | Cajueiro 2006 | `prior-art-audit` | 2026-11-27 |
 | P180 | Dyadic model at 1/3 | Cheskidov 2008 | `prior-art-audit` | 2026-11-27 |
-| K1 | Core law a+b+kab | Perlis 1942, Jacobson 1945; Mathlib PreQuasiregular. The dial k is your framing | `mathlib-map` | 2026-11-28 |
+| K1 | Core law a+b+kab | Perlis 1942, Jacobson 1945; Mathlib PreQuasiregular. The dial k is new framing | `mathlib-map` | 2026-11-28 |
 | K2 | Every k != 0 gives the same monoid | one-line rescaling | `mathlib-map` | 2026-11-28 |
 | K3 | Two-dial law (a+b+kab)/(1-d ab) | Coleman-McGuinness 1991 rational formal group laws; Todd genus | `why-i/cayley-klein` | 2026-11-28 |
 | K4 | Extended law with c (helix round) | same family as K3: c is the repo's existing d dial, not a new dial | `bridges-study/helix-from-law` | 2026-11-28 |
-| K5 | Every (k,d) law is the tangent law, kappa = -Delta/4 | your framing; C-M classify by k^2-4d | `why-i/cayley-klein` | 2026-11-28 |
+| K5 | Every (k,d) law is the tangent law, kappa = -Delta/4 | new framing; C-M classify by k^2-4d | `why-i/cayley-klein` | 2026-11-28 |
 | K6 | Kerr helix in imaginary time | Gibbons-Hawking 1977 | `bridges-study/c2-one-body` | 2026-11-28 |
 | K7 | Kerr T and S = A/4 | Bekenstein 1973, Hawking 1975 | `bridges-study` | 2026-11-28 |
 | K8 | Page curve | Page 1993 | `bridges-study` | 2026-11-28 |
 | K9 | Renyi of a black hole (closed: area exponent = p dial) | Renyi 1961 | `bridges-study` | 2026-11-28 |
-| K10 | Local tomography = law at k = +1 | your framing (a restatement); Masanes-Muller 2011, Hardy 2001 | `spin-i-tie/mm-map` | 2026-11-28 |
-| K11 | Smooth turns need complex steps; k = -2 pin | your framing; Hardy 2001, Rabi formula | `spin-i-tie/smooth-turns` | 2026-11-28 |
-| K12 | Anticommuting flips give 3D spin, third axis needs i | your framing; Pauli 1927 | `spin-i-tie/spin-3d` | 2026-11-28 |
-| K13 | Max uncertainty iff anticommuting | your framing; Maassen-Uffink 1988, Wootters-Fields 1989 | `spin-i-tie/uncertainty-sign` | 2026-11-28 |
-| K14 | Coin rule forces k = 0, then Shannon | your framing and Lean packaging; Faddeev 1956 | `spin-i-tie/lean-proof` | 2026-11-28 |
+| K10 | Local tomography = law at k = +1 | new framing (a restatement); Masanes-Muller 2011, Hardy 2001 | `spin-i-tie/mm-map` | 2026-11-28 |
+| K11 | Smooth turns need complex steps; k = -2 pin | new framing; Hardy 2001, Rabi formula | `spin-i-tie/smooth-turns` | 2026-11-28 |
+| K12 | Anticommuting flips give 3D spin, third axis needs i | new framing; Pauli 1927 | `spin-i-tie/spin-3d` | 2026-11-28 |
+| K13 | Max uncertainty iff anticommuting | new framing; Maassen-Uffink 1988, Wootters-Fields 1989 | `spin-i-tie/uncertainty-sign` | 2026-11-28 |
+| K14 | Coin rule forces k = 0, then Shannon | new framing and Lean packaging; Faddeev 1956 | `spin-i-tie/lean-proof` | 2026-11-28 |
 | K15 | Info causality needs more than the coin rule | page's own verdict: nothing new | `spin-i-tie/ic-from-coin` | 2026-11-28 |
 | K16 | Only the exact disk passes the polygon test | Barnum et al. 2009 | `spin-i-tie/polygon-entropy` | 2026-11-28 |
-| K17 | Fixed cell volume: vacuum energy doesn't gravitate | your framing (as why-i's A4); Unruh 1989, Henneaux-Teitelboim 1989 | `why-i/unimodular` | 2026-11-28 |
+| K17 | Fixed cell volume: vacuum energy doesn't gravitate | new framing (as why-i's A4); Unruh 1989, Henneaux-Teitelboim 1989 | `why-i/unimodular` | 2026-11-28 |
 | K18 | Unimodular leak fit (BIC prefers plain) | models Josset-Perez-Sudarsky 2017; the fit is our computation | `why-i/unimodular-fit` | 2026-11-28 |
 | K19 | Torsion is derived, not a dial | Cartan-Schouten 1926 | `forces rounds` | 2026-11-28 |
 | K20 | Chain dial k equals q = 1 + k (q-integers) | q-analogs; Knauf's chain | `riemann` | 2026-11-28 |
@@ -109,14 +109,14 @@ Rules for sorting:
 | K39 | Massless states are labeled by the null line's stabilizer E(2); finite states see only the twist h, and parity pairs ±h (2 states, or 1 for h = 0) | Wigner 1939; standard | `time-study/forced-two` | 2026-11-28 |
 | K40 | 4D Euclidean rotations split into two hands, SO(4) = SU(2)xSU(2); gauge-free massless fields are (|h|,0)+(0,|h|); Euclidean horizon closes at 2 pi; gauge-field edge modes at horizons | Weinberg 1964; Gibbons-Hawking 1977; Kabat 1995; Donnelly-Wall 2015 | `time-study/winding-twist` | 2026-11-28 |
 | K41 | Gauge-field edge modes at an entangling surface (electric flux labels) carry entropy and supply Kabat's contact term; Z_N edge labels give ln N per boundary link (toric code area law); gravity has edge modes too | Kabat 1995; Hamma-Ionicioiu-Zanardi 2005; Donnelly 2012; Casini-Huerta-Rosabal 2014; Donnelly-Wall 2015, 2016; Donnelly-Freidel 2016 | `time-study/edge-pieces` | 2026-11-29 |
-| U13 | Wave read as the helix's winding rate swinging in a four-leaf pattern, law per place with the fastest clock as reference | your framing; lit check Nov 28: clock rates that differ place to place in a passing wave are in print (Manasse-Misner 1963; arXiv 2309.05599, 2023). The helix wording is yours | `time-study` | 2026-11-28 |
-| U15 | Wave's twist = i x rate pattern from the chain's consistency plus its speed limit, no field equations | your framing; lit check Nov 28: close to known. It is the gravity version of the textbook EM step (Faraday's law plus a wave at c fixes B = n x E/c), and the four-leaf input is itself the vacuum condition; Maartens-Bassett 1998; Przanowski et al. 2023 (arXiv 2310.09429) | `time-study/twist` | 2026-11-28 |
-| U16 | 'Balanced' as the rest state of the neighbour chain; speed limit does the main cut to the four-leaf | your framing; lit check Nov 28: the cut and 'balanced for every observer' are in print (Pirani 1957; Bondi-Pirani-Robinson 1959; Baez-Bunn 2005); the neighbour-average reading is yours | `time-study/shape` | 2026-11-28 |
-| U17 | One rung-1 chain carries both the wave's twist and quantum phase through the same i | your framing; lit check Nov 28: close to known. Clocks in a wave picking up a phase gap: Kolkowitz et al. 2016 (PRD 94, 124043); the wave's E + iB as one complex field: Przanowski et al. 2023. Seeing both in one chain is a reading, not a derivation | `time-study/quantum` | 2026-11-28 |
+| U13 | Wave read as the helix's winding rate swinging in a four-leaf pattern, law per place with the fastest clock as reference | new framing; lit check Nov 28: clock rates that differ place to place in a passing wave are in print (Manasse-Misner 1963; arXiv 2309.05599, 2023). The helix wording is new here | `time-study` | 2026-11-28 |
+| U15 | Wave's twist = i x rate pattern from the chain's consistency plus its speed limit, no field equations | new framing; lit check Nov 28: close to known. It is the gravity version of the textbook EM step (Faraday's law plus a wave at c fixes B = n x E/c), and the four-leaf input is itself the vacuum condition; Maartens-Bassett 1998; Przanowski et al. 2023 (arXiv 2310.09429) | `time-study/twist` | 2026-11-28 |
+| U16 | 'Balanced' as the rest state of the neighbour chain; speed limit does the main cut to the four-leaf | new framing; lit check Nov 28: the cut and 'balanced for every observer' are in print (Pirani 1957; Bondi-Pirani-Robinson 1959; Baez-Bunn 2005); the neighbour-average reading is new here | `time-study/shape` | 2026-11-28 |
+| U17 | One rung-1 chain carries both the wave's twist and quantum phase through the same i | new framing; lit check Nov 28: close to known. Clocks in a wave picking up a phase gap: Kolkowitz et al. 2016 (PRD 94, 124043); the wave's E + iB as one complex field: Przanowski et al. 2023. Seeing both in one chain is a reading, not a derivation | `time-study/quantum` | 2026-11-28 |
 
-## Yours (33)
+## New here (33)
 
-| # | Item | What's known, or exactly what's yours | Where | Added |
+| # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
 | A2b | q>0 sandwich on S3 | link: q>0 sandwich on S3 not found stated | `prior-art-audit` | 2026-11-27 |
 | A8 | Regge slabs on law corners | link: sizing 600-cell Regge universes by the law | `prior-art-audit` | 2026-11-27 |
@@ -154,7 +154,7 @@ Rules for sorting:
 
 ## Unsure (37)
 
-| # | Item | What's known, or exactly what's yours | Where | Added |
+| # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
 | B5b | Couplings (3, -6) | nothing found, but the search was thin | `prior-art-audit` | 2026-11-27 |
 | S145 | CHSH on lp = 2 J(lp) | nothing found, but the search was thin | `prior-art-audit` | 2026-11-27 |
@@ -199,7 +199,7 @@ Rules for sorting:
 *DRAFT. Asked by Brennan before sharing the time study ("Check first"). About a dozen web searches on Nov 28; a short check,
 not a full survey. "Appears new" means nothing was found, never that nobody has it.*
 
-| Claim | Verdict | Top source | What stays yours |
+| Claim | Verdict | Top source | What stays new here |
 |---|---|---|---|
 | Time as a chain of per-point steps; arrow and c at the one point −1/k (U14) | **pieces known, join appears new** | Wilson 2006, arXiv physics/0611192 (velocity addition is multiplying velocity factors; c goes to the end point); Bondi's k-calculus | the claim that the speed limit and the arrow are one point of one law, limit vs landing |
 | Shared time axis, rate swinging in a four-leaf (U13) | **known** | Manasse–Misner 1963; arXiv 2309.05599 (2023) | the helix picture of it |
@@ -210,7 +210,7 @@ not a full survey. "Appears new" means nothing was found, never that nobody has 
 
 ![Lit check](../topics/physics/time-study/lit-check/lc1_verdicts.png)
 
-*Lit check picture: each claim, its verdict, and the part that stays yours.*
+*Lit check picture: each claim, its verdict, and the part that stays new here.*
 
 Links: https://arxiv.org/abs/physics/0611192 · https://en.wikipedia.org/wiki/Bondi_k-calculus · https://arxiv.org/abs/2309.05599 ·
 https://arxiv.org/abs/2310.09429 · https://arxiv.org/abs/1606.01859 · https://arxiv.org/abs/0809.4675 ·
@@ -218,8 +218,7 @@ https://www.wolframscience.com/nks/p518/
 
 ## Not yet sorted
 
-The 145 write-ups were not read one by one. Rows come from the audit and from pages that have their own "known vs
-ours" section. Pages without one (for example the chemistry, biology and NS planes pages) are not in the tally yet.
+The 145 write-ups were not read one by one. Rows come from the audit and from pages that have their own "already known vs new here" section. Pages without one (for example the chemistry, biology and NS planes pages) are not in the tally yet.
 
 ## Sources for today's search
 

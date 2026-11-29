@@ -64,7 +64,7 @@ S3 counts, at a point, the colour generators that can stay covariantly constant 
 The hedgehog's covariant derivative is 7.8e-11 at f = 1 and proportional to |w| elsewhere (ratio spread 3.2e-11).
 
 - **Textbook:** the w = 0 field is the Wu–Yang monopole (Wu and Yang 1969, 1975). Picking out one U(1) along the hedgehog direction is 't Hooft's "Abelian projection" (1974).
-- **Ours:** the count along the law's twist line, and the match with why-i's 0 / 1 / 3. **The law's f = 1 is the one place on the twist line where the field leaves a single shared i**, which is the structure why-i says quantum mechanics needs. This is a structural match. It does not derive quantum mechanics from the twist field.
+- **New here:** the count along the law's twist line, and the match with why-i's 0 / 1 / 3. **The law's f = 1 is the one place on the twist line where the field leaves a single shared i**, which is the structure why-i says quantum mechanics needs. This is a structural match. It does not derive quantum mechanics from the twist field.
 
 ## 3. Turning the bubble is a colour turn, so spin is charge (textbook)
 
@@ -123,9 +123,9 @@ So the hunch "a rotation forces a circle-shaped phase" holds, in the precise tex
 | Quantized rotation and a single-valued phase give the same charge lattice | **Textbook** | Saha 1936; Wilson 1949; Dirac 1931; Thomson 1904 |
 | A spin following a direction carries a monopole; real amplitudes can't | **Textbook** | Wu–Yang 1975; Berry 1984 |
 | w = 0 is the Wu–Yang monopole; one U(1) along the hedgehog | **Textbook** | Wu–Yang 1969; 't Hooft 1974 |
-| The shift lemma ties why-i's A4 to the bubble's physical c₀ | **Ours** (a reading; not found in print in my search) | S1, S2 |
-| Along the law's twist line: 3 / 1 / 3 / 0 surviving quarter turns, matching real / complex / quaternionic | **Ours** (computed) | S3 |
-| One fused shift: imaginary k is the quantum phase, real k is Λ growth | **Ours** (a reading of rounds 15–16 and why-i) | S6 |
+| The shift lemma ties why-i's A4 to the bubble's physical c₀ | **New here** (a reading; not found in print in my search) | S1, S2 |
+| Along the law's twist line: 3 / 1 / 3 / 0 surviving quarter turns, matching real / complex / quaternionic | **New here** (computed) | S3 |
+| One fused shift: imaginary k is the quantum phase, real k is Λ growth | **New here** (a reading of rounds 15–16 and why-i) | S6 |
 | A constant energy gravitates, so A4 fails under gravity | **Textbook** | Weinberg 1989 |
 | Hartle–Hawking state real; phases come with the clock | **Textbook** | Halliwell 1990 lectures |
 | A tie that fixes ħ, Λ or a new number | **Not found** | |

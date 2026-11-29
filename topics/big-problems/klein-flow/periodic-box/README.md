@@ -128,7 +128,7 @@ two on the same-size torus). In 3D it means the twist admits long, period-double
 outgrow everything the straight gluing allows. Subharmonic (period-doubling) instabilities being the strongest is a familiar pattern in shear flows
 (vortex pairing in mixing layers); what is ours is only that the non-orientable gluing selects them.
 
-## 4. Known and ours
+## 4. Already known vs new here
 
 | Item | Status |
 |---|---|

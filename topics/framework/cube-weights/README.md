@@ -65,7 +65,7 @@ Verdict: **dead end as a new dial.** Flat edge weights add nothing to corners; c
 
 ![Reordering puts the pair weights on the corners](fig5-reorder-makes-pair-weights.png)
 
-**Known vs ours.** Known in substance: the vertex-operator construction of soliton tau functions (Date, Jimbo, Kashiwara and Miwa, early 1980s; Kac and van de Leur, hep-th/9308137), where multiplying vertex operators produces a pair factor times their normal-ordered product, and N-solitons come from products of (1 + a·Γ). Quantum planes are textbook. Ours: putting it on the cube as "the reordering cost of a square", and the contrast with §1 (pair weights can't be one law on commuting numbers, but are one law on inputs that commute up to a factor).
+**Already known vs new here.** Known in substance: the vertex-operator construction of soliton tau functions (Date, Jimbo, Kashiwara and Miwa, early 1980s; Kac and van de Leur, hep-th/9308137), where multiplying vertex operators produces a pair factor times their normal-ordered product, and N-solitons come from products of (1 + a·Γ). Quantum planes are textbook. Ours: putting it on the cube as "the reordering cost of a square", and the contrast with §1 (pair weights can't be one law on commuting numbers, but are one law on inputs that commute up to a factor).
 
 **Why it's a lead.** It answers the soliton stream's question (something fundamental from which pair weights fall out) with a concrete mechanism: **pair weights are what reordering costs**, and the composition law stays the plain circle operation. It also ties the solitons to the order dial and the quantum route on `order-dial/`.
 

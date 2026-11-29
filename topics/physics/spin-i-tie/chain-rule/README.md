@@ -45,13 +45,13 @@ supplies the shape (biases multiply at k = −2, the bit flip, smoothness) but n
 that the bound holds at any other dial. In one line: **"information adds" means the law's dial at zero, and that is an
 assumption, not a consequence.**
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** Rényi's characterization of his entropies by additivity plus a quasi-arithmetic ("lift, average, unlift")
+- **Already known:** Rényi's characterization of his entropies by additivity plus a quasi-arithmetic ("lift, average, unlift")
   mean, with only straight-line and exponential generators allowed (Rényi 1961; Aczél and Daróczy 1975); escort weights
   p^α; Shannon's uniqueness from the plain chain rule (Faddeev 1956). Also known and close to home: Tsallis entropy
   composes by the law itself, S(A, B) = S(A) + S(B) + (1 − q)S(A)S(B), the law with k = 1 − q (Tsallis 1988).
-- **Ours:** reading Rényi's averaging generator as the law's lift at dial k = (1 − α) ln 2, and the observation that the
+- **New here:** reading Rényi's averaging generator as the law's lift at dial k = (1 − α) ln 2, and the observation that the
   circle (and 2√2) is the same at every finite dial, so only the one-bit bound depends on k = 0.
 
 ## Does it open a lead?

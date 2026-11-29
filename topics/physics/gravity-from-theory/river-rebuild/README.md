@@ -154,7 +154,7 @@ the 6 on its own is a clean next test.
 - `grtools.py`: copied from the general-relativity page (Christoffels, Riemann, Einstein).
 - No Lean file: no Lean toolchain in this container.
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|

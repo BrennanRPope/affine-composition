@@ -203,10 +203,10 @@ RH sits on Layer 1 (k = −1 folded over the prime cube gives 1/ζ) and Layer 2 
 
 ## Known vs new
 
-- **Known:** monoids as one-object categories; the shift isomorphism (the circle operation of ring theory); Par and
+- **Already known:** monoids as one-object categories; the shift isomorphism (the circle operation of ring theory); Par and
   pointed sets; Coleman–McGuinness's classification of rational formal group laws (1991); Lie and Klein's one-parameter
   Möbius groups; Hirzebruch's χ_y genera; Lazard (1955) and Quillen (1969); the affine group and its hyperbolic metric.
-- **Ours:** this map, the three-way sort, and the framing. The results the map points to carry their own known-vs-new
+- **New here:** this map, the three-way sort, and the framing. The results the map points to carry their own known-vs-new
   labels in their folders.
 
 ## Sources

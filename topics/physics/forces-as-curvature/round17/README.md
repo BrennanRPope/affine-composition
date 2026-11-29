@@ -79,9 +79,9 @@ This is the electromagnetism step that rounds 15 and 16 deferred. It is part of 
 | Light's spectrum on the 3-sphere, (n + 1)² with 2n(n + 2) modes, curl ±(n + 1) | **Textbook** | Hodge Laplacian on spheres (e.g. Ikeda & Taniguchi 1978) |
 | SU(2) → S² (Hopf map), its connection's phase = half the area | **Textbook** | Hopf 1931 |
 | The Hopf field as a curl eigenfield: a photon with knotted, linked field lines | **Textbook** | Rañada 1989 |
-| Light on the law-grown pieces | **Ours** (computed) | E1–E3 |
-| The law's normalised q = +1 boosts as SU(2), with its twist as the fibre turn | **Ours** (a direct reading of the law; the group fact is textbook) | E4 |
-| Round 10's charge-½ twist = the Hopf connection = a lowest photon of one hand on the law's 3-sphere | **Ours** (the identification) | E4–E6 |
+| Light on the law-grown pieces | **New here** (computed) | E1–E3 |
+| The law's normalised q = +1 boosts as SU(2), with its twist as the fibre turn | **New here** (a direct reading of the law; the group fact is textbook) | E4 |
+| Round 10's charge-½ twist = the Hopf connection = a lowest photon of one hand on the law's 3-sphere | **New here** (the identification) | E4–E6 |
 
 ## Caveats
 

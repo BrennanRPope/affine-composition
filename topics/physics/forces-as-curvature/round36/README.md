@@ -50,7 +50,7 @@ The measured inputs in C4 are approximate review values at the Z mass (1/α = 12
 ## What is textbook and what is ours
 
 - **Textbook:** spheres as symmetric spaces and their transvections; Hurwitz's normed division algebras and the failure of sedenions; G2 as the octonions' symmetry; SO(10) unification and its one-generation spinor (Georgi 1974; Fritzsch and Minkowski 1975); which spinors can be one-handed (m = 2 mod 4); one-loop running and the failure of minimal unification without a stage in between.
-- **Ours in the build:** that our law is exactly the sphere's turn, so it lives on every sphere and its symmetries are all rotations keeping 1 fixed. That the octonions add nothing to it. And that on a 10-sphere its own symmetry is SO(10), which settles round 33's two gaps.
+- **New here in the build:** that our law is exactly the sphere's turn, so it lives on every sphere and its symmetries are all rotations keeping 1 fixed. That the octonions add nothing to it. And that on a 10-sphere its own symmetry is SO(10), which settles round 33's two gaps.
 
 ## Limits
 

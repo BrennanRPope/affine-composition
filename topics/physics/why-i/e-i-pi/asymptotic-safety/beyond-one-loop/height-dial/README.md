@@ -100,7 +100,7 @@ So the spiral is out of reach of any fixed height, real or complex. This is stru
   §1 uses only that e_s is continuous and monotone, §2 only E^s = E^(s−1)∘E and growth at ∞, §3 nothing about E.
 - Large N follows Donà–Eichhorn–Percacci's coefficients as in the parent study.
 
-## Known vs ours
+## Already known vs new here
 
 | | known (published) | ours |
 |---|---|---|

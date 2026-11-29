@@ -39,8 +39,8 @@ How the twist is computed: each triangle (a, b, c) is moved so a is at rest with
 | A 2-sphere's own frame-turning is a charge-2 magnetic monopole | **Textbook** | Hopf 1931; Dirac 1931; Wu and Yang 1975 |
 | Flux through a hidden 2-sphere gives one-handed massless matter and holds the sphere's size | **Textbook** | Randjbar-Daemi, Salam and Strathdee 1983 |
 | Using the hidden space's own frame-turning as the gauge field matter is charged under | **Textbook** in string theory | Candelas, Horowitz, Strominger and Witten 1985 ("standard embedding") |
-| That the flux is the twisted-boost law's twist at its q = +1 end, and that the dial's closed end is the only one with whole-number flux | **Ours** (a reading) | |
-| A picture where visible spacetime sits at q = −1 and the hidden sphere at q = +1 | **Ours, speculative**: an idea, not a result | |
+| That the flux is the twisted-boost law's twist at its q = +1 end, and that the dial's closed end is the only one with whole-number flux | **New here** (a reading) | |
+| A picture where visible spacetime sits at q = −1 and the hidden sphere at q = +1 | **New here, speculative**: an idea, not a result | |
 
 ## What this says about "reality is twisted"
 

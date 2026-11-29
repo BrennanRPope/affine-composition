@@ -108,8 +108,8 @@ of everything, and of exactly half, as the uniform odds turn.*
   fractional exponent, and exponents add exactly when dials join by ∘₁ (`DialSurvey.exponent_ruler`; checks C1b, C1c).
   So the Powers law 1 + t^(n) = (1 + t)ⁿ slides onto the exponent ruler. One element alone: the total is
   (1 + t₁) × (the rest), a straight line (C1f).
-- **Known:** p-biased product measures, the dyadic exponent (dial-survey finding 3; `fractional-powerset-dials/`).
-  **Ours:** none beyond the earlier pages.
+- **Already known:** p-biased product measures, the dyadic exponent (dial-survey finding 3; `fractional-powerset-dials/`).
+  **New here:** none beyond the earlier pages.
 - **Verdict: slides, known.** It is the frame every other candidate uses.
 
 ## C2. Bayes, boosts, selection: multiplying one element's odds — slides
@@ -124,9 +124,9 @@ of everything, and of exactly half, as the uniform odds turn.*
   v = (O − 1)/(O + 1) (`GameTheory.odds_is_lift`, `InformationTheory.odds_to_velocity`; C2c). One generation of haploid
   selection multiplies an allele's odds by 1 + s (`Biology.Evolution.generations_add`; C2d), and belief propagation's
   variable node multiplies odds (`InformationTheory.variable_node`).
-- **Known (orange):** Bayes in odds form (Turing's weight of evidence, written up by Good 1950); the logit (Berkson
+- **Already known (orange):** Bayes in odds form (Turing's weight of evidence, written up by Good 1950); the logit (Berkson
   1944); rapidity and the Doppler factor; selection as Bayesian updating (Harper 2009, arXiv:0911.1763).
-- **Ours (blue):** only the placement: all four are "turn one element's odds", groups 9, 10, 23, 31.
+- **New here (blue):** only the placement: all four are "turn one element's odds", groups 9, 10, 23, 31.
 - **Verdict: slides, known.** No new lead.
 
 ## C3. The logistic reading; cube against simplex — slides
@@ -145,8 +145,8 @@ one of many (simplex), it drops.*
   (t_i/(1 + Σt), one of many). Turning t₁ leaves the other cube chances fixed; on the simplex the others fall but keep
   their ratios (C3b). At small odds the two readings agree (C3c), which is why the shape-dial survey saw "logistic vs
   softmax" as a k move.
-- **Known:** Verhulst's logistic; Berkson 1944; Langmuir 1918; Henderson 1908 and Hasselbalch 1917; Luce's choice axiom
-  (1959). **Ours:** placement only.
+- **Already known:** Verhulst's logistic; Berkson 1944; Langmuir 1918; Henderson 1908 and Hasselbalch 1917; Luce's choice axiom
+  (1959). **New here:** placement only.
 - **Verdict: slides, known.**
 
 ## C4. Small odds: the classical limit — slides
@@ -164,7 +164,7 @@ wall at t = 1. Right: N elements at odds 2/N; the count's distance to Poisson(2)
   page's binomial-to-Poisson checks). The count (1 + 1/n)ⁿ climbs to e (`E.stair`, `stair_le_s`; C4d).
 - **Overlap with k.** Moving between Fermi, Boltzmann and Bose is the homothety k, not t. What belongs to t is only this:
   small odds make k stop mattering, and t = 1 is where the fermion is half full and the boson meets its wall (C8, N1).
-- **Known:** Fermi 1926, Dirac 1926, Bose 1924, Einstein 1924–25; Poisson's limit (1837). **Ours:** placement.
+- **Already known:** Fermi 1926, Dirac 1926, Bose 1924, Einstein 1924–25; Poisson's limit (1837). **New here:** placement.
 - **Verdict: slides, known.** Useful as a sentence in the dial map: t is the classical-limit dial.
 
 ## C5. Lee–Yang: the uniform odds is the fugacity — slides
@@ -185,9 +185,9 @@ Right: with repulsion (hard core, k = 0) the zeros move to the negative axis, be
   smallest |Z| = 0.21; C5d). This is the original multi-variable Lee–Yang theorem.
 - **Repulsion.** At k = 0 the zeros sit on the negative odds axis, none in (−1/4, 0) on the ring (C5f), the Shearer point
   for degree 2.
-- **Known:** Yang and Lee, Phys. Rev. 87, 404 and Lee and Yang, Phys. Rev. 87, 410 (1952), stated with one fugacity per
+- **Already known:** Yang and Lee, Phys. Rev. 87, 404 and Lee and Yang, Phys. Rev. 87, 410 (1952), stated with one fugacity per
   site; Asano (1970) and Ruelle (1971) for the contraction proof; Shearer (1985) and Scott and Sokal (2005) for the
-  hard-core radius. **Ours:** the placement (Lee–Yang as the complement's mirror circle on the odds dial).
+  hard-core radius. **New here:** the placement (Lee–Yang as the complement's mirror circle on the odds dial).
 - **Verdict: slides, known.** It explains why the Lee–Yang page's walls sit where they do, nothing more.
 
 ## C6. Primes at odds t_p = p^−s — slides
@@ -203,8 +203,8 @@ s = 1 is where the total odds Σ p^−s diverge.*
   (`PowersetDials.fermi_dirac`; C6c). One prime alone: turning t₂ to 0 leaves the odd squarefree numbers (C6d).
 - **Along s.** s → ∞ sends every odds to 0 (only n = 1); s = 2 gives 15/π²; s = 1 is the pole. dial-survey finding 5 and
   `dial-survey/wall/` already cover the k side (and found it is Dahlquist 1952).
-- **Known:** Euler; Gegenbauer (1885) for the density; the fermionic primon gas (Spector 1990; Julia 1990).
-  **Ours:** none new.
+- **Already known:** Euler; Gegenbauer (1885) for the density; the fermionic primon gas (Spector 1990; Julia 1990).
+  **New here:** none new.
 - **Verdict: slides, known.** A test bed, as dial-survey said.
 
 ## C7. Holographic gluing: the odds of the two RT phases — slides
@@ -221,8 +221,8 @@ A next to touching B₁, B₂, the region where I₃ < 0 (blue). Its edge inside
   (C7c): the t = 1 stop.
 - **One element alone.** Moving one interval turns its odds; I₃ stays ≤ 0 all the way, and it first goes negative on
   the partner curve (N2).
-- **Known:** the x = ½ transition and I = (c/3) max(0, log X) (Headrick 2010, arXiv:1006.0047); monogamy of holographic
-  mutual information (Hayden, Headrick and Maloney 2013, arXiv:1107.2940). **Ours:** the gluing in odds and its Lean
+- **Already known:** the x = ½ transition and I = (c/3) max(0, log X) (Headrick 2010, arXiv:1006.0047); monogamy of holographic
+  mutual information (Hayden, Headrick and Maloney 2013, arXiv:1107.2940). **New here:** the gluing in odds and its Lean
   proof (`holographic-entropy-cube/`), and the onset curve (N2).
 - **Verdict: slides.** Worth keeping in the holographic note for N2.
 
@@ -239,7 +239,7 @@ Right: for a determinantal process, the kernel's eigenvalues μ move so that μ/
   by t, giving kernel tK(I − K + tK)^−1 (C8b, against brute force). The eigenvalues of L are the modes' odds.
 - **What is about t, not k.** At t = 1 a fermion level is half full and a boson level's mean diverges as t → 1 (C8c).
   Which statistics a mode has is the homothety k, left to the homothety survey.
-- **Known:** L-ensembles (Macchi 1975; Borodin and Rains 2005); Shirai and Takahashi (2003). **Ours:** the one-line form
+- **Already known:** L-ensembles (Macchi 1975; Borodin and Rains 2005); Shirai and Takahashi (2003). **New here:** the one-line form
   "tilting multiplies μ/(1 + kμ) for every k", not found stated, but each case is a textbook exponential tilt.
 - **Verdict: slides, known.**
 
@@ -254,7 +254,7 @@ elements (n → ∞) at odds qⁱ, the count is partitions into distinct parts.*
   Σ q^(k(k−1)/2)[n, k]_q t^k (`QAcross.QCounting.q_binomial_theorem`; check C9a), and q = 1 returns (1 + t)ⁿ (C9b).
   With n → ∞, odds qⁱ count distinct-part partitions and odds −qⁱ give Euler's pentagonal numbers
   (`QAcross.Partitions.pentagonal_30`, `euler_is_circ_30`; C9c).
-- **Known:** Cauchy's binomial theorem, Gauss; Euler (1748). **Ours:** placement.
+- **Already known:** Cauchy's binomial theorem, Gauss; Euler (1748). **New here:** placement.
 - **Verdict: slides, known.**
 
 ## C10. One bond alone: deletion slides into contraction — slides
@@ -268,7 +268,7 @@ its chance t/(1 + t).*
 - **Carrier.** Reliability is multi-affine in the bond chances, so one bond alone is a straight line between deletion
   (t = 0) and contraction (t → ∞) (checks C10a, C10b), and the whole curve is 2p² + 2p³ − 5p⁴ + 2p⁵
   (`GraphTheory.wheatstone`; C10c).
-- **Known:** Moore and Shannon (1956); deletion–contraction (Tutte). **Ours:** placement.
+- **Already known:** Moore and Shannon (1956); deletion–contraction (Tutte). **New here:** placement.
 - **Verdict: slides, known.**
 
 ---
@@ -298,7 +298,7 @@ special point on the mirror line; the boson wall sits there for another reason.*
   ratio of 1 changes nothing; maximum entropy; a fermion level half full (a level and its hole swap t and 1/t); the RT
   switch X = 1 (the swap x ↔ 1 − x exchanges the two RT surfaces); the real point of the Lee–Yang circle (spin flip;
   N1b, C5c, C5e). The boson wall at t = 1 is not one of these: it is where 1 + t + t² + … stops converging.
-- **Status: proved** (each piece is a one-line identity already in Lean or checked here). **Known vs ours:** every piece
+- **Status: proved** (each piece is a one-line identity already in Lean or checked here). **Already known vs new here:** every piece
   is known; the observation that they are one fixed point is ours.
 - **What it might be for.** A rule of thumb for the whole theory: when a law turns on, switches phase or peaks as an
   odds varies, look at t = 1 in the right normalisation first.
@@ -380,7 +380,7 @@ Fibonacci numbers), not as a setting of t.*
 | q-binomial theorem, Euler's pentagonal product | Known | Cauchy; Gauss; Euler 1748 |
 | Reliability and deletion–contraction | Known | Moore and Shannon 1956; Tutte |
 | t = 1 as the shared fixed point of five laws | Ours (a reading) | this page, N1 |
-| Onset of I₃ < 0 on the partner curve, √2 − 1 for equal neighbours | **Ours, proved (two lines); not found in my search** | this page, N2 |
+| Onset of I₃ < 0 on the partner curve, √2 − 1 for equal neighbours | **New here, proved (two lines); not found in my search** | this page, N2 |
 | Tilting multiplies μ/(1 + kμ) for every k | Ours as one line; each case textbook | this page, C8 |
 | Golden point (1 − p)² = p | Known puzzle | — |
 

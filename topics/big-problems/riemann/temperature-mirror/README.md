@@ -65,14 +65,14 @@ where the limit ζ(β−1)/ζ(β) has its pole (a finite-length effect). **C2** 
 Z(3/2 + z) + Z(3/2 − z): only a minority of zeros lands on the line, because the chain has zeros
 on both sides.
 
-## Known vs ours
+## Already known vs new here
 
-**Known.** Hermite–Biehler theorem and Pólya's work on real zeros of exponential sums; de Branges
+**Already known.** Hermite–Biehler theorem and Pólya's work on real zeros of exponential sums; de Branges
 spaces; Lagarias (2005–06) on de Branges spaces and differenced ξ-functions; Griffiths' ghost
 spin (1967); Montgomery (1983): partial sums of ζ have zeros to the right of where ζ has none,
 the same kind of failure as C1.
 
-**Ours (small n, numerical).**
+**New here (small n, numerical).**
 - Noticing that the compass spin makes the safe-half rewind an exact mirror pair at every angle,
   so the only open question is one-sidedness.
 - The rewind-wide one-sidedness test: the spin frame passes at every angle (n = 8 to 14), the dual

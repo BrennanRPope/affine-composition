@@ -85,7 +85,7 @@ rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k
 ![ra1](../record-arrow/figures/ra1_record_arrow.png)
 *ra1. Records form away from a blank moment in both directions; big surroundings make them stick.*
 
-## Known and yours
+## Already known vs new here
 
 **The time helix.** The bare shape is known: a quantum phase e^{−iEt/ħ} drawn against time traces a helix, one turn every
 h/E (de Broglie's internal clock, 1924, at h/(mc²); Feynman's turning arrow in *QED*, 1985). What is his is the time helix as the

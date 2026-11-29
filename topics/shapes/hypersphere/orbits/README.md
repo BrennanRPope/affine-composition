@@ -66,7 +66,7 @@ piece of the 6 comes from.
 great circle, and the circle tilts lap by lap. C: the amount it tilts is the area of a disc in relativity's velocity
 space (a sphere of imaginary radius c, the curvature dial at d = −1/c²).*
 
-**Known.** Fock (1935) mapped momentum p to the unit 3-sphere by stereographic projection with radius p0 = √(−2E)
+**Already known.** Fock (1935) mapped momentum p to the unit 3-sphere by stereographic projection with radius p0 = √(−2E)
 (Lean `fock_on_sphere`). Each Kepler orbit's momenta then lie on one great circle (check K3), tilted by the
 eccentricity: (h·p0)² + e² = 1 (Lean `kepler_tilt`). Rotating the 3-sphere is the hidden SO(4) symmetry carried by
 the Runge–Lenz vector (Pauli 1926; Bargmann 1936; check K1); regularizing collisions on it is Moser (1970). Level n
@@ -85,12 +85,12 @@ turns round the energy axis by exactly the advance each lap (P8: 0.31000 vs 0.31
 disc of speed-radius k/L. B: that curve is identical to the Thomas turn of a gyroscope on the circular orbit with the
 same angular momentum.*
 
-**Known.** Sommerfeld (1916) found the relativistic Coulomb orbit's advance per lap,
+**Already known.** Sommerfeld (1916) found the relativistic Coulomb orbit's advance per lap,
 2π(1/√(1 − (k/cL)²) − 1). Thomas (1926) found a gyroscope on a circular orbit turns 2π(γ − 1) per lap, and that this
 is the curvature of velocity space times the area its velocity encloses (the swap rule, already on our
 `precession/` page).
 
-**Ours (as stated; check the literature).** Two exact facts tie them together:
+**New here (as stated; check the literature).** Two exact facts tie them together:
 - The advance is **exactly** the area of a disc of speed-radius k/L in velocity space (curvature −1/c²), at any
   eccentricity (P1, P2: simulated 0.31000577, area 0.31000577 at c = 3).
 - The circular orbit with that L moves at speed exactly k/L (Lean `circular_L_v`), so **an orbit precesses exactly
@@ -121,7 +121,7 @@ observation in a long-studied area, not a discovery. Reading Biedenharn's paper 
 *Figure O4. A: the 3-sphere makes each Bohr level n²-fold (grey); one area per κ splits it into Dirac's levels
 (blue). B: the area for each κ = j + ½, the disc of speed-radius αc/κ.*
 
-**Ours, as an exact rewrite of Dirac.** Take x = (the disc area for κ)/2π and the quantum defect δ = κx/(1 + x). Then
+**New here, as an exact rewrite of Dirac.** Take x = (the disc area for κ)/2π and the quantum defect δ = κx/(1 + x). Then
 (κ − δ)² = κ² − α², which is exactly Dirac's defect (Lean `dirac_defect`), so E = mc²/√(1 + α²/(n − δ)²) is Dirac's
 formula. Rebuilt this way, every level up to n = 7 matches Dirac to the last digit (F1), and 2P3/2 − 2P1/2 comes out
 10.950 GHz, Dirac's value (F2).
@@ -167,7 +167,7 @@ formulas, R3; Lean §7):
 *Figure O6. A: the orbit's factor 1 − 6M/r (blue dashed) is exactly the space factor 1 − 2M/r (grey) times
 1 − (2v)² (blue), v being the local orbital speed. The gyroscope's 1 − 3M/r (orange dashed) is the same space factor
 times 1 − v² (orange). Dots are simulated orbits. B: in velocity space the gyroscope turns by the disc of radius v,
-and the orbit by the disc of radius 2v. In O6 and O7 the colours mark the gyroscope and the orbit, not known vs ours.*
+and the orbit by the disc of radius 2v. In O6 and O7 the colours mark the gyroscope and the orbit, not already known vs new here.*
 
 **The result.** For a near-circular orbit, write T = (radial frequency ÷ angular frequency)²; the advance per lap is
 2π(1/√T − 1). Measure v as a local observer at rest would. Then, exactly:
@@ -542,36 +542,36 @@ anywhere I looked.
 **Does it open a lead?** A modest one. The pair rule's mass-share form survives at second order for everything except
 κ. A formula for κ would say whether the hidden symmetry has a comparable-mass form; I don't have one.
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** Fock's 3-sphere and SO(4) (Fock 1935, Pauli 1926, Bargmann 1936), Moser regularization (1970),
+- **Already known:** Fock's 3-sphere and SO(4) (Fock 1935, Pauli 1926, Bargmann 1936), Moser regularization (1970),
   Runge–Lenz, Hamilton's hodograph (1847), Sommerfeld's advance (1916), Thomas precession (1926), Dirac's levels
   (1928), the PPN perihelion and geodetic formulas, Mercury's 43″.
-- **Ours, exact, implied by Biedenharn (1983) but not stated as an equality in anything we read:** Sommerfeld's
+- **New here, exact, implied by Biedenharn (1983) but not stated as an equality in anything we read:** Sommerfeld's
   advance per lap = the velocity-disc area = the Thomas turn of the same-L circular orbit (R1, P2).
-- **Ours, exact rewrite:** Dirac's fine structure from one disc area per κ (F1, F4).
-- **Ours, first order, a reading:** every theory's perihelion shift is an integer times the hodograph area/c²
+- **New here, exact rewrite:** Dirac's fine structure from one disc area per κ (F1, F4).
+- **New here, first order, a reading:** every theory's perihelion shift is an integer times the hodograph area/c²
   (−1, +1, +6), and GR's orbit turns twice its gyroscope (R2, R3).
-- **Known ingredients, our grouping (not found written this way):** 1 − 6M/r = (1 − 2M/r)(1 − (2v)²), beside the
+- **Already known ingredients, our grouping (not found written this way):** 1 − 6M/r = (1 − 2M/r)(1 − (2v)²), beside the
   gyroscope's (1 − 2M/r)(1 − v²); the general rules T = (N − 4v²)/B and T = N − v² (S1–S7).
-- **Ours, exact:** the 6 = 2 (space) + 1 (special relativity) + 3 (gravity pulling on energy), via the
+- **New here, exact:** the 6 = 2 (space) + 1 (special relativity) + 3 (gravity pulling on energy), via the
   special-relativity picture of a clock-warp geodesic (D1–D8).
-- **Known parts, our derivation:** the 6 = 2 (space) + 2² (the cross term 2E·p of the double copy's (k·p)²), with
+- **Already known parts, our derivation:** the 6 = 2 (space) + 2² (the cross term 2E·p of the double copy's (k·p)²), with
   Newton's pull alone giving no turn at all; 1 + 3 = 2² (K1–K10). The Kerr–Schild form and the charge-to-momentum
   map are known; the split is not, in anything we found.
-- **Known, string theory:** the double copy (KLT 1986; Monteiro–O'Connell–White 2014; Gonzo–Shi 2021); no precession
+- **Already known, string theory:** the double copy (KLT 1986; Monteiro–O'Connell–White 2014; Gonzo–Shi 2021); no precession
   in N = 8 supergravity (Caron-Huot–Zahraee 2019).
-- **Known, now read as discs:** v = c/2 at the innermost stable orbit, v = c at the photon sphere.
-- **Ours, exact (small visitor):** the polynomial orbit equation around a four-charge black hole; the ladder
+- **Already known, now read as discs:** v = c/2 at the innermost stable orbit, v = c at the photon sphere.
+- **New here, exact (small visitor):** the polynomial orbit equation around a four-charge black hole; the ladder
   T₂ = ¾T² + 3·(triples)/K³; the closed-form rosette around a two-charge black hole (Z2–Z7).
-- **Ours, a correction to a published result:** Gupta's 2PN Lagrangian (arXiv:2609.07413) has a wrong static
+- **New here, a correction to a published result:** Gupta's 2PN Lagrangian (arXiv:2609.07413) has a wrong static
   G²m₁m₂q₁q₂/r³ term; as printed it gives extremal like-charged black holes a static force (S1–S9). Its other
   velocity terms linear in one coupling, and its order-G²v² terms for slow like-charged pairs, check out exactly
   (`checks_kinetic.py`, `checks_bps.py`).
-- **Ours, from the corrected Lagrangian:** for two comparable black holes with n equal, opposite charges,
+- **New here, from the corrected Lagrangian:** for two comparable black holes with n equal, opposite charges,
   T₂ = T₂(visitor) + (9/2 − 3T)ν, T₂ₑ = T₂ₑ(visitor) + νT; one-charge pairs turn, T₂ = 9ν/2 (W1–W6). The earlier
   (3/2)νT rule and "one-charge pairs close" are retracted.
-- **Ours, misaligned charges at second order:** the lifted equations and the mass-share rules for T and T₂ₑ, with
+- **New here, misaligned charges at second order:** the lifted equations and the mass-share rules for T and T₂ₑ, with
   one constant κ per pair in T₂ (M1–M5).
 - **Does not work:** the precession as an area on Fock's sphere (P7); GR's perihelion as one exact sum of areas
   (P5b); the split for eccentric orbits in closed form.

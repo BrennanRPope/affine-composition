@@ -72,7 +72,7 @@ and Gibbons–Solodukhin's leading volume correction is a Ricci term.)
 
 ![g3](figures/g3_next_order.png)
 
-## 5. Known versus ours
+## 5. Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|

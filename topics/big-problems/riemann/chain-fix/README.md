@@ -76,7 +76,7 @@ keeps ζ.
 | Flip-averaging (Fix 1) | No: it passes the circle but loses ζ. | No. |
 | Per-spin smoothing | No for up/down spins (it's only a field). It would matter for continuous spins, where our p-ball rule decides which single-spin weights keep Lee–Yang, but that changes the energy and loses the exact ζ. | No as it stands. |
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

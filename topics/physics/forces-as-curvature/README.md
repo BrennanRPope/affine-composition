@@ -10,7 +10,7 @@ Builds on, and does not repeat: `curved-space/` (2D counting, radial plane), `tw
 
 ## Verdict first
 
-1. **One recipe covers all four forces, and our law is that recipe written on matrices.** Put the law on square matrices: a ∘ₖ b = a + b + k·ab. Chain the link values round a small loop. What is left over, divided by the area, is the force's field: electromagnetism, weak, strong, and gravity's full curvature. **Known** (Weyl 1929; Yang–Mills 1954; Utiyama 1956; Kibble 1961; Wilson 1974 for loops of links). **Ours:** the exact loop identity below, and the reading that the law's cross term k·ab *is* each force's self-interaction.
+1. **One recipe covers all four forces, and our law is that recipe written on matrices.** Put the law on square matrices: a ∘ₖ b = a + b + k·ab. Chain the link values round a small loop. What is left over, divided by the area, is the force's field: electromagnetism, weak, strong, and gravity's full curvature. **Already known** (Weyl 1929; Yang–Mills 1954; Utiyama 1956; Kibble 1961; Wilson 1974 for loops of links). **New here:** the exact loop identity below, and the reading that the law's cross term k·ab *is* each force's self-interaction.
 2. **The k·ab term is the difference between light and the other forces.** Values that commute (light's phases) cancel it round a loop, so the field is linear, F = dA. Matrix values keep it as k[A, A]: the weak and strong forces' self-interaction, and gravity's ω∧ω. Its size for the strong force, C_A = 3, is measured: ALEPH 2.93 ± 0.60, OPAL 3.02 ± 0.55; a theory without the term predicts 0, ruled out at about 5σ.
 3. **The 1 + 1D counting result lifts to 4D once we count loops instead of points.** All 20 curvature numbers of a black hole's spacetime come out of loops, and the mass shows directly (K = +2M/r³ in the t–r and θ–φ planes, −M/r³ in the other four). That also explains why the counting saw only free-fall energy: a volume count reads the Ricci part, and outside a mass Ricci is zero; the whole pull sits in the Weyl part, which only loops read.
 4. **Tested against measurement:** Gravity Probe B from one 4D chain round the orbit, 6603.9 vs 6601.8 ± 18.3 mas/yr (+0.1σ); Aharonov–Bohm (Tonomura 1986) from the U(1) chain; the gluon self-charge from LEP.
@@ -40,11 +40,11 @@ Builds on, and does not repeat: `curved-space/` (2D counting, radial plane), `tw
 | Non-abelian fields as curvature of a hidden group space (S³ for SU(2)); the [A, A] term comes from the hidden space's own non-commuting symmetries | **Textbook** | DeWitt 1964; Kerner 1968; Cho 1975 |
 | No-go: the smallest hidden space for SU(3)×SU(2)×U(1) needs 11D in all, and plain Kaluza–Klein then gives no left-handed (chiral) matter | **Textbook** | Witten, Nucl. Phys. B 186, 412 (1981) |
 | Chains of many short links = Volterra's product integral / Wilson line | Known; noted earlier in `why-i/` | Volterra 1887 |
-| Writing every one of these in one notation, the circle operation a ∘ₖ b on matrices | **Ours** (a reading) | |
-| The exact loop identity a∘b∘ā∘b̄ = k[a, b](1 + kā)(1 + kb̄) | **Ours as a formula**; its content (a group commutator in a ring) is classical | |
-| Reading the law's cross term k·ab as the self-interaction: it cancels for light and is the [A, A], ω∧ω of the others | **Ours** (a reading of the textbook expansion, not new physics) | |
-| Ricci vs Weyl as the reason the 2D counting result could not see the mass, and loops as the fix | **Ours** (diagnosis of our own earlier result, using textbook facts) | |
-| Frame dragging read as the twist of the time leg, de⁰; geodetic and frame dragging both carried by twist in star-fixed frames | **Ours as a reading**; the formula is the textbook vorticity one | |
+| Writing every one of these in one notation, the circle operation a ∘ₖ b on matrices | **New here** (a reading) | |
+| The exact loop identity a∘b∘ā∘b̄ = k[a, b](1 + kā)(1 + kb̄) | **New here as a formula**; its content (a group commutator in a ring) is classical | |
+| Reading the law's cross term k·ab as the self-interaction: it cancels for light and is the [A, A], ω∧ω of the others | **New here** (a reading of the textbook expansion, not new physics) | |
+| Ricci vs Weyl as the reason the 2D counting result could not see the mass, and loops as the fix | **New here** (diagnosis of our own earlier result, using textbook facts) | |
+| Frame dragging read as the twist of the time leg, de⁰; geodetic and frame dragging both carried by twist in star-fixed frames | **New here as a reading**; the formula is the textbook vorticity one | |
 
 None of the checks here tests physics beyond GR and the Standard Model: every measured number is matched because the textbook theory matches it.
 
@@ -135,7 +135,7 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 
 - Static observers carry a time leg e⁰ = g₀ᵢdxⁱ/√(−g₀₀) + …. Its twist T⁰ = de⁰ is zero for a mass that doesn't spin (check G4) and, for the spinning Earth, gives the gyroscope drift **Ω = −(c/2) × (twist of the time leg) = (G/c²r³)(3(J·n)n − J)**, the Lense–Thirring formula (check G1, error 6e-10).
 - Averaged round the polar orbit: GJ/(2c²r³) = 40.8 mas/yr (G2), measured 37.2 ± 7.2 (G3).
-- So on the frame-drag page's split (time part, push, twist), the twist part is literally the torsion of the time leg in teleparallel language. **Known** formula (gravitomagnetic field = vorticity of static observers); **ours** is the reading that ties it to the twist picture and to that page's τ.
+- So on the frame-drag page's split (time part, push, twist), the twist part is literally the torsion of the time leg in teleparallel language. **Already known** formula (gravitomagnetic field = vorticity of static observers); **ours** is the reading that ties it to the twist picture and to that page's τ.
 - Caution, as in F5: this is the twist of a chosen set of frames (static, star-fixed). A different choice moves twist around; what the gyroscope measures does not change.
 
 ## 6c. Round 3: one chain for gravity and light together (Kaluza–Klein)

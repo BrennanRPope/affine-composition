@@ -37,10 +37,10 @@
 | L13 | χ_y at y = −1, 0, 1 gives Euler number, Todd, signature; K3 = 2 − 20y + 2y²; its combining rule is the plane law on k = y − 1, d = −y | exact series; rule to 5e−10 in floating point |
 | L14 | ψ^k = k-fold law power; ψ²ψ³ = ψ³ψ² needs 2ⁿ \| 3ⁿ − 1; only n = 1, 2, 4 up to 3000, and the 2-adic rule rules out all larger n | pass |
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** the Chern-class count for shapes cut out by equations; orbifold Euler numbers and cone metrics (Thurston, Troyanov); Hirzebruch's χ_y count and its combining rule (rational formal group laws); Adams and Atiyah's proof that only four number systems give Hopf twists. The repo's KNOWN-VS-YOURS and bridge survey already list the plane law as the Todd count and the Adams link.
-- **Ours:** the law's power as a divided difference, so several k's are the same law; the holes knob as repeated cone pinches; using the plane dial to finish K3's grid; seeing the Euler number, Todd and signature on one line of the (k, d) plane; and closing all four knobs of the shape system on the law.
+- **Already known:** the Chern-class count for shapes cut out by equations; orbifold Euler numbers and cone metrics (Thurston, Troyanov); Hirzebruch's χ_y count and its combining rule (rational formal group laws); Adams and Atiyah's proof that only four number systems give Hopf twists. The repo's tally and bridge survey already list the plane law as the Todd count and the Adams link.
+- **New here:** the law's power as a divided difference, so several k's are the same law; the holes knob as repeated cone pinches; using the plane dial to finish K3's grid; seeing the Euler number, Todd and signature on one line of the (k, d) plane; and closing all four knobs of the shape system on the law.
 
 ## Limits
 

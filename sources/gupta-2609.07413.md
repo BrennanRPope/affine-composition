@@ -412,9 +412,9 @@ not tabulated.
 
 # Known vs new
 
-- **Known (published, not ours):** everything above the line "NOT IN THE PAPER". It is the
+- **Already known (published, not ours):** everything above the line "NOT IN THE PAPER". It is the
   content of arXiv:2609.07413, an unrefereed preprint as of Nov 27, 2026.
-- **Ours, DRAFT:** the equal-mass reductions A and B, and the reading of $\delta_2$,
+- **New here, DRAFT:** the equal-mass reductions A and B, and the reading of $\delta_2$,
   $\epsilon_2$ and of the $1\leftrightarrow2$ image of $\Lambda_{1,2}$.
 
 # Assumptions

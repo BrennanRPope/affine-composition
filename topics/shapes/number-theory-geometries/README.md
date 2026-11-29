@@ -28,7 +28,7 @@ but bend nothing. **q-deformations** we already have on the cube-weights page.
 
 ![Map: the hypercube in the middle, eight geometries around it, green arrows for the three worth following, orange for two smaller ones, gray for the rest](figures/fig0-map.png)
 
-| Geometry | What it bends | Real deformation? (check) | Standard name and source | Known or ours | Verdict |
+| Geometry | What it bends | Real deformation? (check) | Standard name and source | Already known vs new here | Verdict |
 |---|---|---|---|---|---|
 | Tropical | corner heights | yes: 74 cuts of the 3-cube; ∘ₖ is the uncut point (A2, A4) | regular subdivisions, secondary polytope (Gelfand–Kapranov–Zelevinsky 1994; De Loera–Rambau–Santos 2010) | known; placing ∘ₖ at the origin is ours | **follow** |
 | Permutohedron (matroid side) | the paths | yes: hexagon grows from a point as \|k\| grows (B2) | generalized permutohedra (Postnikov 2009), base polytope (Edmonds 1970), core of a convex game (Shapley 1971) | known pieces; the k-family picture is ours, probably folklore | **follow** |

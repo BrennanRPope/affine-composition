@@ -29,7 +29,7 @@ length 33 (cusp-size, about 0.1%).
 
 - `figures/figA_k_dial_rewind.png`: A1, distance from ζ(β−1)/ζ(β) as k is dialled down, at four heights, against the cusp fit; A2, the weight each denominator gets: ragged for the chain of length 33, smooth for the k dial.
 
-## Known vs ours
+## Already known vs new here
 
 Known: q-integers and q-analogues of ζ that tend to ζ as q → 1 (for example Kaneko–Kurokawa–Wakayama);
 the circle operation's (1 + ka)(1 + kb) form (Perlis 1942, Jacobson 1945); smoothed Dirichlet sums and

@@ -101,7 +101,7 @@ independence, and it gives the size of the error. It is not a new law. A natural
 gap with a published dependent-decrement study (for example the copula work at City, University of London cited
 below), which would need their data.
 
-## Known versus ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

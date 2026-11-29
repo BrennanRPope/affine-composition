@@ -13,12 +13,12 @@
 - **W5:** for light's field and the wave's curvature, every state that winds also twists.
 - **W6:** left to assume: horizon steps are field-like (gauge-free), not potentials.
 
-## Known versus yours
-- **Known (tally row K40):**
+## Already known vs new here
+- **Already known (tally row K40):**
   - 4D Euclidean turns split into two hands, SO(4) = SU(2)×SU(2).
   - Gauge-free massless fields sit in (|h|,0)⊕(0,|h|) (Weinberg 1964).
   - The Euclidean horizon closes at 2π (Gibbons–Hawking 1977).
-- **Yours (U27):** the time helix's winding at a horizon is locked to the twist for gauge-free steps. So the winding the helix already has forces 2 states.
+- **New here (U27):** the time helix's winding at a horizon is locked to the twist for gauge-free steps. So the winding the helix already has forces 2 states.
 
 ## Caveats
 - Gauge fields have extra horizon "edge" pieces that are known to complicate their entropy (Kabat 1995; Donnelly–Wall 2015). Whether those count as steps is open.

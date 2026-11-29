@@ -53,11 +53,11 @@ changes at every place.*
 | D6 | four-leaf turns by 2ψ (spin 2); the rest turn by ψ or not at all | pass |
 | D7 | neighbour averaging leaves the four-leaf at rest, moves the trace | pass |
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Plane-wave curvature: spin 2 (null, type N) plus null matter | known | Pirani 1957; Petrov 1954; null dust |
 | Ricci(u,u) = 0 for every observer is the vacuum equation; "a ball of free particles keeps its volume" | known | Baez–Bunn 2005 |
 | Harmonic = mean-value (each place = average of its neighbours) | known | Gauss; discrete Laplace |
-| Reading "balanced" as the rest state of the neighbour chain, and the chain's speed limit as the main cut | **yours** (a reading; not lit-checked) | Brennan's chain hunch, tested here |
+| Reading "balanced" as the rest state of the neighbour chain, and the chain's speed limit as the main cut | **new here** (a reading; not lit-checked) | Brennan's chain hunch, tested here |

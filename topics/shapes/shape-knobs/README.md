@@ -44,10 +44,10 @@ The five knobs, and what each one does:
 | S8 | K3's gluing is a 22 × 22 grid, signature −16, determinant ±1 | pass |
 | S9 | Cone angles: χ − Σ(1 − βᵢ); the pinch is two equal cone angles, β = 1 − w | pass |
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** the Künneth formula (products), genus and non-orientable surfaces, the Hopf fibration and lens spaces, Macdonald's formula for symmetric products (CP^m = Sym^m S²), Gauss–Bonnet with cone points and orbifold Euler numbers, the K3 intersection form −E8 ⊕ −E8 ⊕ 3H, Kervaire–Milnor's exotic spheres, Markov 1958 (4D shapes can't be told apart by any algorithm).
-- **Ours:** picking these five knobs as one system, reading the law as the rule that combines them, tying the pinch knob to cone angles, and checking the list of shapes the framework uses against it.
+- **Already known:** the Künneth formula (products), genus and non-orientable surfaces, the Hopf fibration and lens spaces, Macdonald's formula for symmetric products (CP^m = Sym^m S²), Gauss–Bonnet with cone points and orbifold Euler numbers, the K3 intersection form −E8 ⊕ −E8 ⊕ 3H, Kervaire–Milnor's exotic spheres, Markov 1958 (4D shapes can't be told apart by any algorithm).
+- **New here:** picking these five knobs as one system, reading the law as the rule that combines them, tying the pinch knob to cone angles, and checking the list of shapes the framework uses against it.
 
 ## Limits
 

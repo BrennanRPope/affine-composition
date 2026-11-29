@@ -102,9 +102,9 @@ One tool shows up everywhere: the p-norm at roundness p is the soft maximum at t
 as the shape slides. Right: the fraction of ordered pairs in a causal diamond, sliding the light cone from triangle to
 disk.*
 
-- **Known (orange):** in one dimension a coin's odds multiply exactly as relativity adds speeds (0.5c ⊕ 0.6c = 0.846c,
+- **Already known (orange):** in one dimension a coin's odds multiply exactly as relativity adds speeds (0.5c ⊕ 0.6c = 0.846c,
   odds 3 × 4 = 12; check B1). The disk with Hilbert's distance is relativity's velocity space; the triangle is flat.
-- **Ours (blue):** on the roundness and round-triangle dials, **only these two stops have a centre you can move
+- **New here (blue):** on the roundness and round-triangle dials, **only these two stops have a centre you can move
   anywhere** (checks B2, B3). So relativity and Bayes are the two homogeneous ends, and every shape between them has a
   preferred centre. Thermodynamics joins through check M1: cooling is sliding the roundness toward the cube, so the
   Gibbs law rides the same dial (the simplex page's cooling route).
@@ -121,8 +121,8 @@ disk.*
 *Figure 2. CHSH with Alice's measurements in the p-ball and Bob's in its dual. Left: the formula against the numbers.
 Middle: even polygons. Right: the segment (one classical bit, the 1-D simplex) gives 2.*
 
-- **Known:** 2 (classical), 2√2 (Tsirelson, quantum), 4 (the PR box).
-- **Ours:** all three are one curve, **CHSH(p) = 2^(1 + max(1/p, 1 − 1/p))**, matching the optimiser to 4e-16 at
+- **Already known:** 2 (classical), 2√2 (Tsirelson, quantum), 4 (the PR box).
+- **New here:** all three are one curve, **CHSH(p) = 2^(1 + max(1/p, 1 − 1/p))**, matching the optimiser to 4e-16 at
   p = 1.25, 1.5, 2, 3, 4, 8 (checks C1–C3). Polygons: square 4, hexagon 3, every multiple of 8 sides exactly 2√2, the
   others a little above and tending to 2√2 (check C5).
 - **In print (checked Nov 26):** known in part.
@@ -151,9 +151,9 @@ Middle: even polygons. Right: the segment (one classical bit, the 1-D simplex) g
 *Figure 3. Squaring carries the sphere onto the simplex (the Born rule). A smooth family of norm-keeping maps exists
 only at p = 2 (rotations) and at p = 1 for positive vectors (stochastic maps).*
 
-- **Known:** the Born rule is "square the amplitudes"; Aaronson (2004) showed only p = 1 and p = 2 have enough
+- **Already known:** the Born rule is "square the amplitudes"; Aaronson (2004) showed only p = 1 and p = 2 have enough
   norm-keeping maps.
-- **Ours:** checked along the whole dial (checks D1–D3): the mismatch is 1e-16 at the two stops and 0.007 to 0.035
+- **New here:** checked along the whole dial (checks D1–D3): the mismatch is 1e-16 at the two stops and 0.007 to 0.035
   everywhere else. So the slide from quantum to classical is a jump between two stops, not a path.
 - **Verdict: confirms known structure.** It explains why C2's classical end sits on the simplex.
 
@@ -164,8 +164,8 @@ only at p = 2 (rotations) and at p = 1 for positive vectors (stochastic maps).*
 *Figure 4. The replicator equation, read through square roots, is normalised imaginary-time Schrödinger evolution with
 energy = −fitness/2.*
 
-- **Known:** this correspondence appears in the literature on replicator dynamics.
-- **Ours:** checked to 1e-12 (E1), and Fisher's fundamental theorem (mean fitness rises at the rate of its variance)
+- **Already known:** this correspondence appears in the literature on replicator dynamics.
+- **New here:** checked to 1e-12 (E1), and Fisher's fundamental theorem (mean fitness rises at the rate of its variance)
   becomes the energy-drop rule d⟨H⟩/dt = −2 Var(H) (E2). Our Lean's game-theory and evolution laws slide onto quantum
   cooling through the same Born step as C3.
 - **Verdict: solid, mostly known.** Useful as a bridge between the biology and quantum modules.
@@ -176,9 +176,9 @@ energy = −fitness/2.*
 
 *Figure 5. Hirzebruch's genus with 1 + kx + dx² = (1 + αx)(1 + βx) and q = β/α, read on four shapes.*
 
-- **Known:** h-vectors of toric shapes (Danilov, Stanley): simplex [n]_q, cube (1 + q)ⁿ, permutohedron Eulerian,
+- **Already known:** h-vectors of toric shapes (Danilov, Stanley): simplex [n]_q, cube (1 + q)ⁿ, permutohedron Eulerian,
   associahedron Narayana (checks F1, F2).
-- **Ours:** at our core law (d = 0, so q = 0) every shape gives 1, so the shape dial does nothing there (F3). At the
+- **New here:** at our core law (d = 0, so q = 0) every shape gives 1, so the shape dial does nothing there (F3). At the
   Euler point (q = 1) it counts corners: 4, 8, 24, 14 (F4). Our q-counting, powers, Bell/Catalan and toric-chart laws
   are four readings of one formula. Cube face weights q^area (solitons) look like the same slide but aren't proved
   (plausible).
@@ -190,9 +190,9 @@ energy = −fitness/2.*
 
 *Figure 6. Left: the sum of unit-ball volumes over all dimensions along the dial. Right: the same sum as a function of t.*
 
-- **Known:** volumes (2Γ(1 + 1/p))ⁿ / Γ(1 + n/p) (G1); corner simplex 1/n! sums to e; the ball's sum is e^π(1 + erf √π)
+- **Already known:** volumes (2Γ(1 + 1/p))ⁿ / Γ(1 + n/p) (G1); corner simplex 1/n! sums to e; the ball's sum is e^π(1 + erf √π)
   = 46.0 (G3).
-- **Ours:** every p is one Mittag-Leffler function, E_{1/p}(2Γ(1 + 1/p)) (G4): e² at the cross-polytope, the e^π
+- **New here:** every p is one Mittag-Leffler function, E_{1/p}(2Γ(1 + 1/p)) (G4): e² at the cross-polytope, the e^π
   formula at the sphere, and toward the cube it becomes the geometric series 1/(1 − 2t) and diverges (G5).
 - **Verdict: a nice picture, modest lead.** It puts our e and π modules on one curve.
 
@@ -202,8 +202,8 @@ energy = −fitness/2.*
 
 *Figure 7. Curvature on the superellipsoid |x|ᵖ + |y|ᵖ + |z|ᵖ = 1. The total stays 4π; where it sits moves.*
 
-- **Known:** Gauss–Bonnet, and Descartes' corner defects (cube 8 × π/2, octahedron 6 × 2π/3; H3).
-- **Ours:** our swap rule (turn = d × area) on the sphere spreads curvature like area (18% within 0.3 of the corners on
+- **Already known:** Gauss–Bonnet, and Descartes' corner defects (cube 8 × π/2, octahedron 6 × 2π/3; H3).
+- **New here:** our swap rule (turn = d × area) on the sphere spreads curvature like area (18% within 0.3 of the corners on
   18% of the area). Toward the cube, 99.9% gathers in the 8 corners at p = 20; toward the octahedron, 74% gathers in the
   6 at p = 1.2 (H1, H2). So Thomas, Foucault and pulsar precession slide into counting corners.
 - **Verdict: worth following** alongside C1, because it gives the curved-space counting a second route.
@@ -214,8 +214,8 @@ energy = −fitness/2.*
 
 *Figure 8. Rational points on |x|ᵖ + |y|ᵖ = 1 with denominator up to 60.*
 
-- **Known:** Fermat's last theorem; our Lean proves n = 3 and n = 4 and the Pythagorean parametrisation.
-- **Ours:** reading Fermat's curves as p-circles puts them on the dial: 4,408 points at p = 1, 68 at p = 2, 4 at p = 3
+- **Already known:** Fermat's last theorem; our Lean proves n = 3 and n = 4 and the Pythagorean parametrisation.
+- **New here:** reading Fermat's curves as p-circles puts them on the dial: 4,408 points at p = 1, 68 at p = 2, 4 at p = 3
   and p = 4, 8,816 at p = ∞ (I1, I2). Counts grow like N², then N, then stay flat.
 - **Verdict: a good picture, not a proof route.** It doesn't touch the hard part of Fermat.
 
@@ -226,8 +226,8 @@ energy = −fitness/2.*
 *Figure 9. Every zero on the imaginary line (Y), or some off it (.), for spins spread over a p-ball with weight
 (1 − |x|ᵖ)^a.*
 
-- **Known:** Lee–Yang for the round and cube spins; Pólya's (1 − t)^a family; Newman (1974).
-- **Ours:** on the round and cube side every one of 18 cases keeps all zeros on the line (J1). Near the cross-polytope
+- **Already known:** Lee–Yang for the round and cube spins; Pólya's (1 − t)^a family; Newman (1974).
+- **New here:** on the round and cube side every one of 18 cases keeps all zeros on the line (J1). Near the cross-polytope
   it breaks: the octahedron's spin (p = 1, solid ball, n = 3) has all its zeros off the line, the first at
   7.4977 + 2.7687i (J2, and polished in P5). At p = 1 the line holds only for a ≤ 1, and the cut-off rises with p (J3).
 - **Correction (new-law pass):** the first scan only looked at fields up to about 28. Summing the function exactly and

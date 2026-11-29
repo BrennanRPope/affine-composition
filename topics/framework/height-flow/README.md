@@ -91,7 +91,7 @@ Against the others:
 - **Hill form:** Rényi in other units, with the same ordering and the same
   max-entropy distribution. So the Hill form adds nothing physical by itself.
 
-**Ours:**
+**New here:**
 
 - the fractional members;
 - the **single flow** S_{s−t} = E^t(S_s), which the Tsallis/Sharma–Mittal dial lacks
@@ -174,7 +174,7 @@ invariants tell such maps apart:
 
 ### Results
 
-| Map | résit | Horn map | Known or ours |
+| Map | résit | Horn map | Already known vs new here |
 |---|---|---|---|
 | e^x − 1 | **1/3** = the two-loop ρ of Part 2 | not a translation: \|A₁⁺\| = 0.0890584364122, shift-free size √(A₁A₋₁) = 64.1531845185 | résit: direct from the known formula. Horn numbers: ours; I did not find them published. |
 | E^s (height s) | **1/(3s)** | for whole n: \|A_n(Eⁿ)\| = \|A₁(E)\|/n (n = 2 checked) | 1/(3s) follows from known theory (iterates divide résit); stating it along our height is ours |
@@ -213,10 +213,10 @@ prediction (line), zero only at whole heights. B: maps with the same fading
 rate −2/n. The residue separates most of them, but e^x − 1 and its own cubic
 truncation share résit = 1/3; only the horn size tells them apart.*
 
-**Known:** Baker's theorem; the Écalle embedding criterion (analytic flow exactly
+**Already known:** Baker's theorem; the Écalle embedding criterion (analytic flow exactly
 when the horn maps are translations); the classification.
 
-**Ours:** the explicit numbers for e^x − 1, and the explicit sin πs form of the gap
+**New here:** the explicit numbers for e^x − 1, and the explicit sin πs form of the gap
 along our height.
 
 ### Does it distinguish our operation?

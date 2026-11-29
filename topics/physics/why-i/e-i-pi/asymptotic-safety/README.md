@@ -26,9 +26,9 @@
 
 ![The unit lattice](figures/a1-unit-lattice.png)
 
-- **Known.** Every quantity has units L^a T^b M^c with whole-number exponents, so the units form the lattice Z³ (Z⁷ in SI). Multiplying quantities adds exponent vectors. Buckingham's π theorem counts pure numbers as quantities minus rank. A 2025 Lean formalisation builds exactly this group on Mathlib (arXiv 2509.13142).
+- **Already known.** Every quantity has units L^a T^b M^c with whole-number exponents, so the units form the lattice Z³ (Z⁷ in SI). Multiplying quantities adds exponent vectors. Buckingham's π theorem counts pure numbers as quantities minus rank. A 2025 Lean formalisation builds exactly this group on Mathlib (arXiv 2509.13142).
 - **Natural units collapse the lattice.** With ħ = c = 1 only mass dimension survives: [G] = −2, [Λ] = +2, and a probe scale k has +1. So g = Gk², λ = Λ/k² and GΛ are pure numbers (U5).
-- **Ours: the index.** c, ħ and a mass m reach every unit with whole powers (index 1). c, ħ and G span only an index-2 sublattice (invariant factors 1, 1, 2), and so do c, ħ and Λ (U1, U2). That is why every Planck unit carries a square root, ℓ_P = √(ħG/c³), and why g-dials found G = c³ℓ²/ħ as a square. The root itself is known; the lattice-index phrasing is ours.
+- **New here: the index.** c, ħ and a mass m reach every unit with whole powers (index 1). c, ħ and G span only an index-2 sublattice (invariant factors 1, 1, 2), and so do c, ħ and Λ (U1, U2). That is why every Planck unit carries a square root, ℓ_P = √(ħG/c³), and why g-dials found G = c³ℓ²/ħ as a square. The root itself is known; the lattice-index phrasing is ours.
 - **Our Boolean cube versus this lattice.** The cube {0,1}³ sits inside Z³ with the same order. Its join (max) agrees with the lattice's group law (adding exponents) only when the supports are disjoint: 27 of 64 pairs (U4). So the cube is a slice of the unit lattice, not a copy of it.
 
 ## 2. Units change with scale (known)
@@ -94,7 +94,7 @@ Calcagni's complex dimensions (log-oscillations from discrete scale invariance, 
 
 ![Deformed covariance](figures/a7-deformed-covariance.png)
 
-- **Known.** Loop quantum gravity's holonomy corrections deform the hypersurface-deformation algebroid: the bracket of two time-steps picks up a function β (Bojowald–Paily 2012). In cosmology β = cos(2δK) = 1 − 2ρ/ρ_c on the effective solutions (B1; Bojowald–Mielczarek 2015). β < 0 above ρ_c/2 makes the signature Euclidean. ρ_c ≈ 0.41 of the Planck density (B3; Ashtekar–Pawlowski–Singh). Whether the signature change is physical is debated.
+- **Already known.** Loop quantum gravity's holonomy corrections deform the hypersurface-deformation algebroid: the bracket of two time-steps picks up a function β (Bojowald–Paily 2012). In cosmology β = cos(2δK) = 1 − 2ρ/ρ_c on the effective solutions (B1; Bojowald–Mielczarek 2015). β < 0 above ρ_c/2 makes the signature Euclidean. ρ_c ≈ 0.41 of the Planck density (B3; Ashtekar–Pawlowski–Singh). Whether the signature change is physical is debated.
 - **Reading (ours).** β = 1 + kρ with k = −2/ρ_c is our lift. Its wall at ρ_c/2 is the signature change, and β = 0 there is the Carroll point, where time-steps commute (B2). β = cos(2δK) is the real part of a turn, flipping at a quarter turn. The effective Friedmann equation carries a second lift with its wall at ρ_c, the bounce (B4).
 - **Is it a G dial?** It answers the dependency map's caveat: "G has no dial" was tested only on finite Lie algebras, and this algebroid deformation does bend a G-dependent structure. But the slot it bends is the signature (c's Cayley–Klein direction). G enters only through ρ_c ∝ 1/(γ³ħG²), which places the wall. So it is a c-like dial run by a density in Planck units, the same pattern as the horizon in g-dials.
 
@@ -131,18 +131,18 @@ Calcagni's complex dimensions (log-oscillations from discrete scale invariance, 
 | Dimensional transmutation; anomalous dimensions | Known |
 | η_N = 2 − d at the fixed point; d_s = 2 at short distances | Known (Lauscher–Reuter 2005; Litim 2004) |
 | Fixed point (0.707, 0.193), θ = 1.475 ± 3.043i | Known, reproduced |
-| One-loop flow in 1/g is exactly ∘ₖ with k = −g*, wall = fixed point, RG time = flat coordinate | **Ours** |
-| d − 2 as the dial strength (k → 0 as d → 2) | **Ours** (reading; g* = O(ε) known) |
-| Complex exponents as e and i together | **Ours** (reading) |
+| One-loop flow in 1/g is exactly ∘ₖ with k = −g*, wall = fixed point, RG time = flat coordinate | **New here** |
+| d − 2 as the dial strength (k → 0 as d → 2) | **New here** (reading; g* = O(ε) known) |
+| Complex exponents as e and i together | **New here** (reading) |
 | Trajectory label is GΛ; Reuter–Weyer turning scale | Known in substance; **link to g-dials ours** |
 | "G deforms a fixed-point spacetime" as an RG relevant deformation | Known reading |
 | ... in the Inönü–Wigner / rigidity sense | **A stretch** |
-| AS, CDT and Calcagni dimension flows as exact two-wall (rapidity) curves | **Ours** |
+| AS, CDT and Calcagni dimension flows as exact two-wall (rapidity) curves | **New here** |
 | β = cos(2δK) = 1 − 2ρ/ρ_c; signature change; ρ_c; bounce | Known |
-| β as our lift with the Carroll point as its wall; a c-like dial placed by G | **Ours** (reading) |
-| Entropy per area at the fixed point = 1/(4g*) in probe units | **Ours** (small) |
+| β as our lift with the Carroll point as its wall; a c-like dial placed by G | **New here** (reading) |
+| Entropy per area at the fixed point = 1/(4g*) in probe units | **New here** (small) |
 | 2D gravity via matrix models; γ_str = −1/2 | Known |
-| Matrix-chain 1/N lead should be run near criticality | **Ours**, untested |
+| Matrix-chain 1/N lead should be run near criticality | **New here**, untested |
 
 ## Checks
 

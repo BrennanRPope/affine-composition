@@ -43,14 +43,14 @@ D5 runs downward on purpose. A pinned force is one whose fixed point attracts to
 starting value above Planck lands on the same Planck value. Running up from today's value would only leave the fixed
 point, which says nothing.
 
-## Known physics versus yours
+## Already known physics vs new here
 
-- **Known:** one-loop running and the b coefficients; that a coupling's dimension shifts by d − 4 away from four
+- **Already known:** one-loop running and the b coefficients; that a coupling's dimension shifts by d − 4 away from four
   dimensions; that several quantum gravity approaches find the dimension seen at short distances falls toward 2
   (causal dynamical triangulations, asymptotic safety, Hořava gravity; reviewed by Carlip). These are from the
   standard literature and were not re-read this round. The fall profile used in D5 is a choice made for the picture,
   not a result from any of them.
-- **Yours:** reading every linear push (gravity's term, a dimension shift) as the same one-equation lift, and reading
+- **New here:** reading every linear push (gravity's term, a dimension shift) as the same one-equation lift, and reading
   which force settles as the same sign rule found in the sign test.
 
 ## Does it open a lead?

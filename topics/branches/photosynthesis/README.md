@@ -118,7 +118,7 @@ Three turns fix three CO2: 3 RuBP (15 carbons) + 3 CO2 make 6 G3P (18 carbons); 
 
 ## 5. Known or new, and honest ratings
 
-Every result here is known science or known math; what is yours is the single lens across them. The water clock is the one worth more of your time.
+Every result here is known science or known math; what is new here is the single lens across them. The water clock is the one worth more time.
 
 | Angle | Status | Rating |
 | --- | --- | --- |

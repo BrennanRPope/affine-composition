@@ -138,15 +138,15 @@ Asymptotic safety lets the dimensionless g = Gk² run from a Gaussian point (ord
 | Poincaré–Heisenberg is unstable; the two-scale algebra is rigid | Known (Vilela Mendes 1994; Chryssomalakos–Okon 2004) |
 | Corner-by-corner H² dimensions in 1+1 (7, 1, 1, 0, 0) | Computed by us |
 | ℓ²/L² is the only invariant once ħ is fixed | Implicit in the literature; stated and checked here |
-| ℓ²/L² = GħΛ/(3c³) is the Freidel–Starodubtsev coupling, so G = c³ℓ²/ħ | **Ours** (the link) |
+| ℓ²/L² = GħΛ/(3c³) is the Freidel–Starodubtsev coupling, so G = c³ℓ²/ħ | **New here** (the link) |
 | GR as BF theory plus α ~ GΛ | Known (MacDowell–Mansouri; Freidel–Starodubtsev) |
 | GR as the unique deformation of free spin-2 | Known (Gupta; Deser; Boulanger et al.) |
-| γ = ±i is the wall of 1 + ★/γ | **Ours** (reading) |
+| γ = ±i is the wall of 1 + ★/γ | **New here** (reading) |
 | γ² = 1 UV fixed point in Euclidean signature | Known (Benedetti–Speziale 2011) |
 | γ values from state counting | Known (Meissner; Ghosh–Mitra; ABCK) |
-| Horizon as the wall of g_tt = 1 + kx | **Ours** (reading) |
-| Horizon state counts compose by the circle operation | **Ours** (reading); Tsallis version known |
-| Affine flow maps in 1/g | **Ours** (weak fit) |
+| Horizon as the wall of g_tt = 1 + kx | **New here** (reading) |
+| Horizon state counts compose by the circle operation | **New here** (reading); Tsallis version known |
+| Affine flow maps in 1/g | **New here** (weak fit) |
 | Jacobson, κ-Poincaré, relative locality, GUP, Ehlers, teleparallel | Known |
 
 ## Checks

@@ -79,7 +79,7 @@ These are different spheres, and it matters which one we mean.
   p₀ = √(−2E) for that body (A3).
 
 **Why.** A homographic orbit keeps one shape and only grows, shrinks and turns, so it is one Kepler problem in disguise.
-**Known** (Lagrange, Euler; Wintner's book). **Ours:** the pictures, and saying which sphere each fact lives on.
+**Already known** (Lagrange, Euler; Wintner's book). **New here:** the pictures, and saying which sphere each fact lives on.
 
 ## 3. The figure-eight keeps a piece of the momentum sphere
 
@@ -96,7 +96,7 @@ moth I: no great circle at all.*
   circles by 2.9 to 8.5 times the radius (A5). Each of them has close passes, and close passes are where the force is
   far from a single central pull.
 
-**Known or ours?** The figure-eight's nearly circular velocity arc is an observation we have not seen stated. It is a
+**Already known or new here?** The figure-eight's nearly circular velocity arc is an observation we have not seen stated. It is a
 measurement, not a theorem, and it does not by itself predict anything.
 
 ## 4. On the shape sphere, every orbit is a loop
@@ -133,8 +133,8 @@ Checked on 448 closed loops to 7 × 10⁻⁵ rad (B2), and on every one of the 6
 is a whole number of turns to 10⁻⁸ (E2b), as it must be for an orbit that comes back unturned.
 
 This is the swap rule from the precession page (turn = dial × enclosed area) on a sphere of curvature 1, with the factor
-½ that a spin-½ Berry phase also carries. **Known:** Montgomery, "The geometric phase of the three-body problem" (1996).
-**Ours:** the identification with the swap rule, which now covers Thomas, Foucault, Berry and the three-body turn.
+½ that a spin-½ Berry phase also carries. **Already known:** Montgomery, "The geometric phase of the three-body problem" (1996).
+**New here:** the identification with the swap rule, which now covers Thomas, Foucault, Berry and the three-body turn.
 
 ## 6. The energy is the plane dial of Fock's space
 
@@ -144,8 +144,8 @@ This is the swap rule from the precession page (turn = dial × enclosed area) on
 is inside, on or outside the circle is the sign of the energy.*
 
 For bound orbits Fock's space is a sphere, for zero energy it is flat, and for escaping orbits it is hyperbolic (C1). So
-the plane dial of the hypersphere page (d = 1/radius²) is **minus the energy**. **Known:** Osipov (1977), Belbruno (1977),
-Milnor (1983). **Ours:** saying it in dial terms. For a stronger force (1/r²), Montgomery (2005) proved that at zero
+the plane dial of the hypersphere page (d = 1/radius²) is **minus the energy**. **Already known:** Osipov (1977), Belbruno (1977),
+Milnor (1983). **New here:** saying it in dial terms. For a stronger force (1/r²), Montgomery (2005) proved that at zero
 energy (d = 0) the loop types are realized by orbits essentially one for one ("hyperbolic pants"); nothing that clean is known for Newton's law.
 
 ## 7. Finding orbits as minimums, kind 1: least action

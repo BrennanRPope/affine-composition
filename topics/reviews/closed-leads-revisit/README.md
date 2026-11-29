@@ -62,7 +62,7 @@ negative.
   process? Karlin–McGregor may already answer it. If the answer is no, "no natural half rung" stops being a failed
   search and becomes a known theorem with a name. If it is yes, a natural half rung exists in the probability
   coordinate. Either way we learn something.
-- **Known versus ours.** The theorem family is known. Tying our seven closures to it is ours.
+- **Already known vs new here.** The theorem family is known. Tying our seven closures to it is ours.
 
 ### R2. Parabolic fixed points elsewhere: carry the height-flow fingerprint
 
@@ -80,7 +80,7 @@ read as a branching process: the chance a family line survives n generations fal
   Hirsch, Nauenberg and Scalapino 1982) sits exactly at a tangent fixed point like ours, and so does the diamond
   lattice at Q = 0. Computing the fingerprint for those maps is a direct test of whether ours means anything outside
   our own operation.
-- **Known versus ours.** The invariants and the intermittency RG are known. Computing horn coefficients for these
+- **Already known vs new here.** The invariants and the intermittency RG are known. Computing horn coefficients for these
   RG maps, and comparing them with E's, would be ours if not found published.
 
 ### R3. The silent layers of the Lucas weights are the Temperley–Lieb / Beraha points
@@ -99,7 +99,7 @@ Q = k² = 4cos²(πj/m), the Beraha numbers.
   δ = k/√d). So the three regions of the dial plane line up with Jones' index: inside the parabola k² < 4d is the
   discrete series below 4 (silent layers at roots of unity), on the parabola is index 4, outside is the continuous
   range. That gives the Lucas weights an existing name and ties the knot page's loop value d to our curvature dial.
-- **Known versus ours.** Chebyshev polynomials, Temperley–Lieb and Jones' index are known. That our curvature dial
+- **Already known vs new here.** Chebyshev polynomials, Temperley–Lieb and Jones' index are known. That our curvature dial
   (k, d) is the Temperley–Lieb loop value δ = k/√d is our reading; it needs a literature check before we call it
   new.
 
@@ -126,7 +126,7 @@ statistics: k drifts from 2g − 1 when sparse to g when crowded.
     line being composed (the chi-square interference phase) makes k drift, even with only two levels. So the rule
     "two-state bath keeps us in the family" needs the word *frozen*. Haldane crowding is the open case: is its
     hidden state frozen with many levels, or running?
-- **Known versus ours.** The cure model, the chi-square model and Wu's equation are known. The frozen-versus-running
+- **Already known vs new here.** The cure model, the chi-square model and Wu's equation are known. The frozen-versus-running
   split and reading Haldane's drift through it are ours, untested.
 
 ### R5. Liebig's law of the minimum is a stop on the paired-sum side
@@ -141,7 +141,7 @@ minimum at falling temperature (green) slides to Liebig's minimum (black), the t
   tropical end of the paired sum ⊕ₖ under Maslov dequantization. The page never had ⊕ₖ. On the paired side,
   co-limitation becomes a one-parameter family (a smooth minimum, log-sum-exp in log units) running from additive
   resistance at temperature 1 to Liebig at temperature 0. That is testable on the same co-limitation data.
-- **Known versus ours.** Smooth-minimum and generalized-mean co-limitation models are known in ecology. Placing
+- **Already known vs new here.** Smooth-minimum and generalized-mean co-limitation models are known in ecology. Placing
   Liebig as a Maslov stop of our dial is ours.
 
 ### R6. The decrement-path picture in actuarial work (the blocker is gone)
@@ -151,7 +151,7 @@ minimum at falling temperature (green) slides to Liebig's minimum (black), the t
   (`actuarial/`).
 - **Why reopen.** Not the lens this time: the Mathlib build now runs on main. And it is a k = −1 probability
   path through the cube, which is now the centre of the theory rather than a side reading.
-- **Known versus ours.** The formulas are known actuarial practice; the cube-path picture is ours.
+- **Already known vs new here.** The formulas are known actuarial practice; the cube-path picture is ours.
 
 ### Small reopens
 

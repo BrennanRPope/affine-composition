@@ -34,7 +34,7 @@ How it is done: the metric varies in two of the four coordinates (all 10 compone
 | Varying ∫√g R in the metric gives Einstein's equations | **Textbook** | Hilbert 1915 |
 | 5D curvature = 4D curvature − ¼F², so the 5D action gives Einstein plus Maxwell | **Textbook** | Kaluza 1921; Klein 1926 |
 | Gravity from loop deficits with no smooth background | **Textbook** (not done here) | Regge 1961 |
-| Reading the action, and so the field equations, off chains of one operation for every force | **Ours** (a reading) | |
+| Reading the action, and so the field equations, off chains of one operation for every force | **New here** (a reading) | |
 
 Every match is a match because GR and Maxwell's theory match. Nothing here tests physics beyond them.
 

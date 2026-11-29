@@ -164,7 +164,7 @@ This answers the brief's question "can the cross-ratios be given a genuine proba
    have the form of a Doppler shift whose rapidities add (H6; composition by ∘₁). Moving B along A's modular time
    leaves x unchanged (H7): x measures a clock *interval*, not a clock reading.
 
-Known vs ours: the cross-ratio formulas, kinematic space, bit threads and the CMI formula are known. Reading x as the
+Already known vs new here: the cross-ratio formulas, kinematic space, bit threads and the CMI formula are known. Reading x as the
 "at least one tick" probability of a Poisson clock on A's modular time, and so explaining the ∘₋₁ gluing law, is
 ours; I did not find it stated. It is a reformulation, not yet a prediction.
 
@@ -197,7 +197,7 @@ region's modular time and (c/3)·t its conditional mutual information. Bottom ro
 probabilities and, through the same reduced state, its time; but a hidden local loop for entangled pairs stops at
 CHSH 2, and a whole-path loop reaches quantum only with the |Σ phases|² rule, which it does not yet derive.
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status | Source |
 |---|---|---|
@@ -208,20 +208,20 @@ CHSH 2, and a whole-path loop reaches quantum only with the |Σ phases|² rule, 
 | Gleason's theorem | Known | Gleason, J. Math. Mech. 6, 885 (1957) |
 | Canonical typicality; Page scaling | Known | Popescu, Short, Winter, Nat. Phys. 2, 754 (2006); Goldstein et al., PRL 96, 050403 (2006); Page, PRL 71, 1291 (1993) |
 | Covariance bounded by mutual information | Known | Wolf, Verstraete, Hastings, Cirac, PRL 100, 070502 (2008) |
-| Union rule = no correlation; miss ≤ √(2I) in our terms | **Ours (framing of known facts)** | checks B1–B5 |
+| Union rule = no correlation; miss ≤ √(2I) in our terms | **New here (framing of known facts)** | checks B1–B5 |
 | Page–Wootters; fixes and experiments | Known | Page and Wootters, PRD 27, 2885 (1983); Giovannetti, Lloyd, Maccone, PRD 92, 045033 (2015); Moreva et al., PRA 89, 052122 (2014); Höhn, Smith, Lock, PRD 104, 066001 (2021) |
 | Thermal / modular time; geometric modular flow | Known | Connes and Rovelli, CQG 11, 2899 (1994); Bisognano and Wichmann (1975); Casini, Huerta, Myers, JHEP 05 (2011) 036 |
 | Cogwheel model | Known | 't Hooft, The Cellular Automaton Interpretation of QM (2016) |
 | Method of arbitrary functions | Known | Poincaré (1896); Hopf (1934); Keller, Am. Math. Monthly 93, 191 (1986); Diaconis, Holmes, Montgomery, SIAM Rev. 49, 211 (2007) |
 | Poisson law for chaotic return times | Known | Hirata, Ergodic Th. Dyn. Sys. 13, 533 (1993) |
-| Finite ∘₁ clock 2ᵏ − 1; chaotic ∘₁ clock as a Poisson clock | **Ours (examples of known facts)** | checks E4–E9 |
+| Finite ∘₁ clock 2ᵏ − 1; chaotic ∘₁ clock as a Poisson clock | **New here (examples of known facts)** | checks E4–E9 |
 | One-qubit hidden-variable model; Bell; Kochen–Specker | Known | Kochen and Specker, J. Math. Mech. 17, 59 (1967); Bell, Physics 1, 195 (1964) |
 | Measurement-dependent models reproduce the singlet | Known | Brans (1988); Degorre, Laplante, Roland, PRA 72, 062314 (2005); Hall, PRL 105, 250404 (2010) |
-| Whole-path loop toy model; same table as a nonlocal model; reaches 4 without |Σ|² | **Ours (toy, illustrates known trade-offs)** | checks G1–G7 |
+| Whole-path loop toy model; same table as a nonlocal model; reaches 4 without |Σ|² | **New here (toy, illustrates known trade-offs)** | checks G1–G7 |
 | PR box; information causality | Known | Popescu and Rohrlich, Found. Phys. 24, 379 (1994); Pawłowski et al., Nature 461, 1101 (2009) |
 | Kinematic space / Crofton; bit threads from it | Known | Czech et al., JHEP 10 (2015) 175; Agón, de Boer, Pedraza, JHEP 05 (2019) 075 |
 | t = width in A's modular time; I(A:C\|B) = (c/3)t | Known ingredients, checked here | checks H1, H2, H5 |
-| **Cross-ratio = P(≥ 1 tick of a rate-1 Poisson clock on A's modular time); ∘₋₁ gluing = independent ticks** | **Ours (reading)** | checks H3, H4, H7 |
+| **Cross-ratio = P(≥ 1 tick of a rate-1 Poisson clock on A's modular time); ∘₋₁ gluing = independent ticks** | **New here (reading)** | checks H3, H4, H7 |
 | Helix as universal cover; ℓ₁ needs the winding | Known math, our lift stated on it | checks I1–I3 |
 | Aharonov–Bohm, Berry phase | Known | Aharonov and Bohm, Phys. Rev. 115, 485 (1959); Berry, Proc. R. Soc. A 392, 45 (1984) |
 
@@ -318,7 +318,7 @@ with Δ < μ (E3, E4). A bath with three or more levels leaves the ∘ₖ family
 (conditioning on it) restores −1 (E6), which is exactly why the CMI-based gluing above stays at −1: conditioning on B
 is remembering.
 
-### Known vs ours (second pass)
+### Already known vs new here (second pass)
 
 | Piece | Status | Source |
 |---|---|---|
@@ -333,11 +333,11 @@ is remembering.
 | Mixtures that inflate zeros / shared hidden risk | Known | Lambert, Technometrics 34, 1 (1992); Vaupel, Manton, Stallard, Demography 16, 439 (1979); Clayton, Biometrika 65, 141 (1978) |
 | Averaging over a fluctuating bath parameter | Known | Beck and Cohen, Physica A 322, 267 (2003) (superstatistics); de Finetti mixtures |
 | Tracing out an environment; coarse-graining | Known (analogy) | Breuer and Petruccione, The Theory of Open Quantum Systems (2002); Kadanoff block-spin RG (1966) |
-| Spinning state as two half-speed clocks joined by ∘₋₁ | **Ours (reading)** | checks P1, P2 |
-| Heat as our height flow E at scale 2π/β; the clock's speed runs with scale while k stays −1 | **Ours (reading)** | checks D4, D5 |
-| Heat widens the clock's reach, squeezing keeps it at half | **Ours (framing of known entropies)** | checks K1–K3 |
-| Knobs as automorphisms x → 1 − (1 − x)^λ of ∘₋₁; k moves only with the ceiling | **Ours (elementary)** | checks D2, D3 |
-| k′ = −1/π = −(1 + e^{β(Δ−μ−ΩJ)}) for a forgotten two-state bath; three levels leave the family | **Ours (toy)** | checks E1–E6 |
+| Spinning state as two half-speed clocks joined by ∘₋₁ | **New here (reading)** | checks P1, P2 |
+| Heat as our height flow E at scale 2π/β; the clock's speed runs with scale while k stays −1 | **New here (reading)** | checks D4, D5 |
+| Heat widens the clock's reach, squeezing keeps it at half | **New here (framing of known entropies)** | checks K1–K3 |
+| Knobs as automorphisms x → 1 − (1 − x)^λ of ∘₋₁; k moves only with the ceiling | **New here (elementary)** | checks D2, D3 |
+| k′ = −1/π = −(1 + e^{β(Δ−μ−ΩJ)}) for a forgotten two-state bath; three levels leave the family | **New here (toy)** | checks E1–E6 |
 
 Not done: a collapsing shell (the dynamical version of compression). The tunnelling check is a one-dimensional sketch.
 

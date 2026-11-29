@@ -193,7 +193,7 @@ the flat lattice and own clocks fix the rest. For full spin and for waves they d
   which is cleaner but still assumed.
 - **Fails, and says why:** full Kerr and gravitational waves. Each cell then needs a rotation as well as a velocity,
   and the lattice must curve. That matches "more structure than velocity" and points to where to look next.
-- **Known, not ours:** Q = 8πGρ is Einstein's energy constraint in Painlevé–Gullstrand variables (ADM 1959). The
+- **Already known, not ours:** Q = 8πGρ is Einstein's energy constraint in Painlevé–Gullstrand variables (ADM 1959). The
   river itself (Painlevé 1921, Gullstrand 1922; Hamilton & Lisle 2008), Lense–Thirring (1918), Birkhoff (1923),
   Friedmann (1922), Oppenheimer–Snyder (1939), Garat–Price (2000), Doran's Kerr form (2000), and null Lagrangians are
   all known.
@@ -208,7 +208,7 @@ the flat lattice and own clocks fix the rest. For full spin and for waves they d
   `friedmann_e2`, `e2_addSmul`). Written without a Lean toolchain, so not yet compiled; it builds on
   `FusedAlgebra.Topics.JetFields`.
 
-## Known vs ours
+## Already known vs new here
 
 | piece | status |
 |---|---|

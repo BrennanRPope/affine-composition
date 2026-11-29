@@ -44,13 +44,13 @@ value (blue line). Top axis: the same scale as states per step, D = e^(α/4).*
 | L4 | log odds 0.1 ± 0.6: no preference | pass |
 | L5 | telling 2 from 3 needs ~20× tighter α (~400+ events, illustrative) | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Area-step ringdown model and its LIGO–Virgo test | known | Foit–Kleban 2019; Laghi et al. 2021, arXiv:2011.03816 |
 | α = 4 ln D for D states per step | known form (Bekenstein–Mukhanov) | Bekenstein–Mukhanov 1995 |
-| The chain's count as the D behind α | **his ask; reading not lit-checked** | KNOWN-VS-YOURS U23 |
+| The chain's count as the D behind α | **his ask; reading not lit-checked** | tally U23 |
 
 Not a unification. No new dial.
 

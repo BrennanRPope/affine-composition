@@ -42,7 +42,7 @@ Round 34 found that the law's loop twist, used as curvature on glued flat pieces
 ## What is textbook and what is ours
 
 - **Textbook:** the energy of linearized gravitational waves and their group velocity; Isaacson's averaged energy tensor (1968); the quadrupole formula and Peters and Mathews' eccentric-orbit power (1963); the Hulse–Taylor pulsar's orbital decay (Hulse and Taylor 1975; Weisberg and Huang 2016).
-- **Ours in the build:** the energy of waves on the glued pieces, computed from round 34's lattice; and the reading that a wave's energy raises the law's local dial by the matter rule 8πρ/3, with the slice's half-and-half split between the wave's motion and its ripples.
+- **New here in the build:** the energy of waves on the glued pieces, computed from round 34's lattice; and the reading that a wave's energy raises the law's local dial by the matter rule 8πρ/3, with the slice's half-and-half split between the wave's motion and its ripples.
 
 ## Limits
 

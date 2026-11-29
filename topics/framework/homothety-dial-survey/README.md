@@ -56,8 +56,8 @@ The leads, judged each on its own merits, in order:
 4. **Tunnelling is a k slide, not a d reading (C7).** Averaged over the angle, the law of cosines composes by ∘ₖ with
    k = −2K: piling-up lemma (sphere), variances add (flat), mean resistance (hyperbolic). The background curvature enters
    through k; the law's own reading −Δ/4 = −k²/4 loses the sign. **Known pieces, ours as one formula (from `tunnelling/`).**
-5. **Lee–Yang survives only for k ≥ 1 on graphs (C8).** Here k is an edge weight and is not a unit. **Known (Lee and Yang 1952).**
-6. **The prime gas keeps its continuation only at k = ±1 (C6).** **Known (Dahlquist 1952), as `dial-survey/wall/` found.**
+5. **Lee–Yang survives only for k ≥ 1 on graphs (C8).** Here k is an edge weight and is not a unit. **Already known (Lee and Yang 1952).**
+6. **The prime gas keeps its continuation only at k = ±1 (C6).** **Already known (Dahlquist 1952), as `dial-survey/wall/` found.**
 7. Tsallis–Rényi–Shannon (C3), Sugeno's belief and plausibility sides (C4), the counting stops (C9) and the corner
    expansion (C1) all slide and are all known.
 8. **Holographic corner sums (C11)** give the one new in-between number: the weighted sum of three regions' entropies is
@@ -110,7 +110,7 @@ addition at 0, compounding at 1.*
   eigenvalue λ (B5; `mathlib-map/` proves this is the quasispectrum). Here k is not a unit, because A is fixed.
 - **Logistic and softmax.** The normaliser 1 + (∏(1 + kxᵢ) − 1)/k runs from softmax with a "none" option (k → 0) to
   independent yes/no logits (k = 1) (B6).
-- **Known:** inclusion–exclusion, Sugeno's and Banon's Möbius masses, Fredholm determinants. **Ours:** reading the
+- **Already known:** inclusion–exclusion, Sugeno's and Banon's Möbius masses, Fredholm determinants. **New here:** reading the
   three as one fold. **Verdict: slides; known.**
 
 ## C2. One-mode counts: binomial → Poisson → negative binomial — slides
@@ -133,9 +133,9 @@ but only −1, −1/2, −1/3, … below 0.*
 - **Physics.** Mean copies z/(1 − kz) = **1/(e^x − k)** with z = e^(−x): Fermi–Dirac at k = −1, Maxwell–Boltzmann at 0,
   Bose–Einstein at +1 (C6). Spread n(1 + kn) (C7). In the weight convention of `repetition-dial/` the same formula reads
   1/(e^x + k), with Fermi at +1. Lean: `fermion_lift`, `boson_mode`, `boson_fermion_dual`.
-- **Known (orange):** the (a, b, 0) class: Katz (1965), Panjer (1981), Sundt and Jewell (1981, the "only these three"
+- **Already known (orange):** the (a, b, 0) class: Katz (1965), Panjer (1981), Sundt and Jewell (1981, the "only these three"
   theorem); α-determinantal processes: Shirai and Takahashi (2003); Fermi/Bose interpolation is textbook.
-- **Ours (blue):** saying that the dial's one-mode law *is* the (a, b, 0) class with a = kz, so the −1/m rule of point
+- **New here (blue):** saying that the dial's one-mode law *is* the (a, b, 0) class with a = kz, so the −1/m rule of point
   processes and of claim counts is one rule. I didn't find it stated in two searches (queries listed under Known vs new);
   it is a one-line observation, so it may be folklore.
 - **Verdict: slides; the strongest confirmation in the survey, worth one paragraph** on the two pages that use it.
@@ -150,7 +150,7 @@ k·T(A)·T(B).*
 - Tsallis' q-logarithm is the dial's logarithm with k = 1 − q (D1). For independent parts, T(A, B) = T(A) ∘ₖ T(B) (D2),
   and Rényi = log(1 + kT)/k adds (D3). At k = 0 both become Shannon (D4). Lean: `tsallis_engine`, `renyi_additive`,
   `qlog_dual`.
-- **Known:** Rényi (1961), Tsallis (1988), Sharma–Mittal (1975). **Ours:** nothing new beyond `information-theory-full/`.
+- **Already known:** Rényi (1961), Tsallis (1988), Sharma–Mittal (1975). **New here:** nothing new beyond `information-theory-full/`.
 - **Verdict: slides; known.**
 
 ## C4. Sugeno measures: plausibility → probability → belief — slides
@@ -167,8 +167,8 @@ splits at k = −1.*
 - **The split at −1.** λ never reaches −1: the wall −1/λ must stay outside [0, 1]. The "or" laws of chances do the
   opposite: they need the wall inside [0, 1], at the cure share π = −1/k (`where-k-moves/`), so k ≤ −1. k = −1, the union
   rule, is the one value that is both.
-- **Known:** Sugeno (1974); Banon (1981) on belief and plausibility; the Sugeno–Weber t-conorm min(1, a + b + λab)
-  (Sugeno; Weber 1983). **Ours:** the split picture. **Verdict: slides; known.**
+- **Already known:** Sugeno (1974); Banon (1981) on belief and plausibility; the Sugeno–Weber t-conorm min(1, a + b + λab)
+  (Sugeno; Weber 1983). **New here:** the split picture. **Verdict: slides; known.**
 
 ## C5. Calculus: ordinary → product calculus, with the grain as k — slides
 
@@ -188,8 +188,8 @@ grain k shrinks.*
   rule for interest with a period of length μ. Shrinking the grain gives e (F6). The jet planes R[ε]/(ε² − kε) are the
   same slide: dual numbers (the derivative) at k = 0, two points a step k apart (the difference quotient) at k ≠ 0 (F7;
   Lean `units_circK`, `ofTwoPt_twoPt`, `dual_units_add`, `split_point`, `dual_point`).
-- **Known:** Volterra (1887); Grossman and Katz (1972); Hilger (1988), Bohner and Peterson (2001); Pap's g-calculus.
-  **Ours:** nothing beyond `calculus/`. **Verdict: slides; known, and the cleanest picture of what "turning k" means:
+- **Already known:** Volterra (1887); Grossman and Katz (1972); Hilger (1988), Bohner and Peterson (2001); Pap's g-calculus.
+  **New here:** nothing beyond `calculus/`. **Verdict: slides; known, and the cleanest picture of what "turning k" means:
   changing the grain.**
 
 ## C6. The prime gas Z_k(s) — partly
@@ -201,7 +201,7 @@ grain k shrinks.*
 - Z_k(s) = ∏_p (1 − k p^(−s))^(−1/k) = ∏_N ζ(Ns)^(M(k,N)/k), M the necklace counts, for every k (G1). k = −1 gives
   ζ(s)/ζ(2s), k = 1 gives ζ(s) (G2, polished in G5), k = 0 gives exp of the prime zeta function (G4). Every other k needs
   infinitely many factors (G3), and Re s = 0 is a natural boundary.
-- **Known:** Dahlquist (1952) for the boundary; Landau–Walfisz (1920) at k = 0; Julia and Spector (1990) for the primon gas.
+- **Already known:** Dahlquist (1952) for the boundary; Landau–Walfisz (1920) at k = 0; Julia and Spector (1990) for the primon gas.
   Here k is not a unit: the primes pin the scale. **Verdict: partly** (the product identity slides, the continuation
   survives only at the two stops); closed lead, as `dial-survey/wall/` found.
 
@@ -219,7 +219,7 @@ flat and hyperbolic space have none.*
   enters through k. The law's own curvature reading −Δ/4 = −k²/4 is negative on both sides and loses the sign. And since
   rescaling lengths moves K and k together, only the sign of K (sphere, flat, hyperbolic) is invariant: the three stops
   again.
-- **Known:** each average in its own field (Anderson et al. 1980; Matsui 1993; Flory). **Ours:** k = −2K as one formula
+- **Already known:** each average in its own field (Anderson et al. 1980; Matsui 1993; Flory). **New here:** k = −2K as one formula
   (`tunnelling/`). **Verdict: slides.**
 
 ## C8. Lee–Yang on graphs — partly
@@ -233,7 +233,7 @@ edge weight k.*
   removes**. For k > 1 (attraction) every zero lies on |z| = k^(−deg/2) (I1, ring and 3-cube; polished at k = 2 in I4);
   k = 1 is the free gas (1 + z)ⁿ. For k < 1 the zeros leave the circle (I2), and at the hard-core point k = 0 they sit on
   the negative real axis (I3).
-- **Known:** Lee and Yang (1952), via the lattice-gas ↔ ferromagnet map (coupling log k / 4 ≥ 0 iff k ≥ 1).
+- **Already known:** Lee and Yang (1952), via the lattice-gas ↔ ferromagnet map (coupling log k / 4 ≥ 0 iff k ≥ 1).
   **Verdict: partly**; nothing new.
 
 ## C9. Counting with a pinned input: parity → OR → count → subsets — slides
@@ -250,7 +250,7 @@ edge weight k.*
   and 1 + k(1 ∘ₖ 2 ∘ₖ … ∘ₖ m) = ∏(1 + jk), the rising product behind C2 (J5).
 - **Bits stay bits only at k = −1 and k = −2**: (a ∘ₖ b)² − (a ∘ₖ b) = (k + 1)(k + 2)ab on idempotents (J6; Lean
   `idem_defect`, `bits_closed_iff`). That is why the logic group and the Boolean-lattice group are "partly".
-- **Known:** Gauss; Tits (1957) on q → 1; Stone (1936); Uppuluri and Carpenter (1969); Wilf's conjecture that the
+- **Already known:** Gauss; Tits (1957) on q → 1; Stone (1936); Uppuluri and Carpenter (1969); Wilf's conjecture that the
   complementary Bell numbers vanish only at n = 2 is still open (De Wannemacker, Laffey and Osburn 2007 settle most n).
   **Verdict: slides; known.**
 
@@ -268,7 +268,7 @@ the wall (q − 1)/q.*
   `piling_up`). q = 4, k = −4/3: Jukes–Cantor for DNA and the depolarizing qubit channel (`depolarizing`). q → ∞, k = −1:
   erasure, amplitude damping, the union rule (`amplitude_damping`).
 - Between the stops, the cure model k = −1/π (`where-k-moves/`) gives a law at every k ≤ −1, with the wall at the share π.
-- **Known:** Jukes and Cantor (1969); symmetric channels; Haldane (1919). **Ours:** reading the alphabet size as a stop
+- **Already known:** Jukes and Cantor (1969); symmetric channels; Haldane (1919). **New here:** reading the alphabet size as a stop
   of k. **Verdict: slides; a useful map, not a theorem.**
 
 ## C11. Holographic corner sums — partly
@@ -305,12 +305,12 @@ because rescaling carries any k to any other of the same sign. So every in-betwe
 
 | In-between setting | Law | Status |
 |---|---|---|
-| k = −1/m (between −1 and 0) | at most m copies; binomial counts; α-determinantal processes exist | **Known** (Katz 1965; Sundt–Jewell 1981; Shirai–Takahashi 2003). Proved in Lean (`kRise_parafermi`) |
-| k = 2/m (between 0 and 2) | permanental processes from m real Gaussian fields always exist | **Known** (Shirai–Takahashi 2003); checked by simulation in `dial-point-processes/` |
-| k = −q/(q − 1) (between −2 and −1) | q-letter symmetric channels; Jukes–Cantor at −4/3 | **Known**; proved in Lean (`qary_cascade`) |
-| k = −1, −2 | the only places where bits stay bits (OR, XOR) | **Known** (Stone 1936); proved (`idem_defect`) |
-| k = q − 1, q a prime power | Gaussian binomials count subspaces of F_qⁿ | **Known** (Gauss; Tits 1957); checked (J3) |
-| k = 1 on graphs | Lee–Yang threshold | **Known** (Lee–Yang 1952); checked (I1–I3) |
+| k = −1/m (between −1 and 0) | at most m copies; binomial counts; α-determinantal processes exist | **Already known** (Katz 1965; Sundt–Jewell 1981; Shirai–Takahashi 2003). Proved in Lean (`kRise_parafermi`) |
+| k = 2/m (between 0 and 2) | permanental processes from m real Gaussian fields always exist | **Already known** (Shirai–Takahashi 2003); checked by simulation in `dial-point-processes/` |
+| k = −q/(q − 1) (between −2 and −1) | q-letter symmetric channels; Jukes–Cantor at −4/3 | **Already known**; proved in Lean (`qary_cascade`) |
+| k = −1, −2 | the only places where bits stay bits (OR, XOR) | **Already known** (Stone 1936); proved (`idem_defect`) |
+| k = q − 1, q a prime power | Gaussian binomials count subspaces of F_qⁿ | **Already known** (Gauss; Tits 1957); checked (J3) |
+| k = 1 on graphs | Lee–Yang threshold | **Already known** (Lee–Yang 1952); checked (I1–I3) |
 | k = √6 − 3 | corner sum of three regions' entropies turns sign-definite | **Proved** here (two lines, L6); **not found in my search** |
 | k = n(n + 1), −ℓ(ℓ + 1) | the tunnelling page's rewind ladder | From `tunnelling/`, not re-checked here |
 | the three ladders | one orbit of ST: k ↦ −1/(1 + k), the cross-ratio's order-3 rotation | **Checked algebra** (N1, N3, N4); known group, reading ours |
@@ -353,8 +353,8 @@ T = [[1, 1], [0, 1]], the standard generators of the modular group PSL(2, ℤ). 
 N3). Written in λ = −k it is λ ↦ 1/(1 − λ), the order-3 rotation of the anharmonic group: the six values λ, 1 − λ, 1/λ,
 1/(1 − λ), (λ − 1)/λ, λ/(λ − 1) that one cross-ratio takes when its four points are permuted. The ladders become 1/q,
 q/(q − 1) and 1 − q, one orbit of that rotation (check N4). So the three ladders are one cross-ratio with its four points
-cycled. **Known:** the modular group and the anharmonic group (both classical; the anharmonic group goes back to
-Cayley's and Klein's study of the cross-ratio). **Ours:** that the copies, alphabet and q-number ladders are one such
+cycled. **Already known:** the modular group and the anharmonic group (both classical; the anharmonic group goes back to
+Cayley's and Klein's study of the cross-ratio). **New here:** that the copies, alphabet and q-number ladders are one such
 orbit.
 
 The map also acts on the wall w = −1/k as w ↦ 1 − 1/w, the same order-3 rotation. I looked for a map that
@@ -401,7 +401,7 @@ rest of the checks are exact (sympy) or at machine precision.
 | Lee–Yang for k ≥ 1 on graphs | Known | Lee–Yang 1952 |
 | Alphabet ladder −q/(q − 1) | Pieces known; reading ours | Jukes–Cantor 1969; symmetric channels |
 | Split of [0, 1] laws at k = −1 | Ours, elementary | this page, C4 |
-| Holographic threshold √6 − 3; at five regions −0.382 (geometric) vs −0.354 (quantum) | **Ours as stated, proved; a corollary of the symmetrized cones** (Fadel–Hernández-Cuenca 2022; Czech–Shuai 2021) | this page, C11; `new-facts-levers/` |
+| Holographic threshold √6 − 3; at five regions −0.382 (geometric) vs −0.354 (quantum) | **New here as stated, proved; a corollary of the symmetrized cones** (Fadel–Hernández-Cuenca 2022; Czech–Shuai 2021) | this page, C11; `new-facts-levers/` |
 | Order-3 orbit of the ladders | ST in PSL(2, ℤ), the cross-ratio's order-3 rotation (known); that the ladders are one orbit is ours | this page, N5 |
 
 Searches run (Nov 26, 2026): "Sundt Jewell 1981 (a,b,0) class only Poisson binomial negative binomial Katz 1965

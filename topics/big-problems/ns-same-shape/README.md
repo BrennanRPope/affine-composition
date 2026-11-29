@@ -87,7 +87,7 @@ shape.
   hidden algebra is again area-preserving maps (Monteiro and O'Connell 2011). Navier–Stokes itself has been put into
   this amplitude language: its kinematic algebra is spatial diffeomorphisms (Cheung and Mangan 2020).
 
-**Ours (a reading, not checked in the literature beyond one search):** homochiral 3D Navier–Stokes belongs in the same
+**New here (a reading, not checked in the literature beyond one search):** homochiral 3D Navier–Stokes belongs in the same
 family as the self-dual sector, with "right meets left" playing the role of mixing self-dual and anti-self-dual parts.
 In every member, the one-handed sector is the tame one. **The question this gives, worth following:** does homochiral
 3D Euler carry an infinite family of conserved quantities, like 2D Euler's ∫F(ω) and the self-dual sector's hidden
@@ -199,13 +199,13 @@ found; the fluid/gravity map is a limit near horizons, not a statement about emp
 
 **Ties to our own work.** Gravity's waves come in two helicities, and self-dual gravity is the one-handed sector, so
 spacetime also carries the two-sector shape of section 3 (known pieces). AdS₃ is where our union rule lives: there the
-cross-ratio is the "at least one tick" probability of a Poisson clock on a region's modular time. **Ours, speculation:**
+cross-ratio is the "at least one tick" probability of a Poisson clock on a region's modular time. **New here, speculation:**
 the AdS₃ cascade gives a dynamical test of that reading, by tracking the boundary conditional mutual information I(A:C|B)
 while the cascade runs and asking whether the union rule's miss grows as energy moves to small scales. The fractal-horizon
 dimension d + 4/3 is a candidate for our dimension dial (our "NS across dimensions" page found dimension and dissipation
 are one dial); I have not checked whether that reading adds anything.
 
-## Known vs ours
+## Already known vs new here
 
 | Piece | Status |
 |---|---|

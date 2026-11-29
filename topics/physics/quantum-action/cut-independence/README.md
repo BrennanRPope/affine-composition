@@ -121,16 +121,16 @@ r = 2 to 39) and grows without bound for real q. And d' falls like 1/r², the wa
 The angle/radius split itself is just whether q sits on the unit circle. What is ours is that it is the
 same split as our dial's three regimes.
 
-## 9. Known and ours
+## 9. Already known vs new here
 
 ![What is known and what is ours](figures/fig8-scorecard.png)
 
-- **Known:** the quantum plane and its U_q(sl2) symmetry (Manin 1988); q-6j symbols, orthogonality and
+- **Already known:** the quantum plane and its U_q(sl2) symmetry (Manin 1988); q-6j symbols, orthogonality and
   the pentagon from U_q(sl2) (Kirillov and Reshetikhin 1989); the 2–3 and 1–4 moves and the invariant
   state sum (Turaev and Viro 1992); q at a root of unity ↔ positive cosmological constant, and its
   semiclassical limit (Mizoguchi and Tada 1992). The coproduct convention is Kassel's.
-- **Ours, earlier:** our swap rule's face weight is the quantum plane's q.
-- **Ours, here:** the whole chain rebuilt from the swap rule alone and checked end to end, including
+- **New here, earlier pages:** our swap rule's face weight is the quantum plane's q.
+- **New here, this page:** the whole chain rebuilt from the swap rule alone and checked end to end, including
   Q2's "no other q is possible", and the dictionary in section 8.
 - **Not claimed:** anything about 4D gravity. The 4D state sum built from the same q-numbers (Crane–Yetter) is
   topological and carries no local degrees of freedom, so this route does not reach the 4D question from the action page.

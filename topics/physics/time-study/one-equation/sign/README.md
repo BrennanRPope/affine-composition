@@ -33,14 +33,14 @@ the energy levels have to stop on one side (S3). Once they do, the side they sto
 side; a level with k·E < 0 always explodes. C: the helix for positive energy (magenta) and negative energy (blue dashed), the same
 helix run backward, round the same axis −1/k.*
 
-## Known and yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Energy bounded below (the spectrum condition) is needed for a stable quantum theory and fixes which way imaginary time settles | known | Wightman axioms; standard |
 | Negative energy forward = positive energy backward (antiparticles) | known | Stueckelberg 1941; Feynman 1949 |
 | Black and white holes are time reverses | known | standard GR |
-| k → −k is the law's own symmetry a → −a, so the sign of k and the sign of E are one sign | **yours** (a short, exact fact about the law) | tested here; elementary, likely noted for x + y + kxy somewhere, not searched further |
+| k → −k is the law's own symmetry a → −a, so the sign of k and the sign of E are one sign | **new here** (a short, exact fact about the law) | tested here; elementary, likely noted for x + y + kxy somewhere, not searched further |
 
 ## Does it open a lead?
 

@@ -73,7 +73,7 @@ says, as log₁₀(prediction / measurement): G is fitted (0), light delay is 10
 | F7 | empty-space energy 9/N Planck units, ~10¹²² too big | pass |
 | F8 | d read as curvature, at its real value, gives G ~10¹²² too big | pass |
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
@@ -85,6 +85,6 @@ says, as log₁₀(prediction / measurement): G is fitted (0), light delay is 10
 | Vacuum energy ~10¹²⁰ too big; Λ free in Jacobson's route | known | Weinberg 1989; Jacobson 1995 |
 | The repo's own finding that G sets the units, so ratios are G-free | already in the repo | `../../newton-g/` |
 | Reading the replica order as the k dial (n = 1 − k) | the bridges study's reading | `../../bridges-study/` |
-| A step-length dial for the chain, at the species scale | **his ask, tested: doesn't earn its place yet** | KNOWN-VS-YOURS U20 |
+| A step-length dial for the chain, at the species scale | **his ask, tested: doesn't earn its place yet** | tally U20 |
 
 Not a unification. The step length was checked against the seven: it is none of them.

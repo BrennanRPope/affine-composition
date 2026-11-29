@@ -72,8 +72,8 @@ Brennan chose this over settling the 1997 dispute about spinning twist bubbles, 
 | Measured Ω_k | **Measured** | DESI DR2 Results II (2025); Planck 2018 VI |
 | Λ = 3q and the law on de Sitter | **In print** | Nesterov and Sabinin 2000 (audit A4) |
 | Yang–Mills cosmology energy ∝ 1/a⁴; GW mixing with an SU(2) background | **In print** | Gal'tsov and Volkov 1991; Maleknejad and Komatsu (audit B5) |
-| The ledger: which of the law's numbers are forced, chosen, ruled out or untestable | **Ours** | |
-| The literal reading Ω_k = −Ω_Λ, and its exclusion | **Ours** (one line from textbook relations, but nobody had written it for this law) | |
+| The ledger: which of the law's numbers are forced, chosen, ruled out or untestable | **New here** | |
+| The literal reading Ω_k = −Ω_Λ, and its exclusion | **New here** (one line from textbook relations, but nobody had written it for this law) | |
 
 ## What this doesn't do
 

@@ -13,7 +13,7 @@ The running-coupling reading is **exactly right but generic**. Any map with a do
 - **Two-loop running is visible.** With z = −2/x the Fatou coordinate (Abel function) is Φ = z − (1/3)·log z + …. The log term is the two-loop term. For x_n = E^n(−1), the one-loop formula −2/n is off by 1.75e-4 at n = 200; the two-loop formula is off by 1.3e-8.
 - **Sign pattern.** E's b0 and b1 have opposite signs, like φ⁴ in 4d (β = 3λ²/16π² − (17/3)λ³/(16π²)²). QED and QCD have b0 and b1 with the same sign (table in the output). The size of ρ is **not** comparable, because the time unit is free (one height = ln μ or ln μ²?): rescaling time multiplies ρ by any positive number, so a numerical "match" with any theory can always be manufactured. Only the sign carries meaning.
 - **Key dictionary line (known in principle, ours to state):** E's Fatou coordinate Φ plays exactly the role of ln Λ in QFT (the RG-invariant scale, ln(Λ/μ) = −∫dg/β).
-- **Known toy-model literature:** Curtright & Zachos, "Renormalization Group Functional Equations", Phys. Rev. D 83, 065019 (2011), arXiv:1010.5174, treats RG flows as Schröder/Abel continuous iteration. This is the closest known prior work; read it before claiming anything new.
+- **Already known toy-model literature:** Curtright & Zachos, "Renormalization Group Functional Equations", Phys. Rev. D 83, 065019 (2011), arXiv:1010.5174, treats RG flows as Schröder/Abel continuous iteration. This is the closest known prior work; read it before claiming anything new.
 
 ## 2. The renormalon test (checked numerically)
 
@@ -35,7 +35,7 @@ None found for physics. The only setting where this kind of mathematics predicts
 3. How this sits with the earlier asymptotic-safety finding (G's one-loop flow matched the circle operation and broke past one loop). Agreement at one loop is generic for any double-zero flow, so it's expected that it breaks at two loops unless ρ matches. Worth one line in the merged write-up.
 4. Figures still to draw: the β phase line with the flows; x_n against the one-loop and two-loop curves; coefficient growth against (k−1)!/(2π)^k; Borel-plane Padé poles for E next to a cartoon of QFT renormalons on the real axis; the b0/b1 sign table.
 
-## Known vs ours
+## Already known vs new here
 
-- **Known:** iterative logarithm and its divergence; regular iteration (Szekeres, Écalle); resurgence of Fatou coordinates at 2πiℤ (Écalle; Dudko–Sauzin); b0 and b1 scheme-independent, 't Hooft scheme; renormalon exponent from b1/b0² (Beneke); RG as functional conjugation (Curtright–Zachos); log-periodic amplitudes (Derrida–Itzykson–Luck).
-- **Ours:** the side-by-side dictionary for E (ρ = 1/3 as its two-loop invariant; Φ ↔ ln Λ; the φ⁴-like sign pattern; the time-unit caveat; the numerical checks σ = 2πρ for this map; renormalons "rotated 90°").
+- **Already known:** iterative logarithm and its divergence; regular iteration (Szekeres, Écalle); resurgence of Fatou coordinates at 2πiℤ (Écalle; Dudko–Sauzin); b0 and b1 scheme-independent, 't Hooft scheme; renormalon exponent from b1/b0² (Beneke); RG as functional conjugation (Curtright–Zachos); log-periodic amplitudes (Derrida–Itzykson–Luck).
+- **New here:** the side-by-side dictionary for E (ρ = 1/3 as its two-loop invariant; Φ ↔ ln Λ; the φ⁴-like sign pattern; the time-unit caveat; the numerical checks σ = 2πρ for this map; renormalons "rotated 90°").

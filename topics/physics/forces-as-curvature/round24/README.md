@@ -72,8 +72,8 @@
 | Coulomb field on S³ (cot χ potential); background-neutralised charge | **Textbook** | standard Green's function on the 3-sphere |
 | Radiation from accelerated charges grows with acceleration | **Textbook** | Larmor 1897 |
 | Exact discrete Gauss law and charge conservation with Whitney forms | **Textbook** | Whitney 1957; Bossavit (1998) |
-| The law's mesh carries all of these | **Ours** (a check) | Q1–Q4 |
-| Round 10's charge ½ is a coupling on the sphere of directions, not a source in the law's space | **Ours** (a reading of rounds 10, 17 and 18, checked here) | Q5 |
+| The law's mesh carries all of these | **New here** (a check) | Q1–Q4 |
+| Round 10's charge ½ is a coupling on the sphere of directions, not a source in the law's space | **New here** (a reading of rounds 10, 17 and 18, checked here) | Q5 |
 
 ## What is still open
 

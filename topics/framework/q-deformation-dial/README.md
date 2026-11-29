@@ -61,7 +61,7 @@ Each adds by its own plane law. The blue one (d > 0) runs into the wall, where A
 u ↦ u/(Q − βx₀u). So d can be traded for a change of coordinates, but then q depends on both eigenvalues and the map
 depends on d. d is not the q itself.
 
-## 3. Known vs ours
+## 3. Already known vs new here
 
 | Piece | Status |
 |---|---|
@@ -140,7 +140,7 @@ rules.*
   (T9).
 - Negative control. With d ≠ 0, putting the number −k in place of the jet −N breaks the letter product (T10).
 
-**Known vs ours.**
+**Already known vs new here.**
 
 | Piece | Status |
 |---|---|
@@ -193,7 +193,7 @@ but ζ(s − 1) has a pole there; continued in s, their product is 1/2.*
 **On the 1/2.** This 1/2 is a residue: s/2 − 1 vanishes at s = 2 at the same rate that ζ(s − 1) blows up. It is
 not the base held at 1/2 from section 5. The two coincide only in the number.
 
-**Known vs ours.**
+**Already known vs new here.**
 
 | Piece | Status |
 |---|---|
@@ -272,7 +272,7 @@ s = 1 to 6; P4a to P4c the area −1/2 three ways; P5 the condition equals "not 
 against measured slopes for (2), (3), (4), (2,2), (3,1), (2,3), (3,2), (4,1), (2,2,1), (3,1,1), (2,2,2), largest gap
 1.4 × 10⁻⁶; P7 control, dropping the 1/2 term misses every word that starts with 2 by at least 0.3.
 
-**Known vs ours.** The method, rescaling by n·t and comparing a sum with an integral, is standard for q → 1 limits
+**Already known vs new here.** The method, rescaling by n·t and comparing a sum with an integral, is standard for q → 1 limits
 (compare Zudilin 2015 for brackets). I didn't find this first-order formula for Bradley's model in print, so the
 formula and its front-2 area are ours as far as I found.
 
@@ -386,7 +386,7 @@ whose last entry is 1 or 2, raising entries keeping section 7's shapes, the righ
 induction, and the examples (2,1) ↔ (3), (2,1,2) ↔ (2,3) and (2,1,4) ↔ (2,1,1,3). The analysis and Bradley's
 identities are cited, not formalized. CI build pending.
 
-**Known vs ours.** Ohno's relation for MZVs is Ohno's (1999), and its q-form and q-duality are Bradley's (2005).
+**Already known vs new here.** Ohno's relation for MZVs is Ohno's (1999), and its q-form and q-duality are Bradley's (2005).
 Harmonic regularization is standard (Ihara, Kaneko and Zagier 2006). Splitting the iterated integral at 1/2 is from
 Borwein, Bradley, Broadhurst and Lisoněk (2001). The sum over the cᵢ is a direct rewriting of Bradley's series, and I
 didn't find it stated as a Riemann sum. As far as I found, these are ours: the first-order formula at q = 1 for every

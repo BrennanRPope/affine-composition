@@ -90,7 +90,7 @@ multiplying by the plane number ε is a scaling (the homothety part, k/2) plus a
   and Δ (read with d) is the other half. Area grows at rate k under 1 + tε.
 
 **Why this name.** "Homothety" says what k does in one word, in the language of shapes, and it is the word Chasles
-coined for exactly this: his 1827–28 paper is about homothetic conics. **Known:** all of it. **Ours:** using it as the
+coined for exactly this: his 1827–28 paper is about homothetic conics. **Already known:** all of it. **New here:** using it as the
 dial's name, and the observation that the wall is the centre.
 
 ## 2. d is the curvature dial; the curvature is −Δ/4
@@ -110,8 +110,8 @@ dial's name, and the observation that the wall is the centre.
 
 **Why this name.** The plane dial's job on every page is elliptic / parabolic / hyperbolic, which is the sign of a
 curvature, and affine curvature is the one that matches our law exactly. Section 5 gives an even cleaner reading:
-the centro-affine curvature of the unit circle \|z\| = 1 is −Δ/4 itself. **Known:** conics have constant affine
-curvature (Blaschke 1923; Nomizu and Sasaki 1994). **Ours:** that it equals −Δ/4 for our form.
+the centro-affine curvature of the unit circle \|z\| = 1 is −Δ/4 itself. **Already known:** conics have constant affine
+curvature (Blaschke 1923; Nomizu and Sasaki 1994). **New here:** that it equals −Δ/4 for our form.
 
 ## 3. p has no Blaschke name, and where it sits
 
@@ -154,7 +154,7 @@ is true. If a one-word affine name is wanted later, the honest candidate is the 
 
 **Why this name.** It is the standard name for exactly this quantity, and it pairs with the curvature −Δ/4: affine curvature and cubic form
 are the two basic invariants of an affine sphere. That pairing is the lead the conics page opened (plane dial + shape dial =
-the two invariants of one affine sphere), and these names now say it on their face. **Known:** all of it. **Ours:** reading
+the two invariants of one affine sphere), and these names now say it on their face. **Already known:** all of it. **New here:** reading
 the shape dial as this quantity (simplex page, section 7).
 
 ## 5. Other transformations from affine geometry
@@ -192,9 +192,9 @@ disk, so the line at infinity is the dashed circle; conjugation as a slanted mir
   with the chord conic's equi-affine curvature 2^(4/3)·(−Δ/4) as the second reading. The letters stay k and d. Rotation,
   shear and squeeze are the words for the three kinds of turn the curvature dial makes.
 
-**Known:** centro-affine curvature, its formula det(z′, z″)/det(z, z′)³ and that central conics have constant
+**Already known:** centro-affine curvature, its formula det(z′, z″)/det(z, z′)³ and that central conics have constant
 centro-affine curvature (Olver's notes; Mayer and Myller 1933; Țițeica's centro-affine surfaces 1907); Laguerre's
-angle formula and the Cayley–Klein measure. **Ours:** that the constant equals −Δ/4 = d − k²/4 for the plane numbers'
+angle formula and the Cayley–Klein measure. **New here:** that the constant equals −Δ/4 = d − k²/4 for the plane numbers'
 unit circle, and the table's matching of each transformation to a dial.
 
 ---

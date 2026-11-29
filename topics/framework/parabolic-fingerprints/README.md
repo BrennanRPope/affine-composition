@@ -97,7 +97,7 @@ same map, which links the height flow directly to the hyperoperation side of the
 
 ## What is known and what is ours
 
-**Known.**
+**Already known.**
 - Iterative residue, horn maps and the classification of parabolic maps (Écalle 1981; Voronin 1981);
   iterates divide the residue.
 - Kolmogorov's 2/(σ² n) survival law; second-order terms of critical survival have a literature
@@ -108,7 +108,7 @@ same map, which links the height flow directly to the hyperoperation side of the
   Möbius for z = 2 (as quoted by Robledo and co-authors; we did not open the original paper).
 - The rung step's own fingerprint (1/3, 64.153) is from `../height-flow/`.
 
-**Ours (as far as we found).**
+**New here (as far as we found).**
 - The diamond lattice at Q = 0 written as critical binary branching y → (y² + 1)/2 (elementary; it may be
   stated in the hierarchical-lattice literature).
 - Residue = 1 − (2/3)κ for critical branching, and (2 − σ²)/(3σ²) along the binomial–Poisson–negative-binomial

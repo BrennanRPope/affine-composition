@@ -43,13 +43,13 @@ of states per step. Until then the black-hole lines stay the known Bekenstein–
 *Figure 1. Each structure and the counts it allows, placed on the area-step axis (α = 4 ln D). Grey bars: any count. Magenta:
 specific counts. Red cross: no positive count. Blue band: today's LIGO–Virgo range.*
 
-## Known vs yours
+## Already known vs new here
 
 | Item | Status | Who |
 |---|---|---|
 | Crystallographic restriction 1, 2, 3, 4, 6 | known | classical |
 | Ground-state count |H1(M; Z_N)| on torus and Klein bottle | known | Kitaev 2003 (toric code); standard topology |
 | The spin-½ vs spin-1 fork for black-hole entropy | known | Ashtekar et al. 1998; Dreyer 2003 |
-| Testing the theory's own structures for a forced count | **his ask; reading not lit-checked** | KNOWN-VS-YOURS U24 |
+| Testing the theory's own structures for a forced count | **his ask; reading not lit-checked** | tally U24 |
 
 Not a unification. No new dial; the candidate rule is a postulate, not one of the seven.

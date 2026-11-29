@@ -67,16 +67,16 @@ inside the strip. **E2** On that line the curve becomes a kernel in u = log x. I
 is lopsided. Riemann's Φ, made from the theta function after the pendulum (Jacobi) swap, is even.
 **E3** Both transforms vanish exactly at ζ's zeros. Neither picture says why the zeros are there.
 
-## Known vs ours
+## Already known vs new here
 
-**Known.** Kramers–Wannier duality (1941) and its 1-D form; Griffiths' ghost spin (1967);
+**Already known.** Kramers–Wannier duality (1941) and its 1-D form; Griffiths' ghost spin (1967);
 Jacobi theta inversion = Poisson summation = the functional equation (Riemann 1859);
 ζ(0) = −½ and zeta regularisation of zero-point energies (Casimir-type);
 1/(4 sinh²(x/2)) = Σ n e^(−nx) = Σ_k 1/(x + 2πik)²; its Mellin transform Γ(s)ζ(s−1);
 Riemann's Φ kernel and Pólya's programme on Fourier transforms with real zeros;
 Davenport–Heilbronn counterexamples; Knauf's chain (1993, 1998); Contucci–Knauf (1997).
 
-**Ours (new here, as far as we can tell; all numerical, small n).**
+**New here (new here, as far as we can tell; all numerical, small n).**
 - Reading the pendulum swap as the frame change on the chain, and showing the best frame is the
   staggered flip, found as a weighted MAX-CUT over all 2ⁿ − 1 flip sets (one Hadamard transform).
 - The 81% ceiling, steady with length, and its cause (frustrated link triangles).
