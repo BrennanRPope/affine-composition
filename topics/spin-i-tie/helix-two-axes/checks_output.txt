@@ -1,0 +1,8 @@
+H1 PASS
+H2 PASS
+H3 PASS
+H4 PASS
+H5 PASS
+H6 PASS
+6/6 passed
+H5 twist peak angle (degrees) by step angle th: {'0.05': 90.0, '0.50': 86.4, '1.00': 72.5, '1.40': 45.0}
