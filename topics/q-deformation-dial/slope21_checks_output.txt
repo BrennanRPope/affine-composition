@@ -1,0 +1,12 @@
+PASS Q1 MZVs by splitting the iterated integral at 1/2 match 8 known values  [largest error 3.94e-31]
+PASS Q2 Bradley's q-duality zeta_q(s) = zeta_q(dual s) at q = 0.9, 0.99 for 9 words  [largest gap 1.6e-15]
+PASS Q3 in the rule for all 64 words starting 2, 1 of weight <= 9, every power of T = zeta(1) cancels  [largest T coefficient 5.92e-31]
+PASS Q4 the rule matches the slope measured from the q-series for all 64 words starting 2, 1 (weight <= 9)  [largest gap 8.6e-09]
+PASS Q5 for the 49 words ending in 1 or 2 (weight <= 9), the dual word is covered by section 7 and gives the same slope  [largest difference 1.87e-30]
+PASS Q6 section 7's rule gives dual words the same slope (69 words, weight <= 8)  [largest difference 1.6e-31]
+PASS Q7 exact lattice form: Bradley's zeta_q is a Riemann sum with mesh t = -log q of the standard integral for zeta(s) (6 words, q = 0.8, 0.9)  [largest gap 4.4e-16]
+PASS Q8 the 1/2: B1 = zeta(0) = -1/2 is the Euler-Maclaurin boundary term (s = 2 Riemann sum) and the area of section 7 (Mellin of g is Gamma(s)zeta(s-1))  [Mellin gap 1.41e-17; boundary-term gap 4.17e-8]
+PASS Q9 negative control: without the front-2 term, or without the lowered 1 in place 2, a divergent T is left for every word
+PASS Q10 Bradley's generalized q-duality (Ohno's relation) holds at q = 0.9, 0.99 for 6 cases (m = 1 to 3)  [largest gap 5.6e-16]
+PASS Q11 induction on the last entry gives every word starting 2, 1 a proved slope from section 7's words; it equals the rule for all 64 words up to weight 9 (15 end in 3 or more)  [largest difference 3.94e-30]
+11/11 pass

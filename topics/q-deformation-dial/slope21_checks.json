@@ -1,0 +1,829 @@
+{
+ "checks": [
+  {
+   "id": "Q1 MZVs by splitting the iterated integral at 1/2 match 8 known values",
+   "pass": true,
+   "note": "largest error 3.94e-31"
+  },
+  {
+   "id": "Q2 Bradley's q-duality zeta_q(s) = zeta_q(dual s) at q = 0.9, 0.99 for 9 words",
+   "pass": true,
+   "note": "largest gap 1.6e-15"
+  },
+  {
+   "id": "Q3 in the rule for all 64 words starting 2, 1 of weight <= 9, every power of T = zeta(1) cancels",
+   "pass": true,
+   "note": "largest T coefficient 5.92e-31"
+  },
+  {
+   "id": "Q4 the rule matches the slope measured from the q-series for all 64 words starting 2, 1 (weight <= 9)",
+   "pass": true,
+   "note": "largest gap 8.6e-09"
+  },
+  {
+   "id": "Q5 for the 49 words ending in 1 or 2 (weight <= 9), the dual word is covered by section 7 and gives the same slope",
+   "pass": true,
+   "note": "largest difference 1.87e-30"
+  },
+  {
+   "id": "Q6 section 7's rule gives dual words the same slope (69 words, weight <= 8)",
+   "pass": true,
+   "note": "largest difference 1.6e-31"
+  },
+  {
+   "id": "Q7 exact lattice form: Bradley's zeta_q is a Riemann sum with mesh t = -log q of the standard integral for zeta(s) (6 words, q = 0.8, 0.9)",
+   "pass": true,
+   "note": "largest gap 4.4e-16"
+  },
+  {
+   "id": "Q8 the 1/2: B1 = zeta(0) = -1/2 is the Euler-Maclaurin boundary term (s = 2 Riemann sum) and the area of section 7 (Mellin of g is Gamma(s)zeta(s-1))",
+   "pass": true,
+   "note": "Mellin gap 1.41e-17; boundary-term gap 4.17e-8"
+  },
+  {
+   "id": "Q9 negative control: without the front-2 term, or without the lowered 1 in place 2, a divergent T is left for every word",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "Q10 Bradley's generalized q-duality (Ohno's relation) holds at q = 0.9, 0.99 for 6 cases (m = 1 to 3)",
+   "pass": true,
+   "note": "largest gap 5.6e-16"
+  },
+  {
+   "id": "Q11 induction on the last entry gives every word starting 2, 1 a proved slope from section 7's words; it equals the rule for all 64 words up to weight 9 (15 end in 3 or more)",
+   "pass": true,
+   "note": "largest difference 3.94e-30"
+  }
+ ],
+ "slopes": [
+  {
+   "word": [
+    2,
+    1
+   ],
+   "measured": 2.6255523887518026,
+   "rule": 2.625552388163505,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1
+   ],
+   "measured": 3.366703370833927,
+   "rule": 3.3667033705818707,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2
+   ],
+   "measured": 2.785815158293644,
+   "rule": 2.785815158097905,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3
+   ],
+   "measured": 2.972486091845935,
+   "rule": 2.9724860919060574,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    4
+   ],
+   "measured": 3.356129963408246,
+   "rule": 3.356129964061228,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    5
+   ],
+   "measured": 3.8219434470653604,
+   "rule": 3.821943448873445,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    6
+   ],
+   "measured": 4.328934569004997,
+   "rule": 4.328934572852061,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "measured": 4.215804238538512,
+   "rule": 4.215804238425132,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2
+   ],
+   "measured": 3.2762995564384148,
+   "rule": 3.276299556508046,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    3
+   ],
+   "measured": 3.3561299634614996,
+   "rule": 3.356129964061228,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    4
+   ],
+   "measured": 3.6826609749062524,
+   "rule": 3.6826609765638976,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    5
+   ],
+   "measured": 4.106777300675731,
+   "rule": 4.106777304186499,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "measured": 1.1115849022637254,
+   "rule": 1.1115849022507407,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    2
+   ],
+   "measured": 1.0715683714753823,
+   "rule": 1.071568371620727,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    3
+   ],
+   "measured": 1.143956689738675,
+   "rule": 1.1439566902263665,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    4
+   ],
+   "measured": 1.2579638789457874,
+   "rule": 1.2579638800383537,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    1
+   ],
+   "measured": 0.4703887456611738,
+   "rule": 0.4703887457136702,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    2
+   ],
+   "measured": 0.48542010570913624,
+   "rule": 0.4854201059131377,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    3
+   ],
+   "measured": 0.524629916202853,
+   "rule": 0.5246299166785031,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    4,
+    1
+   ],
+   "measured": 0.23232040876002927,
+   "rule": 0.23232040886779529,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    4,
+    2
+   ],
+   "measured": 0.24584616937670226,
+   "rule": 0.24584616962106687,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    5,
+    1
+   ],
+   "measured": 0.12210180840271402,
+   "rule": 0.12210180854323545,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "measured": 5.125884695804513,
+   "rule": 5.125884696240087,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    2
+   ],
+   "measured": 3.8358866043495623,
+   "rule": 3.83588660512152,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    3
+   ],
+   "measured": 3.821943447142336,
+   "rule": 3.821943448873445,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    4
+   ],
+   "measured": 4.106777300698823,
+   "rule": 4.106777304186499,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "measured": 1.2773283761321474,
+   "rule": 1.277328376396639,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    2
+   ],
+   "measured": 1.2010949225287708,
+   "rule": 1.2010949230712025,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    3
+   ],
+   "measured": 1.257963878945186,
+   "rule": 1.2579638800383537,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    3,
+    1
+   ],
+   "measured": 0.521319809373246,
+   "rule": 0.5213198096265493,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    3,
+    2
+   ],
+   "measured": 0.5288115519833613,
+   "rule": 0.5288115524727919,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    4,
+    1
+   ],
+   "measured": 0.2511645388388941,
+   "rule": 0.25116453910102104,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "measured": 0.5560999381138734,
+   "rule": 0.5560999383236946,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    2
+   ],
+   "measured": 0.5080180102749835,
+   "rule": 0.5080180106117058,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    3
+   ],
+   "measured": 0.5246299160913636,
+   "rule": 0.5246299166785031,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "measured": 0.2145429108518527,
+   "rule": 0.21454291100811604,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "measured": 0.21397353973811226,
+   "rule": 0.21397353999551164,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    3,
+    1
+   ],
+   "measured": 0.1001577536794499,
+   "rule": 0.1001577538142069,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    1,
+    1
+   ],
+   "measured": 0.12032033192438107,
+   "rule": 0.12032033204464658,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    1,
+    2
+   ],
+   "measured": 0.11789482216721947,
+   "rule": 0.11789482234696153,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    2,
+    1
+   ],
+   "measured": 0.054339026204503156,
+   "rule": 0.05433902629683205,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    4,
+    1,
+    1
+   ],
+   "measured": 0.03336026421910298,
+   "rule": 0.03336026428891833,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "measured": 6.072580124089363,
+   "rule": 6.0725801257978524,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "measured": 4.432438958820099,
+   "rule": 4.432438960994951,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    3
+   ],
+   "measured": 4.328934569101439,
+   "rule": 4.328934572852061,
+   "proved": false
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
+   "measured": 1.459278762777479,
+   "rule": 1.4592787635694626,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "measured": 1.3478614500484023,
+   "rule": 1.3478614512799456,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    3,
+    1
+   ],
+   "measured": 0.5805230543469754,
+   "rule": 0.5805230549356513,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "measured": 0.6273572887492326,
+   "rule": 0.6273572892165472,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    2
+   ],
+   "measured": 0.5638437959836531,
+   "rule": 0.563843796637148,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "measured": 0.23636125137189526,
+   "rule": 0.23636125167634234,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "measured": 0.13154847162662128,
+   "rule": 0.1315484718384507,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "measured": 0.297857987645841,
+   "rule": 0.29785798791301726,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "measured": 0.2634066417187518,
+   "rule": 0.2634066420755692,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "measured": 0.10881193734504102,
+   "rule": 0.10881193750800507,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    2,
+    1,
+    1
+   ],
+   "measured": 0.059570861747087284,
+   "rule": 0.059570861855670065,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "measured": 0.036492203052178755,
+   "rule": 0.036492203128558776,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "measured": 7.041357252726513,
+   "rule": 7.0413572569375456,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "measured": 5.049834107738367,
+   "rule": 5.049834112407006,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
+   "measured": 1.6500592201347624,
+   "rule": 1.65005922183388,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "measured": 0.7035710391852015,
+   "rule": 0.7035710400842066,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "measured": 0.33108884552523804,
+   "rule": 0.33108884602005006,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "measured": 0.1634022095557142,
+   "rule": 0.16340220984424877,
+   "proved": true
+  },
+  {
+   "word": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "measured": 8.02330850582822,
+   "rule": 8.023308514410175,
+   "proved": true
+  }
+ ]
+}

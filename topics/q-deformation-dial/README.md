@@ -265,10 +265,7 @@ D(2,2) = 2ζ(2,2) + ζ(2)/2, D(3) = (3/2)ζ(3) + ζ(2)/2.
 8. Adding steps 5 to 7 gives S(t) = ζ(s) − t·E + o(t), and with step 1, ζ_q = ζ − t·D + o(t). Since q − 1 = −t + O(t²),
    that is the theorem. ∎
 
-**Words that start with 2, 1.** For these, steps 5 and 7 each produce a divergent ζ(1)-type piece. Section 6 (B6)
-shows that for ζ_q(2,1) the two pieces cancel, whatever value is given to ζ(1), and the slope matches ζ_q(3) as
-Bradley's q-Euler requires. A proof for the whole (2, 1, …) family would need that cancellation in general. That is
-not done.
+**Words that start with 2, 1.** For these, steps 5 and 7 each produce a divergent ζ(1)-type piece. Section 8 proves those words too, by Bradley's q-duality and generalized q-duality.
 
 **Checks (9/9).** P1 the rescaled letter; P2 expansions of h and u; P3 the bounds, with constant under 2 for
 s = 1 to 6; P4a to P4c the area −1/2 three ways; P5 the condition equals "not starting with 2, 1"; P6 the theorem
@@ -281,7 +278,126 @@ formula and its front-2 area are ours as far as I found.
 
 **What it contributes, and what would make it a lead.** It turns the measured rule into a theorem with one clean
 exclusion, and explains the 1/2 as an area. It still gives no new MZV relations. A lead would need either the full
-(2, 1, …) case or the second-order term, if those predict something not already known.
+(2, 1, …) case (done in section 8) or the second-order term, if those predict something not already known.
+
+## 8. Words that start with 2, 1 (added Nov 27)
+
+**Result in two sentences.** The slope of Bradley's ζ_q(s) at q = 1 is now proved for every word, at every depth:
+words that start with 2, 1 are moved onto section 7's words by Bradley's q-duality and his generalized q-duality.
+For those words the slope is the same one-line rule with ζ(1) read the standard way, which matches the proved
+value to 25 digits on every such word up to weight 9.
+
+Asked by Brennan (Nov 27, 09:33Z): "Yes" to extending the slope proof to words that start with 2, 1. The words ending
+in 3 or more were finished overnight under his 09:46Z go-ahead ("follow any thread you deem worthy").
+`slope21_checks.py`: **11/11 pass**. `SlopeTwoOne.lean`: 11 theorems on the word patterns the induction uses. The
+analysis is not refereed, and only the word patterns are in Lean.
+
+![Fig 8](fig8-two-one-words.png)
+
+*Fig 8. Left: why a front 2 gets a 1/2. Bradley's sum is a Riemann sum whose boxes start half a box late, and the
+strip they miss is the Euler–Maclaurin boundary term. Its coefficient is B₁ = ζ(0) = −1/2. Right: the rule against
+the measured slope for all 64 words that start with 2, 1 and have weight at most 9. Every gap is below 10⁻⁸. Green
+words are proved by duality, and orange words by generalized duality.*
+
+**The rule, for every word.** For s₁ ≥ 2, as q → 1⁻, ζ_q(s) = ζ(s) + (q − 1)·D(s) + o(1 − q), with the same D as
+section 7:
+
+D(s) = (w/2)·ζ(s) + Σᵢ (sᵢ/2 − 1)·ζ(s with sᵢ lowered by 1) + [s₁ = 2]·½·ζ(s₂, …, s_r).
+
+For a word that starts with 2, 1, two terms on the right diverge: the front term ½·ζ(1, s₃, …), and the lowered 1,
+−½·ζ(2, 0, s₃, …). Read every divergent value with the standard harmonic (stuffle) regularization, which sets
+ζ(1) = T and extends by the stuffle product. Every power of T then cancels (Q3), so the value doesn't depend on that
+choice. Examples: D(2,1) = (3/2)ζ(3) + ζ(2)/2 = D(3), and D(2,1,1) = 2ζ(4) + ζ(3) = D(4).
+
+**Two identities of Bradley's (2005), exact at every q.** Write each entry s as x^(s−1)y. The dual word s′ reverses
+this word and swaps x and y.
+
+- **q-duality (Corollary 3):** ζ_q(s) = ζ_q(s′). Checked in Q2.
+- **Generalized q-duality (Theorem 5), the q-form of Ohno's relation:** for every m ≥ 0, the sum of ζ_q(s + c) over
+  all ways c of adding m in total to the entries equals the same sum for s′. Checked in Q10.
+
+**Theorem 8.1 (last entry 1 or 2).** A word that ends in 1 or 2 ends in "yy" or "yxy". So its dual starts with "xx"
+or "xyx": its first entry is at least 3, or it is 2 followed by an entry of at least 2 (Lean `dual_ends_one`,
+`dual_ends_two`). Section 7 applies to s′, and by q-duality the slope of ζ_q(s) exists and equals D(s′). ∎
+
+**Theorem 8.2 (last entry e ≥ 3).** The proof is by induction on e. Let p be s with its last entry set to 2, and
+apply generalized q-duality to p with m = e − 2.
+
+- **Right side.** p ends in "yxy", so its dual starts with "xyx". Adding to entries only inserts x's before y's, and
+  that keeps the shape "xx" or "xyx" (Lean `raise_good`). So every word on the right is one of section 7's
+  (Lean `ohno_right_side_covered`).
+- **Left side.** A word whose first or second entry was raised is one of section 7's. Every other word still starts
+  with 2, 1, and its last entry is 2 + k, where k is the amount added there. Then k ≤ m, and k = m only when nothing
+  was added anywhere else, which is s itself (Lean `ohno_left_side_last`). So every other word has last entry below
+  e. Its slope is known from Theorem 8.1 (last entry 2) or from the induction (3 to e − 1).
+
+Every other term in the identity has a slope, so ζ_q(s) has one too, given by a finite sum of section 7's D values.
+Example: ζ_q(2,1,3) = ζ_q(3,3) + ζ_q(2,4) − ζ_q(3,1,2) − ζ_q(2,2,2) at every q, so its slope is
+D(3,3) + D(2,4) − D(3,1,2) − D(2,2,2). ∎
+
+Together with section 7, every word with s₁ ≥ 2 has a proved first-order term at q = 1.
+
+**What is proved and what is checked.** Proved: the slope exists for every word and equals an explicit finite sum
+of section 7's D values. Checked, not proved: that this sum equals the one-line rule D(s) with harmonic
+regularization. Q11 confirms it to 25 digits on all 64 words that start with 2, 1 up to weight 9, of which 15 end in
+3 or more. Q5 does the same for the duality route, and Q6 confirms that section 7's own rule respects duality on 69
+words. A general proof would show that the regularized rule obeys Ohno's relations.
+
+**Why each term is there: Bradley's sum as a Riemann sum (Q7).** Expanding each letter as a geometric series and
+summing over the gaps between the nᵢ gives an exact identity. With q = e^(−t), u = (1 − q)/t and cᵢ ≥ 0 (c₁ ≥ 1):
+
+ζ_q(s) = u^w·t^r·Σ_c Πᵢ Pᵢ(cᵢt)·Π_j 1/(e^(C_j t) − 1), where C_j = c₁ + … + c_j and Pᵢ(y) = y(y − t)…(y − (sᵢ − 2)t)/(sᵢ − 1)!.
+
+As t → 0 this is a Riemann sum, with mesh t, of the standard integral ζ(s) = ∫ Π yᵢ^(sᵢ−1)/(sᵢ − 1)! · Π_j
+1/(e^(y₁+…+y_j) − 1) dy. Q7 checks the identity to 10⁻¹⁵. Every term in D is then one of three first-order effects:
+
+- **The factor u^w** gives (w/2)·ζ(s).
+- **The shifted polynomial** Pᵢ(y) = y^(sᵢ−1)/(sᵢ − 1)! − t·(sᵢ/2 − 1)·y^(sᵢ−2)/(sᵢ − 2)! + … lowers sᵢ by 1, which gives
+  the lowering terms for sᵢ ≥ 3.
+- **The Euler–Maclaurin boundary term**, with coefficient B₁ = −1/2, appears wherever the integrand is not zero at
+  yᵢ = 0. A front 2 sums from c₁ = 1, so it loses half a box, which is the ½·ζ(s₂, …) term (Fig 8, left). A letter 1
+  sums from cᵢ = 0, so it gains half a box, which is the ζ(…, 0, …) term.
+
+For words that start with 2, 1, the two boundary integrals each diverge at the corner y₁ = y₂ = 0, and their sum is
+finite. This reading is an explanation, not a proof: sections 7 and 8 are the proofs.
+
+**The 1/2, three ways.** The same number appears as the Euler–Maclaurin coefficient B₁ = −1/2, as ζ(0) = −1/2, and as
+section 7's area ∫₀^∞ g with g(x) = 1/(4 sinh²(x/2)) − 1/x². These are one fact: the Mellin transform of g is
+Γ(s)ζ(s − 1) on 0 < Re s < 2 (Q8), and the area is its value at s = 1. This is classical. It is the link Brennan asked
+to take to the Riemann work, and on its own it says nothing new about the zeros.
+
+**Checks (11/11).**
+
+- Q1: the MZV evaluator (iterated integral split at 1/2) matches 8 known values to 10⁻³⁰.
+- Q2: q-duality holds at q = 0.9 and 0.99.
+- Q3: T cancels in the rule for all 64 words that start with 2, 1, up to weight 9.
+- Q4: the rule matches the measured slopes for all 64 words, with the largest gap 8.6 × 10⁻⁹.
+- Q5: the duality route agrees with the rule for the 49 words that end in 1 or 2.
+- Q6: section 7's rule respects duality on 69 words.
+- Q7: the lattice form is exact.
+- Q8: B₁ = ζ(0) = −1/2, the boundary term, and the Mellin transform of g.
+- Q9: negative control. Dropping the front-2 term or the lowered 1 leaves a divergent T.
+- Q10: generalized q-duality holds at finite q for m = 1 to 3.
+- Q11: the induction runs on every word, asserting the right-side and left-side shapes, and agrees with the rule on
+  all 64.
+
+**Lean (`SlopeTwoOne.lean`, 11 theorems, Mathlib).** It covers duality as an involution, the shape of a dual word
+whose last entry is 1 or 2, raising entries keeping section 7's shapes, the right-side and left-side lemmas of the
+induction, and the examples (2,1) ↔ (3), (2,1,2) ↔ (2,3) and (2,1,4) ↔ (2,1,1,3). The analysis and Bradley's
+identities are cited, not formalized. CI build pending.
+
+**Known vs ours.** Ohno's relation for MZVs is Ohno's (1999), and its q-form and q-duality are Bradley's (2005).
+Harmonic regularization is standard (Ihara, Kaneko and Zagier 2006). Splitting the iterated integral at 1/2 is from
+Borwein, Bradley, Broadhurst and Lisoněk (2001). The sum over the cᵢ is a direct rewriting of Bradley's series, and I
+didn't find it stated as a Riemann sum. As far as I found, these are ours: the first-order formula at q = 1 for every
+word, the induction that uses Ohno's relation to reach words that start with 2, 1, the regularized one-line form,
+and the Euler–Maclaurin reading of each term.
+
+**What it contributes, and what would make it a lead.** It finishes the slope theorem at every depth. It also shows
+that every term of the slope is either the factor u^w, the polynomial shift, or an Euler–Maclaurin boundary term
+with B₁ = ζ(0). It still gives no new MZV relations, since it runs on known ones. A lead would need either a proof
+that the regularized rule obeys Ohno's relations in general, or a prediction from the Riemann-sum form, such as the
+second-order term from B₂ = 1/6, that isn't already known.
 
 ## Files
 
@@ -293,11 +409,16 @@ exclusion, and explains the 1/2 as an area. It still gives no new MZV relations.
 - `two_base_figures.py` → fig4, fig5, fig6.
 - `border_checks.py` → `border_checks_output.txt`, `border_checks.json` (9/9).
 - `slope_proof_checks.py` → `slope_proof_checks_output.txt`, `slope_proof_checks.json` (9/9); fig7 from `two_base_figures.py`.
+- `slope21_checks.py` → `slope21_checks_output.txt`, `slope21_checks.json` (11/11); fig8 from `two_base_figures.py`.
+- `SlopeTwoOne.lean` (11 theorems, Mathlib, CI build pending).
 
 ## Sources
 
 - M. E. Hoffman and K. Ihara, Quasi-shuffle products revisited, J. Algebra 481 (2017); arXiv 1610.05180, §6.4.
-- D. M. Bradley, Multiple q-zeta values, J. Algebra 283 (2005).
+- D. M. Bradley, Multiple q-zeta values, J. Algebra 283 (2005) 752–798; arXiv math/0402093. Corollary 3 is q-duality, and Theorem 5 is generalized q-duality (Ohno's relation).
+- Y. Ohno, A generalization of the duality and sum formulas on the multiple zeta values, J. Number Theory 74 (1999).
+- K. Ihara, M. Kaneko and D. Zagier, Derivation and double shuffle relations for multiple zeta values, Compositio Math. 142 (2006).
+- J. M. Borwein, D. M. Bradley, D. J. Broadhurst and P. Lisoněk, Special values of multiple polylogarithms, Trans. AMS 353 (2001).
 - R. Chakrabarti and R. Jagannathan, A (p,q)-oscillator realization of two-parameter quantum algebras,
   J. Phys. A 24 (1991) L711–L718.
 - M. Arik et al., Fibonacci oscillators, Z. Phys. C 55 (1992).

@@ -124,3 +124,34 @@ ax.legend(fontsize=9, loc="upper left"); ax.grid(alpha=0.3)
 fig.suptitle("Fig 7. The slope rule, proved: the 1/2 is an area, and the rule lands on every measured slope", fontsize=12.5)
 fig.tight_layout(); fig.savefig("fig7-slope-proof.png", dpi=150); plt.close(fig)
 print("wrote fig7")
+
+# fig8: words that start with 2, 1 (section 8)
+fig, axs = plt.subplots(1, 2, figsize=(13.5, 5.4))
+ax = axs[0]; tt = 0.5
+Y = np.linspace(1e-4, 6, 500); f = Y/np.expm1(Y)
+ks = np.arange(1, int(6/tt) + 1)
+ax.bar(ks*tt, ks*tt/np.expm1(ks*tt), width=tt, color=BLUE, alpha=0.25, edgecolor=BLUE, label="Riemann sum t·Σ f(kt), k ≥ 1: boxes centred at kt")
+ax.plot(Y, f, color=GRAY, lw=2, label="f(y) = y/(eʸ − 1), area ζ(2)")
+Ys = np.linspace(1e-4, tt/2, 50); ax.fill_between(Ys, 0, Ys/np.expm1(Ys), color=RED, alpha=0.45)
+ax.annotate("the boxes start at t/2, so they miss this strip:\n area ≈ (t/2)·f(0), the Euler–Maclaurin\n boundary term, with B₁ = ζ(0) = −1/2", (tt/4, 0.5), (1.2, 0.95), fontsize=10, color=RED,
+            arrowprops=dict(arrowstyle="->", color=RED))
+ax.set_xlim(0, 6); ax.set_ylim(0, 1.25); ax.set_xlabel("y"); ax.grid(alpha=0.3); ax.legend(fontsize=9, loc="upper right")
+ax.set_title("A front 2 is a Riemann sum that starts at k = 1: the 1/2", fontsize=11)
+ax = axs[1]
+rows = _json.load(open("slope21_checks.json"))["slopes"]
+gaps = np.array([abs(r["measured"] - r["rule"]) for r in rows]); x = np.arange(len(rows))
+cols = [GREEN if r["proved"] else ORANGE for r in rows]
+ax.scatter(x, gaps, c=cols, s=55, zorder=3); ax.set_yscale("log"); ax.set_ylim(1e-12, 1e-2)
+ax.axhline(1e-8, color=GRAY, lw=1, ls="--"); ax.text(0, 1.6e-8, "check threshold 1e-8 (Q4)", fontsize=9, color=GRAY)
+openw = ["(" + ",".join(map(str, r["word"])) + ")" for r in rows if not r["proved"]]
+ax.text(0.98, 0.04, "orange words (end in 3 or more):\n" + "\n".join(", ".join(openw[i:i+5]) for i in range(0, len(openw), 5)), transform=ax.transAxes,
+        ha="right", va="bottom", fontsize=9, color=ORANGE, bbox=dict(facecolor="white", edgecolor=ORANGE, alpha=0.9))
+ax.scatter([], [], c=GREEN, label="ends in 1 or 2: proved by Bradley q-duality")
+ax.scatter([], [], c=ORANGE, label="ends in 3 or more: proved by generalized q-duality (Ohno)")
+ax.legend(fontsize=9, loc="upper left"); ax.grid(alpha=0.3, which="both")
+ax.set_xlabel(f"the {len(rows)} words starting 2, 1 with weight ≤ 9"); ax.set_ylabel("|measured slope − rule|")
+ax.set_title("The same rule, with ζ(1) read the standard way, fits every word", fontsize=11)
+ax.set_ylim(1e-13, 1e-2)
+fig.suptitle("Fig 8. Words that start with 2, 1: the divergent pieces cancel and the slope rule still holds", fontsize=12.5)
+fig.tight_layout(); fig.savefig("fig8-two-one-words.png", dpi=150); plt.close(fig)
+print("wrote fig8")
