@@ -6,7 +6,7 @@
 
 Task (Brennan, voice call and timeline): is the 54.5% (plain ½ on the naturals by size, not 50%) a hidden dial we missed, and, across the known sets, how much does the circle operation ∘₁ (called mult-add before 1.0) with its dials explain and what is left over? Asked during the work for clear pictures.
 
-Page: published as an artifact (see docs/PAGES-INDEX.md, "size dial and residual"); source index.html here (built by build_page.py from page_template.html and the three SVGs).
+Page: [index.html](index.html), a copy you can open in a browser (built by build_page.py from page_template.html and the three SVGs).
 
 ## Result in plain words
 - The 54.5% is exact: Li2(-1/2)/Li2(-1) = -12 Li2(-1/2)/pi^2 = 0.545206.

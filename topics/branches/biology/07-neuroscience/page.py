@@ -39,7 +39,7 @@ sources=[
 ("Hao, Wang, Dan, Poo and Zhang 2009, An arithmetic rule for spatial summation of excitatory and inhibitory inputs in pyramidal neurons, PNAS 106:21906","https://pmc.ncbi.nlm.nih.gov/articles/PMC2799885/"),
 ("Koch, Poggio and Torre 1983, Nonlinear interactions in a dendritic tree, PNAS 80:2799",None),
 ("Gidon and Segev 2012, Principles governing the operation of synaptic inhibition in dendrites, Neuron 75:330",None),
-("Cell biology page in this series (drug combinations, the same dial)","https://claude.ai/artifact/MD9HyXQFA5M5ai5okJdWEX"),
+("Cell biology page in this series (drug combinations, the same dial)","../03-cell/index.html"),
 ],
 footnote="The model dendrite is a passive compartmental cable I chose for Hao-like amplitudes (axial 30, leak 0.02, soma 0.3, in arbitrary conductance units; excitatory reversal 65 mV and inhibitory −5 mV above rest). It is not fitted to any cell, so its k is not theirs. Hao's k ≈ 0.14 per mV and the location pattern are from their paper, which I read; the Koch and Gidon references are from memory and I did not open them.",
 )

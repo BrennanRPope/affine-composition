@@ -3,7 +3,7 @@
 > **Names:** some words or symbols on this page (⊕, fused) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
 **DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
-Asked for by Brennan: "let's look at the simplex as well. And use that as another shape that we try to do things with."
+Asked for by Brennan: "Let's look at the simplex as well, and use it as another shape to try things with."
 Builds on `polar-coordinates/` and `polar-recast/` and does not repeat them. Checks: `checks.py` → `checks_output.txt`,
 **44 of 44 pass** (numpy, scipy); section 7 (cubic-form dial) adds 26 of 26. Pictures: `figures.py` → `figures/`. No Lean in this pass (no Lean on this machine).
 Colour key: **blue = the simplex / our readings, orange = the sphere, grey = the cube.**

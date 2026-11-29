@@ -40,7 +40,7 @@ sources=[
 ("Felsenstein 1979, A mathematically tractable family of genetic mapping functions with different amounts of interference, Genetics 91:769 (abstract read)","https://pmc.ncbi.nlm.nih.gov/articles/PMC1216865"),
 ("Vandenbroucke et al. 1994, Increased risk of venous thrombosis in oral-contraceptive users who are carriers of factor V Leiden mutation, Lancet 344:1453","https://pubmed.ncbi.nlm.nih.gov/7968118/"),
 ("CDC HuGE case study reproducing the study's 2×4 table of counts","https://archive.cdc.gov/www_cdc_gov/genomics/hugenet/casestudy/fvl/fvlcase.htm"),
-("Cell biology page in this series","https://claude.ai/artifact/MD9HyXQFA5M5ai5okJdWEX"),
+("Cell biology page in this series","../03-cell/index.html"),
 ],
 footnote="The factor V Leiden counts (25/2, 10/4, 84/63, 36/100 cases/controls) are from the CDC teaching page, whose two copies of the confidence intervals disagree; the point estimates match the counts. The later population study's figure of about 10 is as summarised in a search result, not opened.",
 )

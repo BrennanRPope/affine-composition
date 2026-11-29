@@ -45,7 +45,7 @@ checks="19 of 19 pass",
 sources=[
 ("Cleland 1963, The kinetics of enzyme-catalyzed reactions with two or more substrates or products, Biochim. Biophys. Acta 67:104",None),
 ("Rat liver mitochondrial malate dehydrogenase constants (K_a 72, K_ia 12, K_b 86 µM), as recorded in my working notes from Massey's 1988 thesis",None),
-("Molecular biology page in this series","https://claude.ai/artifact/D4N4o6M3e7vRJuU5NkDpLh"),
+("Molecular biology page in this series","../01-molecular/index.html"),
 ],
 footnote="The malate dehydrogenase constants come from a 1988 thesis I read earlier in this work; I did not re-open it for this page. The rate-law identities do not depend on them: they were checked by solving each mechanism's steady state directly.",
 )

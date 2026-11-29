@@ -1,6 +1,6 @@
 # Tesseract coordinates
 
-Published page: [page](https://claude.ai/artifact/KV9thET91iskRFkxqPne5n)
+Page: [page.html](page.html), a copy you can open in a browser.
 
 Start with [page.html](page.html) in this folder.
 

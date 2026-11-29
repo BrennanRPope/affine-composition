@@ -39,7 +39,7 @@ checks="16 of 16 pass",
 sources=[
 ("Hill 1938, The heat of shortening and the dynamic constants of muscle, Proc. R. Soc. B 126:136",None),
 ("Paton and Rang 1965, The uptake of atropine and related drugs by intestinal smooth muscle of the guinea-pig in relation to acetylcholine receptors, Proc. R. Soc. B 163:1",None),
-("Molecular biology page in this series (binding polynomial)","https://claude.ai/artifact/D4N4o6M3e7vRJuU5NkDpLh"),
+("Molecular biology page in this series (binding polynomial)","../01-molecular/index.html"),
 ],
 footnote="a/F₀ ≈ 0.25 is the usual textbook value for vertebrate skeletal muscle; I did not open Hill's paper for it. Nothing on this page uses measured data beyond that constant. The attribution of the dose-ratio additivity test to Paton and Rang (1965) is from memory; I did not open the paper.",
 )

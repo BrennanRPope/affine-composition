@@ -3,9 +3,12 @@
 One library for every Lean proof in the project, all built on one base of
 circle-operation laws, so each new proof starts from the same foundation.
 
-**Status (Nov 26, 2026):** all 145 modules compile with core Lean 4.37.0-rc1
-(no mathlib). 3584 theorems, none uses `sorry`, and every one uses only
-Lean's three standard axioms. `Check.lean` verifies this on every build.
+**Status:** every module compiles with core Lean 4.37.0-rc1 (no mathlib).
+3,960 theorems in the 183 modules `build.sh` compiles (Nov 29, 2026), none
+uses `sorry`, and every one uses only Lean's three standard axioms.
+`Check.lean` verifies this on every build. The live count is the number of
+rows in `theorems.tsv`, also given at the top of
+[ASSUMPTIONS.md](../ASSUMPTIONS.md), which CI regenerates.
 
 ## Build
 
@@ -13,10 +16,12 @@ Lean's three standard axioms. `Check.lean` verifies this on every build.
 ./build.sh          # needs `lean` 4.37.0-rc1 on PATH; about 10 seconds
 ```
 
+To install that Lean version, see [docs/SETUP.md](../docs/SETUP.md).
+
 `build.sh` compiles each module in order into `build/`, then runs
 `Check.lean`, which fails if any theorem uses `sorry` or a non-standard axiom
 and writes the full list to `build/theorems.tsv` (a copy is `theorems.tsv`
-here). `python3 tools/theorems_md.py` turns that list into `THEOREMS.md`.
+here). `python3 tools/theorems_md.py`, run from inside `lean-library/`, turns that list into `THEOREMS.md`.
 A `lakefile.toml` and `lean-toolchain` are included for `lake build` too.
 
 To use the library in a new proof, put the file under `FusedAlgebra/Topics/`,

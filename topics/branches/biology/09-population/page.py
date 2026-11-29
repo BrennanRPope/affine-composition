@@ -33,7 +33,7 @@ checks="11 of 11 pass",
 sources=[
 ("Hassell 1975, Density-dependence in single-species populations, J. Anim. Ecol. 44:283",None),
 ("Beverton and Holt 1957, On the dynamics of exploited fish populations",None),
-("Evolution page in this series","https://claude.ai/artifact/7Bp87asyNsREZjqMeKPWhT"),
+("Evolution page in this series","../08-evolution/index.html"),
 ],
 footnote="Everything here is simulated or algebraic; no measured data. Citations and dates are from memory and I did not open them.",
 )

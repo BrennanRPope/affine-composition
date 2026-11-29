@@ -37,7 +37,7 @@ Each of the 57 links in `laws.py` is tagged:
 
 ```
 # Lean check (shared library build)
-cd lean && LEAN_PATH=/mnt/project-files/math-theory/lean-library/build lean ShapeDependencies.lean
+cd lean && LEAN_PATH=../../../../lean-library/build lean ShapeDependencies.lean   # after bash lean-library/build.sh from the repo root
 
 # Analysis
 python3 -I proof_uses.py data/gallery_all.json data/extract.jsonl

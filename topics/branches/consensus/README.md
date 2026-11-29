@@ -1,6 +1,6 @@
 # Consensus beyond proof of work
 
-Published page: [page](https://claude.ai/artifact/EmATd6vD1v9KBAYedm5p3b)
+Page: [index.html](index.html), a copy you can open in a browser.
 
 Start with [index.html](index.html) in this folder.
 

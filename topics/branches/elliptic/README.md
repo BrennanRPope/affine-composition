@@ -1,5 +1,5 @@
 # Elliptic curves lead
 
-Published page: [page](https://claude.ai/artifact/JhsmEQaHNRhZ9t5Ph5RZ6y)
+Page: [page/index.html](page/index.html), a copy you can open in a browser.
 
 Listed in [INDEX.md](../../../INDEX.md) under Other branches and fields.

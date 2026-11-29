@@ -1,0 +1,11 @@
+name: Question
+description: Ask about the mathematics, the write-ups or how the project works.
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Link the page or file it is about, if there is one.
+    validations:
+      required: true

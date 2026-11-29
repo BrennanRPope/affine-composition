@@ -1,5 +1,5 @@
 # Navier–Stokes at each rung
 
-Published page: [page](https://claude.ai/artifact/35PaQq5t56ZxNhHjKdq8pJ)
+Page: [page/index.html](page/index.html), a copy you can open in a browser.
 
 Listed in [INDEX.md](../../../INDEX.md) under Big open problems.

@@ -34,4 +34,4 @@ Yes, one lead: point processes on the dial. Everything else is classical functio
 and permanental processes use the whole dial with physical meaning at each named value and give checkable statistics; open
 questions: what the landscape bend d and the fractional rungs mean as point processes.
 
-Links used: linear algebra 6MmBPSMK179Q7ZRFTjz3L3. The complex-analysis page (same session, not yet published) is not linked; link it once it has an id.
+Links used: linear algebra [page copy](../linear-algebra/index.html). The complex-analysis page (same session, not yet published) is not linked; link it once it has an id.

@@ -21,6 +21,13 @@
 
 -
 
+## How it was checked
+
+<!-- Which checks you ran (python3 tools/run_checks.py <paths>), and the Lean build if the library changed.
+     See docs/SETUP.md. -->
+
+-
+
 ## Checklist
 
 - [ ] Builds on published work first, and every source is cited above
@@ -28,5 +35,10 @@
 - [ ] Names follow the literature; naming collisions checked, and any new one added to docs/NAMING-COLLISIONS.md
 - [ ] CI passes: the Lean library builds with no `sorry` and standard axioms only, ASSUMPTIONS.md is current, and every topic check passes (the mathlib workflow passes too if the port is touched)
 - [ ] Pictures: a labeled figure for each result, with the script that makes it
+- [ ] Saved check output (`*_output.txt`) updated for any check whose results changed, and every changed file's hash updated in its folder's `SHA256SUMS`
+- [ ] New topics are marked DRAFT at the top and on their INDEX.md row
 - [ ] INDEX.md updated if a topic or page was added
 - [ ] VERSION not changed
+- [ ] If an AI assistant wrote part of this, the parts are named above
+
+By opening this pull request, I agree that the code is contributed under the Apache License 2.0 and everything else under CC BY 4.0, as described in [CONTRIBUTING.md](https://github.com/BrennanRPope/fused-hyperoperation-algebra/blob/main/CONTRIBUTING.md#licensing-of-contributions).

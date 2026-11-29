@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (⊕, rung, wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Page: https://claude.ai/artifact/UQQzmkzekxe2hL4m8F8NQL
+Page: [page/index.html](page/index.html)
 
 - dialgas.py: dial gas Z = sum_S z^|S| k^e(S) (one edge = 1 + x (+)_k y); exact counts for rings and tori by transfer matrix.
 - potts_strips.py: chromatic polynomials of cyclic square-lattice strips (dial k = Q - 1).

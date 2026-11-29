@@ -36,7 +36,7 @@ checks="13 of 13 pass",
 sources=[
 ("Read 2001, Is time-discounting hyperbolic or subadditive? J. Risk Uncertainty 23:5",None),
 ("Loewenstein and Prelec 1992, Anomalies in intertemporal choice, Q. J. Econ. 107:573",None),
-("Ecology page in this series","https://claude.ai/artifact/Xw4bKkWgC9u7G2EsK7vnwW"),
+("Ecology page in this series","../10-ecology/index.html"),
 ],
 footnote="All numbers are simulated or algebraic; no behavioural data. Citations and dates are from memory and I did not open them.",
 )

@@ -40,7 +40,11 @@ def scan_sources():
 
 def build():
     rows = []
-    for line in (LIB / "build" / "theorems.tsv").read_text().splitlines():
+    tsv = LIB / "build" / "theorems.tsv"
+    if not tsv.exists():
+        sys.exit("lean-library/build/theorems.tsv is missing: run bash lean-library/build.sh first "
+                 "(it needs Lean; see docs/SETUP.md)")
+    for line in tsv.read_text().splitlines():
         if not line.strip():
             continue
         parts = line.split("\t")

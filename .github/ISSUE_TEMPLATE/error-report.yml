@@ -1,0 +1,46 @@
+name: Report a mistake
+description: A claim, proof, check, citation or novelty label that looks wrong, or a "new" result that is already known.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Reports that a result is already in the literature are especially welcome. Please include the citation.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The file, and the section, line or theorem name.
+      placeholder: topics/framework/boolean-lattice/README.md, section "The shape"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem
+      options:
+        - A claim or proof looks wrong
+        - A check script is wrong or too weak
+        - A result marked new is already known
+        - A citation or attribution is wrong or missing
+        - A name clashes with standard usage
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: What the page says, and what you think is true instead.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A counterexample, a source (author, year, where it appeared), or a check that fails. Paste output in a code block.
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: Optional.

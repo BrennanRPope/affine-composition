@@ -1,6 +1,6 @@
 # Toric geometry and the primes
 
-Published page: [page](https://claude.ai/artifact/PV2A6FTHF98FTqBvHsCazZ)
+Page: [page.html](page.html), a copy you can open in a browser.
 
 Start with [page.html](page.html) in this folder.
 

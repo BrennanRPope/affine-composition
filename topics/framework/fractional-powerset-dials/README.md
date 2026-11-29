@@ -4,7 +4,7 @@
 
 Task: Brennan's "mini dials" idea from the voice call: each element gets its own dial for how much it takes part. Steered during the work to (1) merging symmetry, then complement symmetry, and whether they match; (2) the primes as an easier test bed (squarefree numbers, zeta); (3) other known sets, looking for common dials.
 
-Page: published as an artifact (see docs/PAGES-INDEX.md, "power set dials"); source index.html here.
+Page: [index.html](index.html), a copy you can open in a browser.
 
 *Names (Nov 26, see `affine-names/` section 6): each element's dial t is its **odds** (a base dial); its chance p = t/(1+t), written p below, is a reading, and that p is not the ℓp exponent.*
 

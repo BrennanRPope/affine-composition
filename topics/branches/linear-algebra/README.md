@@ -1,6 +1,6 @@
 # Linear algebra
 
-Published page: [page](https://claude.ai/artifact/6MmBPSMK179Q7ZRFTjz3L3)
+Page: [index.html](index.html), a copy you can open in a browser.
 
 Start with [index.html](index.html), [NOTES.md](NOTES.md) in this folder.
 

@@ -1,6 +1,6 @@
 # Index
 
-Every topic, its folder in this repo, and its published page on claude.ai (pages open for Brennan's account). See docs/IN-PROGRESS.md for folders that were still changing at the last sync, and docs/PAGES-INDEX.md for the raw list of page ids.
+Every topic, its folder in this repo, and its page. Each page link opens a copy kept in the repo (an HTML file you can open in a browser after cloning, or the topic's write-up), so nothing here needs an outside account. See docs/IN-PROGRESS.md, a historical log, for folders that were still changing at its last sync.
 
 Topics sit in six groups under `topics/`. DRAFT on a row means work saved mid-way, still being worked on or holding an open lead, and the page's README is marked DRAFT at the top; finished explorations are listed together at the end. Glossaries, ledgers and plans are in [docs/](docs/).
 
@@ -8,7 +8,7 @@ Topics sit in six groups under `topics/`. DRAFT on a row means work saved mid-wa
 
 | Topic | Folder | Page |
 |---|---|---|
-| Shared Lean library: 3,959 theorems, 183 modules | `lean-library/` | [page](https://claude.ai/artifact/WuSVpapjX9aiXUd6juT22M) |
+| Shared Lean library: 3,960 theorems, 183 modules | `lean-library/` | [page](lean-library/PROOF-LIBRARY-PAGE.md) |
 | Mathlib version of the Lean library: the 62 modules of the original library (1,750 theorems) on Mathlib's `PreQuasiregular`, plus the proof-complexity study. Built by CI | `lean-library-mathlib/` | see `PORT-NOTES.md` |
 | DRAFT: Mathlib candidates. The Tate curve over R⟦q⟧: c₄ = E₄, c₆ = −E₆, Δ = q · unit, split multiplicative reduction over k⸨q⸩, and E₄, E₆, Δ equal to the q-expansions of Mathlib's modular forms. Known mathematics; not yet sent to Mathlib. 41 theorems, built by CI | `lean-library-mathlib/MathlibCandidates/` | `MathlibCandidates` |
 
@@ -38,22 +38,22 @@ The law and its dials: the cube, the rungs, the seven dials and their surveys, n
 | The theory's shape: the Boolean lattice (n-cube); a chain of circle operations sums over its corners | `topics/framework/boolean-lattice/` | — |
 | Corner weights: every corner is a principal minor of one matrix; Cauchy matrices give soliton pair weights (lead; frame ours; parts DRAFT) | `topics/framework/corner-weights/` | — |
 | Operations catalog: names for the moves we keep using; five shorthands picked for the 1.0 rename, not applied yet | `topics/framework/operations-catalog/` | — |
-| Axioms | `topics/framework/axioms/` | [page](https://claude.ai/artifact/PrF6u5bRhkq6tPBcD5K4i2) |
-| Fields of jets | `topics/framework/jet-fields/` | [page](https://claude.ai/artifact/Lg84gxR34iuBqZwQNZWjF3) |
-| Osgood inverse | `topics/framework/osgood-inverse/` | [page](https://claude.ai/artifact/TrRisNESnD3ZPv6sHbK3Gy) |
-| e from the circle operation | `topics/framework/e/` | [page](https://claude.ai/artifact/TBpb2hxxUxQsFwASbnAx65) |
-| pi and other transcendentals | `topics/framework/pi/` | [page](https://claude.ai/artifact/SsQ4CUfuyWHmmBSwvKYxYA) |
-| Natural constants, fused | `topics/framework/fused-constants/` | [page](https://claude.ai/artifact/TW1FbQ74pbLGD9P68doQ2y) |
+| Axioms | `topics/framework/axioms/` | [write-up](topics/framework/axioms/README.md) |
+| Fields of jets | `topics/framework/jet-fields/` | [page](topics/framework/jet-fields/page/index.html) |
+| Osgood inverse | `topics/framework/osgood-inverse/` | [page](topics/framework/osgood-inverse/page/index.html) |
+| e from the circle operation | `topics/framework/e/` | [page](topics/framework/e/index.html) |
+| pi and other transcendentals | `topics/framework/pi/` | [page](topics/framework/pi/page/index.html) |
+| Natural constants, fused | `topics/framework/fused-constants/` | [page](topics/framework/fused-constants/index.html) |
 | Fractional and negative rungs | `topics/framework/fractional-rungs/` | no page yet |
 | e and the supernatural logarithm at every rung height: e_s = 1 + E^s(1) | `topics/framework/fractional-rungs/e-every-height/` | — |
-| The smooth shape through the rungs (rung sheet) | `topics/framework/rung-shape/` | [page](https://claude.ai/artifact/AHr9NVcjzr4cHjQVrRaEnJ) |
-| Infinities | `topics/framework/infinities/` | [page](https://claude.ai/artifact/YEchSB4Ft97HsNEcV4q3aJ) |
-| Landscape map of fused laws | `topics/framework/landscape/` | [page](https://claude.ai/artifact/E2ri2CF3xiGEWA5B9hAWYf) |
-| The landscape from the simplest laws up | `topics/framework/simple-laws/` | [page](https://claude.ai/artifact/KjLF8S4j6DKkgUL5bUrNr9) |
-| Fractional power sets and choice grades | `topics/framework/fractional-powerset/` | [page](https://claude.ai/artifact/94mPKskoy8QKXDumoDjRb7) |
-| Power set dials: one dial per element (merging, complement, primes, other sets) | `topics/framework/fractional-powerset-dials/` | [page](https://claude.ai/artifact/27MDnoDnLAMxUUmWGADYk9) |
-| Dial survey: the five dials, and k acting on per-element dials and on the primes | `topics/framework/dial-survey/` | [page](https://claude.ai/artifact/LoM7iRCttrFnAi9VGz2kVr) |
-| Fractal boxes: does a box of fractional dimension give a fractional power set? | `topics/framework/fractal-boxes/` | [page](https://claude.ai/artifact/NbFUcWVphAGGNvhug8XvwS) |
+| The smooth shape through the rungs (rung sheet) | `topics/framework/rung-shape/` | [page](topics/framework/rung-shape/page/index.html) |
+| Infinities | `topics/framework/infinities/` | [page](topics/framework/infinities/index.html) |
+| Landscape map of fused laws | `topics/framework/landscape/` | [page](topics/framework/landscape/index.html) |
+| The landscape from the simplest laws up | `topics/framework/simple-laws/` | [page](topics/framework/simple-laws/index.html) |
+| Fractional power sets and choice grades | `topics/framework/fractional-powerset/` | [page](topics/framework/fractional-powerset/index.html) |
+| Power set dials: one dial per element (merging, complement, primes, other sets) | `topics/framework/fractional-powerset-dials/` | [page](topics/framework/fractional-powerset-dials/index.html) |
+| Dial survey: the five dials, and k acting on per-element dials and on the primes | `topics/framework/dial-survey/` | [page](topics/framework/dial-survey/index.html) |
+| Fractal boxes: does a box of fractional dimension give a fractional power set? | `topics/framework/fractal-boxes/` | [page](topics/framework/fractal-boxes/index.html) |
 | Hidden dials of a half box: the circle operation has dimension and weights, lacks only a zoom dial | `topics/framework/fractal-dials/` | page to come |
 | The repetition dial: copies per element fall out of k (1/k cells); crowding between elements stays outside | `topics/framework/repetition-dial/` | — |
 | The zoom dial: size as one new input; dimension comes out at the wall (Moran's equation) | `topics/framework/zoom-dial/` | — |
@@ -63,7 +63,7 @@ The law and its dials: the cube, the rungs, the seven dials and their surveys, n
 | Union-find, the inverse Ackermann function and the Lee–Yang circle: Ackermann as the fused ladder at a = 1, union-find cost as the ladder run backwards, Asano's proof read as union steps, the dial k = 1 as the switch, which moves keep the circle and what that says about the Riemann route. 22 checks. | `topics/framework/union-find/` | — |
 | DRAFT: entropy plus topology (Conley index, Lefschetz and Nielsen counts, Shub's floor) for finding zeros and stable orbits: the index tells stable from unstable twins where knot type can't, and gives Greene's residue class without derivatives; the dial square is Newton's method (König for m-fold), Δ is an entropy switch, real Newton has circle degree 2 − r, and Pólya's Jensen criterion for RH becomes a degree count (restatement). 30 checks. | `topics/framework/entropy-topology/` | — |
 | The four dials named from affine geometry, with lineage (homothety k, curvature dial d, ℓp exponent p, cubic form C) | `topics/framework/affine-names/` | — |
-| Size weighting as a dial, and what the circle operation leaves over (the 54.5%) | `topics/framework/size-dial-residual/` | [page](https://claude.ai/artifact/PKMMfy7vXAZRK9cAucwSTg) |
+| Size weighting as a dial, and what the circle operation leaves over (the 54.5%) | `topics/framework/size-dial-residual/` | [page](topics/framework/size-dial-residual/index.html) |
 
 ## Shapes
 
@@ -85,9 +85,9 @@ Shapes: polytopes, spheres, conics, the shape dials and knobs. Folder: [topics/s
 | DRAFT: shape-dial survey: which proved laws slide into one another. | `topics/shapes/shape-dial-survey/` | — |
 | DRAFT: the missing shapes: the 24-cell, the 600-cell and E8. | `topics/shapes/exceptional-shapes/` | — |
 | DRAFT: every conic section in our framework: the conics are the plane dial. | `topics/shapes/conics/` | — |
-| Shape directions map | `topics/shapes/shape-directions/` | [page](https://claude.ai/artifact/XJxHp4hRkWYBJ45ZWA7pqe) |
+| Shape directions map | `topics/shapes/shape-directions/` | [page](topics/shapes/shape-directions/page/index.html) |
 | Do shapes depend on shapes? Proof bodies order yes, whole laws no | `topics/shapes/shape-dependencies/` | not yet published |
-| Tesseract coordinates | `topics/shapes/tesseract/` | [page](https://claude.ai/artifact/KV9thET91iskRFkxqPne5n) |
+| Tesseract coordinates | `topics/shapes/tesseract/` | [page](topics/shapes/tesseract/page.html) |
 
 ## Physics bridges
 
@@ -138,7 +138,7 @@ Physics bridges: forces, time, quantum, gravity, entropy, the dark sector. Folde
 | DRAFT: Carnot cascade and the finite-time efficiencies (reopen S1): only Curzon–Ahlborn is a knob image of Carnot (τ → τ^λ at λ = ½); the other bounds are plane laws, the low-dissipation family is one parabola on the dial, and cascading pulls every max-power rule back to Curzon–Ahlborn. Not much further as a lead. 22 checks. Fig 5 (jet view): every heat-type bound has the same velocity layer tanh(β/2), with the dissipation ratio only in the scale layer, and no turn; 4 more checks (jet_checks.py). | `topics/physics/carnot-cascade/` | — |
 | DRAFT: tunnelling as a dial boost: a barrier is the boost at q = −1, a lossless mixer at q = +1; phase-averaged half-chords compose by ∘ with k = −2K. Rewind: a barrier keeps the whole spread on a ladder of fused laws ∘ₖ, k = n(n + 1), none with a wall; a 50/50 mixer erases the odd rungs. | `topics/physics/tunnelling/` | `Topics/Tunnelling` |
 | DRAFT: quantum action: action is area; the q dial in 3D quantum gravity. | `topics/physics/quantum-action/` | `Topics/QuantumAction` |
-| DRAFT: cut-independence from the swap rule's q weights: Turaev–Viro cut-independence at a root of unity (known; closes the question, no new direction). | `topics/physics/quantum-action/cut-independence/` | [page](https://claude.ai/artifact/MXTC6qoA3CgW2TYPYpbN57) |
+| DRAFT: cut-independence from the swap rule's q weights: Turaev–Viro cut-independence at a root of unity (known; closes the question, no new direction). | `topics/physics/quantum-action/cut-independence/` | [page](topics/physics/quantum-action/cut-independence/index.html) |
 | Why quantum needs i: the twist fixes i's sign; path integrals as the weighted circle chain at an imaginary dial | `topics/physics/why-i/` | — |
 | Path integrals in a stronger sense: the three published pieces that make the chain a real path integral | `topics/physics/why-i/path-integral-strong/` | — |
 | Feynman's checkerboard and Kac's telegraph as one weighted circle chain (k = −i and k = −1) | `topics/physics/why-i/checkerboard/` | — |
@@ -156,20 +156,20 @@ Physics bridges: forces, time, quantum, gravity, entropy, the dark sector. Folde
 | Rotations force one shared i, the quantum paper for arXiv (not submitted). "Only energy differences matter" plus energy = ħ × turning rate forces one quarter turn J shared by every Hamiltonian and subsystem; energy conservation (A2) is derived, the shift rule (A4) follows from composites, and antisymmetry (A1) comes from stability; Planck–Einstein follows from "the rate depends only on the energy", composites rule out a gap and force one ħ, and A0 can be replaced by the energy-zero principle for measurements; A5 renamed "No superselection". A clean proof, not new physics; expert check pending. 32 checks; 69 Lean theorems in the library as Topics.EnergyShift, Booking, Stability, PlanckEinstein, NoGap, Unseen, Averages and AveragesPE; main.tex, figures and ancillary checks in arxiv/ | `topics/physics/why-i/rotations-force-i/` | — |
 | DRAFT: why quantum needs i, widened to a small bridge toward gravity: a constant energy shift is invisible only when it commutes with everything, which is why quantum mechanics needs i and where gravity differs (gravity weighs a constant energy); runs through the derivation of i, the charged spinning bubble and the cosmological constant. A reading, not a unification; the short paper is unchanged. Nov 29: Part 5 records the unimodular lead tested against supernovae, DESI and the CMB (no tested quantum source of a changing constant survives; the fit page itself is not in this version), and Part 1.1 asks whether quantum needs rotation rather than i (same thing: one quarter turn shared by every system is i; a turn per system is real quantum mechanics, which the 2022 network experiments rule out). 19 checks (U2 skips here, where the fit page is not included), 9 figures; Lean only for Part 1 (the short paper's theorem) | `topics/physics/why-i/bridge-paper/` | — |
 | String theory: what it rests on, G as (coupling)² × length^(D−2), T-duality as the k = 1 inverse | `topics/physics/string-theory/` | — |
-| Electromagnetism through the circle operation: light sets the dial d = −1/c² | `topics/physics/electromagnetism/` | [page](https://claude.ai/artifact/A71iTBsgUHZSkcbNUrEacY) |
-| Solitons on the rungs | `topics/physics/solitons-rungs/` | [page](https://claude.ai/artifact/5yXzCgEwC2jY5y6LkFCUXJ) |
-| Relativity | `topics/physics/relativity/` | [page](https://claude.ai/artifact/S2RVDVVQWR4UAQVtmDQQMq) |
+| Electromagnetism through the circle operation: light sets the dial d = −1/c² | `topics/physics/electromagnetism/` | [page](topics/physics/electromagnetism/index.html) |
+| Solitons on the rungs | `topics/physics/solitons-rungs/` | [page](topics/physics/solitons-rungs/page/index.html) |
+| Relativity | `topics/physics/relativity/` | [page](topics/physics/relativity/index.html) |
 | Twisted boosts and Gravity Probe B | `topics/physics/twisted-boosts/` | no page yet |
-| General relativity through the circle operation | `topics/physics/general-relativity/` | [page](https://claude.ai/artifact/SHrK88RpTBLLfTaeAxgi37) |
-| Curved space from the circle operation, and four bridges to Einstein's equations (Jacobson, teleparallel, Lovelock, Deser) | `topics/physics/gr-bridges/` | [page](https://claude.ai/artifact/LhAbnuPMJnNoq9cRYBz3xc) |
-| The dial's potential: a scored search of 71 guesses (Higgs-like dial, rolling dark-energy dial) | `topics/physics/dial-potential/` | [page](https://claude.ai/artifact/WpQzqeezDjmRmUcbgTA7RT) |
-| Lee–Yang zeros (cluster test, fill-then-spill) | `topics/physics/lee-yang/` | [page](https://claude.ai/artifact/UQQzmkzekxe2hL4m8F8NQL) |
+| General relativity through the circle operation | `topics/physics/general-relativity/` | [page](topics/physics/general-relativity/index.html) |
+| Curved space from the circle operation, and four bridges to Einstein's equations (Jacobson, teleparallel, Lovelock, Deser) | `topics/physics/gr-bridges/` | [page](topics/physics/gr-bridges/index.html) |
+| The dial's potential: a scored search of 71 guesses (Higgs-like dial, rolling dark-energy dial) | `topics/physics/dial-potential/` | [page](topics/physics/dial-potential/index.html) |
+| Lee–Yang zeros (cluster test, fill-then-spill) | `topics/physics/lee-yang/` | [page](topics/physics/lee-yang/page/index.html) |
 | Point processes on the dial (fermions, Poisson, bosons as k = −1, 0, 1) | `topics/physics/dial-point-processes/` | page source `index.html` in the folder |
 | Diamond hierarchical lattice on the landscape (Potts model, Julia sets) | `topics/physics/diamond-lattice/` | page source `index.html` in the folder |
-| Thermodynamics | `topics/physics/thermodynamics/` | [page](https://claude.ai/artifact/SKKLwKiEg4nyYGfrw32sp5) |
-| Entropy and quantum noise | `topics/physics/entropy-noise/` | [page](https://claude.ai/artifact/1To24w7SazEuaE5Pjsj4YM) |
-| Quantum noise | `topics/physics/quantum-noise/` | [page](https://claude.ai/artifact/X6u4iNGch19w41ioqJ5VoW) |
-| Dark sector | `topics/physics/dark-sector/` | [page](https://claude.ai/artifact/5QncmGVWkfPj81QXcJchDo) |
+| Thermodynamics | `topics/physics/thermodynamics/` | [page](topics/physics/thermodynamics/index.html) |
+| Entropy and quantum noise | `topics/physics/entropy-noise/` | [page](topics/physics/entropy-noise/index.html) |
+| Quantum noise | `topics/physics/quantum-noise/` | [page](topics/physics/quantum-noise/index.html) |
+| Dark sector | `topics/physics/dark-sector/` | [page](topics/physics/dark-sector/index.html) |
 | SSH chain checks | `topics/physics/ssh-chain/` | no page yet |
 | Data that doesn't fit | `topics/physics/data-that-doesnt-fit/` | no page yet |
 
@@ -181,7 +181,7 @@ Big open problems: Riemann, Navier-Stokes, Yang-Mills, P vs NP, Fermat, three bo
 |---|---|---|
 | DRAFT: Navier–Stokes as two (and three) crossing flat flows. Every 3D flow in the periodic box is exactly two flat flows on crossing planes plus a plain 2D flow; all vortex stretching is one crossing term on the line where the planes meet. Ours: k on the crossing keeps energy exact (spin never grows at k = 0); runs from two crossing 2D flows grow total spin 1.2–1.9×; the quarter-turn twist (the tetracosm) is exactly the two-plane picture but trims growth by only 3%; the Klein pair's stretching all comes from the bend. Worth following as a lens, not a route to a proof as it stands. Section 8: three perpendicular planes is the cleaner exact split (no plane singled out; a plane never stretches its own spin, so all stretching sits on the three crossing lines), but it tames nothing: three planes crossing grow more than two. Section 9 (round 3): is there a limit on how fast two planes feed each other's spin? No: the flow that grows total spin fastest at an instant is itself a two-plane flow (two colliding vortex rings, no spin along their shared axis; two planes on the box diagonal reach its growth within 0.2%), so this route to a proof is closed; what matters is whether a flow stays two-plane (the tilt onto the shared line). Not a lead. Section 10 (round 4): is the 3D flow a limited view of a 4D one? No: in 4D the worst case is worse and keeps rising as the grid refines, and hidden 4th-direction motion only moves growth out of sight, so no limit comes from a 4th direction. Not a lead. Section 11 (round 5): a blow-up hunt with a dial from pressureless dust (gravity's collapse model) to real flow. With no push-back the grids close in on the exact fold time; as push-back rises the closing-in fades, and at real flow (Taylor–Green and a bent tube pair) it is gone. That matches the known picture, so it is not a counterexample and not a lead. Section 12 (round 6): with a wall, in the one setup where Euler blow-up is proved (a cylinder, Luo and Hou's start), the same tests find it clearly: finer grids close in, the singular strip shrinks like a power of the time left, and the fit lands near the known time; every push-back setting still blows up, push-back only delays it. A lead about where to look (a wall to pile up against), not a counterexample. Section 13 (round 7): a sticky wall with viscosity stops the blow-up (peak spin grows only 3 to 5 times, long past Euler's blow-up time), and turning the stickiness down switches the growth back on. Section 14 (round 8): the same box test, run on Hou's Navier–Stokes candidate, flags it: finer grids close in on a time near where Hou's own runs stopped (0.0022 to 0.0026). So "nothing in the box" is not just our grids being blind, though a faster or smaller candidate could still slip past. A check on our own tool, not a new lead. Section 15 (round 9): two parallel planes pushed together. Identical planes merge and grow like one plane; mirror-image planes leave a thin sheet spinning opposite ways above and below, a well-behaved flow that grows fastest of all (×2.9 by t = 2 on the finer grid, against ×2.0 for one plane). Talking through composition matters only when the planes are close, and there it is required. Section 16 (round 9b): the sheet as a plane-by-plane video. In the mirror sheet the twist between neighbouring planes (the turning rate Constantin and Fefferman showed must stay bounded for smoothness) keeps growing until each grid can no longer show it; one plane alone keeps it level. Not a lead yet: finer grids are needed. Round 9c (section 17): a dial turns a plane fractionally into a volume; the sheet fills in smoothly, flat-like up to about D = 2.25, with growth and twist picking up fastest near full 3D; not a lead yet. Round 10 (section 18): Miller's proved blow-up (Fourier-restricted Euler) built and checked two ways as the far end of a map from the proved-smooth plane, blowing up at t ≈ 2.06 in the shell equations; our grids are too coarse to show it; not a lead by itself. 74 checks. | `topics/big-problems/ns-two-planes/` | — |
 | DRAFT: maths with the same shape as Navier–Stokes, with spacetime as a turbulent flow. | `topics/big-problems/ns-same-shape/` | — |
-| DRAFT: fluid flow on a Klein bottle: decaying 2D turbulence ends as one lone vortex (24 of 24 runs) where the same-size torus ends as a band; one steady sweep instead of two, spin loses its sign, 3 largest-scale patterns instead of 2. Not a lead for Navier–Stokes or quantum gravity. 11 checks; 6 Lean theorems compiled in the Mathlib map. Follow-up `periodic-box/`: dialling to Clay's periodic box works one way (every Klein bottle × circle flow is a periodic-box flow with one extra symmetry); the height dial's wall does not move with the twist, but the twist lets 3D disturbances grow more than on the same-size torus (24 of 24 matched runs); 11 checks; 5 Lean theorems compiled in the Mathlib map as KleinBox. Blow-up hunt (DRAFT, `periodic-box/blowup/`): Kerr's antiparallel tubes run inside the twisted class pinch and relax as in the plain box (the twist's own nudges move the pinch by 0 to 2%); peak spin at the lowest viscosity is still open: 151 on 128³, 233 on 192³ and 314 on 256³, so check B9 (192³ vs 256³ within 10%) fails at 25.8%, while total spin (enstrophy) agrees to 0.6% (B10); 9 of 10 checks pass, B9 fails. [page](https://claude.ai/artifact/GjzLX2fftAZ9pcrjAseEGo) | `topics/big-problems/klein-flow/` | `MathlibMap/KleinFlow`, `MathlibMap/KleinBox` |
+| DRAFT: fluid flow on a Klein bottle: decaying 2D turbulence ends as one lone vortex (24 of 24 runs) where the same-size torus ends as a band; one steady sweep instead of two, spin loses its sign, 3 largest-scale patterns instead of 2. Not a lead for Navier–Stokes or quantum gravity. 11 checks; 6 Lean theorems compiled in the Mathlib map. Follow-up `periodic-box/`: dialling to Clay's periodic box works one way (every Klein bottle × circle flow is a periodic-box flow with one extra symmetry); the height dial's wall does not move with the twist, but the twist lets 3D disturbances grow more than on the same-size torus (24 of 24 matched runs); 11 checks; 5 Lean theorems compiled in the Mathlib map as KleinBox. Blow-up hunt (DRAFT, `periodic-box/blowup/`): Kerr's antiparallel tubes run inside the twisted class pinch and relax as in the plain box (the twist's own nudges move the pinch by 0 to 2%); peak spin at the lowest viscosity is still open: 151 on 128³, 233 on 192³ and 314 on 256³, so check B9 (192³ vs 256³ within 10%) fails at 25.8%, while total spin (enstrophy) agrees to 0.6% (B10); 9 of 10 checks pass, B9 fails. [page](topics/big-problems/klein-flow/index.html) | `topics/big-problems/klein-flow/` | `MathlibMap/KleinFlow`, `MathlibMap/KleinBox` |
 | DRAFT: Yang–Mills mass gap: gap only in the circle class, = −Δ; four ways a gap closes; 4D Yang–Mills sits at the end of the coupling line; not a lead. | `topics/big-problems/yang-mills-gap/` | — |
 | DRAFT: the Riemann hypothesis through the theory: our Lee–Yang step identity is Laguerre's operator, our p = 4 trick is one step of the de Bruijn–Newman heat flow, and the k dial on the prime cube is the primon gas fugacity; all keep zeros real in one direction only. Proved: running the step identity upward from Riemann's Ξ throws every zero off the line. Not a lead. | `topics/big-problems/riemann/` | — |
 | DRAFT: an elliptic object for zeta? Through the Cayley map z = 1 − 1/ρ, Riemann's zeros are dial points on the line d = 1; Li's criterion says each one is elliptic, with the same Chebyshev traces as Weil's bound for curves. Not a lead. | `topics/big-problems/riemann/elliptic-object/` | — |
@@ -207,15 +207,15 @@ Big open problems: Riemann, Navier-Stokes, Yang-Mills, P vs NP, Fermat, three bo
 | DRAFT: from a three-body orbit's word to its start: a run-based period rule (12 times tighter than the known one, sharp only near equal masses), a word-to-orbit recipe, twin orbits born in pairs, hyperspherical and glued-sphere tests. | `topics/big-problems/three-body-word-formula/` | — |
 | DRAFT: three bodies with our order tools: swap rule gives the line-up turns exactly (known, Montgomery); the period is nearly order-blind (run prices add); a run is a cusp trip on the modular surface; which runs sit side by side trims the period miss from 0.12% to 0.03%; nothing separates same-word twins or predicts stability. | `topics/big-problems/three-body-order/` | — |
 | DRAFT: the Conley index on a real three-body return map (4D reduced section, Li–Liao catalog): the index tells same-word twins apart but cannot tell stable from unstable, since in 4D a stable orbit and a fully unstable one both have index +1 at every iterate; a value-only degree count matches the Jacobian on 14 of 15 orbits; corrects three-body-order's instability numbers for 78 of 239 orbits. Follow-up: the Conley–Zehnder index of each lap does separate stable from unstable (692 of 692), as the known Bott–Long theory, plus Krein signs of 19 confirmed stable orbits (the figure-eight is mixed). Second follow-up: the word's runs do not fix the mean index (held-out miss about 4%, 15 times the period rule's; stable orbits' fractional part not reached). | `topics/big-problems/three-body-conley/` | — |
-| Fermat | `topics/big-problems/fermat/` | [page](https://claude.ai/artifact/Q3GveFG3TjJSeqrYbXEouL) |
-| Fermat's Last Theorem in pieces | `topics/big-problems/fermat/` | [page](https://claude.ai/artifact/9wdazdAULhiQ32uXPpgKLa) |
+| Fermat | `topics/big-problems/fermat/` | [page](topics/big-problems/fermat/index.html) |
+| Fermat's Last Theorem in pieces | `topics/big-problems/fermat/` | [page](topics/big-problems/fermat/index.html) |
 | Tracking the Lean FLT project (Buzzard; futarchy-fi fork) | `topics/big-problems/flt-tracking/` | no page yet |
 | FLT leads checked in Lean with mathlib (Frey model minimal at every prime; split node = circle-operation law; torsion lemma) | `topics/big-problems/flt-tracking/lean/` | no page yet |
-| Fermat counterexample map (Wiles, Ribet, Mazur and genus steps are named assumptions in Lean, not proofs) | `topics/big-problems/fermat-counterexample-map/` | [page](https://claude.ai/artifact/G1nEFedgkjtv7X5ehD3ber) |
-| P vs NP: what can't work, and where the circle operation touches it | `topics/big-problems/p-vs-np/` | [page](https://claude.ai/artifact/FQr7rMChaa6ofsJV2WfDjs) |
-| Navier–Stokes | `topics/big-problems/navier-stokes/` | [page](https://claude.ai/artifact/SkJga4ih1vuxS5ozxeZefF) |
-| Navier–Stokes at each rung | `topics/big-problems/ns-rungs/` | [page](https://claude.ai/artifact/35PaQq5t56ZxNhHjKdq8pJ) |
-| Navier–Stokes across dimensions | `topics/big-problems/ns-continuum/` | [page](https://claude.ai/artifact/GBDAr2D6pBnyedGtWAG8Va) |
+| Fermat counterexample map (Wiles, Ribet, Mazur and genus steps are named assumptions in Lean, not proofs) | `topics/big-problems/fermat-counterexample-map/` | [page](topics/big-problems/fermat-counterexample-map/index.html) |
+| P vs NP: what can't work, and where the circle operation touches it | `topics/big-problems/p-vs-np/` | [page](topics/big-problems/p-vs-np/index.html) |
+| Navier–Stokes | `topics/big-problems/navier-stokes/` | [write-up](topics/big-problems/navier-stokes/README.md) |
+| Navier–Stokes at each rung | `topics/big-problems/ns-rungs/` | [page](topics/big-problems/ns-rungs/page/index.html) |
+| Navier–Stokes across dimensions | `topics/big-problems/ns-continuum/` | [page](topics/big-problems/ns-continuum/page/index.html) |
 
 ## Other branches and fields
 
@@ -228,13 +228,13 @@ Other branches and fields: the fourteen math branches, number theory, chemistry,
 | DRAFT: Liebig's minimum as the tropical stop of the rate knob (lead R5): one knob carries independent through additive to Liebig, with Liebig a reachable end; the old 17% gap closes as the knob runs. | `topics/branches/liebig-tropical/` | — |
 | DRAFT: history in Rulecraft: every rule a strength and a target; same-target rules fuse by k = −1, order splits the pull but not its total, best order sorts by target. Coupling: the clash graph counts the distinct histories (|χ(−1)|); two rules that read each other fall into five behaviours set by the loop product b·c. | `topics/branches/rulecraft-history/` | — |
 | DRAFT: Q#'s body, Adjoint and Controlled on our shapes. | `topics/branches/qsharp-functors/` | — |
-| Algebra atlas | `topics/branches/abstract-algebra/` | [page](https://claude.ai/artifact/DTBbDjwUepJAUmU9AQEAhV) |
-| Linear algebra | `topics/branches/linear-algebra/` | [page](https://claude.ai/artifact/6MmBPSMK179Q7ZRFTjz3L3) |
-| Calculus from the circle operation ∘₁ (called mult-add before 1.0) | `topics/branches/calculus/` | [page](https://claude.ai/artifact/VBRCmFrQVwQiXjMxZkY5SY) |
-| Toric geometry and the primes | `topics/branches/toric/` | [page](https://claude.ai/artifact/PV2A6FTHF98FTqBvHsCazZ) |
-| Topology (K-theory, Adams operations, Hopf invariant one) | `topics/branches/topology/` | [page](https://claude.ai/artifact/4Nb6GyQBxi8gDNdHbszA26) |
-| Statistics from the circle operation | `topics/branches/statistics/` | [page](https://claude.ai/artifact/FwYdFUqfFh4DEAjHMqNEsv) |
-| Information theory | `topics/branches/information-theory/` | [page](https://claude.ai/artifact/SBsWmduwSNADpPVbeRDq2v) |
+| Algebra atlas | `topics/branches/abstract-algebra/` | [page](topics/branches/abstract-algebra/index.html) |
+| Linear algebra | `topics/branches/linear-algebra/` | [page](topics/branches/linear-algebra/index.html) |
+| Calculus from the circle operation ∘₁ (called mult-add before 1.0) | `topics/branches/calculus/` | [page](topics/branches/calculus/index.html) |
+| Toric geometry and the primes | `topics/branches/toric/` | [page](topics/branches/toric/page.html) |
+| Topology (K-theory, Adams operations, Hopf invariant one) | `topics/branches/topology/` | [page](topics/branches/topology/index.html) |
+| Statistics from the circle operation | `topics/branches/statistics/` | [page](topics/branches/statistics/index.html) |
+| Information theory | `topics/branches/information-theory/` | [page](topics/branches/information-theory/index.html) |
 | Category theory | `topics/branches/category-theory/` | no page yet |
 | Combinatorics | `topics/branches/combinatorics/` | no page yet |
 | Complex analysis | `topics/branches/complex-analysis/` | no page yet |
@@ -244,49 +244,49 @@ Other branches and fields: the fourteen math branches, number theory, chemistry,
 | Game theory | `topics/branches/game-theory/` | no page yet |
 | Graph theory | `topics/branches/graph-theory/` | no page yet |
 | Groups and Lie theory | `topics/branches/groups-lie/` | no page yet |
-| Clifford's work, piece by piece, through the circle operation | `topics/branches/clifford/` | [page](https://claude.ai/artifact/NU8rLX3jBBeaojcq8g3hMW) |
+| Clifford's work, piece by piece, through the circle operation | `topics/branches/clifford/` | [page](topics/branches/clifford/index.html) |
 | Information theory, full branch | `topics/branches/information-theory-full/` | no page yet |
 | Knot theory | `topics/branches/knot-theory/` | no page yet |
 | Logic and sets | `topics/branches/logic-sets/` | no page yet |
 | Measure and probability | `topics/branches/measure-probability/` | no page yet |
 | Numerical analysis | `topics/branches/numerical-analysis/` | no page yet |
-| Elliptic curves lead | `topics/branches/elliptic/` | [page](https://claude.ai/artifact/JhsmEQaHNRhZ9t5Ph5RZ6y) |
-| The birth of a prime (Claude Doc) | `topics/branches/primes/` | [page](https://claude.ai/artifact/SisvRHEDreffPYfN8mD1ch) |
-| q across knots, primes, counting and physics | `topics/branches/q-across/` | [page](https://claude.ai/artifact/9AtexUZrzvsPfzSA7g91dL) |
+| Elliptic curves lead | `topics/branches/elliptic/` | [page](topics/branches/elliptic/page/index.html) |
+| The birth of a prime | `topics/branches/primes/` | [write-up](topics/branches/primes/README.md) |
+| q across knots, primes, counting and physics | `topics/branches/q-across/` | [page](topics/branches/q-across/page/index.html) |
 | Chemistry, all chapters (01 to 13) | `topics/branches/chemistry/` | no page yet |
-| 01 Quantum chemistry | `topics/branches/chemistry/01-quantum/` | [page](https://claude.ai/artifact/T7nq4VDeDLgZcdPFunvDXd) |
-| 02 Conservation of mass and charge | `topics/branches/chemistry/02-conservation/` | [page](https://claude.ai/artifact/KrZP1fbkBG53nNKvcz2kYt) |
-| 03 Periodic law | `topics/branches/chemistry/03-periodic/` | [page](https://claude.ai/artifact/1noQ3igMrH77b9bZ7ocL8y) |
-| 04 Bonding and valence | `topics/branches/chemistry/04-bonding/` | [page](https://claude.ai/artifact/N7zionN5F7ABGi86xAW1nE) |
-| 05 Stoichiometry and proportions | `topics/branches/chemistry/05-stoichiometry/` | [page](https://claude.ai/artifact/F6KLdvnVUQ2VUS4rMbscMj) |
-| 06 Gas laws | `topics/branches/chemistry/06-gas-laws/` | [page](https://claude.ai/artifact/VRTU1XGxbaxTzGT3yiB5TK) |
-| 07 Chemical thermodynamics (Gibbs) | `topics/branches/chemistry/07-gibbs/` | [page](https://claude.ai/artifact/Q14CAvSfgRNYMtd5Q36cwn) |
-| 08 Equilibrium and mass action | `topics/branches/chemistry/08-equilibrium/` | [page](https://claude.ai/artifact/6MZCz3kfVLy4fKRLwXTdNn) |
-| 09 Rates and Arrhenius | `topics/branches/chemistry/09-rates/` | [page](https://claude.ai/artifact/4bv4XrP5PCNSJEbJxqLSf4) |
-| 10 Electrochemistry and Nernst | `topics/branches/chemistry/10-electrochemistry/` | [page](https://claude.ai/artifact/YJyPaYuGYCdwEPPwFJohp5) |
-| 11 Acids and bases | `topics/branches/chemistry/11-acids-bases/` | [page](https://claude.ai/artifact/HD9Qo9wtMqhYCqyTuNPoW4) |
-| 12 Organic chemistry | `topics/branches/chemistry/12-organic/` | [page](https://claude.ai/artifact/1EZy9KmDV2Zne7xvHoCMRL) |
-| 13 Biochemistry | `topics/branches/chemistry/13-biochemistry/` | [page](https://claude.ai/artifact/SUDjpM1zrqnDHdBXeMJvXq) |
+| 01 Quantum chemistry | `topics/branches/chemistry/01-quantum/` | [page](topics/branches/chemistry/01-quantum/index.html) |
+| 02 Conservation of mass and charge | `topics/branches/chemistry/02-conservation/` | [page](topics/branches/chemistry/02-conservation/index.html) |
+| 03 Periodic law | `topics/branches/chemistry/03-periodic/` | [page](topics/branches/chemistry/03-periodic/index.html) |
+| 04 Bonding and valence | `topics/branches/chemistry/04-bonding/` | [page](topics/branches/chemistry/04-bonding/index.html) |
+| 05 Stoichiometry and proportions | `topics/branches/chemistry/05-stoichiometry/` | [page](topics/branches/chemistry/05-stoichiometry/index.html) |
+| 06 Gas laws | `topics/branches/chemistry/06-gas-laws/` | [page](topics/branches/chemistry/06-gas-laws/index.html) |
+| 07 Chemical thermodynamics (Gibbs) | `topics/branches/chemistry/07-gibbs/` | [page](topics/branches/chemistry/07-gibbs/index.html) |
+| 08 Equilibrium and mass action | `topics/branches/chemistry/08-equilibrium/` | [page](topics/branches/chemistry/08-equilibrium/index.html) |
+| 09 Rates and Arrhenius | `topics/branches/chemistry/09-rates/` | [page](topics/branches/chemistry/09-rates/index.html) |
+| 10 Electrochemistry and Nernst | `topics/branches/chemistry/10-electrochemistry/` | [page](topics/branches/chemistry/10-electrochemistry/index.html) |
+| 11 Acids and bases | `topics/branches/chemistry/11-acids-bases/` | [page](topics/branches/chemistry/11-acids-bases/index.html) |
+| 12 Organic chemistry | `topics/branches/chemistry/12-organic/` | [page](topics/branches/chemistry/12-organic/index.html) |
+| 13 Biochemistry | `topics/branches/chemistry/13-biochemistry/` | [page](topics/branches/chemistry/13-biochemistry/index.html) |
 | Biology, all chapters | `topics/branches/biology/` | no page yet |
-| 01 Molecular biology | `topics/branches/biology/01-molecular/` | [page](https://claude.ai/artifact/D4N4o6M3e7vRJuU5NkDpLh) |
-| 02 Metabolism | `topics/branches/biology/02-metabolism/` | [page](https://claude.ai/artifact/8sJ7P1mBE6PeqqNEDg7JhQ) |
-| 03 Cell biology | `topics/branches/biology/03-cell/` | [page](https://claude.ai/artifact/MD9HyXQFA5M5ai5okJdWEX) |
-| 04 Genetics | `topics/branches/biology/04-genetics/` | [page](https://claude.ai/artifact/AzdqcvaM3ScGG28kVTS4No) |
-| 05 Developmental biology | `topics/branches/biology/05-development/` | [page](https://claude.ai/artifact/898LXAfMTPjWoS3wg5crNY) |
-| 06 Physiology | `topics/branches/biology/06-physiology/` | [page](https://claude.ai/artifact/4tvsRPgwNeGVhqQWPTZkCw) |
-| 07 Neuroscience | `topics/branches/biology/07-neuroscience/` | [page](https://claude.ai/artifact/DU5rWsu5k7VxUHVPFGmTwt) |
-| 08 Evolution | `topics/branches/biology/08-evolution/` | [page](https://claude.ai/artifact/7Bp87asyNsREZjqMeKPWhT) |
-| 09 Population | `topics/branches/biology/09-population/` | [page](https://claude.ai/artifact/BsidfaottuXfA8RPPGDVgT) |
-| 10 Ecology | `topics/branches/biology/10-ecology/` | [page](https://claude.ai/artifact/Xw4bKkWgC9u7G2EsK7vnwW) |
-| 11 Behaviour | `topics/branches/biology/11-behaviour/` | [page](https://claude.ai/artifact/6fsetfzEB6Yq6FfPCzMZnA) |
+| 01 Molecular biology | `topics/branches/biology/01-molecular/` | [page](topics/branches/biology/01-molecular/index.html) |
+| 02 Metabolism | `topics/branches/biology/02-metabolism/` | [page](topics/branches/biology/02-metabolism/index.html) |
+| 03 Cell biology | `topics/branches/biology/03-cell/` | [page](topics/branches/biology/03-cell/index.html) |
+| 04 Genetics | `topics/branches/biology/04-genetics/` | [page](topics/branches/biology/04-genetics/index.html) |
+| 05 Developmental biology | `topics/branches/biology/05-development/` | [page](topics/branches/biology/05-development/index.html) |
+| 06 Physiology | `topics/branches/biology/06-physiology/` | [page](topics/branches/biology/06-physiology/index.html) |
+| 07 Neuroscience | `topics/branches/biology/07-neuroscience/` | [page](topics/branches/biology/07-neuroscience/index.html) |
+| 08 Evolution | `topics/branches/biology/08-evolution/` | [page](topics/branches/biology/08-evolution/index.html) |
+| 09 Population | `topics/branches/biology/09-population/` | [page](topics/branches/biology/09-population/index.html) |
+| 10 Ecology | `topics/branches/biology/10-ecology/` | [page](topics/branches/biology/10-ecology/index.html) |
+| 11 Behaviour | `topics/branches/biology/11-behaviour/` | [page](topics/branches/biology/11-behaviour/index.html) |
 | Biology Lean handoff notes (history: all 11 files are now in the library) | `topics/branches/biology/LEAN-HANDOFF.md` | — |
-| Photosynthesis | `topics/branches/photosynthesis/` | [page](https://claude.ai/artifact/Bed2mSeyhXJHP3eS8A2exN) |
-| Mirrored and reversed twists on photosynthesis | `topics/branches/photosynthesis-twists/` | [page](https://claude.ai/artifact/KvTeqUBzFEUjsKWWku9BBK) |
-| Actuarial | `topics/branches/actuarial/` | [page](https://claude.ai/artifact/AYgNMio88Y3VE9gtx11ipR) |
-| Consensus beyond proof of work | `topics/branches/consensus/` | [page](https://claude.ai/artifact/EmATd6vD1v9KBAYedm5p3b) |
-| Data center energy | `topics/branches/datacenter-energy/` | [page](https://claude.ai/artifact/EfcBMhVha47gSFvp1JZMSW) |
-| Economics and forecasting | `topics/branches/econ-forecasting/` | [page](https://claude.ai/artifact/BYsXUqrGcM7TR1k3mWRUB7) |
-| Rulecraft | `topics/branches/rulecraft/` | [page](https://claude.ai/artifact/LHvib7Q1KFLT22ZUHkwqYS) |
+| Photosynthesis | `topics/branches/photosynthesis/` | [write-up](topics/branches/photosynthesis/README.md) |
+| Mirrored and reversed twists on photosynthesis | `topics/branches/photosynthesis-twists/` | [page](topics/branches/photosynthesis-twists/index.html) |
+| Actuarial | `topics/branches/actuarial/` | [page](topics/branches/actuarial/index.html) |
+| Consensus beyond proof of work | `topics/branches/consensus/` | [page](topics/branches/consensus/index.html) |
+| Data center energy | `topics/branches/datacenter-energy/` | [page](topics/branches/datacenter-energy/index.html) |
+| Economics and forecasting | `topics/branches/econ-forecasting/` | [page](topics/branches/econ-forecasting/index.html) |
+| Rulecraft | `topics/branches/rulecraft/` | [page](topics/branches/rulecraft/index.html) |
 
 ## Maps, audits and reviews
 
@@ -300,8 +300,8 @@ Maps, audits and reviews: closed-lead reviews, known vs yours, naming, Mathlib, 
 | DRAFT: closed leads, looked at fresh from our own tools: three open (tunnelling as a hyperbolic triangle, elliptic functions one parameter off the plane dial, history as oriented area). | `topics/reviews/closed-leads-fresh-look/` | — |
 | DRAFT: new facts as levers. Every "not found in print" result tried against quantum gravity, then the Millennium problems; fuzzy monogamy is the one lead; the corner-sum threshold splits geometric from quantum states at five regions | `topics/reviews/new-facts-levers/` | — |
 | DRAFT: bridge survey: every place the theory lands on an established field (about 739 bridges, 20 fields). | `topics/reviews/bridge-survey/` | — |
-| Proof engine | `topics/reviews/proof-engine/` | [page](https://claude.ai/artifact/CZM59HVTwKMrK5Qnd7p2g9) |
-| Proof shape gallery | `topics/reviews/proof-gallery/` | [page](https://claude.ai/artifact/NWREn3Fbw1i5reUMrYaAXZ) |
+| Proof engine | `topics/reviews/proof-engine/` | [page](topics/reviews/proof-engine/index.html) |
+| Proof shape gallery | `topics/reviews/proof-gallery/` | [write-up](topics/reviews/proof-gallery/README.md) |
 | Proof complexity: proofs through the circle operation are not shorter (negative result; its Lean files are built in `lean-library-mathlib/`) | `topics/reviews/proof-complexity/` | — |
 | Mathlib port check: does the Mathlib version prove the same 1,750 theorems? (read side by side) | `topics/reviews/mathlib-port-check/` | no page |
 | Mathlib map: links from the core library to Mathlib's ring theory (circle operation, quasispectrum, Neumann series, Jacobson radical, Chebyshev S), 19 theorems, plus the Lee–Yang ℓp-ball band stated (not proved) and its p = 3 constants, shared core and near-zone reasoning proved, out to p = 8 (25 theorems), and the shape dials' face sets (4 theorems). Built by CI | `topics/reviews/mathlib-map/` | Mathlib map |
@@ -313,18 +313,18 @@ Maps, audits and reviews: closed-lead reviews, known vs yours, naming, Mathlib, 
 | Theory name: Affine Composition Theory, built on Fused Hyperoperation Algebra as its own layer (set Nov 26, `topics/reviews/theory-name/LAYERS.md`; final 1.0 name still to confirm, ROADMAP item 8); earlier interim name Hypercube Composition Theory | `topics/reviews/names-review/THEORY-NAME.md` | — |
 | DRAFT: a name for the whole theory, now that the cube is one shape among many | `topics/reviews/theory-name/` | — |
 
-## Pages with no folder here
+## Pages copied in from claude.ai
 
-Published pages whose work lives only on the page.
+These write-ups lived only on a page until Nov 29, 2026. Each now has its own folder, with the text copied word for word.
 
 | Topic | Folder | Page |
 |---|---|---|
-| Euler's identity (Claude Doc) | (page only) | [page](https://claude.ai/artifact/PwjUtELeuJQQbcx6vesXit) |
-| Circle-operation crawl map | (page only) | [page](https://claude.ai/artifact/PgWqA5hKzRKzWJDSr3FCBM) |
-| Unsolved problems through the circle-operation lens | (page only) | [page](https://claude.ai/artifact/FkH6Zb3JS7URmP7S46HWoz) |
-| Common PDEs | (page only) | [page](https://claude.ai/artifact/6LbCxRLB9aTtBAxzQcCiXt) |
-| Physical laws | (page only) | [page](https://claude.ai/artifact/DLhhZpKrY4FYYtAoaQxrQo) |
-| Nitrogen and the Three Sisters | (page only) | [page](https://claude.ai/artifact/CKd8YAk66brByG8FwZkG1f) |
+| Euler's identity | `topics/framework/euler-identity/` | [write-up](topics/framework/euler-identity/README.md) |
+| Circle-operation crawl map | `topics/reviews/crawl-map/` | [write-up](topics/reviews/crawl-map/README.md) |
+| Unsolved problems through the circle-operation lens | `topics/big-problems/unsolved-problems-lens/` | [write-up](topics/big-problems/unsolved-problems-lens/README.md) |
+| Common PDEs | `topics/physics/common-pdes/` | [write-up](topics/physics/common-pdes/README.md) |
+| Physical laws | `topics/physics/physical-laws/` | [write-up](topics/physics/physical-laws/README.md) |
+| Nitrogen and the Three Sisters | `topics/branches/nitrogen-three-sisters/` | [write-up](topics/branches/nitrogen-three-sisters/README.md) |
 
 ## Finished explorations
 
@@ -349,12 +349,12 @@ Work that was a draft and is now settled, its result positive or negative, with 
 | Riemann, a real physical model for the zeros under heat flow. The exact model isn't beads, it's shock waves: ζ's zeros under heat flow are the poles of a Burgers gas flow (Cole–Hopf), and a pair of zeros landing on the line is a front steepening into a shock. Beads match only on the wire (1/distance push: charged rods in oil, superconductor vortices); off the wire no energy-based force can match, since ζ's rule is the charge push mirrored in the wire. The threshold is a Hill radius, and half the zeros sit inside it. A picture, not a route to Λ = 0: all zeros on the line is the gas's unphysical sector. The Cole–Hopf link and pole dynamics are classical. 13 checks. | `topics/big-problems/riemann/physical-model/` | — |
 | Riemann: one hypothesis for the Lee–Yang p-ball rule and RH, and the real-rooted parent hunt. The unified statement is Newman's rewind constant Λ ≤ 0 (known); p-ball kernels sit below 0 where the rule holds, Riemann's Φ in [0, 0.2]; no real-rooted parent of Φ found among heat, factor, bath, three-level, antiderivative and multiplier parents. Not a lead. 18 checks. | `topics/big-problems/riemann/unified-hypothesis/` | `Topics/RiemannUnified` |
 | What the k^(m − 1) cube weighting is already called. It has a name in at least six fields (Sugeno's λ-measures, the multiplicative formal group law, the single-box Grothendieck polynomial, the weight-λ quasi-shuffle among them), so it is not ours. The useful find is a bridge: the flat coordinate log(1 + kx)/k is Hoffman's log map, so the time-ordered ∘ₖ is the weight-k quasi-shuffle algebra and the dial k is Yamamoto's t (multiple zeta values at k = 0, zeta-star values at k = 1). 17 checks. | `topics/framework/cube-weighting-names/` | — |
-| The dial map. Where the theory sits in the order of maths (sets, objects, arrows, universal properties, families), the seven dials and the 36 headline results each drives, sorted by how much of ∘ₖ each uses (21 use it itself, 6 the plane law or wider, 9 only the dial picture; height s now linked to seven of them), the benefits each backed by a proved or checked result, and how Rulecraft became a lead. The map now shows the seven primaries as hubs and the derived dials lighter, each joined to its primaries | `topics/framework/dial-map/` | [page](https://claude.ai/artifact/AxjGCrpGxdYSPsxbr2Q8yY) |
-| Dial audit. Which of the seven dials are fundamental: k, d, s, p, t are; r is odds plus one zoom; q is d × area or k = q − 1 unless put in by hand. Derived dials catalogued as a mixing table (DERIVED-DIALS.md, 21 derived dials by Nov 29, every dial labelled fundamental or derived). 37 checks; DialAudit.lean (9 theorems) | `topics/framework/dial-audit/` | [page](https://claude.ai/artifact/6poHjyoQQHuqm3kmLEXWRK) |
+| The dial map. Where the theory sits in the order of maths (sets, objects, arrows, universal properties, families), the seven dials and the 36 headline results each drives, sorted by how much of ∘ₖ each uses (21 use it itself, 6 the plane law or wider, 9 only the dial picture; height s now linked to seven of them), the benefits each backed by a proved or checked result, and how Rulecraft became a lead. The map now shows the seven primaries as hubs and the derived dials lighter, each joined to its primaries | `topics/framework/dial-map/` | [write-up](topics/framework/dial-map/README.md) |
+| Dial audit. Which of the seven dials are fundamental: k, d, s, p, t are; r is odds plus one zoom; q is d × area or k = q − 1 unless put in by hand. Derived dials catalogued as a mixing table (DERIVED-DIALS.md, 21 derived dials by Nov 29, every dial labelled fundamental or derived). 37 checks; DialAudit.lean (9 theorems) | `topics/framework/dial-audit/` | [write-up](topics/framework/dial-audit/README.md) |
 | Fractional steps of the height flow: only whole steps stay real chances. | `topics/framework/fractional-steps/` | — |
 | Parabolic fingerprints: where the rung step's exact fingerprint shows up. | `topics/framework/parabolic-fingerprints/` | — |
 | Dial catalog. The 65 law groups every dial survey sorts, and the shared page builder | `topics/framework/dial-catalog/` | — |
 | Order-dial (q) survey. Binomial to q-binomial; face weights q^area; no special point beyond the roots of unity | `topics/framework/order-dial-survey/` | — |
 | The hyperoperation ladder, made complete: rung n is Goodstein's H_n read through x ↦ 1 + x; every law at every rung proved in Lean (80 theorems, giant rungs by remainders mod 7); fractional heights are a different, commutative ladder meeting it only at a + b + ab. | `topics/framework/hyperoperation-ladder/` | — |
-| One affine sphere for both plane dials: x² + kxy + dy² + w² = y is an affine sphere for every (k, d), H = 2^(3/2)(d − k²/4). | `topics/shapes/affine-sphere/` | [page](https://claude.ai/artifact/WWHeXcS3M5kVgQ94WRaNM3) |
+| One affine sphere for both plane dials: x² + kxy + dy² + w² = y is an affine sphere for every (k, d), H = 2^(3/2)(d − k²/4). | `topics/shapes/affine-sphere/` | [page](topics/shapes/affine-sphere/index.html) |
 | The polishing step: a cheap refinement after every number search, and what it changed. | `topics/reviews/polish-audit/` | — |

@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (⊕, fused, rung, wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Page: https://claude.ai/artifact/L31drHBF2SgMgC6hCCg9EE
+Page: [index.html](index.html)
 
 **DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
 Asked for by Brennan: "I'd like similar surveys for the other dials as well", the same survey as the shape-dial one ("a

@@ -1,6 +1,6 @@
 # Algebra atlas
 
-Published page: [page](https://claude.ai/artifact/DTBbDjwUepJAUmU9AQEAhV)
+Page: [index.html](index.html), a copy you can open in a browser.
 
 Start with [index.html](index.html), [NOTES.md](NOTES.md) in this folder.
 

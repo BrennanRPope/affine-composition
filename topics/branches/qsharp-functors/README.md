@@ -376,5 +376,5 @@ The other checks compare exact identities and already agree to about 1e-15, so p
 - M. Amy, D. Maslov, M. Mosca, "Polynomial-time T-depth optimization of Clifford+T circuits via matroid partitioning", 2014 (phase polynomials, phase folding).
 - Microsoft, Q# language documentation: functors Adjoint and Controlled, specializations `adjoint invert`, `adjoint self`, `controlled distribute`.
 
-Page: https://claude.ai/artifact/VeVmLnshwkAUSvqFcvXof4 (slug e7fc20f4-1f9e-4a5e-bdfa-fffe89815177, version 1795656952-2106).
+Page: [index.html](index.html) (slug e7fc20f4-1f9e-4a5e-bdfa-fffe89815177, version 1795656952-2106).
 Not yet pushed to the repo (BrennanRPope/fused-hyperoperation-algebra): the repo thread does that.

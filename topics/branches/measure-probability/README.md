@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (mult-add, wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Page: index.html (self-contained). Checks: checks.py → checks_output.txt (38/38 pass). Lean: lean/MeasureProbability.lean (36 theorems, compiles clean), lean/README.md.
+Page: [index.html](index.html) (self-contained). Checks: checks.py → checks_output.txt (38/38 pass). Lean: lean/MeasureProbability.lean (36 theorems, compiles clean), lean/README.md.
 
 ## Findings
 - Sugeno's λ-measure (1974), μ(A∪B) = μA + μB + λμAμB for disjoint sets, is the dial with k = λ. Known.
@@ -17,4 +17,4 @@ Page: index.html (self-contained). Checks: checks.py → checks_output.txt (38/3
 ## Verdict
 A small lead: the dial has a named home in measure theory (λ-measures). Next step worth taking: Choquet integrals against bent landscape measures (e.g. the tangent measure μ = tan(πP/4)) and whether they reproduce known aggregation rules. No new probability predicted.
 
-Earlier pages cited, not redone: statistics (FwYdFUqfFh4DEAjHMqNEsv), information theory (SBsWmduwSNADpPVbeRDq2v), actuarial (AYgNMio88Y3VE9gtx11ipR), q (9AtexUZrzvsPfzSA7g91dL).
+Earlier pages cited, not redone: statistics ([page copy](../statistics/index.html)), information theory ([page copy](../information-theory/index.html)), actuarial ([page copy](../actuarial/index.html)), q ([page copy](../q-across/page/index.html)).

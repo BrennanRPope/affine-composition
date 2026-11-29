@@ -16,4 +16,4 @@ Findings
 - Ihara zeta: Bass formula verified; no structure beyond the Euler product. Dropped.
 
 Verdict: lead worth following: the diamond lattice on the landscape (zero sets / Julia sets of t -> F_{Q-2,1-Q}(t^2,t^2) as Q slides; test the Beraha values from the Lee-Yang page).
-Links used: statistics FwYdFUqfFh4DEAjHMqNEsv, relativity S2RVDVVQWR4UAQVtmDQQMq, Lee-Yang UQQzmkzekxe2hL4m8F8NQL.
+Links used: statistics [page copy](../statistics/index.html), relativity [page copy](../../physics/relativity/index.html), Lee-Yang [page copy](../../physics/lee-yang/page/index.html).

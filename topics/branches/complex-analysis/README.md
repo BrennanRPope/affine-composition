@@ -34,5 +34,5 @@ No new mathematical lead: this is the group of nonzero complex numbers seen thro
 project a sure geometric footing (the wall is a genuine puncture). One thread with content: the rung step's ripple a1, which
 measures how far fractional rungs are from one analytic flow; worth following only if a canonical half rung is wanted (none exists).
 
-Links used: Lee–Yang UQQzmkzekxe2hL4m8F8NQL, linear algebra 6MmBPSMK179Q7ZRFTjz3L3, fractional rungs section on NS page
-35PaQq5t56ZxNhHjKdq8pJ, calculus VBRCmFrQVwQiXjMxZkY5SY, elliptic JhsmEQaHNRhZ9t5Ph5RZ6y.
+Links used: Lee–Yang [page copy](../../physics/lee-yang/page/index.html), linear algebra [page copy](../linear-algebra/index.html), fractional rungs section on NS page
+[page copy](../../big-problems/ns-rungs/page/index.html), calculus [page copy](../calculus/index.html), elliptic [page copy](../elliptic/page/index.html).

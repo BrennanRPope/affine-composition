@@ -82,7 +82,7 @@ ul{padding-left:20px}
 <h2>The log of the lift turns the spin into a slide, and the wall is the branch point</h2>
 <p>Take L(z) = log(1 + z). Then L(z ∘₁ w) = L(z) + L(w), up to a whole number of turns 2πi. The way back is E(w) = e^w − 1, one step of the rung flow: it sends straight lines to the polar web about the wall. Vertical lines become circles round −1, horizontal lines become rays out of −1, and a climb of 2π up the strip is one full trip round the wall, landing back where it started (E(2πi) = 0).</p>
 <p>So log(1 + z) has its branch point at the wall, not at 0. A loop round 0 that misses −1 changes nothing; any loop round −1 adds 2πi. The colour picture shows it: hue is the angle seen from the wall, and every hue meets at −1.</p>
-<p>On the circle |1 + z| = 1, which passes through 0 with its centre on the wall, the circle operation just adds angles. That circle is the k = 1 rotation condition 2x + x² + y² = 0 from the <a href="https://claude.ai/artifact/6MmBPSMK179Q7ZRFTjz3L3">linear algebra page</a>.</p>
+<p>On the circle |1 + z| = 1, which passes through 0 with its centre on the wall, the circle operation just adds angles. That circle is the k = 1 rotation condition 2x + x² + y² = 0 from the <a href="../linear-algebra/index.html">linear algebra page</a>.</p>
 </div>
 <div class="panel"><div class="fig2" id="strip" style="min-height:420px"></div>
 <p class="small">Left: the w strip, a grid of plain addition. Right: its image under e^w − 1 over the phase colouring of 1 + z. Each coloured line on the left lands on the matching line on the right.</p></div>
@@ -120,7 +120,7 @@ ul{padding-left:20px}
 <h2>The rung step e^z − 1 has a parabolic flower, and its two rulers disagree by a ripple</h2>
 <p>E(z) = e^z − 1 fixes 0 with slope exactly 1. In the complex plane that makes a Leau–Fatou flower with one attracting petal on the left (forward orbits creep into 0 like −2/n) and one repelling petal on the right (backward orbits, log(1 + z), creep in like 2/n).</p>
 <p>Each petal has its own Abel ruler α, with α(E(z)) = α(z) + 1, and both start α(z) = −2/z + (1/3)·log z − z/36 + z²/540 + …. Where the petals overlap, above and below 0, the two rulers differ by a ripple a₁·e^(2πiw) with <b>a₁ ≈ 10.7488 + 63.2463i</b> (|a₁| ≈ 64.15), dying like e^(−2π·Im w) as you move toward 0.</p>
-<p>Because the ripple is not zero, no single analytic fractional rung E^t lives on a whole neighbourhood of 0: every fractional rung is built petal by petal and the two sides glue smoothly but not analytically. This is the complex reason behind the divergence of the half-rung series that the <a href="https://claude.ai/artifact/35PaQq5t56ZxNhHjKdq8pJ">fractional rungs section</a> checked (Baker 1958; Écalle and Voronin around 1981).</p>
+<p>Because the ripple is not zero, no single analytic fractional rung E^t lives on a whole neighbourhood of 0: every fractional rung is built petal by petal and the two sides glue smoothly but not analytically. This is the complex reason behind the divergence of the half-rung series that the <a href="../../big-problems/ns-rungs/page/index.html">fractional rungs section</a> checked (Baker 1958; Écalle and Voronin around 1981).</p>
 </div>
 <div>
 <div class="panel"><div class="fig2" id="flower"></div><p class="small">Teal: forward orbits of e^z − 1. Amber: orbits of its inverse log(1 + z). Both crowd into 0, from opposite sides.</p></div>
@@ -138,7 +138,7 @@ ul{padding-left:20px}
 <div class="eq">sin(πz)/(πz) − 1 = (−z²) ∘₁ (−z²/4) ∘₁ (−z²/9) ∘₁ …</div>
 <p>Its zeros are the points where one piece lands on the wall, −z²/n² = −1, that is z = ±n. Weierstrass's product for 1/Γ is the same with pieces (1 + z/n)e^(−z/n) − 1, which hit the wall at z = −n, the poles of Γ.</p>
 <p>The fold converges when Σ|aₙ| does, because |a₁ ∘₁ … ∘₁ aₙ| ≤ |a₁| ∘₁ … ∘₁ |aₙ| (proved in Lean). A merely convergent Σaₙ is not enough: aₙ = (−1)ⁿ/√n sums fine, yet its product sinks to 0, because the corner terms aₙ²/2 pile up.</p>
-<p>The argument principle counts wall hits too. The output-lifted derivative f′/(1 + f) of the <a href="https://claude.ai/artifact/VBRCmFrQVwQiXjMxZkY5SY">calculus page</a>, integrated round a loop and divided by 2πi, is the number of times f hits −1 inside. Round |z| = 3.5 the sine fold gives 6; e^z − 1 gives 0, because it never reaches the wall.</p>
+<p>The argument principle counts wall hits too. The output-lifted derivative f′/(1 + f) of the <a href="../calculus/index.html">calculus page</a>, integrated round a loop and divided by 2πi, is the number of times f hits −1 inside. Round |z| = 3.5 the sine fold gives 6; e^z − 1 gives 0, because it never reaches the wall.</p>
 </div>
 </div>
 </section>
@@ -147,11 +147,11 @@ ul{padding-left:20px}
 <div class="wrap cols">
 <div>
 <h2>Lee–Yang zeros are wall hits on the dial</h2>
-<p>The <a href="https://claude.ai/artifact/UQQzmkzekxe2hL4m8F8NQL">Lee–Yang page</a> already followed this to physics: the zeros of a dial gas's partition function, where 1 + (fold) vanishes, fill arcs that start at the wall. Nothing is repeated here; the counting tool above (winding round the wall) is the same one.</p>
+<p>The <a href="../../physics/lee-yang/page/index.html">Lee–Yang page</a> already followed this to physics: the zeros of a dial gas's partition function, where 1 + (fold) vanishes, fill arcs that start at the wall. Nothing is repeated here; the counting tool above (winding round the wall) is the same one.</p>
 </div>
 <div>
 <h2>Glue the punctured plane and you get the elliptic page's torus</h2>
-<p>Remove the wall and the circle operation on what is left is the group of nonzero complex numbers. The log of the lift unrolls it to a cylinder of period 2πi; gluing 1 + a to q(1 + a) folds the cylinder into a torus, the Tate curve of the <a href="https://claude.ai/artifact/JhsmEQaHNRhZ9t5Ph5RZ6y">elliptic page</a>. The gluing respects the circle operation (proved), so the torus inherits the law.</p>
+<p>Remove the wall and the circle operation on what is left is the group of nonzero complex numbers. The log of the lift unrolls it to a cylinder of period 2πi; gluing 1 + a to q(1 + a) folds the cylinder into a torus, the Tate curve of the <a href="../elliptic/page/index.html">elliptic page</a>. The gluing respects the circle operation (proved), so the torus inherits the law.</p>
 </div>
 </div>
 </section>

@@ -11,7 +11,7 @@ scipy and matplotlib were installed afterwards (pip, in the sandbox) to rerun th
 - All 66 orbits closed exactly by Newton on the half-lap mirror condition, Taylor integrator in 34-digit arithmetic:
   26 to 32 correct digits (median 29), 10 min wall on 4 cores. No period or turn changed (max ΔT 2.5e-8).
 - Re-reading loop words at finer sampling corrected 11 words: 60 orbits now in Li–Liao's 695-family list, 6 not (was 57 / 9).
-- Page republished: https://claude.ai/artifact/2r1nsFubhVsJ1dsEenDwsi (section 9, Figures 10b, 12, 13; Figures 9 and 10
+- Page republished (its write-up is [three-body/README.md](../../big-problems/three-body/README.md), section 9; Figures 10b, 12, 13; Figures 9 and 10
   redrawn from the polished orbits and re-read words by `polish/fig10_redraw.py`).
 
 ## Other folders (polish.py + polish_output.txt in each)

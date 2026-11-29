@@ -1,6 +1,6 @@
 # The landscape from the simplest laws up
 
-Published page: [page](https://claude.ai/artifact/KjLF8S4j6DKkgUL5bUrNr9)
+Page: [index.html](index.html), a copy you can open in a browser.
 
 Start with [index.html](index.html) in this folder.
 

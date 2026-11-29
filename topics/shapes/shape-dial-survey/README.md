@@ -4,7 +4,7 @@
 
 **DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
 Asked for by Brennan: "a survey of all of our laws that we've proven to see if the shape dial is able to move from one to
-another, not just these 2, but really all of them." Then: "add a polishing step to all of our methods, as long as it
+another, not just these two, but really all of them." Then: "add a polishing step to all of our methods, as long as it
 doesn't take too much effort from the computer."
 Builds on `simplex/` (section 7, the round-to-triangle dial) and `polar-recast/` (the right shape for each family) and does
 not repeat them. Checks: `checks.py` → `checks_output.txt`, **46 of 46 pass** (numpy, scipy, mpmath), including 6 polish

@@ -3,8 +3,8 @@
 > **Names:** some words or symbols on this page (fused) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
 **DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
-Asked for by Brennan on a call, after the hypersphere pass found Newton's orbits are great circles on S³: "Now that just made me think of the three-body problem." He said yes to checking whether the special three-body solutions keep a piece
-of the 3-sphere picture, and added: "I'm wondering if there's a way to find other orbits by looking for a minimum of some sort."
+Asked for by Brennan on a call, after the hypersphere pass found Newton's orbits are great circles on S³: "That just made me think of the three-body problem." He said yes to checking whether the special three-body solutions keep a piece
+of the 3-sphere picture, and added: "I wonder if there's a way to find other orbits by looking for a minimum of some sort."
 
 Builds on `hypersphere/` (Kepler orbits as great circles, the plane dial as 1/radius²) and `precession/` (the swap rule:
 turn = dial × enclosed area). Checks: `checks.py` → `checks_output.txt`, **23 of 23 pass** (E1 and E2d there report the first reading, 57 listed and 9 not; the polished reading in section 9 is 60 and 6) (numpy, scipy; the C integrator

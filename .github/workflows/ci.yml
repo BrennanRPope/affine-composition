@@ -45,7 +45,7 @@ jobs:
       - name: Theorem list is current
         run: |
           if ! cmp -s lean-library/build/theorems.tsv lean-library/theorems.tsv; then
-            echo "lean-library/theorems.tsv is out of date: copy build/theorems.tsv over it and run python3 tools/theorems_md.py." >&2
+            echo "lean-library/theorems.tsv is out of date: copy build/theorems.tsv over it and run (cd lean-library && python3 tools/theorems_md.py)." >&2
             exit 1
           fi
 

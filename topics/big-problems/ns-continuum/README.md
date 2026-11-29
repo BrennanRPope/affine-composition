@@ -1,5 +1,5 @@
 # Navier–Stokes across dimensions
 
-Published page: [page](https://claude.ai/artifact/GBDAr2D6pBnyedGtWAG8Va)
+Page: [page/index.html](page/index.html), a copy you can open in a browser.
 
 Listed in [INDEX.md](../../../INDEX.md) under Big open problems.

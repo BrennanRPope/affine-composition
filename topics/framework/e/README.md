@@ -1,6 +1,6 @@
 # e from the circle operation
 
-Published page: [page](https://claude.ai/artifact/TBpb2hxxUxQsFwASbnAx65)
+Page: [index.html](index.html), a copy you can open in a browser.
 
 Start with [index.html](index.html) in this folder.
 

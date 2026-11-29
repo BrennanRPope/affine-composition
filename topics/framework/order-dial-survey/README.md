@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (fused, twist, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Page: https://claude.ai/artifact/248QgzrTTc2ZUfr2qZWoxy
+Page: [index.html](index.html)
 
 *Nov 26 2026.* Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan:
 "I'd like similar surveys for the other dials as well", after the shape-dial survey ("a survey of all of our laws that

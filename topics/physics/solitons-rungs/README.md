@@ -1,5 +1,5 @@
 # Solitons on the rungs
 
-Published page: [page](https://claude.ai/artifact/5yXzCgEwC2jY5y6LkFCUXJ)
+Page: [page/index.html](page/index.html), a copy you can open in a browser.
 
 Listed in [INDEX.md](../../../INDEX.md) under Physics bridges.

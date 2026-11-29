@@ -4,7 +4,7 @@
 
 Task: "Find a fractional power set for any in-between rung" (Brennan's ask: half as a first test, really a family P^t for all t, P^s∘P^t = P^{s+t}, P^1 = P, by size). Also maps grades of the axiom of choice against candidate levers (rung, q, twist, flow position, symmetry group).
 
-Page: published as an artifact (see docs/PAGES-INDEX.md, "fractional power set"); source index.html here.
+Page: [index.html](index.html), a copy you can open in a browser.
 
 ## Files
 - checks.py / checks_output.txt: 18 of 18 pass. Pure Python (fractions), no libraries.

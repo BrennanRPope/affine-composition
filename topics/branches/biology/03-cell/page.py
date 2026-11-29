@@ -48,7 +48,7 @@ sources=[
 ("Chou and Talalay 1984, Quantitative analysis of dose-effect relationships, Adv. Enzyme Regul. 22:27",None),
 ("Sørensen, Cedergreen, Skovgaard and Streibig 2007, An isobole-based statistical model and test for synergism/antagonism in binary mixture toxicity experiments, Environ. Ecol. Stat. 14:383",None),
 ("Data: drc package data sets glymet, acidiq and mecter (via Rdatasets)","https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/drc/acidiq.csv"),
-("Metabolism page in this series","https://claude.ai/artifact/8sJ7P1mBE6PeqqNEDg7JhQ"),
+("Metabolism page in this series","../02-metabolism/index.html"),
 ],
 footnote="Which compound the data sets' percentage column refers to is not stated in the documentation I read, so the figure labels give the mixing ratio only. α is symmetric in the two compounds, so the fitted values do not depend on that labelling. Polish (Nov 26): the 95% ranges had been read off a grid with steps of 0.05; solving for where the likelihood profile crosses the 5% line moved their ends to −0.76 to 0.46, −0.99 to −0.83 and −1.00 to −0.77 (before −0.75 to 0.45, −0.95 to −0.85, −1.00 to −0.80). Rerunning every fit to 1e-14 moved each α by less than 0.0001 and left the p-values unchanged at the quoted digits; the plateau check moves acifluorfen + diquat by 0.012 rather than 0.01. About 65 s in all. The verdicts are unchanged. The figure's range bars now show the polished ranges.",
 )

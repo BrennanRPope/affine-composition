@@ -16,4 +16,4 @@ Findings
 - Fractional rungs are not counts: P_3 < 0 on (0, 1/3), the half rung has a 0 x^4 and negative x^6 coefficient, t = 3/2 turns negative at n = 16 (checked exactly). Consistent with Baker 1958 (divergence).
 
 Verdict: no lead worth following inside combinatorics (standard generating-function toolkit seen through the lift). One firm fact for the rung work: whole rungs mean depth of nesting; fractional rungs are only interpolation.
-Links used: statistics FwYdFUqfFh4DEAjHMqNEsv, q 9AtexUZrzvsPfzSA7g91dL.
+Links used: statistics [page copy](../statistics/index.html), q [page copy](../q-across/page/index.html).

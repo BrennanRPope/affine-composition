@@ -263,11 +263,15 @@ def main():
     pooled = [s for s in scripts if s.resolve() not in alone]
     later = [s for s in scripts if s.resolve() in alone]
     results = []
+    missing = {}
 
     def report(script, ok, note, dt):
         rel = script.relative_to(ROOT)
         print(f"{'PASS' if ok else 'FAIL'}  {rel}  ({dt:.0f}s)  {note}", flush=True)
         results.append(ok)
+        if not ok:
+            for mod in re.findall(r"No module named '([A-Za-z0-9_]+)", note):
+                missing[mod] = missing.get(mod, 0) + 1
 
     with cf.ThreadPoolExecutor(a.jobs) as ex:
         for r in ex.map(run, pooled):
@@ -277,6 +281,12 @@ def main():
         report(*run_one(s, a.timeout, stale_ids.get(s.resolve(), ()), cap_threads=False))
     bad = results.count(False)
     print(f"\n{len(results) - bad} of {len(results)} check scripts pass.")
+    if missing:
+        # Say plainly when failures are a missing library, not the maths (docs/SETUP.md).
+        names = ", ".join(sorted(missing))
+        print(f"{sum(missing.values())} of the failures are a missing Python module ({names}), not a failed check. "
+              "Install the check libraries with: python3 -m pip install -r tools/requirements-checks.txt "
+              "(see docs/SETUP.md).")
     sys.exit(1 if bad else 0)
 
 

@@ -2,9 +2,9 @@
 
 > **Names:** some words or symbols on this page (rung, wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Nov 25, 2026. Asked for by Brennan: "and then Navier–Stokes: how close are we on that?", then "I want to look for math that has the same shape: not necessarily an identical underlying mechanic, just the same shape", and
+Nov 25, 2026. Asked for by Brennan: "And then Navier–Stokes: how close are we on that?", then "I want to look for math that has the same shape, not necessarily an identical underlying mechanic, just the same shape", and
 then "I want to add spacetime as a turbulent flow to that same effort." Background from his
-voice call: "I'm wondering if entanglement might be the key to unlocking Navier–Stokes", and "maybe spacetime is a turbulent flow."
+voice call: "I'm wondering if entanglement might be the key to unlocking Navier–Stokes", and "Maybe spacetime is a turbulent flow."
 
 Checks: `checks.py` → `checks_output.txt` (**17 of 17 pass**, numpy only) → `results.json`. Pictures: `figures.py` →
 `figures/`. DRAFT: everything below is known work unless marked **ours**, and the "ours" items are readings, checks and

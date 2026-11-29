@@ -10,7 +10,7 @@ every dial k ≠ 0 is the same monoid; the walls an element meets as the dial tu
 quasispectrum, flipped by λ ↦ −1/λ; and the Jacobson radical is exactly the elements that never meet
 a wall at any dial.
 
-Page: see `docs/PAGES-INDEX.md` ("Mathlib map").
+Page: [page/index.html](page/index.html), a copy you can open in a browser.
 
 ## Files
 

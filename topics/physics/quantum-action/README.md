@@ -2,9 +2,9 @@
 
 > **Names:** some words or symbols on this page (⊕) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Nov 26, 2026. Asked for by Brennan on a voice call: "let's do a deep dive in the concept of action and see how we can model
-it using any of these shapes, basically our entire model, and see if there's any way to get a clearer picture of what
-action really is." He then asked to call it **quantum action** and to fold in quantum gravity ("I'm wondering if action minimization might yield a theory of quantum gravity"). Checks: `checks.py` → `checks_output.txt`, **27/27 pass**
+Nov 26, 2026. Asked for by Brennan on a voice call: "Let's do a deep dive into the concept of action and see how we can model
+it with these shapes, really our entire model, and whether we can get a clearer picture of what
+action really is." He then asked to call it **quantum action** and to fold in quantum gravity ("I wonder if action minimization might yield a theory of quantum gravity"). Checks: `checks.py` → `checks_output.txt`, **27/27 pass**
 (numpy, scipy, sympy, mpmath). Lean: `lean/QuantumAction.lean`, 18 theorems plus 2 ext lemmas, **compiled into the library as `Topics/QuantumAction` on Nov 26** (it was written with no Lean toolchain in
 this session); every identity in it is checked by `lean_identities_check.py` (10/10). Pictures: `figures.py` → `figures/`.
 

@@ -1,5 +1,5 @@
 # Linear algebra from the circle operation (Nov 25, 2026)
-Page: https://claude.ai/artifact/6MmBPSMK179Q7ZRFTjz3L3 (slug 2b63cb86-ecf4-43fb-bbfe-a127715d93e0, version 1795589645-7228)
+Page: [index.html](index.html) (slug 2b63cb86-ecf4-43fb-bbfe-a127715d93e0, version 1795589645-7228)
 - checks.py: 37/37 pass (checks_output.txt)
 - lean/LinearAlgebra.lean: 51 theorems, core Lean style, NOT COMPILED (no toolchain in the writing session).
   Fold in as FusedAlgebra/Topics/LinearAlgebra.lean. Heaviest proof: M3.det_mul (grind, maxHeartbeats 2000000).

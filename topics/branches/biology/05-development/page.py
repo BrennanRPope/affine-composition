@@ -39,7 +39,7 @@ checks="12 of 12 pass",
 sources=[
 ("Richards 1959, A flexible growth function for empirical use, J. Exp. Bot. 10:290",None),
 ("Data: Soybean (nlme), Loblolly and Orange (R datasets), via Rdatasets","https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/Loblolly.csv"),
-("Metabolism page in this series (saturation as the inverse)","https://claude.ai/artifact/8sJ7P1mBE6PeqqNEDg7JhQ"),
+("Metabolism page in this series (saturation as the inverse)","../02-metabolism/index.html"),
 ],
 footnote="Fits are ordinary least squares on pooled data with three free parameters plus ν; p-values compare a fixed-ν fit against the free one with an F test. A mixed-effects fit per individual would be the careful version.",
 )

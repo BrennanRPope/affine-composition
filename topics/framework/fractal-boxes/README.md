@@ -4,7 +4,7 @@
 
 Task: Brennan's yes on the voice call to "Should I look into whether fractal boxes give a consistent fractional power set?" Background: the circle-operation box with sides 1+a, 1+b, ... has 2^n corner pieces, one per subset ("the tesseract is a picture of a power set"). Option tested: a box of fractional dimension D, with 2^D corner pieces. Picture-led write-up at his request ("if I have more pictures to look at, I can help").
 
-Page: https://claude.ai/artifact/NbFUcWVphAGGNvhug8XvwS (source index.html here; build_page.py inlines the SVG plates).
+Page: [index.html](index.html) (source index.html here; build_page.py inlines the SVG plates).
 
 ## Result in plain words
 A box of half a dimension does have √2 corner pieces in an exact sense, and two of them join into a stick. But that is the joining half we already had (dial √2 − 1). It can't make the iterating half: the shape isn't unique, a shape's own power set needs a half-exponential, and at infinity every fractal has the same number of points (P(ℕ)), so it can't reach the choice-free open lead. Verdict: no new lead; it closes the fractal route with clear reasons.
@@ -28,7 +28,6 @@ Joining yes; iterating no; canonical number yes, canonical shape no; fits the ci
 ## For the repo thread (push to BrennanRPope/fused-hyperoperation-algebra)
 - whole folder math-theory/fractal-boxes/ (README.md, checks.py, checks_output.txt, figures.py, figures/*.svg, build_page.py, index.html, lean/FractalBoxes.lean)
 - lean-library: FusedAlgebra/Topics/FractalBoxes.lean, build.sh, FusedAlgebra.lean, README.md, theorems.tsv
-- docs/PAGES-INDEX.md (new line "fractal boxes")
 - README catalog: no line added. Everything here is known math; it closes a route but isn't a new result.
 
 ## Sources

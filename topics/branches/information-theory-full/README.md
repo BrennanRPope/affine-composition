@@ -2,9 +2,9 @@
 
 > **Names:** some words or symbols on this page (rung, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-Page: index.html (self-contained). Checks: checks.py → checks_output.txt (28/28 pass). Lean: lean/InformationFull.lean (31 theorems, compiles clean), lean/README.md.
+Page: [index.html](index.html) (self-contained). Checks: checks.py → checks_output.txt (28/28 pass). Lean: lean/InformationFull.lean (31 theorems, compiles clean), lean/README.md.
 
-Builds on math-theory/information-theory/ (page SBsWmduwSNADpPVbeRDq2v, InfoFused.lean), entropy-noise (1To24w7SazEuaE5Pjsj4YM), quantum-noise (X6u4iNGch19w41ioqJ5VoW), thermodynamics (SKKLwKiEg4nyYGfrw32sp5), q (9AtexUZrzvsPfzSA7g91dL), and the measure-probability page of this pass (its E[X ∘ₖ Y] = EX ∘ₖ EY engine).
+Builds on math-theory/information-theory/ ([page copy](../information-theory/index.html), InfoFused.lean), entropy-noise ([page copy](../../physics/entropy-noise/index.html)), quantum-noise ([page copy](../../physics/quantum-noise/index.html)), thermodynamics ([page copy](../../physics/thermodynamics/index.html)), q ([page copy](../q-across/page/index.html)), and the measure-probability page of this pass (its E[X ∘ₖ Y] = EX ∘ₖ EY engine).
 
 ## Findings
 - Grafting a D-ary decision tree onto every leaf of another composes question counts by the dial with k = D − 1; leaves are the lift; the depth-n complete tree asks [n]_D questions (q = D). Counts classical; reading ours. Binary case proved on real trees in Lean.

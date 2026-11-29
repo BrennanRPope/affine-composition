@@ -37,7 +37,7 @@ sources=[
 ("Skalski and Gilliam 2001, Functional responses with predator interference: viable alternatives to the Holling type II model, Ecology 82:3083",None),
 ("Crowley and Martin 1989, Functional responses and interference within and between year classes of a dragonfly population, J. N. Am. Benthol. Soc. 8:211",None),
 ("Jost 2006, Entropy and diversity, Oikos 113:363",None),
-("Cell biology page in this series (drug-combination nulls)","https://claude.ai/artifact/MD9HyXQFA5M5ai5okJdWEX"),
+("Cell biology page in this series (drug-combination nulls)","../03-cell/index.html"),
 ],
 footnote="All feeding data on this page are simulated; the noise levels (10% and 25%) are my assumptions, not taken from experiments. The descriptions of Beddington–DeAngelis and Crowley–Martin, and Skalski and Gilliam's finding, come from a web search; the other citations are from memory.",
 )

@@ -1,6 +1,6 @@
 # q across knots, primes, counting and physics (Nov 25, 2026)
 
-Page: https://claude.ai/artifact/9AtexUZrzvsPfzSA7g91dL
+Page: [page/index.html](page/index.html)
 
 - lean/QDial.lean (16 theorems), lean/Knots.lean (19), lean/Partitions.lean (13), lean/QCounting.lean (13).
   NOT YET COMPILED. Module path intended: FusedAlgebra.Topics.QAcross.{QDial,Knots,Partitions,QCounting}

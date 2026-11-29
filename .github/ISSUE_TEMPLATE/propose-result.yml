@@ -1,0 +1,54 @@
+name: Propose a result or topic
+description: A new result, a new topic, or a new dial, before writing it up in full.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read [CONTRIBUTING.md](https://github.com/BrennanRPope/fused-hyperoperation-algebra/blob/main/CONTRIBUTING.md) first. The project builds on published work first, so the most useful proposals say what they build on and what, exactly, is new.
+  - type: textarea
+    id: result
+    attributes:
+      label: The result
+      description: State it plainly, with the setting it holds in.
+    validations:
+      required: true
+  - type: textarea
+    id: builds-on
+    attributes:
+      label: What it builds on
+      description: Papers, books, arXiv numbers or Mathlib names (author, year, where). Neighbouring work on the dial map (topics/framework/dial-map/) if any.
+    validations:
+      required: true
+  - type: textarea
+    id: new
+    attributes:
+      label: What is new
+      description: What goes beyond the literature, and how sure you are ("proved in Lean", "checked numerically", "not found stated"). Write "nothing new" if it is a clean re-derivation.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence so far
+      description: A proof sketch, a check, a picture, or a Lean file.
+  - type: dropdown
+    id: group
+    attributes:
+      label: Where it would go
+      options:
+        - framework (the law, its dials, the cube, the rungs)
+        - shapes
+        - physics
+        - big-problems
+        - branches (another field)
+        - reviews (maps, audits, naming, Mathlib)
+        - an existing topic (say which below)
+        - not sure
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before opening
+      options:
+        - label: I searched INDEX.md and the dial map for an existing topic on this.
+        - label: I checked docs/NAMING-COLLISIONS.md for any new name I use.
