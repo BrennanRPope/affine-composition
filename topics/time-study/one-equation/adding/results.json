@@ -1,0 +1,23 @@
+{
+ "P1": {
+  "pass": true,
+  "detail": "(1+ka1)...(1+ka4) = sum over all 16 subsets of the product of k*a inside; a o b o c = sum over the 7 non-empty subsets of k^(n-1) x product. The law already adds alternatives and multiplies along each"
+ },
+ "P2": {
+  "pass": true,
+  "detail": "one axis, k = i: the 2^14 = 16384 histories add to the composed lift exactly; their sizes add to 15.2 but the sum has size 1.369: they cancel (interference). As steps shrink this is the Dyson series sum (-iEt)^n/n! = e^(-iEt)"
+ },
+ "P3_within_group_cancel_max": 1.0,
+ "P3": {
+  "pass": true,
+  "detail": "two axes: the 4096 time-ordered histories still add to the composed lift exactly; histories with the same number of kicks now cancel each other, by up to 100%, because they use different axes in different orders (one axis: 0%). The two-axis helix adds interference between orderings"
+ },
+ "P4": {
+  "pass": true,
+  "detail": "adding lifts then squaring: three-path term 1e-14 (pair term typically 2.21), exactly quantum's pairs-only rule. The law used on odds instead has three-path term k^2 abc = 0.0015 (as in spin-i-tie/interference-law)"
+ },
+ "P5": {
+  "pass": true,
+  "detail": "averaging A o B and B o A gives A + B + k cos(angle): plain adding exactly at 90 deg, where the flips anticommute (matches spin-i-tie/matrix-law R3)"
+ }
+}

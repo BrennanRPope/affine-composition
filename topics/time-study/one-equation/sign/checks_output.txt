@@ -1,0 +1,8 @@
+S1: PASS  -((-a) o_k (-b)) = a o_{-k} b exactly; the lift depends only on k*E*t, so flipping any two of the three signs (k, E, t) changes nothing: only the one sign of k*E*t has meaning
+S2: PASS  harmonic levels, tau = 8: settles for (k>0, E>=0) and (k<0, E<=0), blows up (gain 1.7e+137) for the mixed pairs; the two settling cases are the same chain (S1)
+S3: PASS  levels running both ways (+-): max gain 1.7e+137 for k>0 and 1.7e+137 for k<0; no arrow either way. An arrow needs the levels bounded on one side; WHICH side then picks the sign of k*E
+S4: PASS  with s = sign(k*kappa): s>0 the light-ray coordinate falls to the horizon as t grows (things fall in: black hole), s<0 it runs away (white hole); s -> -s is exactly t -> -t
+S5: PASS  e^{-i(-E)t/hbar} = e^{-iE(-t)/hbar}: a negative-energy helix is a positive-energy helix run backward in time; it winds once the other way round the same axis (the Stueckelberg-Feynman reading of antiparticles)
+S6: PASS  sum of e^(-k E beta) over oscillator levels: k>0 gives 0.959517 = 1/(2 sinh(1/2)); k<0 grows without bound (2.3e+17 at 40 levels): a temperature exists only for the settling sign
+
+6 of 6 pass

@@ -1,0 +1,50 @@
+{
+ "O1": {
+  "pass": true,
+  "detail": "1+k(a o b)=(1+ka)(1+kb); N-step chain -> 1+kA = exp(-kEt/hbar); k->0 gives plain adding A=-Et/hbar"
+ },
+ "electron_turn_period_s": 8.09329978940446e-21,
+ "O2": {
+  "pass": true,
+  "detail": "k=i: |A-(-1/k)| = 1/|k| for all t (max dev 2.2e-16); axis = -1/k; one turn takes h/(mc^2) = 8.093e-21 s for an electron"
+ },
+ "O3": {
+  "pass": true,
+  "detail": "2000 ordinary steps keep 1000/1000 states (smallest lift 9.45e-01 > 0); one step onto -1/k leaves 1; equation is unchanged by (E,t)->(-E,-t), so WHICH way the arrow points needs E >= 0 as an extra input"
+ },
+ "O4": {
+  "pass": true,
+  "detail": "Doppler factor sqrt((1-v/c)/(1+v/c)) = e^-eta is the lift; adding speeds multiplies it; E - pc = mc^2 e^-eta; lift = 0 only at v = c; 30 x 0.5c gives 0.999999999999990c"
+ },
+ "O5": {
+  "pass": true,
+  "detail": "k -> i k with t -> -i t leaves the lift unchanged; |lift| = e^{-x cos theta}, phase = -x sin theta (orbit at 90 deg, spiral between, straight fall at 0)"
+ },
+ "cone_ratios": {
+  "0.5": 0.5,
+  "1.0": 1.0,
+  "2.0": 2.0
+ },
+ "O6": {
+  "pass": true,
+  "detail": "x - ct = rho e^(-kappa t/c) (falls to the horizon = light cone); Wick-turned = rho e^(i kappa tau/c) (circles it); smooth only for period 2 pi c/kappa: circumference/(2 pi r) = 0.5, 1, 2 for 0.5, 1, 2 periods"
+ },
+ "T_sun_K": 6.170073824811396e-08,
+ "T_unruh_1g_K": 3.977968265813071e-20,
+ "O7": {
+  "pass": true,
+  "detail": "kappa = c^4/(4GM); T = hbar kappa/(2 pi c kB) = hbar c^3/(8 pi G M kB); 1 solar mass: 6.170e-08 K; Unruh at 1 g: 3.98e-20 K"
+ },
+ "O8": {
+  "pass": true,
+  "detail": "phase = (Mc^2/hbar) x (hbar beta) = Mc^2/(kB T) = 8 pi G M^2/(hbar c) = 2 S_BH/kB: mass sets both the turn rate and (through kappa) the loop length"
+ },
+ "O9": {
+  "pass": true,
+  "detail": "one Euclidean loop of a mode's helix has lift e^(-E/kB T); n loops compose to e^(-nE/kB T); average n = 1/(e^(E/kB T) - 1), Planck's spectrum (worst rel. error 2.6e-16)"
+ },
+ "O10": {
+  "pass": true,
+  "detail": "rescaling E -> lam E, t -> t/lam changes nothing, so the values of hbar, c, m come from outside; kappa contains G, which the law does not supply"
+ }
+}

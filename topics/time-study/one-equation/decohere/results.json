@@ -1,0 +1,100 @@
+{
+ "D1": {
+  "pass": true,
+  "detail": "two paths whose records overlap by g: odds = |a|^2 + |b|^2 + 2 Re(a b* g). At g = 1 (no record) amplitudes add; at g = 0 (perfect record) odds add, the law at k = 0. The fringe visibility is |g|"
+ },
+ "D2": {
+  "pass": true,
+  "detail": "overlap of four records = (1-x1)(1-x2)(1-x3)(1-x4) = 1 + k*(x1 o x2 o x3 o x4) at k = -1, x_j = overlap lost to record j. Full decoherence g = 0 is the law's -1/k point; one perfect record (x = 1, a step onto -1/k) erases the interference by itself, and no later step brings it back: (-1/k) o y = -1/k. Same erasing as the arrow of time"
+ },
+ "D3": {
+  "pass": true,
+  "detail": "many weak records (N of them, each eps = 0.5/sqrt(N)): g = cos(eps)^N, built by the law at k = -1, tends to exp(-N eps^2/2) = 0.8825 (N = 10000: 0.882496). This is 1 + kA = exp(-Gamma t), the master equation's form with a real exponent: decoherence runs on the non-turning side, approaching -1/k without reaching it",
+  "table": [
+   [
+    10.0,
+    0.8820343023991158,
+    0.8820343023991158,
+    0.8824969025845953
+   ],
+   [
+    100.0,
+    0.8824509097372678,
+    0.8824509097372678,
+    0.8824969025845953
+   ],
+   [
+    1000.0,
+    0.8824923059520897,
+    0.8824923059520898,
+    0.8824969025845955
+   ],
+   [
+    10000.0,
+    0.8824964429478251,
+    0.882496442947825,
+    0.8824969025845953
+   ]
+  ]
+ },
+ "D4": {
+  "pass": true,
+  "detail": "both flips happen, order unknown. If no record of the order exists (g = 1) the two orders cancel completely (odds 0: P5's averaging, AB + BA = 0 at 90 deg). If the order is recorded (g = 0) the odds are 1/2, the plain average of the two orders' odds. In between, odds = (1 - g)/2. So order-averaging cancels only while the order is unrecorded",
+  "table": [
+   [
+    0.0,
+    0.5000000000000001
+   ],
+   [
+    0.2,
+    0.4
+   ],
+   [
+    0.4,
+    0.29999999999999993
+   ],
+   [
+    0.6000000000000001,
+    0.19999999999999993
+   ],
+   [
+    0.8,
+    0.09999999999999994
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ]
+ },
+ "D5": {
+  "pass": true,
+  "detail": "8 steps on two axes, 256 histories; each step leaves a record with overlap g, so two histories interfere with weight g^(number of steps where they differ). Interference share of the odds: g = 1: -0.373, g = 0.5: -0.122, g = 0: +0e+00 (odds of ending back in |0>). With full records the odds of the histories just add. Summed over every outcome the cross terms cancel at any g, so records move odds between outcomes but leave the total unchanged",
+  "table": [
+   [
+    1,
+    -0.37289803928993354
+   ],
+   [
+    0.75,
+    -0.24719614835022022
+   ],
+   [
+    0.5,
+    -0.12175098696506062
+   ],
+   [
+    0.25,
+    -0.03222065156267623
+   ],
+   [
+    0.1,
+    -0.005235178386027442
+   ],
+   [
+    0,
+    0.0
+   ]
+  ]
+ }
+}

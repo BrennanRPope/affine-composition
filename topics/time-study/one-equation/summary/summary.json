@@ -1,0 +1,43 @@
+{
+ "rounds": [
+  [
+   "One equation",
+   10,
+   10
+  ],
+  [
+   "Sign of k and E",
+   6,
+   6
+  ],
+  [
+   "More quantum",
+   7,
+   7
+  ],
+  [
+   "Law adds",
+   5,
+   5
+  ],
+  [
+   "Born square",
+   5,
+   5
+  ],
+  [
+   "Decoherence",
+   5,
+   5
+  ],
+  [
+   "Record arrow",
+   6,
+   6
+  ]
+ ],
+ "total": [
+  44,
+  44
+ ]
+}

@@ -1,0 +1,9 @@
+Q1: PASS  ring: the helix closes only if p = 2 pi n hbar/L; levels [0.0, 0.5, 0.5, 2.0, 2.0, 4.5, 4.5] vs grid [0.0, 0.5, 0.5, 2.0, 2.0, 4.499, 4.499] (max diff 8.3e-04)
+Q2: PASS  oscillator: loop phase (area of the orbit)/hbar = 2 pi (n + 1/2) gives E = n + 1/2; grid [0.5, 1.5, 2.4999, 3.4998, 4.4997, 5.4996] (max diff 4.3e-04)
+Q3: PASS  helix closing on the horizon's Euclidean loop: allowed rates n x 2 pi kB T/hbar = n x kappa/c (solar mass: 5.075e+04 per s per step); the loop period itself is the quantisation
+Q4: PASS  two helices in sequence: |L1 L2| = 1 always; as alternatives: |L1 + L2|^2 = 2 + 2 cos((E1-E2)t), from 0 to 4 (beats). Double slit: fringe spacing 10.053 vs lambda L/d = 10.000. The law gives the multiplying; the adding is an extra rule
+Q5: PASS  pair state with half-loop amplitudes: hiding the far side leaves exactly Boltzmann weights at T = 1/beta (max diff 2.8e-17); entanglement entropy 0.8052046593 = thermal entropy 0.8052046593
+Q6: PASS  Z = rho e^(i kappa tau/c): half a loop (tau -> tau + pi c/kappa) gives Z -> -Z, the mirror point across the horizon; amplitude = half turn, probability = |amplitude|^2 = full turn (the Born rule as two half turns)
+Q7: PASS  with D = A - (-1/k): the law is k D(a o b) = (k D(a))(k D(b)) (sequence multiplies) and superposing lifts is D_sum = D1 + D2 (alternatives add). Both read from the same origin, -1/k; the adding is plain addition, not the law
+
+7 of 7 pass

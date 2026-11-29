@@ -1,0 +1,8 @@
+R1: PASS  40 surrounding spins: after time 3 the record overlap is +0.000 (nearly -1/k); running every spin exactly backward brings it to 1.000. A record is not one-way in the law's steps themselves
+R2: PASS  starting blank at t = 0, the overlap falls toward -1/k in both directions of time (g(-t) = g(t) exactly). Records point away from the blank moment, whichever way that is
+R3: PASS  share of the time the record stays at -1/k (|g| < 0.05), t from 5 to 2000: N = 2: 0.109, N = 4: 0.372, N = 10: 0.947, N = 40: 1.000. With many spins a record almost never comes back
+R4: PASS  every spin reversed with a 5% error: echo overlap N = 4: 0.998, N = 40: 0.970, N = 400: 0.532, N = 4000: 0.004. Undoing a record needs every holder reversed precisely, which fails as the surroundings grow
+R5: PASS  the qubit's entanglement entropy is 0 at g = 1 and rises to 1 bit at g = 0 (-1/k): g = 1: 0.000, g = 0.8: 0.469, g = 0.5: 0.811, g = 0.2: 0.971, g = 0: 1.000. The record arrow and the entropy arrow are the same arrow, from the same blank start
+R6: PASS  excited atom + 200 field modes in their lowest state (all energies > 0, bounded below): odds a photon record exists at t = +40: 0.997, at t = -40: 0.997. Decay rate 0.500 (Fermi's rule). Stable matter supplies the blank tape, but records still form on both sides of the blank moment
+
+6 of 6 pass
