@@ -1,0 +1,20 @@
+{
+ "k3_three_ways": {
+  "one equation (4)": 24,
+  "two equations (2, 3)": 24,
+  "three equations (2, 2, 2)": 24
+ },
+ "k3_chi_y": {
+  "-1": 24,
+  "0": 2,
+  "1": -16,
+  "2": -30,
+  "3": -40
+ },
+ "adams_hits": [
+  1,
+  2,
+  4
+ ],
+ "pass": "4/4"
+}
