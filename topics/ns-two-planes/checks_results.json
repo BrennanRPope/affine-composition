@@ -318,5 +318,30 @@
   "name": "C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles",
   "ok": true,
   "note": "twist 9.0 to 9.6; peak spin \u00d72.10"
+ },
+ {
+  "name": "C65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids",
+  "ok": true,
+  "note": "largest energy change 9.6e-08 over 8 runs to t = 2.4"
+ },
+ {
+  "name": "C66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D\u22121), so a fitted dimension lands within 0.1 of D at every setting",
+  "ok": true,
+  "note": "D 2: fitted 2.04, D 2.25: fitted 2.28, D 2.5: fitted 2.54, D 2.75: fitted 2.79"
+ },
+ {
+  "name": "C67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128\u00b3), with no jump bigger than the last step from 2.75 to 3",
+  "ok": true,
+  "note": "D 2: \u00d70.88, D 2.25: \u00d71.03, D 2.5: \u00d71.14, D 2.75: \u00d71.75, D 3: \u00d72.53"
+ },
+ {
+  "name": "C68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (\u00d71 or less) and the twist between neighbouring planes stays well below what 128\u00b3 can show",
+  "ok": true,
+  "note": "growth \u00d70.88; twist at t = 2 8.1 (128\u00b3 can show up to 20.4)"
+ },
+ {
+  "name": "C69 on 128\u00b3 the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64\u00b3 is too coarse to tell (it hits its limit for every D from 2.25 up)",
+  "ok": true,
+  "note": "128\u00b3 hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64\u00b3 hits at 1.96, 1.22, 1.29, 0.77"
  }
 ]

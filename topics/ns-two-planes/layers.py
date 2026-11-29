@@ -8,6 +8,7 @@ Composition with the dial (as in section 4, a o_k b = a + b + k ab applied to fl
 so the total u = u1 + u2 obeys du/dt = N(u1) + N(u2) + k C.  k = 1: exactly Euler for the total (run as one field);
 k = 0: each layer evolves as if the other were not there.
 Every start is scaled to top speed 1 (NORM=0 turns that off). gap = 0 with sign -1 runs the exact zero-gap limit of mirror planes.
+Round 9c: DIM < 3 keeps only part of the out-of-plane modes (a flow between a plane, DIM 2, and a volume, DIM 3).
 Round 9b: every row also records the twist (largest turning rate of the spin direction where spin is at least half its peak:
 between neighbouring horizontal planes, twist_z, and in all directions, twist); SNAPS=t1,t2,... saves frames to SNAPDIR.
 usage: [WORKERS=4] [DIAG=0.05] python3 layers.py N gap sign k T out.json  (gap < 0: one layer only)"""
@@ -21,6 +22,10 @@ kx, ky, kz = k1[:, None, None], k1[None, :, None], kzv[None, None, :]
 K2 = kx**2 + ky**2 + kz**2; iK2 = np.where(K2 == 0, 0, 1/np.where(K2 == 0, 1, K2)).astype(f4)
 dea = ((np.abs(kx) < N/3) & (np.abs(ky) < N/3) & (np.abs(kz) < N/3)).astype(f4)
 wz = np.where(kzv == 0, 1.0, 2.0).astype(f4); wz[-1] = 1.0
+DIM, K0 = float(os.environ.get('DIM', 3)), float(os.environ.get('K0', 4))     # round 9c: plane -> volume dial (Fourier decimation, Frisch et al. 2012)
+if DIM < 3:   # keep every in-plane mode (kz = 0) and every mode with |k| <= K0; keep any other mode with chance (|k|/K0)^(DIM-3), fixed for all time,
+    kk3 = np.sqrt(K2.astype(np.float64)); hsh = np.sin(kx*12.9898 + ky*78.233 + kz*37.719)*43758.5453; hsh = hsh - np.floor(hsh)   # same draw for each k on every grid
+    keep = (kz == 0) | (kk3 <= K0) | (hsh < (np.maximum(kk3, K0)/K0)**(DIM - 3)); dea = (dea*keep).astype(f4)   # shell counts grow like k^(DIM-1)
 fwd = lambda a: sf.rfftn(a, axes=(-3, -2, -1), workers=W).astype(c8)
 inv = lambda a: sf.irfftn(a, s=(N, N, N), axes=(-3, -2, -1), workers=W).astype(f4)
 def proj(a): d = (kx*a[0] + ky*a[1] + kz*a[2])*iK2; return np.stack([a[0] - kx*d, a[1] - ky*d, a[2] - kz*d])
@@ -80,5 +85,5 @@ while t < T - 1e-12:
         if len(rows) % 10 == 0: print(f"t={t:.2f} E={r['E']:.5f} wmax={r['wmax']:.2f} uz={r['uzmax']:.3f} delta*kmax={r['delta']*kmax:.2f} {time.time()-t0:.0f}s", flush=True)
         if not np.isfinite(r['E']) or r['E'] > 10*rows[0]['E']: stop = 'diverged'; break
         if r['nfit'] >= 0.5*(kmax - 3) and r['delta']*kmax < 1: stop = 'unresolved (delta*kmax < 1)'; break
-json.dump(dict(scale=sc if os.environ.get('NORM', '1') == '1' else 1.0, N=N, gap=gap, sign=sgn, k=kd, sig=SIG, T=T, stop=stop, t_end=t, rows=rows, secs=time.time() - t0), open(out, 'w'))
+json.dump(dict(dim=DIM, k0=K0, kept=float(dea.sum()/((np.abs(kx) < N/3) & (np.abs(ky) < N/3) & (np.abs(kz) < N/3)).sum()), scale=sc if os.environ.get('NORM', '1') == '1' else 1.0, N=N, gap=gap, sign=sgn, k=kd, sig=SIG, T=T, stop=stop, t_end=t, rows=rows, secs=time.time() - t0), open(out, 'w'))
 print('done', N, gap, sgn, kd, 't_end', round(t, 3), stop, f'{time.time()-t0:.0f}s')

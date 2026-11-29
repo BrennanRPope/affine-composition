@@ -362,6 +362,27 @@ if os.path.exists('video_summary.json'):
     one = VV['n128_g-1_s1']['rows']; z1 = [q['twist_z'] for q in one if q['t'] <= 2.2]; g1 = max(q['wmax'] for q in one if q['t'] <= 2.2)/one[0]['wmax']
     check('C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles',
           min(z1) > 8.5 and max(z1) < 11 and g1 > 1.9, f'twist {min(z1):.1f} to {max(z1):.1f}; peak spin ×{g1:.2f}')
+# ---- Round 9c: the dimension dial, a plane turning fractionally into a volume (layers.py DIM, batch19.sh, dim_figs.py) ----
+if os.path.exists('dim_summary.json'):
+    import json as _j
+    DS = _j.load(open('dim_summary.json')); Ds = ['2', '2.25', '2.5', '2.75']
+    ex = max(max(abs(q['E']/d['rows'][0]['E'] - 1) for q in d['rows']) for d in (_j.load(open(f'runs/layers/D_n{n}_d{D}.json')) for n in (64, 128) for D in Ds))
+    check('C65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids',
+          ex < 1e-5, f'largest energy change {ex:.1e} over 8 runs to t = 2.4')
+    sc = DS['shell_count_dimension']
+    check('C66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D−1), so a fitted dimension lands within 0.1 of D at every setting',
+          all(abs(sc[D] - float(D)) < 0.1 for D in Ds), ', '.join(f'D {D}: fitted {sc[D]:.2f}' for D in Ds))
+    g = DS['growth']['128']; Dall = Ds + ['3']
+    check('C67 the sheet\'s spin growth by t = 2 rises steadily as the dial turns from plane to volume (128³), with no jump bigger than the last step from 2.75 to 3',
+          all(g[a] < g[b] for a, b in zip(Dall, Dall[1:])) and max(g[b] - g[a] for a, b in zip(Dall[:-1], Dall[1:-1])) < g['3'] - g['2.75'],
+          ', '.join(f'D {D}: ×{g[D]:.2f}' for D in Dall))
+    h = DS['twist_hits_grid_limit']['128']; tw = DS['twist128_at_2']
+    check('C68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (×1 or less) and the twist between neighbouring planes stays well below what 128³ can show',
+          g['2'] <= 1.0 and h['2'] is None and tw['2'] < 0.5*20.4, f"growth ×{g['2']:.2f}; twist at t = 2 {tw['2']:.1f} (128³ can show up to 20.4)")
+    h64 = DS['twist_hits_grid_limit']['64']
+    check('C69 on 128³ the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64³ is too coarse to tell (it hits its limit for every D from 2.25 up)',
+          h['2.25'] is None and h['2.5'] is None and h['2.75'] is not None and h['3'] is not None and h['2.75'] > h['3'] and all(h64[D] is not None for D in ['2.25', '2.5', '2.75', '3']),
+          f"128³ hits at t = {h['2.75']:.2f} (D 2.75), {h['3']:.2f} (D 3), never below; 64³ hits at " + ', '.join(f"{h64[D]:.2f}" for D in ['2.25', '2.5', '2.75', '3']))
 lines = [f"{'PASS' if r['ok'] else 'FAIL'} {r['name']}: {r['note']}" for r in res]
 lines.append(f"{sum(r['ok'] for r in res)} of {len(res)} pass")
 open('checks_output.txt', 'w').write('\n'.join(lines) + '\n'); json.dump(res, open('checks_results.json', 'w'), indent=1)

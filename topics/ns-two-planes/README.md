@@ -1,4 +1,4 @@
-# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together, and the sheet as a plane-by-plane video)
+# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together, the sheet as a plane-by-plane video, and a dial from plane to volume)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -15,9 +15,11 @@ investigate the "nothing in the box" result more, then "turn the dial of stickin
 "What if you have two planes with the same starting conditions and then they are pushed closer and closer together?",
 "Parallel planes", "The planes should be able to talk to each other via composition", and "I think they should be very
 close to each other, maybe infinitely?" Section 16: "let's set up the problem like a 3D video", then yes to watching how fast
-neighbouring planes twist apart.
+neighbouring planes twist apart. Section 17: "could we turn a dial and make a plane fractionally turn into a volume",
+"Using the fractional hyperoperation ladder", and "take a line from the plane and show how it would look smoothly transitioning
+from 2D to 3D".
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **64 of 64 pass** (seconds; reads the run files). Exact algebra:
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **69 of 69 pass** (seconds; reads the run files). Exact algebra:
 [`algebra.py`](algebra.py) (sympy). Runs: [`twoplanes.py`](twoplanes.py) (solver, with the k setting on the crossing),
 [`batch1.sh`](batch1.sh), [`batch2.sh`](batch2.sh), [`batch3.sh`](batch3.sh), [`klein_planes.py`](klein_planes.py) (Klein pair),
 [`twist_sectors.py`](twist_sectors.py). Round 2: [`algebra3.py`](algebra3.py) (exact three-plane algebra),
@@ -29,7 +31,7 @@ number of dimensions), [`batch7.sh`](batch7.sh), [`drain.py`](drain.py) (hidden 
 [`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json). Round 7:
 [`wall_visc.py`](wall_visc.py) (viscosity and a stickiness setting), [`visc_an.py`](visc_an.py), [`batch14.sh`](batch14.sh), [`batch15.sh`](batch15.sh), [`visc_summary.json`](visc_summary.json). Round 8:
 [`wall_visc.py`](wall_visc.py) with the `hou` start, [`batch16.sh`](batch16.sh), [`hou_summary.json`](hou_summary.json). Round 9:
-[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json), [`batch18.sh`](batch18.sh) and [`video_summary.json`](video_summary.json) (the video and the twist).
+[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json), [`batch18.sh`](batch18.sh) and [`video_summary.json`](video_summary.json) (the video and the twist), [`batch19.sh`](batch19.sh), [`dim_figs.py`](dim_figs.py) and [`dim_summary.json`](dim_summary.json) (the dimension dial).
 Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py), [`layers_figs.py`](layers_figs.py), [`video_figs.py`](video_figs.py) → [`figures/`](figures/).
 Everything is known mathematics unless marked **ours**; the "ours" items are readings, exact identities and runs, not
 theorems about blow-up.
@@ -90,6 +92,10 @@ theorems about blow-up.
 - **Section 16, the sheet as a plane-by-plane video:** in the sheet, neighbouring planes keep twisting apart until, by
   t ≈ 1.5, the spin direction flips completely from one grid plane to the next, more than the grid can show. That
   twist is exactly what a known theorem (Constantin–Fefferman) needs kept bounded. One plane alone keeps it level.
+- **Section 17, a dial from plane to volume:** a dimension dial D keeps fewer and fewer of the flow's
+  out-of-plane modes as it turns from 3 down to 2 (Frisch and others' "decimation"). Turning it up from 2, the sheet
+  fills in smoothly from flat to 3D, with no sudden switch. Up to about D = 2.25 it acts like a flat flow (no growth);
+  the growth and the twist pick up steadily and fastest near 3, and only at D = 2.75 and 3 does the twist outrun the grid.
 - **Klein link:** the Klein antiparallel pair is one flat flow (the straight pair) plus a bend, and all its stretching
   comes from the bend crossing the flat part (figure 6). What settled there was the **total** spin across grids, never
   the peak.
@@ -821,6 +827,66 @@ the next step.
 *Figure 22. Left: the sheet over time (rows), seen from the side and as five horizontal frames through it. Right: the twist
 between neighbouring planes for the sheet on two grids and for one plane alone; dashed lines are each grid's limit.*
 
+## 17. A dial from plane to volume
+
+**Short answer: yes, there is a dial that turns a plane fractionally into a volume, and the sheet fills in smoothly as it
+turns, with no sudden switch.** Up to about D = 2.25 it behaves like a flat flow. The growth and the twist pick up steadily
+and fastest near full 3D. **Not a lead yet:** the smooth turn-on is the useful part; whether the top end runs away still
+needs finer grids.
+
+Brennan's words: "Is there a way in our law to turn a dial and have both?", "could we turn a dial and make a plane
+fractionally turn into a volume", "Using the fractional hyperoperation ladder", then "take a line from the plane and show how
+it would look smoothly transitioning from 2D to 3D? So it would look like a cross section" and "I feel like the smooth
+transition would be the key to probing the problem".
+
+**The dial (known method, our use of it).** A flow on the grid is a sum of waves. A plane's flow uses only waves that don't
+vary up and down. To make a space of dimension D between 2 and 3, keep all the plane's waves and all the long waves, and keep
+each other wave with a chance that falls off with its size, so the number kept at size k grows like k^(D−1) instead of k².
+The draw is fixed once per wave, the same on every grid. At D = 3 nothing is dropped; at D = 2 almost only the plane's waves
+are left. This is Fourier decimation (Frisch, Pomyalov, Procaccia and Ray, 2012). The flow on what is kept is an exact flow of
+its own and keeps energy (C65), and a fitted dimension lands within 0.1 of D (C66).
+
+**The ladder link (a label, not the mechanism).** On the ladder, the height setting runs from plain adding, where two planes
+don't talk, to full composition a + b + ab, where they do. Here D = 2 + s plays that role. The ladder names the dial; the
+dropping of waves is what turns it. We have not derived the decimation from the ladder.
+
+**Setup.** The zero-gap mirror sheet of section 15 at D = 2, 2.25, 2.5, 2.75 and 3, on 128³ and 64³, Euler (no viscosity),
+to t = 2.4. Figure 23 is the cross-section Brennan asked for: one vertical slice through the sheet, the same at every D, at
+t = 0, 1, 1.6 and 2.
+
+- **The cross-sections (figure 23):** at D = 2 the band stays flat and slowly fades. As D rises, finer folds appear above
+  and below it, and at D = 3 the spin pulls into a bright, thin core with diamond-shaped folds around it. The change across
+  the row is gradual at every time.
+- **Growth by t = 2, 128³ (C67):** ×0.88, 1.03, 1.14, 1.75 and 2.53 for D = 2, 2.25, 2.5, 2.75 and 3. It rises steadily
+  with no jump, and fastest in the last step.
+- **Flat at the bottom (C68):** at D = 2 the spin doesn't grow and the twist between neighbouring planes stays at 8.1,
+  well under the 20.4 the grid can show.
+- **Twist outrunning the grid (C69):** on 128³ only at D = 2.75 (t = 2.30) and D = 3 (t = 1.47). 64³ hits its limit for
+  every D from 2.25 up, so it is too coarse to judge the twist.
+
+**Grades.**
+
+- The dial is Frisch and others' decimation. The ladder only labels it. The sheet runs, the cross-sections and the reading
+  are ours.
+- Two grids. The growth numbers agree in order between 64³ and 128³, but 128³ grows more at the top end (×2.53 vs ×1.83 at
+  D = 3), so the top end is under-counted, as in section 15.
+- The kept waves are a random-looking draw, so the in-between flows are not symmetric the way the plane and the box are.
+  A second draw would show how much the numbers depend on it; we have not run one.
+- Frames sit in /tmp while the figure is made and are not kept, so redoing figure 23 means rerunning the frames part of
+  [`batch19.sh`](batch19.sh) (about 10 minutes).
+
+**Is it a lead?** Not yet, but it gives the probe Brennan described. The danger switches on gradually as the dial turns, so
+there is a smooth path to follow from a flow known to be safe (D = 2) to the one in question (D = 3). It would become a lead
+if some quantity, such as the twist, stayed bounded up to a definite setting D* and only ran away past it, and if that D*
+held still as grids get finer. With two grids we see no such D*: the twist rises steadily and is cut off by the grid only
+near 3. Finding D* would take 256³ runs at a few settings between 2.5 and 3 (about 40 minutes each).
+
+![figure 23](figures/fig23-plane-to-volume.png)
+
+*Figure 23. Left: the same vertical slice through the sheet (spin strength, side view) as the dial turns from D = 2 (flat)
+to D = 3 (full 3D), at four times; each row shares one colour scale. Right: the twist between neighbouring planes over time
+at each D on 128³, the growth by t = 2 against D on both grids, and when the twist outruns the grid.*
+
 ## Checks
 
 | check | result | numbers |
@@ -889,3 +955,8 @@ between neighbouring planes for the sheet on two grids and for one plane alone; 
 | C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%) | pass | 1.0/same: k = 0 ×2.14 vs k = 1 ×2.42, k = 0 energy -11%; 0.25/same: k = 0 ×1.25 vs k = 1 ×2.05, k = 0 energy -4%; 1.0/mirror: k = 0 ×2.70 vs k = 1 ×2.68, k = 0 energy -7%; 0.25/mirror: k = 0 ×1.48 vs k = 1 ×1.37, k = 0 energy +143% |
 | C63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3× by t = 1.4 on 128³, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later | pass | 128³ twist 4.2 → 6.6 → 10.5 → 12.9 → 14.1 (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit 20.4 at t = 1.47; 64³ hits 10.2 at t = 0.77 |
 | C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles | pass | twist 9.0 to 9.6; peak spin ×2.10 |
+| C65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids | pass | largest energy change 9.6e-08 over 8 runs to t = 2.4 |
+| C66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D−1), so a fitted dimension lands within 0.1 of D at every setting | pass | D 2: fitted 2.04, D 2.25: fitted 2.28, D 2.5: fitted 2.54, D 2.75: fitted 2.79 |
+| C67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128³), with no jump bigger than the last step from 2.75 to 3 | pass | D 2: ×0.88, D 2.25: ×1.03, D 2.5: ×1.14, D 2.75: ×1.75, D 3: ×2.53 |
+| C68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (×1 or less) and the twist between neighbouring planes stays well below what 128³ can show | pass | growth ×0.88; twist at t = 2 8.1 (128³ can show up to 20.4) |
+| C69 on 128³ the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64³ is too coarse to tell (it hits its limit for every D from 2.25 up) | pass | 128³ hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64³ hits at 1.96, 1.22, 1.29, 0.77 |
