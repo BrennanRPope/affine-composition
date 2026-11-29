@@ -572,6 +572,14 @@ theorem square_symmetric_form (A B C x y : K) (h1 : A = C) (h2 : B = 0) :
     A * x ^ 2 + 2 * B * x * y + C * y ^ 2 = A * (x ^ 2 + y ^ 2) := by
   subst h1; subst h2; grind
 
+/-- Round 37: a boost scales the two light-cone coordinates by a and b with a * b = 1, so it keeps every interval u v
+(and every patch's light-cone area): causal links survive any boost, and random scattering looks the same from any
+frame, while a grid's rows get slanted. -/
+theorem boost_keeps_interval (u v a b : K) (h : a * b = 1) : (u * a) * (v * b) = u * v := by
+  have e : (u * a) * (v * b) = u * v * (a * b) := by grind
+  rw [e, h]
+  grind
+
 end Field
 
 end CircleOp.SpinningRiver

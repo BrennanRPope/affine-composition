@@ -1957,6 +1957,83 @@ check("HP4 a grid-free chain (points scattered at random, coupled within a fixed
       and (hp_rows_[("nearest", 0.45)]["diag_over_axis"] - hpj_["random_chain"]["ratio"]) > 5*hpj_["random_chain"]["err"])
 
 
+# ---------------------------------------------------------------- MH: polar chains and moving horizons (round 37)
+import moving_horizons as mh_  # noqa: E402
+mhj_ = json.load(open(os.path.join(HERE, "moving_horizons.json")))
+mh_rings_ = [r_ for r_ in mhj_["polar"] if r_["chain"] == "polar rings"]
+mh_sun_ = [r_ for r_ in mhj_["polar"] if r_["chain"] == "sunflower"]
+mh_rr_ = [r_["radial_over_tangent"] for r_ in mh_rings_]
+check("MH1 a polar chain (rings, or a sunflower spiral) doesn't fix the direction problem: an edge facing the centre "
+      "and an edge along a ring hold entropy per length differing by -2% to +10% on rings as the link distance goes "
+      "1.4 -> 1.8 (the sign flips with the linking), and the spiral has no clean area law around its centre",
+      max(mh_rr_) - min(mh_rr_) > 0.08 and max(abs(x_ - 1) for x_ in mh_rr_) > 0.05
+      and min(r_["circle_fit_resid"] for r_ in mh_sun_) > 10*max(r_["circle_fit_resid"] for r_ in mh_rings_))
+check("MH2 moving horizons on a regular grid of spacetime points (the Sorkin-Johnston vacuum, 1+1D): a patch of the "
+      "same area holds less entropy the faster its horizon moves (with the region the points fill at rest), about 8% "
+      "less at 0.24 c and 27% less at 0.46 c",
+      mhj_["grid_change_vs_rest"][1] < -0.04 and mhj_["grid_change_vs_rest"][2] < -0.15
+      and mhj_["grid_change_vs_rest"][2] < mhj_["grid_change_vs_rest"][1])
+check("MH3 the same test with points scattered at random through space and time: the patch's entropy stays the same "
+      "within the scatter (a few percent) at both speeds, and at 0.46 c it sits more than 5 standard errors above the "
+      "grid's drop",
+      all(abs(c_) < max(2*e_, 0.03) for c_, e_ in zip(mhj_["random_change_vs_rest"][1:], mhj_["random_change_err"][1:]))
+      and (mhj_["random_change_vs_rest"][2] - mhj_["grid_change_vs_rest"][2]) > 5*mhj_["random_change_err"][2])
+mh_na_ = np.array([r_["N_A"] for r_ in mhj_["random"]]).mean(0)
+check("MH4 why: boosting every point leaves every causal link the same (recomputed live on 2000 scattered points), and "
+      "random scattering has the same density in every frame, so a moving patch of the same area holds the same number "
+      "of points on average (within Poisson scatter) and is statistically the same scattering; a grid seen from a moving frame is a "
+      "slanted lattice instead (Lean `boost_keeps_interval`)",
+      mh_.boost_links_same()
+      and np.max(np.abs(mh_na_ - mh_na_[0])) < 3*np.sqrt(2*mh_na_[0]/len(mhj_["random"])))
+
+mhr_ = json.load(open(os.path.join(HERE, "moving_horizons_rise.json")))
+mhr_c_ = mhr_["random_change"]
+check("MH5 the random points' small rise is real but doesn't come from the points: over 16 new scatterings a patch whose "
+      "horizon moves at 0.46 c (region at rest) holds 5.7 +/- 1.2% more entropy, the same for either direction of motion "
+      "and for a patch half again as wide (5.0 +/- 1.1%), so it doesn't grow toward the region's edge; at 0.24 c it is "
+      "about 1%, so it grows like speed squared",
+      mhr_c_["0.2"]["0.5"][0] > 3*mhr_c_["0.2"]["0.5"][1] and mhr_c_["0.3"]["0.5"][0] > 3*mhr_c_["0.3"]["0.5"][1]
+      and abs(mhr_c_["0.2"]["y=0.5"][0] - mhr_c_["0.2"]["y=-0.5"][0]) < 0.02
+      and abs(mhr_c_["0.3"]["0.5"][0] - mhr_c_["0.2"]["0.5"][0]) < 2*np.hypot(mhr_c_["0.3"]["0.5"][1], mhr_c_["0.2"]["0.5"][1])
+      and abs(mhr_c_["0.2"]["0.25"][0]) < 2*mhr_c_["0.2"]["0.25"][1])
+mhr_g_ = mhr_["grid_change"]
+check("MH6 the rise is the patch moving against the finite region the points fill, whose vacuum keeps that region's rest "
+      "frame: with the region moving along with the horizon, random points change by exactly 0 (boosting the points maps "
+      "one case onto the other, MH4), while a grid still loses 4.7 +/- 1.4% at 0.46 c (9 placements against the lattice). "
+      "With the region at rest the grid's loss is 27%, so most of round 37's 27% is the grid and the region together",
+      mhr_g_["comoving_region"]["0.5"][0] < -2*mhr_g_["comoving_region"]["0.5"][1]
+      and mhr_g_["rest_region"]["0.5"][0] < -0.2 and mh_.boost_links_same(1000, 0.5, 3))
+
+
+# ---------------------------------------------------------------- MH7-MH8: moving horizons in 2+1 dimensions (round 39)
+import horizons_2plus1 as h3_  # noqa: E402
+h3j_ = json.load(open(os.path.join(HERE, "horizons_2plus1.json")))
+h3r_ = h3j_["random_change_region_at_rest"]; h3g_ = h3j_["grid_change"]
+check("MH7 in 2+1 dimensions random spacetime points again have no frame of their own: with the region the points fill "
+      "at rest, a patch whose horizon moves at 0.46 c holds 9.3 +/- 1.3% more entropy (8 scatterings, 4 directions), and "
+      "a grid shows the same region effect (+9.4% along an axis); with the region moving along, random points change by "
+      "exactly 0, since boosting every point keeps every causal link (recomputed live in 2+1)",
+      h3r_["0.5"][0] > 4*h3r_["0.5"][1] and abs(h3g_["rest 0.5,0.000"][0] - h3r_["0.5"][0]) < 0.04
+      and h3_.boost_links_same3())
+check("MH8 a cubic grid in 2+1 picks out a frame and a direction: with the region moving along with the horizon, its "
+      "patch's entropy changes by +27% for a horizon moving at 0.46 c along a grid axis but only +2% along a diagonal "
+      "(and -4% at 0.24 c along the diagonal), where random points change by exactly 0",
+      h3g_["comoving 0.5,0.000"][0] > 5*h3g_["comoving 0.5,0.000"][1]
+      and (h3g_["comoving 0.5,0.000"][0] - h3g_["comoving 0.5,0.785"][0])
+      > 5*np.hypot(h3g_["comoving 0.5,0.000"][1], h3g_["comoving 0.5,0.785"][1])
+      and h3g_["comoving 0.25,0.785"][0] < -2*h3g_["comoving 0.25,0.785"][1])
+
+h3c_ = json.load(open(os.path.join(HERE, "horizons_2plus1_cutoffs.json")))["fits"]
+check("MH9 no cutoff tried gives a clean area law at this size (about 5000 points, patches 0.25-0.45 high): keeping the "
+      "0.25 or 0.5 N^(2/3) strongest modes, an area law and a logarithm both fit within the scatter (the logarithm a "
+      "little better); keeping more modes fits neither; a fixed-scale cutoff gives a volume law; cutting the region only "
+      "breaks down. Telling area from logarithm needs patches spanning a wider range of sizes, so more points",
+      all(h3c_[k_]["rms"]["area"] < 1.2*h3c_[k_]["mean_err"] and h3c_[k_]["rms"]["log"] < h3c_[k_]["rms"]["area"]
+          for k_ in ("count c=0.25", "count c=0.5"))
+      and h3c_["count c=1.0"]["rms"]["area"] > 2*h3c_["count c=1.0"]["mean_err"]
+      and h3c_["same scale 0.02"]["best"] == "volume" and h3c_["region cut only (c=0.5)"]["broken"])
+
+
 n_pass = sum(1 for v_ in results.values() if isinstance(v_, dict) and v_.get("pass"))
 n_all = sum(1 for v_ in results.values() if isinstance(v_, dict) and "pass" in v_)
 log(f"\n{n_pass}/{n_all} checks pass")

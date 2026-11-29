@@ -115,6 +115,16 @@ How it got here:
 29. **The same entropy per area on every patch? (Part 30):** at every place, yes: what's around a patch enters only
    through mass × step size. In every direction, only if the chain has no grid: a square grid's diagonal patches hold
    about 9% more even when refined, while randomly scattered points hold the same in every direction.
+30. **Moving horizons (Part 31):** a polar chain doesn't help (facing the centre vs sideways differs by up to 12%,
+   either way depending on the linking). Points scattered at random through space and time have no frame of their
+   own: a moving patch's entropy changes only against the finite region the points fill (+5.7 ± 1.2% at 0.46 c), and
+   by exactly 0 when the region moves along with it. A regular grid still loses 4.7 ± 1.4% even then, so the grid
+   picks out a rest frame. In 1+1 dimensions only.
+31. **Moving horizons in 2+1 dimensions (Part 32):** the same holds one dimension up, where a horizon's edge has real
+   length. Random points change only against the region's frame (+9% at 0.46 c) and by exactly 0 with the region
+   moving along; a cubic grid then changes by +27% moving along an axis and +2% along a diagonal, so it picks out a
+   frame and a direction. At this size no cutoff gives a clean area law: the best ones grow close to the edge's
+   length but can't be told from a logarithm, and a fixed-scale cutoff gives a volume law.
 
 The turn shows up in a measurable place. The cell's clock leg doesn't close around the spin axis: after one lap at
 the equator it is off by 2πa. That is exactly the shift in Kerr's orbital periods: prograde orbits take 2πa longer,
@@ -139,7 +149,7 @@ three outside-gravity look-alikes:
 Right: a spinning hole. The radial leg is also pushed by −v·α along the azimuth leg: the turn, a second shear. The
 two shears commute. Both sit at the dial's flat middle, where boosts and turns both become shears.*
 
-All numbers are from `checks.py` (**159/159 pass**, about 25 minutes). Curvature is computed with exact symbolic
+All numbers are from `checks.py` (**168/168 pass**, about 25 minutes). Curvature is computed with exact symbolic
 derivatives and 50-digit arithmetic at sample points (`numgr.py`).
 
 ---
@@ -2848,7 +2858,7 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
 - **Lead?** Yes, and a pointed one. It says what kind of chain Jacobson's route needs: grid-free. Randomly scattered
   points are also what keeps a discrete spacetime from picking a frame (Bombelli, Henson and Sorkin 2009), so the two
   requirements point the same way.
-- **Not tested yet:** moving horizons. The grid-free chain here is scattered in space only, so it is round under
+- **Not tested yet (Part 31 tests it):** moving horizons. The grid-free chain here is scattered in space only, so it is round under
   turns but not under boosts. Scattering in spacetime (as causal sets do) is the known answer for boosts, and whether
   the chain's entropy per area then stays the same for a horizon moving at any speed is the open question. It is also a
   2D slice; 3D is expected to behave the same way but wasn't run.
@@ -2856,6 +2866,182 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
   the refined-limit gap, and tying it to Jacobson's last step. **Known:** the area law and its cutoff dependence
   (Bombelli et al. 1986, Srednicki 1993), Jacobson 1995, and that random sprinkling keeps discreteness from breaking
   boost symmetry (Bombelli, Henson, Sorkin 2009).
+
+## Part 31. Polar chains, and horizons that move (rounds 37–38)
+
+*DRAFT, rounds 37–38 (Nov 28–29, 2026). Script: `moving_horizons.py` → `moving_horizons.json` (about 10 minutes,
+peak about 3 GB) and, with `rise`, `moving_horizons_rise.json` (about 27 minutes, peak about 2.3 GB); `checks.py`
+reads the json and recomputes only the symmetry part. Checks MH1–MH6. Lean: `boost_keeps_interval`.
+Part A uses Part 30's oscillator chain in a 2D slice; Part B uses a massless field on points in 1+1 spacetime.*
+
+![Fig 45](figures/fig45_moving_horizons.png)
+
+*Fig 45. (a) Polar chains: entropy per length of an edge facing the centre over an edge along a ring, against how far
+the links reach. It moves from below 1 to above 1, and the square grid's 1.10 (dashed) is no worse. (b) A patch of
+the same spacetime area, with its horizon moving at 0, 0.24 and 0.46 times light speed. Solid: the region the points
+fill stays at rest; the grid's patch loses 27%, the random points' gains 6%. Dashed: the region moves along with the
+horizon; random points change by exactly 0, the grid still loses 4.7%. Standard errors shown (16 scatterings; 9
+placements of the patch against the grid). (c) Random
+points with a resting patch (blue) and a moving one (purple), both the same area. (d) The grid: the moving patch sees
+the rows slanted.*
+
+**Result:** a polar chain doesn't fix the direction problem, but points scattered at random through space and time
+fix the speed problem. On a regular grid a patch's entropy depends on how fast its horizon moves even after every
+other frame is taken away, so the grid picks out a rest frame and Jacobson's route would give gravity a preferred
+frame. Random points have no frame of their own: the only change round 38 found (about 6% at 0.46 c) is the patch
+moving against the finite region the points fill, and it vanishes exactly when that region moves along.
+
+### 31.1 Polar chains (MH1)
+
+Points on rings (one ring per unit, about 2πk points on ring k) and on a sunflower spiral, each linked to every point
+within a fixed distance. An edge facing the centre is measured with half-disk cuts (outer radius 18 and 26 differenced,
+so the corners cancel); an edge along a ring with centred disks. On rings the ratio goes 0.985 → 1.031 → 1.099 as the
+links reach 1.4 → 1.8, so the sign flips with the linking and it is never reliably 1. The sunflower has no clean area
+law around its centre (its disk fits miss by 0.5 to 1.0, against 0.02 on rings). A polar chain has its own special
+direction, toward its centre, so it moves the problem rather than removing it.
+
+### 31.2 Moving horizons (MH2, MH3)
+
+For speed the test needs points scattered through time as well as space, so this part uses the causal-set way of
+putting a field on points: the Sorkin–Johnston vacuum of a massless field (Johnston 2009; Afshordi, Aslanbeigi and
+Sorkin 2012), built from which points can signal which, with Sorkin and Yazdi's 2018 cutoff and their spacetime
+entanglement entropy. About 5000 points fill a diamond of spacetime. A horizon moving with rapidity y owns a smaller
+diamond stretched by e^y along one light direction and squeezed by e^−y along the other, so its area is the same.
+
+| horizon speed | regular grid | random points (8 scatterings) |
+|---|---|---|
+| 0 | 5.68 | 2.43 |
+| 0.24 c | 5.20 (−8%) | 2.49 (+2.5 ± 1.6%) |
+| 0.46 c | 4.12 (−27%) | 2.53 (+4.2 ± 2.3%) |
+
+(Round 37's first run, 8 scatterings and one placement of the grid.) The grid's drop is far outside anything the
+random points show. The random points' small rise was under 2 standard errors here; round 38 (31.4) shows it is real
+and where it comes from.
+
+### 31.3 Why random points pass (MH4)
+
+A boost multiplies the two light-cone coordinates by e^y and e^−y, so it keeps every interval and every patch's area
+(Lean `boost_keeps_interval`). Which points can signal which is therefore unchanged by a boost (recomputed live), and
+points scattered at random have the same density in every frame, so a moving patch sees the same kind of scattering as
+a resting one (Bombelli, Henson and Sorkin 2009). A grid seen from a moving frame is a slanted lattice, a different
+arrangement, which is why its entropy changes.
+
+### 31.4 Is the random points' rise real? (round 38; MH5, MH6)
+
+Yes, but it isn't the points'. Over 16 new scatterings, a patch whose horizon moves at 0.46 c holds 5.7 ± 1.2% more
+entropy than a resting one (about 5 standard errors), the same whichever way it moves (5.6% and 5.7%), and the same
+for a patch half again as wide (5.0 ± 1.1%), so it doesn't grow toward the region's edge. At 0.24 c it is about 1%, so
+it grows like speed squared.
+
+The points can't be the cause, because nothing about randomly scattered points picks a frame. What does is the finite
+region they fill: the vacuum is built on that region (its modes and its cutoff are the region's), so it keeps the
+region's rest frame, a known feature of this vacuum (Afshordi, Aslanbeigi and Sorkin 2012 find it matches the
+everyday vacuum only away from the region's edges). The test: move the region along with the horizon, a stretched
+diamond of the same area. For random points that changes nothing at all, exactly, because boosting every point maps
+one case onto the other and keeps every causal link (MH4). For the grid it leaves only the grid's own frame:
+
+| horizon at 0.46 c, patch entropy change | region at rest | region moving with the horizon |
+|---|---|---|
+| random points (16 scatterings) | +5.7 ± 1.2% | 0, exactly |
+| regular grid (9 placements) | −26.8 ± 0.6% | −4.7 ± 1.4% |
+
+So the clean contrast is the right-hand column: once the region shares the horizon's frame, random points show no
+change and the grid still shows one (about 3.5 standard errors). Round 37's 27% was the grid and the region together,
+and the two don't simply add.
+
+### 31.5 What this means, on its own merits
+
+- **What it shows:** Jacobson's route needs the same entropy per area for every patch, at every place, facing every
+  way and moving at every speed. With round 36, a chain of points scattered at random through spacetime meets all
+  three in the cases run; a square grid fails direction and speed, and a polar chain fails direction.
+- **Lead?** Yes, as a consistent picture rather than a new mechanism: the chain the time study needs is a causal set.
+  That is the same answer causal-set theory reached for a different reason (keeping boosts), so it is a convergence,
+  not a discovery.
+- **Not shown:** 1+1 dimensions only (horizons in 3+1 are 2D surfaces, where the area law and its cutoff are subtler);
+  at these sizes the entropy's growth with patch size isn't the clean logarithm the continuum predicts, a known
+  feature of the cutoff. The grid's own share (4.7%) rests on one point density and 9 placements.
+- **What the region effect means:** any finite patch of the universe sits inside something with a rest frame, so a
+  real chain would show the same kind of region effect; it says the vacuum, not the chain, sets that frame. Jacobson's
+  route uses small patches deep inside, where that effect should fade, which this 1+1 test is too small to show.
+- **Known:** the Sorkin–Johnston vacuum and its entanglement entropy (Sorkin and Yazdi 2018), random sprinkling keeping
+  boost symmetry (Bombelli, Henson, Sorkin 2009). **Ours, not lit-checked:** the side-by-side grid-vs-random test of
+  moving horizons as the speed half of Jacobson's 'same entropy per area' condition, and the polar-chain test.
+
+## Part 32. Moving horizons in 2+1 dimensions (rounds 39–40)
+
+*DRAFT, rounds 39–40 (Nov 29, 2026). Scripts: `horizons_2plus1.py` → `horizons_2plus1.json` (about 17 minutes, peak
+about 2.5 GB) and `horizons_2plus1_cutoffs.py` → `horizons_2plus1_cutoffs.json` (about 5 minutes, 2.2 GB); `checks.py`
+reads the json and recomputes only the symmetry part. Checks MH7–MH9. No new Lean.*
+
+![Fig 46](figures/fig46_horizons_2plus1.png)
+
+*Fig 46. (a) The change in a patch's entropy when its horizon moves, against speed, in 2+1 dimensions. Solid: the
+region the points fill stays at rest; random points (green) and the cubic grid (red) both rise about 9%, the region's
+effect. Dashed: the region moves along with the horizon; random points change by exactly 0, while the grid changes
+by +27% moving along an axis (red) and by −4% then +2% along a diagonal (orange). (b) The entropy of a resting patch
+against its size, relative to the smallest, for four of round 40's cutoffs (3 scatterings each): the mode-count
+cutoffs grow close to the edge's length (dotted) but bend a little below it, and a fixed-scale cutoff grows like the
+volume (dashed). (c) A patch in 2+1 is a double cone whose edge is a circle; a moving one is tilted, with the same volume.*
+
+**Result:** the 1+1 answer holds one dimension up. Random spacetime points have no frame of their own: the only
+change is against the finite region's frame, and it vanishes exactly when the region moves along. A cubic grid picks
+out a frame and a direction: with the region moving along, its patch's entropy depends on how fast the horizon moves
+and on which way.
+
+### 32.1 How it's built
+
+About 5000 points fill a unit causal diamond in 2+1 Minkowski spacetime, at random or on a cubic grid of the same
+density (about 17 points across). The field is massless, in the same Sorkin–Johnston vacuum as Part 31. In 2+1 the
+signal a point sends falls off as 1/(2π τ) with proper time τ, so each pair's τ is read off the number of points
+between them (a diamond of height τ holds π τ³/12 of volume), a counting estimate of the kind Johnston used. The
+cutoff keeps the 0.5 N^(2/3) strongest modes, a rule that counts points only, so it can't pick a frame. A horizon's
+patch is a diamond of proper height 0.4 (about 300 points); a moving one is tilted by rapidity 0.25 or 0.5 (0.24 c or
+0.46 c), along a grid axis or a diagonal.
+
+### 32.2 Results (MH7, MH8)
+
+| horizon at 0.46 c, patch entropy change | region at rest | region moving with the horizon |
+|---|---|---|
+| random points (8 scatterings, 4 directions) | +9.3 ± 1.3% | 0, exactly |
+| cubic grid, along an axis (9 placements) | +9.4 ± 1.2% | +26.8 ± 1.5% |
+| cubic grid, along a diagonal | +6.8 ± 1.6% | +2.4 ± 1.7% |
+
+With the region at rest, grid and random points rise alike, so in 2+1 the region's frame dominates that column (in
+1+1 the grid fell instead). The clean test is again the right-hand column, where only the grid's own frame is left:
+the grid's patch changes by 27% along an axis and 2% along a diagonal, so its entropy depends on both the horizon's
+speed and its direction, while random points don't change at all.
+
+### 32.3 Which cutoff gives an area law? (round 40; MH9)
+
+The vacuum needs a cutoff (the finest modes a few points can't carry are dropped), and in 1+1 there is a standard
+one (Sorkin and Yazdi). In 2+1 there isn't, so round 40 tried seven on the same ~5000 random points, 3 scatterings,
+with patches from 0.25 to 0.45 high:
+
+| cutoff | how the entropy grows with patch size |
+|---|---|
+| keep the 0.25 or 0.5 N^(2/3) strongest modes | close to the edge's length; an area law and a logarithm both fit within the scatter, the logarithm a little better |
+| keep 1 or 2 N^(2/3) | slower, saturating; neither fits within the scatter |
+| keep modes above a fixed fraction of the largest | like the volume (a volume law), the known failure without the right cutoff |
+| cut the region only | breaks down (entropies jump and vanish) |
+
+So none is a clean area law at this size. The best cutoffs look like one over the sizes tried, but those sizes span
+less than a factor of 2, which can't tell an edge-length law from a logarithm. Telling them apart needs patches
+spanning a wider range, so many more points. None of this touches 32.2's result: the random points' exact 0 holds for
+any cutoff that counts points only.
+
+### 32.4 What this means, on its own merits
+
+- **What it shows:** in 2+1 as in 1+1, points scattered at random through spacetime give a horizon's patch no
+  dependence on how it moves beyond the region it sits in, and a grid does. That is the speed half of Jacobson's
+  "same entropy per area on every patch", now checked where horizons have an edge with length.
+- **Lead?** It firms up rounds 36–38 rather than opening something new: the chain Jacobson's route needs is a causal
+  set, in more than one dimension.
+- **Not shown:** at about 17 points across no cutoff gives a clean area law (32.3), so the absolute "entropy per
+  area" can't be read off; the counting Green function and the mode-count cutoff are reasonable choices, not the
+  only ones (the random points' exact 0 doesn't depend on them, the grid's numbers might). 3+1 wasn't run.
+- **Known:** the Sorkin–Johnston vacuum, spacetime entanglement entropy and its cutoff (Sorkin and Yazdi 2018), causal-
+  set Green functions from counting (Johnston), boost-invariant sprinkling (Bombelli, Henson, Sorkin 2009). **Ours, not
+  lit-checked:** the grid-vs-random moving-horizon test in 2+1, with the region at rest and moving along.
 
 ## Verdict, on its own merits
 
@@ -3011,6 +3197,13 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
   `own_energy_falls.json` (seconds).
 - `horizon_patches.py`: Part 30's strip entropies on the grid and on the grid-free chain; writes
   `horizon_patches.json` (about a minute).
+- `moving_horizons.py`: Part 31's polar chains and moving horizons on a grid and on random spacetime points; writes
+  `moving_horizons.json` (about 10 minutes, peak about 3 GB); `python3 moving_horizons.py rise` writes round 38's
+  `moving_horizons_rise.json` (about 27 minutes, peak about 2.3 GB).
+- `horizons_2plus1.py`: Part 32's moving horizons in 2+1 dimensions on random points and a cubic grid; writes
+  `horizons_2plus1.json` (about 17 minutes, peak about 2.5 GB).
+- `horizons_2plus1_cutoffs.py`: Part 32's seven cutoffs and how the entropy grows with patch size; writes
+  `horizons_2plus1_cutoffs.json` (about 5 minutes, 2.2 GB).
 - `fourth_rule_closed.py`: the closed-form field-energy pieces (Fock's function) and their finite parts at each body.
 - `fourth_rule_integrals.py`: the four field-on-field integrals; writes `fourth_rule_integrals.json`; `--cross` adds
   the cross-checks (about 2 minutes, a few more with `--cross`).
@@ -3018,8 +3211,8 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
   about 5 minutes on 4 cores).
 - `numgr.py`: curvature at a point, exact derivatives and 50-digit arithmetic.
 - `grtools.py`: symbolic helper shared with the earlier pages.
-- `figures.py`: the forty-four figures in `figures/` (Figs 19–21 need `orbits.json`, Fig 22 `next_order.json`,
-  Fig 23 `fourth_rule.json`, Fig 24 `kerr_split.json`, Fig 25 `tower.json`, Fig 26 `tilt.json`, Fig 27 `polar.json`, Fig 28 `polar_split.json` and `polar.json`, Fig 29 `jet_boost.json`, Fig 30 `wobble_law.json`, Fig 31 `polar_coupling.json`, Fig 33 `river_term.json`, Fig 34 `equator_split.json`, Fig 35 `kn_split.json`, Fig 36 `shadow_split.json`, Fig 37 `echo_prediction.json` and `echo_compare.json`, Fig 38 `third_level_prediction.json` and `third_level_compare.json`, Fig 39 `fifth_rule.json`, Fig 40 `lagged_field_energy.json`, Fig 41 `pi2_channels.json`, Fig 42 `rules_fix_strength.json`, Fig 43 `own_energy_falls.json`, Fig 44 `horizon_patches.json`).
+- `figures.py`: the forty-six figures in `figures/` (Figs 19–21 need `orbits.json`, Fig 22 `next_order.json`,
+  Fig 23 `fourth_rule.json`, Fig 24 `kerr_split.json`, Fig 25 `tower.json`, Fig 26 `tilt.json`, Fig 27 `polar.json`, Fig 28 `polar_split.json` and `polar.json`, Fig 29 `jet_boost.json`, Fig 30 `wobble_law.json`, Fig 31 `polar_coupling.json`, Fig 33 `river_term.json`, Fig 34 `equator_split.json`, Fig 35 `kn_split.json`, Fig 36 `shadow_split.json`, Fig 37 `echo_prediction.json` and `echo_compare.json`, Fig 38 `third_level_prediction.json` and `third_level_compare.json`, Fig 39 `fifth_rule.json`, Fig 40 `lagged_field_energy.json`, Fig 41 `pi2_channels.json`, Fig 42 `rules_fix_strength.json`, Fig 43 `own_energy_falls.json`, Fig 44 `horizon_patches.json`, Fig 45 `moving_horizons.json` and `moving_horizons_rise.json`, Fig 46 `horizons_2plus1.json` and `horizons_2plus1_cutoffs.json`).
 - `lean/SpinningRiver.lean`: `shear_sq`, `cellMap_mul`, `shear_layers`, `kerr_period`; round 7 adds `area_law`,
   `rim_at_light`, `tphi_block`, `horizon_rate`; round 8 adds `complex_distance`, `conj_product`; round 9 adds `ray_norm`; round 11 adds `velocity_addition`, `strut_push`; round 12 adds `clock_multiply`; round 13 adds `two_pn_miss`; round 14 adds `fourth_rule_residual`, `fourth_rule_point_term`; round 15 adds `own_field_squared`; round 16 adds `kerr_factor_pieces`, `boost_push`, `ring_speed`; round 17 adds `shifted_orbit_factor`; round 18 adds `shifted_laplace`, `kerr_laplace_sum`; round 19 adds `kerr_polar_prefactor_newton`, `kerr_polar_prefactor_schwarzschild`; round 20 adds `ee_alone_polar_prefactor`, `ee_alone_polar_modulus`, `equator_push_twist_cancel`, `polar_push_total`; round 21 adds `jet_minus_two_velocities`, `jet_push_on_orbit`, `two_velocity_spin_factor`, `polar_turning_ratio`; round 22 adds `kerr_radial_wobble`, `kerr_vertical_wobble`, `circular_binding`, `mino_radial_stiffness`, `mino_vertical_stiffness` (these two now take
   `(2 : K) ≠ 0`, as in the library's copy: in characteristic 2 both orbit conditions lose their M terms); round 23 adds
@@ -3033,7 +3226,7 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
   `push_shadow_radius`; round 29 adds `push_null_term`, `one_dial_beta_gamma`, `square_dial_perihelion`; round 30 adds `third_level_phase_weight`, `pi_floor_phase`;
   round 31 adds `boost_safe_shape`, `time_part_circle`; round 32 adds `lag_cancels_shape`,
   `lagged_sum_is_time_derivative`; round 33 adds `pi_forms_differ_by_time_derivative`, `adm_pi_circle`; round 34
-  adds `boost_drops_out`; round 35 adds `nordtvedt_weight`; round 36 adds `square_symmetric_form`. Rounds 27–28's were checked in sympy; rounds 29–36's have compiled in the library (round 32's
+  adds `boost_drops_out`; round 35 adds `nordtvedt_weight`; round 36 adds `square_symmetric_form`; round 37 adds `boost_keeps_interval` (round 37's not yet compiled). Rounds 27–28's were checked in sympy; rounds 29–36's have compiled in the library (round 32's
   ported there in grind style, so the library's copy differs from this file's).
   Rounds 18–26's theorems have compiled in the library (as `Topics.SpinningRiver`). It builds on `FusedAlgebra.Topics.JetFields`.
 
@@ -3106,3 +3299,5 @@ show up at fourth order in direction, which is exactly the η(k) measured here.
 | what fixes the moving meetings' strength: the river's rules give κ = 0, boosts and the jet rule leave it free, and only the consistency rule (field energy pulls, pushes and drags like mass) fixes it at 41/16 | **ours** in the river's terms (FX1–FX3); the bootstrap derivation of Einstein's equations (Kraichnan, Deser) known |
 | the river's own energy rides the river: Nordtvedt's η rederived from the river's two strengths, so universality with the push's γ = 1 forces field energy's pull β = 1; the time study's Jacobson and Bianchi results joined to the consistency rule | **ours** in the river's terms (NE1–NE3); Nordtvedt's formula, the lunar laser ranging and Cassini bounds, Jacobson 1995 and Will's strong-equivalence conjecture known |
 | the same entropy per area on every patch: every place yes (only mass × step enters), every direction only without a grid (square grid's refined gap about 9%, rounder steps 8%, randomly scattered points 1.017 ± 0.013) | **ours**, not lit-checked (HP1–HP4); the area law and its cutoff dependence, Jacobson 1995, and random sprinkling keeping boost symmetry (Bombelli, Henson, Sorkin 2009) known |
+| moving horizons: with the region the points fill moving along with the horizon, random spacetime points change by exactly 0 and a regular grid's patch loses 4.7 ± 1.4% at 0.46 c; with the region at rest random points gain 5.7 ± 1.2% (the vacuum keeps the region's frame) and the grid loses 27%; polar chains don't fix direction | **ours**, not lit-checked (MH1–MH6); the Sorkin–Johnston vacuum and its entanglement entropy (Sorkin–Yazdi 2018) and boost-invariant sprinkling (Bombelli, Henson, Sorkin 2009) known |
+| moving horizons in 2+1: random points change by exactly 0 with the region moving along (+9% against a region at rest); a cubic grid then changes +27% along an axis and +2% along a diagonal at 0.46 c; of seven cutoffs none gives a clean area law at about 17 points across (the best can't be told from a logarithm; a fixed scale gives a volume law) | **ours**, not lit-checked (MH7–MH9); the Sorkin–Johnston vacuum, its entanglement entropy and causal-set Green functions from counting known |

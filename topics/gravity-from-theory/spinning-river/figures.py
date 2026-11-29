@@ -2369,6 +2369,131 @@ def fig44():
     save(fig, "fig44_horizon_patches.png")
 
 
-for f in (fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44):
+def fig45():
+    mh = json.load(open(os.path.join(HERE, "moving_horizons.json")))
+    fig, axs = plt.subplots(2, 2, figsize=(14.5, 12.5))
+    # (a) polar chains: radial over ring-tangent entropy per length, against link radius
+    ax = axs[0, 0]
+    for name, c, mk in (("polar rings", BLUE, "o"), ("sunflower", ORANGE, "^")):
+        rows = [r for r in mh["polar"] if r["chain"] == name]
+        ax.plot([r["rc"] for r in rows], [r["radial_over_tangent"] for r in rows], mk + "-", color=c, ms=11, lw=2.2,
+                label=name + (" (no clean area law around its centre)" if name == "sunflower" else ""))
+    sq = mh["square_calibration"]["diag_over_axis"]
+    ax.axhline(sq, color=RED, lw=2, ls="--", label=f"square grid, diagonal over straight ({sq:.2f})")
+    ax.axhline(1, color="k", lw=0.8, ls=":")
+    ax.set_xlabel("link distance (in ring spacings)")
+    ax.set_ylabel("entropy per length: edge facing the centre / edge along a ring")
+    ax.set_xticks([1.4, 1.6, 1.8]); ax.set_ylim(0.85, 1.15)
+    ax.legend(loc="lower right", fontsize=10)
+    ax.set_title("(a) Polar chains: facing the centre vs sideways differs\nby up to 12% either way, and the sign depends on the linking")
+    # (b) entropy of a moving horizon's patch against its speed: against the region's frame, and with the region moving along
+    ax = axs[0, 1]
+    mr = json.load(open(os.path.join(HERE, "moving_horizons_rise.json")))
+    v = [0.0, float(np.tanh(0.25)), float(np.tanh(0.5))]
+    def series(d):
+        return [0.0] + [100*d[k][0] for k in ("0.25", "0.5")], [0.0] + [100*d[k][1] for k in ("0.25", "0.5")]
+    for d, c, fmt, lab in ((mr["grid_change"]["rest_region"], RED, "o-", "grid, region at rest"),
+                           (mr["random_change"]["0.2"], GREEN, "s-", "random points, region at rest (16 scatterings)"),
+                           (mr["grid_change"]["comoving_region"], RED, "o--", "grid, region moving with the horizon")):
+        m, e = series(d)
+        ax.errorbar(v, m, yerr=e, fmt=fmt, color=c, ms=11, lw=2.4, capsize=6, mfc="white" if "--" in fmt else c, label=lab)
+    ax.plot(v, [0, 0, 0], "s--", color=GREEN, ms=11, lw=2.4, mfc="white",
+            label="random points, region moving with the horizon (exactly 0)")
+    ax.axhline(0, color="k", lw=0.8, ls=":")
+    ax.set_xlabel("speed of the horizon, as a fraction of light speed")
+    ax.set_ylabel("change in the patch's entropy vs a horizon at rest (%)")
+    ax.set_ylim(-32, 12)
+    ax.legend(loc="lower left", fontsize=9.5)
+    ax.set_title("(b) Moving horizon, same area: random points change only against\nthe region's own frame; a grid changes even with the region moving along")
+    # (c), (d): the two point sets in spacetime with a resting and a moving patch
+    for ax, kind in ((axs[1, 0], "random"), (axs[1, 1], "grid")):
+        rho = 500
+        if kind == "random":
+            rng = np.random.default_rng(2); n = rng.poisson(rho); u, vv = rng.random(n), rng.random(n)
+        else:
+            g = np.arange(-1, 2, 1/np.sqrt(rho)); T, X = np.meshgrid(g, g)
+            u = ((T + X)/np.sqrt(2)).ravel(); vv = ((T - X)/np.sqrt(2)).ravel()
+            ok = (u > 0) & (u < 1) & (vv > 0) & (vv < 1); u, vv = u[ok], vv[ok]
+        t, x = (u + vv)/np.sqrt(2), (u - vv)/np.sqrt(2)
+        ax.scatter(x, t, s=9, color=GREY)
+        for y, c, lab in ((0.0, BLUE, "horizon at rest"), (0.5, PURPLE, "horizon at 0.46 c")):
+            hu, hv = 0.35*np.exp(y)/2, 0.35*np.exp(-y)/2
+            cu = np.array([0.5 - hu, 0.5 + hu, 0.5 + hu, 0.5 - hu, 0.5 - hu])
+            cv = np.array([0.5 - hv, 0.5 - hv, 0.5 + hv, 0.5 + hv, 0.5 - hv])
+            ax.plot((cu - cv)/np.sqrt(2), (cu + cv)/np.sqrt(2), color=c, lw=2.4, label=lab)
+            ins = (np.abs(u - 0.5) < hu) & (np.abs(vv - 0.5) < hv)
+            ax.scatter(x[ins], t[ins], s=16, color=c)
+        ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
+        ax.set_xlabel("space"); ax.set_ylabel("time")
+        ax.legend(loc="upper right", fontsize=10)
+        ax.set_title("(c) Points scattered at random through space and time:\na moving patch sees the same kind of scattering"
+                     if kind == "random" else
+                     "(d) A regular grid: a moving patch sees the rows slanted,\nso the grid picks out a rest frame")
+    fig.suptitle("Fig 45. Moving horizons: only points scattered at random through spacetime have no frame of their own (DRAFT, 1+1D)",
+                 fontsize=13)
+    fig.tight_layout()
+    save(fig, "fig45_moving_horizons.png")
+
+
+def fig46():
+    h3 = json.load(open(os.path.join(HERE, "horizons_2plus1.json")))
+    fig = plt.figure(figsize=(20, 7.4))
+    # (a) change in a moving patch's entropy against speed
+    ax = fig.add_subplot(1, 3, 1)
+    v = h3["speeds_over_c"]; gc = h3["grid_change"]; rr = h3["random_change_region_at_rest"]
+    def ser(f):
+        return [0.0] + [100*f(y)[0] for y in ("0.25", "0.5")], [0.0] + [100*f(y)[1] for y in ("0.25", "0.5")]
+    for f, c, fmt, lab in ((lambda y: rr[y], GREEN, "s-", "random points, region at rest"),
+                           (lambda y: gc[f"rest {y},0.000"], RED, "o-", "cubic grid, region at rest (along an axis)"),
+                           (lambda y: gc[f"comoving {y},0.000"], RED, "o--", "grid, region moving along (along an axis)"),
+                           (lambda y: gc[f"comoving {y},0.785"], ORANGE, "^--", "grid, region moving along (diagonal)")):
+        m, e = ser(f)
+        ax.errorbar(v, m, yerr=e, fmt=fmt, color=c, ms=10, lw=2.2, capsize=5, mfc="white" if "--" in fmt else c, label=lab)
+    ax.plot(v, [0, 0, 0], "s--", color=GREEN, ms=10, lw=2.2, mfc="white", label="random points, region moving along (exactly 0)")
+    ax.axhline(0, color="k", lw=0.8, ls=":")
+    ax.set_xlabel("speed of the horizon, as a fraction of light speed")
+    ax.set_ylabel("change in the patch's entropy vs a horizon at rest (%)")
+    ax.set_ylim(-8, 32); ax.legend(loc="upper left", fontsize=9)
+    ax.set_title("(a) 2+1 dimensions: random points change only against the\nregion's frame; a grid depends on speed and direction")
+    # (b) does the entropy grow with the horizon's size? seven cutoffs (round 40)
+    ax = fig.add_subplot(1, 3, 2)
+    cf = json.load(open(os.path.join(HERE, "horizons_2plus1_cutoffs.json"))); t = np.array(cf["taus"]); f = cf["fits"]
+    for k, c, mk, lab in (("count c=0.25", GREEN, "s", "keep 0.25 N^(2/3) modes"), ("count c=0.5", BLUE, "o", "keep 0.5 N^(2/3) modes (used in (a))"),
+                          ("count c=1.0", PURPLE, "D", "keep 1 N^(2/3) modes"), ("same scale 0.02", ORANGE, "^", "fixed-scale cutoff")):
+        S = np.array(f[k]["S"]); e = np.array(f[k]["err"])
+        ax.errorbar(t, S/S[0], yerr=e/S[0], fmt=mk + "-", color=c, ms=9, lw=2, capsize=4, label=lab)
+    tt = np.linspace(t[0], t[-1], 50)
+    ax.plot(tt, tt/t[0], ":", color="k", lw=2, label="area law (grows with the edge)")
+    ax.plot(tt, (tt/t[0])**3, "--", color=GREY, lw=1.5, label="volume law")
+    ax.set_xlabel("patch size (proper height, as a fraction of the region's)")
+    ax.set_ylabel("entanglement entropy, relative to the smallest patch")
+    ax.set_ylim(0.8, 4.2); ax.legend(loc="upper left", fontsize=8.5)
+    ax.set_title("(b) Seven cutoffs, none a clean area law: mode-count cutoffs\ngrow a bit slower than the edge; a fixed scale gives volume")
+    # (c) a resting and a moving patch among random points in 2+1
+    ax = fig.add_subplot(1, 3, 3, projection="3d")
+    rng = np.random.default_rng(4); P = rng.random((1600, 3))*[1, 1, 1] - [0, .5, .5]
+    d1 = P - [0, 0, 0]; d2 = [1, 0, 0] - P
+    ok = (d1[:, 0] >= np.hypot(d1[:, 1], d1[:, 2])) & (d2[:, 0] >= np.hypot(d2[:, 1], d2[:, 2])); P = P[ok]
+    ax.scatter(P[:, 1], P[:, 2], P[:, 0], s=7, color=GREY, alpha=0.6); ax.view_init(elev=8, azim=-70)
+    th = np.linspace(0, 2*np.pi, 60)
+    for y, c, lab in ((0.0, BLUE, "horizon at rest"), (0.5, PURPLE, "horizon at 0.46 c")):
+        e = np.array([np.cosh(y), np.sinh(y), 0])*0.2; a = np.array([0.5, 0, 0]) - e; b = np.array([0.5, 0, 0]) + e
+        # waist circle of the diamond, boosted: the set of points null from both tips at mid proper time
+        r = 0.2; ring = np.c_[np.zeros_like(th), r*np.cos(th), r*np.sin(th)]
+        ch, sh = np.cosh(y), np.sinh(y); ring = np.c_[ch*ring[:, 0] + sh*ring[:, 1], sh*ring[:, 0] + ch*ring[:, 1], ring[:, 2]] + [0.5, 0, 0]
+        for tip in (a, b):
+            for k in range(0, 60, 6):
+                ax.plot([tip[1], ring[k, 1]], [tip[2], ring[k, 2]], [tip[0], ring[k, 0]], color=c, lw=0.8)
+        ax.plot(ring[:, 1], ring[:, 2], ring[:, 0], color=c, lw=2.4, label=lab)
+    ax.set_xlabel("x"); ax.set_ylabel("y"); ax.set_zlabel("time")
+    ax.set_xticks([]); ax.set_yticks([]); ax.set_zticks([]); ax.legend(loc="upper left", fontsize=9)
+    ax.set_title("(c) A horizon's patch in 2+1: a double cone whose edge\nis a circle; moving, it tilts but keeps its volume")
+    fig.suptitle("Fig 46. Moving horizons in 2+1 dimensions: random spacetime points have no frame; a cubic grid has one (DRAFT)",
+                 fontsize=13)
+    fig.tight_layout()
+    save(fig, "fig46_horizons_2plus1.png")
+
+
+for f in (fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44, fig45, fig46):
     f()
 print("figures:", sorted(os.listdir(FIG)))
