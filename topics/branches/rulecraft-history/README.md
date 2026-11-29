@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (⊕, mult-add, fused, trace monoid) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, 26 Nov 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Follows up lead F2 of [`closed-leads-fresh-look/`](../../reviews/closed-leads-fresh-look/README.md). Checks:
+**DRAFT, 26 Nov 2026.** Part of Affine Composition Theory (repo: affine-composition). Follows up lead F2 of [`closed-leads-fresh-look/`](../../reviews/closed-leads-fresh-look/README.md). Checks:
 [`checks.py`](checks.py) (24 of 24 pass, [output](checks_output.txt)); polishing pass [`polish.py`](polish.py) (4 of 4,
 [output](polish_output.txt)); pictures [`figures.py`](figures.py). Coupling (section 9):
 [`coupling_checks.py`](coupling_checks.py) (11 of 11, [output](coupling_output.txt)), [`coupling_polish.py`](coupling_polish.py)

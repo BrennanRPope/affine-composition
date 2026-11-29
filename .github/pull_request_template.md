@@ -41,4 +41,4 @@
 - [ ] VERSION not changed
 - [ ] If an AI assistant wrote part of this, the parts are named above
 
-By opening this pull request, I agree that the code is contributed under the Apache License 2.0 and everything else under CC BY 4.0, as described in [CONTRIBUTING.md](https://github.com/BrennanRPope/fused-hyperoperation-algebra/blob/main/CONTRIBUTING.md#licensing-of-contributions).
+By opening this pull request, I agree that the code is contributed under the Apache License 2.0 and everything else under CC BY 4.0, as described in [CONTRIBUTING.md](https://github.com/BrennanRPope/affine-composition/blob/main/CONTRIBUTING.md#licensing-of-contributions).

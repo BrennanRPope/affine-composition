@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (fused, wall, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 27 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan on a
+**DRAFT, Nov 27 2026.** Part of Affine Composition Theory (repo: affine-composition). Asked for by Brennan on a
 voice call: look at the negative side of the odds dial, and especially the point −1, "and see if we can discover anything
 just by looking at that point"; then "the negative might mean a different time, a different arrow of time ... could we
 link the two concepts together ... it may even be literally fundamentally the same thing."

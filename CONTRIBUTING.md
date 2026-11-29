@@ -50,7 +50,7 @@ help with.
 
 ## How we work
 
-Work is tracked in [GitHub Issues](https://github.com/BrennanRPope/fused-hyperoperation-algebra/issues), one issue per
+Work is tracked in [GitHub Issues](https://github.com/BrennanRPope/affine-composition/issues), one issue per
 piece of work, including each lead on the README's short list.
 
 1. **Pick an issue.** Comment on it to say you're taking it, so two people don't do the same work.

@@ -4,7 +4,7 @@
 
 Page: [index.html](index.html)
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
+**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: affine-composition).
 Asked for by Brennan: "I'd like similar surveys for the other dials as well", after the shape-dial survey, whose ask was
 "a survey of all of our laws that we've proven to see if the shape dial is able to move from one to another, not just
 these 2, but really all of them", then "check all laws using the shape dial to see if a new law emerges and what it

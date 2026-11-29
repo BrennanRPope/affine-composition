@@ -13,7 +13,7 @@ The dependency runs one way only. Nothing in the algebra mentions shapes, dials 
 
 ## Names
 
-- The repo keeps the name **fused-hyperoperation-algebra**, which is the algebra's name.
+- The repo kept the name **fused-hyperoperation-algebra**, the algebra's name, until Nov 29, 2026, when Brennan renamed it **affine-composition**.
 - The README presents both layers: the algebra first, then the theory built on it.
 - CITATION.cff, .zenodo.json and the version number stay unchanged until the 1.0 name question is settled.
 - Earlier names of the theory: Hypercube Composition Theory (Nov 25), and Fused Mult-Add Algebra / Fused Hyperoperation Algebra for the whole project before that.

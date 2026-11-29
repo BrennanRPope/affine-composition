@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (✳, mult-add, fused, rung, wall, twist, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Nothing here is
+**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: affine-composition). Nothing here is
 reviewed or published.
 
 Asked for by Brennan (voice, Nov 26): "make a similar pass on … anything we've ruled out so far. To say, have we looked

@@ -1,7 +1,7 @@
 # Fused Hyperoperation Algebra and Affine Composition Theory
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24539304.svg)](https://doi.org/10.5281/zenodo.24539304)
-[![CI](https://github.com/BrennanRPope/fused-hyperoperation-algebra/actions/workflows/ci.yml/badge.svg)](https://github.com/BrennanRPope/fused-hyperoperation-algebra/actions/workflows/ci.yml)
+[![CI](https://github.com/BrennanRPope/affine-composition/actions/workflows/ci.yml/badge.svg)](https://github.com/BrennanRPope/affine-composition/actions/workflows/ci.yml)
 [![axioms: 3 standard](https://img.shields.io/badge/axioms-3%20standard-blue)](ASSUMPTIONS.md)
 [![sorry: 0](https://img.shields.io/badge/sorry-0-brightgreen)](ASSUMPTIONS.md)
 
@@ -103,9 +103,9 @@ Every result here rests on one of three things, and the repo keeps each one visi
 
 The checks come in three kinds, and only the first runs on every push (Brennan, Nov 29: "I only want the tests that behave as unit tests for the framework we rely on to run on each CI build").
 
-- **Framework checks, on every push.** The [CI build](https://github.com/BrennanRPope/fused-hyperoperation-algebra/actions/workflows/ci.yml) tests the framework itself: it rebuilds the whole library and its Mathlib version and map, compiles every topic's own Lean file, fails on any `sorry` or non-standard axiom, fails if ASSUMPTIONS.md is out of date, and runs the 18 Python checks of the cube, the rungs, the dials and the circle operation listed in [tools/checks_framework.txt](tools/checks_framework.txt). A red badge at the top means something new broke the framework.
-- **Research checks, started by hand.** Every other quick check tests a result built on the framework (a physics reading, a prime pattern, a new tie). They run in the [research-checks](https://github.com/BrennanRPope/fused-hyperoperation-algebra/actions/workflows/research-checks.yml) workflow, from the Actions tab (Run workflow).
-- **Slow numeric runs, started by hand.** The long runs listed in [tools/checks_slow.txt](tools/checks_slow.txt), each over about a minute, run in the [slow-checks](https://github.com/BrennanRPope/fused-hyperoperation-algebra/actions/workflows/slow-checks.yml) workflow.
+- **Framework checks, on every push.** The [CI build](https://github.com/BrennanRPope/affine-composition/actions/workflows/ci.yml) tests the framework itself: it rebuilds the whole library and its Mathlib version and map, compiles every topic's own Lean file, fails on any `sorry` or non-standard axiom, fails if ASSUMPTIONS.md is out of date, and runs the 18 Python checks of the cube, the rungs, the dials and the circle operation listed in [tools/checks_framework.txt](tools/checks_framework.txt). A red badge at the top means something new broke the framework.
+- **Research checks, started by hand.** Every other quick check tests a result built on the framework (a physics reading, a prime pattern, a new tie). They run in the [research-checks](https://github.com/BrennanRPope/affine-composition/actions/workflows/research-checks.yml) workflow, from the Actions tab (Run workflow).
+- **Slow numeric runs, started by hand.** The long runs listed in [tools/checks_slow.txt](tools/checks_slow.txt), each over about a minute, run in the [slow-checks](https://github.com/BrennanRPope/affine-composition/actions/workflows/slow-checks.yml) workflow.
 
 Every check script is in exactly one of the three, so none is dropped. The scripts stay in their topic folders, next to the write-ups they check; the lists say which kind each one is. `python tools/run_checks.py --framework`, `--research` or `--slow-only` runs one kind locally. See [CI-COVERAGE.md](docs/CI-COVERAGE.md) for the details.
 

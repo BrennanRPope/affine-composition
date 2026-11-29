@@ -9,7 +9,7 @@ authors:
     given-names: Brennan R.
     orcid: "https://orcid.org/0009-0001-7248-7300"
 license: Apache-2.0
-repository-code: "https://github.com/BrennanRPope/fused-hyperoperation-algebra"
+repository-code: "https://github.com/BrennanRPope/affine-composition"
 abstract: >-
   One geometric picture behind the composition law a + b + k·ab (mult-add):
   stretch a unit box by a one way and b the other, and the extra area is the

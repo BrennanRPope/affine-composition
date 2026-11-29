@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (fused, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 26 2026.* Part of Affine Composition Theory (repo: fused-hyperoperation-algebra). Asked for by Brennan:
+*Nov 26 2026.* Part of Affine Composition Theory (repo: affine-composition). Asked for by Brennan:
 "Yes I want these shapes as first class citizens in the model and reaching them as simple dials", then "So is this
 the sixth fundamental dial?" and "I'm unclear on how this will yield the higher order shapes as a dial", and then
 (asked whether depth should join the dial list): "make sure it's really a new dial ... in as rigorous a way as you can

@@ -2,7 +2,7 @@
 
 > **Names:** some words or symbols on this page (fused) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: fused-hyperoperation-algebra).
+**DRAFT, Nov 26 2026.** Part of Affine Composition Theory (repo: affine-composition).
 Asked for by Brennan on a call, after the hypersphere pass found Newton's orbits are great circles on S³: "That just made me think of the three-body problem." He said yes to checking whether the special three-body solutions keep a piece
 of the 3-sphere picture, and added: "I wonder if there's a way to find other orbits by looking for a minimum of some sort."
 

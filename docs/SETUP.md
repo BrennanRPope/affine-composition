@@ -14,8 +14,8 @@ Linux and macOS work as written. On Windows, use WSL, because the Lean build is 
 ## 1. Get the repo
 
 ```
-git clone https://github.com/BrennanRPope/fused-hyperoperation-algebra.git
-cd fused-hyperoperation-algebra
+git clone https://github.com/BrennanRPope/affine-composition.git
+cd affine-composition
 ```
 
 The clone is large (about 6,800 files), mostly figures and saved data. Every command below runs from the repo's top

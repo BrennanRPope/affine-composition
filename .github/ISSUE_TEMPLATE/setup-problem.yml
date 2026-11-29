@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please follow [docs/SETUP.md](https://github.com/BrennanRPope/fused-hyperoperation-algebra/blob/main/docs/SETUP.md) first. If CI on main is green and a step fails for you, this form is the right place.
+        Please follow [docs/SETUP.md](https://github.com/BrennanRPope/affine-composition/blob/main/docs/SETUP.md) first. If CI on main is green and a step fails for you, this form is the right place.
   - type: input
     id: command
     attributes:

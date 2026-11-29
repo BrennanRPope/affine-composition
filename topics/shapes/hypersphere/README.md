@@ -3,7 +3,7 @@
 > **Names:** some words or symbols on this page (mult-add, fused, rung) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
 **DRAFT, Nov 26 2026.** Part of Affine Composition Theory, the theory built on Fused Hyperoperation Algebra (repo:
-fused-hyperoperation-algebra). The algebra supplies the circle operation a ∘ₖ b = a + b + k·ab (called mult-add before
+affine-composition). The algebra supplies the circle operation a ∘ₖ b = a + b + k·ab (called mult-add before
 1.0); the theory supplies the shapes and dials. The hypersphere is the round setting of the ℓp exponent, **p = 2**
 (between the cross-polytope at p = 1 and the cube at p = ∞).
 Asked for by Brennan on a call: "That hypersphere is what I'd like to look at, to see if we can derive all of the fundamental laws from it", and whether polar coordinates are simpler on a hypersphere than on the other shapes. He
