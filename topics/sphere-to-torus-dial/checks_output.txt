@@ -1,0 +1,34 @@
+[PASS] C1 curvature Euler number of the apple (sphere side, 0 <= t < 1): numeric integral matches 2*sqrt(1 - t^2) at 15 settings, worst gap 1.0e-08
+     t = 0.0000: numeric +2.000000   2*sqrt(1-t^2) = +2.000000
+     t = 0.1000: numeric +1.989975   2*sqrt(1-t^2) = +1.989975
+     t = 0.2000: numeric +1.959592   2*sqrt(1-t^2) = +1.959592
+     t = 0.3000: numeric +1.907878   2*sqrt(1-t^2) = +1.907878
+     t = 0.4000: numeric +1.833030   2*sqrt(1-t^2) = +1.833030
+     t = 0.5000: numeric +1.732051   2*sqrt(1-t^2) = +1.732051
+     t = 0.6000: numeric +1.600000   2*sqrt(1-t^2) = +1.600000
+     t = 0.7000: numeric +1.428286   2*sqrt(1-t^2) = +1.428286
+     t = 0.8000: numeric +1.200000   2*sqrt(1-t^2) = +1.200000
+     t = 0.8660: numeric +1.000000   2*sqrt(1-t^2) = +1.000000
+     t = 0.9000: numeric +0.871780   2*sqrt(1-t^2) = +0.871780
+     t = 0.9500: numeric +0.624500   2*sqrt(1-t^2) = +0.624500
+     t = 0.9800: numeric +0.397995   2*sqrt(1-t^2) = +0.397995
+     t = 0.9900: numeric +0.282135   2*sqrt(1-t^2) = +0.282135
+     t = 0.9990: numeric +0.089420   2*sqrt(1-t^2) = +0.089420
+[PASS] C2 curvature Euler number of the doughnut (t > 1): all zero: t=1.001: -5.0e-09, t=1.05: +3.0e-09, t=1.2: +2.3e-08, t=1.5: -9.3e-09, t=2.0: -9.5e-09, t=3.0: -7.2e-09
+[PASS] C3 the curvature number runs into 0 at the horn torus with no jump: t=1-1e-02: 0.2821, t=1-1e-03: 0.0894, t=1-1e-04: 0.0283, t=1-1e-05: 0.0089  (falls like 2*sqrt(2*(1-t)))
+[PASS] C4 curvature + the two dimples' angle defects = 2 every time (topology kept): t=0.000: cone angle 1.0000 turn, defect 0.0000 each; t=0.300: cone angle 0.9539 turn, defect 0.0461 each; t=0.500: cone angle 0.8660 turn, defect 0.1340 each; t=0.866: cone angle 0.5000 turn, defect 0.5000 each; t=0.950: cone angle 0.3123 turn, defect 0.6877 each; t=0.990: cone angle 0.1411 turn, defect 0.8589 each
+[PASS] C5 topological Euler numbers jump in whole steps: apple (sphere with two dimples) 2, horn torus 1, doughnut 0
+[PASS] C6 textbook reference: a football with cone angle 2*pi*beta at both tips gives 2*beta: beta=1.0: 2.0000, beta=0.75: 1.5000, beta=0.5: 1.0000, beta=0.25: 0.5000
+[PASS] C7 in-between numbers still compose by the law: reduced number of X x Y = a + b + ab: t=(0.0,0.5): +2.4641 vs +2.4641; t=(0.5,0.866): +0.7322 vs +0.7322; t=(0.3,0.95): +0.1915 vs +0.1915; t=(0.7,1.5): -1.0000 vs -1.0000
+[PASS] C8 the dial runs from +1 (sphere) through the law's identity 0 to its absorber -1 (doughnut): -1 o x = -1 for every x tested; reduced number 0 at t = sqrt(3)/2 = 0.8660, where each dimple's cone angle is half a turn
+[PASS] C9 doughnut = figure eight + sphere, term by term: a + b + ab with a = b = -1: wedge S1 v S1 (figure eight): -2, smash S1 ^ S1 = sphere: +1, product S1 x S1 = doughnut: -1
+[PASS] C10 fractional heights are not defined at the doughnut's value -1 in the repo's construction: E^-1(-1) = ln 0 = -infinity; the regular fractional flow is built on [0, inf) only, and -1 lies outside it
+[PASS] C11 the dimension rung alone: 2 at the sphere, 0 only at n = 3 (the 3-sphere), and it can't tell the doughnut from the sphere: n=2: 2.000, n=2.25: 1.707, n=2.5: 1.000, n=2.75: 0.293, n=3: 0.000; the doughnut has n = 2 too, where the curve says 2, not 0
+[PASS] C12 wave count: same leading term for sphere and doughnut of equal area, constants 1/3 and 0 (= chi/6): t=0.02: sphere 0.3347, doughnut +0.0e+00; t=0.01: sphere 0.3340, doughnut +1.4e-14; t=0.005: sphere 0.3337, doughnut -5.7e-14; t=0.002: sphere 0.3335, doughnut +1.1e-13
+[PASS] C13 two rungs multiplied: at whole settings the product is the real product shape's Euler number: (1,1) circle x circle = doughnut: 0, (2,2) S2 x S2: 4, (2,0) S2 x S0 = two spheres: 4, (1,2) circle x S2: 0, (0,0) S0 x S0 = four points: 4, (3,1) S3 x circle: 0
+[PASS] C14 the law does multiply counts: count1 x count2 - 1 = a + b + ab, at 200 random settings: worst gap 4.4e-16
+[PASS] C15 along two-dimensional settings (n1 + n2 = 2) the product never gives the sphere at a whole setting: from 4 (two spheres, at (2,0)) to 0 (doughnut, at (1,1)); it passes 2 only at n1 = 0.364 or 1.636, not whole: interpolation only
+[PASS] C16 at the doughnut's own setting (1, 1), keeping only the law's ab term gives the sphere: a = b = -1 so ab = +1 = sphere; and at whole settings ab is always the reduced count of S^(n1+n2) (smash of spheres is a sphere)
+[PASS] C17 turning both rungs together from (1,1) to (2,2) runs doughnut -> S2 x S2 (Euler number 4), not to the sphere: n=1: 0.000, n=1.25: 0.086, n=1.5: 1.000, n=1.75: 2.914, n=2: 4.000
+
+17 / 17 pass

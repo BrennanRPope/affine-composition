@@ -1,0 +1,526 @@
+{
+ "shapes": [
+  {
+   "group": "spheres",
+   "name": "S^0",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 2,
+   "textbook": 2,
+   "verdict": "reached",
+   "note": "rung 0"
+  },
+  {
+   "group": "spheres",
+   "name": "S^1",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "rung 1"
+  },
+  {
+   "group": "spheres",
+   "name": "S^2",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 2,
+   "textbook": 2,
+   "verdict": "reached",
+   "note": "rung 2"
+  },
+  {
+   "group": "spheres",
+   "name": "S^3",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "rung 3"
+  },
+  {
+   "group": "spheres",
+   "name": "S^4",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 2,
+   "textbook": 2,
+   "verdict": "reached",
+   "note": "rung 4"
+  },
+  {
+   "group": "spheres",
+   "name": "S^7",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "rung 7"
+  },
+  {
+   "group": "spheres",
+   "name": "S^10 (10-sphere, forces work)",
+   "knobs": [
+    "rungs"
+   ],
+   "chi": 2,
+   "textbook": 2,
+   "verdict": "reached",
+   "note": "rung 10"
+  },
+  {
+   "group": "conics",
+   "name": "circle / ellipse",
+   "knobs": [
+    "geometry",
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "plane dial (k, d) inside the parabola; topologically rung 1"
+  },
+  {
+   "group": "conics",
+   "name": "parabola",
+   "knobs": [
+    "geometry"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "plane dial on d = k^2/4; a closed curve once its point at infinity is added (projectively every conic is one circle)"
+  },
+  {
+   "group": "conics",
+   "name": "hyperbola",
+   "knobs": [
+    "geometry"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "plane dial outside the parabola; projectively a circle through two points at infinity"
+  },
+  {
+   "group": "angular",
+   "name": "square, solid",
+   "knobs": [
+    "rungs",
+    "law",
+    "geometry"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "law product of 2 segments: (2 + x)^2; corners rounded by p"
+  },
+  {
+   "group": "angular",
+   "name": "cube, solid",
+   "knobs": [
+    "rungs",
+    "law",
+    "geometry"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "law product of 3 segments: (2 + x)^3; corners rounded by p"
+  },
+  {
+   "group": "angular",
+   "name": "hypercube (tesseract), solid",
+   "knobs": [
+    "rungs",
+    "law",
+    "geometry"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "law product of 4 segments: (2 + x)^4; corners rounded by p"
+  },
+  {
+   "group": "angular",
+   "name": "simplex (tetrahedron), solid",
+   "knobs": [
+    "geometry"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "family pick A + p; one ball, like every polytope"
+  },
+  {
+   "group": "angular",
+   "name": "cross-polytope (octahedron), solid",
+   "knobs": [
+    "geometry"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "p = 1 on the cube family, or depth 2"
+  },
+  {
+   "group": "angular",
+   "name": "dodecahedron, solid",
+   "knobs": [
+    "geometry"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "family pick H3 + p"
+  },
+  {
+   "group": "angular",
+   "name": "24-cell, surface",
+   "knobs": [
+    "geometry",
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "family pick F4; surface is a 3-sphere (rung 3)"
+  },
+  {
+   "group": "angular",
+   "name": "600-cell, surface",
+   "knobs": [
+    "geometry",
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "family pick H4; surface is a 3-sphere"
+  },
+  {
+   "group": "angular",
+   "name": "120-cell, surface",
+   "knobs": [
+    "geometry",
+    "rungs"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "family pick H4; surface is a 3-sphere"
+  },
+  {
+   "group": "angular",
+   "name": "E8 lattice, wrapped (R^8 / E8)",
+   "knobs": [
+    "rungs",
+    "law",
+    "geometry"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "type: 8 circle rungs multiplied (8-torus); the lattice itself is the family pick"
+  },
+  {
+   "group": "surfaces",
+   "name": "doughnut (torus)",
+   "knobs": [
+    "rungs",
+    "law"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "rungs (1, 1), or holes w = 1"
+  },
+  {
+   "group": "surfaces",
+   "name": "2-hole surface",
+   "knobs": [
+    "holes/pinch"
+   ],
+   "chi": -2,
+   "textbook": -2,
+   "verdict": "reached",
+   "note": "holes w = 2 (not a product of rungs)"
+  },
+  {
+   "group": "surfaces",
+   "name": "3-hole surface",
+   "knobs": [
+    "holes/pinch"
+   ],
+   "chi": -4,
+   "textbook": -4,
+   "verdict": "reached",
+   "note": "holes w = 3 (not a product of rungs)"
+  },
+  {
+   "group": "surfaces",
+   "name": "M\u00f6bius strip",
+   "knobs": [
+    "twists"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "one twist on a strip (has an edge)"
+  },
+  {
+   "group": "surfaces",
+   "name": "projective plane",
+   "knobs": [
+    "twists"
+   ],
+   "chi": 1,
+   "textbook": 1,
+   "verdict": "reached",
+   "note": "twists c = 1"
+  },
+  {
+   "group": "surfaces",
+   "name": "Klein bottle",
+   "knobs": [
+    "twists"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "twists c = 2: same Euler number as the doughnut, told apart only by the twist knob"
+  },
+  {
+   "group": "products",
+   "name": "S^2 x S^2",
+   "knobs": [
+    "rungs",
+    "law"
+   ],
+   "chi": 4,
+   "textbook": 4,
+   "verdict": "reached",
+   "note": "rungs (2, 2)"
+  },
+  {
+   "group": "products",
+   "name": "S^1 x S^2",
+   "knobs": [
+    "rungs",
+    "law"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "rungs (1, 2), or gluing twist e = 0 on circles over S^2"
+  },
+  {
+   "group": "products",
+   "name": "3-torus",
+   "knobs": [
+    "rungs",
+    "law"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "rungs (1, 1, 1)"
+  },
+  {
+   "group": "twisted",
+   "name": "S^3 as circles over S^2",
+   "knobs": [
+    "gluing twist"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "gluing twist e = 1 (Hopf); the same shape as rung 3"
+  },
+  {
+   "group": "twisted",
+   "name": "real projective 3-space",
+   "knobs": [
+    "gluing twist"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "gluing twist e = 2; also the dodecahedron glued with a 180\u00b0 screw (shape-dials 8.2)"
+  },
+  {
+   "group": "twisted",
+   "name": "Poincar\u00e9 dodecahedral space",
+   "knobs": [
+    "gluing twist",
+    "geometry"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "reached",
+   "note": "dodecahedron glued with a 36\u00b0 screw (shape-dials 8.2); the twist here is a screw angle, not one winding number"
+  },
+  {
+   "group": "twisted",
+   "name": "CP^2",
+   "knobs": [
+    "gluing twist"
+   ],
+   "chi": 3,
+   "textbook": 3,
+   "verdict": "reached",
+   "note": "a 4-cell glued to S^2 with Hopf twist 1 (twist 0 gives S^2 v S^4, same cells)"
+  },
+  {
+   "group": "twisted",
+   "name": "CP^5 (forces work)",
+   "knobs": [
+    "gluing twist"
+   ],
+   "chi": 6,
+   "textbook": 6,
+   "verdict": "reached",
+   "note": "five Hopf steps; same as five S^2 rungs, swapped freely (Sym^5 S^2)"
+  },
+  {
+   "group": "twisted",
+   "name": "HP^2",
+   "knobs": [
+    "gluing twist"
+   ],
+   "chi": 3,
+   "textbook": 3,
+   "verdict": "reached",
+   "note": "an 8-cell glued to S^4 with the quaternion Hopf twist"
+  },
+  {
+   "group": "forces shapes",
+   "name": "S^2 x HP^2",
+   "knobs": [
+    "rungs",
+    "law",
+    "gluing twist"
+   ],
+   "chi": 6,
+   "textbook": 6,
+   "verdict": "reached",
+   "note": "rung 2 times HP^2"
+  },
+  {
+   "group": "forces shapes",
+   "name": "S^6 x CP^2",
+   "knobs": [
+    "rungs",
+    "law",
+    "gluing twist"
+   ],
+   "chi": 6,
+   "textbook": 6,
+   "verdict": "reached",
+   "note": "rung 6 times CP^2"
+  },
+  {
+   "group": "forces shapes",
+   "name": "quadric Q^5",
+   "knobs": [
+    "gluing twist"
+   ],
+   "chi": 6,
+   "textbook": 6,
+   "verdict": "numbers",
+   "note": "same cells as CP^5; one gluing step carries a 2 instead of a 1, so the twist knob must become a list, one number per step"
+  },
+  {
+   "group": "orbifolds",
+   "name": "football S^2/Z_n (n = 3)",
+   "knobs": [
+    "cone angles"
+   ],
+   "chi": 0.6666666666666666,
+   "textbook": 0.6666666666666666,
+   "verdict": "reached",
+   "note": "cone angle 1/3 turn at both tips; same knob as the pinch: dimple angle = 1 - w"
+  },
+  {
+   "group": "orbifolds",
+   "name": "teardrop (one cone point, angle 1/2)",
+   "knobs": [
+    "cone angles"
+   ],
+   "chi": 1.5,
+   "textbook": 1.5,
+   "verdict": "reached",
+   "note": "needs one cone angle per point, not one shared w"
+  },
+  {
+   "group": "beyond",
+   "name": "K3 surface",
+   "knobs": [
+    "stops"
+   ],
+   "chi": 24,
+   "textbook": 24,
+   "verdict": "stops",
+   "note": "cells and Euler number 24 come out, but the shape needs a 22 x 22 gluing matrix (intersection form), not a knob"
+  },
+  {
+   "group": "beyond",
+   "name": "exotic 7-spheres (27 of them)",
+   "knobs": [
+    "stops"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "stops",
+   "note": "same cells, same topology as S^7; they differ only in smoothness, which no knob here sees"
+  },
+  {
+   "group": "beyond",
+   "name": "every closed 4D shape",
+   "knobs": [
+    "stops"
+   ],
+   "chi": 0,
+   "textbook": 0,
+   "verdict": "stops",
+   "note": "no finite list of knobs can do it: telling 4D shapes apart is undecidable (Markov 1958)"
+  }
+ ],
+ "twist": {
+  "0": [
+   "S^1 x S^2",
+   "Z"
+  ],
+  "1": [
+   "S^3",
+   "0"
+  ],
+  "2": [
+   "real projective 3-space",
+   "Z/2"
+  ],
+  "3": [
+   "lens space L(3,1)",
+   "Z/3"
+  ],
+  "5": [
+   "lens space L(5,1)",
+   "Z/5"
+  ]
+ },
+ "counts": {
+  "reached": 39,
+  "numbers": 1,
+  "stops": 3
+ },
+ "pass": "9/9"
+}

@@ -1,0 +1,55 @@
+[PASS] S1 the engine's Euler number matches the textbook value for every listed shape: 43 shapes, 0 mismatches
+     reached  S^0: chi 2 (textbook 2); rung 0
+     reached  S^1: chi 0 (textbook 0); rung 1
+     reached  S^2: chi 2 (textbook 2); rung 2
+     reached  S^3: chi 0 (textbook 0); rung 3
+     reached  S^4: chi 2 (textbook 2); rung 4
+     reached  S^7: chi 0 (textbook 0); rung 7
+     reached  S^10 (10-sphere, forces work): chi 2 (textbook 2); rung 10
+     reached  circle / ellipse: chi 0 (textbook 0); plane dial (k, d) inside the parabola; topologically rung 1
+     reached  parabola: chi 0 (textbook 0); plane dial on d = k^2/4; a closed curve once its point at infinity is added (projectively every conic is one circle)
+     reached  hyperbola: chi 0 (textbook 0); plane dial outside the parabola; projectively a circle through two points at infinity
+     reached  square, solid: chi 1 (textbook 1); law product of 2 segments: (2 + x)^2; corners rounded by p
+     reached  cube, solid: chi 1 (textbook 1); law product of 3 segments: (2 + x)^3; corners rounded by p
+     reached  hypercube (tesseract), solid: chi 1 (textbook 1); law product of 4 segments: (2 + x)^4; corners rounded by p
+     reached  simplex (tetrahedron), solid: chi 1 (textbook 1); family pick A + p; one ball, like every polytope
+     reached  cross-polytope (octahedron), solid: chi 1 (textbook 1); p = 1 on the cube family, or depth 2
+     reached  dodecahedron, solid: chi 1 (textbook 1); family pick H3 + p
+     reached  24-cell, surface: chi 0 (textbook 0); family pick F4; surface is a 3-sphere (rung 3)
+     reached  600-cell, surface: chi 0 (textbook 0); family pick H4; surface is a 3-sphere
+     reached  120-cell, surface: chi 0 (textbook 0); family pick H4; surface is a 3-sphere
+     reached  E8 lattice, wrapped (R^8 / E8): chi 0 (textbook 0); type: 8 circle rungs multiplied (8-torus); the lattice itself is the family pick
+     reached  doughnut (torus): chi 0 (textbook 0); rungs (1, 1), or holes w = 1
+     reached  2-hole surface: chi -2 (textbook -2); holes w = 2 (not a product of rungs)
+     reached  3-hole surface: chi -4 (textbook -4); holes w = 3 (not a product of rungs)
+     reached  Möbius strip: chi 0 (textbook 0); one twist on a strip (has an edge)
+     reached  projective plane: chi 1 (textbook 1); twists c = 1
+     reached  Klein bottle: chi 0 (textbook 0); twists c = 2: same Euler number as the doughnut, told apart only by the twist knob
+     reached  S^2 x S^2: chi 4 (textbook 4); rungs (2, 2)
+     reached  S^1 x S^2: chi 0 (textbook 0); rungs (1, 2), or gluing twist e = 0 on circles over S^2
+     reached  3-torus: chi 0 (textbook 0); rungs (1, 1, 1)
+     reached  S^3 as circles over S^2: chi 0 (textbook 0); gluing twist e = 1 (Hopf); the same shape as rung 3
+     reached  real projective 3-space: chi 0 (textbook 0); gluing twist e = 2; also the dodecahedron glued with a 180° screw (shape-dials 8.2)
+     reached  Poincaré dodecahedral space: chi 0 (textbook 0); dodecahedron glued with a 36° screw (shape-dials 8.2); the twist here is a screw angle, not one winding number
+     reached  CP^2: chi 3 (textbook 3); a 4-cell glued to S^2 with Hopf twist 1 (twist 0 gives S^2 v S^4, same cells)
+     reached  CP^5 (forces work): chi 6 (textbook 6); five Hopf steps; same as five S^2 rungs, swapped freely (Sym^5 S^2)
+     reached  HP^2: chi 3 (textbook 3); an 8-cell glued to S^4 with the quaternion Hopf twist
+     reached  S^2 x HP^2: chi 6 (textbook 6); rung 2 times HP^2
+     reached  S^6 x CP^2: chi 6 (textbook 6); rung 6 times CP^2
+     numbers  quadric Q^5: chi 6 (textbook 6); same cells as CP^5; one gluing step carries a 2 instead of a 1, so the twist knob must become a list, one number per step
+     reached  football S^2/Z_n (n = 3): chi 0.6667 (textbook 0.6667); cone angle 1/3 turn at both tips; same knob as the pinch: dimple angle = 1 - w
+     reached  teardrop (one cone point, angle 1/2): chi 1.5 (textbook 1.5); needs one cone angle per point, not one shared w
+     stops    K3 surface: chi 24 (textbook 24); cells and Euler number 24 come out, but the shape needs a 22 x 22 gluing matrix (intersection form), not a knob
+     stops    exotic 7-spheres (27 of them): chi 0 (textbook 0); same cells, same topology as S^7; they differ only in smoothness, which no knob here sees
+     stops    every closed 4D shape: chi 0 (textbook 0); no finite list of knobs can do it: telling 4D shapes apart is undecidable (Markov 1958)
+[PASS] S2 products obey the law: chi - 1 composes at k = +1, 1 - chi at k = -1 (the repo's Lean one_sub_chi_mul): same law, mirror signs; this page uses a = chi - 1, shape-dials uses 1 - chi
+[PASS] S3 the cube family is segments multiplied by the law: (2 + x)^n gives the n-cube's corners, edges, faces ...: n=3: [8, 12, 6, 1]; n=4: [16, 32, 24, 8, 1]; n=5: [32, 80, 80, 40, 10, 1]
+[PASS] S4 holes knob w: whole w gives the w-hole surface; on [0, 1] the fraction is the spun circle's pinch (curvature 2 - 2w): w=0: +2.0, w=0.25: +1.5, w=0.5: +1.0, w=1: +0.0, w=2: -2.0, w=3: -4.0  (past w = 1 the in-between values are not yet built)
+[PASS] S5 gluing twist e on circles over S^2 changes the shape at fixed Euler number 0: H1 = Z/e: e=0: S^1 x S^2, H1 Z, e=1: S^3, H1 0, e=2: real projective 3-space, H1 Z/2, e=3: lens space L(3,1), H1 Z/3, e=5: lens space L(5,1), H1 Z/5
+[PASS] S6 CP^m two ways: m Hopf steps, or m sphere rungs swapped freely (Sym^m S^2); both give m + 1: m = 1 .. 10
+[PASS] S7 the Euler number can't see the gluing twist: CP^2 and S^2 v S^4 share cells; Hopf invariant 1 vs 0 tells them apart: cells [1, 0, 1, 0, 1] for both; twist 1 = CP^2 (a 4D manifold), twist 0 = a sphere and a 4-sphere touching at a point
+[PASS] S8 where the knobs stop: K3's gluing is a 22 x 22 matrix (rank 22, signature -16, determinant +-1), not one number: signature -16, determinant -1, Euler number 24
+[PASS] S9 cone angles: orbifold Euler number chi - sum(1 - beta_i), one beta per point (football 2/n, teardrop 1 + beta): the pinch knob of the spun circle is the same thing as two equal cone angles, beta = 1 - w
+
+shapes: {'reached': 39, 'numbers': 1, 'stops': 3}
+9 / 9 pass
