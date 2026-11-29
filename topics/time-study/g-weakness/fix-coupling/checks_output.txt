@@ -1,0 +1,8 @@
+PASS A1 with gravity's term, the coupling's steps still compose by a ∘₁ b, and the lift becomes 1 + A = e^(2f·s): the one-equation form; −1/k is now the fixed point, never reached in finite scale | f = 0 gives the linear lift and a finite wall (the strong force's Λ); f ≠ 0 gives the exponential lift
+PASS A2 sign rule: a gauge coupling settles at a fixed value only if gravity's sign is opposite its own screening sign; with gravity's known sign only hypercharge settles | settles at f>0: {'U(1)': True, 'SU(2)': False, 'SU(3)': False}. Same shape as the sign test: only sign(k·E) matters, and only one pairing settles
+PASS A3 hypercharge sits at gravity's fixed point if f = +0.0098 (Planck mass) or +0.0095 (reduced): one number, gravity's strength, fixes hypercharge | 1/α at Planck: U(1) 33.3, SU(2) 49.5, SU(3) 52.5
+PASS A4 near miss: the strong force would need |f| 8–16% bigger than hypercharge's, and of the opposite sign; the gap moves with the scale chosen, so it's numerology, not evidence | ratio 1.083 (Planck mass), 1.156 (reduced); SU(2) needs 0.0051, half
+PASS A5 above Planck with that f: hypercharge stays at its value, SU(2) and SU(3) fall toward zero; so their Planck values are inputs, not outputs | matches Eichhorn–Held: non-Abelian couplings stay free parameters
+PASS A6 the only door left is a tie between the chains: if they met, gravity's hypercharge value would fix 0.019. In the Standard Model they miss: closest spread 1/α ≈ 3.6 near 10^14 GeV | min spread 3.62 at 2.3e+14 GeV (known: SM couplings don't unify; extra matter, e.g. supersymmetry, makes them meet)
+
+6 of 6 pass
