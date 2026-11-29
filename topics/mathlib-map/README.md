@@ -14,7 +14,7 @@ Page: see `PAGES-INDEX.md` ("Mathlib map").
 
 ## Files
 
-All sixteen modules compile with **no `sorry`** and only the standard axioms
+All seventeen modules compile with **no `sorry`** and only the standard axioms
 (`propext`, `Classical.choice`, `Quot.sound`); `Check.lean` prints them.
 
 | File | What it links | Main theorems |
@@ -35,8 +35,9 @@ All sixteen modules compile with **no `sorry`** and only the standard axioms
 | `MathlibMap/TopologyShapes.lean` | **proved** (DRAFT, Nov 26): topological shapes, holes and twists as whole-number picks, from `topics/shape-dials/` section 7; first written without a Lean toolchain, compiled clean in CI on Nov 26 with no proof changed | `chi_concat`, `euler_genus_add` (connected sum: Euler genus adds), `curvature_pos_iff`, `curvature_zero_iff`, `curvature_neg_iff` (Gauss–Bonnet forces the curvature's sign to be χ's), `chi_product`, `one_sub_chi_mul` (χ multiplies on products, so 1 − χ composes as x + y − xy) |
 | `MathlibMap/KleinFlow.lean` | **proved** (DRAFT, Nov 26): fluid flow on a Klein bottle, from `topics/klein-flow/`; first written without a Lean toolchain, compiled clean in CI on Nov 26 with no proof changed | `sum_eq_zero_of_odd`, `sum_comp_eq_zero_of_odd` (the twist makes total spin and every odd spin moment zero), `uniform_flow_klein_iff` (one steady sweep instead of two), `relation_odd_on_klein` (a steady flow's ω = F(ψ) has F odd), `quartic_moment`, `lone_vortex_maximises` (on the lowest shell the mixed quartic part peaks at the round lone vortex) |
 | `MathlibMap/KleinBox.lean` | **proved** (DRAFT, Nov 27): the Klein bottle × circle inside the periodic box, from `topics/klein-flow/periodic-box/`; written without a Lean toolchain, compiled clean in CI on Nov 27 (run 45955736148) with no proof changed | `glide_glide` (gliding twice is the 2π shift, so the box unfolds), `glideLin_det` (the glide reverses orientation), `tube_z_flips`, `tube_x_flips`, `tube_y_keeps` (which vortex tubes come back reversed) |
+| `MathlibMap/Cell120.lean` | **proved** (DRAFT, Nov 29): the 120-cell and the three dodecahedral gluings, from `topics/shape-dials/` section 8; written without a Lean toolchain, built clean in CI's report-only step on Nov 29 (run 182) with no proof changed | `cell_corner_120` (Poincaré's space, 120°), `cell_corner_72` (Seifert–Weber, 72°), `cell_corner_180` (projective 3-space, 180°), `flat_corner`, `incidences_120cell` (double counting on the 120-cell), `gluing_chi` (χ = 0 for all three gluings) |
 
-71 theorems (19 ring-theory links, 7 for the p = 3 constants, 8 in the Lee–Yang core, 10 for the near zone, 16 for the shape dials, 6 for the Klein-bottle flow, 5 for the Klein box) plus the `Dial` monoid and its equivalence. Names follow the library's 1.0 names
+77 theorems (19 ring-theory links, 7 for the p = 3 constants, 8 in the Lee–Yang core, 10 for the near zone, 22 for the shape dials, 6 for the Klein-bottle flow, 5 for the Klein box) plus the `Dial` monoid and its equivalence. Names follow the library's 1.0 names
 (`CircleOp.circ`, `CircleOp.circK`). When the folder was added to the repo (Nov 26), its references to the
 pre-1.0 names were ported, and its first three theorems were renamed from `multAdd_eq_circle`,
 `wAdd_one_eq_circle` and `wAdd_scale_circle`.

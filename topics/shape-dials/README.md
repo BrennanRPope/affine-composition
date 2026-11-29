@@ -17,7 +17,7 @@ Section 7 (topological shapes, asked for next: "I wonder if we can start adding 
 `topo_checks.py` → **9 of 9 pass**; `topo_figures.py` → `figures/fig15` … `fig19`; `lean/TopologyShapes.lean` (7 theorems;
 compiles in the Mathlib CI with no proof changed, imported in the Mathlib map, no sorry).
 Section 8 (the 120-cell: "Let's see if we can find anything interesting at 120 cells"): `cell120.py` → **9 of 9 pass**;
-`cell120_figures.py` → `figures/fig20` … `fig22`; `lean/Cell120.lean` (6 theorems, Mathlib CI check pending).
+`cell120_figures.py` → `figures/fig20` … `fig22`; `lean/Cell120.lean` (6 theorems, compiled in the Mathlib map as `MathlibMap/Cell120.lean`).
 
 ## The short answer
 

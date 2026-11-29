@@ -79,3 +79,9 @@ open MathlibMap
 #print axioms MathlibMap.KleinBox.tube_z_flips
 #print axioms MathlibMap.KleinBox.tube_x_flips
 #print axioms MathlibMap.KleinBox.tube_y_keeps
+#print axioms MathlibMap.Cell120.cell_corner_120
+#print axioms MathlibMap.Cell120.cell_corner_72
+#print axioms MathlibMap.Cell120.cell_corner_180
+#print axioms MathlibMap.Cell120.flat_corner
+#print axioms MathlibMap.Cell120.incidences_120cell
+#print axioms MathlibMap.Cell120.gluing_chi
