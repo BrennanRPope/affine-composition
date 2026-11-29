@@ -1,4 +1,4 @@
-# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together)
+# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together, and the sheet as a plane-by-plane video)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -14,9 +14,10 @@ investigate the "nothing in the box" result more, then "turn the dial of stickin
 "Try the NS candidate", to see whether our box test would catch the known Navier–Stokes candidate. Round 9 (section 15):
 "What if you have two planes with the same starting conditions and then they are pushed closer and closer together?",
 "Parallel planes", "The planes should be able to talk to each other via composition", and "I think they should be very
-close to each other, maybe infinitely?"
+close to each other, maybe infinitely?" Section 16: "let's set up the problem like a 3D video", then yes to watching how fast
+neighbouring planes twist apart.
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **62 of 62 pass** (seconds; reads the run files). Exact algebra:
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **64 of 64 pass** (seconds; reads the run files). Exact algebra:
 [`algebra.py`](algebra.py) (sympy). Runs: [`twoplanes.py`](twoplanes.py) (solver, with the k setting on the crossing),
 [`batch1.sh`](batch1.sh), [`batch2.sh`](batch2.sh), [`batch3.sh`](batch3.sh), [`klein_planes.py`](klein_planes.py) (Klein pair),
 [`twist_sectors.py`](twist_sectors.py). Round 2: [`algebra3.py`](algebra3.py) (exact three-plane algebra),
@@ -28,8 +29,8 @@ number of dimensions), [`batch7.sh`](batch7.sh), [`drain.py`](drain.py) (hidden 
 [`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json). Round 7:
 [`wall_visc.py`](wall_visc.py) (viscosity and a stickiness setting), [`visc_an.py`](visc_an.py), [`batch14.sh`](batch14.sh), [`batch15.sh`](batch15.sh), [`visc_summary.json`](visc_summary.json). Round 8:
 [`wall_visc.py`](wall_visc.py) with the `hou` start, [`batch16.sh`](batch16.sh), [`hou_summary.json`](hou_summary.json). Round 9:
-[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json).
-Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py), [`layers_figs.py`](layers_figs.py) → [`figures/`](figures/).
+[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json), [`batch18.sh`](batch18.sh) and [`video_summary.json`](video_summary.json) (the video and the twist).
+Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py), [`layers_figs.py`](layers_figs.py), [`video_figs.py`](video_figs.py) → [`figures/`](figures/).
 Everything is known mathematics unless marked **ours**; the "ours" items are readings, exact identities and runs, not
 theorems about blow-up.
 
@@ -86,6 +87,9 @@ theorems about blow-up.
   gap it is a well-behaved flow, and it grows fastest of all (×2.9 by t = 2 on the finer grid, against ×2.0 for one
   plane). Talking through composition matters only when planes are close, and there it is required: close mirror planes
   that ignore each other stop adding up to a real flow.
+- **Section 16, the sheet as a plane-by-plane video:** in the sheet, neighbouring planes keep twisting apart until, by
+  t ≈ 1.5, the spin direction flips completely from one grid plane to the next, more than the grid can show. That
+  twist is exactly what a known theorem (Constantin–Fefferman) needs kept bounded. One plane alone keeps it level.
 - **Klein link:** the Klein antiparallel pair is one flat flow (the straight pair) plus a bend, and all its stretching
   comes from the bend crossing the flat part (figure 6). What settled there was the **total** spin across grids, never
   the peak.
@@ -769,6 +773,54 @@ whole of the 3D part, and it vanishes only when the planes are identical.
 (solid while trusted); the dashed black line is the zero-gap limit on the finer 256³ grid. Right: growth with the planes talking (k = 1) and ignoring each other (k = 0); grey labels show how
 far energy drifts at k = 0.*
 
+## 16. The sheet as a plane-by-plane video, and the twist between neighbouring planes
+
+**Short answer: in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show how
+sharply.** By t ≈ 1.5 on 128³ the spin direction flips completely from one grid plane to the next. One plane alone keeps
+its twist level while its spin doubles. **Not a lead yet:** whether the twist truly runs away needs finer grids.
+
+Brennan's words: "let's set up the problem like a 3D video. Each plane needs to be connected to the other by reason a pixel
+should show up on one line if it left the other at the same point", then "Yes" to making the video.
+
+**The connection rule is already in the equations.** "What leaves one plane at a point shows up on the next plane at the same
+point" is incompressibility: whatever spreads out of a plane's flow must flow into its neighbours there. It keeps the frames
+consistent but doesn't stop neighbouring frames drifting apart.
+
+**What has to stay bounded (known).** Constantin and Fefferman (1993) proved that Navier–Stokes stays smooth as long as the
+spin direction turns no faster than a fixed rate, wherever the spin is strong. In this picture that rate is the **twist
+between neighbouring planes**. Nobody can show it always stays bounded; that is the open problem in another form.
+
+**Setup (ours).** The zero-gap mirror sheet of section 15 on 128³ and 64³, and one plane alone on 128³, with the twist
+recorded throughout: the largest rate at which the spin direction turns from one horizontal plane to the next, over points
+with at least half the peak spin. A grid can show at most a full flip between neighbouring grid planes: 20.4 on 128³,
+10.2 on 64³.
+
+- **The sheet (C63):** the twist grows from 4.2 to 14.1 by t = 1.4, then hits the 128³ limit at t = 1.47 and stays there.
+  On 64³ it hits that grid's limit at t = 0.77, so the finer grid holds out longer, as it should. The frames (figure 22)
+  show why: the flat sheet buckles into V-shaped folds, and the strong spin gathers in thin rings where the direction
+  reverses over a grid spacing.
+- **One plane alone (C64):** the twist stays between 9.0 and 9.6 until t = 2.2 while the peak spin grows ×2.1. Its spin
+  grows without the planes twisting against each other.
+
+**Grades.**
+
+- The theorem is Constantin–Fefferman's. The twist measure, the runs and the frames are ours.
+- Two grids only. Hitting the grid limit says the true twist is sharper than 128³ can show, not that it is infinite.
+  A blow-up would need the time of hitting the limit to close in on a fixed time as grids get finer (64³: 0.77, 128³:
+  1.47 so far, which is not closing in yet).
+- Euler only; the frames sit in /tmp while the figure is made and are not kept (about 30 MB), so redoing figure 22 means
+  rerunning [`batch18.sh`](batch18.sh) (about 5 minutes).
+
+**Is it a lead?** Not yet. It shows the danger exactly where the plane picture says it lives, neighbouring planes twisting
+against each other, and that a single plane avoids it. To make it a lead, the time the twist outruns the grid would have to
+close in as grids get finer; with 64³ and 128³ it moves out from 0.77 to 1.47, and a 256³ run (about 35 minutes) would show
+the next step.
+
+![figure 22](figures/fig22-sheet-video.png)
+
+*Figure 22. Left: the sheet over time (rows), seen from the side and as five horizontal frames through it. Right: the twist
+between neighbouring planes for the sheet on two grids and for one plane alone; dashed lines are each grid's limit.*
+
 ## Checks
 
 | check | result | numbers |
@@ -835,3 +887,5 @@ far energy drifts at k = 0.*
 | C60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap | pass | one plane ×2.02; gap 1.0: ×2.25, gap 0.5: ×2.18, gap 0.25: ×2.05 (t = 2.08) |
 | C61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5× one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts) | pass | start spin 2.73× one plane; 128/256 agree until t = 1.24; growth by t = 2: ×2.91 on 256 vs ×2.53 on 128 (one plane ×1.95 on 128) |
 | C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%) | pass | 1.0/same: k = 0 ×2.14 vs k = 1 ×2.42, k = 0 energy -11%; 0.25/same: k = 0 ×1.25 vs k = 1 ×2.05, k = 0 energy -4%; 1.0/mirror: k = 0 ×2.70 vs k = 1 ×2.68, k = 0 energy -7%; 0.25/mirror: k = 0 ×1.48 vs k = 1 ×1.37, k = 0 energy +143% |
+| C63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3× by t = 1.4 on 128³, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later | pass | 128³ twist 4.2 → 6.6 → 10.5 → 12.9 → 14.1 (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit 20.4 at t = 1.47; 64³ hits 10.2 at t = 0.77 |
+| C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles | pass | twist 9.0 to 9.6; peak spin ×2.10 |

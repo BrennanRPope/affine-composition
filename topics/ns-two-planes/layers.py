@@ -8,9 +8,12 @@ Composition with the dial (as in section 4, a o_k b = a + b + k ab applied to fl
 so the total u = u1 + u2 obeys du/dt = N(u1) + N(u2) + k C.  k = 1: exactly Euler for the total (run as one field);
 k = 0: each layer evolves as if the other were not there.
 Every start is scaled to top speed 1 (NORM=0 turns that off). gap = 0 with sign -1 runs the exact zero-gap limit of mirror planes.
+Round 9b: every row also records the twist (largest turning rate of the spin direction where spin is at least half its peak:
+between neighbouring horizontal planes, twist_z, and in all directions, twist); SNAPS=t1,t2,... saves frames to SNAPDIR.
 usage: [WORKERS=4] [DIAG=0.05] python3 layers.py N gap sign k T out.json  (gap < 0: one layer only)"""
 import sys, os, json, time, numpy as np, scipy.fft as sf
 W = int(os.environ.get('WORKERS', 4)); DIAG = float(os.environ.get('DIAG', 0.05)); SIG = float(os.environ.get('SIG', 0.3))
+SNAPS = sorted(float(x) for x in os.environ['SNAPS'].split(',')) if os.environ.get('SNAPS') else []; SNAPDIR = os.environ.get('SNAPDIR', '.')
 N, gap, sgn, kd, T, out = int(sys.argv[1]), float(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), float(sys.argv[5]), sys.argv[6]
 f4, c8 = np.float32, np.complex64; Nh = N//2 + 1
 k1 = np.fft.fftfreq(N, 1/N).astype(f4); kzv = np.fft.rfftfreq(N, 1/N).astype(f4)
@@ -51,7 +54,12 @@ def diag(t):
     if len(kf) > 4:
         cf = np.linalg.lstsq(np.vstack([np.ones_like(kf, float), -np.log(kf), -2*kf]).T, np.log(Ef), rcond=None)[0]; delta, n = float(cf[2]), float(cf[1])
     else: delta, n = float('nan'), float('nan')
-    return dict(t=t, E=0.5*ms(uh), Ei=[0.5*ms(a) for a in U], Z=sum(ms((1j*q)*uh) for q in (kx, ky, kz)), wmax=wmax, wzmax=wzmax, whmax=whmax,
+    am = wmag >= 0.5*wmax; xi = wv/np.maximum(wmag, 1e-30); hz = 2*np.pi/N    # twist: how fast the spin direction turns, where spin is strong
+    dxi = [(np.roll(xi, -1, axis=a) - np.roll(xi, 1, axis=a))/(2*hz) for a in (1, 2, 3)]
+    twz = float(np.sqrt((dxi[2]**2).sum(0))[am].max()); tw = float(np.sqrt(sum((d**2).sum(0) for d in dxi))[am].max()); del dxi, xi
+    if SNAPS and t >= SNAPS[0] - 1e-9:                                   # frames for the plane-by-plane video
+        np.savez_compressed(os.path.join(SNAPDIR, f'snap_n{N}_g{gap:g}_s{sgn:g}_t{SNAPS.pop(0):g}.npz'), w=wmag.astype(np.float16), wz=wv[2].astype(np.float16), uz=u[2].astype(np.float16), t=t)
+    return dict(t=t, twist_z=twz, twist=tw, E=0.5*ms(uh), Ei=[0.5*ms(a) for a in U], Z=sum(ms((1j*q)*uh) for q in (kx, ky, kz)), wmax=wmax, wzmax=wzmax, whmax=whmax,
                 uzmax=uzmax, delta=delta, n=n, nfit=int(len(kf)))
 
 def rhs(V):

@@ -351,6 +351,17 @@ if os.path.exists('layers_summary.json'):
     check('C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%)',
           abs(tv['1.0/mirror']['k0']/tv['1.0/mirror']['k1'] - 1) < 0.15 and abs(tv['1.0/same']['k0']/tv['1.0/same']['k1'] - 1) < 0.15 and tv['0.25/mirror']['k0_energy_change'] > 0.5,
           '; '.join(f"{k}: k = 0 ×{v['k0']:.2f} vs k = 1 ×{v['k1']:.2f}, k = 0 energy {v['k0_energy_change']*100:+.0f}%" for k, v in tv.items()))
+# ---- Round 9b: the sheet as a plane-by-plane video, and the twist between neighbouring planes (layers.py twist, batch18.sh, video_figs.py) ----
+if os.path.exists('video_summary.json'):
+    import json as _j
+    VS = _j.load(open('video_summary.json')); VV = {k: _j.load(open(f'runs/layers/V_{k}.json')) for k in ('n128_g0_s-1', 'n64_g0_s-1', 'n128_g-1_s1')}
+    tw = VS['sheet128_twist_z']; h = VS['hits_ceiling']
+    check('C63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3× by t = 1.4 on 128³, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later',
+          tw['1.4']/tw['0'] > 3 and h['sheet64'] is not None and h['sheet128'] is not None and h['sheet128'] > h['sheet64'],
+          f"128³ twist {tw['0']:.1f} → {tw['0.4']:.1f} → {tw['0.8']:.1f} → {tw['1.2']:.1f} → {tw['1.4']:.1f} (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit {VS['ceiling']['128']:.1f} at t = {h['sheet128']:.2f}; 64³ hits {VS['ceiling']['64']:.1f} at t = {h['sheet64']:.2f}")
+    one = VV['n128_g-1_s1']['rows']; z1 = [q['twist_z'] for q in one if q['t'] <= 2.2]; g1 = max(q['wmax'] for q in one if q['t'] <= 2.2)/one[0]['wmax']
+    check('C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles',
+          min(z1) > 8.5 and max(z1) < 11 and g1 > 1.9, f'twist {min(z1):.1f} to {max(z1):.1f}; peak spin ×{g1:.2f}')
 lines = [f"{'PASS' if r['ok'] else 'FAIL'} {r['name']}: {r['note']}" for r in res]
 lines.append(f"{sum(r['ok'] for r in res)} of {len(res)} pass")
 open('checks_output.txt', 'w').write('\n'.join(lines) + '\n'); json.dump(res, open('checks_results.json', 'w'), indent=1)

@@ -308,5 +308,15 @@
   "name": "C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%)",
   "ok": true,
   "note": "1.0/same: k = 0 \u00d72.14 vs k = 1 \u00d72.42, k = 0 energy -11%; 0.25/same: k = 0 \u00d71.25 vs k = 1 \u00d72.05, k = 0 energy -4%; 1.0/mirror: k = 0 \u00d72.70 vs k = 1 \u00d72.68, k = 0 energy -7%; 0.25/mirror: k = 0 \u00d71.48 vs k = 1 \u00d71.37, k = 0 energy +143%"
+ },
+ {
+  "name": "C63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3\u00d7 by t = 1.4 on 128\u00b3, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later",
+  "ok": true,
+  "note": "128\u00b3 twist 4.2 \u2192 6.6 \u2192 10.5 \u2192 12.9 \u2192 14.1 (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit 20.4 at t = 1.47; 64\u00b3 hits 10.2 at t = 0.77"
+ },
+ {
+  "name": "C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles",
+  "ok": true,
+  "note": "twist 9.0 to 9.6; peak spin \u00d72.10"
  }
 ]
