@@ -80,6 +80,13 @@ runs. Run directly, those scripts can fail with a missing-file error that has no
 | Research | `python3 tools/run_checks.py --research` | every other quick check; started by hand in CI |
 | Slow | `python3 tools/run_checks.py --slow-only` | the long numeric runs in [`tools/checks_slow.txt`](../tools/checks_slow.txt), each over about a minute |
 
+Before the research run, build the one data file that is too large to commit, `dist13.json` (15 MB), which
+`topics/framework/new-ties/checks13.py` reads. It takes about 3 minutes, and CI does the same before its research run:
+
+```
+(cd topics/framework/new-ties && python3 dist13.py 1000000 4)
+```
+
 `--list` prints which scripts a run would check without running them, and `--jobs N` sets how many run at once.
 [CI-COVERAGE.md](CI-COVERAGE.md) has the details, including the closed results in `tools/checks_retired.txt` that run
 only when named by path.

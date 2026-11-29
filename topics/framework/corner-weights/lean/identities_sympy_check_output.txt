@@ -1,0 +1,18 @@
+PASS det3_I_add_tM
+PASS cauchy2_cleared
+   cauchy3 det / target = 1
+PASS cauchy3_cleared
+PASS kp_pair_cross_ratio
+PASS kdv_pair_velocity_num
+PASS kdv_pair_velocity_den
+PASS lucas_from_two_dets_num
+PASS lucas_from_two_dets_den
+PASS plane_resolvent_den
+PASS plane_resolvent_num
+PASS companion_sq
+PASS companion_cube
+PASS companion_fourth
+PASS size_pair_not_iterated
+PASS hard_core_is_addition
+PASS blend_three_body
+16 of 16 identities hold

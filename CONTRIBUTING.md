@@ -169,7 +169,10 @@ a count such as `29/29 pass`. Its output is saved next to it as `<script>_output
 `checks_output.txt`). [`tools/run_checks.py`](tools/run_checks.py) runs a script in its own folder and fails if it
 exits with an error, prints a FAIL line, or passes fewer claims than its saved output says.
 
-**Save the output** after writing or changing a check, then confirm it through the runner:
+**Save the output** after writing or changing a check, then confirm it through the runner. Running a new script you
+wrote directly, as below, is fine, because it names no old working folder. For any existing check, use the runner
+instead, as [docs/SETUP.md](docs/SETUP.md) says: some older scripts name the author's working folder, and only the
+runner points them at the repo.
 
 ```
 cd topics/<group>/<topic> && python3 checks.py > checks_output.txt && cd -

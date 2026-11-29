@@ -17,5 +17,6 @@ PASS phi matches the regular iterate to 2nd order (x + t x^2/2)
 PASS addPow: d copies of a added = d*a (d = 0..12)
 PASS cube_count: 1 + mpow 1 d = 2^d (d = 0..20)
 PASS Gaussian curvature of the graph at the identity = -s^2/9
+PASS sheet_rung1_lens: a+b+ab = c  <=>  (1+a)(1+b) = 1+c
 
-19 of 19 exact checks pass
+20 of 20 exact checks pass

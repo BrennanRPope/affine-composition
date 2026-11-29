@@ -1,7 +1,7 @@
 # Framework checks: the Python checks that test the framework itself (the cube, the rungs, the dials
 # and the circle operation), not a research result built on it. CI runs only these on every push, with
-# the Lean builds (Brennan, Nov 29: "I only want the tests that will behave as unit test for the
-# framework we are relying on to be run on each CI build"; the split was drafted for him and he said
+# the Lean builds (Brennan, Nov 29: "I only want the tests that behave as unit tests for the
+# framework we rely on to run on each CI build"; the split was drafted for him and he said
 # "Yes"). Every other quick check is a research check: research-checks.yml runs them, started by hand
 # from the Actions tab, and slow-checks.yml runs the slow ones (tools/checks_slow.txt).
 # Each line: a path, then what it tests.

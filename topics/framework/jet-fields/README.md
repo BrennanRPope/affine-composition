@@ -7,10 +7,8 @@ Rebuild: python3 figures.py && python3 page/build.py (writes page/index.html fro
 
 Lean: lean/JetFields.lean, 46 theorems, core Lean 4.37.0-rc1, compiled against the shared library;
 in a temp copy of the library all 1251 theorems pass Check (standard axioms, no sorry).
-Library-ready, not yet folded in: copy to lean-library/FusedAlgebra/Topics/JetFields.lean and add
-FusedAlgebra.Topics.JetFields to build.sh and FusedAlgebra.lean.
-Note for the library: build.sh lists Topics.NSContinuum before Topics.Topology.CubeProofs, which it
-imports; a clean build (empty build/) fails there until the order is swapped.
+It is in the shared library as lean-library/FusedAlgebra/Topics/JetFields.lean, built by build.sh and
+checked by CI on every push.
 
 Findings (all known math; the cube reading is the framework's):
 - k-jet = element of R[e]/e^(k+1); relative jets combine by x+y+xy (multiplicative formal group);

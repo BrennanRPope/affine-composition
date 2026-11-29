@@ -61,8 +61,13 @@ for _ in range(50):
 check('C16 the Lean statements hold numerically (heat_pair_gap, real_ring, turned_ring with v = i w, barrier_sq)', ok)
 # polish
 md = open('README.md').read()
-check('P1 README is marked DRAFT and names the theory (Affine Composition Theory, built on Fused Hyperoperation Algebra)',
-      'DRAFT' in md[:300] and 'Affine Composition Theory' in md[:600] and 'Fused Hyperoperation Algebra' in md[:600])
+# Label rule (Nov 29, 2026): DRAFT marks open work; a settled page drops DRAFT and is listed
+# under "Finished explorations" in INDEX.md. The page must follow one of the two.
+_index = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..', 'INDEX.md')).read()
+_finished = _index.split('## Finished explorations', 1)[1].split('\n## ', 1)[0] if '## Finished explorations' in _index else ''
+_listed = 'topics/big-problems/riemann/round3/' in _finished
+check('P1 README names the theory (Affine Composition Theory, built on Fused Hyperoperation Algebra) and follows the label rule (DRAFT, or listed as a finished exploration)',
+      'Affine Composition Theory' in md[:600] and 'Fused Hyperoperation Algebra' in md[:600] and ('DRAFT' in md[:300] or _listed))
 shown = set(re.findall(r'figures/(fig[^)]+\.png)', md)); made = set(os.listdir('figures'))
 check('P2 every picture the README shows exists, and every picture made is shown', shown == made, f'{len(made)} pictures')
 bad = [w for w in ['proves RH', 'proof of RH', 'breakthrough', 'we prove the Riemann', 'solves', 'revolution'] if w.lower() in md.lower()]

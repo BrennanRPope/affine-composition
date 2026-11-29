@@ -84,6 +84,10 @@ def exact_lb(a, b, cap=100000):
         else:
             for y in D.AFTER[v[0][-1]]: push(u, ext(v, y))
     return heap[0][0], best
+if not os.path.exists("dist13.json"):
+    sys.exit("dist13.json is missing: it is 15 MB and not committed. Build it first with\n"
+             "    cd topics/framework/new-ties && python3 dist13.py 1000000 4\n"
+             "(about 3 minutes; see docs/SETUP.md).")
 dd = json.load(open("dist13.json"))
 close = sorted(dd["per_pair"], key=lambda p: p[4])[:12]; agree = 0; rows = []
 for p in close:

@@ -32,11 +32,15 @@ import argparse, concurrent.futures as cf, importlib.util, os, re, subprocess, s
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# A summary line may put one word before "checks" ("19 of 19 exact checks pass",
+# "16 symbolic checks passed") or count identities ("16 of 16 identities hold").
+_KIND = r"(?:(?:[A-Za-z-]+\s+)?(?:checks?|identities)\s+)?"
 COUNT_PATTERNS = [
-    re.compile(r"(\d+)\s*/\s*(\d+)\s+(?:checks?\s+)?(?:pass|passed|ok)", re.I),
-    re.compile(r"(\d+)\s+of\s+(\d+)\s+(?:checks?\s+)?(?:pass|passed)", re.I),
+    re.compile(r"(\d+)\s*/\s*(\d+)\s+" + _KIND + r"(?:pass|passed|ok|hold)", re.I),
+    re.compile(r"(\d+)\s+of\s+(\d+)\s+" + _KIND + r"(?:pass|passed|hold)", re.I),
     re.compile(r"(\d+)\s*/\s*(\d+)\s*$"),
-    re.compile(r"(?:all\s+)?(\d+)\s+(?:checks?\s+)?(?:pass|passed|PASS)\b", re.I),
+    re.compile(r"^\s*(\d+)\s+of\s+(\d+)\s*$"),
+    re.compile(r"(?:all\s+)?(\d+)\s+" + _KIND + r"(?:pass|passed|PASS)\b", re.I),
 ]
 FAIL_LINE = re.compile(r"^\s*(FAIL|FAILED)\b")
 # A line that itself reports a pass ("PASS ... 12 fail Turán") is not a failure count.
@@ -121,7 +125,8 @@ def main():
     ap.add_argument("--timeout", type=int, default=900)
     group = ap.add_mutually_exclusive_group()
     group.add_argument("--quick", action="store_true",
-                       help="leave out the slow scripts in tools/checks_slow.txt (what CI runs on every push)")
+                       help="run framework and research checks together: everything but the slow scripts in "
+                            "tools/checks_slow.txt (no workflow runs this; CI runs --framework on every push)")
     group.add_argument("--slow-only", action="store_true",
                        help="run only the slow scripts in tools/checks_slow.txt (the slow-checks workflow)")
     group.add_argument("--framework", action="store_true",
