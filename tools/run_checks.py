@@ -12,10 +12,13 @@ Some scripts name their working folder as /mnt/project-files/math-theory/<topic>
 helper such as topics/gr-bridges/ga.py, or to write their output). Those paths are rewritten to
 the repo's topics/<topic> before the script runs, so the repo copy is what gets checked.
 Numeric checks are evidence, not proofs; the Lean library is where proofs live.
-With --quick (what CI runs on every push) the slow numeric runs listed in tools/checks_slow.txt are
-left out; --slow-only runs just those (the slow-checks workflow, started by hand). Every script is in
-exactly one of the two runs, except the closed results in tools/checks_retired.txt, which are kept as
-a one-time record and run only when named by path. --shard K/N runs every N-th script starting at the K-th, so CI splits the
+With --framework (what CI runs on every push) only the framework checks listed in
+tools/checks_framework.txt run: the checks of the framework itself. --research runs every other quick
+script (the research-checks workflow, started by hand), and --slow-only runs the slow numeric runs
+listed in tools/checks_slow.txt (the slow-checks workflow, started by hand). --quick runs framework and
+research together, everything but the slow runs. Every script is in exactly one of the three runs,
+except the closed results in tools/checks_retired.txt, which are kept as a one-time record and run
+only when named by path. --shard K/N runs every N-th script starting at the K-th, so CI splits the
 quick run across N jobs with nothing left out.
 A script listed in tools/checks_needing_packages.txt with a Python module CI does not install is
 reported as SKIP (not a failure) while that module can't be imported; it runs as soon as it can.
@@ -116,6 +119,11 @@ def main():
                        help="leave out the slow scripts in tools/checks_slow.txt (what CI runs on every push)")
     group.add_argument("--slow-only", action="store_true",
                        help="run only the slow scripts in tools/checks_slow.txt (the slow-checks workflow)")
+    group.add_argument("--framework", action="store_true",
+                       help="run only the framework checks in tools/checks_framework.txt (what CI runs on every push)")
+    group.add_argument("--research", action="store_true",
+                       help="run the quick research checks: every quick script not in tools/checks_framework.txt "
+                            "(the research-checks workflow, started by hand)")
     ap.add_argument("--shard", default="",
                     help="K/N: run only the K-th of N equal parts (1-based), so CI can split the run across jobs")
     ap.add_argument("--list", action="store_true", help="print the scripts this run would check, then stop")
@@ -160,10 +168,34 @@ def main():
                 if not p.exists():
                     sys.exit(f"tools/checks_slow.txt lists {parts[0]}, which does not exist")
                 slow.add(p)
+    # Framework checks (tools/checks_framework.txt) test the framework itself and run on every push
+    # (--framework); every other quick script is a research check (--research), run by hand. With the
+    # slow run, every script is in exactly one of the three runs (Brennan, Nov 29).
+    framework = set()
+    framework_file = ROOT / "tools" / "checks_framework.txt"
+    if framework_file.exists():
+        for line in framework_file.read_text().splitlines():
+            parts = line.split()
+            if parts and not line.startswith("#"):
+                p = (ROOT / parts[0]).resolve()
+                if not p.exists():
+                    sys.exit(f"tools/checks_framework.txt lists {parts[0]}, which does not exist")
+                if p in slow:
+                    sys.exit(f"tools/checks_framework.txt lists {parts[0]}, which is in tools/checks_slow.txt")
+                framework.add(p)
+    if a.framework:
+        known = {s.resolve() for s in scripts}
+        for p in sorted(framework - known):
+            sys.exit(f"tools/checks_framework.txt lists {p.relative_to(ROOT)}, which is not a check script "
+                     "(name it checks*.py or add it to tools/extra_checks.txt)")
     if a.quick:
         scripts = [s for s in scripts if s.resolve() not in slow]
     elif a.slow_only:
         scripts = [s for s in scripts if s.resolve() in slow]
+    elif a.framework:
+        scripts = [s for s in scripts if s.resolve() in framework]
+    elif a.research:
+        scripts = [s for s in scripts if s.resolve() not in slow and s.resolve() not in framework]
     if a.shard:
         k, n = (int(x) for x in a.shard.split("/"))
         if not 1 <= k <= n:

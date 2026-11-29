@@ -45,7 +45,8 @@ affine-composition vein. See the README's Design principles.
 1. Finish the naming pass: apply the Nov 25 shorthand everywhere or drop it, add NAMES.md, and redraw figures that
    still show old labels (item 4).
 2. Get CI green. The Lean build is the core; Brennan asked (Nov 28) to keep the CI build to unit-test-style scripts,
-   since the full topic checks ran past the 120-minute limit.
+   since the full topic checks ran past the 120-minute limit. On Nov 29 he narrowed it to the framework checks
+   (tools/checks_framework.txt); the research checks and slow runs are started by hand.
 3. Brennan decides whether crowding between elements (Haldane's g) must be inside the framework before 1.0, or can be
    an extension dial in 1.x.
 4. Brennan sets the version to 1.0.0 and writes the release notes.

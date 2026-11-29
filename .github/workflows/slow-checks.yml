@@ -1,6 +1,7 @@
 # The slow numeric runs (tools/checks_slow.txt), kept out of per-push CI so that CI stays to the Lean
-# builds and unit-test-style checks. Started by hand from the Actions tab (Run workflow). Every check
-# script is in exactly one of the two runs: ci.yml runs the rest with --quick.
+# builds and the framework checks. Started by hand from the Actions tab (Run workflow). Every check
+# script is in exactly one of the three runs: ci.yml runs the framework checks (tools/checks_framework.txt)
+# and research-checks.yml runs the rest of the quick ones.
 name: Slow checks
 
 on:

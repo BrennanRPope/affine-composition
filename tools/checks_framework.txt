@@ -1,0 +1,30 @@
+# Framework checks: the Python checks that test the framework itself (the cube, the rungs, the dials
+# and the circle operation), not a research result built on it. CI runs only these on every push, with
+# the Lean builds (Brennan, Nov 29: "I only want the tests that will behave as unit test for the
+# framework we are relying on to be run on each CI build"; the split was drafted for him and he said
+# "Yes"). Every other quick check is a research check: research-checks.yml runs them, started by hand
+# from the Actions tab, and slow-checks.yml runs the slow ones (tools/checks_slow.txt).
+# Each line: a path, then what it tests.
+#
+# The cube
+topics/boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
+topics/cube-weights/checks.py                          which parts of the n-cube can carry a weight
+topics/cube-weighting-names/checks.py                  the k^(m-1) cube weighting
+topics/corner-weights/lean/identities_sympy_check.py   every identity in CornerWeights.lean, by sympy
+topics/lucas-weights/checks.py                         the Lucas corner formula
+# The rungs
+topics/hyperoperation-ladder/checks.py                 the hyperoperation ladder (HyperLadder.lean)
+topics/fractional-rungs/regular_iteration.py           the s-ladder at real rung height
+topics/rung-shape/symbolic_checks.py                   every statement in RungShape.lean, by sympy
+topics/rung-shape/rung_shape.py                        the smooth shape through every rung
+topics/rung-shape/sheet_vs_flow.py                     the rung sheet as a slice of the flow surface
+# The dials
+topics/repetition-dial/checks.py                       the repetition dial (1.0 checklist item 1)
+topics/zoom-dial/checks.py                             the zoom dial (1.0 checklist item 2)
+topics/order-dial/checks.py                            the order axis of the circle operation
+topics/shape-directions/checks.py                      the shape's directions
+topics/shape-directions/lean_mirror.py                 every statement in ShapeDirections.lean, by sympy
+# The operation itself
+topics/operations-catalog/checks.py                    the moves the theory keeps using
+topics/shape-set-operations/checks.py                  set operations on shapes, a core technique
+topics/semiring-audit/checks.py                        where the proofs already use semirings

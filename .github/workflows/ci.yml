@@ -1,7 +1,9 @@
-# The whole theory, checked on every push and pull request to main.
+# The framework, checked on every push and pull request to main.
 # Fails loudly if any Lean proof breaks (core library or the Mathlib version), if any theorem uses `sorry` or an axiom beyond
-# Lean's standard three, if the assumptions ledger is out of date, or if any topic's
-# quick numeric checks fail (the slow numeric runs are in slow-checks.yml, started by hand). It never tags, releases or touches VERSION.
+# Lean's standard three, if the assumptions ledger is out of date, or if any of the framework checks in
+# tools/checks_framework.txt fail. Brennan, Nov 29: "I only want the tests that will behave as unit test for the
+# framework we are relying on to be run on each CI build". The research checks run in research-checks.yml and the
+# slow numeric runs in slow-checks.yml, both started by hand. It never tags, releases or touches VERSION.
 name: CI
 
 on:
@@ -48,13 +50,9 @@ jobs:
           fi
 
   checks:
-    name: Topic checks (quick, unit-test style, part ${{ matrix.shard }} of 3)
+    name: Framework checks (tools/checks_framework.txt)
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [1, 2, 3]
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
 
@@ -67,24 +65,13 @@ jobs:
       - name: Install check libraries
         run: python -m pip install -r tools/requirements-checks.txt
 
-      - name: Rebuild data files too large to commit (new-ties dist13.json, 15 MB, read by checks13.py)
-        # About 3 minutes on 4 cores, only in the part that runs checks13.py. The repo keeps
-        # dist13_summary.json; topics/new-ties/.gitignore keeps the full file out.
-        run: |
-          if python tools/run_checks.py --quick --shard ${{ matrix.shard }}/3 --list | grep -qx 'topics/new-ties/checks13.py'; then
-            cd topics/new-ties && python dist13.py 1000000 4
-          else
-            echo "checks13.py is not in this part; nothing to rebuild"
-          fi
-
-      - name: Run the quick topics/**/checks*.py (and tools/extra_checks.txt) and compare with the saved output
-        # Per-push CI keeps to unit-test-style checks (Brennan, Nov 27): the slow numeric runs listed in
-        # tools/checks_slow.txt (over about a minute each in CI) run in slow-checks.yml, started by hand.
-        # The Lean builds above are the core of CI.
-        # Split three ways (Brennan, Nov 27): each job runs every third script, so none is left out.
-        # Closed results kept as a one-time record (tools/checks_retired.txt) are not run here or in
-        # slow-checks.yml, so CI never shows red on purpose (Brennan, Nov 28).
-        run: python tools/run_checks.py --quick --shard ${{ matrix.shard }}/3 --jobs 4 --timeout 600
+      - name: Run the framework checks and compare with the saved output
+        # Only the checks that test the framework itself (the cube, the rungs, the dials, the circle
+        # operation) run on every push (Brennan, Nov 29). The Lean builds above are the core of CI.
+        # Every other quick check runs in research-checks.yml and the slow ones in slow-checks.yml, both
+        # started by hand from the Actions tab. Closed results kept as a one-time record
+        # (tools/checks_retired.txt) are not run anywhere, so CI never shows red on purpose (Brennan, Nov 28).
+        run: python tools/run_checks.py --framework --jobs 4 --timeout 600
 
       - name: Topic write-ups still missing an Assumptions section (report only)
         if: always()
