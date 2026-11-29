@@ -106,3 +106,24 @@ mechanics' structure with it. It doesn't derive any of the sizes (ħ, c, m, G), 
 past, so it predicts no new number yet. The G question is its own task.
 
 Not unification of quantum mechanics and gravity: G and the scales still enter from outside.
+
+## What unification would still need
+
+Brennan asked, Nov 28: "Why is this not a unification of QM and GE? What would it need?"
+
+**Why not yet.** Gravity goes into the equation instead of coming out of it. The gravity it touches, Hawking's temperature, is
+quantum fields on a curved spacetime that is still classical. That bridge is known physics (Hawking 1975, Unruh 1976,
+Gibbons–Hawking 1977, Jacobson 1995); the equation reads it through −1/k but doesn't make spacetime itself quantum. The
+[Einstein round](../../einstein/README.md) found the chain supplies three of Jacobson's inputs to Einstein's equation, but not the
+entropy per area that sets G, and the [G-weakness round](../../g-weakness/README.md) reaches gravity's weakness only with the
+strong coupling at the Planck scale (≈ 0.019) put in by hand.
+
+**What it would need, all three:**
+
+| Needed | What it means | Where it stands here |
+|---|---|---|
+| Gravity as an output | Einstein's equation derived in full from the law, with gravity's weakness next to matter (α_G ≈ 5.9 × 10⁻³⁹) coming out | partly: three of four Jacobson inputs; the 0.019 is still an input (the G task) |
+| Quantum spacetime | gravity that stays finite and sensible at the Planck scale, where its quantum effects are strong | not started |
+| A new prediction | one result where quantum physics and gravity both matter, that standard physics doesn't give and an experiment could check | none yet |
+
+The nearest open gap is the 0.019: if the law fixed that number, gravity's weakness would follow from it.
