@@ -1,4 +1,4 @@
-# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together, the sheet as a plane-by-plane video, and a dial from plane to volume)
+# DRAFT · Navier–Stokes as two crossing flat flows (round 2: three perpendicular planes; round 3: how fast two planes feed each other; round 4: a 3D view of a 4D flow; round 5: a blow-up hunt; round 6: with a wall; round 7: viscosity and a sticky wall; round 8: the known Navier–Stokes candidate; round 9: parallel planes pushed together, the sheet as a plane-by-plane video, and a dial from plane to volume; round 10: Miller's proved blow-up as the far end of a map)
 
 > **Names:** some words or symbols on this page (twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -17,9 +17,10 @@ investigate the "nothing in the box" result more, then "turn the dial of stickin
 close to each other, maybe infinitely?" Section 16: "let's set up the problem like a 3D video", then yes to watching how fast
 neighbouring planes twist apart. Section 17: "could we turn a dial and make a plane fractionally turn into a volume",
 "Using the fractional hyperoperation ladder", and "take a line from the plane and show how it would look smoothly transitioning
-from 2D to 3D".
+from 2D to 3D". Section 18: "what would you try next if it needed to be something never tried before", then yes to
+checking whether Miller's proved blow-up fits our solver, and yes to building it.
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **69 of 69 pass** (seconds; reads the run files). Exact algebra:
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **74 of 74 pass** (seconds; reads the run files). Exact algebra:
 [`algebra.py`](algebra.py) (sympy). Runs: [`twoplanes.py`](twoplanes.py) (solver, with the k setting on the crossing),
 [`batch1.sh`](batch1.sh), [`batch2.sh`](batch2.sh), [`batch3.sh`](batch3.sh), [`klein_planes.py`](klein_planes.py) (Klein pair),
 [`twist_sectors.py`](twist_sectors.py). Round 2: [`algebra3.py`](algebra3.py) (exact three-plane algebra),
@@ -31,7 +32,7 @@ number of dimensions), [`batch7.sh`](batch7.sh), [`drain.py`](drain.py) (hidden 
 [`wall_an.py`](wall_an.py), [`batch11.sh`](batch11.sh), [`batch12.sh`](batch12.sh), [`batch13.sh`](batch13.sh), [`wall_summary.json`](wall_summary.json). Round 7:
 [`wall_visc.py`](wall_visc.py) (viscosity and a stickiness setting), [`visc_an.py`](visc_an.py), [`batch14.sh`](batch14.sh), [`batch15.sh`](batch15.sh), [`visc_summary.json`](visc_summary.json). Round 8:
 [`wall_visc.py`](wall_visc.py) with the `hou` start, [`batch16.sh`](batch16.sh), [`hou_summary.json`](hou_summary.json). Round 9:
-[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json), [`batch18.sh`](batch18.sh) and [`video_summary.json`](video_summary.json) (the video and the twist), [`batch19.sh`](batch19.sh), [`dim_figs.py`](dim_figs.py) and [`dim_summary.json`](dim_summary.json) (the dimension dial).
+[`layers.py`](layers.py) (parallel planes with the k setting on how they talk), [`batch17.sh`](batch17.sh), [`layers_summary.json`](layers_summary.json), [`batch18.sh`](batch18.sh) and [`video_summary.json`](video_summary.json) (the video and the twist), [`batch19.sh`](batch19.sh), [`dim_figs.py`](dim_figs.py) and [`dim_summary.json`](dim_summary.json) (the dimension dial). Round 10: [`miller.py`](miller.py) (Miller's restricted Euler: exact shell equations and our grid run), [`batch20.sh`](batch20.sh), [`miller_figs.py`](miller_figs.py), [`miller_summary.json`](miller_summary.json).
 Pictures: [`figures.py`](figures.py), [`figures3.py`](figures3.py), [`feed_figs.py`](feed_figs.py), [`feedd_figs.py`](feedd_figs.py), [`hunt_figs.py`](hunt_figs.py), [`wall_figs.py`](wall_figs.py), [`visc_figs.py`](visc_figs.py), [`hou_figs.py`](hou_figs.py), [`layers_figs.py`](layers_figs.py), [`video_figs.py`](video_figs.py) → [`figures/`](figures/).
 Everything is known mathematics unless marked **ours**; the "ours" items are readings, exact identities and runs, not
 theorems about blow-up.
@@ -96,6 +97,10 @@ theorems about blow-up.
   out-of-plane modes as it turns from 3 down to 2 (Frisch and others' "decimation"). Turning it up from 2, the sheet
   fills in smoothly from flat to 3D, with no sudden switch. Up to about D = 2.25 it acts like a flat flow (no growth);
   the growth and the twist pick up steadily and fastest near 3, and only at D = 2.75 and 3 does the twist outrun the grid.
+- **Section 18, Miller's proved blow-up as the far end of a map:** Miller (2023) proved that Euler blows up if only a
+  thin chain of waves is kept. We rebuilt it two ways: his shell equations, worked out here from the waves, and his flow on
+  our grid. They agree. The blow-up is at t ≈ 2.06 in our units, but our grids hold only 4 to 6 of the layers it needs,
+  so the far end of the map has to be done with the shell equations, not the grid.
 - **Klein link:** the Klein antiparallel pair is one flat flow (the straight pair) plus a bend, and all its stretching
   comes from the bend crossing the flat part (figure 6). What settled there was the **total** spin across grids, never
   the peak.
@@ -887,6 +892,57 @@ near 3. Finding D* would take 256³ runs at a few settings between 2.5 and 3 (ab
 to D = 3 (full 3D), at four times; each row shares one colour scale. Right: the twist between neighbouring planes over time
 at each D on 128³, the growth by t = 2 against D on both grids, and when the twist outruns the grid.*
 
+## 18. Round 10: Miller's proved blow-up as the far end of a map
+
+**Short answer: Miller's proved blow-up fits our setup, and we have it running two ways that agree, but our grids are far too
+coarse to show the blow-up itself.** The shell equations show it clearly, at t ≈ 2.06 in our units. **Not a lead by itself:**
+this is a verified starting point for the map, not a result about real flow.
+
+Brennan's words: "what would you try next if it needed to be something never tried before", then "Yes" to reading Miller's
+paper and "Yes" to building his end.
+
+**The idea (ours).** Two ends with proofs: at dimension 2 the flow is proved smooth (section 17's dial); with only Miller's
+waves kept, Euler is proved to blow up (Miller, *Finite-time blowup for the Fourier-restricted Euler and hypodissipative
+Navier–Stokes model equations*, arXiv 2307.03434). A map between them, with real 3D in one corner, would show whether 3D sits
+on the safe side, on the edge, or past it. This round builds and checks the blow-up end.
+
+**Miller's flow (known).** He keeps one chain of waves, a few per layer, all close to the (1,1,1) diagonal, each layer twice as
+fine as the last, and lets each wave move only in one direction. With a symmetric start the flow reduces to a chain of
+equations, one per layer, where energy runs from each layer to the next. He proved it reaches infinitely fine layers in finite
+time.
+
+- **Shell equations (C70):** we worked them out from his waves directly, summing every interaction. Each layer talks only to
+  its two neighbours, and the coefficients match his printed ones exactly, over 24 layers.
+- **Our grid (C71):** his flow run on our periodic-box solver matches those equations to about a billionth on 64³ (to
+  t = 2.4) and on 128³ (to t = 1), with energy kept.
+- **The blow-up (C72, C73):** started with all energy in the first layer, the front of the energy reaches the finest layers
+  at t ≈ 2.06 with 30 layers, and that time doesn't move as layers are added: the blow-up. Energy then drains away down the
+  layers, a tenth of it by t ≈ 2.18. The time a tenth of the energy reaches the last layer kept settles on 2.18 as layers are
+  added, each step about 0.64× the one before: closing in, the same test as our earlier rounds. Both sit well inside Miller's
+  proved bound (about 41 in our units; his bound is loose).
+- **What the grids can hold (C74):** 64³ holds 4 of his layers, 128³ holds 5 and 256³ would hold 6, because his waves double
+  in size each layer. With 6 layers a tenth of the energy piles into the last layer at 1.81, early, because it has nowhere further to go.
+
+**Grades.**
+
+- The flow, the shell equations and the proof are Miller's. Deriving the equations from the waves, the grid version, the
+  closing-in curve and the map idea are ours.
+- His blow-up needs a very special start (symmetric, one sign) and a very thin set of waves. It says nothing yet about real
+  flow.
+- The 128³ run was stopped at t = 1 to save time; 64³ covers the whole run.
+
+**Is it a lead?** Not yet. It turns the map from an idea into something buildable, with one change of plan: the far end must
+be explored with the shell equations, not the grid. The natural next step is to add 3D's other waves to the chain itself,
+layer by layer, worked out exactly the way the coefficients were here, and see whether the run-down keeps to Miller's
+schedule or gets thrown off. That would be the first slice of the map, and as far as we can find it hasn't been tried.
+
+![figure 24](figures/fig24-miller-end.png)
+
+*Figure 24. Top left: Miller's waves, coloured by layer. Top right: the shell equations with 30 layers; energy runs down the
+layers faster and faster; its front reaches the finest layers at t ≈ 2.06, the blow-up. Bottom left: our grid on top of the shell equations. Bottom
+middle: closing in, the time a tenth of the energy reaches the last layer kept, against how many layers are kept, with
+what each grid can hold marked.*
+
 ## Checks
 
 | check | result | numbers |
@@ -912,7 +968,7 @@ at each D on 128³, the growth by t = 2 against D on both grids, and when the tw
 | C19 in a two-plane flow all stretching sits on the shared line (every two-plane optimum) | pass | largest stretching off the shared line = 1.1e-16 |
 | C20 at high viscosity no two-plane flow (shared line on a box axis) can grow its spin, while some 3D flow can | pass | 32³ visc 0.1: two -0.100, any +0.043; 32³ visc 0.07: two -0.017, any +0.086; 64³ visc 0.07: two -0.016, any +0.086 |
 | C21 at lower viscosity two planes on a box axis come close to the fastest 3D growth, closer as viscosity drops (64³) | pass | visc 0.05: 0.76, visc 0.035: 0.93, visc 0.025: 0.94 |
-| C22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2% | pass | smallest spin-direction share: 64³ visc 0.025 seed 0 4e-05, 64³ visc 0.025 seed 1 5e-05, 64³ visc 0.035 seed 0 2e-06, 64³ visc 0.05 seed 0 3e-05, 96³ visc 0.025 seed 0 9e-06; diagonal ÷ any: 64³ visc 0.025 0.9987, 64³ visc 0.035 1.0000, 64³ visc 0.05 0.9998, 96³ visc 0.025 0.9999 |
+| C22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2% | pass | smallest spin-direction share: 64³ visc 0.05 seed 0 3e-05, 64³ visc 0.025 seed 1 5e-05, 64³ visc 0.025 seed 0 4e-05, 64³ visc 0.035 seed 0 2e-06, 96³ visc 0.025 seed 0 9e-06; diagonal ÷ any: 64³ visc 0.025 0.9987, 64³ visc 0.035 1.0000, 64³ visc 0.05 0.9998, 96³ visc 0.025 0.9999 |
 | C23 grid check at viscosity 0.025: the two-plane ÷ any comparison holds at 96³ (the rate itself is not settled) | pass | two ÷ any 0.938 (64³) vs 0.954 (96³); fastest rate itself 1.122 vs 1.412, so 64³ is too coarse for the rate at this viscosity |
 | C24 one layered flat flow alone can stretch (a strict one cannot, C2); best found growth is far below two planes | pass | stretching > 0 in all 19 one-plane optima; best found at visc 0.025: 0.060 vs two planes 1.053 (a search result, not a bound) |
 | C25 any-dimension search (feedd.py): gradient matches finite differences in 3D and 4D, and in 3D it gives the same growth as feed.py on the same flow | pass | gradient error 3D 5e-10, 4D 4e-09; growth feedd -0.4682291866 vs feed -0.4682291866 |
@@ -960,3 +1016,8 @@ at each D on 128³, the growth by t = 2 against D on both grids, and when the tw
 | C67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128³), with no jump bigger than the last step from 2.75 to 3 | pass | D 2: ×0.88, D 2.25: ×1.03, D 2.5: ×1.14, D 2.75: ×1.75, D 3: ×2.53 |
 | C68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (×1 or less) and the twist between neighbouring planes stays well below what 128³ can show | pass | growth ×0.88; twist at t = 2 8.1 (128³ can show up to 20.4) |
 | C69 on 128³ the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64³ is too coarse to tell (it hits its limit for every D from 2.25 up) | pass | 128³ hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64³ hits at 1.96, 1.22, 1.29, 0.77 |
+| C70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed β_n·3^((n+1)/2) (24 layers) | pass | other terms: 0; spread across a layer 0e+00; vs Miller's formula 2e-16 |
+| C71 our grid run of his flow sits on the shell equations: 64³ (4 layers, to t = 2.4) and 128³ (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6 | pass | 64³: off by 1e-09, energy 8e-10, 128³: off by 4e-11, energy 2e-11 |
+| C72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up | pass | front arrives 2.0591 (spread 0.0004); tenth of the energy: 4 layers 1.345, 5: 1.625, 6: 1.805, 7: 1.921, 8: 1.995 (each step 0.64× the last), 25–30 layers 2.1835 |
+| C73 the blow-up time respects Miller's proof: it comes before his upper bound κ/‖u0‖ (in our 2π box) | pass | blow-up ≈ 2.059; his bound 41.3 (κ = 22.77, ‖u0‖ = √12 on his unit box) |
+| C74 our grids alone cannot show it: 64³ and 128³ hold 4 and 5 layers (256³ would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go | pass | 6 layers: 1.805 vs blow-up 2.059 |

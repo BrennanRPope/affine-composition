@@ -107,7 +107,7 @@
  {
   "name": "C22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2%",
   "ok": true,
-  "note": "smallest spin-direction share: 64\u00b3 visc 0.025 seed 0 4e-05, 64\u00b3 visc 0.025 seed 1 5e-05, 64\u00b3 visc 0.035 seed 0 2e-06, 64\u00b3 visc 0.05 seed 0 3e-05, 96\u00b3 visc 0.025 seed 0 9e-06; diagonal \u00f7 any: 64\u00b3 visc 0.025 0.9987, 64\u00b3 visc 0.035 1.0000, 64\u00b3 visc 0.05 0.9998, 96\u00b3 visc 0.025 0.9999"
+  "note": "smallest spin-direction share: 64\u00b3 visc 0.05 seed 0 3e-05, 64\u00b3 visc 0.025 seed 1 5e-05, 64\u00b3 visc 0.025 seed 0 4e-05, 64\u00b3 visc 0.035 seed 0 2e-06, 96\u00b3 visc 0.025 seed 0 9e-06; diagonal \u00f7 any: 64\u00b3 visc 0.025 0.9987, 64\u00b3 visc 0.035 1.0000, 64\u00b3 visc 0.05 0.9998, 96\u00b3 visc 0.025 0.9999"
  },
  {
   "name": "C23 grid check at viscosity 0.025: the two-plane \u00f7 any comparison holds at 96\u00b3 (the rate itself is not settled)",
@@ -343,5 +343,30 @@
   "name": "C69 on 128\u00b3 the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64\u00b3 is too coarse to tell (it hits its limit for every D from 2.25 up)",
   "ok": true,
   "note": "128\u00b3 hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64\u00b3 hits at 1.96, 1.22, 1.29, 0.77"
+ },
+ {
+  "name": "C70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed \u03b2_n\u00b73^((n+1)/2) (24 layers)",
+  "ok": true,
+  "note": "other terms: 0; spread across a layer 0e+00; vs Miller's formula 2e-16"
+ },
+ {
+  "name": "C71 our grid run of his flow sits on the shell equations: 64\u00b3 (4 layers, to t = 2.4) and 128\u00b3 (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6",
+  "ok": true,
+  "note": "64\u00b3: off by 1e-09, energy 8e-10, 128\u00b3: off by 4e-11, energy 2e-11"
+ },
+ {
+  "name": "C72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up",
+  "ok": true,
+  "note": "front arrives 2.0591 (spread 0.0004); tenth of the energy: 4 layers 1.345, 5: 1.625, 6: 1.805, 7: 1.921, 8: 1.995 (each step 0.64\u00d7 the last), 25\u201330 layers 2.1835"
+ },
+ {
+  "name": "C73 the blow-up time respects Miller's proof: it comes before his upper bound \u03ba/\u2016u0\u2016 (in our 2\u03c0 box)",
+  "ok": true,
+  "note": "blow-up \u2248 2.059; his bound 41.3 (\u03ba = 22.77, \u2016u0\u2016 = \u221a12 on his unit box)"
+ },
+ {
+  "name": "C74 our grids alone cannot show it: 64\u00b3 and 128\u00b3 hold 4 and 5 layers (256\u00b3 would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go",
+  "ok": true,
+  "note": "6 layers: 1.805 vs blow-up 2.059"
  }
 ]

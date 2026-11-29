@@ -383,6 +383,24 @@ if os.path.exists('dim_summary.json'):
     check('C69 on 128³ the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64³ is too coarse to tell (it hits its limit for every D from 2.25 up)',
           h['2.25'] is None and h['2.5'] is None and h['2.75'] is not None and h['3'] is not None and h['2.75'] > h['3'] and all(h64[D] is not None for D in ['2.25', '2.5', '2.75', '3']),
           f"128³ hits at t = {h['2.75']:.2f} (D 2.75), {h['3']:.2f} (D 3), never below; 64³ hits at " + ', '.join(f"{h64[D]:.2f}" for D in ['2.25', '2.5', '2.75', '3']))
+# ---- Round 10a: Miller's proved blow-up (Fourier-restricted Euler) on our grid (miller.py, batch20.sh, miller_figs.py) ----
+if os.path.exists('miller_summary.json'):
+    import json as _j
+    MS = _j.load(open('miller_summary.json')); tt = {int(k): v for k, v in MS['top_shell_time'].items()}
+    check("C70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed β_n·3^((n+1)/2) (24 layers)",
+          MS['nonneighbour_terms'] == 0 and MS['shell_spread'] < 1e-12 and MS['coeff_formula_rel_err'] < 1e-12 and MS['gain_loss_match_rel_err'] < 1e-12,
+          f"other terms: {MS['nonneighbour_terms']}; spread across a layer {MS['shell_spread']:.0e}; vs Miller's formula {MS['coeff_formula_rel_err']:.0e}")
+    gd, ge = MS['grid_vs_ode_maxdiff'], MS['grid_energy_drift']
+    check('C71 our grid run of his flow sits on the shell equations: 64³ (4 layers, to t = 2.4) and 128³ (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6',
+          set(gd) == {'64', '128'} and max(gd.values()) < 1e-6 and max(ge.values()) < 1e-6,
+          ', '.join(f"{N}³: off by {gd[N]:.0e}, energy {ge[N]:.0e}" for N in gd))
+    check('C72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up',
+          MS['Tstar_front_spread_24_29'] < 1e-3 and all(tt[n + 1] > tt[n] for n in range(3, 12)) and MS['closing_ratio_4to8'] < 0.8 and MS['T_tenth_spread_25_30'] < 1e-3 and MS['T_tenth'] > MS['Tstar'],
+          f"front arrives {MS['Tstar']:.4f} (spread {MS['Tstar_front_spread_24_29']:.4f}); tenth of the energy: 4 layers {tt[4]:.3f}, 5: {tt[5]:.3f}, 6: {tt[6]:.3f}, 7: {tt[7]:.3f}, 8: {tt[8]:.3f} (each step {MS['closing_ratio_4to8']:.2f}× the last), 25–30 layers {MS['T_tenth']:.4f}")
+    check("C73 the blow-up time respects Miller's proof: it comes before his upper bound κ/‖u0‖ (in our 2π box)",
+          MS['Tstar'] < MS['miller_bound_our_time'], f"blow-up ≈ {MS['Tstar']:.3f}; his bound {MS['miller_bound_our_time']:.1f} (κ = {MS['kappa']:.2f}, ‖u0‖ = √12 on his unit box)")
+    check('C74 our grids alone cannot show it: 64³ and 128³ hold 4 and 5 layers (256³ would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go',
+          MS['grid_shells'] == {'64': 4, '128': 5} and MS['Tstar'] - tt[6] > 0.2, f"6 layers: {tt[6]:.3f} vs blow-up {MS['Tstar']:.3f}")
 lines = [f"{'PASS' if r['ok'] else 'FAIL'} {r['name']}: {r['note']}" for r in res]
 lines.append(f"{sum(r['ok'] for r in res)} of {len(res)} pass")
 open('checks_output.txt', 'w').write('\n'.join(lines) + '\n'); json.dump(res, open('checks_results.json', 'w'), indent=1)
