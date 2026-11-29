@@ -71,7 +71,7 @@ small{color:var(--soft)}
 <p>Two solitons have the tau function 1 + w₁ + w₂ + A·w₁w₂, your circle-operation cube with dial k, with w = e^η the exponential of each wave's phase. The periodic waves of the same equation use a theta function, a sum over every lattice point (n₁, n₂):</p>
 <div class="eq">Θ = Σ q₁^(n₁(n₁−1)/2) · q₂^(n₂(n₂−1)/2) · A^(n₁n₂) · w₁^n₁ · w₂^n₂</div>
 <p>The q exponent n(n−1)/2 is zero only for n = 0 and n = 1. So at q = 0 every lattice point dies except the four corners of the unit square, and what is left is exactly the soliton cube. Turn q on and weight leaks onto the rest of the lattice.</p>
-<figure><img src="figures/lattice.svg" alt="Theta lattice weights at q = 0.35 and at q = 0, with the circle-operation cube shaded"><figcaption>Left: with q on, the whole lattice carries weight. Right: at q = 0 only the circle-operation cube is left. Checked: the error shrinks in proportion to q (check 5a).</figcaption></figure>
+<figure><img src="../figures/lattice.svg" alt="Theta lattice weights at q = 0.35 and at q = 0, with the circle-operation cube shaded"><figcaption>Left: with q on, the whole lattice carries weight. Right: at q = 0 only the circle-operation cube is left. Checked: the error shrinks in proportion to q (check 5a).</figcaption></figure>
 <p>The numbers in the exponent form one symmetric matrix, the period matrix of a Riemann surface. Its off-diagonal entries are log A, your circle-operation weights, which say how solitons push each other. Its diagonal entries are log q, the gluing numbers, which say how each wave closes into a loop. Both are a weight paid once per pair: A for each pair of different solitons, q for each pair of copies of the same wave. Solitons are the corner of this space where every handle of the surface pinches shut, the same degeneration that turns the Tate curve into the circle operation at q = 0 (already in the library as <code>tate_q0_is_circ</code>).</p>
 </div></section>
 
@@ -80,16 +80,16 @@ small{color:var(--soft)}
 <p>For a single wave, Jacobi's triple product (1829) says the theta function is a product over the q-orbit of w:</p>
 <div class="eq">Θ(w; q) = (q; q)∞ · (1 + w) · Π (1 + w·qᵐ)(1 + qᵐ/w)</div>
 <p>Each factor is a 1 + x lift, so Θ/(q; q)∞ − 1 is the circle operation of every point of the orbit (check 4b, error 10⁻⁴⁰). In wave terms, the periodic (cnoidal) KdV wave is an exact sum of identical copies of the q = 0 soliton, spaced −log q apart. Toda found this first and Boyd gave a second proof in 1984.</p>
-<figure><img src="figures/copies.svg" alt="Cnoidal waves as sums of soliton copies for four values of q"><figcaption>Every row is an exact KdV wave (check 4d, residual below 10⁻¹⁸). The copies keep the soliton's height; q sets only their spacing.</figcaption></figure>
+<figure><img src="../figures/copies.svg" alt="Cnoidal waves as sums of soliton copies for four values of q"><figcaption>Every row is an exact KdV wave (check 4d, residual below 10⁻¹⁸). The copies keep the soliton's height; q sets only their spacing.</figcaption></figure>
 <p>Geometrically, gluing is the annulus between radius |q| and radius 1 with its two rims sewn together, which makes a torus. Multiplying w by q is the same as combining q − 1 with w − 1 by the circle operation, and q − 1 = E(log q). So the gluing step itself is a rung-1 move, on the same rung as the soliton's own w − 1.</p>
-<figure><img src="figures/annulus.svg" alt="The annulus picture of gluing for q not zero and for q near zero"><figcaption>As q goes to 0 the inner rim shrinks to a point, and the torus opens back into the punctured plane, which is where the circle operation lives.</figcaption></figure>
+<figure><img src="../figures/annulus.svg" alt="The annulus picture of gluing for q not zero and for q near zero"><figcaption>As q goes to 0 the inner rim shrinks to a point, and the torus opens back into the punctured plane, which is where the circle operation lives.</figcaption></figure>
 </div></section>
 
 <section class="band" id="rung"><div class="wrap">
 <h2>One whole rung step makes the soliton</h2>
 <p>A soliton is built in two moves. The phase η = kx − k³t moves by plain addition, which is rung 0. The exponential w = e^η = 1 + E(η) lifts it to rung 1, where solitons combine by the circle-operation cube with dial k. Then the solution reads it back down: u = 2·∂²log τ, and log τ is E⁻¹(τ − 1), exactly one step of the rung flow.</p>
 <p>So I tested the rung flow at every step size t from 0 to 2.5: take E⁻ᵗ of the exponential and differentiate twice. Only t = 1 gives a KdV soliton. Below one step the right side keeps growing, so there is no lump. Above one step the tail dips negative and fades only slowly.</p>
-<figure><img src="figures/flow.svg" alt="Profiles after rung steps 0.6 to 2, and the mismatch with a soliton against step size"><figcaption>Left: profiles after fractional rung steps. Right: mismatch with a KdV solitary wave, lowest at t = 1 with speed 1, the lone soliton's (checks 6a to 6d).</figcaption></figure>
+<figure><img src="../figures/flow.svg" alt="Profiles after rung steps 0.6 to 2, and the mismatch with a soliton against step size"><figcaption>Left: profiles after fractional rung steps. Right: mismatch with a KdV solitary wave, lowest at t = 1 with speed 1, the lone soliton's (checks 6a to 6d).</figcaption></figure>
 <p>This matches Cole and Hopf's trick for Burgers' equation (1950–51), where one log and one derivative turn a linear heat flow into a shock. KdV uses the same one-step log with two derivatives.</p>
 </div></section>
 
@@ -101,7 +101,7 @@ small{color:var(--soft)}
 <li><b>Rung s:</b> the corners are s, s(3s−1)/2, s(2s−1)(3s−1)/2, from n!·[yⁿ]E^s(y).</li>
 </ul>
 <p>They agree for two bodies. For three they agree only at s = 0, ½ and 1, and the meeting at ½ is gone by four bodies. So solitons don't sit on a fractional rung. They follow a second road, with addition at one end (A = 0, equal speeds merge) and the circle operation at the other (A = 1, no interaction). Real KdV pairs always have 0 ≤ A &lt; 1 (check 2d).</p>
-<figure><img src="figures/roads.svg" alt="Corner weights for three and four bodies along the rung flow and along the soliton weight"><figcaption>Both roads start at rung 0 and end at rung 1 and share their two-body step. The dots mark where they meet.</figcaption></figure>
+<figure><img src="../figures/roads.svg" alt="Corner weights for three and four bodies along the rung flow and along the soliton weight"><figcaption>Both roads start at rung 0 and end at rung 1 and share their two-body step. The dots mark where they meet.</figcaption></figure>
 <p>The soliton road has a name of its own: the series Σ A^(n(n−1)/2) yⁿ/n!. It uses the same triangular exponent as q in the theta function, which is why the collision dial and the gluing dial behave alike.</p>
 </div></section>
 
@@ -115,7 +115,7 @@ small{color:var(--soft)}
 <section class="band" id="shape"><div class="wrap">
 <h2>A soliton's path is the crease of a max</h2>
 <p>log τ is the log-sum-exp of the four corner heights 0, η₁, η₂ and η₁ + η₂ + log A, so it is never more than log 4 above their maximum (check 3a). Where the maximum switches from one corner to another, log τ bends, and that bend is the soliton. The space-time paths are the creases of a max, a piecewise straight graph. That picture is the tropical limit of Dimakis and Müller-Hoissen (2013). The small offset at the crossing is log A, and the fast soliton's measured jump matches it to four digits (check 3b).</p>
-<figure><img src="figures/tropical.svg" alt="Two KdV solitons in space-time with the creases of the max drawn over them"><figcaption>Blue: two KdV solitons with wave numbers 1 and 1.6. Red: where the max changes corner. The rung sheet's bottom, far below rung 0, is also the max (B₋₄(0.4, 0.7) = 0.7004, check 3c). So a soliton touches the ladder three times: built at rung 1, read back with one step down, and its shape drawn by the bottom.</figcaption></figure>
+<figure><img src="../figures/tropical.svg" alt="Two KdV solitons in space-time with the creases of the max drawn over them"><figcaption>Blue: two KdV solitons with wave numbers 1 and 1.6. Red: where the max changes corner. The rung sheet's bottom, far below rung 0, is also the max (B₋₄(0.4, 0.7) = 0.7004, check 3c). So a soliton touches the ladder three times: built at rung 1, read back with one step down, and its shape drawn by the bottom.</figcaption></figure>
 </div></section>
 
 <section class="band" id="known"><div class="wrap">

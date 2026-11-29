@@ -139,7 +139,7 @@ Short answer:
 
 ## Assumptions
 
-1. The dial and the lift are taken from the earlier pages ([order-dial](../order-dial/), [cayley-klein](../cayley-klein/)). Nothing here re-derives them.
+1. The dial and the lift are taken from the earlier pages ([order-dial](../../../framework/order-dial/), [cayley-klein](../cayley-klein/)). Nothing here re-derives them.
 2. "Size-keeping" means the lift has modulus 1. Its physical reading (probability conserved, reversible steps) is an interpretation, not a derivation.
 3. Parameter counts use the standard forms K(n) = n² (complex), n(n+1)/2 (real) and n(2n−1) (quaternionic).
 4. The physics values (Unruh, Hawking) use CODATA constants as numpy floats. They check formulas, not experiments.

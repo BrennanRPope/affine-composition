@@ -27,7 +27,7 @@ error but is not:
    (x(d) = 1), so adopting d means writing the dimension another way there (s or δ are common).
 
 Every clash, including the ones inside the project (⊞ and ⊛ each mean two things in the library), is listed in
-[NAMING-COLLISIONS.md](NAMING-COLLISIONS.md), with what it means here, what it means elsewhere and since which version.
+[NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md), with what it means here, what it means elsewhere and since which version.
 
 Also noted, no change proposed: the project name's "Fused" collides with the computer term fused multiply-add (FMA).
 

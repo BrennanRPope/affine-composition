@@ -40,7 +40,7 @@ ul li{margin:.25em 0}code{font-size:14px;overflow-wrap:anywhere}
 </div>
 
 <h2 id="shapes">Which shapes carry it</h2>
-<figure><img src="figures/fig2-shapes.png" alt="Eight panels, one per shape, showing each shape's hypernatural logarithm at heights −1 to 2"><figcaption>Each panel is one shape's own hypernatural logarithm at heights −1 to 2. The thick curve (height 1) is that shape's ordinary logarithm; height 0 is the straight line. Blue verdict: it exists. Orange: it doesn't, or adds nothing.</figcaption></figure>
+<figure><img src="../figures/fig2-shapes.png" alt="Eight panels, one per shape, showing each shape's hypernatural logarithm at heights −1 to 2"><figcaption>Each panel is one shape's own hypernatural logarithm at heights −1 to 2. The thick curve (height 1) is that shape's ordinary logarithm; height 0 is the straight line. Blue verdict: it exists. Orange: it doesn't, or adds nothing.</figcaption></figure>
 <p>Nothing in the construction needs the cube. A law needs one thing: a generator that touches the identity at the law's zero (G(x) = x + c·x² + … or x + c·x³ + …). Then G can be iterated any real number of times, the law gets a ladder of rungs, and G⁻ˢ is its hypernatural logarithm. The cube's case is G = eˣ − 1.</p>
 <div class="scroll"><table>
 <tr><th>Shape</th><th>Does it have one?</th><th>Why</th></tr>
@@ -53,12 +53,12 @@ ul li{margin:.25em 0}code{font-size:14px;overflow-wrap:anywhere}
 <tr><td>Plain addition (k = d = 0)</td><td class="n">No</td><td>The generator is the identity, so every height is the same line.</td></tr>
 <tr><td>ℓp balls</td><td class="n">No new function</td><td>Pythagoras (aᵖ + bᵖ)^(1/p) climbs by powers: rung s is the ℓ<sub>2^s</sub> sum. Height and the p dial are one dial: cross-polytope at rung 0, sphere at 1, cube at infinite height.</td></tr>
 </table></div>
-<figure><img src="figures/fig3-kd-map.png" alt="The (k, d) plane coloured by the kind of height flow"><figcaption>Where each kind of flow lives on the plane dial. Only the origin, plain addition, has none.</figcaption></figure>
-<figure><img src="figures/fig4-two-halves.png" alt="The hypernatural logarithm near X = 1, cube half and simplex half"><figcaption>The cube half (X &gt; 1, grey) and the simplex half (X &lt; 1, orange) meet at X = 1 with slope 1 and bend −s. At fractional heights they are two regular iterations glued smoothly, not one power series (Baker 1958).</figcaption></figure>
+<figure><img src="../figures/fig3-kd-map.png" alt="The (k, d) plane coloured by the kind of height flow"><figcaption>Where each kind of flow lives on the plane dial. Only the origin, plain addition, has none.</figcaption></figure>
+<figure><img src="../figures/fig4-two-halves.png" alt="The hypernatural logarithm near X = 1, cube half and simplex half"><figcaption>The cube half (X &gt; 1, grey) and the simplex half (X &lt; 1, orange) meet at X = 1 with slope 1 and bend −s. At fractional heights they are two regular iterations glued smoothly, not one power series (Baker 1958).</figcaption></figure>
 <p class="small">This fits the earlier polar-recast finding that no shape carries the cube's own function at fractional height: the rung-s law is not any conic's law. What is new is that every conic carries a ladder of its own. They are siblings, not one function.</p>
 
 <h2 id="inverse">What to call the inverse</h2>
-<figure><img src="figures/fig1-hypernatural-pair.png" alt="Hypernatural logarithm and exponential at six heights"><figcaption>Left: the hypernatural logarithm, every height through (1, 0) with slope 1. Right: its inverse, the hypernatural exponential; its value at t = 1 is e at that height.</figcaption></figure>
+<figure><img src="../figures/fig1-hypernatural-pair.png" alt="Hypernatural logarithm and exponential at six heights"><figcaption>Left: the hypernatural logarithm, every height through (1, 0) with slope 1. Right: its inverse, the hypernatural exponential; its value at t = 1 is e at that height.</figcaption></figure>
 <ul>
 <li><b>"Natural exponential function" is real.</b> Calculus textbooks use it for eˣ as the inverse of ln (Stewart's Calculus, section 6.3; the Whitman College calculus text). It is less common than "the exponential function", which is why it sounds odd.</li>
 <li><b>The nearest family in print</b> is the hyperlogarithm and hyperexponential "of strength γ" on the surreal numbers (Bagayoko and van der Hoeven, 2023). For whole strengths these are repeated logs and exps. Ours differ in two ways: real heights, and fused (our height-2 log is log(1 + log X), not log log X, so every curve keeps passing through (1, 0)). The word "natural" carries both.</li>
@@ -68,7 +68,7 @@ ul li{margin:.25em 0}code{font-size:14px;overflow-wrap:anywhere}
 </ul>
 
 <h2 id="names">Candidates, existing names first</h2>
-<figure><img src="figures/fig6-names-map.png" alt="Sheet of names: height objects with superscripts, dial objects with subscripts"><figcaption>The naming system on one sheet. Orange: an existing name to adopt. Blue: ours.</figcaption></figure>
+<figure><img src="../figures/fig6-names-map.png" alt="Sheet of names: height objects with superscripts, dial objects with subscripts"><figcaption>The naming system on one sheet. Orange: an existing name to adopt. Blue: ours.</figcaption></figure>
 <div class="scroll"><table>
 <tr><th>Function or operation</th><th>Formula</th><th>Existing name</th><th>Recommendation</th></tr>
 <tr><td>Hypernatural exponential</td><td>1 + Eˢ(t)</td><td>none; nearest: hyperexponential of strength γ</td><td class="y">exp⁽ˢ⁾, ours</td></tr>
@@ -81,10 +81,10 @@ ul li{margin:.25em 0}code{font-size:14px;overflow-wrap:anywhere}
 <tr><td>Derivatives of exp⁽ˢ⁾ at 0</td><td>bₙ(s)</td><td>Bell numbers of higher order; Comtet's triangle</td><td class="n">Bell numbers at height s</td></tr>
 <tr><td>∘₋₁ on probabilities</td><td>a + b − ab</td><td>probabilistic sum; noisy-OR</td><td class="n">say "probabilistic sum"</td></tr>
 </table></div>
-<figure><img src="figures/fig7-cayley-klein-exp.png" alt="Three paths of exp(t·ε): spiral, slide, runaway"><figcaption>The exponential of the plane number: the homothety k sets growth or shrinking, the curvature reading sets the turn. Round side spirals, parabola only slides, hyperbola side runs off.</figcaption></figure>
+<figure><img src="../figures/fig7-cayley-klein-exp.png" alt="Three paths of exp(t·ε): spiral, slide, runaway"><figcaption>The exponential of the plane number: the homothety k sets growth or shrinking, the curvature reading sets the turn. Round side spirals, parabola only slides, hyperbola side runs off.</figcaption></figure>
 
 <h2 id="bell">A lead worth following: Bell numbers at height s</h2>
-<figure><img src="figures/fig5-bell-at-height.png" alt="Curves of b_n(s) through Bell numbers"><figcaption>The n-th derivative of exp⁽ˢ⁾ at 0 is a polynomial in the height s. At whole heights it counts nested groupings: one way at height 1, Bell numbers at 2, groupings of groupings at 3.</figcaption></figure>
+<figure><img src="../figures/fig5-bell-at-height.png" alt="Curves of b_n(s) through Bell numbers"><figcaption>The n-th derivative of exp⁽ˢ⁾ at 0 is a polynomial in the height s. At whole heights it counts nested groupings: one way at height 1, Bell numbers at 2, groupings of groupings at 3.</figcaption></figure>
 <p>The height counts something. The polynomials themselves are known (Comtet's triangle), and the whole-height counts are E. T. Bell's numbers of higher order. Reading them as the derivatives of the hypernatural exponential is ours. It is worth following because it gives height a counting meaning; the open question is what, if anything, a fractional height counts. Not checked yet.</p>
 
 <h2 id="rename">Renamed: supernatural is now hypernatural</h2>

@@ -19,7 +19,7 @@ Builds on, and does not repeat: `curved-space/` (2D counting, radial plane), `tw
 | Result | Judgement on its own merits |
 |---|---|
 | Law on matrices = the loop recipe for every force | **Worth following**, as the frame for the whole programme. It puts all four forces in one notation that is ours and exact. Not new physics by itself. |
-| Loop identity a∘b∘ā∘b̄ = k[a,b](1+kā)(1+kb̄) | Ours as a formula, exact in any ring; the substance (a group commutator in a ring) is classical. Good Lean target. |
+| Loop identity a∘b∘ā∘b̄ = k\[a,b\](1+kā)(1+kb̄) | Ours as a formula, exact in any ring; the substance (a group commutator in a ring) is classical. Good Lean target. |
 | Counting → loops lifts the 2D result to 4D, and explains the missing mass | **Worth following.** Closes the gap the curved-space page left open, with a reason (Ricci vs Weyl). |
 | Gravity Probe B from one chain | Confirms the 4D tool works on real data; the same number as GR, so no new test of physics. |
 | Curvature ↔ twist trade in one 5 × 5 chain | **Worth following** toward "build them all in spacetime": it makes gravity look like light (abelian field T = de), which is where a joint build is most natural. |
