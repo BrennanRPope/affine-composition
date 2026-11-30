@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="470" viewBox="0 0 1300 470" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<rect width="1300" height="470" fill="white"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Figure 2. Each field sits at its own k on one dial</text>
+<text x="20" y="54" font-size="13" fill="#555">Points: fields that use one fixed k. Bars: fields that already carry k as a dial of their own. The wall for each k sits at -1/k.</text>
+<line x1="80" y1="250" x2="1240" y2="250" stroke="#333" stroke-width="2"/>
+<line x1="132.72727272727278" y1="244" x2="132.72727272727278" y2="256" stroke="#333"/>
+<text x="132.72727272727278" y="276" font-size="15" text-anchor="middle">k = -2</text>
+<line x1="396.36363636363643" y1="244" x2="396.36363636363643" y2="256" stroke="#333"/>
+<text x="396.36363636363643" y="276" font-size="15" text-anchor="middle">k = -1</text>
+<line x1="660.0" y1="244" x2="660.0" y2="256" stroke="#333"/>
+<text x="660.0" y="276" font-size="15" text-anchor="middle">k = 0</text>
+<line x1="923.6363636363636" y1="244" x2="923.6363636363636" y2="256" stroke="#333"/>
+<text x="923.6363636363636" y="276" font-size="15" text-anchor="middle">k = 1</text>
+<line x1="1187.2727272727273" y1="244" x2="1187.2727272727273" y2="256" stroke="#333"/>
+<text x="1187.2727272727273" y="276" font-size="15" text-anchor="middle">k = 2</text>
+<circle cx="396.36363636363643" cy="250" r="8" fill="#2f6fb3"/>
+<text x="396.36363636363643" y="169" font-size="13" text-anchor="middle" fill="#2f6fb3">at least one (1654)</text>
+<text x="396.36363636363643" y="186" font-size="13" text-anchor="middle" fill="#2f6fb3">MYCIN certainty (1975)</text>
+<text x="396.36363636363643" y="203" font-size="13" text-anchor="middle" fill="#2f6fb3">probabilistic sum, noisy-OR</text>
+<text x="396.36363636363643" y="220" font-size="13" text-anchor="middle" fill="#2f6fb3">ring theory's a + b - ab</text>
+<circle cx="660.0" cy="250" r="8" fill="#555"/>
+<text x="660.0" y="203" font-size="13" text-anchor="middle" fill="#555">plain addition</text>
+<text x="660.0" y="220" font-size="13" text-anchor="middle" fill="#555">(every k after a ruler change)</text>
+<circle cx="923.6363636363636" cy="250" r="8" fill="#3a9a5b"/>
+<text x="923.6363636363636" y="169" font-size="13" text-anchor="middle" fill="#3a9a5b">compound growth, discounts</text>
+<text x="923.6363636363636" y="186" font-size="13" text-anchor="middle" fill="#3a9a5b">Doppler / redshift 1+z</text>
+<text x="923.6363636363636" y="203" font-size="13" text-anchor="middle" fill="#3a9a5b">circle composition x + y + xy</text>
+<text x="923.6363636363636" y="220" font-size="13" text-anchor="middle" fill="#3a9a5b">multiplicative formal group</text>
+<line x1="80.0" y1="300" x2="923.6363636363636" y2="300" stroke="#e08a2e" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+<text x="80.0" y="293" font-size="12.5" fill="#222">Tsallis k = 1 - q (q &gt; 0 gives k &lt; 1; q = 1 is Shannon, k = 0); Abe's lambda (Dec 2000)</text>
+<line x1="396.36363636363643" y1="330" x2="1240.0" y2="330" stroke="#2f6fb3" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+<text x="80.0" y="323" font-size="12.5" fill="#222">Sugeno lambda-measure, lambda &gt; -1 (1974); Sugeno-Weber connective</text>
+<line x1="80.0" y1="360" x2="1240.0" y2="360" stroke="#1a8a8a" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+<text x="80.0" y="353" font-size="12.5" fill="#222">Popa groups x + y + rho·xy, any rho (1965); Coleman-McGuinness c (1991)</text>
+<line x1="567.7272727272727" y1="390" x2="654.7272727272727" y2="390" stroke="#c0392b" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+<text x="80.0" y="383" font-size="12.5" fill="#222">kappa-Poincare k = -1/kappa: tiny, negative; wall = maximum momentum</text>
+<line x1="80.0" y1="420" x2="646.8181818181819" y2="420" stroke="#c0392b" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+<text x="80.0" y="413" font-size="12.5" fill="#222">two thin lenses: k = -(gap between them)</text>
+</svg>

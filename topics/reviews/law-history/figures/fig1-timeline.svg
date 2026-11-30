@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="908" viewBox="0 0 1500 908" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<rect width="1500" height="908" fill="white"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Figure 1. Where a + b + k·ab turned up, and when</text>
+<text x="20" y="54" font-size="13" fill="#555">Filled dot: checked for this page (source read here or by an earlier repo page). Hollow dot: standard attribution not re-read. Scale squeezed before 1900.</text>
+<rect x="0" y="70" width="1500" height="128" fill="white"/>
+<text x="14" y="139.0" font-size="14" font-weight="bold" fill="#2f6fb3">Probability, logic, measures</text>
+<rect x="0" y="198" width="1500" height="128" fill="#f7f7f7"/>
+<text x="14" y="267.0" font-size="14" font-weight="bold" fill="#3a9a5b">Money and growth</text>
+<rect x="0" y="326" width="1500" height="128" fill="white"/>
+<text x="14" y="395.0" font-size="14" font-weight="bold" fill="#c0392b">Physics</text>
+<rect x="0" y="454" width="1500" height="128" fill="#f7f7f7"/>
+<text x="14" y="523.0" font-size="14" font-weight="bold" fill="#7d4fb0">Algebra and topology</text>
+<rect x="0" y="582" width="1500" height="128" fill="white"/>
+<text x="14" y="651.0" font-size="14" font-weight="bold" fill="#e08a2e">Entropy and information</text>
+<rect x="0" y="710" width="1500" height="128" fill="#f7f7f7"/>
+<text x="14" y="779.0" font-size="14" font-weight="bold" fill="#1a8a8a">Functional equations, analysis</text>
+<line x1="230" y1="848" x2="1460" y2="848" stroke="#333"/>
+<line x1="240.40769230769232" y1="70" x2="240.40769230769232" y2="854" stroke="#ddd"/>
+<text x="240.40769230769232" y="872" font-size="13" text-anchor="middle">1650</text>
+<line x1="292.44615384615383" y1="70" x2="292.44615384615383" y2="854" stroke="#ddd"/>
+<text x="292.44615384615383" y="872" font-size="13" text-anchor="middle">1700</text>
+<line x1="396.5230769230769" y1="70" x2="396.5230769230769" y2="854" stroke="#ddd"/>
+<text x="396.5230769230769" y="872" font-size="13" text-anchor="middle">1800</text>
+<line x1="500.6" y1="70" x2="500.6" y2="854" stroke="#ddd"/>
+<text x="500.6" y="872" font-size="13" text-anchor="middle">1900</text>
+<line x1="685.1" y1="70" x2="685.1" y2="854" stroke="#ddd"/>
+<text x="685.1" y="872" font-size="13" text-anchor="middle">1925</text>
+<line x1="869.6000000000001" y1="70" x2="869.6000000000001" y2="854" stroke="#ddd"/>
+<text x="869.6000000000001" y="872" font-size="13" text-anchor="middle">1950</text>
+<line x1="1054.1" y1="70" x2="1054.1" y2="854" stroke="#ddd"/>
+<text x="1054.1" y="872" font-size="13" text-anchor="middle">1975</text>
+<line x1="1238.6000000000001" y1="70" x2="1238.6000000000001" y2="854" stroke="#ddd"/>
+<text x="1238.6000000000001" y="872" font-size="13" text-anchor="middle">2000</text>
+<line x1="1423.1" y1="70" x2="1423.1" y2="854" stroke="#ddd"/>
+<text x="1423.1" y="872" font-size="13" text-anchor="middle">2025</text>
+<text x="500.6" y="892" font-size="11" text-anchor="middle" fill="#888">scale changes here</text>
+<line x1="244.57076923076923" y1="188" x2="244.57076923076923" y2="100" stroke="#2f6fb3" stroke-width="0.8" opacity="0.6"/>
+<circle cx="244.57076923076923" cy="188" r="6" fill="#2f6fb3" stroke="#2f6fb3" stroke-width="2"/>
+<text x="248.57076923076923" y="92" font-size="12" text-anchor="start" font-weight="bold">Pascal &amp; Fermat</text>
+<text x="248.57076923076923" y="106" font-size="11.5" text-anchor="start" fill="#444">'at least one'  k = -1</text>
+<line x1="250.81538461538463" y1="316" x2="250.81538461538463" y2="228" stroke="#3a9a5b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="250.81538461538463" cy="316" r="6" fill="white" stroke="#3a9a5b" stroke-width="2"/>
+<text x="254.81538461538463" y="220" font-size="12" text-anchor="start" font-weight="bold">compound growth</text>
+<text x="254.81538461538463" y="234" font-size="11.5" text-anchor="start" fill="#444">(centuries old)  k = 1</text>
+<line x1="424.62384615384616" y1="572" x2="424.62384615384616" y2="484" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="424.62384615384616" cy="572" r="6" fill="#7d4fb0" stroke="#7d4fb0" stroke-width="2"/>
+<text x="428.62384615384616" y="476" font-size="12" text-anchor="start" font-weight="bold">Chasles: 'homothety'</text>
+<text x="428.62384615384616" y="490" font-size="11.5" text-anchor="start" fill="#444">the geometric picture</text>
+<line x1="440.23538461538465" y1="444" x2="440.23538461538465" y2="356" stroke="#c0392b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="440.23538461538465" cy="444" r="6" fill="white" stroke="#c0392b" stroke-width="2"/>
+<text x="444.23538461538465" y="348" font-size="12" text-anchor="start" font-weight="bold">Doppler; later 1+z</text>
+<text x="444.23538461538465" y="362" font-size="11.5" text-anchor="start" fill="#444">shifts stack  k = 1</text>
+<line x1="537.5" y1="444" x2="537.5" y2="388" stroke="#c0392b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="537.5" cy="444" r="6" fill="white" stroke="#c0392b" stroke-width="2"/>
+<text x="541.5" y="380" font-size="12" text-anchor="start" font-weight="bold">Gullstrand lenses</text>
+<text x="541.5" y="394" font-size="11.5" text-anchor="start" fill="#444">k = -gap (date unchecked)</text>
+<line x1="817.94" y1="572" x2="817.94" y2="516" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="817.94" cy="572" r="6" fill="white" stroke="#7d4fb0" stroke-width="2"/>
+<text x="821.94" y="508" font-size="12" text-anchor="start" font-weight="bold">Perlis 1942, Jacobson 1945</text>
+<text x="821.94" y="522" font-size="11.5" text-anchor="start" fill="#444">circle composition  k = ±1</text>
+<line x1="840.08" y1="572" x2="840.08" y2="548" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="840.08" cy="572" r="6" fill="white" stroke="#7d4fb0" stroke-width="2"/>
+<text x="844.08" y="540" font-size="12" text-anchor="start" font-weight="bold">Bochner: formal groups</text>
+<text x="844.08" y="554" font-size="11.5" text-anchor="start" fill="#444">x+y+xy is one</text>
+<line x1="854.8400000000001" y1="828" x2="854.8400000000001" y2="740" stroke="#1a8a8a" stroke-width="0.8" opacity="0.6"/>
+<circle cx="854.8400000000001" cy="828" r="6" fill="#1a8a8a" stroke="#1a8a8a" stroke-width="2"/>
+<text x="858.8400000000001" y="732" font-size="12" text-anchor="start" font-weight="bold">Aczel: associativity</text>
+<text x="858.8400000000001" y="746" font-size="11.5" text-anchor="start" fill="#444">law = addition in disguise</text>
+<line x1="936.0200000000001" y1="828" x2="936.0200000000001" y2="772" stroke="#1a8a8a" stroke-width="0.8" opacity="0.6"/>
+<circle cx="936.0200000000001" cy="828" r="6" fill="#1a8a8a" stroke="#1a8a8a" stroke-width="2"/>
+<text x="940.0200000000001" y="764" font-size="12" text-anchor="start" font-weight="bold">Golab &amp; Schinzel</text>
+<text x="940.0200000000001" y="778" font-size="11.5" text-anchor="start" fill="#444">solution: the lift 1+cx</text>
+<line x1="980.3" y1="828" x2="980.3" y2="804" stroke="#1a8a8a" stroke-width="0.8" opacity="0.6"/>
+<circle cx="980.3" cy="828" r="6" fill="#1a8a8a" stroke="#1a8a8a" stroke-width="2"/>
+<text x="984.3" y="796" font-size="12" text-anchor="start" font-weight="bold">Popa groups</text>
+<text x="984.3" y="810" font-size="11.5" text-anchor="start" fill="#444">x+y+rho·xy, a dial</text>
+<line x1="995.06" y1="700" x2="995.06" y2="612" stroke="#e08a2e" stroke-width="0.8" opacity="0.6"/>
+<circle cx="995.06" cy="700" r="6" fill="#e08a2e" stroke="#e08a2e" stroke-width="2"/>
+<text x="999.06" y="604" font-size="12" text-anchor="start" font-weight="bold">Havrda &amp; Charvat</text>
+<text x="999.06" y="618" font-size="11.5" text-anchor="start" fill="#444">structural entropy</text>
+<line x1="1009.82" y1="572" x2="1009.82" y2="484" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1009.82" cy="572" r="6" fill="white" stroke="#7d4fb0" stroke-width="2"/>
+<text x="1013.82" y="476" font-size="12" text-anchor="start" font-weight="bold">Quillen: K-theory's</text>
+<text x="1013.82" y="490" font-size="11.5" text-anchor="start" fill="#444">formal group law</text>
+<line x1="1046.72" y1="188" x2="1046.72" y2="100" stroke="#2f6fb3" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1046.72" cy="188" r="6" fill="#2f6fb3" stroke="#2f6fb3" stroke-width="2"/>
+<text x="1050.72" y="92" font-size="12" text-anchor="start" font-weight="bold">Sugeno lambda-measure</text>
+<text x="1050.72" y="106" font-size="11.5" text-anchor="start" fill="#444">k = lambda</text>
+<line x1="1054.1" y1="188" x2="1054.1" y2="132" stroke="#2f6fb3" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1054.1" cy="188" r="6" fill="#2f6fb3" stroke="#2f6fb3" stroke-width="2"/>
+<text x="1058.1" y="124" font-size="12" text-anchor="start" font-weight="bold">MYCIN certainty</text>
+<text x="1058.1" y="138" font-size="11.5" text-anchor="start" fill="#444">factors  k = -1</text>
+<line x1="1150.04" y1="700" x2="1150.04" y2="644" stroke="#e08a2e" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1150.04" cy="700" r="6" fill="#e08a2e" stroke="#e08a2e" stroke-width="2"/>
+<text x="1146.04" y="636" font-size="12" text-anchor="end" font-weight="bold">Tsallis entropy</text>
+<text x="1146.04" y="650" font-size="11.5" text-anchor="end" fill="#444">k = 1 - q</text>
+<line x1="1172.1799999999998" y1="572" x2="1172.1799999999998" y2="516" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1172.1799999999998" cy="572" r="6" fill="#7d4fb0" stroke="#7d4fb0" stroke-width="2"/>
+<text x="1176.1799999999998" y="508" font-size="12" text-anchor="start" font-weight="bold">Coleman &amp; McGuinness</text>
+<text x="1176.1799999999998" y="522" font-size="11.5" text-anchor="start" fill="#444">all rational laws: k, d</text>
+<line x1="1179.56" y1="444" x2="1179.56" y2="388" stroke="#c0392b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1179.56" cy="444" r="6" fill="#c0392b" stroke="#c0392b" stroke-width="2"/>
+<text x="1175.56" y="380" font-size="12" text-anchor="end" font-weight="bold">kappa-Poincare 1991-94</text>
+<text x="1175.56" y="394" font-size="11.5" text-anchor="end" fill="#444">k = -1/kappa, wall = max p</text>
+<line x1="1209.0800000000002" y1="572" x2="1209.0800000000002" y2="548" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1209.0800000000002" cy="572" r="6" fill="#7d4fb0" stroke="#7d4fb0" stroke-width="2"/>
+<text x="1213.0800000000002" y="540" font-size="12" text-anchor="start" font-weight="bold">Chick's thesis</text>
+<text x="1213.0800000000002" y="554" font-size="11.5" text-anchor="start" fill="#444">'circle composition'</text>
+<line x1="1238.6000000000001" y1="444" x2="1238.6000000000001" y2="356" stroke="#c0392b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1238.6000000000001" cy="444" r="6" fill="#c0392b" stroke="#c0392b" stroke-width="2"/>
+<text x="1242.6000000000001" y="348" font-size="12" text-anchor="start" font-weight="bold">2000: Nesterov-Sabinin;</text>
+<text x="1242.6000000000001" y="362" font-size="11.5" text-anchor="start" fill="#444">Amelino-Camelia's DSR</text>
+<line x1="1238.6000000000001" y1="700" x2="1238.6000000000001" y2="676" stroke="#e08a2e" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1238.6000000000001" cy="700" r="6" fill="#e08a2e" stroke="#e08a2e" stroke-width="2"/>
+<text x="1234.6000000000001" y="668" font-size="12" text-anchor="end" font-weight="bold">Abe, Dec 2000: most general</text>
+<text x="1234.6000000000001" y="682" font-size="11.5" text-anchor="end" fill="#444">composable entropy</text>
+<line x1="1260.74" y1="700" x2="1260.74" y2="612" stroke="#e08a2e" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1260.74" cy="700" r="6" fill="#e08a2e" stroke="#e08a2e" stroke-width="2"/>
+<text x="1264.74" y="604" font-size="12" text-anchor="start" font-weight="bold">Nivanen-Le Mehaute-Wang;</text>
+<text x="1264.74" y="618" font-size="11.5" text-anchor="start" fill="#444">Borges: q-sum, q-calculus</text>
+<line x1="1319.7800000000002" y1="700" x2="1319.7800000000002" y2="644" stroke="#e08a2e" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1319.7800000000002" cy="700" r="6" fill="#e08a2e" stroke="#e08a2e" stroke-width="2"/>
+<text x="1323.7800000000002" y="636" font-size="12" text-anchor="start" font-weight="bold">Tempesta</text>
+<text x="1323.7800000000002" y="650" font-size="11.5" text-anchor="start" fill="#444">group entropies</text>
+<line x1="1319.7800000000002" y1="444" x2="1319.7800000000002" y2="420" stroke="#c0392b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1319.7800000000002" cy="444" r="6" fill="#c0392b" stroke="#c0392b" stroke-width="2"/>
+<text x="1315.7800000000002" y="412" font-size="12" text-anchor="end" font-weight="bold">relative locality</text>
+<text x="1315.7800000000002" y="426" font-size="11.5" text-anchor="end" fill="#444">composition = geometry</text>
+<line x1="1341.92" y1="828" x2="1341.92" y2="740" stroke="#1a8a8a" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1341.92" cy="828" r="6" fill="#1a8a8a" stroke="#1a8a8a" stroke-width="2"/>
+<text x="1337.92" y="732" font-size="12" text-anchor="end" font-weight="bold">Ostaszewski, Bingham:</text>
+<text x="1337.92" y="746" font-size="11.5" text-anchor="end" fill="#444">Popa groups in reg. variation</text>
+<line x1="1393.5800000000002" y1="572" x2="1393.5800000000002" y2="484" stroke="#7d4fb0" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1393.5800000000002" cy="572" r="6" fill="white" stroke="#7d4fb0" stroke-width="2"/>
+<text x="1389.5800000000002" y="476" font-size="12" text-anchor="end" font-weight="bold">Mathlib</text>
+<text x="1389.5800000000002" y="490" font-size="11.5" text-anchor="end" fill="#444">PreQuasiregular</text>
+<line x1="1430.48" y1="316" x2="1430.48" y2="228" stroke="#3a9a5b" stroke-width="0.8" opacity="0.6"/>
+<circle cx="1430.48" cy="316" r="6" fill="#3a9a5b" stroke="#3a9a5b" stroke-width="2"/>
+<text x="1426.48" y="220" font-size="12" text-anchor="end" font-weight="bold">this repo: one dial k</text>
+<text x="1426.48" y="234" font-size="11.5" text-anchor="end" fill="#444">across every field</text>
+</svg>
