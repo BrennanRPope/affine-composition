@@ -12,7 +12,12 @@ the claims it uses. This script fails if any of those links is broken:
 - a tree code that is not in docs/TREE.tsv;
 - a dependency on a claim that is not defined above it (so the table reads as a tree from the law);
 - an unknown label, a "proven" claim with no Lean theorem, a "checked" claim with no check script, or a
-  "known" or "reframing" claim with no source.
+  "known" or "reframing" claim with no source;
+- a position (kind "position") without its "proved" and "promote" notes, or a claim that uses a position.
+
+Positions (Brennan, Nov 30, 2026: a claim is "a stronger statement" than these, "more of a position") are
+readings or stances we hold that are not proved through the law. They sit in their own section of
+CLAIMS.md, each saying what is proved, what is only a reading, and what Lean link would make it a claim.
 
     python3 tools/claims.py           # check, and rewrite docs/CLAIMS.md
     python3 tools/claims.py --check   # check, and fail if docs/CLAIMS.md is out of date (CI)
@@ -37,7 +42,11 @@ NOVELTY = {
     "new": "not found in print after searching (never a claim of priority)",
     "unsure": "not settled; needs an expert's look",
 }
-KIND = {"result": "result", "bound": "bound: marks where the law stops or what it can't do"}
+KIND = {
+    "result": "result",
+    "bound": "bound: marks where the law stops or what it can't do",
+    "position": "position: a reading or stance we hold that is not proved through the law; listed apart from the claims",
+}
 
 
 def load_rows():
@@ -88,6 +97,7 @@ def lean_ok(entry, theorems):
 def validate(rows, theorems, tree):
     errors = []
     seen = set()
+    positions = set()
     for r in rows:
         cid = r["id"]
         if not re.fullmatch(r"C\d\d", cid):
@@ -119,6 +129,13 @@ def validate(rows, theorems, tree):
         for d in r["depends"].split():
             if d not in seen:
                 errors.append(f"{cid}: depends on {d}, which is not defined above it")
+        if r["kind"] == "position":
+            if not r.get("proved", "").strip() or not r.get("promote", "").strip():
+                errors.append(f"{cid}: a position needs its proved and promote notes")
+            positions.add(cid)
+        for d in r["depends"].split():
+            if d in positions:
+                errors.append(f"{cid}: uses {d}, which is a position, not a claim")
         if len(r["claim"]) > 400:
             errors.append(f"{cid}: claim is over 400 characters; keep it to one sentence")
         seen.add(cid)
@@ -129,7 +146,9 @@ def cell(s):
     return s.replace("|", "\\|")
 
 
-def render(rows, tree, framework):
+def render(all_rows, tree, framework):
+    rows = [r for r in all_rows if r["kind"] != "position"]
+    positions = [r for r in all_rows if r["kind"] == "position"]
     by_id = {r["id"]: r for r in rows}
     children = {r["id"]: [] for r in rows}
     roots = []
@@ -152,6 +171,29 @@ def render(rows, tree, framework):
     def short(text, n=110):
         return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + " …"
 
+    def details(r):
+        lines = [f"- **Page:** {page_link(r['page'])} {cell(tree[r['page']]['title'])}"]
+        if r["lean"].split():
+            names = []
+            for e in r["lean"].split():
+                if ":" in e:
+                    path, name = e.rsplit(":", 1)
+                    names.append(f"[`{name}`](../{path}) (Mathlib)")
+                else:
+                    names.append(f"`{e}`")
+            lines.append(f"- **Lean:** {', '.join(names)}")
+        if r["checks"].split():
+            cs = []
+            for c in r["checks"].split():
+                where = "CI" if c in framework else "by hand"
+                cs.append(f"[`{c}`](../{c}) ({where})")
+            lines.append(f"- **Checks:** {', '.join(cs)}")
+        if r["depends"].split():
+            lines.append(f"- **Uses:** {', '.join(r['depends'].split())}")
+        if r["sources"].strip():
+            lines.append(f"- **Sources and notes:** {r['sources']}")
+        return lines
+
     n = len(rows)
     count = lambda key, val: sum(1 for r in rows if r[key] == val)
     out = []
@@ -167,13 +209,14 @@ def render(rows, tree, framework):
     out.append(
         "Read it as a tree. Each claim names the claims it uses, the law (C01) is the root, and the tree below shows "
         "how much hangs off one rule. A claim that hangs off nothing is listed as such: it is in the repo, but the law "
-        "does not explain it.\n"
+        "does not explain it. Readings we hold that aren't proved through the law are kept apart, as positions.\n"
     )
     out.append(
         f"**{n} claims:** {count('evidence', 'proven')} proven in Lean, {count('evidence', 'checked')} checked by "
         f"script, {count('evidence', 'hypothesis')} hypotheses or open. By novelty: {count('novelty', 'known')} known, "
         f"{count('novelty', 'reframing')} known results read through the law, {count('novelty', 'new')} not found in "
-        f"print, {count('novelty', 'unsure')} unsure. {count('kind', 'bound')} are bounds.\n"
+        f"print, {count('novelty', 'unsure')} unsure. {count('kind', 'bound')} are bounds. "
+        f"Kept apart: {len(positions)} position{'' if len(positions) == 1 else 's'}.\n"
     )
     out.append("## How to review a claim\n")
     out.append(
@@ -227,31 +270,26 @@ def render(rows, tree, framework):
             out.append(f"- **{r['id']}** {short(r['claim'], 140)} ({page_link(r['page'])})")
         out.append("")
 
+    if positions:
+        out.append("## Positions\n")
+        out.append(
+            "A position is a reading or stance we hold that is not proved through the law. Brennan, Nov 30, 2026: a "
+            "claim is \"a stronger statement\" than these, \"more of a position\". Each one says what is proved, what "
+            "is only a reading, and what Lean link would make it a claim. No claim uses a position.\n"
+        )
+        for r in positions:
+            out.append(f"### {r['id']} · position · {r['evidence']} · {r['novelty']}\n")
+            out.append(f"{r['claim']}\n")
+            out.append(f"- **What is proved, and what is only a reading:** {r['proved']}")
+            out.append(f"- **Would become a claim with:** {r['promote']}")
+            out.extend(details(r))
+            out.append("")
+
     out.append("## The claims\n")
     for r in rows:
         out.append(f"### {r['id']} · {r['evidence']} · {r['novelty']}{' · bound' if r['kind'] == 'bound' else ''}\n")
         out.append(f"{r['claim']}\n")
-        lines = [f"- **Page:** {page_link(r['page'])} {cell(tree[r['page']]['title'])}"]
-        if r["lean"].split():
-            names = []
-            for e in r["lean"].split():
-                if ":" in e:
-                    path, name = e.rsplit(":", 1)
-                    names.append(f"[`{name}`](../{path}) (Mathlib)")
-                else:
-                    names.append(f"`{e}`")
-            lines.append(f"- **Lean:** {', '.join(names)}")
-        if r["checks"].split():
-            cs = []
-            for c in r["checks"].split():
-                where = "CI" if c in framework else "by hand"
-                cs.append(f"[`{c}`](../{c}) ({where})")
-            lines.append(f"- **Checks:** {', '.join(cs)}")
-        if r["depends"].split():
-            lines.append(f"- **Uses:** {', '.join(r['depends'].split())}")
-        if r["sources"].strip():
-            lines.append(f"- **Sources and notes:** {r['sources']}")
-        out.extend(lines)
+        out.extend(details(r))
         out.append("")
 
     out.append("## Assumptions\n")

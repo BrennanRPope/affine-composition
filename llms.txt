@@ -5,7 +5,7 @@
 Guide for reviewers and agents:
 
 - The guiding principle is "an idea, not a catalog": a result belongs in the core only if the theory rests on it or it marks where the law stops.
-- Start from the claims table. Each claim is one sentence with three labels. Evidence is proven (Lean), checked (script) or hypothesis. Novelty is known, reframing, new or unsure. Kind is result or bound. Each claim names its exact Lean theorems, check scripts, tree page and the claims it uses.
+- Start from the claims table. Each claim is one sentence with three labels. Evidence is proven (Lean), checked (script) or hypothesis. Novelty is known, reframing, new or unsure. Kind is result or bound. Each claim names its exact Lean theorems, check scripts, tree page and the claims it uses. Rows of kind position are readings we hold that aren't proved through the law; they sit in their own section, each saying what is proved, what is only a reading, and what Lean link would make it a claim.
 - Review the statement, not only the proof. The useful question is whether the one sentence says what the Lean statement says, with the same hypotheses.
 - Every page has a permanent tree code with a status mark: W working, O open, S solid, X dead end kept. Codes are never reused.
 - Run checks with `python3 tools/run_checks.py <path>`, never the script on its own. Rebuild the proofs with `bash lean-library/build.sh`.
@@ -14,7 +14,7 @@ Guide for reviewers and agents:
 ## Start here
 
 - [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each, labeled, as a tree from the law
-- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources)
+- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources, proved, promote)
 - [README.md](README.md): the idea, from y = mx + b, and where it sits in known mathematics
 - [ASSUMPTIONS.md](ASSUMPTIONS.md): which axioms the Lean library uses, and what Lean can't see
 

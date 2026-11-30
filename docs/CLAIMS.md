@@ -4,9 +4,9 @@
 
 This is the reviewer's way in. It lists the claims the theory stands on, each in one sentence, each labeled, each pointing to the exact Lean theorem or check script behind it and to the page where the work is told in full. It is kept small on purpose: the README's guiding principle is an idea, not a catalog, so a claim goes here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. Brennan asked for this on Nov 30, 2026: "reviewability is king".
 
-Read it as a tree. Each claim names the claims it uses, the law (C01) is the root, and the tree below shows how much hangs off one rule. A claim that hangs off nothing is listed as such: it is in the repo, but the law does not explain it.
+Read it as a tree. Each claim names the claims it uses, the law (C01) is the root, and the tree below shows how much hangs off one rule. A claim that hangs off nothing is listed as such: it is in the repo, but the law does not explain it. Readings we hold that aren't proved through the law are kept apart, as positions.
 
-**26 claims:** 18 proven in Lean, 5 checked by script, 3 hypotheses or open. By novelty: 7 known, 12 known results read through the law, 3 not found in print, 4 unsure. 4 are bounds.
+**24 claims:** 17 proven in Lean, 5 checked by script, 2 hypotheses or open. By novelty: 7 known, 12 known results read through the law, 2 not found in print, 3 unsure. 4 are bounds. Kept apart: 2 positions.
 
 ## How to review a claim
 
@@ -28,6 +28,7 @@ Read it as a tree. Each claim names the claims it uses, the law (C01) is the roo
 | novelty | **unsure** | not settled; needs an expert's look |
 | kind | **result** | result |
 | kind | **bound** | bound: marks where the law stops or what it can't do |
+| kind | **position** | position: a reading or stance we hold that is not proved through the law; listed apart from the claims |
 
 A check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); *by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) is the page's status on the [tree](TREE.md), which covers more than this one claim.
 
@@ -62,10 +63,31 @@ C01 [proven, known] The law a ∘ₖ b = a + b + k·ab is commutative and associ
     C24 [checked, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
 ```
 
-**Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a result belongs in the core:
+## Positions
 
-- **C14** If B² = −H², (B + J)² = −(H + 1)² and (B − J)² = −(H − 1)² in a ring where 2x = 0 forces x = 0, then J commutes with H and B commutes with … ([3.1.8-S](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md))
-- **C22** For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + p² (always at even … ([2.2.5-O](../topics/2__shapes/2_2_5__shape-dial-survey/README.md))
+A position is a reading or stance we hold that is not proved through the law. Brennan, Nov 30, 2026: a claim is "a stronger statement" than these, "more of a position". Each one says what is proved, what is only a reading, and what Lean link would make it a claim. No claim uses a position.
+
+### C14 · position · proven · unsure
+
+One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a single imaginary setting, k = −i/ħ, not one per system.
+
+- **What is proved, and what is only a reading:** Lean proves the algebra step without the law: if B² = −H², (B + J)² = −(H + 1)² and (B − J)² = −(H − 1)² in a ring where 2x = 0 forces x = 0, then J and B commute with H, so one shared J plays i. That J is the law's dial is only checked by numbers (T7: the dial chain 1 + (t/N)·k·H at imaginary k builds exp(tJH/ħ)).
+- **Would become a claim with:** A Lean theorem tying the law's dial chain at imaginary k to the shared J, for example that its limit is the evolution exp(tJH/ħ) with the same J for every Hamiltonian.
+- **Page:** [3.1.8-S](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md) Do rotations force quantum mechanics to use complex numbers? (Nov 26, 2026)
+- **Lean:** `CircleOp.EnergyShift.A2_redundant`, `CircleOp.EnergyShift.J_comm_H`
+- **Checks:** [`topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py`](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py) (by hand)
+- **Sources and notes:** Building blocks from Segal and Ashtekar–Magnon; the five-line proof was not found in print and needs an expert's check before it is called new
+
+### C22 · position · hypothesis · new
+
+For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + p², and we read the rule as a fact about the law's shape space, where the ℓp ball is the law's region at k = 0.
+
+- **What is proved, and what is only a reading:** Proved: the breaking half, the rule for every p from 1.1 to 8 (computer-assisted) and every even p; the Lean theorem is conditional on named analytic inputs. Open: the holding half at non-even p past 8. Only a reading: the tie to the law, which at k = 0 is plain addition.
+- **Would become a claim with:** A Lean result on how the rule moves along the law's own dial k away from 0, or a link to the law's Lee–Yang result on the dial gas (odd rings vanish exactly on the wall, 5.2.3).
+- **Page:** [2.2.5-O](../topics/2__shapes/2_2_5__shape-dial-survey/README.md) Shape-dial survey: which proved laws slide into one another
+- **Lean:** [`rule_of_alternatesBelow`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/LeeYangCore.lean) (Mathlib)
+- **Checks:** [`topics/2__shapes/2_2_5__shape-dial-survey/checks.py`](../topics/2__shapes/2_2_5__shape-dial-survey/checks.py) (by hand)
+- **Sources and notes:** Built on Pólya, Laguerre, and Cartwright and Levinson; the rule itself was not found in print. The Lean theorem is conditional on named analytic inputs
 
 ## The claims
 
@@ -190,15 +212,6 @@ A dial that varies only by place cannot give non-constant curvature in 3D or 4D 
 - **Uses:** C05, C12
 - **Sources and notes:** Schur's theorem; Jacobson 1995, teleparallel gravity, Lovelock 1971, Deser 1970. The Lean theorem covers only the matrix sandwich law the page uses
 
-### C14 · proven · unsure
-
-If B² = −H², (B + J)² = −(H + 1)² and (B − J)² = −(H − 1)² in a ring where 2x = 0 forces x = 0, then J commutes with H and B commutes with H: one shared quarter turn J does the job of i, and energy conservation is not an extra assumption.
-
-- **Page:** [3.1.8-S](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md) Do rotations force quantum mechanics to use complex numbers? (Nov 26, 2026)
-- **Lean:** `CircleOp.EnergyShift.A2_redundant`, `CircleOp.EnergyShift.J_comm_H`
-- **Checks:** [`topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py`](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py) (by hand)
-- **Sources and notes:** Building blocks from Segal and Ashtekar–Magnon; the five-line proof was not found in print and needs an expert's check before it is called new
-
 ### C15 · checked · reframing
 
 One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk at k = −1.
@@ -262,15 +275,6 @@ In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whol
 - **Checks:** [`topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py`](../topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py) (CI)
 - **Uses:** C01
 - **Sources and notes:** The region itself is in 2.2.9; reading it as a cube-to-simplex dial was not found in print
-
-### C22 · hypothesis · new
-
-For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + p² (always at even whole p); the breaking half and p from 1.1 to 8 are proved, the holding half at non-even p past 8 is open.
-
-- **Page:** [2.2.5-O](../topics/2__shapes/2_2_5__shape-dial-survey/README.md) Shape-dial survey: which proved laws slide into one another
-- **Lean:** [`rule_of_alternatesBelow`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/LeeYangCore.lean) (Mathlib)
-- **Checks:** [`topics/2__shapes/2_2_5__shape-dial-survey/checks.py`](../topics/2__shapes/2_2_5__shape-dial-survey/checks.py) (by hand)
-- **Sources and notes:** Built on Pólya, Laguerre, and Cartwright and Levinson; the rule itself was not found in print. The Lean theorem is conditional on named analytic inputs
 
 ### C23 · checked · unsure · bound
 
