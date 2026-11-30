@@ -1,0 +1,21 @@
+PASS A1 inner views on one dial are trivial: b o a o b^-1 = a (the law is abelian)
+PASS A2 an affine view moves the dial: scale s gives k*s, shift t gives k/(1+kt); every k != 0 is one law
+PASS E1 the slope m = 1 + k a turns the law into multiplication, and the law's squaring a o a into u -> u^2
+PASS E2 log m turns the law into plain addition (dial 0): the curved view that flattens a dial
+PASS F1 h(z) = z + 1/z carries z^2 onto z^2 - 2 (Mandelbrot tip c = -2): h(z^2) = h(z)^2 - 2  [max err 1.4e-15]
+PASS F2 the fold: z and 1/z give the same point, so h is 2-to-1 and no inverse view exists
+PASS F3 z^2 - 2 on [-2, 2] is angle doubling folded: chaos rate = log 2  [0.6931 vs 0.6931]
+PASS P1 a 2x2 generator X with trace k, det d: X^2 = kX - dI, so I + aX composes by the plane law (a+b+kab)/(1-dab)
+PASS P2 d = 0 (X of rank one) is exactly the law a o_k b: the law is the k-axis of the (k, d) plane
+PASS P3 the sign of k^2 - 4d is the kind (law / plain addition on the parabola / turning), and it survives rescaling the dial (k, d) -> (s k, s^2 d)
+PASS P4 two non-scalar generators with the same (k, d) are one generator seen from two views (the view is built from (k, d) alone)
+PASS P5 perspective maps of the line sort by the same plane: two fixed points (law), one (addition) or none (turn); the multiplier m obeys m + 1/m + 2 = tr^2/det
+PASS D1 past 2x2 one generator no longer closes on a line: X^2 is outside span{I, X} for a 3x3 X  [residual 2.28e+01]
+PASS D2 in n dimensions the closed algebra R[X] has dimension n and splits into r copies of the law (real eigenvalue = dial) and c copies of turning (complex pair), r + 2c = n
+PASS D3 how many kinds of one-generator law in dimension n = 1..6 (blocks of real and complex roots with repeats): 1, 3, 4, 9, 12, 23; generic (no repeats) 1, 2, 2, 3, 3, 4  [[1, 3, 4, 9, 12, 23], [1, 2, 2, 3, 3, 4]]
+PASS T1 a time change keeps every orbit (same circles) but changes the period, so it is flow equivalence, not conjugacy  [4.8332 -> 5.5809]
+PASS T2 the law's flow x(t) = (e^(kt) - 1)/k: the space view log(1 + kx)/k makes it x = t exactly (a conjugacy)
+PASS G1 exposure: gains compose by the law (k = 1, m = gain); the law's halfway point c o c = a o b is the geometric mean of gains (log-space blending)
+PASS G2 a frame change P M P^-1 keeps (trace, det), so it keeps the kind of the transform (turn / shear / stretch) while changing every entry
+
+19 of 19 checks pass (0.2 s)
