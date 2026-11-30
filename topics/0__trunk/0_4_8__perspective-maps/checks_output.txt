@@ -1,0 +1,25 @@
+PASS P1 perspective collineations I + a v w^T sharing a centre v and an axis w compose by the law, with k = w.v (projective line, plane and space)
+PASS P2 the law's element y = (1 + ka)x + a is I + a v w^T with centre v = infinity and axis w = the wall -1/k, w.v = k
+PASS P3 at the wall (a = -1/k) the collineation is a central projection: P^2 = P, P(centre) = 0, image inside the axis
+PASS P4 a = -2/k, lift -1, is the harmonic homology: it undoes itself
+PASS P5 under any change of view H the centre goes to H v (like a vertex), the axis to H^-T w (like a normal), and k = w.v stays put
+PASS P6 the lift 1 + ka is the cross-ratio (image, point; axis, centre); a perspective change of view keeps it
+PASS P7 the plane law (a + b + kab)/(1 - dab) is the law at dial k' = sqrt(k^2 - 4d) seen through the perspective chart u = a/(1 + q a)
+PASS P8 the sign of k^2 - 4d sorts every perspective dial: >0 the law, =0 plain addition, <0 turning (tan addition, lift on the unit circle)
+PASS P9 a camera stepping toward a slanted wall: steps measured as a fraction of the current distance compose by the law (k = n.t), and the lift is the ratio of distances to the wall
+PASS P10 Lorentz transformations act on the sky as perspective maps; the law's maps zeta -> m zeta + b are exactly those that keep one light ray, and a boost's lift is its Doppler factor e^rapidity
+PASS P11 graphics: interpolating u/w and 1/w linearly on screen gives the true texture coordinate, interpolating u does not (perspective is affine only in homogeneous coordinates)  [naive error 0.30]
+PASS L1 on the line, the fields 1, x, x^2 (translation, the law's scaling, perspective) close under the bracket: a 3-parameter family
+PASS L2 any field of degree 3 or more forces higher ones ([x^2, x^3] = x^4, [x^3, x^4] = x^6, ...): nothing finite above perspective on the line (the easy half of Lie's theorem)
+PASS L3 in the plane, the 8 perspective fields (6 affine + 2 quadratic) close under the bracket: PGL(3), the largest finite family of view changes of the plane
+PASS L4 a perspective map's area factor is det H/(c.x + e)^3: it keeps area only if c = 0, so the area-keeping perspective maps are the area-keeping affine maps
+PASS Q1 the law's self-composition is squaring in lift units: 1 + k(x o x) = (1 + kx)^2
+PASS Q2 squaring is 2-to-1: x and its mirror through the wall, -2/k - x, square to the same thing (it forgets the side of the wall), so it is no change of view
+PASS Q3 the squaring step u -> u^2 + c does not close: two steps have degree 4, three degree 8 (no finite family holds it)
+PASS Q4 a change of view by the law (affine) turns every quadratic az^2 + bz + e into u^2 + c, c = ae + b/2 - b^2/4: that is why the Mandelbrot plane has one complex parameter
+PASS Q5 seen through the perspective chart zeta = 1/z, z^2 + c fixes zeta = 0 with slope 0: the Mandelbrot family is the slice of quadratic rational maps with a critical point fixed at the k = 0 wall
+PASS Q6 the oval maps y = mx + n conj(x) + b close up (all real-affine maps of the plane, 6 parameters); the law's maps are the slice n = 0
+PASS Q7 a dial of oval maps I + aX composes by the plane law with k = tr X, d = det X (so by the law through a perspective chart, P7)
+PASS Q8 a pure stretch composes by velocity addition (a + b)/(1 + ab), a turn by tan addition, a shear by plain addition: the three kinds of P8
+
+23 of 23 checks pass  (1.7 s)

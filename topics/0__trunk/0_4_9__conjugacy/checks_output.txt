@@ -1,0 +1,17 @@
+PASS V1 a law element seen from a shifted or rescaled view is a law element with the same slope m = 1 + ka; its wall moves with the view, so the dial k changes and m is what the view keeps
+PASS V2 a perspective map seen from any perspective view keeps tr^2/det = m + 1/m + 2, with m the ratio of its two fixed-point slopes: the slope m is again the whole invariant
+PASS S1 the law's own flow dx/dt = 1 + kx is straightened to du/dt = 1 by u = log(1 + kx)/k, the law's log
+PASS S2 the turning flow dx/dt = 1 + x^2 is straightened by u = arctan x
+PASS S3 the straightening view breaks at the wall x = -1/k, where the flow stops (u runs to -infinity)
+PASS K1 near an attracting fixed point, phi = lim f^n/lambda^n turns z^2 + c into the law's scaling w -> lambda w about the fixed point: phi(f(z)) = lambda phi(z)  [residual 3.5e-18]
+PASS K2 the inverse view psi = phi^-1 reaches exactly to the critical point: its radius of convergence equals |phi(critical point)| (the fold of z^2 is where the straight view stops)  [radius 0.09046, |phi(crit)| 0.09046]
+PASS K3 a parabolic fixed point (slope 1) is straightened to plain addition: z/(1 + z) seen through w = 1/z is w -> w + 1 (here the view is itself a perspective map)
+PASS B1 exact Böttcher view: z^2 - 2 seen through z = w + 1/w is w -> w^2 (Chebyshev)
+PASS B2 the logistic map 4x(1 - x) seen through x = sin^2(theta) is theta -> 2 theta, doubling
+PASS B3 Douady-Hubbard: outside the Mandelbrot set Phi(c) = phi_c(c) is a one-to-one view onto the outside of a disk (winding 1, Phi(c)/c -> 1), with log|Phi| = the escape rate G(c)
+PASS N1 resonance blocks a smooth view: for (2x, 4y + x^2) (4 = 2^2) no change of view removes the x^2 term, while for (2x, 3y + x^2) one does (Poincaré-Dulac)
+PASS N2 one oval (constant stretch mu = n/conj(m)) is straightened by an affine view: f = z + mu conj(z) has f_zbar = mu f_z
+PASS N3 a field of ovals that changes ring by ring has a straightening view (Ahlfors-Bers), one-to-one, but it is curved: the best affine view misses it  [residual 1.2e-16, min Jacobian 0.54, affine miss 0.15]
+PASS G1 linear blend skinning of two bone turns is not a turn (it shrinks: the candy-wrapper artefact); blending the generators is a turn  [det 0.072]
+
+15 of 15 checks pass  (0.3 s)
