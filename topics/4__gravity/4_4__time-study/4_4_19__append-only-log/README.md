@@ -274,7 +274,8 @@ Brennan asked this directly. Honest answers, each with what it would show:
 ## What's open
 
 1. **Derive the arrow.** The clumped start is an input here, as in [4.4.2.6](../4_4_2__one-equation/4_4_2_6__record-arrow/).
-   Nothing in the law yet says the log had to start clumped.
+   Nothing in the law yet says the log had to start clumped. [4.4.20](../4_4_20__grown-helix/) narrows this: an arrow can
+   sit only on the climb ln|m| of a law step, and the missing input is one bit, which half of the climb is the future.
 2. **Where do many different steps come from?** One carrier can't scatter (step 3). Scattering here comes from giving each
    carrier its own step and a closed box, both put in by hand. Whether the law at many places (many dials, many centres,
    as in the vortex pages) supplies that on its own is open.

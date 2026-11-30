@@ -7,7 +7,7 @@ after searching, never that nobody has it.*
 
 ## The answer first
 
-- **81 known, 33 new here, 38 unsure** (152 items so far; the time study's five rows were lit-checked Nov 28, see below).
+- **82 known, 33 new here, 39 unsure** (154 items so far; the time study's five rows were lit-checked Nov 28, see below).
 - The core law, the two-dial law and most physics rounds are known math or physics. **20 of the known items are new
   framings of known results**, which is real work but not a new result.
 - What's new here is mostly **links between fields** and **formal (Lean) work**, plus a few results: the fused hyperoperation
@@ -30,7 +30,7 @@ Rules for sorting:
 - **New here:** a real search found nothing, or the audit found the pieces but not the link. Say exactly what's new.
 - **Unsure:** the search was thin or not done. These are the next literature checks.
 
-## Known (81)
+## Known (82)
 
 | # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
@@ -115,6 +115,7 @@ Rules for sorting:
 | U17 | One rung-1 chain carries both the wave's twist and quantum phase through the same i | new framing; lit check Nov 28: close to known. Clocks in a wave picking up a phase gap: Kolkowitz et al. 2016 (PRD 94, 124043); the wave's E + iB as one complex field: Przanowski et al. 2023. Seeing both in one chain is a reading, not a derivation | `time-study/quantum` | 2026-11-28 |
 | K42 | Unitary evolution keeps information and black holes return it scrambled; erasure costs at least kT ln 2 per bit (measured); coarse-grained entropy grows while fine-grained is fixed under reversible steps; spin echo reverses the spread; the arrow needs a low-entropy start; simplest Diósi–Penrose collapse ruled out underground | Landauer 1961; Bennett 1973; Bérut et al. 2012; Hahn 1950; Gibbs 1902; Albert 2000; Page 1993; Hayden-Preskill 2007; Hawking 2005; Penrose 1996; Diósi 1989; Donadi et al. 2021 | `time-study/append-only-log` | 2026-11-30 |
 | K43 | Chaotic maps cost their Kolmogorov-Sinai entropy per step to predict (= sum of positive Lyapunov exponents; = a trajectory's information growth rate); the cat map is an invertible chaotic torus map with entropy ln phi^2; logical depth and computational irreducibility as definitions | Kolmogorov 1958; Sinai 1959; Pesin 1977; Brudno 1983; Arnold-Avez 1968; Bennett 1988; Wolfram 2002 | `time-study/append-only-log` | 2026-11-30 |
+| K44 | Closed subsemigroups of a compact group are groups (no one-way road on a circle of turns); invariant cones and causal orders on Lie groups; c invariant under velocity composition, its value a unit choice; local update rules give light cones; reversible second-order automata; the leapfrog wave equation is exact at Courant number 1; causal sets grow by adding elements to the future, a regular lattice breaks Lorentz invariance and sprinkling keeps it; causal order fixes geometry up to scale | Hilgert-Hofmann-Lawson 1989; Einstein 1905; Lieb-Robinson 1972; Toffoli-Margolus 1987; Courant-Friedrichs-Lewy 1928; Bombelli et al. 1987; Rideout-Sorkin 2000; Dowker-Henson-Sorkin 2004; Hawking-King-McCarthy 1976; Malament 1977 | `time-study/grown-helix` | 2026-11-30 |
 
 ## New here (33)
 
@@ -154,7 +155,7 @@ Rules for sorting:
 | Y7 | First-order q -> 1 slope of Bradley's q-MZVs at every depth: zeta_q(s) = zeta(s) + (q-1)D(s) + o(1-q), D a finite sum of MZVs; proved for every word (words starting 2,1 via Bradley's generalized q-duality, Ohno's relation); that D equals the one-line rule is proved except for words starting 2,1, where it is checked to 25 digits up to weight 9 | nothing found after a real search Nov 29: Zudilin 2015 (q-zeta brackets) gives leading order only, plus a one-term expansion for a different model; Kaneko-Kurokawa-Wakayama 2003 and Kawagoe-Wakayama-Yamasaki 2004 give the limit only; Bradley 2005, Ohno 1999 give the identities used. Depth 1 is a short Euler-Maclaurin step and may be folklore. Gives no new MZV relations | `q-deformation-dial` | 2026-11-29 |
 | U14 | Time as a rung-1 composition chain; arrow and light speed are the same absorbing point -1/k (limit vs landing) | the join; lit check Nov 28: each piece is known (velocity addition as multiplication of Doppler factors, Wilson 2006 and Bondi's k-calculus; one-place-per-step light cones, Wolfram 2002; arrow from information loss, Landauer 1961), but no source found that ties the arrow and the speed limit to one point of one law | `time-study/tilt` | 2026-11-28 |
 
-## Unsure (38)
+## Unsure (39)
 
 | # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
@@ -196,6 +197,7 @@ Rules for sorting:
 | U27 | At a horizon the time helix's winding is locked to the twist for gauge-free steps (h = +-w), so the helix's own winding forces 2 states; leftover assumption: horizon steps are gauge-free | reading, not lit-checked | `time-study/winding-twist` | 2026-11-28 |
 | U28 | On the time helix's grid the edge labels sit at winding 0, twist 0, so the 2 winding states per step stay 2; but if edge labels count the area step forks: 2.77 (don't count), 5.55 (one 2-valued label), 7.17 (3-valued) | reading, not lit-checked | `time-study/edge-pieces` | 2026-11-29 |
 | U29 | Open hypothesis (Brennan's framing): reality keeps an append-only log of law steps; the log scatters across carriers so a coarse view sees disorder (entropy is the scattering itself), and time's arrow is the gap between cheap writing and hard reading; a view is the index that reads a slice back. Round 2: entropy as the cost of rerunning many event streams (KS entropy for chaotic ones) and logical depth as the arrow; depth swaps a clumped start for a simple one but still grows both ways. A reading of known pieces | reading, not lit-checked | `time-study/append-only-log` | 2026-11-30 |
+| U30 | Brennan's grown time helix read in the law: in the polar view about the wall a law step is a turn (arg m) plus a climb (ln\|m\|); an arrow can live only on the climb and the law keeps both directions, so the minimal extra input is one bit (the same as the light cone's future half), and given it the reversible part is exactly the turning. Light as the log's write speed: the law's reversible self-writing log is the 1+1 wave equation, light at the write speed; the cone opens both ways and the grid picks a frame. Readings of known pieces | reading, not lit-checked | `time-study/grown-helix` | 2026-11-30 |
 
 ## Lit check: the time study (Nov 28)
 

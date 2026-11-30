@@ -1,0 +1,65 @@
+{
+ "H1": {
+  "pass": true,
+  "check": "H1 undoing is a symmetry of the law: inv(a o b) = inv(a) o inv(b) on dials 1, -1, 3/7; on matrices the reversed, undone log folds to the inverse of the forward fold",
+  "info": "900 exact scalar pairs; a 12-step 2x2 log at k = 1 and its reversal compose to the identity both ways"
+ },
+ "H2": {
+  "pass": true,
+  "check": "H2 in the polar view about the wall each law step is a climb ln|m| plus a turn arg m on a cylinder: (m z + a) + 1/k = m (z + 1/k) exactly, climbs add, and one repeated element traces a helix (equal turn per equal climb)",
+  "info": "200 exact Gaussian-rational cases on dial 2; turn/climb ratio constant to 1e-12 over 59 steps",
+  "helix_turn_per_climb": 4.092715527628551
+ },
+ "H3": {
+  "pass": true,
+  "check": "H3 turning alone carries no arrow: 3 quarter turns = 1 backward quarter turn exactly; (q-1) forward = 1 backward for q = 5, 7, 12; an irrational turn comes within 0.01 of a backward step; every half-plane rule that uses the angle breaks under composition",
+  "info": "golden-ratio turn returns near one backward step after 376 forward steps; 70 angle rules all broken by two 0.9-pi turns",
+  "irrational_return_steps": 376
+ },
+ "H4": {
+  "pass": true,
+  "check": "H4 the climb can carry an arrow but the law picks no side: S = {|m| >= 1} is closed under the law, its reversible part is exactly the pure turns |m| = 1, and undoing swaps S with its mirror {|m| <= 1}",
+  "info": "3000 exact Gaussian-rational pairs; exact unit turns from Pythagorean triples are the only elements of S whose undo stays in S"
+ },
+ "H5": {
+  "pass": true,
+  "check": "H5 the wall gives no arrow: 200 steps toward it never reach it, a step toward and its undo climb the same distance |ln m|, and a -> -a maps dial k to dial -k exactly (the side the wall sits on is a choice of orientation)",
+  "info": "a_200 = -1 + (2/3)^200 exactly; climb per step 0.405465 both ways; 300 random dials"
+ },
+ "H6": {
+  "pass": true,
+  "check": "H6 the snapshot of turns forgets whole coils, the spin lift keeps the count mod 2, and a shear block keeps every coil: 0, 1, 2 coils give lifts 1, 1, 1; I, -I, I; and climbs 0, 1, 2",
+  "info": "exact Gaussian-integer matrices; the screw (turn block + shear block) is the helix as one map y = Mx + b"
+ },
+ "H7": {
+  "pass": true,
+  "check": "H7 the climb is the single carrier's entropy change: every law step on the complex dial scales areas by exactly |m|^2, so a blob's entropy moves by 2 ln|m|; 'only climb up' is the same as 'no step shrinks a blob'",
+  "info": "300 exact triangles; links the helix's climb to 4.4.19's log|M| bound"
+ },
+ "H8": {
+  "pass": true,
+  "check": "H8 on the s = +1 rung the law's null lines bound a cone of order: {p >= 1, q >= 1} is closed under the law, only the identity in it can be undone, and undoing swaps it with the past cone {p <= 1, q <= 1}",
+  "info": "2000 exact random lifts; the law gives a two-nappe cone and no rule for which nappe is the future"
+ },
+ "H9": {
+  "pass": true,
+  "check": "H9 the law fixes that light's speed is the same for every observer but not its value: on the s = 1/c^2 rung speeds below c compose to below c, c o v = c for every v, and rescaling v carries c = 3 onto c = 2 exactly",
+  "info": "2000 exact pairs; the value of c is a unit choice, as the rung's dial rescales to its sign"
+ },
+ "H10": {
+  "pass": true,
+  "check": "H10 a log that writes one row per tick by the law, with its own undo, can be read back exactly from any two rows, and a change spreads exactly one cell per tick, filling the cone's edges, toward the future and toward the past",
+  "info": "ring of 241, 110 ticks, mod 1000003; swapping the last two rows and writing on returns rows 0 and 1 exactly"
+ },
+ "H11": {
+  "pass": true,
+  "check": "H11 the reversible write rule is the wave equation at Courant number 1: every product F(i-t)G(i+t) solves it exactly, and every null square of its solutions balances, so all content runs along the cone at exactly the write speed",
+  "info": "two signals, one each way, at one cell per tick; nothing slower and nothing faster"
+ },
+ "H12": {
+  "pass": true,
+  "check": "H12 inside the cone: without mass a one-cell change leaves a flat plateau (ratio 2 on every cell it reaches) carried by its two edges; with a mass term the rule stays reversible and the front still moves exactly one cell per tick, but the plateau breaks up: the write speed is a limit, not the only speed",
+  "info": "massless: one ratio on every tick; massive: 60 different ratios at t = 60, null squares unbalanced 26510 of 26510",
+  "massive_distinct_ratios_t60": 60
+ }
+}

@@ -34,7 +34,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | Mark | Means | Count now |
 |---|---|---|
 | **W** working | someone is on it now | 0 |
-| **O** open | saved with a named gap; anyone may pick it up | 191 |
+| **O** open | saved with a named gap; anyone may pick it up | 192 |
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
@@ -113,7 +113,7 @@ can be written `1.9 : 5.3` where a short form helps.
 | **4.1** | Relativity and boosts | 3 pages |
 | **4.2** | Curved space and general relativity | 43 pages |
 | **4.3** | Newton's G | 1 page |
-| **4.4** | The time study | 40 pages |
+| **4.4** | The time study | 41 pages |
 | **4.5** | Quantum-gravity bridges | 9 pages |
 | **4.6** | Exotic spacetimes | 2 pages |
 | **5** | **Fields, matter, heat, flow** | [topics/5__fields/](../topics/5__fields/) |
