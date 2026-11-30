@@ -4,8 +4,10 @@
 > physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which
 > meaning is in play.
 
-**Status: DRAFT, open (Nov 30, 2026).** Work in progress on Brennan's ask to make this "a good tool that actually works",
-not a closed result.
+**Status: DRAFT, open (Nov 30, 2026).** This page is written as the journey, in the order the work happened, because
+the wrong turns teach as much as the result (Brennan: "I want this to be a journey not just a clean result ... an
+instructive story on how to arrive at a solution"). The first pass ended in a "closed, not a lead" verdict; that verdict
+and its negative findings are kept below, because they set bounds on the law.
 
 **Result first.** The law maps onto a vortex crowd in three ways that pass tests the definitions don't decide: a vortex
 core is the law's wall, one scaling dial k runs from −1 (randomness) to −2 (order, the wall) along Onsager's
@@ -17,14 +19,25 @@ Checked: 14 checks (`checks.py`, output in `checks_output.txt`, about 7 seconds)
 `vortex_temperature.py` (the sweep, 4 s), `bell.py` (3 s) and `mappings.py` (about 1.5 minutes, so it is not a CI
 check; output in `mappings_output.txt`). `figures.py` and `figures2.py` draw the pictures with Pillow only (`canvas.py`).
 
-Brennan's asks, math channel, Nov 30: a dial "that would take us from complete random to order"; "I want it to be a good
-tool that actually works ... I don't think this is sufficient to call it complete"; a deterministic rotation "at the heart
-of probability"; "let's make sure we are obeying Bell's theorem ... and maybe put Bell's theorem at the heart of the
-mechanism even".
+## How we got here, in order
+
+1. **The ask and the sweep.** A dial from complete randomness to order: Onsager's temperature on a vortex crowd.
+2. **First pass: neat ties that test nothing.** k = −β only by definition; the crowd's energy joins by a scale factor,
+   not the law. Written up as "closed, not a lead".
+3. **Brennan: keep going.** Find a mapping onto vortices that could fail a test, and pass it.
+4. **Mapping 1:** a vortex core is the law's wall, and cores composed by the law move right.
+5. **Mapping 2:** one k runs from −1 (random) to −2 (the wall) along the temperature.
+6. **Brennan's hidden rotation (mapping 3):** deterministic motion, no dice, gives the same k.
+7. **Bell at the heart:** the cosine derived from one shared rotation composed by the law, 2√2 as its ceiling.
+8. **Where it stands:** the Born square is still an input. That is the open gap.
 
 Plain names: the **scaling dial** k (affine name: homothety dial), the **wall** −1/k, the **lift** 1 + k·a.
 
-## The crowd and its dial
+## Step 1. The ask, and the sweep
+
+Brennan wanted "a dial that would take us from complete random to order", and called this test "exactly where we
+should go next". Onsager's temperature is the textbook dial of that kind for a vortex crowd, so the first job was to
+see it work.
 
 20 point vortices, 10 spinning each way, in a disk with a solid wall (image vortices). Energy is the standard
 Kirchhoff–Routh sum (Lin 1941), with a tiny soft core so a close pair never blows up. The crowd is sampled at
@@ -38,7 +51,9 @@ All known physics: β = 0 is complete randomness (same-spin neighbour share 0.47
 pairs opposite spins; negative temperature clumps same spins into two big swirls, snapping between β·N = −40 and −60
 (Onsager 1949).
 
-## First pass: three ties, none of them a mapping
+## Step 2. First pass: three ties, none of them a mapping
+
+The natural question was whether our scaling dial k tracks that temperature. Three ways to tie them were tried.
 
 1. **The lift as the Boltzmann weight.** Set 1 + k·a = e^(−βE): then k = −β and the law composes these elements as the
    energies add (checked to 5×10⁻¹⁵). True for any Boltzmann weight, so it is a relabeling (Box–Cox form of the
@@ -51,9 +66,18 @@ pairs opposite spins; negative temperature clumps same spins into two big swirls
 3. **The lens's dial at i.** The fluid lens's crowd phase Σ s_j arg(w − z_j) and Onsager's weight for a test vortex are
    the angle and size of one complex number (Laughlin's plasma analogy). A reading, not a result.
 
-These are why the work went on: none of them puts the law to a test it could fail.
+The first write-up stopped here and called it closed: a temperature knob for the fluid lens, not a lead for the law.
+The negative part still stands and is kept, because it marks a bound: **the law does not describe how a long-range
+crowd's energy combines.**
 
-## Mapping 1: the lift is the superfluid's wave, and a core is the wall
+## Step 3. Brennan: keep going
+
+Brennan didn't accept the stop: "I want it to be a good tool that actually works ... I don't think this is sufficient
+to call it complete", and asked us to "properly map that onto [vortices]". The lesson of step 2 set the bar for what
+came next: a tie that a definition guarantees, or that a simpler rule beats, is not evidence. A mapping is worth having
+only if it makes a prediction the definitions don't decide, and the vortices could prove it wrong.
+
+## Step 4. Mapping 1: the lift is the superfluid's wave, and a core is the wall
 
 Take the lift to be the superfluid's wave ψ (1 far away). Composing two vortices by the law is then multiplying their
 waves, and a vortex core is where the element reaches the wall −1/k (lift 0), the law's absorbing element (wall ∘ a =
@@ -69,7 +93,7 @@ the fluid lens uses (speed 1/d).
 
 Within 5% once the cores are 6 apart; the composed start is not an exact pair, and at d = 4 the cores overlap.
 
-## Mapping 2: the law as the rule for "at least one", and k from randomness to order
+## Step 5. Mapping 2: the law as the rule for "at least one", and k from randomness to order
 
 The law at k = −1 is the rule for "at least one of two" independent chances (p + q − pq); other k describe chances
 that move together. Take the event "vortex i is in a given half of the disk". Fit one k from pairs (a ∘ a = 2a + k·a²),
@@ -85,7 +109,12 @@ then predict "at least one of n" for n = 3 to 10 from the law's own n-fold compo
   law's prediction is the same as a two-state mixture of independent chances (de Finetti), which is the honest
   reading of why it works.
 
-## Mapping 3: Brennan's hidden rotation, no dice
+## Step 6. Brennan's hidden rotation (mapping 3): no dice
+
+Mapping 2 says the crowd's randomness has the law's shape. Brennan then asked where randomness itself comes from: "what
+if there was some sort of deterministic underpinnings ... a helix basically, or a small mod over a rotation ... that is
+at the heart of probability", and how the law could guide us under that assumption. A vortex crowd is a clean place to
+try it, because its motion is deterministic: every vortex just circles the others.
 
 Start crowds from samples, then let them move only by their own deterministic flow (Kirchhoff's equations from the same
 energy, every vortex circling the others), and measure k from time averages along the motion.
@@ -101,7 +130,13 @@ They agree except at the clumping point, where six short runs don't settle which
 randomness can be carried by deterministic rotation. Every vortex feels every other at once: the rotation is shared,
 not local, which is what Bell's theorem asks of any hidden mechanism.
 
-## Bell at the heart: the cosine from one shared rotation and the law
+## Step 7. Bell at the heart: the cosine from one shared rotation and the law
+
+A deterministic hidden rotation runs straight into Bell's theorem, which rules out every local one. Brennan's answer
+was to lean in: "let's make sure we are obeying Bell's theorem ... and maybe put Bell's theorem at the heart of the
+mechanism even". Then, offered the choice of only checking the number 2√2 or deriving the cosine curve from the shared
+rotation itself: "that is what I'm talking about right there. Let's do that." So the cosine below is derived, not
+looked up.
 
 The steps (`bell.py`; the inputs are marked):
 
@@ -136,7 +171,7 @@ settings, so the mechanism is non-local, as Bell requires. It still sends no sig
 e^(−σ²/2), so CHSH = 2√2·e^(−σ²/2), matched by sampling. Bell's violation is gone past σ = √(ln 2) ≈ 0.83: a measurable
 number for how steady the shared rotation must be.
 
-## Is it a lead?
+## Step 8. Where it stands: is it a lead?
 
 It is open work, not settled. What is solid: three mappings that each pass a test the definitions don't fix (the cores
 are wall points and move right; one k predicts unions and runs −1 to −2 with temperature; deterministic motion matches
@@ -147,6 +182,11 @@ The sharp open question, the same one probability-entanglement left: **can the B
 deterministic rotation instead of being put in?** Mapping 3 is the natural place to try: the time average of a lift
 along a shared rotation is where a square could appear. Until then the Bell part is a clean re-reading of known quantum
 mechanics in the law's terms, not a derivation of it.
+
+What the journey teaches, in short: a fit that a definition forces is not a finding (step 2); a negative result still
+marks a bound worth keeping (step 2); the useful question is "what could this mapping get wrong?" (steps 4 to 6); and
+Bell's theorem is a design rule, not an obstacle: it told us the shared rotation has to be non-local, and the law's
+"compose first" versus "average first" is exactly that line (step 7).
 
 Possible next steps, each small: a lens function `sample_crowd(n, beta)`; longer deterministic runs at the clumping
 point; trying to get A3 from time averages of the lift.
