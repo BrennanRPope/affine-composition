@@ -68,7 +68,7 @@ jobs:
       - name: Tree codes agree (docs/TREE.tsv, folders, page headers, Lean file names)
         run: python tools/tree.py
 
-      - name: Core claims table resolves (docs/claims.tsv names real Lean theorems, checks and tree pages; CLAIMS.md current)
+      - name: Core claims table resolves (docs/claims.csv names real Lean theorems, checks and tree pages; CLAIMS.md and headlines.csv current)
         run: python tools/claims.py --check
 
       - name: Run the framework checks and compare with the saved output

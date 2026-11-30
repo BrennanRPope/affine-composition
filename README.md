@@ -307,7 +307,7 @@ Copyright 2026 Brennan Pope.
 - [IN-PROGRESS.md](docs/IN-PROGRESS.md) is a historical log of how the repo was first assembled.
 - [DATA.md](docs/DATA.md) lists the large files left out and where they came from.
 - [CI-COVERAGE.md](docs/CI-COVERAGE.md) says what CI checks on every push and what it doesn't check yet.
-- [CLAIMS.md](docs/CLAIMS.md) is the core claims table for reviewers, generated from [claims.tsv](docs/claims.tsv) by `tools/claims.py`, which CI runs to make sure every named theorem and check exists.
+- [CLAIMS.md](docs/CLAIMS.md) is the core claims table for reviewers, generated from [claims.csv](docs/claims.csv) by `tools/claims.py`, which also writes the short list [headlines.csv](docs/headlines.csv); both CSVs open in Excel. CI runs the script to make sure every named theorem and check exists and both outputs are current.
 - [Operations catalog](topics/0__trunk/0_1_3__operations-catalog/README.md) names the moves the theory keeps using. Most are one known operation, transport of structure, done with different maps, and every dial move on the (k, d) plane comes from a slide and a rescale (known, Coleman–McGuinness 1991). Brennan picked five shorthands, all ours: ℓₖ (lift), φₖ (flip), a +⁽ˢ⁾ b (replaces B_s), fuse, and σ_c (slide). They are recorded for the 1.0 rename and not applied yet. 33 checks.
 
 Each page folder (`topics/<branch>/<code>__<name>/`, for example `topics/3__quantum/3_3_1__born-from-law/`) usually holds the check scripts (`checks.py`), their saved output, the figure scripts and figures, any Lean proofs, and the page source (`index.html` or `page.html`).
