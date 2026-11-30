@@ -1,0 +1,194 @@
+/-
+  FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept: the law in the letters of y = m·x + b (tree 0.7)
+  ====================================================================================================
+
+  An affine map of the line is y = m·x + b: slope m, intercept b. Doing (m₂, b₂) first and then (m₁, b₁)
+  gives slope m₁·m₂ and intercept m₁·b₂ + b₁ (the "ax + b group" of the literature; we write m because
+  a already names an element of the law).
+
+  The law's element a is the map with slope m = 1 + k·a (the lift) and intercept b = a:
+      T_a(x) = (1 + k·a)·x + a,   and   T_a ∘ T_b = T_(a ∘ₖ b).
+  Every such map satisfies m = k·b + 1, so the law is one line through the identity (b, m) = (0, 1)
+  in the (b, m) plane. That line meets m = 0 at b = −1/k: the wall. Every map on it fixes −1/k.
+  Two maps commute exactly when they lie on the same line: the order gap is b₁·b₂·(k₁ − k₂).
+
+  Core Lean 4 only (no mathlib, no `sorry`). `grind` does the ring arithmetic.
+-/
+
+import FusedAlgebra.Lean_0_1__Base
+
+namespace SlopeIntercept
+
+open Lean.Grind
+
+set_option linter.unusedSectionVars false
+
+/-! ## 1. Affine maps y = m·x + b on any commutative semiring -/
+
+section Semiring
+variable {R : Type} [CommSemiring R]
+
+/-- An affine map of the line, stored as (slope m, intercept b). -/
+structure Aff (R : Type) where
+  m : R
+  b : R
+
+/-- Apply y = m·x + b. -/
+def Aff.apply (f : Aff R) (x : R) : R := f.m * x + f.b
+
+/-- Do g first, then f: slope m₁·m₂, intercept m₁·b₂ + b₁. -/
+def Aff.comp (f g : Aff R) : Aff R := ⟨f.m * g.m, f.m * g.b + f.b⟩
+
+/-- The identity map y = 1·x + 0. -/
+def Aff.id : Aff R := ⟨1, 0⟩
+
+theorem Aff.ext' {f g : Aff R} (hm : f.m = g.m) (hb : f.b = g.b) : f = g := by
+  cases f; cases g; cases hm; cases hb; rfl
+
+/-- Composing the pairs is composing the maps. -/
+theorem Aff.apply_comp (f g : Aff R) (x : R) :
+    (Aff.comp f g).apply x = f.apply (g.apply x) := by
+  unfold Aff.comp Aff.apply; grind
+
+theorem Aff.comp_assoc (f g h : Aff R) :
+    Aff.comp (Aff.comp f g) h = Aff.comp f (Aff.comp g h) := by
+  unfold Aff.comp; apply Aff.ext' <;> simp only <;> grind
+
+theorem Aff.id_comp (f : Aff R) : Aff.comp Aff.id f = f := by
+  unfold Aff.comp Aff.id; apply Aff.ext' <;> simp only <;> grind
+
+theorem Aff.comp_id (f : Aff R) : Aff.comp f Aff.id = f := by
+  unfold Aff.comp Aff.id; apply Aff.ext' <;> simp only <;> grind
+
+/-- The law's element a as a map: slope m = 1 + k·a (the lift), intercept b = a. -/
+def lawMap (k a : R) : Aff R := ⟨1 + k * a, a⟩
+
+/-- An element is its own intercept. -/
+theorem lawMap_b (k a : R) : (lawMap k a).b = a := rfl
+
+/-- Its slope is the lift 1 + k·a. -/
+theorem lawMap_m (k a : R) : (lawMap k a).m = 1 + k * a := rfl
+
+/-- Every law map lies on the dial line m = k·b + 1 in the (b, m) plane. -/
+theorem lawMap_on_dial_line (k a : R) : (lawMap k a).m = k * (lawMap k a).b + 1 := by
+  unfold lawMap; simp only; grind
+
+/-- The law is composition: T_a ∘ T_b = T_(a + b + k·a·b). -/
+theorem lawMap_comp (k a b : R) :
+    Aff.comp (lawMap k a) (lawMap k b) = lawMap k (a + b + k * a * b) := by
+  unfold Aff.comp lawMap; apply Aff.ext' <;> simp only <;> grind
+
+/-- The same statement with the library's circle operation `CircleOp.circK`. -/
+theorem lawMap_comp_circK (k a b : R) :
+    Aff.comp (lawMap k a) (lawMap k b) = lawMap k (CircleOp.circK k a b) := by
+  rw [lawMap_comp]; rfl
+
+/-- Slopes multiply (this is the weighted lift). -/
+theorem slope_mul (k a b : R) :
+    (lawMap k (a + b + k * a * b)).m = (lawMap k a).m * (lawMap k b).m := by
+  unfold lawMap; simp only; grind
+
+/-- Intercepts combine by the law itself. -/
+theorem intercept_law (k a b : R) :
+    (Aff.comp (lawMap k a) (lawMap k b)).b = a + b + k * a * b := by
+  unfold Aff.comp lawMap; simp only; grind
+
+/-- Dial 0 is the translations y = x + b, and the law is plain addition. -/
+theorem dial_zero (a : R) : lawMap 0 a = ⟨1, a⟩ := by
+  unfold lawMap; apply Aff.ext' <;> simp only <;> grind
+
+/-- 0 is the identity map, on every dial. -/
+theorem lawMap_zero (k : R) : lawMap k 0 = Aff.id := by
+  unfold lawMap Aff.id; apply Aff.ext' <;> simp only <;> grind
+
+/-- Same dial, either order: law maps commute. -/
+theorem lawMap_comm (k a b : R) :
+    Aff.comp (lawMap k a) (lawMap k b) = Aff.comp (lawMap k b) (lawMap k a) := by
+  unfold Aff.comp lawMap; apply Aff.ext' <;> simp only <;> grind
+
+end Semiring
+
+/-! ## 2. Order matters off the line (rings) -/
+
+section Ring
+variable {R : Type} [CommRing R]
+
+/-- The order gap: intercept of f∘g minus intercept of g∘f is (m₁ − 1)·b₂ − (m₂ − 1)·b₁. Slopes always agree. -/
+theorem order_gap (f g : Aff R) :
+    (Aff.comp f g).b - (Aff.comp g f).b = (f.m - 1) * g.b - (g.m - 1) * f.b := by
+  unfold Aff.comp; simp only; grind
+
+theorem order_slope (f g : Aff R) : (Aff.comp f g).m = (Aff.comp g f).m := by
+  unfold Aff.comp; simp only; grind
+
+/-- For maps on two dial lines k₁ and k₂ the order gap is b₁·b₂·(k₁ − k₂):
+    order matters exactly when two maps have different dials. -/
+theorem order_gap_dials (k₁ k₂ a b : R) :
+    (Aff.comp (lawMap k₁ a) (lawMap k₂ b)).b - (Aff.comp (lawMap k₂ b) (lawMap k₁ a)).b
+      = a * b * (k₁ - k₂) := by
+  unfold Aff.comp lawMap; simp only; grind
+
+end Ring
+
+/-- The full y = m·x + b group does not commute: doubling then adding 1 is not adding 1 then doubling. -/
+theorem not_comm_example :
+    (Aff.comp (⟨2, 0⟩ : Aff Int) ⟨1, 1⟩).b ≠ (Aff.comp (⟨1, 1⟩ : Aff Int) ⟨2, 0⟩).b := by
+  decide
+
+/-! ## 3. The second dial s = ε²: three kinds of angle (rings) -/
+
+section Angles
+variable {R : Type} [CommRing R]
+
+/-- Lifts U + V·ε with ε² = s multiply as (U₁U₂ + s·V₁V₂, U₁V₂ + V₁U₂). -/
+def mulS (s : R) (p q : R × R) : R × R := (p.1 * q.1 + s * p.2 * q.2, p.1 * q.2 + p.2 * q.1)
+
+/-- The size U² − s·V² multiplies, for every s: the radius of the polar view
+    (a circle for s < 0, two lines for s = 0, a hyperbola for s > 0). -/
+theorem size_mul (s U₁ V₁ U₂ V₂ : R) :
+    (mulS s (U₁, V₁) (U₂, V₂)).1 * (mulS s (U₁, V₁) (U₂, V₂)).1
+      - s * ((mulS s (U₁, V₁) (U₂, V₂)).2 * (mulS s (U₁, V₁) (U₂, V₂)).2)
+      = (U₁ * U₁ - s * (V₁ * V₁)) * (U₂ * U₂ - s * (V₂ * V₂)) := by
+  unfold mulS; simp only; grind
+
+end Angles
+
+/-! ## 4. The wall and the fixed point (fields) -/
+
+section Field
+variable {K : Type} [Field K]
+
+/-- Every law map fixes −1/k. -/
+theorem lawMap_fixes_wall (k a : K) (hk : k ≠ 0) : (lawMap k a).apply (-1 / k) = -1 / k := by
+  unfold lawMap Aff.apply; simp only; grind
+
+/-- The wall is where the slope is zero: the map that collapses the line to one point. -/
+theorem slope_zero_at_wall (k : K) (hk : k ≠ 0) : (lawMap k (-1 / k)).m = 0 := by
+  unfold lawMap; simp only; grind
+
+/-- And only there. -/
+theorem slope_zero_iff (k a : K) (hk : k ≠ 0) : (lawMap k a).m = 0 ↔ a = -1 / k := by
+  unfold lawMap; simp only; constructor <;> intro h <;> grind
+
+/-- The second dial adds a bottom row: the plane law is the map x ↦ (m·x + b)/(c·x + 1)
+    with m = 1 + k·a, b = a and c = −d·a, applied to b. -/
+theorem plane_law_as_map (k d a b : K) :
+    ((1 + k * a) * b + a) / ((-d * a) * b + 1) = (a + b + k * a * b) / (1 - d * a * b) := by
+  have h1 : (1 + k * a) * b + a = a + b + k * a * b := by grind
+  have h2 : (-d * a) * b + 1 = 1 - d * a * b := by grind
+  rw [h1, h2]
+
+/-- The slope v = V/U of a lift composes by (v₁ + v₂)/(1 + s·v₁·v₂): turning (tangent addition) for s < 0,
+    plain adding (Galileo) for s = 0, velocity addition for s > 0. -/
+theorem slope_compose (s U₁ V₁ U₂ V₂ : K) (h₁ : U₁ ≠ 0) (h₂ : U₂ ≠ 0) :
+    (U₁ * V₂ + V₁ * U₂) / (U₁ * U₂ + s * V₁ * V₂)
+      = (V₁ / U₁ + V₂ / U₂) / (1 + s * (V₁ / U₁) * (V₂ / U₂)) := by
+  have e1 : V₁ / U₁ + V₂ / U₂ = (U₁ * V₂ + V₁ * U₂) / (U₁ * U₂) := by grind
+  have e2 : 1 + s * (V₁ / U₁) * (V₂ / U₂) = (U₁ * U₂ + s * V₁ * V₂) / (U₁ * U₂) := by grind
+  rw [e1, e2]
+  have hu : U₁ * U₂ ≠ 0 := by grind
+  grind
+
+end Field
+
+end SlopeIntercept

@@ -79,7 +79,7 @@ trace² − 4·det is exactly a²(k² − 4d)):
 - **k² − 4d = 0:** parabolic, plain adding of slopes.
 - **k² − 4d > 0:** the ruler is a **radius** (rapidity). k = 0, d = −1 is artanh, Einstein's velocity
   addition (check B5); the two fixed points are the speed of light.
-- **d = 0** gives back ∘ₖ, and its radius is exactly the lift 1 + ka (check B6). So ∘ₖ by itself is the
+- **d = 0** gives back ∘ₖ, and its radius is exactly the lift 1 + ka, the slope m of y = mx + b ([0.7](../../0__trunk/0_7__slope-intercept/README.md)) (check B6). So ∘ₖ by itself is the
   radius type. Over the complex numbers its one period (found on the shape-directions page) is the angle.
 
 So in a many-dimensional polar system each axis carries its own (k, d), and that choice says whether the axis

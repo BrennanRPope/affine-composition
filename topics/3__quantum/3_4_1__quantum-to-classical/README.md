@@ -32,7 +32,7 @@ Neither is a route to new physics.
 ![Left: four segments of a path drawn as colored arcs on a circle; the whole path's turn is the sum. Right: the curve t = 2 tan(θ/2), the real chart where turns compose by the tan law](figures/fig1-one-path-is-just-turning.png)
 
 - Give each short segment the weight e^{iS/ħ}. With the dial k = i/ħ and a = (weight − 1)/k, chaining segments by ∘ₖ gives
-  exactly e^{i·(total action)/ħ} (check A1). This is the lift 1 + k·a at work: it turns ∘ₖ into multiplication.
+  exactly e^{i·(total action)/ħ} (check A1). This is the lift 1 + k·a (the slope m of y = mx + b, [0.7](../../0__trunk/0_7__slope-intercept/README.md)) at work: it turns ∘ₖ into multiplication.
 - In the action coordinate, a = E(k·s)/k with E(x) = eˣ − 1, the height-flow map, and ∘ₖ becomes plain + on actions (A1b).
 - **Correction to the brief.** Real k > 0 is *not* the circle or tan-law side: for real k the law is always in the line
   class (discriminant k² > 0, A3). The tan law (t₁ + t₂)/(1 − t₁t₂/4) for t = 2 tan(θ/2) is ∘ₖ at *imaginary* k seen

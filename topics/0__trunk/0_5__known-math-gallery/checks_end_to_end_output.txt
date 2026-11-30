@@ -31,6 +31,13 @@ PASS time  entry 7. Turns in 3D (unit quaternions), where order matters finished
 PASS miss 8a (expected)  averaging isn't associative: (2,4) then 9 gives 6, 2 then (4,9) gives 17/4; the law always is
 PASS miss 8b  repair: carry a count beside the total; either order gives the true mean 5
 PASS time  entry 8. Averaging finished within 1 s
+PASS fit 9a  °F = 9/5 °C + 32 is the law's element a = 32 at k = (m − 1)/b = 1/40
+PASS fit 9b  its wall −1/k = −40 is the one temperature where both scales agree
+PASS fit 9c  the way back −a/(1 + k·a) = −160/9 is °C = 5/9 °F − 160/9, and there and back is a ∘ₖ a′ = 0
+PASS fit 9d  any scale that agrees with Celsius at −40 is on the same dial; slope 1.4, shift 16 stacked twice is 16 ∘ₖ 16 = 38.4
+PASS miss 9e (expected)  Kelvin then Fahrenheit is not Fahrenheit then Kelvin: the shifts differ by b₁b₂(k₁ − k₂)
+PASS miss 9f  repair: keep the whole pair (m, b) and stack it as (m₁m₂, m₁b₂ + b₁); 100 °C read both ways comes out right
+PASS time  entry 9. Temperature scales as y = mx + b: Celsius to Fahrenheit is the law at k = 1/40 finished within 1 s
 PASS time  whole suite finished within 10 s wall clock
 
-34/34 checks pass
+41/41 checks pass

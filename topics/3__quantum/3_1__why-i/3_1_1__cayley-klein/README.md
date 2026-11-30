@@ -31,7 +31,7 @@ No single-number law can hold two Cayley–Klein dials, because all nine plane g
 - **The Cayley map** a = T/(1 − (k/2)T) turns κ-tangent addition into a ∘ₖ b exactly, with **κ = −k²/4** (ours, a short derivation; K2).
   - Only the sign of κ is a true invariant. Its size is a choice of units, both in Cayley–Klein and for ∘ₖ.
 - **The hidden coordinate** log(1 + ka)/k is the Cayley–Klein arc length, meaning the rapidity or the angle (K3).
-- **The lift 1 + ka** is a positive number e^(kθ) when k is real. The same e^(kθ) is a unit phase when k is imaginary (K4). So the quantum setting k = −i composes phases on a circle, and the random setting k = −1 composes positive factors on a hyperbola.
+- **The lift 1 + ka** (the slope m of y = mx + b, [0.7](../../../0__trunk/0_7__slope-intercept/README.md)) is a positive number e^(kθ) when k is real. The same e^(kθ) is a unit phase when k is imaginary (K4). So the quantum setting k = −i composes phases on a circle, and the random setting k = −1 composes positive factors on a hyperbola.
 - **Velocity addition** is the κ = −1/c² law. With k = 2/c the lift is the squared Doppler factor (Bondi's k-calculus, a name clash to watch). With c = 1 this gives a = u/(1 − u); the repo's a = 2u/(1 − u) is the same law with a rescaled, which makes k = 1 (K5). Only the sign of κ is invariant, so this is a choice of units.
 - **Which κ is it?** A single chain composes one kind of motion, so k is the label of that motion:
   - composing boosts (the relativity page): κ₂, the signature;

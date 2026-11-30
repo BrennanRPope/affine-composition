@@ -58,7 +58,7 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 
 *f1. Left: four link values chained by ∘ₖ round a small square; what is left over is curvature × area. Right: the same chain on different rings gives each force. Known: the recipe (Weyl, Yang–Mills, Utiyama, Kibble, Cartan, Wilson). Ours: the k·ab column.*
 
-- **The law on matrices** (checks A1–A3, for k = 1, −0.7 and 0.3i): the lift 1 + k·a turns ∘ₖ into the matrix product; it stays associative; the way back ā = −a(1 + ka)⁻¹ undoes a value. At k = 1 this is the circle operation of ring theory (Perlis 1942, Jacobson 1945), which lives in non-commuting rings to begin with.
+- **The law on matrices** (checks A1–A3, for k = 1, −0.7 and 0.3i): the lift 1 + k·a (the slope of y = mx + b, here a matrix slope I + kA, [0.7](../../0__trunk/0_7__slope-intercept/README.md)) turns ∘ₖ into the matrix product; it stays associative; the way back ā = −a(1 + ka)⁻¹ undoes a value. At k = 1 this is the circle operation of ring theory (Perlis 1942, Jacobson 1945), which lives in non-commuting rings to begin with.
 - **Loop identity (exact, check A4, error 2e-16):**
 
   **a ∘ₖ b ∘ₖ ā ∘ₖ b̄ = k·[a, b]·(1 + kā)(1 + kb̄)**

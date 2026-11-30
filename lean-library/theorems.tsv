@@ -163,6 +163,31 @@ FusedAlgebra.Foundations.Lean_0_4_3__RungOneSemiring	RungOne.shift_bij	propext, 
 FusedAlgebra.Foundations.Lean_0_4_3__RungOneSemiring	RungOne.shift_circ	propext, Classical.choice, Quot.sound
 FusedAlgebra.Foundations.Lean_0_4_3__RungOneSemiring	RungOne.shift_hom	propext, Classical.choice, Quot.sound
 FusedAlgebra.Foundations.Lean_0_4_3__RungOneSemiring	RungOne.shift_sadd	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.Aff.apply_comp	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.Aff.comp_assoc	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.Aff.comp_id	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.Aff.ext'	
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.Aff.id_comp	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.dial_zero	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.intercept_law	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_b	
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_comm	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_comp	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_comp_circK	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_fixes_wall	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_m	
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_on_dial_line	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.lawMap_zero	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.not_comm_example	propext
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.order_gap	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.order_gap_dials	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.order_slope	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.plane_law_as_map	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.size_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.slope_compose	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.slope_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.slope_zero_at_wall	propext, Classical.choice, Quot.sound
+FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept	SlopeIntercept.slope_zero_iff	propext, Classical.choice, Quot.sound
 FusedAlgebra.Lean_0_1_2__Cube	CircleOp.Cube.absorb	propext, Classical.choice, Quot.sound
 FusedAlgebra.Lean_0_1_2__Cube	CircleOp.Cube.fact_pos	propext, Classical.choice, Quot.sound
 FusedAlgebra.Lean_0_1_2__Cube	CircleOp.Cube.layer_eq_zero	propext, Classical.choice, Quot.sound

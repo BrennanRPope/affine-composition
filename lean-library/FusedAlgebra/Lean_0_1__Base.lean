@@ -10,6 +10,11 @@
   Circle power:        a^(◯n) = (1 + a)^n − 1
   Way back (inverse):  a ◯ (−a/(1 + a)) = 0, everywhere but the wall a = −1
 
+  Names (v0.6.0): read as a line y = m·x + b, the element a has slope
+  m = 1 + k·a (the lift, `circK_lift` below) and intercept b = a. The
+  identifiers here keep their old names; the map view, with fields `m`
+  and `b`, is in Foundations/Lean_0_7__SlopeIntercept.lean.
+
   The laws are stated once for any commutative semiring (so they hold on
   Nat, Int and Rat at the same time); the ones that need minus are stated
   for rings, and the inverse for fields. `grind` does the ring arithmetic.

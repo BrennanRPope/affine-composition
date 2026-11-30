@@ -1,0 +1,38 @@
+PASS A1 doing (m2, b2) then (m1, b1) is y = (m1 m2) x + (m1 b2 + b1)
+PASS A2 stacking is associative
+PASS A3 y = 1 x + 0 is the identity
+PASS A4 undoing y = m x + b is y = x/m - b/m (needs m != 0)
+PASS A5 order matters: doubling then adding 1 is not adding 1 then doubling
+PASS A6 the slopes always agree; the order gap is in the intercept: (m1 - 1) b2 - (m2 - 1) b1
+PASS B1 element a is the map with slope m = 1 + k a (the lift) and intercept b = a: T_a o T_b = T_(a o_k b)
+PASS B2 slopes multiply; intercepts combine by the law itself
+PASS B3 every law map sits on the dial line m = k b + 1 (itself a y = m x + b line, slope k, through (0, 1))
+PASS B4 the dial line meets m = 0 at b = -1/k: the wall is its b-intercept
+PASS B5 every law map fixes x = -1/k, so every graph y = (1 + k a) x + a passes through (-1/k, -1/k)
+PASS B6 at the wall the slope is 0: the map squashes the whole line onto -1/k
+PASS B7 undoing T_a is T of the way back -a/(1 + k a)
+PASS B8 dial 0 is the translations y = x + b, and the law is plain adding
+PASS B9 at large k with k a held fixed, maps tend to y = (1 + c) x: pure scaling about 0, the multiplying end
+PASS C1 for maps on dial lines k1 and k2 the order gap is a b (k1 - k2)
+PASS C2 so two maps that move (b1, b2 != 0) commute exactly when (m1 - 1)/b1 = (m2 - 1)/b2: the same dial
+PASS C3 the full y = m x + b group is the 2D plane of (b, m), m != 0; the law is the 1D slice through the identity on one line
+PASS D1 the plane law (a + b + k a b)/(1 - d a b) is x -> (m x + b)/(c x + 1) with m = 1 + k a, b = a, c = -d a, at x = b
+PASS D2 and those maps stack: M_a M_b = (1 - d a b) M_(a +plane b)
+PASS D3 matrices: X -> (I + k A) X + A keeps the letters; m is a matrix, b is a matrix, and T_A o T_B = T_(A o_k B)
+PASS D4 matrices: the order gap is k [A, B], not zero
+PASS D5 matrices: every map fixes -I/k
+PASS D6 quaternions: the same letters work, and order matters
+PASS E1 polar: composing multiplies the radii |m|
+PASS E2 polar: composing adds the angles arg m (mod 2 pi)
+PASS E3 log view: L(a) = ln(1 + k a)/k turns the law into plain adding (on the identity's side of the wall)
+PASS E4 and L(a) -> a as k -> 0: the log view of dial 0 is the identity
+PASS E5 the wall is the polar origin r = 0, the one point with no angle and no log
+PASS E6 on the real line, a slope past the wall has angle pi; two of them make angle 2 pi = 0, back on the identity's side
+PASS F1 for every s the size N = U^2 - s V^2 of a lift multiplies (the radius)
+PASS F2 for every s the slope v = V/U composes by (v1 + v2)/(1 + s v1 v2)
+PASS F3 s = -1: v = tan theta, so the angles add (circular, polar)
+PASS F4 s = 0: v adds plainly (dual numbers, a shear; the angle is a slope, rectilinear)
+PASS F5 s = +1: v = tanh phi, so the rapidities add (hyperbolic angle)
+PASS F6 the unit sizes N = 1 are a circle (s = -1), two lines U = +-1 (s = 0) and a hyperbola (s = +1)
+
+36 of 36 pass

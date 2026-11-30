@@ -62,13 +62,19 @@ Folder: [topics/0__trunk/](topics/0__trunk/).
 
 | Code | Page | Links |
 |---|---|---|
-| **0.5-S** | Known math in the law: a gallery of fits (Doppler and redshift stacking, compound growth, at least one of two chances, Tsallis entropy) and misses with their repairs (velocity addition, three lenses, 3D turns, averaging); every entry is an end-to-end test (34 checks, run in parallel in CI, 1 s per entry, 10 s per suite). All known; settled. | [folder](topics/0__trunk/0_5__known-math-gallery/) |
+| **0.5-S** | Known math in the law: a gallery of fits (Doppler and redshift stacking, compound growth, at least one of two chances, Tsallis entropy) and misses with their repairs (velocity addition, three lenses, 3D turns, averaging), and temperature scales as y = mx + b (a fit and a miss); every entry is an end-to-end test (41 checks, run in parallel in CI, 1 s per entry, 10 s per suite). All known; settled. | [folder](topics/0__trunk/0_5__known-math-gallery/) |
 
 ### 0.6 Where the law appeared before (history)
 
 | Code | Page | Links |
 |---|---|---|
 | **0.6-O** | A history of the law a + b + k·ab before this repo (Nov 30): Pascal and Fermat (1654) to κ-Poincaré (1991–94), with each field's name, year and k; the "paper from 2000" (likely Nesterov–Sabinin); one lead, Popa groups and the Gołąb–Schinzel equation. | [folder](topics/0__trunk/0_6__law-history/) |
+
+### 0.7 The law as y = mx + b (notation)
+
+| Code | Page | Links |
+|---|---|---|
+| **0.7-S** | The law in the letters of y = mx + b (Nov 30): element a is the line with slope m = 1 + k·a and intercept b = a; one dial is the line m = k·b + 1 in the (b, m) plane, the wall its b-intercept; order matters exactly when dials differ (gap b₁b₂(k₁ − k₂)); the polar view (radii multiply, angles add, the wall is the origin) and three kinds of angle from ε² = s; where the letters fit and strain. All known; 36 checks, 25 Lean theorems. | [folder](topics/0__trunk/0_7__slope-intercept/) · `Lean_0_7__SlopeIntercept` |
 
 ## 1 Dials
 
@@ -679,7 +685,7 @@ Folder: [topics/9__reviews/](topics/9__reviews/).
 
 | Code | Page | Links |
 |---|---|---|
-| **9.1.1-S** | Shared Lean library: 3,960 theorems, 183 modules | [folder](lean-library/) · [page](lean-library/PROOF-LIBRARY-PAGE.md) |
+| **9.1.1-S** | Shared Lean library: 3,985 theorems, 184 modules | [folder](lean-library/) · [page](lean-library/PROOF-LIBRARY-PAGE.md) |
 | **9.1.2-S** | Mathlib version of the Lean library: the 62 modules of the original library (1,750 theorems) on Mathlib's `PreQuasiregular`, plus the proof-complexity study. Built by CI | [folder](lean-library-mathlib/) · see `PORT-NOTES.md` |
 | **9.1.3-O** | Mathlib candidates. The Tate curve over R⟦q⟧: c₄ = E₄, c₆ = −E₆, Δ = q · unit, split multiplicative reduction over k⸨q⸩, and E₄, E₆, Δ equal to the q-expansions of Mathlib's modular forms. Known mathematics; not yet sent to Mathlib. 41 theorems, built by CI | [folder](lean-library-mathlib/MathlibCandidates/) · `MathlibCandidates` |
 | **9.1.4-S** | Mathlib map: links from the core library to Mathlib's ring theory (circle operation, quasispectrum, Neumann series, Jacobson radical, Chebyshev S), 19 theorems, plus the Lee–Yang ℓp-ball band stated (not proved) and its p = 3 constants, shared core and near-zone reasoning proved, out to p = 8 (25 theorems), and the shape dials' face sets (4 theorems). Built by CI | [folder](topics/9__reviews/9_1_4__mathlib-map/) · Mathlib map |

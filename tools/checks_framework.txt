@@ -8,6 +8,8 @@
 #
 # End-to-end: known math put through the law (fits at their k, misses recorded with their repairs)
 topics/0__trunk/0_5__known-math-gallery/checks_end_to_end.py        known math through the law, end to end (Brennan, Nov 30: "the best ideas for integration tests, or end to end tests")
+# The law in the letters of y = m·x + b, and its polar view
+topics/0__trunk/0_7__slope-intercept/checks.py                 the law as y = mx + b: slope 1 + k·a, intercept a, the dial line, the polar view
 # The cube
 topics/0__trunk/0_1_2__boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
 topics/1__dials/1_4_4__cube-weights/checks.py                          which parts of the n-cube can carry a weight

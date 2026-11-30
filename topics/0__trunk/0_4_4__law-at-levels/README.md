@@ -10,13 +10,18 @@ doesn't have a lot of associativity ... The 16 version of this." (That is the se
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **37 of 37 pass** (about a second; numpy).
 Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/).
 
+**Names (v0.6.0).** Read as a line y = m·x + b, the value a has slope m = 1 + k·a (its lift) and intercept b = a; see
+[0.7](../0_7__slope-intercept/README.md). On this page the letters go up a level: a matrix value A is the map
+X ↦ M·X + A with slope M = I + kA and intercept A, and composing two values multiplies the slopes. Round 3's "slope
+v = V/U" is a different slope, the direction of a two-number lift U + V·ε, and keeps the literature's letter v.
+
 ## The result first
 
-**The same law, a ∘ b = a + b + k·ab with lift 1 + k·a, runs unchanged on matrices, on every number system up to the
+**The same law, a ∘ b = a + b + k·ab with lift (slope) m = 1 + k·a, runs unchanged on matrices, on every number system up to the
 quaternions, and on tensors, and at each level something new shows up.**
 
-- **Matrices:** everything carries over (identity 0, inverse −A(I + kA)⁻¹, lift multiplies), except that order now matters
-  by exactly k·[A, B]. The wall stops being a point and becomes a surface, "A has an eigenvalue −1/k", and a 2×2 path can
+- **Matrices:** everything carries over (identity 0, inverse −A(I + kA)⁻¹, the slope M = I + kA multiplies), except that order now matters
+  by exactly k·[A, B], the order gap (M₁ − I)B₂ − (M₂ − I)B₁ of y = Mx + b with B = A. The wall stops being a point and becomes a surface, "A has an eigenvalue −1/k", and a 2×2 path can
   turn round it where a number has to go through it.
 - **Only one dial?** The dial can grow into a matrix K (A ∘ B = A + B + AKB), but rescaling wipes out everything about K
   except one whole number, its rank: how many directions are curved and how many are flat. If the law must also respect

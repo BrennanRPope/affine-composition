@@ -24,6 +24,9 @@ x² + kxy + dy², and they are the dials you turn. Curvature is not a separate d
 with the form's discriminant Δ = k² − 4d. The curvature is −Δ/4 = d − k²/4, and the sign of Δ sorts the conics.
 No new letter is added, so nothing looks like k.
 
+Written as a line y = m·x + b (v0.6.0), the homothety for the element a has slope m = 1 + k·a and intercept b = a, and
+its centre −1/k is where the line crosses y = x; see [0.7](../0_7__slope-intercept/README.md).
+
 | Old name | New name | Symbol | What it does, in shapes | Lineage (short) |
 |---|---|---|---|---|
 | k, the circle operation's dial (the "k dial") | **homothety** (homothety rate) | **k** | ∘ₖ is doing one scaling and then another, all about one centre, the wall −1/k. k = 0 sends the centre to infinity, and scalings become slides (addition). | Chasles (the word, 1827); Artin's dilatations (1957); Sugeno's λ (1974), Tsallis (1988), Coleman–McGuinness's c (1991), Borges and Nivanen–Le Méhauté–Wang's q-sum with k = 1 − q (2003–04) |

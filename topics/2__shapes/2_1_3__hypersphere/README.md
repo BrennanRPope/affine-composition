@@ -67,7 +67,7 @@ red = does not work. Lean: `lean/Lean_2_1_3__Hypersphere.lean`, compiled in the 
 *Figure 7. "Radius adds, sphere multiplies" needs a multiplication that keeps size. It exists only in 1, 2, 4 and 8
 dimensions.*
 
-Our polar coordinates take the lift u = 1 + kx, which turns the circle operation into multiplication, and read it as a
+Our polar coordinates take the lift u = 1 + kx (the slope m of y = mx + b, [0.7](../../0__trunk/0_7__slope-intercept/README.md)), which turns the circle operation into multiplication, and read it as a
 radius and an angle. With inputs that are points in n dimensions, the natural polar form is **u = r·ω: one radius r
 and one point ω on the unit hypersphere S^(n−1).** The hypersphere is exactly the set where the radius log r is 0.
 

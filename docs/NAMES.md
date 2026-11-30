@@ -23,22 +23,25 @@ turned up when we searched. It is not a claim that nobody has it.
 ## 1. The affine line: the circle operation and its moves
 
 The core law a ∘ₖ b = a + b + k·ab is composition of the affine maps T_a(x) = (1 + ka)x + a, which all scale about one
-centre, the wall −1/k. Every name in this section is a name for one of those maps or for how they combine.
+centre, the wall −1/k. In school letters, T_a is the line y = m·x + b with slope m = 1 + k·a and intercept b = a
+([0.7](../topics/0__trunk/0_7__slope-intercept/README.md)). Every name in this section is a name for one of those maps or
+for how they combine.
 
 | Project term | Symbol | Standard name | First source | Ours? |
 |---|---|---|---|---|
 | circle operation (formerly mult-add) | a ∘ₖ b = a + b + k·ab; Lean ◯, ◯[k] | circle operation; quasi-regular product; the multiplicative formal group law | Perlis 1942; Jacobson 1945; mathlib `PreQuasiregular` | known |
-| homothety dial | k | homothety (homothety rate); dilatation | Chasles 1827 (the word); Artin 1957 (dilatations) | known |
-| wall | −1/k | the centre of the homotheties; the absorbing (zero) element of ∘ₖ | standard monoid theory | known; the word "wall" is ours |
-| translation | T_a(x) = (1 + ka)x + a, with T_a ∘ T_b = T_(a ∘ₖ b) | left translation; regular representation | standard group theory | known |
+| homothety dial | k = (m − 1)/b, the slope of the dial line m = k·b + 1 | homothety (homothety rate); dilatation | Chasles 1827 (the word); Artin 1957 (dilatations) | known |
+| wall | −1/k; the line with slope m = 0, and the b-intercept of the dial line m = k·b + 1 | the centre of the homotheties; the absorbing (zero) element of ∘ₖ | standard monoid theory | known; the word "wall" is ours |
+| slope, intercept | y = m·x + b; two lines stack to (m₁m₂, m₁b₂ + b₁) | slope-intercept form; the affine group of the line, the "ax + b group" (we write m because a names an element) | standard | known |
+| translation | T_a(x) = (1 + ka)x + a, the line with m = 1 + ka and b = a, with T_a ∘ T_b = T_(a ∘ₖ b) | left translation; regular representation | standard group theory | known |
 | way back | a′ = −a/(1 + ka) | quasi-inverse | Perlis 1942; Jacobson 1945 | known; the phrase "way back" is ours |
-| lift | ℓₖ(x) = 1 + kx | the affine chart that turns ∘ₖ into multiplication; Jacobson's adjoint-group map a ↦ 1 + a | Jacobson 1945 | symbol ours |
+| lift | ℓₖ(x) = 1 + kx, the slope m of the element's line | the affine chart that turns ∘ₖ into multiplication; Jacobson's adjoint-group map a ↦ 1 + a | Jacobson 1945 | symbol ours |
 | fuse | transport by x ↦ x − 1 | conjugation by a translation of the line | standard | word ours (the project's namesake) |
 | rescale | x ↦ λx, moving (k, d) to (λk, λ²d) | homothety about 0; change of units | standard | known |
 | mirror | x ↦ −x | rescale with λ = −1; the sign-convention switch between ring-theory texts | Divinsky; Coleman and Easdown | known |
 | circle power | a^(∘ₖ n) = ((1 + ka)ⁿ − 1)/k | circle power; compound growth | standard | known |
 | n-fold combine | ∘ₖ(a₁, …, aₙ) = Σ k^(m−1) e_m | weighted elementary symmetric sum; det(I + kA) coefficients | standard | known |
-| order gap (torsion reading) | s₁c₂ − s₂c₁ between two orders of (1 + s)x + c | commutator in the affine group | standard | known |
+| order gap (torsion reading) | (m₁ − 1)b₂ − (m₂ − 1)b₁ between the two orders of two lines y = m·x + b; b₁b₂(k₁ − k₂) for two dials (written s₁c₂ − s₂c₁ with m = 1 + s, b = c on older pages) | commutator in the affine group | standard | known |
 
 ## 2. The projective line: the second dial and the slides
 

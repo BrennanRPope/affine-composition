@@ -145,7 +145,35 @@ def entry_8():
     check("miss 8b  repair: carry a count beside the total; either order gives the true mean 5", r1[0]/r1[1] == r2[0]/r2[1] == 5)
     return results
 
-ENTRIES = [entry_1, entry_2, entry_3, entry_4, entry_5, entry_6, entry_7, entry_8]
+def entry_9():
+    """9. Temperature scales as y = mx + b: Celsius to Fahrenheit is the law at k = 1/40 (field: everyday measurement)"""
+    results = []
+    check = lambda name, cond: results.append((name, bool(cond)))
+    # a law element a is the line y = m·x + b with slope m = 1 + k·a and shift b = a
+    as_line = lambda a, k: (1 + k * a, a)
+    stack = lambda f, g: (f[0] * g[0], f[0] * g[1] + f[1])     # do g first, then f
+    c_to_f = (F(9, 5), F(32))                                   # °F = 9/5 °C + 32 (textbook)
+    k = (c_to_f[0] - 1) / c_to_f[1]                             # the dial: k = (m − 1)/b
+    check("fit 9a  °F = 9/5 °C + 32 is the law's element a = 32 at k = (m − 1)/b = 1/40", k == F(1, 40) and as_line(F(32), k) == c_to_f)
+    check("fit 9b  its wall −1/k = −40 is the one temperature where both scales agree", -1 / k == -40
+          and c_to_f[0] * F(-40) + c_to_f[1] == -40)
+    back = -F(32) / (1 + k * 32)                                # the way back −a/(1 + k·a)
+    check("fit 9c  the way back −a/(1 + k·a) = −160/9 is °C = 5/9 °F − 160/9, and there and back is a ∘ₖ a′ = 0",
+          as_line(back, k) == (F(5, 9), F(-160, 9)) and circ(F(32), back, k) == 0)
+    half = (F(7, 5), F(16))                                     # a 'half-way' scale: slope 1.4, shift 16, same k
+    check("fit 9d  any scale that agrees with Celsius at −40 is on the same dial; slope 1.4, shift 16 stacked twice is 16 ∘ₖ 16 = 38.4",
+          (half[0] - 1) / half[1] == k and stack(half, half) == as_line(circ(F(16), F(16), k), k))
+    c_to_k = (F(1), F(27315, 100))                              # K = °C + 273.15: a translation, dial k = 0
+    fk = stack(c_to_f, c_to_k); kf = stack(c_to_k, c_to_f)
+    check("miss 9e (expected)  Kelvin then Fahrenheit is not Fahrenheit then Kelvin: the shifts differ by b₁b₂(k₁ − k₂)",
+          fk != kf and fk[1] - kf[1] == c_to_f[1] * c_to_k[1] * (k - 0))
+    apply = lambda f, x: f[0] * x + f[1]
+    check("miss 9f  repair: keep the whole pair (m, b) and stack it as (m₁m₂, m₁b₂ + b₁); 100 °C read both ways comes out right",
+          apply(fk, F(100)) == apply(c_to_f, apply(c_to_k, F(100))) and apply(kf, F(100)) == apply(c_to_k, apply(c_to_f, F(100)))
+          and stack(half, half) == (F(49, 25), F(192, 5)))
+    return results
+
+ENTRIES = [entry_1, entry_2, entry_3, entry_4, entry_5, entry_6, entry_7, entry_8, entry_9]
 
 def timed(fn):
     t = time.perf_counter(); res = fn(); return res, time.perf_counter() - t

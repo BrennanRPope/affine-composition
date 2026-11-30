@@ -35,7 +35,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 |---|---|---|
 | **W** working | someone is on it now | 0 |
 | **O** open | saved with a named gap; anyone may pick it up | 175 |
-| **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 192 |
+| **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
 The work runs W → O, S or X, and an S or X can go back to O when a lead reopens. Whether a result is known math or new
@@ -86,6 +86,7 @@ can be written `1.9 : 5.3` where a short form helps.
 | **0.4** | The landscape of fused laws | 4 pages |
 | **0.5** | Known math through the law (gallery, E2E tests) | 1 page |
 | **0.6** | Where the law appeared before (history) | 1 page |
+| **0.7** | The law as y = mx + b (notation) | 1 page |
 | **1** | **Dials** | [topics/1__dials/](../topics/1__dials/) |
 | **1.1** | Dial map, catalog, audit | 6 pages |
 | **1.2** | Homothety dial k | 4 pages |

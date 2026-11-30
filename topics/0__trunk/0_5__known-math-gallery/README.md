@@ -8,7 +8,7 @@ Asked for by Brennan (timeline, Nov 30), starting from Doppler shifts. In his wo
 
 Status: the first round of a gallery meant to grow field by field (Brennan, Nov 30: he likes "adding a comprehensive gallery of E2E tests"). Settled teaching page and test suite. Every entry is known mathematics or physics, credited below; nothing here is a new result. The value is in the misses, which show where the one-dial law stops and which part of the framework picks up from there.
 
-Checks: `checks_end_to_end.py` → `checks_end_to_end_output.txt`, **34/34 pass** (25 math checks, one time check per entry, one for the whole suite), exact fractions, standard library only, about a tenth of a second. Pictures: `figures.py` → `figures/` (needs matplotlib).
+Checks: `checks_end_to_end.py` → `checks_end_to_end_output.txt`, **41/41 pass** (31 math checks, one time check per entry, one for the whole suite), exact fractions, standard library only, about a tenth of a second. Pictures: `figures.py` → `figures/` (needs matplotlib).
 
 ## How to read it
 
@@ -30,6 +30,7 @@ New entries slot in under their field; the numbers run on across sections.
 | Probability | 3 at least one of independent chances | |
 | Information and statistical physics | 4 Tsallis entropy | 8 averaging |
 | Optics and geometry | | 6 three lenses, 7 turns in 3D |
+| Everyday measurement | 9 Celsius to Fahrenheit (one dial) | 9 Celsius to Kelvin to Fahrenheit (two dials) |
 
 ## Fits as is
 
@@ -63,6 +64,8 @@ New entries slot in under their field; the numbers run on across sections.
 
 **8. Averaging** (statistics). Averaging 2 and 4, then 9, gives 6; averaging 4 and 9, then 2, gives 4.25; the true mean is 5. Averaging isn't associative, and the law always is, so the law can't be averaging. The repair carries a count beside the total, composes the pairs (total, count) by plain adding (k = 0), and divides at the end: 15/3 = 5 in any order. *What it says about the framework:* pooling needs one extra number carried along. The law handles chaining; pooling is the law on pairs.
 
+**9. Temperature scales** (everyday measurement), a fit and a miss in one entry. °F = 9/5 °C + 32 is a line y = m·x + b, and it is the law's element a = 32 at k = (m − 1)/b = 1/40. Its wall, −1/k = −40, is the one temperature where both scales read the same, and going back, °C = 5/9 °F − 160/9, is the law's way back. Any scale that agrees with Celsius at −40 sits on the same dial and stacks by the law. The miss: Kelvin then Fahrenheit is not Fahrenheit then Kelvin. The Kelvin shift has dial 0, Fahrenheit has dial 1/40, and the intercepts differ by exactly 32 × 273.15 × (1/40 − 0). The repair keeps the whole pair (m, b) and stacks it as (m₁m₂, m₁b₂ + b₁). *What it says about the framework:* one dial's law is the slice of y = m·x + b that keeps one point fixed; order enters when two dials meet ([the m, b page, 0.7](../0_7__slope-intercept/README.md)).
+
 ## The end-to-end tests
 
 Each entry is a test in `checks_end_to_end.py`. A "fits" test runs real inputs through the law and compares with the textbook answer. A "miss" test does two things: it records the known mismatch (that line passes while the mismatch is there) and it checks that the stated repair fits. If a later framework change fixes or breaks a miss, its line turns FAIL, so the change shows up instead of passing quietly. Every entry is an independent function with no shared state, and the entries run in parallel, each in its own process (Python's standard `concurrent.futures`, no new package). Time limits, set at the top of the file: **1 second per entry** (`PER_ENTRY_SECONDS`) and **10 seconds for the whole suite, wall clock** (`SUITE_SECONDS`). An entry that runs over fails its time line, so a new entry has to fit the limit to land. The parallel runs happen inside one CI job, across the runner's cores, so the gallery adds no jobs toward GitHub's limits (at most 256 matrix jobs per run, about 20 at once on the free plan). If it ever outgrows one job, the next step is a small matrix with one job per field, well under 20. CI runs the file on every push, listed under "End-to-end" in `tools/checks_framework.txt`.
@@ -89,4 +92,6 @@ To add an entry: write one `entry_N()` function (pure, under 1 second) and add i
 | Three-lens failure and the per-pair repair | Already known (ray matrices); the reading as pair weights is the repo's | standard optics |
 | Turns compose by a + b + ab on quaternions | Already known | Hamilton; Jacobson's circle operation on a ring |
 | Smooth associative commutative rules are addition after a change of variable | Already known | Aczél 1948 |
+| Temperature conversions are affine maps; Celsius and Fahrenheit agree at −40 | Already known | standard |
+| °F = 9/5 °C + 32 read as the law at k = 1/40, with −40 as its wall | New here (a reading) | entry 9 |
 | Arranging these as fits, misses and repairs, as end-to-end tests | New here (a way of organizing, not a result) | this page |

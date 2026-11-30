@@ -7,6 +7,7 @@ The branch lines on this branch, each with its pages, are listed in [INDEX.md](.
 - **0.1** Statement and axioms (7 pages)
 - **0.2** The rungs (hyperoperation ladder) (7 pages)
 - **0.3** Constants out of the law (6 pages)
-- **0.4** The landscape of fused laws (3 pages)
+- **0.4** The landscape of fused laws (4 pages)
 - **0.5** Known math through the law (gallery, E2E tests) (1 page)
 - **0.6** Where the law appeared before (history) (1 page)
+- **0.7** The law as y = mx + b (notation) (1 page)

@@ -65,7 +65,7 @@ Match quaternion units to qubit gates by i ↔ −iσx, j ↔ −iσy, k ↔ −
 SU(2) gates (check B1). A Bloch turn by θ about axis n is the quaternion cos(θ/2) + sin(θ/2) n, at distance θ/2 from 1
 on S³; a full 2π turn lands on −1, distance π (B4). This is the hypersphere page's "π and spin" again.
 
-**In our coordinates.** The lift u = 1 + kx turns ∘ₖ into multiplication. A gate is a lift with |u| = 1, so in x the
+**In our coordinates.** The lift u = 1 + kx (the slope m of y = mx + b, [0.7](../../0__trunk/0_7__slope-intercept/README.md)) turns ∘ₖ into multiplication. A gate is a lift with |u| = 1, so in x the
 gates fill the sphere |x + 1/k| = 1/|k|. Composing two gates is a ∘ₖ b, and the result stays on the sphere because
 sizes multiply (B2, for k = ±1, 0.5, 2, 0.1). So **the body is ∘ₖ, restricted to one sphere.**
 

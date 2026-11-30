@@ -8,11 +8,38 @@ A version changes only when VERSION is bumped, not with each commit. Every new D
 
 | Version | Released | DOI | What changed |
 |---|---|---|---|
+| [v0.6.0](#v060) | Nov 30, 2026 | (minted on release) | Headline: the law in the letters of y = mx + b, and its polar view. An element a is the line with slope m = 1 + k·a (the lift) and intercept b = a; the dial k is itself a slope; three root kinds of angle (circular, plain, hyperbolic). The README gets a subtitle, *A map of maps*, and Brennan's perspective line. Also the law at more levels (matrices to sedenions, tensors). Lean library 3,985 theorems in 184 modules. |
 | [v0.5.0](#v050) | Nov 30, 2026 | (minted on release) | Headline: the repo as a tree. Every page has a permanent decimal code (the law is the trunk, 0; nine branches; 57 branch lines; 382 pages) and a status mark, W working, O open, S solid, X dead end kept, which replaces DRAFT. Folders and Lean files carry the codes. Also the law's history page. Lean library unchanged at 3,960 theorems. |
 | [v0.4.0](#v040) | Nov 29, 2026 | [10.5281/zenodo.24660408](https://doi.org/10.5281/zenodo.24660408) | Headline: the law reaches every useful shape (DRAFT): one system of knobs, the law's own equations for Q⁵ and K3, and the law forcing all four knobs. Also one equation for the time helix, the naming pass (NAMES.md), Navier–Stokes rounds 6 to 10 ending at Miller's proved blow-up, spinning-river rounds 35 to 40, the strong-coupling hunt behind gravity's weakness, a Mathlib map of 17 modules, the DRAFT label limited to open work, and a narrower per-push CI. Lean library 3,960 theorems in 183 modules. |
 | [v0.3.0](#v030) | Nov 28, 2026 | [10.5281/zenodo.24622769](https://doi.org/10.5281/zenodo.24622769) | Headline: what time could be (time study, DRAFT). Also the quantum–gravity bridges study, unimodular gravity, the Navier–Stokes blow-up hunt and the known-vs-yours tally. Lean library 3,957 theorems in 183 modules; CI split into three quick jobs. |
 | [v0.2.0](#v020) | Nov 27, 2026 | [10.5281/zenodo.24589932](https://doi.org/10.5281/zenodo.24589932) | Headline: shared-centre fractals (new ties, DRAFT). The two-layer names (Fused Hyperoperation Algebra and Affine Composition Theory), 89 new topic folders, a Mathlib version of the library. Lean library 3,875 theorems in 181 modules. |
 | [v0.1.0](#v010) | Nov 25, 2026 | [10.5281/zenodo.24539305](https://doi.org/10.5281/zenodo.24539305) | First public release: the a + b + k·ab framework, a Lean library of 3,003 theorems in 119 modules, lens results for gravity and electromagnetism, and the licenses. |
+
+## v0.6.0
+
+Sixth release, the same day as v0.5.0 (Nov 30, 2026). A notation release: Brennan asked for the y = mx + b letters "all through the repo", with a version bump ("I feel like this is really important"). No existing proof changed; one Lean module was added. Checked by its own scripts, not reviewed by anyone outside the project, and not claimed as a discovery unless proved.
+
+### Headline: the law in the letters of y = mx + b
+
+- **One page for the letters** (topics/0__trunk/0_7__slope-intercept/, 0.7-S), told as the journey: stack two lines; find the law inside (the element a is the line with **slope m = 1 + k·a**, the lift, and **intercept b = a**, so "an element is its own intercept"); the dial as a line m = k·b + 1 in the (b, m) plane, whose slope is k and whose b-intercept is the wall −1/k; when order matters (the gap (m₁ − 1)b₂ − (m₂ − 1)b₁, which for two dials is b₁b₂(k₁ − k₂)); the polar view; and three root kinds of angle. 36 checks (sympy and numpy), two figures, and the misses kept.
+- **The polar view.** Brennan: "we should also show this in whatever the polar equivalent of it is". Write the slope as a radius and an angle: stacking multiplies radii and adds angles, logs turn the law into plain adding on the identity's side of the wall, and the wall is the polar origin. With a second dial s = ε², the angle is circular (s < 0), a plain slope (s = 0) or hyperbolic, relativity's rapidity (s > 0). All classical (Clifford 1873, Yaglom 1968); the page does not claim these are the only coordinate systems, and links the polar coordinates page (2.3.1), which had reached the same split from the plane law.
+- **Where the letters strain**, listed on the page and in NAMING-COLLISIONS: b is also the law's second element (write m_b, b_b); m is also a mass and a running index; "order matters" is true across dials and for matrices, never inside one dial; the plane law needs a third letter (x ↦ (m·x + b)/(c·x + 1), projective, not affine); tensors join slopes but the joint intercept is A ⊗ I + I ⊗ B + k·A ⊗ B; the polar view needs m ≠ 0. The higher rungs and shape dials have no y = mx + b reading.
+- **Lean**: `lean-library/FusedAlgebra/Foundations/Lean_0_7__SlopeIntercept.lean`, 25 theorems: lines y = m·x + b as a structure with fields `m` and `b`, their composition (associative, with identity), the law as composition of `lawMap k a = ⟨1 + k·a, a⟩`, the dial line, the order gap and its two-dial form, the wall as common fixed point, the plane law as a map with a third coefficient, and the size and slope rules of the second dial. The old identifiers (`circK`, `circK_lift`) keep their names; the base file's header points to the new module.
+- **Through the repo**: the README's three ways to read the slope (rectilinear, polar, hyperbolic); NAMES.md and NAMING-COLLISIONS rows for m and b; a notation rule in CONTRIBUTING.md and CLAUDE.md; the letters added at the lift's first definition on the operations catalog, the affine names page, the levels page, polar coordinates, hypersphere, Cayley–Klein, quantum to classical, forces as curvature and the Q# functors pages.
+- **Gallery entry 9**: °F = 9/5·°C + 32 is the law at k = 1/40, wall −40, the one temperature both scales agree on (41 of 41 end-to-end checks).
+
+### The README
+
+- A subtitle, ***A map of maps***, and Brennan's line under it: *"This work is all about changing perspective in a way that is repeatable and consistent and deterministic."* A short section, "Where this sits in mathematics", places the law in Lie theory (the ax + b group and its point stabilizers), formal group laws and ring theory, Inönü–Wigner contraction and the Cayley–Klein geometries, Klein's Erlangen program and category theory, with sources, and says the new part is the organization. The intro says plainly what it claims: the moves are deterministic and associative, every move off the wall can be undone so a chain keeps its whole path, the pieces are known math, and what is new is laying them out on one map.
+
+### Also new since v0.5.0
+
+- The law at more levels (topics/0__trunk/0_4_4__law-at-levels/, 0.4.4-O): matrices (the wall grows into a surface, and a matrix dial keeps only its rank), the number-system ladder up to the sedenions, the half turn from 2×2 or quaternion values, tensors that join by the law but never entangle, the dial as a signature, and the 1 → 2 step where s = 1/c².
+
+### The library and the build
+
+- Lean library: 3,985 theorems in 184 modules (from 3,960), core Lean 4 only, no `sorry`, only the three standard axioms.
+- The tree: 384 pages, 175 O, 193 S, 16 X.
 
 ## v0.5.0
 

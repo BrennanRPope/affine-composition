@@ -91,6 +91,15 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
   record useful links in `topics/9__reviews/9_1_4__mathlib-map/`.
 - **Watch for new dials** in the affine-composition vein, and add any you find to the dial map.
 
+### Write affine maps as y = mx + b (Brennan, Nov 30, 2026)
+
+When a page writes an affine map, use school algebra's letters: y = m·x + b, slope m, intercept b. The element a on
+dial k is the line with slope m = 1 + k·a (the lift) and intercept b = a. Where b would clash with the law's second
+element, write m_b and b_b, or rename the elements a₁, a₂. Where the letters don't fit (a third letter for the plane
+law, matrices, tensors), say so rather than force them. The page
+[`topics/0__trunk/0_7__slope-intercept/`](topics/0__trunk/0_7__slope-intercept/README.md) has the full map and the
+places it strains.
+
 One more rule runs through the whole project: an outcome must be geometric, with a geometric underpinning we're sure
 of, before it counts as a result.
 
