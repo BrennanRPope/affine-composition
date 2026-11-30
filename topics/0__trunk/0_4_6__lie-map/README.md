@@ -1,0 +1,112 @@
+# The Lie map: where the law has gone, and where it hasn't (Nov 30, 2026)
+
+**Tree [0.4.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the law › 0.4 The landscape of fused laws · follows [0.4.5](../0_4_5__law-across-lie-families/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+
+Brennan, Nov 30, on a call: "I want to understand where my law is missing. Which spots, if we just compare all of the
+known Lie algebras ... have a color coding for what we've looked at so far, is there anything where we find out, oh, we
+really haven't tied to this area of the map yet."
+
+Data: [`lie_map.tsv`](lie_map.tsv) (written by [`build_tsv.py`](build_tsv.py)), one row per Lie algebra with its status and
+the exact line on the page, check output or Lean file that earns it. Checks: [`checks.py`](checks.py) →
+[`checks_output.txt`](checks_output.txt), **6 of 6 pass** (standard library, under a second): every cited line is really
+there, and every "untouched" algebra really is absent from every other topic page. Pictures: [`figures.py`](figures.py).
+
+## The result first
+
+**The biggest holes are the exceptional algebras F4, E6 and E7 (nothing at all), the unitary family past SU(2) (SU(3) is a
+measured failure and SU(5) on up is never run), and the non-compact forms beyond Lorentz: the conformal group so(2,4),
+sl(n,R) and su(p,q).** The rotation families B and D are the best-covered part of the map, the kinematical groups from de
+Sitter down to Galilei are all in, and the symplectic family is tied only at its first two ranks.
+
+![The compact simple Lie algebras by family and rank, coloured by how far the law has reached](figures/1-compact-families.png)
+
+![Physics' real forms and the non-semisimple algebras, coloured the same way](figures/2-physics-forms.png)
+
+Tally: T 24, N 2, Tp 19, Np 4, B 6, U 6
+
+(T tied in, N bounded, Tp tied by pattern, Np bounded by pattern, B brushed, U untouched; 61 rows.)
+
+## How the map was made (the journey)
+
+1. **The guess going in.** On the call the first guess was: touched SU(2) and Lorentz, brushed G2, gaps at SU(3), the
+   symplectic family, F4 and E6 to E8. Part of that held and part didn't.
+2. **The search.** Every topic page, check output and Lean file was searched for each algebra by its names (su(3), SO(10),
+   sp(4,R), G2, Heisenberg, Poincaré and so on), and each hit was read to see whether it shows a result or only names the
+   group. Many raw hits were noise: "G2", "F4" and "E6" are also check labels on dozens of pages, and E₆ on the Fermat pages
+   is an Eisenstein series. Only lines that show something were kept as evidence.
+3. **The first surprise: the rotation families are already in.** Round 36 of forces-as-curvature
+   ([4.2.5.32](../../4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/README.md), check C2) found that the law, read as a
+   turn on a sphere, has exactly SO(n−1) as its symmetry on S^(n−1), checked on S² up to S¹⁰. So so(2), so(3), so(4),
+   so(5), so(7) and so(10) are tied by a check, and every other so(n) by the same statement. The guess had missed this.
+4. **The second: the symplectic family is less of a gap than guessed, but still thin.** 0.4.5 shows the law's Cayley lands
+   in Sp(4, R), and sp(2) is so(5). Past rank 2 nothing is run; the claim that it works rests on the cited theorem.
+5. **The two measured failures.** SU(3) and G2 aren't untouched, they're bounded: 0.4.5 checks that the law's construction
+   leaves SU(3) (the determinant drifts off 1) and leaves G2 (the miss grows like k³), and round 36 checks that the law on
+   the octonions' 7-sphere sees SO(7), not G2. These stay on the map in orange, because a place the law fails is part of
+   its border.
+6. **The kinematical side is fuller than expected.** The dial map ([3.1.4](../../3__quantum/3_1__why-i/3_1_4__dial-map/README.md),
+   S1 to S3b) builds Galilei, Bargmann, Poincaré, de Sitter and anti-de Sitter as Cayley–Klein matrices and checks how each
+   deforms; [3.1.1](../../3__quantum/3_1__why-i/3_1_1__cayley-klein/README.md) shows k is one Cayley–Klein label, and also that
+   no single-number law can hold two of them (a negative result kept there).
+7. **What's left is where nothing turned up.** F4, E6 and E7 appear nowhere. E8 is brushed: its 240 roots are built in
+   [2.1.6](../../2__shapes/2_1_6__exceptional-shapes/README.md) and split under SO(10) × SU(4) in
+   [4.5.2](../../4__gravity/4_5_2__physics-bridges/README.md), but the law never acts on e8 itself.
+
+## Where it reaches, by part of the map
+
+- **Unitary A.** su(2) tied many ways (0.4.4's half turn, 0.4.5, round 36's S³, Lean `TwistedBoosts` and `EllipticS3`).
+  su(3) bounded (0.4.5). su(4) = so(6) only through the sphere statement, never run at size 6; in its own 4-dim form the
+  Cayley route fails as for su(3). su(5) brushed: a running-coupling number for the SU(5) unified theory in
+  [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md), no law result. su(6) up:
+  bounded by the cited theorem, never run.
+- **Rotations B and D.** so(3), so(4), so(5), so(7), so(10) tied (round 36; so(10) also carries one Standard Model
+  generation); the rest by the same statement. so(8)'s triality, the doorway to the octonions and the exceptionals, is
+  never touched.
+- **Symplectic C.** sp(1) and sp(2) tied (they are su(2) and so(5)); sp(4, R) checked; sp(3) up and sp(2n, R) for n ≥ 3 only
+  by the cited theorem.
+- **Exceptional.** G2 bounded; F4, E6, E7 untouched; E8 brushed.
+- **Physics' real forms.** sl(2, R) = so(2,1) tied (Lean bracket and Killing form in 7.1.3, Cayley with boosts in 0.4.5);
+  Lorentz so(1,3), so(2,2) and the other signatures tied in 0.4.4; so(1,5) = sl(2, H) tied by the quaternion signature
+  count; so(1,9) = sl(2, O) brushed (determinant formula only, the law loses its grouping there). Conformal so(2,4),
+  su(p,q) and sl(n, R) untouched. gl(n) is the matrix law itself (I + kA, wall det(I + kA) = 0); u(n) keeps Cayley.
+- **Non-semisimple.** The ax+b group (the law's own group, Lean 0.7 and 7.1.3), the Heisenberg group (Lean 3.4.2 and 3.1),
+  Galilei, Bargmann, Poincaré, iso(2) and κ-Poincaré's an(3) are tied. iso(3) sits inside the 3+1 algebras without its own
+  check. Newton–Hooke and Carroll are named, not checked. Kac–Moody and Virasoro are named on the string page only.
+
+## The biggest untouched areas, and a first test for each
+
+1. **F4, E6, E7 (and E8 itself).** Why it matters: E6 is a classic unified-theory group, E8 × E8 is the heterotic string,
+   and all four come from the octonions through the Freudenthal–Tits magic square. Cayley in the group is known to fail
+   (0.4.5), so the honest first test is one level up: run the law on 3 × 3 octonion Hermitian matrices (the Albert algebra,
+   whose symmetry is F4) and measure how far the law's lift strays from keeping its Jordan product, the same way 0.4.5
+   measured G2's k³ miss.
+2. **SU(n ≥ 3) beyond a failure.** Why: SU(3) is the strong force; today the law reaches colour only as a piece of SO(10).
+   First test: the law's own chain (1 + kA/N)^N tends to the exponential, which does stay in SU(3); measure how fast its
+   determinant returns to 1 as N grows, and whether the rate is a clean power.
+3. **Symplectic past rank 2.** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).
+   First test: the Cayley transform is the implicit midpoint rule, a known symplectic integrator. Run the law-built Cayley
+   on a linear Hamiltonian with three or more degrees of freedom and check it keeps the symplectic form exactly.
+4. **Conformal so(2,4) and the other non-compact forms.** Why: conformal symmetry governs massless physics, twistors and
+   the AdS/CFT correspondence. First test: repeat 0.4.4's signature check with a 6 × 6 dial of signature (2,4): are the
+   changes of variable that keep the law exactly SO(2,4), and where does the wall sit?
+5. **so(8) triality.** Why: it is the bridge from the rotation families, where the law is strongest, to the octonions and
+   the exceptionals. First test: run round 36's sphere check on S⁸ and ask whether the law's SO(8) sees triality or, like
+   G2, misses it.
+
+## Assumptions
+
+- "Tied in" means a page on main shows a checked number, an exact computation or a Lean proof with the law in it; reproductions
+  of known math that the law enters (as the Cayley–Klein label, or as the matrix law) count. Statuses are judgments made from
+  reading each cited line; `checks.py` confirms the lines exist, not that the judgment is right.
+- "By pattern" rows lean on a general statement checked at other sizes (round 36's sphere result) or on a cited theorem
+  (Cayley for SO, U, Sp; failure for SU(n ≥ 3) and the exceptionals, from 0.4.5's literature, not re-proved here).
+- "Untouched" means the search patterns in `lie_map.tsv` find nothing in any topic page outside this one and 0.4.5's
+  literature table. A future page that reaches one of them will make check L4 fail, which is the signal to update the map.
+- Ranks stop at 8 for the grid; nothing changes in the classical families past it.
+
+## Known vs new
+
+- Known: the classification itself (Killing, Cartan), every isomorphism used (so(3) = su(2), so(6) = su(4), so(1,3) =
+  sl(2, C) and so on), and every cited result's own status on its page.
+- New: only the map: which parts of the classification this repo's law has reached, with its evidence, as of Nov 30, 2026.
+  Not a mathematical claim. For prior work on the law across the families, see [0.4.5](../0_4_5__law-across-lie-families/README.md).

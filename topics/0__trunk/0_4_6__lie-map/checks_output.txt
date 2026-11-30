@@ -1,0 +1,7 @@
+PASS L1 all 61 rows carry a known status
+PASS L2 every cited token is in its file (78 citations, 20 files)
+PASS L3 reached rows cite evidence, untouched rows cite none
+PASS L4 untouched rows: nothing in 491 topic pages mentions them (D4's triality too)
+PASS L5 every cited topic file belongs to a registered tree page
+PASS L6 README's tally matches the data  | Tally: T 24, N 2, Tp 19, Np 4, B 6, U 6
+6 of 6 pass
