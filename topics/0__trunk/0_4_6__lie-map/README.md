@@ -13,17 +13,18 @@ there, and every "untouched" algebra really is absent from every other topic pag
 
 ## The result first
 
-**The biggest holes are E8 (brushed only), the unitary family from SU(5) up (never run; SU(3) is a measured failure whose
-size is now known), and the non-compact forms sl(n, R) for n ≥ 4 and the larger su(p,q).** F4, E6, E7 and the conformal
-so(2,4) were holes when this map was first drawn; [0.4.7](../0_4_7__law-on-exceptionals/README.md) has since tied them
-(item 9). The rotation families B and D are the best-covered part of the map, the kinematical groups from de
+**The biggest holes are the non-compact forms sl(n, R) for n ≥ 4 and the larger su(p,q).** The unitary family from
+SU(5) up was a hole too, until [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) ran it: on every
+SU(n) the law misses by one phase set by the odd Casimirs, so the whole row is now a measured bound like SU(3). F4, E6, E7, E8 and the conformal so(2,4)
+were holes when this map was first drawn; [0.4.7](../0_4_7__law-on-exceptionals/README.md) has since tied them, E8 and G2
+by stacking the law twice (items 9 and 10). The rotation families B and D are the best-covered part of the map, the kinematical groups from de
 Sitter down to Galilei are all in, and the symplectic family, tied only at its first two ranks when the map was made, is now run through rank 8 ([0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md)).
 
 ![The compact simple Lie algebras by family and rank, coloured by how far the law has reached](figures/1-compact-families.png)
 
 ![Physics' real forms and the non-semisimple algebras, coloured the same way](figures/2-physics-forms.png)
 
-Tally: T 39, N 2, Tp 11, Np 4, B 5, U 2
+Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
 
 (T tied in, N bounded, Tp tied by pattern, Np bounded by pattern, B brushed, U untouched; 63 rows.)
 
@@ -49,7 +50,7 @@ Tally: T 39, N 2, Tp 11, Np 4, B 5, U 2
    S1 to S3b) builds Galilei, Bargmann, Poincaré, de Sitter and anti-de Sitter as Cayley–Klein matrices and checks how each
    deforms; [3.1.1](../../3__quantum/3_1__why-i/3_1_1__cayley-klein/README.md) shows k is one Cayley–Klein label, and also that
    no single-number law can hold two of them (a negative result kept there).
-7. **What's left is where nothing turned up.** F4, E6 and E7 appeared nowhere (until item 9). E8 is brushed: its 240 roots are built in
+7. **What's left is where nothing turned up.** F4, E6 and E7 appeared nowhere (until item 9). E8 was brushed (until item 10): its 240 roots are built in
    [2.1.6](../../2__shapes/2_1_6__exceptional-shapes/README.md) and split under SO(10) × SU(4) in
    [4.5.2](../../4__gravity/4_5_2__physics-bridges/README.md), but the law never acts on e8 itself.
 8. **The map moved while it was being drawn.** A parallel round on SU(3) landed on main mid-way
@@ -62,20 +63,31 @@ Tally: T 39, N 2, Tp 11, Np 4, B 5, U 2
    values the same moves give the conformal algebras so(3,2), so(4,2) = su(2,2), so(6,2), so(10,2), and the wall keepers
    rebuild so(1,9) from octonion matrices. Five rows changed (F4, E6, E7, so(2,4) to tied; so(1,9) from brushed to tied).
    The data, tally and both figures are updated.
+10. **And E8.** [0.4.7](../0_4_7__law-on-exceptionals/README.md#6-e8-no-foothold-round-1-then-stacking-the-law-twice-round-2)'s
+   round 2 stacked the law twice: E7 (the law's moves on the Albert algebra) acting on the 56 cubic polynomials of the
+   law's wall, next to the law on a line, joined in the one way Jacobi allows. That closes at 248 dimensions, E8(−24), and
+   the same stack gives G2, F4, E6, E7 down the column; binary quintics fail as a control. Two rows changed: E8 from
+   brushed to tied, G2 from bounded to tied (its k³ bound on the octonions is kept in the note).
+11. **And the unitary row.** [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) ran SU(4) to SU(9):
+   the law's lift always lands in U(n), off SU(n) by one phase, 2·atan2(−k³e₃ + k⁵e₅ − …, 1 − k²e₂ + …), a function of
+   the odd Casimirs; it lands in SU(n) only on ± spectra, which are the so(n) directions up to a change of basis. Five
+   rows changed (su(5) from brushed, su(6) to su(9) from "bounded by the cited theorem", all to bounded with the miss
+   measured).
 
 ## Where it reaches, by part of the map
 
 - **Unitary A.** su(2) tied many ways (0.4.4's half turn, 0.4.5, round 36's S³, Lean `TwistedBoosts` and `EllipticS3`).
   su(3) bounded, with the miss's exact size (0.4.5, 0.4.5.1). su(4) = so(6) tied by 0.4.5.1's s dial; in its own 4-dim
-  form the Cayley route still fails as for su(3). su(5) brushed: a running-coupling number for the SU(5) unified theory in
-  [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md), no law result. su(6) up:
-  bounded by the cited theorem, never run.
+  form the Cayley route still fails as for su(3). su(5) to su(9) bounded, each with its miss known exactly
+  ([0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md)): one phase, a function of the odd Casimirs, zero
+  only on ± spectra (the so(n) directions up to a change of basis). su(5) was brushed before that, by a running-coupling
+  number in [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md).
 - **Rotations B and D.** so(3), so(4), so(5), so(7), so(10) tied (round 36; so(10) also carries one Standard Model
   generation); the rest by the same statement. so(8)'s triality, the doorway to the octonions and the exceptionals, is
   never touched.
 - **Symplectic C.** sp(1) and sp(2) tied (they are su(2) and so(5)); sp(4, R) checked; sp(3) to sp(8) and sp(2n, R) for n = 3 to 8 run
   in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md) (before that, only by the cited theorem).
-- **Exceptional.** G2 bounded; F4, E6, E7 tied through the Albert algebra (0.4.7), though the law itself stops grouping there; E8 brushed.
+- **Exceptional.** All five tied: F4, E6, E7 through the Albert algebra, G2 and E8 by stacking the law twice (0.4.7), though the law itself stops grouping there and misses G2 on the octonions at order k³.
 - **Physics' real forms.** sl(2, R) = so(2,1) tied (Lean bracket and Killing form in 7.1.3, Cayley with boosts in 0.4.5);
   Lorentz so(1,3), so(2,2) and the other signatures tied in 0.4.4; so(1,5) = sl(2, H) tied by the quaternion signature
   count; so(1,9) = sl(2, O) tied as the wall keepers of 2 × 2 octonion values (0.4.7; the law itself loses its grouping there). su(2,1), su(3,1) and
@@ -86,12 +98,12 @@ Tally: T 39, N 2, Tp 11, Np 4, B 5, U 2
 
 ## The biggest untouched areas, and a first test for each
 
-1. **F4, E6, E7 (and E8 itself).** (Since done for F4, E6 and E7 in [0.4.7](../0_4_7__law-on-exceptionals/README.md); E8 still open.) Why it matters: E6 is a classic unified-theory group, E8 × E8 is the heterotic string,
+1. **F4, E6, E7 (and E8 itself).** (Since done for F4, E6, E7 and E8 in [0.4.7](../0_4_7__law-on-exceptionals/README.md).) Why it matters: E6 is a classic unified-theory group, E8 × E8 is the heterotic string,
    and all four come from the octonions through the Freudenthal–Tits magic square. Cayley in the group is known to fail
    (0.4.5), so the honest first test is one level up: run the law on 3 × 3 octonion Hermitian matrices (the Albert algebra,
    whose symmetry is F4) and measure how far the law's lift strays from keeping its Jordan product, the same way 0.4.5
    measured G2's k³ miss.
-2. **SU(5) and up.** Why: SU(5) is the first grand unified group, and the unitary family is where the law's Cayley lift
+2. **SU(5) and up (done in [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md): yes, one formula for the whole A row, the odd Casimirs set the miss).** Why: SU(5) is the first grand unified group, and the unitary family is where the law's Cayley lift
    starts to fail. 0.4.5.1 found SU(3)'s miss is its cubic Casimir. First test: does the SU(4) and SU(5) miss stay a
    function of the Casimirs (C2, C3, C4, ...), so that the law's border along the whole A family has one formula?
 3. **Symplectic past rank 2 (done in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md): Cayley lands for n = 3 to 8 and keeps a 3-degree-of-freedom energy exactly).** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).

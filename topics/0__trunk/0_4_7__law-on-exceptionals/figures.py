@@ -1,6 +1,6 @@
 """Figures for 0.4.7, drawn with Pillow (no matplotlib). Imports checks.py for its numbers.
 
-python3 figures.py  ->  figures/1-magic-square-map.png ... figures/5-what-e7-adds.png
+python3 figures.py  ->  figures/1-magic-square-map.png ... figures/6-e8-by-stacking.png
 """
 import contextlib
 import io
@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 with contextlib.redirect_stdout(io.StringIO()):
     import checks as C
+    import checks_e8 as C8
 
 FD = "/usr/share/fonts/truetype/dejavu/"
 F = lambda s, b=False: ImageFont.truetype(FD + ("DejaVuSans-Bold.ttf" if b else "DejaVuSans.ttf"), s)
@@ -46,12 +47,12 @@ lad = ["groups", "groups", "groups", "partly"]
 for j, s in enumerate(lad):
     ctext(d, (x0 + cw * j + cw / 2, y0 - 22), f"1x1 law {s}", F(14), GREEN if s == "groups" else AMBER)
 rowlab = [("turns", "fix the identity"), ("wall keepers", "keep N(m) = 0"),
-          ("conformal", "add the law's undo"), ("quasi-conf.", "one more step")]
+          ("conformal", "add the law's undo"), ("stacked", "law on J + law on a line")]
 for i in range(4):
     d.text((24, y0 + ch * i + 34), rowlab[i][0], fill=INK, font=F(20, True))
     d.text((24, y0 + ch * i + 62), rowlab[i][1], fill=GREY, font=F(15))
     for j in range(4):
-        col = [GREEN, GREEN, GREEN, "#d9d9d9"][i]
+        col = [GREEN, GREEN, GREEN, BLUE][i]
         r = [x0 + cw * j + 6, y0 + ch * i + 6, x0 + cw * (j + 1) - 6, y0 + ch * (i + 1) - 6]
         d.rounded_rectangle(r, 14, fill=col)
         ctext(d, (r[0] + (cw - 12) / 2, r[1] + 22), names[i][j], F(24, True), "white")
@@ -59,7 +60,7 @@ for i in range(4):
 
 ky = y0 + ch * 4 + 30
 for k, (col, s) in enumerate([(GREEN, "computed here from the law: its wall (D1-D4) and its moves plus its undo (G3)"),
-                              ("#d9d9d9", "count only (Tits formula, F1): the law has no foothold yet")]):
+                              (BLUE, "round 2: the law stacked twice, closed by Jacobi (checks_e8 H5-H7)")]):
     d.rounded_rectangle([x0 - 220, ky + 34 * k, x0 - 190, ky + 34 * k + 24], 6, fill=col)
     d.text((x0 - 178, ky + 34 * k + 2), s, fill=INK, font=F(17))
 im.save("figures/1-magic-square-map.png")
@@ -160,4 +161,37 @@ for i, (lab, t, s, inv) in enumerate(cases):
 d.text((24, 420), "Green: y = mx + b (intercept b = translations, slope m = structure). Amber: the law's undo, a -> -a/(1 + ka) (G3).",
        fill=INK, font=F(17))
 im.save("figures/5-what-e7-adds.png")
-print("wrote figures/1-5")
+print("wrote figures/1-6")
+
+# 6. E8 by stacking the law twice
+im, d = canvas(1200, 760, "E8 by stacking the law twice",
+               "the law's moves on J act on the wall's cubic polynomials (56); the law on a line acts on 2; Jacobi joins them")
+bx = [(60, "the law's moves on J", "shift, multiply, undo", "E7", "133", GREEN),
+      (420, "the law on a line", "shift, multiply, undo", "sl2", "3", GREEN),
+      (780, "cubic polynomials x 2", "1, <a,x>, <b,x#>, N(x)", "56 x 2", "112", BLUE)]
+for x, t1, t2, nm, dm, col in bx:
+    d.rounded_rectangle([x, 110, x + 340, 300], 18, fill=col)
+    ctext(d, (x + 170, 124), t1, F(20, True), "white")
+    ctext(d, (x + 170, 154), t2, F(16), "white")
+    ctext(d, (x + 170, 196), nm, F(40, True), "white")
+    ctext(d, (x + 170, 252), "dim " + dm, F(18), "white")
+for x in (400, 760):
+    ctext(d, (x + 10, 180), "+", F(44, True))
+ctext(d, (600, 320), "= 248 = E8(-24): Jacobi holds to 1e-14, invariant form 112 noncompact, 136 compact", F(19, True))
+# the series
+y = 400
+d.text((60, y), "Same stack down the column of number systems (each a pass):", fill=INK, font=F(19, True))
+rows = [("R, N = x^3", "4", "sl2", "G2", 14, 2), ("h3(R)", "14", "sp6", "F4", 52, 4), ("h3(C)", "20", "su(3,3)", "E6", 78, 2),
+        ("h3(H)", "32", "so*(12)", "E7", 133, -5), ("h3(O)", "56", "E7", "E8", 248, -24)]
+hd = ["values J", "cubic polys", "law's moves on J", "stacked", "dim", "nc - c"]
+xs = [60, 240, 420, 640, 800, 920]
+for x, h in zip(xs, hd):
+    d.text((x, y + 40), h, fill=GREY, font=F(16))
+for i, r in enumerate(rows):
+    yy = y + 72 + 34 * i
+    for x, v in zip(xs, r):
+        d.text((x, yy), str(v), fill=BLUE if v == r[3] else INK, font=F(18, v == r[3]))
+yy = y + 72 + 34 * 5 + 16
+d.text((60, yy), "Control: the law on a line acting on binary quintics (6 x 2) has no Jacobi solution "
+       f"(best miss {C8.ok_quintic[0]:.2f}): the closure is not automatic.", fill=RED, font=F(17))
+im.save("figures/6-e8-by-stacking.png")
