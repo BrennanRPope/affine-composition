@@ -1,0 +1,31 @@
+PASS A1 a Lamb-Oseen vortex in the solver spreads as s^2 = s0^2 + 4 nu t  [max error 3.7e-05]
+PASS A2 its pin does not move  [moved 0.0e+00]
+PASS A3 in its own chart the flow is a pure turn (no radial part)
+PASS A4 viscosity takes the blow-up off the wall: turn rate at the pin is finite, G/(2 pi s^2)  [core rate 1.299; point vortex at r = 0.001: 159155]
+PASS A5 spreading composes by adding s^2 (the heat flow's k = 0 law): 2 then 3 time units = 5  [3.7e-05]
+PASS B1 the Burgers vortex is steady: inflow -g r/2 balances viscous spreading when s^2 = 4 nu/g
+PASS B2 one short step is a spiral map y = m x + b about the pin, |m| < 1 (error falls as dt^2)  [|m| = 0.9950, error ratio 3.97]
+PASS B3 in the pin's log chart the inflow is one shift: log r falls by g t/2 for every circle  [[np.float64(-0.5), np.float64(-0.5), np.float64(-0.5)]]
+PASS B4 the Burgers vortex dials from turn (core) to inflow (far): tan of the core angle = G/(4 pi nu)  [angles [97.16, 98.08, 107.54, 177.97, 179.98] deg]
+PASS C1 separated pair (a/b = 0.18): two round pins give the velocity to within 10%  [max 0.077]
+PASS C2 each pin moves with the flow of the other pin's chart (in the box)  [measured 0.432+0.155j, predicted 0.435+0.150j]
+PASS C3 near-critical pair (a/b = 0.30) merges: two charts become one  [charts [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]]
+PASS C4 the merged pin sits at the circulation-weighted mean of the two pins  [off by 0.0056]
+PASS C5 circulations add (k = 0): merged G = 8 + 8  [16.033]
+PASS D1 on every crowd frame, maxima + minima - saddles = 0 (Euler characteristic of the torus)  [121 frames]
+PASS D2 the pair's merge tree: 2 charts, then 1, never back  [merge at t = 27.0]
+PASS D3 a shear layer gives birth to charts: 2 ridges roll up into 4 vortices  [2 -> 4]
+PASS D4 the crowd's charts fall from 6 to 3 by merging and stripping  [[6, 5, 3, 3, 3, 3, 3]]
+PASS D5 generators add exactly: turns about c1, c2 at rates G1, G2 = one turn about the G-weighted mean pin; equal and opposite = a pure shift (k = 0)
+PASS D6 finite turns land near that pin, missing in proportion to the angle (the law's composition)  [miss 0.0195 -> 0.0097]
+PASS E1 pair run: centre of vorticity fixed, merged pin on it  [centre drift 3.4e-04, merged pin off 0.0e+00]
+PASS E2 merged pair: spread follows angular impulse I0 + 4 nu G t, but the round core holds less of it  [I 0.710 vs 0.705; core 0.441 vs 0.595 if all were round]
+PASS E3 opposite pair has no pin: it walks straight, a little under G/(2 pi d), slowing as cores overlap  [speed 0.1453 then 0.1410; point vortices 0.1592]
+PASS E4 crowd: per-pin picture within 10% early, ~20% through the mergers, back under 10% after  [early 0.081, mid 0.258, late 0.078]
+PASS E5 crowd, first moments: pins move with the other pins' charts (median within 10%; worst is the weak vortex in strong strain)  [worst 0.310, median 0.044]
+PASS F1 with nu = hbar/2m, Cole-Hopf's phi and Madelung's psi give the same vortex flow when phi = psi^i
+PASS F2 the quarter turn swaps the chart's axes: a real power is a sink or source (all radial), an imaginary power a vortex (all turn)
+PASS F3 but the heat flow leaves that phi still (it is harmonic off the pins), while the vortices orbit: Cole-Hopf cannot carry vortex motion  [|lap phi|/|phi| 5.0e-06; a +1 +1 pair at distance 1 orbits at 2.00 rad/time]
+PASS F4 a real phi solving the heat equation gives a viscous Burgers flow, and that flow has no vorticity at all  [Burgers residual -3.0e-08, vorticity 0.0e+00]
+PASS F5 quantum charts carry whole-number winding (they can't merge into a non-integer); classical merged G = 16 is any real number
+30 of 30 checks pass  (2.4 s)

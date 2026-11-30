@@ -34,7 +34,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | Mark | Means | Count now |
 |---|---|---|
 | **W** working | someone is on it now | 0 |
-| **O** open | saved with a named gap; anyone may pick it up | 181 |
+| **O** open | saved with a named gap; anyone may pick it up | 183 |
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
@@ -124,7 +124,7 @@ can be written `1.9 : 5.3` where a short form helps.
 | **5.5** | Against the data | 4 pages |
 | **6** | **Big open problems** | [topics/6__big-problems/](../topics/6__big-problems/) |
 | **6.1** | Riemann hypothesis | 31 pages |
-| **6.2** | Navier-Stokes | 8 pages |
+| **6.2** | Navier-Stokes | 10 pages |
 | **6.3** | Yang-Mills mass gap | 1 page |
 | **6.4** | Three bodies | 4 pages |
 | **6.5** | Fermat | 4 pages |

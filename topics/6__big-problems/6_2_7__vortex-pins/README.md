@@ -239,6 +239,8 @@ moment exactly, but no choice of chart makes the motion itself simple.
   per map). Both point to a law whose dial varies from place to place, with walls where the vortices (or the fractal's
   addresses) are. Whether that can be written as one rule, rather than a list of pins, is the open question, and the
   one way this page connects back to the core system.
+  [6.2.8](../6_2_8__viscous-pins/README.md) carries the pins into viscous Navier–Stokes and turns this into a spec:
+  walls that move by each other's charts, widen at 4ν, and fuse at the spin-weighted mean.
 - **Pins that move.** Kirchhoff's equations move the pins; the law-letter version (each step a chain of turns about the
   current pins) is section 8's splitting. A test that the splitting keeps Kirchhoff's other invariants (energy, angular
   impulse) would show how far the pin picture carries the dynamics.
