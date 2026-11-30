@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""The core claims table: check it and write docs/CLAIMS.md from docs/claims.tsv.
+
+docs/claims.tsv is the source, one row per core claim (Brennan, Nov 30, 2026: "reviewability is king").
+Each row names the Lean theorems and the check scripts behind the claim, the tree page it lives on, and
+the claims it uses. This script fails if any of those links is broken:
+
+- a Lean name that is not in lean-library/theorems.tsv (the list CI regenerates from the build, so a
+  name there is proved with no sorry and only the three standard axioms), or, for a Mathlib file written
+  as `path/File.lean:name`, a file that does not declare that theorem or lemma;
+- a check script that does not exist;
+- a tree code that is not in docs/TREE.tsv;
+- a dependency on a claim that is not defined above it (so the table reads as a tree from the law);
+- an unknown label, a "proven" claim with no Lean theorem, a "checked" claim with no check script, or a
+  "known" or "reframing" claim with no source.
+
+    python3 tools/claims.py           # check, and rewrite docs/CLAIMS.md
+    python3 tools/claims.py --check   # check, and fail if docs/CLAIMS.md is out of date (CI)
+"""
+import csv
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "docs", "claims.tsv")
+OUT = os.path.join(ROOT, "docs", "CLAIMS.md")
+
+EVIDENCE = {
+    "proven": "proved in Lean, with no sorry and only the three standard axioms",
+    "checked": "checked by a runnable script (numeric or exact), not proved",
+    "hypothesis": "an idea under test; the checks cover only pieces of it",
+}
+NOVELTY = {
+    "known": "known mathematics or physics, with sources",
+    "reframing": "known result, read through the law here; the reading is ours",
+    "new": "not found in print after searching (never a claim of priority)",
+    "unsure": "not settled; needs an expert's look",
+}
+KIND = {"result": "result", "bound": "bound: marks where the law stops or what it can't do"}
+
+
+def load_rows():
+    with open(SRC, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def load_theorems():
+    names = set()
+    with open(os.path.join(ROOT, "lean-library", "theorems.tsv"), encoding="utf-8") as f:
+        for line in f:
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) >= 2:
+                names.add(parts[1])
+    return names
+
+
+def load_tree():
+    tree = {}
+    with open(os.path.join(ROOT, "docs", "TREE.tsv"), newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            tree[r["code"]] = r
+    return tree
+
+
+def load_framework():
+    paths = set()
+    with open(os.path.join(ROOT, "tools", "checks_framework.txt"), encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#"):
+                paths.add(line.split()[0])
+    return paths
+
+
+def lean_ok(entry, theorems):
+    if ":" in entry:
+        path, name = entry.rsplit(":", 1)
+        full = os.path.join(ROOT, path)
+        if not os.path.isfile(full):
+            return False
+        text = open(full, encoding="utf-8").read()
+        return re.search(r"^\s*(?:@\[[^\]]*\]\s*)?(?:protected |private )?(?:theorem|lemma)\s+"
+                         + re.escape(name) + r"\b", text, re.M) is not None
+    return entry in theorems
+
+
+def validate(rows, theorems, tree):
+    errors = []
+    seen = set()
+    for r in rows:
+        cid = r["id"]
+        if not re.fullmatch(r"C\d\d", cid):
+            errors.append(f"{cid}: id must look like C01")
+        if cid in seen:
+            errors.append(f"{cid}: duplicate id")
+        if r["evidence"] not in EVIDENCE:
+            errors.append(f"{cid}: evidence must be one of {sorted(EVIDENCE)}")
+        if r["novelty"] not in NOVELTY:
+            errors.append(f"{cid}: novelty must be one of {sorted(NOVELTY)}")
+        if r["kind"] not in KIND:
+            errors.append(f"{cid}: kind must be one of {sorted(KIND)}")
+        lean = r["lean"].split()
+        checks = r["checks"].split()
+        if r["evidence"] == "proven" and not lean:
+            errors.append(f"{cid}: proven but names no Lean theorem")
+        if r["evidence"] == "checked" and not checks:
+            errors.append(f"{cid}: checked but names no check script")
+        if r["novelty"] in ("known", "reframing") and not r["sources"].strip():
+            errors.append(f"{cid}: {r['novelty']} but gives no source")
+        for e in lean:
+            if not lean_ok(e, theorems):
+                errors.append(f"{cid}: Lean theorem not found: {e}")
+        for c in checks:
+            if not os.path.isfile(os.path.join(ROOT, c)):
+                errors.append(f"{cid}: check script not found: {c}")
+        if r["page"] not in tree:
+            errors.append(f"{cid}: tree code not in docs/TREE.tsv: {r['page']}")
+        for d in r["depends"].split():
+            if d not in seen:
+                errors.append(f"{cid}: depends on {d}, which is not defined above it")
+        if len(r["claim"]) > 400:
+            errors.append(f"{cid}: claim is over 400 characters; keep it to one sentence")
+        seen.add(cid)
+    return errors
+
+
+def cell(s):
+    return s.replace("|", "\\|")
+
+
+def render(rows, tree, framework):
+    by_id = {r["id"]: r for r in rows}
+    children = {r["id"]: [] for r in rows}
+    roots = []
+    for r in rows:
+        deps = r["depends"].split()
+        if deps:
+            children[deps[0]].append(r["id"])
+        else:
+            roots.append(r["id"])
+
+    def reaches_law(cid, memo={}):
+        if cid not in memo:
+            memo[cid] = cid == "C01" or any(reaches_law(d) for d in by_id[cid]["depends"].split())
+        return memo[cid]
+
+    def page_link(code):
+        t = tree[code]
+        return f"[{code}-{t['status']}](../{t['path']}/README.md)"
+
+    def short(text, n=110):
+        return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + " …"
+
+    n = len(rows)
+    count = lambda key, val: sum(1 for r in rows if r[key] == val)
+    out = []
+    out.append("# Core claims: what the theory stands on, one sentence each\n")
+    out.append("<!-- Generated by tools/claims.py from docs/claims.tsv. Edit the .tsv, then run the script. -->\n")
+    out.append(
+        "This is the reviewer's way in. It lists the claims the theory stands on, each in one sentence, each labeled, "
+        "each pointing to the exact Lean theorem or check script behind it and to the page where the work is told in "
+        "full. It is kept small on purpose: the README's guiding principle is an idea, not a catalog, so a claim goes "
+        "here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. "
+        "Brennan asked for this on Nov 30, 2026: \"reviewability is king\".\n"
+    )
+    out.append(
+        "Read it as a tree. Each claim names the claims it uses, the law (C01) is the root, and the tree below shows "
+        "how much hangs off one rule. A claim that hangs off nothing is listed as such: it is in the repo, but the law "
+        "does not explain it.\n"
+    )
+    out.append(
+        f"**{n} claims:** {count('evidence', 'proven')} proven in Lean, {count('evidence', 'checked')} checked by "
+        f"script, {count('evidence', 'hypothesis')} hypotheses or open. By novelty: {count('novelty', 'known')} known, "
+        f"{count('novelty', 'reframing')} known results read through the law, {count('novelty', 'new')} not found in "
+        f"print, {count('novelty', 'unsure')} unsure. {count('kind', 'bound')} are bounds.\n"
+    )
+    out.append("## How to review a claim\n")
+    out.append(
+        "1. Read the one sentence, then the Lean statement it names (the names are in "
+        "[theorems.tsv](../lean-library/theorems.tsv); the source is under `lean-library/`). The sentence should "
+        "say what the statement says and nothing more. This is where review matters most: a proof can be right and "
+        "its statement still miss the point.\n"
+        "2. Run what it names: the Lean build (`bash lean-library/build.sh`) and the checks "
+        "(`python3 tools/run_checks.py <path>`). [SETUP.md](SETUP.md) says how to install both.\n"
+        "3. Check the label. A *known* or *reframing* claim should match its sources; a *new* one should not turn "
+        "up in print. Tell us if it does.\n"
+        "4. Open the page for the journey, the assumptions and what is still open.\n"
+    )
+    out.append("## Labels\n")
+    out.append("| Column | Value | Means |\n|---|---|---|")
+    for k, v in EVIDENCE.items():
+        out.append(f"| evidence | **{k}** | {v} |")
+    for k, v in NOVELTY.items():
+        out.append(f"| novelty | **{k}** | {v} |")
+    for k, v in KIND.items():
+        out.append(f"| kind | **{k}** | {v} |")
+    out.append(
+        "\nA check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); "
+        "*by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) "
+        "is the page's status on the [tree](TREE.md), which covers more than this one claim.\n"
+    )
+
+    out.append("## The tree\n")
+    out.append("Each claim sits under the first claim it uses; the others it uses are listed after it.\n")
+    out.append("```")
+
+    def walk(cid, depth):
+        r = by_id[cid]
+        extra = [d for d in r["depends"].split()[1:]]
+        tail = f"   (also uses {', '.join(extra)})" if extra else ""
+        out.append(f"{'    ' * depth}{cid} [{r['evidence']}, {r['novelty']}{', bound' if r['kind'] == 'bound' else ''}]"
+                   f" {short(r['claim'], 90)}{tail}")
+        for c in children[cid]:
+            walk(c, depth + 1)
+
+    for root in roots:
+        if reaches_law(root):
+            walk(root, 0)
+    out.append("```\n")
+    loose = [r for r in rows if not reaches_law(r["id"])]
+    if loose:
+        out.append("**Not hanging off the law.** These are in the repo, but they don't use the law, so "
+                   "the law doesn't explain them. They are the first place to ask whether a result belongs in the "
+                   "core:\n")
+        for r in loose:
+            out.append(f"- **{r['id']}** {short(r['claim'], 140)} ({page_link(r['page'])})")
+        out.append("")
+
+    out.append("## The claims\n")
+    for r in rows:
+        out.append(f"### {r['id']} · {r['evidence']} · {r['novelty']}{' · bound' if r['kind'] == 'bound' else ''}\n")
+        out.append(f"{r['claim']}\n")
+        lines = [f"- **Page:** {page_link(r['page'])} {cell(tree[r['page']]['title'])}"]
+        if r["lean"].split():
+            names = []
+            for e in r["lean"].split():
+                if ":" in e:
+                    path, name = e.rsplit(":", 1)
+                    names.append(f"[`{name}`](../{path}) (Mathlib)")
+                else:
+                    names.append(f"`{e}`")
+            lines.append(f"- **Lean:** {', '.join(names)}")
+        if r["checks"].split():
+            cs = []
+            for c in r["checks"].split():
+                where = "CI" if c in framework else "by hand"
+                cs.append(f"[`{c}`](../{c}) ({where})")
+            lines.append(f"- **Checks:** {', '.join(cs)}")
+        if r["depends"].split():
+            lines.append(f"- **Uses:** {', '.join(r['depends'].split())}")
+        if r["sources"].strip():
+            lines.append(f"- **Sources and notes:** {r['sources']}")
+        out.extend(lines)
+        out.append("")
+
+    out.append("## Assumptions\n")
+    out.append(
+        "- Every Lean theorem carries its own hypotheses in its statement (k ≠ 0, 1 + u ≠ 0, a ring with no "
+        "2-torsion, and so on); the one sentence above names the ones that matter, and the statement is the "
+        "authority. Lean's three standard axioms are listed in [ASSUMPTIONS.md](../ASSUMPTIONS.md).\n"
+        "- Several Lean files work over the integers or the rationals with fractions cleared, so an identity proved "
+        "there is a polynomial identity, not a statement about every field. The row's notes say so where it matters.\n"
+        "- A *checked* claim rests on a script: numeric checks are evidence, not proof. A *hypothesis* is not a "
+        "result even when its checks pass.\n"
+        "- Physical claims assume the textbook model they name (special relativity, Schwarzschild, the wave "
+        "equation); none of them is a new prediction.\n"
+        "- \"New\" means not found after searching, never that nobody has it. The running tally of known and new is "
+        "[KNOWN-VS-NEW.md](KNOWN-VS-NEW.md).\n"
+    )
+    out.append("## Adding or changing a claim\n")
+    out.append(
+        "Add a row to [claims.tsv](claims.tsv) only if the theory rests on it or it bounds the law; a fact that is "
+        "true but explains nothing new stays on its page. Ids are permanent and never reused. Name the claims it "
+        "uses (they must sit above it), the Lean theorems and checks behind it, and a source for anything known. "
+        "Then run `python3 tools/claims.py`; CI runs it with `--check` and fails on a broken link or a stale page.\n"
+    )
+    return "\n".join(out).rstrip() + "\n"
+
+
+def main():
+    check = "--check" in sys.argv[1:]
+    rows = load_rows()
+    tree = load_tree()
+    errors = validate(rows, load_theorems(), tree)
+    if errors:
+        print("docs/claims.tsv has problems:", file=sys.stderr)
+        for e in errors:
+            print("  " + e, file=sys.stderr)
+        return 1
+    text = render(rows, tree, load_framework())
+    old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
+    if check:
+        if old != text:
+            print("docs/CLAIMS.md is out of date: run python3 tools/claims.py and commit it.", file=sys.stderr)
+            return 1
+        print(f"claims: {len(rows)} rows, every link resolves, docs/CLAIMS.md is current")
+        return 0
+    if old != text:
+        with open(OUT, "w", encoding="utf-8") as f:
+            f.write(text)
+        print(f"claims: {len(rows)} rows, every link resolves; wrote docs/CLAIMS.md")
+    else:
+        print(f"claims: {len(rows)} rows, every link resolves; docs/CLAIMS.md already current")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

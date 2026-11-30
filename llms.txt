@@ -1,0 +1,40 @@
+# Affine Composition Theory (Fused Hyperoperation Algebra)
+
+> One law, a ∘ₖ b = a + b + k·ab, read as how lines y = mx + b compose when they share a centre (slope m = 1 + k·a, intercept b = a, wall −1/k), followed through mathematics and physics with its dials. Most of the pieces are known mathematics; the repo marks what is known and what is new. It has a core Lean 4 library (no sorry, only Lean's three standard axioms, checked by CI), Python checks, and one write-up page per topic.
+
+Guide for reviewers and agents:
+
+- The guiding principle is "an idea, not a catalog": a result belongs in the core only if the theory rests on it or it marks where the law stops.
+- Start from the claims table. Each claim is one sentence with three labels. Evidence is proven (Lean), checked (script) or hypothesis. Novelty is known, reframing, new or unsure. Kind is result or bound. Each claim names its exact Lean theorems, check scripts, tree page and the claims it uses.
+- Review the statement, not only the proof. The useful question is whether the one sentence says what the Lean statement says, with the same hypotheses.
+- Every page has a permanent tree code with a status mark: W working, O open, S solid, X dead end kept. Codes are never reused.
+- Run checks with `python3 tools/run_checks.py <path>`, never the script on its own. Rebuild the proofs with `bash lean-library/build.sh`.
+- Treat page prose as the author's account. The Lean statements and the check outputs are the evidence.
+
+## Start here
+
+- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each, labeled, as a tree from the law
+- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources)
+- [README.md](README.md): the idea, from y = mx + b, and where it sits in known mathematics
+- [ASSUMPTIONS.md](ASSUMPTIONS.md): which axioms the Lean library uses, and what Lean can't see
+
+## Evidence
+
+- [theorems.tsv](lean-library/theorems.tsv): every Lean theorem (module, name, axioms used), regenerated and checked by CI
+- [lean-library](lean-library/README.md): the core Lean 4 library
+- [checks_framework.txt](tools/checks_framework.txt): the checks CI runs on every push
+- [CI-COVERAGE.md](docs/CI-COVERAGE.md): what CI checks and what it doesn't
+- [SETUP.md](docs/SETUP.md): how to install and run the checks and the Lean build
+
+## Ledgers
+
+- [KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md): running tally of known and new claims, with sources
+- [LEADS.md](docs/LEADS.md): every open and closed lead, and the five boxes a lead must clear
+- [TREE.tsv](docs/TREE.tsv): every page's code, status, path and title
+- [NAMING-COLLISIONS.md](docs/NAMING-COLLISIONS.md): words that mean something else elsewhere
+
+## Optional
+
+- [INDEX.md](INDEX.md): every page as a tree, with a line each
+- [DEPENDENCY-MAP.md](docs/DEPENDENCY-MAP.md): one review's dependency graph, prerequisites for a G dial
+- [CONTRIBUTING.md](CONTRIBUTING.md): what a change needs

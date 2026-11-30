@@ -68,6 +68,9 @@ jobs:
       - name: Tree codes agree (docs/TREE.tsv, folders, page headers, Lean file names)
         run: python tools/tree.py
 
+      - name: Core claims table resolves (docs/claims.tsv names real Lean theorems, checks and tree pages; CLAIMS.md current)
+        run: python tools/claims.py --check
+
       - name: Run the framework checks and compare with the saved output
         # Only the checks that test the framework itself (the cube, the rungs, the dials, the circle
         # operation) run on every push (Brennan, Nov 29), plus a few light unit tests from research pages,
