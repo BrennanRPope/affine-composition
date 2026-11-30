@@ -1,0 +1,30 @@
+PASS A1 outside the crowd (r = 0.6) the origin's series converges as terms are added  [1.1e-01 2.0e-03 1.9e-09]
+PASS A2 inside the crowd's ring (r = 0.35) the same series blows up instead: more terms, worse  [7.8e-01 8.7e+00 1.1e+06]
+PASS A3 nearer the origin than every vortex (r = 0.15) a second, inside series is needed and works  [2.8e-08]
+PASS A4 so one pin cuts the plane into rings, one more than the number of distinct vortex radii  [radii [0.228 0.323 0.335 0.341 0.403 0.449]]
+PASS A5 near the origin, which is not a vortex, the flow is no turn about it: half its energy, by chance  [0.504]
+PASS B1 near its own pin every vortex is a pure turn (turn share above 0.98 at distance 0.02)  [min 0.9878]
+PASS B2 and the share goes to 1 as the pin is approached (distance 0.005)  [min 0.99924]
+PASS B3 six pins, one number each, give the flow exactly everywhere (inside the crowd too)
+PASS B4 viscous blobs: the pins can be found from the vorticity data alone (peaks), within one grid step  [6 found, worst miss 0.0000]
+PASS B5 and the found pins with their measured spins rebuild the flow outside the cores to 0.1%  [6.5e-05]
+PASS C1 far away (r = 1.5) every view works; one pin needs 6 numbers for 0.1%  [[6, 10, 12, 6]]
+PASS C2 just outside the crowd (r = 0.6) two or three pins at group centres need MORE numbers than one  [[33, 110, 66, 6]]
+PASS C3 and only one pin per vortex gets there with one number per vortex
+PASS C4 between the vortices no grouped view converges at all; one pin per vortex is exact  [[None, None, None, 6]]
+PASS D1 a turn about pin c is a law element: a = b, slope m = 1 + k·a with k = -1/c (wall = pin)
+PASS D2 two turns about the same pin compose by the law a + b + k·ab, and the angles add
+PASS D3 turns about different pins don't commute; the gap is a shift (1-m1)(1-m2)(c1-c2), zero iff the pins meet  [|gap| 0.2168]
+PASS D4 small turns about two pins make one turn about the angle-weighted mean pin (error falls with the angle)  [1.7e-03 1.7e-04 1.7e-05]
+PASS D5 equal and opposite turns have no pin left: a pure shift, slope 1, the law's k = 0 (plain adding)
+PASS E1 a same-spin pair circles its mean pin and is back after 4π²d²/(Γ1+Γ2)  [miss 5.6e-09]
+PASS E2 an opposite-spin pair has its pin at infinity and travels straight at Γ/(2πd)
+PASS E3 the whole crowd's mean pin (centre of vorticity) does not move while the vortices do  [drift 3.4e-15]
+PASS F1 one pin after another (each turning the tracer about itself) misses by h² per step  [4.1e-03 1.0e-03 2.6e-04]
+PASS F2 forward then back through the pins (Strang) misses by h³ per step  [2.5e-04 3.3e-05 4.2e-06]
+PASS F3 swapping two pins' order moves the tracer by h² times the bracket of their flows  [0.0056]
+PASS F4 the law-letter gap (D3, angles frozen at the tracer) carries 95-100% of that swap; the rest is shear  [0.975]
+PASS G1 a pair's nudge grows only slowly (its pins keep it on circles)  [x20]
+PASS G2 the six-vortex crowd's nudge grows ten-thousandfold by t = 20: pins describe each moment, not the future  [x566548]
+
+28 of 28 checks pass
