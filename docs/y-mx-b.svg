@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="940" height="430" fill="#ffffff"/>
+<text x="250.0" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Order matters</text>
+<rect x="40" y="70" width="420" height="300" fill="#fafbfc" stroke="#d0d7de"/>
+<line x1="40.0" y1="220.0" x2="460.0" y2="220.0" stroke="#8c959f"/>
+<line x1="264.0" y1="70" x2="264.0" y2="370" stroke="#8c959f"/>
+<line x1="40.0" y1="256.9230769230769" x2="460.0" y2="187.69230769230768" stroke="#8c959f" stroke-dasharray="2 4"/>
+<text x="456.0" y="203.69230769230768" text-anchor="end" font-size="13" fill="#57606a">y = x</text>
+<line x1="40.0" y1="270.8" x2="460.0" y2="132.3" stroke="#0969da" stroke-width="3"/>
+<line x1="40.0" y1="353.8" x2="460.0" y2="146.2" stroke="#d1700a" stroke-width="3"/>
+<line x1="65.7" y1="370.0" x2="369.0" y2="70.0" stroke="#1a7f37" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="135.7" y1="370.0" x2="439.0" y2="70.0" stroke="#8250df" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="40.0" y1="391" x2="64.0" y2="391" stroke="#0969da" stroke-width="3"/>
+<text x="70.0" y="396" font-size="15" fill="#222">y = 2x + 1</text>
+<line x1="250.0" y1="391" x2="274.0" y2="391" stroke="#d1700a" stroke-width="3"/>
+<text x="280.0" y="396" font-size="15" fill="#222">y = 3x − 1</text>
+<line x1="40.0" y1="413" x2="64.0" y2="413" stroke="#1a7f37" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="70.0" y="418" font-size="15" fill="#222">first 2x + 1: y = 6x + 2</text>
+<line x1="250.0" y1="413" x2="274.0" y2="413" stroke="#8250df" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="280.0" y="418" font-size="15" fill="#222">first 3x − 1: y = 6x − 1</text>
+<text x="250.0" y="60" text-anchor="middle" font-size="14" fill="#57606a">same slope 6 either way, different shift</text>
+<text x="690.0" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Same centre: order doesn't matter</text>
+<rect x="480" y="70" width="420" height="300" fill="#fafbfc" stroke="#d0d7de"/>
+<line x1="480.0" y1="220.0" x2="900.0" y2="220.0" stroke="#8c959f"/>
+<line x1="704.0" y1="70" x2="704.0" y2="370" stroke="#8c959f"/>
+<line x1="480.0" y1="256.9230769230769" x2="900.0" y2="187.69230769230768" stroke="#8c959f" stroke-dasharray="2 4"/>
+<text x="896.0" y="203.69230769230768" text-anchor="end" font-size="13" fill="#57606a">y = x</text>
+<line x1="480.0" y1="270.8" x2="900.0" y2="132.3" stroke="#0969da" stroke-width="3"/>
+<line x1="480.0" y1="284.6" x2="900.0" y2="76.9" stroke="#d1700a" stroke-width="3"/>
+<line x1="480.0" y1="326.2" x2="739.0" y2="70.0" stroke="#1a7f37" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="480.0" y1="391" x2="504.0" y2="391" stroke="#0969da" stroke-width="3"/>
+<text x="510.0" y="396" font-size="15" fill="#222">y = 2x + 1   (b = 1)</text>
+<line x1="690.0" y1="391" x2="714.0" y2="391" stroke="#d1700a" stroke-width="3"/>
+<text x="720.0" y="396" font-size="15" fill="#222">y = 3x + 2   (b = 2)</text>
+<line x1="480.0" y1="413" x2="504.0" y2="413" stroke="#1a7f37" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="510.0" y="418" font-size="15" fill="#222">either order: y = 6x + 5</text>
+<circle cx="564.0" cy="243.07692307692307" r="6" fill="#222"/>
+<text x="574.0" y="265.0769230769231" font-size="14" fill="#222">centre −1</text>
+<text x="690.0" y="60" text-anchor="middle" font-size="14" fill="#57606a">1 + 2 + 1·1·2 = 5, the law at k = 1</text>
+</svg>

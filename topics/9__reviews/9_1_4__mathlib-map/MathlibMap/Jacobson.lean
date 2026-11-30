@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Jacobson.Ideal
 import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.Tactic.LinearCombination
-import FusedAlgebra.Base
+import FusedAlgebra.Lean_0_1__Base
 
 /-!
 # The Jacobson radical is what never meets a wall

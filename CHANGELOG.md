@@ -28,6 +28,7 @@ Brennan asked for "something like a Dewey Decimal System ... a simple string of 
 - **Folders carry the codes**, with underscores for dots and a double underscore before a short name: `topics/3__quantum/3_3_1__born-from-law/`. Each page opens with a tree line under its title, for example `Tree 3.3.1-O · open · 3 Quantum › 3.3 Born rule and probability`. Every folder keeps its README.md, so GitHub still shows the page when the folder opens. Dots appear only in text.
 - **Lean files carry the codes** too, as `Lean_<code>__<Name>.lean` (`Lean_3_1__WhyI.lean`, `Lean_0_1__Base.lean`), so a downloaded file still says where it sits and what it is. The Mathlib side (lean-library-mathlib, and topic files that import Mathlib) keeps Mathlib-style names. The library is unchanged: 3,960 theorems.
 - **INDEX.md is now the tree**: one section per branch, one table per branch line, rounds indented under their page.
+- **The README now opens with y = mx + b**, read as a move you make on a number: two moves compose to another of the same kind and the order matters, lines sharing a centre commute, and their intercepts combine by a ∘ₖ b = a + b + k·ab with the slope 1 + k·a as the lift. Known geometry (affine maps and homotheties), with a picture (docs/y-mx-b.svg, drawn by docs/y_mx_b_figure.py).
 - **Old paths still run**: `tools/run_checks.py` maps working-folder paths from before the move onto the new folders.
 
 ### Also new since v0.4.0 (marked O unless settled)

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Algebra.Spectrum.Quasispectrum
 import Mathlib.Tactic.LinearCombination
-import FusedAlgebra.Base
+import FusedAlgebra.Lean_0_1__Base
 
 /-!
 # Our law at k = 1 is Mathlib's circle operation

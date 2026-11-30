@@ -5,6 +5,27 @@
 [![axioms: 3 standard](https://img.shields.io/badge/axioms-3%20standard-blue)](ASSUMPTIONS.md)
 [![sorry: 0](https://img.shields.io/badge/sorry-0-brightgreen)](ASSUMPTIONS.md)
 
+## It starts with y = mx + b
+
+Everyone meets y = mx + b in school as a line to graph. Read it instead as a move you make on a number: scale it by m, then shift it by b. Make one move and then another, and you get another move of the same kind:
+
+    first y = 2x + 1, then y = 3x − 1:   y = 3(2x + 1) − 1 = 6x + 2
+    first y = 3x − 1, then y = 2x + 1:   y = 2(3x − 1) + 1 = 6x − 1
+
+The slopes multiply (6 either way), but the shift depends on which move came first. That is about the simplest rule with both scaling and shifting in it, and already the order matters: a first taste of non-commutativity, from something a ninth grader knows.
+
+![Two lines composed in both orders, and lines through one centre composed](docs/y-mx-b.svg)
+
+Each move has a centre, the one point it leaves where it was (where its line crosses y = x). y = 2x + 1 keeps −1 in place; y = 3x − 1 keeps 1/2. Moves that share a centre don't care about order: y = 3x + 2 also keeps −1, and with y = 2x + 1 it gives y = 6x + 5 either way round.
+
+That shared-centre family is this project's law. Put the centre at −1/k. A line through it is fixed by its intercept b, because its slope has to be m = 1 + k·b. Making the moves with intercepts a and b, in either order, gives the line with slope (1 + k·a)(1 + k·b) and intercept
+
+    a ∘ₖ b = a + b + k·ab
+
+So the law is how intercepts combine when lines share a centre, and the slope 1 + k·a, the lift, turns it into plain multiplication. At k = 1, a = 1 and b = 2 give 1 + 2 + 2 = 5: the y = 6x + 5 above. At k = 0 the centre has run off to infinity, every slope is 1, and ∘₀ is ordinary addition.
+
+None of this is new: lines composed this way are the affine maps of the line, and those sharing a centre are what geometers call homotheties ([names, 0.1.4](topics/0__trunk/0_1_4__affine-names/README.md)). What the repo adds is following this one rule, with its dial k, through many parts of mathematics and physics. The working idea is that the rule is more basic than school makes it look; the pages below test how far that goes, and say where it stops.
+
 Many parts of mathematics and physics lean on the same few tricks without saying so: a log that turns products into sums, a shift by one, a turn by i. This project gives those known tricks one standard home, a standard toolkit, in the way a craftsman's loose set of tools becomes a standard kit, or browser standards let one page work in every browser. At its centre is one law, a ∘ₖ b = a + b + k·ab, with a few dials. Nearly every piece is known work, credited in [Credits](#credits). What the toolkit adds is one place where those pieces sit side by side, so it is easier to see when two of them are the same. It doesn't claim to solve quantum gravity or any famous problem. It shows that some ideas usually kept apart are the same idea; [What the lens made easy to see](#what-the-lens-made-easy-to-see) lists a few.
 
 Cite all versions with DOI [10.5281/zenodo.24539304](https://doi.org/10.5281/zenodo.24539304), which always points to the newest release; each release also has its own version DOI, listed in the [version history](CHANGELOG.md#version-history).

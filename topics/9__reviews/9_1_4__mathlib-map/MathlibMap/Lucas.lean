@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Polynomial.Chebyshev
-import FusedAlgebra.Topics.Patterns
+import FusedAlgebra.Topics.Lean_9_2_4__Patterns
 
 /-!
 # Our Lucas sequences are Mathlib's Chebyshev (Vieta–Fibonacci) polynomials
