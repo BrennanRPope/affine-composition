@@ -26,6 +26,7 @@ code	status	path	title	also_at
 0.4.5	O	topics/0__trunk/0_4_5__law-across-lie-families	The law across the Lie families: what is already known (Nov 30, 2026)	7.1.3
 0.4.5.1	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3	The law on SU(3), the strong-force symmetry (Nov 30, 2026)	
 0.4.5.2	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic	The law on the symplectic family Sp(2n) (Nov 30, 2026)	7.1.3, 3.4
+0.4.5.3	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n	The law on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)	
 0.4.6	O	topics/0__trunk/0_4_6__lie-map	The Lie map: where the law has gone, and where it hasn't (Nov 30, 2026)	
 0.4.7	O	topics/0__trunk/0_4_7__law-on-exceptionals	The law on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)	7.1.3
 0.5	S	topics/0__trunk/0_5__known-math-gallery	Known math in the law: a gallery, and the repo's end-to-end tests (Nov 30, 2026)	

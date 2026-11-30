@@ -1,0 +1,12 @@
+PASS  n = 2..9: the lift's phase is 2 arg sum_m (ik)^m e_m, a function of the Casimirs tr H^m alone  (worst 2.9e-14)
+PASS  the phase is the same on a whole conjugacy class (SU(5) example)
+PASS  n = 3..9: phase = 2 atan2(-k^3 e3 + k^5 e5 - ..., 1 - k^2 e2 + k^4 e4 - ...): even Casimirs only rescale, odd ones push off SU(n)
+PASS  SU(2): e3 doesn't exist, so the lift always lands in SU(2)
+PASS  n = 2..9: when H's eigenvalues come in +- pairs, every odd e_m is 0 and the lift stays in SU(n) for every k
+PASS  the directions of so(n) inside su(n), and of sp(n/2) inside su(n), all have +- spectra and all stay in SU(n)
+PASS  n = 3..9: nudge the +- pairs off symmetry and the lift leaves SU(n)
+PASS  onset of the miss: k^3 generically, k^5 when the cubic Casimir is 0 (SU(5)), k^7 when cubic and quintic are 0 (SU(7))  (slopes 2.97, 5.00, 7.02)
+PASS  SU(3): reduces to 0.4.5.1's -2 atan(k^3 det H / (1 + k^2 tr H^2 / 2))
+PASS  phase = sum over weights of 2 atan(k h_j); the h_j add to 0, their arctans don't
+PASS  n = 3..9: every direction with a +- spectrum is turned into a rotation direction of so(n) by a change of basis
+11 of 11 pass

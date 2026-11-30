@@ -13,8 +13,9 @@ there, and every "untouched" algebra really is absent from every other topic pag
 
 ## The result first
 
-**The biggest holes are the unitary family from SU(5) up (never run; SU(3) is a measured failure whose size is now
-known) and the non-compact forms sl(n, R) for n ≥ 4 and the larger su(p,q).** F4, E6, E7, E8 and the conformal so(2,4)
+**The biggest holes are the non-compact forms sl(n, R) for n ≥ 4 and the larger su(p,q).** The unitary family from
+SU(5) up was a hole too, until [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) ran it: on every
+SU(n) the law misses by one phase set by the odd Casimirs, so the whole row is now a measured bound like SU(3). F4, E6, E7, E8 and the conformal so(2,4)
 were holes when this map was first drawn; [0.4.7](../0_4_7__law-on-exceptionals/README.md) has since tied them, E8 and G2
 by stacking the law twice (items 9 and 10). The rotation families B and D are the best-covered part of the map, the kinematical groups from de
 Sitter down to Galilei are all in, and the symplectic family, tied only at its first two ranks when the map was made, is now run through rank 8 ([0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md)).
@@ -23,7 +24,7 @@ Sitter down to Galilei are all in, and the symplectic family, tied only at its f
 
 ![Physics' real forms and the non-semisimple algebras, coloured the same way](figures/2-physics-forms.png)
 
-Tally: T 41, N 1, Tp 11, Np 4, B 4, U 2
+Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
 
 (T tied in, N bounded, Tp tied by pattern, Np bounded by pattern, B brushed, U untouched; 63 rows.)
 
@@ -67,14 +68,20 @@ Tally: T 41, N 1, Tp 11, Np 4, B 4, U 2
    law's wall, next to the law on a line, joined in the one way Jacobi allows. That closes at 248 dimensions, E8(−24), and
    the same stack gives G2, F4, E6, E7 down the column; binary quintics fail as a control. Two rows changed: E8 from
    brushed to tied, G2 from bounded to tied (its k³ bound on the octonions is kept in the note).
+11. **And the unitary row.** [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) ran SU(4) to SU(9):
+   the law's lift always lands in U(n), off SU(n) by one phase, 2·atan2(−k³e₃ + k⁵e₅ − …, 1 − k²e₂ + …), a function of
+   the odd Casimirs; it lands in SU(n) only on ± spectra, which are the so(n) directions up to a change of basis. Five
+   rows changed (su(5) from brushed, su(6) to su(9) from "bounded by the cited theorem", all to bounded with the miss
+   measured).
 
 ## Where it reaches, by part of the map
 
 - **Unitary A.** su(2) tied many ways (0.4.4's half turn, 0.4.5, round 36's S³, Lean `TwistedBoosts` and `EllipticS3`).
   su(3) bounded, with the miss's exact size (0.4.5, 0.4.5.1). su(4) = so(6) tied by 0.4.5.1's s dial; in its own 4-dim
-  form the Cayley route still fails as for su(3). su(5) brushed: a running-coupling number for the SU(5) unified theory in
-  [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md), no law result. su(6) up:
-  bounded by the cited theorem, never run.
+  form the Cayley route still fails as for su(3). su(5) to su(9) bounded, each with its miss known exactly
+  ([0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md)): one phase, a function of the odd Casimirs, zero
+  only on ± spectra (the so(n) directions up to a change of basis). su(5) was brushed before that, by a running-coupling
+  number in [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md).
 - **Rotations B and D.** so(3), so(4), so(5), so(7), so(10) tied (round 36; so(10) also carries one Standard Model
   generation); the rest by the same statement. so(8)'s triality, the doorway to the octonions and the exceptionals, is
   never touched.
@@ -96,7 +103,7 @@ Tally: T 41, N 1, Tp 11, Np 4, B 4, U 2
    (0.4.5), so the honest first test is one level up: run the law on 3 × 3 octonion Hermitian matrices (the Albert algebra,
    whose symmetry is F4) and measure how far the law's lift strays from keeping its Jordan product, the same way 0.4.5
    measured G2's k³ miss.
-2. **SU(5) and up.** Why: SU(5) is the first grand unified group, and the unitary family is where the law's Cayley lift
+2. **SU(5) and up (done in [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md): yes, one formula for the whole A row, the odd Casimirs set the miss).** Why: SU(5) is the first grand unified group, and the unitary family is where the law's Cayley lift
    starts to fail. 0.4.5.1 found SU(3)'s miss is its cubic Casimir. First test: does the SU(4) and SU(5) miss stay a
    function of the Casimirs (C2, C3, C4, ...), so that the law's border along the whole A family has one formula?
 3. **Symplectic past rank 2 (done in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md): Cayley lands for n = 3 to 8 and keeps a 3-degree-of-freedom energy exactly).** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).

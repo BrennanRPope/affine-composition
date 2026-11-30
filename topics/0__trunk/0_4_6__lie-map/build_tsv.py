@@ -24,6 +24,7 @@ ST = "topics/4__gravity/4_5_3__string-theory/README.md"
 DEP = "topics/9__reviews/9_5_1__dependency-map/README.md"
 SU3 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt"
 EX = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_output.txt"
+SUN = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n/checks_output.txt"
 EX8 = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_e8_output.txt"
 
 SPHERE = (R36, "all of SO(n-1) on the sphere S^(n-1)")
@@ -48,10 +49,12 @@ r("A2", "compact", "A", 2, "su(3)", "N", [(P45, "su(3): det Cayley != 1"), (SU3,
   note="the law's Cayley lands in U(3), one phase off SU(3), and the phase is the cubic Casimir (0.4.5.1)")
 r("A3", "compact", "A", 3, "su(4)", "T", [(SU3, "dial on su(4): s>0 su(4) (0,15,0)"), SPHERE, (PB, "45 + 15 + 60 + 64 + 64")],
   note="= so(6); the law's s dial runs su(4) to u(3) ⋉ C³ and su(3,1) (0.4.5.1); its 4-dim Cayley still fails as for su(3)")
-r("A4", "compact", "A", 4, "su(5)", "B", [(FM, "Minimal supersymmetric SU(5) antiscreens"), SU_FAIL],
-  note="only a running-coupling number for the SU(5) GUT; no law result")
+r("A4", "compact", "A", 4, "su(5)", "N", [(SUN, "a function of the Casimirs tr H^m alone"), (SUN, "k^5 when the cubic Casimir is 0 (SU(5))"),
+  (FM, "Minimal supersymmetric SU(5) antiscreens")],
+  note="the law's Cayley lands in U(5), off SU(5) by a phase set by the odd Casimirs (cubic, quintic) (0.4.5.3)")
 for n in range(5, 9):
-    r(f"A{n}", "compact", "A", n, f"su({n+1})", "Np", [SU_FAIL], note="Cayley fails by the cited theorem; not run here")
+    r(f"A{n}", "compact", "A", n, f"su({n+1})", "N", [(SUN, "n = 2..9: the lift's phase is 2 arg sum_m (ik)^m e_m"), (SUN, "+- pairs, every odd e_m is 0")],
+      note="off SU(n) by one phase, a function of the odd Casimirs; lands only on +- spectra, the so(n) directions up to basis (0.4.5.3)")
 r("B1", "compact", "B", 1, "so(3)", "T", [(R36, "S^3: 3 (SO(3) has 3)")], note="= su(2)")
 r("B2", "compact", "B", 2, "so(5)", "T", [(P45, "so(5) -> SO(5)"), (R36, "S^5: 10 (SO(5) has 10)")], note="= sp(2)")
 r("B3", "compact", "B", 3, "so(7)", "T", [(R36, "S^7: 21 (SO(7) has 21)")], note="the law on the octonions' 7-sphere sees SO(7), not G2")
