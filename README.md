@@ -95,7 +95,7 @@ Open questions that clear five boxes: still open, resting on a result proved in 
 
 ## Start here
 
-**Reviewing it?** Start with [docs/CLAIMS.md](docs/CLAIMS.md): the 24 claims the theory stands on, one sentence each, each labeled (proven in Lean, checked by script, or hypothesis; known, reframing, new or unsure) and pointing to its exact Lean theorem or check, laid out as a tree from the law. Two readings we hold that aren't proved through the law are kept apart as positions. AI agents can start from [llms.txt](llms.txt).
+**Reviewing it?** Start with [docs/CLAIMS.md](docs/CLAIMS.md): what the theory stands on, one sentence each, on a ladder from strongest to weakest: 17 theorems proved in Lean, 5 results checked by script, 2 positions (readings we stand behind but haven't proved through the law) and 2 drafts. Each is labeled known, reframing, new or unsure, points to its exact Lean theorem or check, and sits on a tree that grows from the law. AI agents can start from [llms.txt](llms.txt).
 
 **Read, in this order:**
 
