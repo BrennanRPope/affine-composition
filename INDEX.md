@@ -129,6 +129,7 @@ Folder: [topics/1__dials/](topics/1__dials/).
 | **1.5.2-S** | The zoom dial: size as one new input; dimension comes out at the wall (Moran's equation) | [folder](topics/1__dials/1_5_2__zoom-dial/) |
 | **1.5.3-S** | Fractal boxes: does a box of fractional dimension give a fractional power set? | [folder](topics/1__dials/1_5_3__fractal-boxes/) · [page](topics/1__dials/1_5_3__fractal-boxes/index.html) |
 | **1.5.4-S** | Hidden dials of a half box: the circle operation has dimension and weights, lacks only a zoom dial | [folder](topics/1__dials/1_5_4__fractal-dials/) |
+| **1.5.5-O** | Fractals through the law. One k makes no fractal: every law map fixes the wall, so the attractor is that one point (real, complex and matrix values alike). One wall per map (its own k) gives the whole zoo: two walls the Cantor set, three complex walls Sierpinski, matrix slopes the fern; the walls of all words are the fractal's addresses. Bridges, all to known math: chaos (dimension = entropy ÷ Lyapunov, Lyapunov = mean log lift), Mandelbrot (self-composition started at the wall, the critical point), turbulence cascades (multipliers are lifts, the p-model fits ζ_q within 0.02, a dead eddy is the wall), and iteration as an exact Gibbs temperature in the chaos game (not the Onsager dial). Sharpening proposed: a field of walls. 33 checks. | [folder](topics/1__dials/1_5_5__fractals-through-the-law/) |
 
 ### 1.6 Order dial q and composition order
 

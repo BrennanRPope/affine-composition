@@ -1,0 +1,35 @@
+PASS A1 every law element fixes the wall: a o_k (-1/k) = -1/k
+PASS A2 real line, one k: the 'fractal' is the single point -1/k  [spread 0.0e+00]
+PASS A3 complex values (rotation + scale), one k: still the single point -1/k
+PASS A4 matrix values, order matters, one matrix dial K: still one point, -K^-1
+PASS A5 the matrix maps really don't commute (so order alone doesn't help)
+PASS B1 every map m x + b (b != 0) is a law element at exactly one dial k = (m - 1)/b
+PASS B2 ...and its wall -1/k is the map's fixed point b/(1 - m)
+PASS B3 two dials (walls at 1 and 2), slope 1/3: the Cantor set, dimension log 2/log 3  [0.6309]
+PASS B4 three complex dials (walls at the triangle's corners), slope 1/2: Sierpinski, log 3/log 2  [1.5558]
+PASS B5 Barnsley's fern: three of its four slopes are not complex numbers (shear/squash)  [conformal slopes: [np.False_, np.True_, np.False_, np.False_]]
+PASS B6 ...but each fern map still has one wall p = (I - M)^-1 b: 'matrix slope, point wall'
+PASS C1 composing two maps: the new wall is a weighted average of the two walls (weights sum to 1)
+PASS C2 every composite's wall lies on the attractor (within the depth-13 resolution)  [512 walls, max distance 3.1e-07]
+PASS C3 ...and they fill it: every depth-9 point is within 3^-9 of a depth-9 wall  [max gap 5.08e-05]
+PASS C4 turning one dial (wall p2 = -1/k2) just stretches one fixed set between the walls
+PASS C5 at k2 = k1 (walls meet) the set is the one point: shape continuous in k, size ~ |p2 - p1|
+PASS D1 the wall is the critical point of self-composition: d/dx (x o_k x) = 2(1 + k x)
+PASS D2 Mandelbrot = 'self-compose, then shift', started at the wall (c = k * shift)  [agree 1.0000]
+PASS E1 a piecewise-affine map's Lyapunov exponent is the mean of log|lift| (tent: log 2)
+PASS E2 dimension = entropy / Lyapunov (log 2 / log 3) for the slope-3 tent's Cantor set  [0.6282]
+PASS E3 distinct walls: 2^n different composites (entropy log 2)
+PASS E4 one shared wall: n + 1 composites (entropy 0), so dimension 0 = the collapse of A
+PASS E5 logistic-type chaos: local slope = 2 * lift, mean log gives log 2  [0.6931]
+PASS E6 a superstable orbit runs through the wall (slope 0, Lyapunov -infinity)
+PASS F1 a cascade path's flux is the lift of the law chain of its multipliers
+PASS F2 p = 0.7 reproduces the turbulence exponents zeta_q (vs She-Leveque) for q = 1..8  [max diff 0.018]
+PASS F3 intermittency mu = log2 <W^2> = 0.214 (measured 0.2 to 0.25)
+PASS F4 a dead eddy (multiplier 0) is the wall, and it absorbs: all descendants stay dead
+PASS F5 3D beta-model: walls at 7 of a cube's 8 corners give an active set of dimension log2 7 = 2.81  [2.8074]
+PASS G1 after n random steps, Gaussian start noise is still Gaussian, width sigma0 * slope^n  [ratio 0.9879]
+PASS G2 so the n-step cloud is a Gibbs sum over walls, with beta_n = beta_0 / slope^(2n)
+PASS G3 entropy at a fixed resolution falls with n, random cloud to ordered set  [5.99 5.57 5.17 4.76 4.38 4.06 3.84 3.69 3.60]
+PASS G4 a fractional step works for one map (same wall, slope lift^t: half then half = one step)
+
+33 of 33 checks pass
