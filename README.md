@@ -241,6 +241,8 @@ Each entry says how solid it is (**proved in Lean**, **exact computation**, **nu
 
 12. **A three-body orbit's word does not fix its mean index.** For Li and Liao's equal-mass orbits, the mean Conley–Zehnder index (index gained per lap) grows about 1.13 per letter, but letters, reversals or a price per run predict it only to about 4% on held-out orbits (a typical miss of 3.4 on values up to 270), against 0.28% for the period from the same runs. On the 71 stable orbits the prediction of its fractional part, which carries the multiplier angles, is no better than a blind guess. *Status:* numerical, 570 of 692 orbits checked against the exact fractional part. [`topics/6__big-problems/6_4_4__three-body-conley/`](topics/6__big-problems/6_4_4__three-body-conley/)
 
+13. **The Cayley map's miss on SU(3) is the cubic Casimir.** (1 + kA)(1 − kA)⁻¹ on su(3) lands in U(3) with det phase exactly −2·atan(k³ det H / (1 + k² tr H²/2)), A = iH, so it stays in SU(3) only on the cone det H = 0; SU(2) never misses because it has no d-symbol. *Open:* is Lemire–Popov–Reichstein's equivariant Cayley map for SL₃ this map with a correction cancelling det H? *Status:* exact identity, 23 numeric checks. *New?* Elementary; not found stated. [`topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/`](topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/)
+
 ### Known results, usefully reframed
 
 Known mathematics, but the one-picture reading may help someone teaching or connecting fields. No novelty is claimed.

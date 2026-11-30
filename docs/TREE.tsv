@@ -24,6 +24,7 @@ code	status	path	title	also_at
 0.4.3	O	topics/0__trunk/0_4_3__semiring-audit	Semiring audit: where our proofs already use semirings without naming them	
 0.4.4	O	topics/0__trunk/0_4_4__law-at-levels	The law at more levels: matrices, number systems, tensors (Nov 30, 2026)	3.2, 3.3, 4.1
 0.4.5	O	topics/0__trunk/0_4_5__law-across-lie-families	The law across the Lie families: what is already known (Nov 30, 2026)	7.1.3
+0.4.5.1	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3	The law on SU(3), the strong-force symmetry (Nov 30, 2026)	
 0.4.6	O	topics/0__trunk/0_4_6__lie-map	The Lie map: where the law has gone, and where it hasn't (Nov 30, 2026)	
 0.5	S	topics/0__trunk/0_5__known-math-gallery	Known math in the law: a gallery, and the repo's end-to-end tests (Nov 30, 2026)	
 0.6	O	topics/0__trunk/0_6__law-history	a history of the law a ∘ₖ b = a + b + k·ab, before this repo	
