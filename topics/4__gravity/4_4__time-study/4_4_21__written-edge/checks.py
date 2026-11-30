@@ -235,5 +235,92 @@ chk("W10 causal-set-field", ok, f"on a random 12-element causal set ({nlink2} el
     f"{len(set(tuple(o) for o in orders))} different birth orders: the scalar law field is identical in all of them "
     "(exact mod p), the 2x2 matrix law field is not; birth order is gauge for the scalar law only")
 
+# ---------------------------------------------------------------- W11 to W13: uneven memory written on a causal set
+# A causal set has no positions, only order. So write memory by links: an element's parents are the elements just below
+# it, its grandparents their parents, its great-grandparents theirs. Even memory: value = parents o grandparents.
+# Uneven memory: value = parents o great-grandparents (skipping the grandparents). Elements with no parents keep a seed.
+def sprinkle(n):                                            # n points scattered in a 1+1 causal diamond
+    pts = sorted((((u + v) / 2, (v - u) / 2) for u, v in ((random.random(), random.random()) for _ in range(n))))
+    return {j: {i for i in range(n) if pts[j][0] - pts[i][0] > abs(pts[j][1] - pts[i][1])} for j in range(n)}
+def linksof(bel): return {j: {i for i in bel[j] if not any(i in bel[m] for m in bel[j])} for j in bel}
+def upset(par, S):
+    r = set()
+    for x in S: r |= par[x]
+    return r
+def memory(par, j, mode):
+    G = upset(par, par[j]); return par[j], (G if mode == "even" else upset(par, G))
+def law_field(bel, par, order, mode, compose, seeds):
+    val = {}
+    for j in order:
+        P, M = memory(par, j, mode)
+        if not P: val[j] = seeds[j]; continue
+        v = None
+        for i in sorted(P, key=order.index) + sorted(M, key=order.index):
+            v = val[i] if v is None else compose(v, val[i])
+        val[j] = v
+    return val
+def extension(bel):
+    left = set(bel); out = []
+    while left:
+        j = random.choice([x for x in left if bel[x] <= set(out)]); out.append(j); left.remove(j)
+    return out
+
+# W11: birth order is gauge for the scalar law, not the matrix law, with uneven causal memory
+bel = sprinkle(24); par = linksof(bel)
+ords = [extension(bel) for _ in range(30)]
+sd_s = {j: random.randint(1, P - 1) for j in bel}
+sd_m = {j: ((random.randint(1, P - 1), random.randint(1, P - 1)), (random.randint(1, P - 1), random.randint(1, P - 1))) for j in bel}
+fs = [law_field(bel, par, o, "uneven", lambda a, b: compp(a, b, 3), sd_s) for o in ords]
+fm = [law_field(bel, par, o, "uneven", lambda a, b: mcomp(a, b, 1), sd_m) for o in ords]
+chk("W11 causal-memory-gauge", all(f == fs[0] for f in fs) and any(f != fm[0] for f in fm),
+    f"uneven memory by links (parents o great-grandparents) on a sprinkled 24-element causal set, "
+    f"{len(set(map(tuple, ords)))} birth orders: the scalar law field is identical in all (exact mod p), the 2x2 matrix "
+    "law field is not; memory written by links needs no positions and no universal now")
+
+# W12: on a chain the causal rules are exactly W2's Narayana and W6's Fibonacci
+chain = {j: set(range(j)) for j in range(16)}; cpar = linksof(chain)
+seeds = {0: 1, 1: 0, 2: 0}
+def climb_field(bel, par, mode, seeds):
+    c = {}
+    for j in sorted(bel, key=lambda x: len(bel[x])):
+        Pp, M = memory(par, j, mode)
+        c[j] = seeds.get(j, 0) if not Pp else sum(c[i] for i in Pp) + sum(c[i] for i in M)
+    return c
+un = climb_field(chain, cpar, "uneven", {0: 1}); ev = climb_field(chain, cpar, "even", {0: 1})
+nar_ = [1, 1, 1]; fib_ = [1, 1]
+while len(nar_) < 16: nar_.append(nar_[-1] + nar_[-3])
+while len(fib_) < 16: fib_.append(fib_[-1] + fib_[-2])
+chk("W12 chain-limit", [un[j] for j in range(16)] == nar_ and [ev[j] for j in range(16)] == fib_,
+    "on a chain, parents o great-grandparents gives Narayana's 1,1,1,2,3,4,6,9,... and parents o grandparents gives "
+    "Fibonacci, exactly: the causal rules contain W2 and W6")
+
+# W13: on a branching causal set both memories show their direction
+# Read a record on the reversed order (children for parents) and ask whether it is a record of the same rule, allowing
+# the four sign patterns by height parity (the analogue of undoing every other entry). 20 sprinkled 40-element sets.
+def deep(pp, j, mode):                                      # the element's whole memory exists (not cut by the boundary)
+    G = upset(pp, pp[j]); return bool(pp[j]) and bool(G) and (mode == "even" or bool(upset(pp, G)))
+def holds(bb, pp, f, mode):
+    return all(f[j] == sum(f[i] for i in memory(pp, j, mode)[0]) + sum(f[i] for i in memory(pp, j, mode)[1])
+               for j in bb if deep(pp, j, mode))
+def reversed_ok(bel, par, c, mode):
+    abv = {i: {j for j in bel if i in bel[j]} for i in bel}; chi = linksof(abv)
+    h = {}
+    for j in sorted(bel, key=lambda x: len(bel[x])): h[j] = max([h[i] + 1 for i in par[j]], default=0)
+    return any(holds(abv, chi, {j: c[j] * (s0 if h[j] % 2 == 0 else s1) for j in c}, mode) for s0 in (1, -1) for s1 in (1, -1))
+# control: the same test passes Fibonacci memory on a chain and fails Narayana memory on a chain
+cev = climb_field(chain, cpar, "even", {0: random.randint(1, 9), 1: 0}); cun = climb_field(chain, cpar, "uneven", {0: random.randint(1, 9)})
+control = reversed_ok(chain, cpar, cev, "even") and not reversed_ok(chain, cpar, cun, "uneven")
+fails = 0; total = 0
+for _ in range(20):
+    bel = sprinkle(40); par = linksof(bel)
+    for mode in ("even", "uneven"):
+        c = climb_field(bel, par, mode, {j: random.randint(-9, 9) for j in bel})
+        assert holds(bel, par, c, mode)
+        total += 1; fails += not reversed_ok(bel, par, c, mode)
+chk("W13 branching-shows-direction", control and fails == total, f"control passes (on a chain the test finds Fibonacci's mirror and not Narayana's); {fails} of {total} records (even and uneven memory, 20 sprinkled "
+    "causal sets of 40) are records of their rule only in the direction they were grown, under all four sign patterns "
+    "(elements whose memory the boundary cuts are skipped both ways): "
+    "on a branching causal set even memory shows its direction too; the distinction of W3 to W6 is a chain effect")
+
 json.dump(R, open("results.json", "w"), indent=1)
 print(f"{sum(v['pass'] for v in R.values())} of {len(R)} pass")

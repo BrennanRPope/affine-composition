@@ -84,3 +84,39 @@ axs[0].set_title("A. Narayana memory: forward has one growing mode,\nbackward tw
 axs[1].set_title("B. Fibonacci memory: backward with every other entry undone\nlands exactly on forward. A mirror exists (W3, W6)", fontsize=10)
 fig.tight_layout(); fig.savefig("figures/wr3_forward_is_not_backward.png", dpi=130); plt.close(fig)
 print("figures written")
+
+# ---------------------------------------------------------------- wr4: memory written by links on a causal set
+random.seed(5)
+n = 34
+pts = sorted((((u + v) / 2, (v - u) / 2) for u, v in ((random.random(), random.random()) for _ in range(n))))
+bel = {j: {i for i in range(n) if pts[j][0] - pts[i][0] > abs(pts[j][1] - pts[i][1])} for j in range(n)}
+par = {j: {i for i in bel[j] if not any(i in bel[m] for m in bel[j])} for j in bel}
+def ups(S):
+    r = set()
+    for x in S: r |= par[x]
+    return r
+fig, axs = plt.subplots(1, 2, figsize=(12, 6.2))
+ax = axs[0]
+for j in par:
+    for i in par[j]:
+        ax.plot([pts[i][1], pts[j][1]], [pts[i][0], pts[j][0]], color=GREY, lw=0.6, zorder=1)
+x0 = max(range(n), key=lambda j: len(ups(ups(par[j]))) * 10 + len(bel[j]))
+Pp = par[x0]; G = ups(Pp); GG = ups(G)
+xs = [p[1] for p in pts]; ts = [p[0] for p in pts]
+ax.scatter(xs, ts, s=18, color="#cccccc", zorder=2)
+ax.scatter([pts[i][1] for i in Pp], [pts[i][0] for i in Pp], s=60, color=BLUE, zorder=3, label="parents (just below)")
+ax.scatter([pts[i][1] for i in G], [pts[i][0] for i in G], s=60, facecolor="none", edgecolor=GREY, lw=1.5, zorder=3, label="grandparents (skipped)")
+ax.scatter([pts[i][1] for i in GG], [pts[i][0] for i in GG], s=60, color=GREEN, zorder=3, label="great-grandparents")
+ax.scatter([pts[x0][1]], [pts[x0][0]], s=110, color=ORANGE, marker="*", zorder=4, label="new element = parents o great-grandparents")
+ax.plot([0, 0.5, 0, -0.5, 0], [0, 0.5, 1, 0.5, 0], color="k", lw=0.6)
+ax.set_aspect("equal"); ax.set_xlabel("space"); ax.set_ylabel("time"); ax.legend(fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=2)
+ax.set_title("A. Uneven memory with no positions: written by links only,\nso every birth order gives the same field (W11)", fontsize=10)
+ax = axs[1]
+labels = ["chain,\neven (Fibonacci)", "chain,\nuneven (Narayana)", "causal set,\neven", "causal set,\nuneven"]
+vals = [1, 0, 0, 0]
+ax.bar(range(4), vals, color=[GREY, BLUE, BLUE, BLUE])
+for i, v in enumerate(vals): ax.text(i, v + 0.03, "a mirror exists" if v else "shows its direction", ha="center", fontsize=9)
+ax.set_xticks(range(4)); ax.set_xticklabels(labels, fontsize=9); ax.set_ylim(0, 1.25); ax.set_yticks([])
+ax.set_title("B. Read backward, is the record still a record of its rule?\nOnly for even memory on a chain. Branching alone marks the direction (W13)", fontsize=10)
+fig.tight_layout(); fig.savefig("figures/wr4_memory_on_a_causal_set.png", dpi=130, bbox_inches="tight"); plt.close(fig)
+print("wr4 written")

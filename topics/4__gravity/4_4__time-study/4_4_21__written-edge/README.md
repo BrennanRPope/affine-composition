@@ -9,9 +9,9 @@
 ![A log with a written edge: each new entry is a law composition of what is written, and its undo reads the past back](figures/wr1_the_written_edge.png)
 
 **Status: open.** Nov 30, 2026. Round 2 of the arrow question from [4.4.20](../4_4_20__grown-helix/), asked by Brennan
-on a voice call. Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **10 of 10 pass** (exact
+on a voice call. Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **13 of 13 pass** (exact
 fractions and integers mod a prime, plus labelled numeric roots; well under a second). Numbers in
-[`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) wr1 to wr3. Hashes:
+[`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) wr1 to wr4. Hashes:
 [`SHA256SUMS`](SHA256SUMS).
 
 ## The result first
@@ -46,8 +46,12 @@ not of entropy rate (the growth rate is the same both ways).
 7. **The wall is a bound, not the answer (W8).** The wall does pick a side, but only through the one element that erases.
 8. **A running dial adds nothing new (W9).** A deterministic dial helps only if its own rule is uneven, by the same
    mechanism.
-9. **On a causal set, birth order is gauge for the scalar law (W10).** Composing what lies just below each new element
-   gives the same field in every birth order for the scalar law, not for the matrix law.
+9. **On a causal set, birth order is gauge for the scalar law (W10, W11).** Composing what lies just below each new
+   element gives the same field in every birth order for the scalar law, not for the matrix law; the same holds for
+   uneven memory written by links (parents ∘ great-grandparents), which needs no positions.
+10. **On a branching causal set any memory shows its direction (W12, W13).** On a chain the link rules are exactly
+   Narayana and Fibonacci; but on sprinkled causal sets even memory also shows which way it was grown. The even/uneven
+   difference is a chain effect; branching alone is enough to mark the direction in the record.
 
 ## How it came up
 
@@ -159,24 +163,51 @@ What the law could add, honestly sized:
   automatically if the law commutes, and a non-commuting law would need a rule for ordering spacelike pasts, which is a
   hidden universal now. This is the exact check that ties the law to CST's central principle. It is about the values
   written on a given causal set, not about CST's growth probabilities, which are a different thing.
-- **Uneven memory without birth order.** Try 4's rule uses positions (t and t−2), which a causal set does not have. Whether
-  an uneven memory can be written in causal terms (parents versus grandparents along links) and still show its direction
-  is open, and is the natural next step.
+- **Uneven memory without birth order.** Try 4's rule uses positions (t and t−2), which a causal set does not have. Try 8
+  writes it by links instead; it stays label invariant, and on a branching causal set any memory shows its direction.
 - **The climb as depth.** In CST the longest chain between two elements measures proper time (Brightwell and Gregory
   1991). Along a chain the law's climbs add. Whether the climb is that length is untried.
 
 **Does this open a lead?** Yes, a modest one: a deterministic law field on a causal set, which respects label invariance
-exactly when the law commutes (W10), plus the open question of an uneven causal memory that shows its direction. It is
+exactly when the law commutes (W10, W11) and shows the direction of growth in its record (try 8). It is
 worth following because it puts the law inside the one quantum-gravity programme that already has growth, an arrow and a
 prediction, and asks a testable question there. It does not address CST's stuck points (the three-layer orders, quantum
 dynamics), and nothing here is new physics yet.
+
+### Try 8: uneven memory on a causal set, by links (W11, W12, W13)
+
+Try 4's rule uses positions (t and t−2), and a causal set has none, only order. So write memory by links: an element's
+parents are the elements just below it, its grandparents their parents, its great-grandparents theirs. **Uneven memory:
+value = parents ∘ great-grandparents** (skipping the grandparents); even memory: parents ∘ grandparents.
+
+- **No universal now (W11).** On a sprinkled 24-element causal set, 30 different birth orders give the same field,
+  exactly, for the scalar law; the 2×2 matrix law does not. Memory by links is defined by the order alone, so with a
+  commuting law the field cannot see birth order.
+- **It contains the chain rules (W12).** On a chain, parents ∘ great-grandparents is exactly Narayana's 1, 1, 1, 2, 3, 4,
+  6, 9, … and parents ∘ grandparents is Fibonacci.
+- **The surprise (W13).** Read a record on the reversed order (children for parents) and ask whether it is still a record
+  of its rule, allowing the four sign patterns by height parity (the causal version of "undo every other entry"), and
+  skipping elements whose memory the boundary cuts. The test is fair: on a chain it finds Fibonacci's mirror and not
+  Narayana's. On 20 sprinkled 40-element causal sets, **every** record, even memory as well as uneven, is a record of
+  its rule only in the direction it was grown. On a branching set each element gathers many ancestors, and no element
+  is fixed by its descendants the same way, so the direction of growth is marked in the record whatever the memory.
+
+So the even/uneven distinction of tries 3 to 5 is a chain effect. On a causal set the law needs no special memory: the
+branching growth itself, which in causal set theory is the arrow, is readable in the field. Nothing is erased (the
+record keeps every value, as an append-only log does), though the newest elements alone cannot read the whole past back
+when there are more ancestors than descendants; reading back needs the record, as in [4.4.19](../4_4_19__append-only-log/).
+The arrow here is still the growth's, which causal set theory puts in by construction; what the law adds is that it is
+deterministic and visible in the record.
+
+![Uneven memory written by links on a sprinkled causal set; read backward only even memory on a chain has a mirror](figures/wr4_memory_on_a_causal_set.png)
 
 ## What this means
 
 The law can give the written edge a direction without the wall, without erasing, and without leaving determinism: write
 each entry as a law composition of earlier ones with uneven memory, and the record carries its own direction (try 4).
 That turns 4.4.20's "one missing bit" into a property of the write rule rather than a choice laid on top, and makes it the
-generic case (try 5). Three honest limits:
+generic case (try 5). On a causal set (try 8) even that is not needed: branching growth, written by the law from
+below, marks its direction in the record whatever the memory, with birth order still gauge. Three honest limits:
 
 1. **Why uneven?** Nothing here says nature's write rule must be uneven; only that uneven rules are the usual kind.
 2. **Shape, not entropy.** The growth rate is the same both ways (W4). This is not the second law; it is a direction of
@@ -187,8 +218,9 @@ generic case (try 5). Three honest limits:
 
 ## What's open
 
-1. **Causal uneven memory.** Write try 4's rule on a causal set using links (parents, grandparents) instead of positions,
-   check that it stays label invariant with the scalar law, and test whether the record still shows its direction.
+1. **Causal memory, next step.** Done in try 8: memory by links is label invariant and every branching record shows its
+   direction. Open: whether growth that is itself deterministic (where the next element is born, not only its value)
+   can come from the law, and whether it keeps label invariance.
 2. **The climb as chain length.** Compare the law's summed climb along chains with the longest-chain proper time.
 3. **Where does unevenness come from?** Whether a symmetric law at many places (many dials, many centres) produces uneven
    effective memory, the way coarse-graining does.
@@ -207,7 +239,11 @@ generic case (try 5). Three honest limits:
   to 10⁻⁹ on records of length 63; the "every nonzero integer record" statement is a short argument (irreducibility of
   x³ − x² − 1 over the rationals), not a machine check.
 - **Causal sets.** W10 uses one random causal set from transitive percolation (12 elements, link probability 0.3, fixed
-  seed) and 40 random birth orders; it checks values written on the set, not CST's growth probabilities.
+  seed) and 40 random birth orders; W11 and W13 use points sprinkled uniformly in a 1+1 causal diamond (24 and 40
+  elements). Memory sets are taken along links and may overlap (an element can be a grandparent by one path and a
+  great-grandparent by another); W13's climbs are integers (the law on dial 0, equivalently ln of lifts). They check
+  values written on a given set, not CST's growth probabilities, and W13's backward test allows only sign patterns by
+  height parity as the possible mirror.
 - **What is checked how.** W1 to W10 are exact on chosen examples except as above. Nothing is in Lean. The readings (the
   arrow as uneven memory; the causal set lead) are readings, not theorems.
 
@@ -222,6 +258,7 @@ generic case (try 5). Three honest limits:
 | An uneven law write rule is undoable yet leaves a readable direction in its record; 144 of 162 three-entry rules do | **new reading** in the law (the math is known) | tally row U31 |
 | Causal sets: order + number = geometry, sequential growth, label invariance and Bell causality, Λ ~ 1/√V, Lorentz invariance from sprinkling, nonlocal d'Alembertian, Kleitman–Rothschild dominance, no quantum dynamics yet | known | Bombelli et al. 1987; Rideout and Sorkin 2000; Sorkin 1991, 2007; Ahmed et al. 2004; Dowker, Henson and Sorkin 2004; Benincasa and Dowker 2010; Kleitman and Rothschild 1975; Loomis and Carlip 2018; Surya 2019 |
 | A commutative law field on a causal set is independent of birth order; a non-commuting one is not | known math (commutativity), **new** as the link between the law and CST's label invariance | tally row U31 |
+| On a branching causal set a memory field written from below shows its direction whatever the memory; the even/uneven difference is a chain effect | **new reading**, checked on 40 records (W13); not proved in general | tally row U31 |
 | Fundamental physics is T-symmetric except weak CP/T violation | known | Christenson et al. 1964; BaBar 2012 |
 
 No new mathematical fact is claimed, so nothing goes to the [new-facts levers](../../../9__reviews/9_3_4__new-facts-levers/).
@@ -260,9 +297,9 @@ Tally rows K45 (the anchors) and U31 (the readings) in [KNOWN-VS-NEW.md](../../.
 
 | File | What it is |
 |---|---|
-| [`checks.py`](checks.py) | the 10 checks W1 to W10 |
-| [`checks_output.txt`](checks_output.txt) | saved output, 10 of 10 pass |
+| [`checks.py`](checks.py) | the 13 checks W1 to W13 |
+| [`checks_output.txt`](checks_output.txt) | saved output, 13 of 13 pass |
 | [`results.json`](results.json) | each check's line and its numbers |
-| [`figures.py`](figures.py) | draws the three figures (numpy, matplotlib) |
-| [`figures/`](figures/) | wr1 the written edge, wr2 which way was it written, wr3 forward is not backward |
+| [`figures.py`](figures.py) | draws the four figures (numpy, matplotlib) |
+| [`figures/`](figures/) | wr1 the written edge, wr2 which way was it written, wr3 forward is not backward, wr4 memory on a causal set |
 | [`SHA256SUMS`](SHA256SUMS) | hashes of the files above |
