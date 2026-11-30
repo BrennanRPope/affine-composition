@@ -39,6 +39,7 @@ The law and its dials: the cube, the rungs, the seven dials and their surveys, n
 | The theory's shape: the Boolean lattice (n-cube); a chain of circle operations sums over its corners | `topics/framework/boolean-lattice/` | — |
 | Corner weights: every corner is a principal minor of one matrix; Cauchy matrices give soliton pair weights (lead; frame ours; parts DRAFT) | `topics/framework/corner-weights/` | — |
 | Operations catalog: names for the moves we keep using; five shorthands picked for the 1.0 rename, not applied yet | `topics/framework/operations-catalog/` | — |
+| Known math in the law: a gallery of fits (Doppler and redshift stacking, compound growth, at least one of two chances, Tsallis entropy) and misses with their repairs (velocity addition, three lenses, 3D turns, averaging); every entry is an end-to-end test (34 checks, run in parallel in CI, 1 s per entry, 10 s per suite). All known; settled. | `topics/framework/known-math-gallery/` | — |
 | Axioms | `topics/framework/axioms/` | [write-up](topics/framework/axioms/README.md) |
 | Fields of jets | `topics/framework/jet-fields/` | [page](topics/framework/jet-fields/page/index.html) |
 | Osgood inverse | `topics/framework/osgood-inverse/` | [page](topics/framework/osgood-inverse/page/index.html) |

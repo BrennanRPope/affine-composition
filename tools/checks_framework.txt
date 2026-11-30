@@ -6,6 +6,8 @@
 # from the Actions tab, and slow-checks.yml runs the slow ones (tools/checks_slow.txt).
 # Each line: a path, then what it tests.
 #
+# End-to-end: known math put through the law (fits at their k, misses recorded with their repairs)
+topics/framework/known-math-gallery/checks_end_to_end.py        known math through the law, end to end (Brennan, Nov 30: "the best ideas for integration tests, or end to end tests")
 # The cube
 topics/framework/boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
 topics/framework/cube-weights/checks.py                          which parts of the n-cube can carry a weight

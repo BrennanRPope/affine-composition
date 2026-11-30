@@ -1,0 +1,36 @@
+PASS fit 1a  redshifts 0.5 then 0.2 stack to 0.8, not 0.7
+PASS fit 1b  cluster redshift ∘₁ galaxy's own Doppler shift = observed redshift (to 1e-15)
+PASS fit 1c  plain adding misses by z₁z₂ (about 23 km/s here), the size peculiar-velocity work must keep
+PASS fit 1d  Doppler factors: (D(u)−1) ∘₁ (D(v)−1) = D(u⊕v)−1 for 0.3c and 0.5c
+PASS fit 1e  frequency shifts compose by k = 1 too
+PASS fit 1f  the wall: y = −1 (light from a horizon) stays −1 whatever shift follows
+PASS time  entry 1. Doppler and redshift stacking, k = 1 (1 + z multiplies) finished within 1 s
+PASS fit 2a  +10% then +20% is +32%
+PASS fit 2b  5% a year for three years is 15.7625%
+PASS fit 2c  stacked discounts: 20% off then 10% off is 28% off
+PASS fit 2d  the wall: losing 100% can't be undone by any later gain
+PASS time  entry 2. Compound growth, k = 1 finished within 1 s
+PASS fit 3a  at least one six in two dice: 1/6 ∘₋₁ 1/6 = 11/36
+PASS fit 3b  de Méré: at least one six in four rolls = 671/1296 (just over a half)
+PASS fit 3c  the wall: a certain event absorbs, 1 ∘₋₁ p = 1
+PASS time  entry 3. At least one of independent chances, k = −1 finished within 1 s
+PASS fit 4a  S₂(A and B) = S₂(A) ∘₋₁ S₂(B) for two independent systems (exact)
+PASS fit 4b  q = 3: S₃(A and B) = S₃(A) ∘₋₂ S₃(B)
+PASS time  entry 4. Tsallis entropy of independent systems, k = 1 − q (Tsallis 1988) finished within 1 s
+PASS miss 5a (expected)  no single k fits raw speeds: half c ⊕ half c is 4/5, while the k that fits that pair, −4/5, gets 0.3c ⊕ 0.5c wrong
+PASS miss 5b  repair 1, change of variable: d(½) ∘₁ d(½) = 2 ∘₁ 2 = 8 = d(4/5)
+PASS miss 5c  repair 2, the repo's second dial: k = 0, d = −1/c² is velocity addition exactly
+PASS time  entry 5. Relativistic velocity addition (speeds in units of c) finished within 1 s
+PASS miss 6a  two lenses fit as is (Gullstrand): P = P₁ ∘₋g P₂, here f = 8 cm
+PASS miss 6b (expected)  three lenses 5 cm apart don't: the law is off by exactly g·P₁P₃ (lens 1 and 3 sit 2g apart)
+PASS miss 6c  repair: weight each pair by its own distance (and the three-way corner by g₁g₂)
+PASS time  entry 6. Lenses (powers P = 1/focal length, metres), thin-lens ray matrices as the textbook answer finished within 1 s
+PASS miss 7a (expected)  x-then-y and y-then-x quarter turns differ, but numbers under the law always commute
+PASS miss 7b  repair: the same law on quaternions (a = turn − 1) composes turns in order
+PASS time  entry 7. Turns in 3D (unit quaternions), where order matters finished within 1 s
+PASS miss 8a (expected)  averaging isn't associative: (2,4) then 9 gives 6, 2 then (4,9) gives 17/4; the law always is
+PASS miss 8b  repair: carry a count beside the total; either order gives the true mean 5
+PASS time  entry 8. Averaging finished within 1 s
+PASS time  whole suite finished within 10 s wall clock
+
+34/34 checks pass
