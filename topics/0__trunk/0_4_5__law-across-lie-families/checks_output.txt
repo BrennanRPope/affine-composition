@@ -1,0 +1,22 @@
+PASS  slopes multiply: (I+kA)(I+kB) = I + k(A o B)
+PASS  maps x -> (I+kA)x + A compose as the law
+PASS  bare lift I + kA of so(5) is not orthogonal; the miss is exactly -k^2 A^2  (miss 6.963)
+PASS  Cayley_k(A) = lift(A o inv(-A)) on random 4x4
+PASS  so(5) -> SO(5)
+PASS  so(1,2) -> SO(1,2) (boosts included)
+PASS  sp(4,R) -> Sp(4,R)
+PASS  u(3) -> U(3)
+PASS  su(2): det Cayley = 1  (det 1.0000-0.0000j)
+PASS  su(3): det Cayley != 1 (lands in U(3), not SU(3))  (det 0.0984+0.9951j)
+PASS  su(3) torus: det = exp(i*2[atan(ka)+atan(kb)-atan(k(a+b))])
+PASS  su(3) torus with a zero weight: det = 1 (where Cayley still works)
+PASS  compact so(5): eigenvalues imaginary, I - kA never singular for real k
+PASS  boost generator: wall det(I - kK) = 0 at k = 1
+PASS  octonion table is alternative (sanity)
+PASS  derivations of the octonions: dimension 14 (= dim G2)  (dim 14)
+PASS  exp(2kD) is an automorphism (in G2)
+PASS  Cayley_k(D) is orthogonal (in SO(7)) ...
+PASS  ... but not an automorphism (outside G2)  (miss 0.012)
+PASS  G2 miss grows like k^3 (Cayley = exp to second order)  (slope 3.00)
+
+20 of 20 checks pass
