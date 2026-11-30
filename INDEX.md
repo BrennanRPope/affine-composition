@@ -56,6 +56,7 @@ Folder: [topics/0__trunk/](topics/0__trunk/).
 | **0.4.1-S** | Landscape map of fused laws | [folder](topics/0__trunk/0_4_1__landscape/) · [page](topics/0__trunk/0_4_1__landscape/index.html) |
 | **0.4.2-S** | The landscape from the simplest laws up | [folder](topics/0__trunk/0_4_2__simple-laws/) · [page](topics/0__trunk/0_4_2__simple-laws/index.html) |
 | **0.4.3-O** | Semiring audit. ∘ₖ with a + b + 1/k is a known generated semiring in Pap's pseudo-analysis (cite and reuse); renames proposed only. | [folder](topics/0__trunk/0_4_3__semiring-audit/) |
+| **0.4.4-O** | The law at more levels: matrices, number systems up to sedenions, tensors, and the 1 → 2 step. The law groups on matrices (wall det(I + kA) = 0), on R, C, H, only alternatively on O, not on sedenions; 2×2 or quaternion values give the half turn; tensors join by the law but never entangle. A symmetric matrix dial is a signature, with the Lorentz group as its symmetries and the light cone as the wall; ε² = s is a second dial with s = 1/c². The law alone picks no signature; real readouts with convex mixing pick one time direction, and local tomography picks three space directions (both known). 37 checks, 7 figures | [folder](topics/0__trunk/0_4_4__law-at-levels/) |
 
 ### 0.5 Known math through the law (gallery, E2E tests)
 

@@ -34,7 +34,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | Mark | Means | Count now |
 |---|---|---|
 | **W** working | someone is on it now | 0 |
-| **O** open | saved with a named gap; anyone may pick it up | 174 |
+| **O** open | saved with a named gap; anyone may pick it up | 175 |
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 192 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
@@ -83,7 +83,7 @@ can be written `1.9 : 5.3` where a short form helps.
 | **0.1** | Statement and axioms | 7 pages |
 | **0.2** | The rungs (hyperoperation ladder) | 7 pages |
 | **0.3** | Constants out of the law | 6 pages |
-| **0.4** | The landscape of fused laws | 3 pages |
+| **0.4** | The landscape of fused laws | 4 pages |
 | **0.5** | Known math through the law (gallery, E2E tests) | 1 page |
 | **0.6** | Where the law appeared before (history) | 1 page |
 | **1** | **Dials** | [topics/1__dials/](../topics/1__dials/) |

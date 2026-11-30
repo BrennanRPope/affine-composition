@@ -1,0 +1,353 @@
+{
+ "L1 associative, identity 0, lift multiplies": {
+  "pass": true,
+  "detail": "200 random complex 2x2-4x4, worst associator 4.8e-14, worst lift miss 1.4e-14"
+ },
+ "L2 inverse -A(I+kA)^-1": {
+  "pass": true,
+  "detail": "worst A o A^-1 1.0e-14"
+ },
+ "L3 A o B - B o A = k[A,B]": {
+  "pass": true,
+  "detail": "worst miss 7.9e-15"
+ },
+ "L4 wall det(I+kA)=0; a turn goes round it": {
+  "pass": true,
+  "detail": "eigenvalue -1/k gives det 1.2e-14; turning path min det 1.000, straight path min det 4.9e-32; both end at value -(2/k)I"
+ },
+ "L5 scalar k rescales away": {
+  "pass": true,
+  "detail": "worst miss 1.4e-14"
+ },
+ "L6 matrix dial: only rank(K) survives": {
+  "pass": true,
+  "detail": "3x3: associative, lift I+KA, A -> PAQ carries QKP onto K; flat-part sizes by rank {0: np.int64(9), 1: np.int64(6), 2: np.int64(3), 3: np.int64(0)}"
+ },
+ "L7 keep the transpose: signature survives": {
+  "pass": true,
+  "detail": "K = diag(1,-1,-1,-1): (A o B)^T = B^T o A^T; 100 random congruences P^T K P all keep (1, 3)"
+ },
+ "N1 the ladder: associative to quaternions, alternative at octonions, neither at sedenions": {
+  "pass": true,
+  "detail": "worst associator real 1.8e-15, complex 7.1e-15, quaternion 8.9e-15, octonion 2.4e+02, sedenion 3.4e+02; worst alternative miss real 3.6e-15, complex 4.4e-15, quaternion 1.1e-14, octonion 5.7e-14, sedenion 1.8e+02; k rescales away at every rung (worst 1.4e-14)"
+ },
+ "N3 sedenions grow extra walls; norms stop multiplying": {
+  "pass": true,
+  "detail": "|lift(a) lift(b)| = |lift(a)||lift(b)| to 1e-9 up to octonions (sedenion miss 19.41); lift e1 + e10 times a nonzero lift gives 0, so two values off the wall compose onto the wall -1/k"
+ },
+ "N4 2D rungs: the wall is a point, a light cone or a line": {
+  "pass": true,
+  "detail": "grid points of the lift plane on the wall: {'complex (i^2=-1)': 1, 'split-complex (j^2=+1)': 1201, 'dual (e^2=0)': 601} (point, two crossing lines, one line)"
+ },
+ "N5 lift commutator k^2[A,B] is the cross product; a quaternion product is -dot + cross": {
+  "pass": true,
+  "detail": "rotation-generator lifts: worst miss 3.6e-15; pure quaternions pq = -p.q + p x q and lift commutator 2k^2 (p x q): worst miss 7.1e-15"
+ },
+ "N2 quaternion values give the half turn": {
+  "pass": true,
+  "detail": "direction turned by [60.0, 90.0, 180.0] deg for lift angle 60/90/180; value at 2pi [-2.0, 0.0, 0.0, 0.0], at 4pi [0.0, -0.0, -0.0, -0.0]"
+ },
+ "S1 2x2 lift: half turn, round the wall, 2-to-1 from the law": {
+  "pass": true,
+  "detail": "|det lift| >= 1.000 on 0..4pi; sigma_x turns by theta; lift -I at 2pi (value -2I/k), I at 4pi; conjugation is an automorphism and L, -L act alike (50 random pairs)"
+ },
+ "S2 3x3 vector values: no half turn": {
+  "pass": true,
+  "detail": "R(2pi) = I, value 0 again after one full turn"
+ },
+ "T1 (I+kA)x(I+kB) = I + k[(AxI) o (IxB)]": {
+  "pass": true,
+  "detail": "100 random 2x2 with 3x3, worst miss 1.0e-14; the parts commute and their product is A x B"
+ },
+ "T2 L x L leaves the singlet alone, and only it": {
+  "pass": true,
+  "detail": "100 random SU(2) turns; states left alone by every L x L: 1"
+ },
+ "T3 invariance + linear readout give -cos; local hidden rotation caps at 2": {
+  "pass": true,
+  "detail": "E matrix on axes = -I; E(a,b) = -a.b to 4.4e-16; CHSH quantum 2.8284, local hidden rotation 2.0000 (its E at 45 deg -0.500 vs -cos -0.707)"
+ },
+ "T4 joining never entangles; a joint value does": {
+  "pass": true,
+  "detail": "operator Schmidt rank: joined lift 1, exp(-i pi/4 ZxZ) 2; it turns |++> into a state with Schmidt weights [0.707, 0.707]"
+ },
+ "G1 dial K = diag(1,-1,-1,-1): the law's symmetries A -> PAP^T are the Lorentz group": {
+  "pass": true,
+  "detail": "50 random boosts and turns keep both K and the law; a stretch (not Lorentz) breaks the law by 10.15"
+ },
+ "G2 all five 4x4 signatures give a lawful dial": {
+  "pass": true,
+  "detail": "associative with lift I + KA: {'(0,4)': True, '(1,3)': True, '(2,2)': True, '(3,1)': True, '(4,0)': True}"
+ },
+ "G3 2x2 Hermitian values: det has one time and n+1 space directions": {
+  "pass": true,
+  "detail": "signatures {'real (2x2 symmetric)': (1, 2), 'complex (2x2 Hermitian)': (1, 3), 'quaternion (2x2 Hermitian)': (1, 5), 'octonion (2x2 Hermitian)': (1, 9)}; quaternion det checked as a 4x4 complex det (worst miss 9.9e-14); the octonion line is the formula only"
+ },
+ "G4 the wall on Hermitian 2x2 values is a light cone, apex at the scalar wall -1/k": {
+  "pass": true,
+  "detail": "det of a Hermitian lift tI + x.sigma is t^2 - |x|^2 (worst miss 4.4e-15), so the wall is exactly the cone; 200 points on (1 + kt)^2 = k^2|x|^2 all have det(I + kX) = 0 (worst 1.6e-15)"
+ },
+ "G5 SL(2,C) covers the Lorentz group 2-to-1; turns keep the law's product, boosts move it": {
+  "pass": true,
+  "detail": "50 random L: L M L^dag keeps det, L and -L give the same Lorentz map; product kept by turns (miss 4.2e-15), not by a boost (miss 8.22)"
+ },
+ "F1 a commutativity dial between rungs: associative only at the ends; the bracket alone rescales away": {
+  "pass": true,
+  "detail": "cross term scaled by t in [-1.5, 1.5]: the law is associative only at t = [np.float64(-1.0), np.float64(1.0)] (worst miss at t = 0.5: 19.22); bracket with t = 0.37 is the t = 1 bracket rescaled"
+ },
+ "round2": {
+  "signatures": {
+   "real (2x2 symmetric)": [
+    1,
+    2
+   ],
+   "complex (2x2 Hermitian)": [
+    1,
+    3
+   ],
+   "quaternion (2x2 Hermitian)": [
+    1,
+    5
+   ],
+   "octonion (2x2 Hermitian)": [
+    1,
+    9
+   ]
+  },
+  "frac_t": [
+   -1.5,
+   -1.45,
+   -1.4,
+   -1.35,
+   -1.3,
+   -1.25,
+   -1.2,
+   -1.15,
+   -1.1,
+   -1.05,
+   -1.0,
+   -0.95,
+   -0.8999999999999999,
+   -0.85,
+   -0.7999999999999999,
+   -0.75,
+   -0.7,
+   -0.6499999999999999,
+   -0.6,
+   -0.5499999999999999,
+   -0.5,
+   -0.44999999999999996,
+   -0.3999999999999999,
+   -0.34999999999999987,
+   -0.2999999999999998,
+   -0.25,
+   -0.19999999999999996,
+   -0.1499999999999999,
+   -0.09999999999999987,
+   -0.04999999999999982,
+   0.0,
+   0.050000000000000044,
+   0.10000000000000009,
+   0.15000000000000013,
+   0.20000000000000018,
+   0.25,
+   0.30000000000000004,
+   0.3500000000000001,
+   0.40000000000000013,
+   0.4500000000000002,
+   0.5,
+   0.5500000000000003,
+   0.6000000000000001,
+   0.6499999999999999,
+   0.7000000000000002,
+   0.75,
+   0.8000000000000003,
+   0.8500000000000001,
+   0.9000000000000004,
+   0.9500000000000002,
+   1.0,
+   1.0500000000000003,
+   1.1,
+   1.1500000000000004,
+   1.2000000000000002,
+   1.25,
+   1.3000000000000003,
+   1.35,
+   1.4000000000000004,
+   1.4500000000000002,
+   1.5
+  ],
+  "frac_assoc": [
+   19.25064325873395,
+   36.60096895142798,
+   10.274690147336422,
+   16.39574060776512,
+   16.193817226677627,
+   8.465520597001872,
+   10.727885523038145,
+   11.966211628984823,
+   3.6762304238038297,
+   2.3144704665585465,
+   7.105427357601002e-15,
+   1.9447561288625659,
+   4.19698874532137,
+   8.59930894138132,
+   9.618429555506122,
+   3.2392868884189645,
+   5.134617370382356,
+   6.269185041392179,
+   10.789409327338216,
+   6.210950511937444,
+   5.197915652544822,
+   18.927189520450884,
+   24.461049241131406,
+   10.693754120682948,
+   17.56717695307736,
+   21.809313457065194,
+   20.471574276488365,
+   35.63013803342885,
+   28.242181616541586,
+   64.97516015695149,
+   20.51429823054208,
+   31.53412269415403,
+   27.050156076056247,
+   28.86892430552029,
+   68.88522854716952,
+   50.93711840981309,
+   17.095833095447336,
+   18.52174507416972,
+   61.88183046316111,
+   24.671770082740256,
+   19.219542985384187,
+   13.344165866485525,
+   4.824602904934101,
+   17.66756080959755,
+   16.922976410649795,
+   6.4979417828101385,
+   4.916404277951582,
+   3.513973798435842,
+   1.303188782876508,
+   2.0136559503905573,
+   3.552713678800501e-15,
+   2.0497238133567786,
+   1.8489837410832077,
+   3.2785488716141167,
+   5.00071641979919,
+   5.301958572941723,
+   14.894489717120138,
+   5.996283487140866,
+   39.95418590974855,
+   52.99670806498894,
+   18.84887490447361
+  ]
+ },
+ "D1 the s-dial: associative, commutative, norm of the lift multiplies, inverse -a conj(u)/N(u)": {
+  "pass": true,
+  "detail": "25 values of s in [-3, 3], 40 tries each, worst miss 6.8e-13"
+ },
+ "D2 wall: point (s<0), line (s=0), light cone through -1/k with slopes +-1/sqrt(s) (s>0)": {
+  "pass": true,
+  "detail": "grid points on the wall: s=-1 1, s=0 401 (a full line); points on the two lines (1 + kx) = +-k sqrt(s) y all have norm 0 for s = 0.25, 1, 4"
+ },
+ "D3 k and s are two separate dials; each rescales to its sign": {
+  "pass": true,
+  "detail": "y -> y/c carries the law with s onto the law with c^2 s (50 tries); directions of non-invertible lifts: {'s=-1': 0, 's=0': 2, 's=+1': 4} (none, one line, two lines), so the three laws are different"
+ },
+ "D4 slopes compose by (v1+v2)/(1+s v1 v2): Galileo at s=0, Einstein at s=1 (speed limit 1), turning at s<0": {
+  "pass": true,
+  "detail": "worst miss 1.6e-09; adding 0.3 ten times: s=0 gives 3.00, s=1 gives 0.9959 (stays below 1), s=-1 gives -0.231 (a tangent, wraps round)"
+ },
+ "D5 the s = +1 plane is the (t, z) slice of round 2's values; its two lines are a slice of the light cone": {
+  "pass": true,
+  "detail": "tI + z sigma_z composes exactly like t + z eps with eps^2 = +1, and det(I + kX) is the split norm (worst miss 1.8e-15)"
+ },
+ "D6 a boost is the law on both sides, A o X o A^dag: it keeps the wall, moves 0 along the hyperboloid of radius 1/k": {
+  "pass": true,
+  "detail": "lift of A o X o A^dag is L M L^dag (worst miss 1.2e-13); 0 goes to a value whose lift has det 1, i.e. (1 + kt)^2 - k^2|x|^2 = 1 (worst miss 2.8e-14), inside the future cone; two boosts in a row are one; a turn leaves 0 fixed"
+ },
+ "round3": {
+  "slope_after_10": {
+   "-1.0": -0.23100713201799697,
+   "0.0": 2.9999999999999996,
+   "1.0": 0.9959103334089213
+  }
+ },
+ "E1 real readouts pick s > 0: only split-complex numbers are formally real": {
+  "pass": true,
+  "detail": "(trace form positive, some a^2 + b^2 = 0 with a, b not 0) by s: {-1.0: (False, True), 0.0: (False, True), 1.0: (True, False), 4.0: (True, False)}"
+ },
+ "E2 mixing two lifts on the identity's side stays there only for s >= 0": {
+  "pass": true,
+  "detail": "identity's side convex, by s: {-1.0: False, 0.0: True, 1.0: True} (s < 0: 1 and -1 are joined by a turn, their average 0 is on the wall)"
+ },
+ "E3 4D: the identity's side of the wall is convex only for one time direction, (1, 3)": {
+  "pass": true,
+  "detail": "convex by signature: {'(1,3)': True, '(2,2)': False, '(3,1)': False, '(4,0)': False}. (4,0) is the quaternion norm: associative, invertible off one point and with the half turn, yet 1 and -1 are joined round the wall"
+ },
+ "E4 Hermitian values: the matrix law leaves them, the Jordan law keeps them but loses grouping": {
+  "pass": true,
+  "detail": "matrix law leaves Hermitian by 11.68; Jordan law stays Hermitian (3e-16), not associative (miss 8.02) but power-associative (0e+00)"
+ },
+ "E5 the boost map L M L^dag is Jordan's quadratic map P(a)x = 2a.(a.x) - a^2.x": {
+  "pass": true,
+  "detail": "50 random Hermitian pairs, worst miss 3.2e-15: boosts live in the structure group, turns in the automorphism group"
+ },
+ "E6 only complex entries let two systems be read from their parts (local tomography): n = 3": {
+  "pass": true,
+  "detail": "(one system, product of two, joint system) parameters: {'real': (3, 9, 10), 'complex': (4, 16, 16), 'quaternion': (6, 36, 28)}; octonions have no 4x4 joint system at all"
+ },
+ "E7 the half turn is there for (1, 2) too: a lift turned by a turns real symmetric values by 2a": {
+  "pass": true,
+  "detail": "value turned by [45.0, 90.0, 180.0] deg for lift angles 22.5/45/90; a full 360 deg turn of values is lift -I"
+ },
+ "round4": {
+  "convex_4d": {
+   "(1,3)": true,
+   "(2,2)": false,
+   "(3,1)": false,
+   "(4,0)": false
+  },
+  "local_tomography": {
+   "real": [
+    3,
+    9,
+    10
+   ],
+   "complex": [
+    4,
+    16,
+    16
+   ],
+   "quaternion": [
+    6,
+    36,
+    28
+   ]
+  }
+ },
+ "summary": {
+  "passed": 37,
+  "total": 37,
+  "associator": {
+   "real": 1.7763568394002505e-15,
+   "complex": 7.105427357601002e-15,
+   "quaternion": 8.881784197001252e-15,
+   "octonion": 238.634882750434,
+   "sedenion": 336.2007796928593
+  },
+  "alternative": {
+   "real": 3.552713678800501e-15,
+   "complex": 4.440892098500626e-15,
+   "quaternion": 1.0658141036401503e-14,
+   "octonion": 5.684341886080802e-14,
+   "sedenion": 176.0527787876495
+  },
+  "norm_miss": {
+   "real": 0.0,
+   "complex": 1.7763568394002505e-15,
+   "quaternion": 7.105427357601002e-15,
+   "octonion": 1.4210854715202004e-14,
+   "sedenion": 19.41287748337794
+  }
+ }
+}

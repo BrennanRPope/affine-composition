@@ -22,6 +22,7 @@ code	status	path	title	also_at
 0.4.1	S	topics/0__trunk/0_4_1__landscape	Landscape map of fused laws	
 0.4.2	S	topics/0__trunk/0_4_2__simple-laws	The landscape from the simplest laws up	
 0.4.3	O	topics/0__trunk/0_4_3__semiring-audit	Semiring audit: where our proofs already use semirings without naming them	
+0.4.4	O	topics/0__trunk/0_4_4__law-at-levels	The law at more levels: matrices, number systems, tensors (Nov 30, 2026)	3.2, 3.3, 4.1
 0.5	S	topics/0__trunk/0_5__known-math-gallery	Known math in the law: a gallery, and the repo's end-to-end tests (Nov 30, 2026)	
 0.6	O	topics/0__trunk/0_6__law-history	a history of the law a ∘ₖ b = a + b + k·ab, before this repo	
 1.1.1	S	topics/1__dials/1_1_1__dial-map	The dial map: where the theory sits in the order of maths, and what each dial drives	

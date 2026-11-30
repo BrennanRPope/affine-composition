@@ -1,0 +1,39 @@
+PASS L1 associative, identity 0, lift multiplies: 200 random complex 2x2-4x4, worst associator 4.8e-14, worst lift miss 1.4e-14
+PASS L2 inverse -A(I+kA)^-1: worst A o A^-1 1.0e-14
+PASS L3 A o B - B o A = k[A,B]: worst miss 7.9e-15
+PASS L4 wall det(I+kA)=0; a turn goes round it: eigenvalue -1/k gives det 1.2e-14; turning path min det 1.000, straight path min det 4.9e-32; both end at value -(2/k)I
+PASS L5 scalar k rescales away: worst miss 1.4e-14
+PASS L6 matrix dial: only rank(K) survives: 3x3: associative, lift I+KA, A -> PAQ carries QKP onto K; flat-part sizes by rank {0: np.int64(9), 1: np.int64(6), 2: np.int64(3), 3: np.int64(0)}
+PASS L7 keep the transpose: signature survives: K = diag(1,-1,-1,-1): (A o B)^T = B^T o A^T; 100 random congruences P^T K P all keep (1, 3)
+PASS N1 the ladder: associative to quaternions, alternative at octonions, neither at sedenions: worst associator real 1.8e-15, complex 7.1e-15, quaternion 8.9e-15, octonion 2.4e+02, sedenion 3.4e+02; worst alternative miss real 3.6e-15, complex 4.4e-15, quaternion 1.1e-14, octonion 5.7e-14, sedenion 1.8e+02; k rescales away at every rung (worst 1.4e-14)
+PASS N3 sedenions grow extra walls; norms stop multiplying: |lift(a) lift(b)| = |lift(a)||lift(b)| to 1e-9 up to octonions (sedenion miss 19.41); lift e1 + e10 times a nonzero lift gives 0, so two values off the wall compose onto the wall -1/k
+PASS N4 2D rungs: the wall is a point, a light cone or a line: grid points of the lift plane on the wall: {'complex (i^2=-1)': 1, 'split-complex (j^2=+1)': 1201, 'dual (e^2=0)': 601} (point, two crossing lines, one line)
+PASS N5 lift commutator k^2[A,B] is the cross product; a quaternion product is -dot + cross: rotation-generator lifts: worst miss 3.6e-15; pure quaternions pq = -p.q + p x q and lift commutator 2k^2 (p x q): worst miss 7.1e-15
+PASS N2 quaternion values give the half turn: direction turned by [60.0, 90.0, 180.0] deg for lift angle 60/90/180; value at 2pi [-2.0, 0.0, 0.0, 0.0], at 4pi [0.0, -0.0, -0.0, -0.0]
+PASS S1 2x2 lift: half turn, round the wall, 2-to-1 from the law: |det lift| >= 1.000 on 0..4pi; sigma_x turns by theta; lift -I at 2pi (value -2I/k), I at 4pi; conjugation is an automorphism and L, -L act alike (50 random pairs)
+PASS S2 3x3 vector values: no half turn: R(2pi) = I, value 0 again after one full turn
+PASS T1 (I+kA)x(I+kB) = I + k[(AxI) o (IxB)]: 100 random 2x2 with 3x3, worst miss 1.0e-14; the parts commute and their product is A x B
+PASS T2 L x L leaves the singlet alone, and only it: 100 random SU(2) turns; states left alone by every L x L: 1
+PASS T3 invariance + linear readout give -cos; local hidden rotation caps at 2: E matrix on axes = -I; E(a,b) = -a.b to 4.4e-16; CHSH quantum 2.8284, local hidden rotation 2.0000 (its E at 45 deg -0.500 vs -cos -0.707)
+PASS T4 joining never entangles; a joint value does: operator Schmidt rank: joined lift 1, exp(-i pi/4 ZxZ) 2; it turns |++> into a state with Schmidt weights [0.707, 0.707]
+PASS G1 dial K = diag(1,-1,-1,-1): the law's symmetries A -> PAP^T are the Lorentz group: 50 random boosts and turns keep both K and the law; a stretch (not Lorentz) breaks the law by 10.15
+PASS G2 all five 4x4 signatures give a lawful dial: associative with lift I + KA: {'(0,4)': True, '(1,3)': True, '(2,2)': True, '(3,1)': True, '(4,0)': True}
+PASS G3 2x2 Hermitian values: det has one time and n+1 space directions: signatures {'real (2x2 symmetric)': (1, 2), 'complex (2x2 Hermitian)': (1, 3), 'quaternion (2x2 Hermitian)': (1, 5), 'octonion (2x2 Hermitian)': (1, 9)}; quaternion det checked as a 4x4 complex det (worst miss 9.9e-14); the octonion line is the formula only
+PASS G4 the wall on Hermitian 2x2 values is a light cone, apex at the scalar wall -1/k: det of a Hermitian lift tI + x.sigma is t^2 - |x|^2 (worst miss 4.4e-15), so the wall is exactly the cone; 200 points on (1 + kt)^2 = k^2|x|^2 all have det(I + kX) = 0 (worst 1.6e-15)
+PASS G5 SL(2,C) covers the Lorentz group 2-to-1; turns keep the law's product, boosts move it: 50 random L: L M L^dag keeps det, L and -L give the same Lorentz map; product kept by turns (miss 4.2e-15), not by a boost (miss 8.22)
+PASS F1 a commutativity dial between rungs: associative only at the ends; the bracket alone rescales away: cross term scaled by t in [-1.5, 1.5]: the law is associative only at t = [np.float64(-1.0), np.float64(1.0)] (worst miss at t = 0.5: 19.22); bracket with t = 0.37 is the t = 1 bracket rescaled
+PASS D1 the s-dial: associative, commutative, norm of the lift multiplies, inverse -a conj(u)/N(u): 25 values of s in [-3, 3], 40 tries each, worst miss 6.8e-13
+PASS D2 wall: point (s<0), line (s=0), light cone through -1/k with slopes +-1/sqrt(s) (s>0): grid points on the wall: s=-1 1, s=0 401 (a full line); points on the two lines (1 + kx) = +-k sqrt(s) y all have norm 0 for s = 0.25, 1, 4
+PASS D3 k and s are two separate dials; each rescales to its sign: y -> y/c carries the law with s onto the law with c^2 s (50 tries); directions of non-invertible lifts: {'s=-1': 0, 's=0': 2, 's=+1': 4} (none, one line, two lines), so the three laws are different
+PASS D4 slopes compose by (v1+v2)/(1+s v1 v2): Galileo at s=0, Einstein at s=1 (speed limit 1), turning at s<0: worst miss 1.6e-09; adding 0.3 ten times: s=0 gives 3.00, s=1 gives 0.9959 (stays below 1), s=-1 gives -0.231 (a tangent, wraps round)
+PASS D5 the s = +1 plane is the (t, z) slice of round 2's values; its two lines are a slice of the light cone: tI + z sigma_z composes exactly like t + z eps with eps^2 = +1, and det(I + kX) is the split norm (worst miss 1.8e-15)
+PASS D6 a boost is the law on both sides, A o X o A^dag: it keeps the wall, moves 0 along the hyperboloid of radius 1/k: lift of A o X o A^dag is L M L^dag (worst miss 1.2e-13); 0 goes to a value whose lift has det 1, i.e. (1 + kt)^2 - k^2|x|^2 = 1 (worst miss 2.8e-14), inside the future cone; two boosts in a row are one; a turn leaves 0 fixed
+PASS E1 real readouts pick s > 0: only split-complex numbers are formally real: (trace form positive, some a^2 + b^2 = 0 with a, b not 0) by s: {-1.0: (False, True), 0.0: (False, True), 1.0: (True, False), 4.0: (True, False)}
+PASS E2 mixing two lifts on the identity's side stays there only for s >= 0: identity's side convex, by s: {-1.0: False, 0.0: True, 1.0: True} (s < 0: 1 and -1 are joined by a turn, their average 0 is on the wall)
+PASS E3 4D: the identity's side of the wall is convex only for one time direction, (1, 3): convex by signature: {'(1,3)': True, '(2,2)': False, '(3,1)': False, '(4,0)': False}. (4,0) is the quaternion norm: associative, invertible off one point and with the half turn, yet 1 and -1 are joined round the wall
+PASS E4 Hermitian values: the matrix law leaves them, the Jordan law keeps them but loses grouping: matrix law leaves Hermitian by 11.68; Jordan law stays Hermitian (3e-16), not associative (miss 8.02) but power-associative (0e+00)
+PASS E5 the boost map L M L^dag is Jordan's quadratic map P(a)x = 2a.(a.x) - a^2.x: 50 random Hermitian pairs, worst miss 3.2e-15: boosts live in the structure group, turns in the automorphism group
+PASS E6 only complex entries let two systems be read from their parts (local tomography): n = 3: (one system, product of two, joint system) parameters: {'real': (3, 9, 10), 'complex': (4, 16, 16), 'quaternion': (6, 36, 28)}; octonions have no 4x4 joint system at all
+PASS E7 the half turn is there for (1, 2) too: a lift turned by a turns real symmetric values by 2a: value turned by [45.0, 90.0, 180.0] deg for lift angles 22.5/45/90; a full 360 deg turn of values is lift -I
+
+37 of 37 pass
