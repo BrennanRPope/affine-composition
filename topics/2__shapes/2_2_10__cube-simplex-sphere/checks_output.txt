@@ -1,0 +1,15 @@
+[PASS] S1 x1 o_k x2 o_k x3 <= 1  <=>  sum M_k(x_i) <= 1: 20000 points, k = -0.9 ... 3
+[PASS] S2 k=0 corner simplex, k=-1 whole cube: n=3 volume 0.1633 (1/6 = 0.1667) at k=0, 1.0000 at k=-1
+[PASS] S3 diagonal point stays short of the far corner until k = -1: n=2: t(-0.999999)=0.999; n=3: t(-0.999999)=0.990; n=4: t(-0.999999)=0.968
+[PASS] S4 cube -> simplex gives up 2^n - n - 1 corners, the n far faces merge into one: n=2: cube 4 corners/4 faces -> simplex 3/3 (gives up 1 corners); n=3: cube 8 corners/6 faces -> simplex 4/4 (gives up 4 corners); n=4: cube 16 corners/8 faces -> simplex 5/5 (gives up 11 corners); n=8: cube 256 corners/16 faces -> simplex 9/9 (gives up 247 corners)
+[PASS] S5 -1<k<0 bulges like p>1 (convex); k>0 sags like p<1: second differences of the ruler
+[PASS] S6 law ruler never equals a power ruler except k=0, p=1: slopes at 0: 0.215, 0.721, 1.233, 3.909
+[PASS] S7 no k gives the circle; best k misses it by a few percent: best k = -0.845, largest radial miss 1.7% (diagonal match alone needs k = 2-2*sqrt2 = -0.8284)
+   (best k = -0.8450, miss = 0.01697)
+[PASS] S8 law's dimension step is y = m x + b; the sphere's step is curved: second differences: law 3.3e-16, sphere min 2.26e-03
+[PASS] S9 dial moves compose (both dials); composing alone does not single out the law: T(k'->k'') o T(k->k') = T(k->k''); region k maps onto region k'
+[PASS] S10 sqrt maps the corner simplex onto the sphere's corner: 2000 random shares; sum of squared amplitudes = 1
+[PASS] S11 symmetry: cube 2^n n! -> simplex (n+1)! -> sphere O(n): n=2: 8 -> 6; n=3: 48 -> 24; n=4: 384 -> 120
+[PASS] S12 the sphere-matching k runs to the cube as n grows; the miss grows: n=2: k=-0.8284, 2D slice off the circle by 0.0%; n=3: k=-0.8816, 2D slice off the circle by 5.2%; n=4: k=-0.9126, 2D slice off the circle by 9.2%; n=10: k=-0.9749, 2D slice off the circle by 22.1%; n=100: k=-1.0000, 2D slice off the circle by 40.7%
+
+12/12 checks pass

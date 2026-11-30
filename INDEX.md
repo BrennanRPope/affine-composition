@@ -197,6 +197,7 @@ Folder: [topics/2__shapes/](topics/2__shapes/).
 | **2.2.7-S** | Shape directions map | [folder](topics/2__shapes/2_2_7__shape-directions/) · [page](topics/2__shapes/2_2_7__shape-directions/page/index.html) |
 | **2.2.8-S** | Do shapes depend on shapes? Proof bodies order yes, whole laws no | [folder](topics/2__shapes/2_2_8__shape-dependencies/) · not yet published |
 | **2.2.9-S** | Set operations on shapes as a core technique. The fused law is a union of independent slabs at k = −1/M; correlated shapes carry a pair dial; OR, XOR, AND and XNOR are the only commutative associative Boolean operations and sit at k, 2k and their complement mirrors; the e result is cube ∩ corner shape, moved by the ℓp exponent (Mittag-Leffler value) and by k (E(k) = (1 + k)^(1/k) + k/(1 + k), not found in print). | [folder](topics/2__shapes/2_2_9__shape-set-operations/) |
+| **2.2.10-O** | Cube, simplex and sphere on one dial: what each step gives up. Yes, the roundness dial p already slides cube → sphere → cross-polytope; new, the law's own k slides the cube (k = −1, independent axes) to the simplex (k = 0), and the square root bends the simplex into the sphere. Bound: no k gives the sphere (1.7% off in 2D, worse with dimension), since the sphere's dimension step is not affine. | [folder](topics/2__shapes/2_2_10__cube-simplex-sphere/) |
 
 ### 2.3 Coordinates
 

@@ -85,6 +85,7 @@ code	status	path	title	also_at
 2.2.7	S	topics/2__shapes/2_2_7__shape-directions	The shape's directions	
 2.2.8	S	topics/2__shapes/2_2_8__shape-dependencies	Do shapes depend on shapes?	
 2.2.9	S	topics/2__shapes/2_2_9__shape-set-operations	Set operations on shapes, as a core technique	
+2.2.10	O	topics/2__shapes/2_2_10__cube-simplex-sphere	Cube, simplex and sphere on one dial: what each step gives up	
 2.3.1	O	topics/2__shapes/2_3_1__polar-coordinates	Polar coordinates for many dimensions: switching shapes	
 2.3.2	O	topics/2__shapes/2_3_2__polar-recast	Everything we have proved, read in the polar coordinates	
 2.4.1	O	topics/2__shapes/2_4_1__conics	Where every conic section lives in our framework	
