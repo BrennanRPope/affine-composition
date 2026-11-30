@@ -1,0 +1,10 @@
+[PASS] P1 cross-polytope (0,1), sphere (0,2), corner simplex, cube on k=-1 and p->inf, in n = 2, 3, 5: 20000 points each
+[PASS] P2 n axis: each new dimension is y = m s + b (the law): m = 1 + k x^p, b = x^p
+[PASS] P3 k and p move the shape in different directions everywhere tried: smallest/largest singular value: 0.063, 0.107, 0.129, 0.010
+[PASS] P4 on the cube face k = -1 the p axis does nothing: rulers [0.013 0.033 0.083] and [0.001 0.009 0.047]
+[PASS] P5 p moves: x -> x^r everywhere; k moves: start-dependent, don't commute; any loop returns home: k-move commutator 0.0037; loop error 5.6e-16
+[PASS] P6 off (0, 2) no ruler equals x^2 (sphere sits on one line of the space): closest ruler on a grid away from (0,2) is off by 0.0039
+[PASS] P7 off the p = 2 line the sphere miss grows with n (n = 2, 3, 10, 100): p=1: +0.0%, +5.2%, +22.1%, +40.7%; p=1.5: +0.0%, +2.0%, +9.0%, +24.1%; p=3: +0.0%, -2.4%, -10.4%, -26.7%
+[PASS] P8 d = k in 2D (region uses k + d); differs from 3D on: 3D volume share, d=0.5: 0.1720 vs k=0.5: 0.1649
+
+8/8 checks pass
