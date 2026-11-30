@@ -26,6 +26,11 @@ and what Lean link would move it up. No row may use a position, and only open ro
 Apart from the rung, the write-up column says whether the human page is finished (ready) or still rough
 (draft); a Lean proof can be done while its page is rough. A page marked W on the tree must be draft.
 
+Each row also names its branch of the tree (the main branch 0 to 9, listed in docs/TREE.md with a folder
+under topics/), which must be its page's branch or one the page is also at, and may be marked as a
+headline (theorems only). CLAIMS.md opens with the headlines, then lists every row grouped by branch,
+strongest first, then ready write-ups before drafts (Brennan, Nov 30, 2026).
+
     python3 tools/claims.py           # check, and rewrite docs/CLAIMS.md
     python3 tools/claims.py --check   # check, and fail if docs/CLAIMS.md is out of date (CI)
 """
@@ -98,6 +103,18 @@ def load_tree():
     return tree
 
 
+def load_branches():
+    """Main branches from the table in docs/TREE.md, kept only if their folder exists."""
+    branches = {}
+    pat = re.compile(r"^\| \*\*(\d)\*\* \| \*\*(.+?)\*\* \| \[topics/(\d__[^/]+)/\]")
+    with open(os.path.join(ROOT, "docs", "TREE.md"), encoding="utf-8") as f:
+        for line in f:
+            m = pat.match(line)
+            if m and os.path.isdir(os.path.join(ROOT, "topics", m.group(3))) and m.group(3).startswith(m.group(1) + "__"):
+                branches[m.group(1)] = m.group(2)
+    return branches
+
+
 def load_framework():
     paths = set()
     with open(os.path.join(ROOT, "tools", "checks_framework.txt"), encoding="utf-8") as f:
@@ -120,7 +137,7 @@ def lean_ok(entry, theorems):
     return entry in theorems
 
 
-def validate(rows, theorems, tree):
+def validate(rows, theorems, tree, branches):
     errors = []
     seen = set()
     positions = set()
@@ -156,6 +173,17 @@ def validate(rows, theorems, tree):
         for d in r["depends"].split():
             if d not in seen:
                 errors.append(f"{cid}: depends on {d}, which is not defined above it")
+        b = r.get("branch", "")
+        if b not in branches:
+            errors.append(f"{cid}: branch {b!r} is not a main branch of docs/TREE.md with a folder under topics/")
+        elif r["page"] in tree:
+            on_page = {r["page"].split(".")[0]} | {a.strip().split(".")[0] for a in tree[r["page"]]["also_at"].split(",") if a.strip()}
+            if b not in on_page:
+                errors.append(f"{cid}: branch {b} is not the branch of its page {r['page']} or one it is also at")
+        if r.get("headline", "") not in ("", "yes"):
+            errors.append(f"{cid}: headline must be yes or empty")
+        elif r.get("headline") == "yes" and (r["kind"] == "position" or r["evidence"] != "proven"):
+            errors.append(f"{cid}: only a theorem can be a headline")
         if r["kind"] == "position":
             if not r.get("proved", "").strip() or not r.get("promote", "").strip():
                 errors.append(f"{cid}: a position needs its proved and promote notes")
@@ -181,7 +209,7 @@ def cell(s):
     return s.replace("|", "\\|")
 
 
-def render(all_rows, tree, framework):
+def render(all_rows, tree, framework, branches):
     rows = [r for r in all_rows if r["kind"] != "position"]
     by_id = {r["id"]: r for r in rows}
     children = {r["id"]: [] for r in rows}
@@ -242,6 +270,13 @@ def render(all_rows, tree, framework):
         "here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. "
         "Brennan asked for this on Nov 30, 2026: \"reviewability is king\".\n"
     )
+    heads = [r for r in all_rows if r.get("headline") == "yes"]
+    if heads:
+        out.append("## Headlines\n")
+        out.append("The few theorems to read first, all proved in Lean:\n")
+        for r in heads:
+            out.append(f"- **{r['id']}** {r['claim']}")
+        out.append("")
     out.append("## The ladder\n")
     out.append(
         "Every row sits on one rung, strongest first, so a reader knows how much weight each can bear "
@@ -261,17 +296,28 @@ def render(all_rows, tree, framework):
     )
     out.append("## The table\n")
     out.append(
-        "Every row, sorted by strength first (theorem, checked result, position, open) and then by write-up "
-        "(ready before draft), as Brennan asked on Nov 30, 2026. Each row's full entry is further down; the "
-        "Uses column keeps the links back to the law, and the tree below draws them.\n"
+        "Every row, grouped by branch of the tree, and within a branch sorted by strength (theorem, checked "
+        "result, position, open) and then by write-up (ready before draft), as Brennan asked on Nov 30, 2026, so "
+        "the table can grow branch by branch. Each row's full entry is further down; the Uses column keeps the "
+        "links back to the law, and the tree below draws them.\n"
     )
-    out.append("| Id | Rung | Write-up | Novelty | Claim | Uses |\n|---|---|---|---|---|---|")
-    for t in TIERS:
-        for r in on[t]:
+    rank = {t: i for i, t in enumerate(TIERS)}
+    for code, name in branches.items():
+        here = sorted((r for r in all_rows if r["branch"] == code),
+                      key=lambda r: (rank[tier(r)], wu_order[r["write-up"]]))
+        if not here:
+            continue
+        folder = next(d for d in os.listdir(os.path.join(ROOT, "topics")) if d.startswith(code + "__"))
+        out.append(f"### {code} · [{name}](../topics/{folder}/)\n")
+        out.append("| Id | Rung | Write-up | Novelty | Claim | Uses |\n|---|---|---|---|---|---|")
+        for r in here:
             nov = r["novelty"] + (", bound" if r["kind"] == "bound" else "")
-            out.append(f"| {r['id']} | {t} | {r['write-up']} | {nov} | {cell(short(r['claim'], 120))} | "
+            out.append(f"| {r['id']} | {tier(r)} | {r['write-up']} | {nov} | {cell(short(r['claim'], 120))} | "
                        f"{', '.join(r['depends'].split()) or '–'} |")
-    out.append("")
+        out.append("")
+    empty = [f"{c} {n}" for c, n in branches.items() if not any(r["branch"] == c for r in all_rows)]
+    if empty:
+        out.append(f"No rows yet on: {', '.join(empty)}.\n")
     out.append("## How to review a row\n")
     out.append(
         "1. Read the one sentence, then the Lean statement it names (the names are in "
@@ -384,13 +430,14 @@ def main():
     check = "--check" in sys.argv[1:]
     rows = load_rows()
     tree = load_tree()
-    errors = validate(rows, load_theorems(), tree)
+    branches = load_branches()
+    errors = validate(rows, load_theorems(), tree, branches)
     if errors:
         print("docs/claims.tsv has problems:", file=sys.stderr)
         for e in errors:
             print("  " + e, file=sys.stderr)
         return 1
-    text = render(rows, tree, load_framework())
+    text = render(rows, tree, load_framework(), branches)
     old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
     if check:
         if old != text:

@@ -13,8 +13,8 @@ Guide for reviewers and agents:
 
 ## Start here
 
-- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each, from theorems down to open questions, as a tree from the law
-- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources, proved, promote, write-up)
+- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each: five headline theorems first, then every row grouped by tree branch, strongest first, plus the tree from the law
+- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources, proved, promote, write-up, branch, headline)
 - [README.md](README.md): the idea, from y = mx + b, and where it sits in known mathematics
 - [ASSUMPTIONS.md](ASSUMPTIONS.md): which axioms the Lean library uses, and what Lean can't see
 

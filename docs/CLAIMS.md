@@ -4,6 +4,16 @@
 
 This is the reviewer's way in. It lists what the theory stands on, each in one sentence, each labeled, each pointing to the exact Lean theorem or check script behind it and to the page where the work is told in full. It is kept small on purpose: the README's guiding principle is an idea, not a catalog, so a row goes here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. Brennan asked for this on Nov 30, 2026: "reviewability is king".
 
+## Headlines
+
+The few theorems to read first, all proved in Lean:
+
+- **C01** The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
+- **C02** The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b).
+- **C05** The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines gives the line of a ∘ₖ b, every one keeps the centre −1/k fixed, and the slope is 0 exactly at a = −1/k.
+- **C10** Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
+- **C12** In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = M/r, and full light bending forces γ = 1.
+
 ## The ladder
 
 Every row sits on one rung, strongest first, so a reader knows how much weight each can bear (Brennan, Nov 30, 2026). The rung is worked out from the row's labels, never set by hand. A separate write-up column says whether the page is ready or still a draft; that is about the prose, not the strength, since a Lean proof can be done while its page is rough.
@@ -19,7 +29,9 @@ By novelty: 7 known, 12 known results read through the law, 3 not found in print
 
 ## The table
 
-Every row, sorted by strength first (theorem, checked result, position, open) and then by write-up (ready before draft), as Brennan asked on Nov 30, 2026. Each row's full entry is further down; the Uses column keeps the links back to the law, and the tree below draws them.
+Every row, grouped by branch of the tree, and within a branch sorted by strength (theorem, checked result, position, open) and then by write-up (ready before draft), as Brennan asked on Nov 30, 2026, so the table can grow branch by branch. Each row's full entry is further down; the Uses column keeps the links back to the law, and the tree below draws them.
+
+### 0 · [Trunk: the law](../topics/0__trunk/)
 
 | Id | Rung | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|
@@ -31,24 +43,56 @@ Every row, sorted by strength first (theorem, checked result, position, open) an
 | C06 | theorem | ready | known | Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in the two orders, so for … | C05 |
 | C07 | theorem | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
 | C08 | theorem | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
-| C09 | theorem | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
+| C23 | checked result | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
+
+### 1 · [Dials](../topics/1__dials/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
+| C19 | theorem | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
+| C20 | theorem | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
+
+### 2 · [Shapes](../topics/2__shapes/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
+| C21 | checked result | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
+| C22 | position | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
+
+### 3 · [Quantum](../topics/3__quantum/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
+| C15 | checked result | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
+| C14 | position | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
+
+### 4 · [Gravity, spacetime, time](../topics/4__gravity/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
 | C10 | theorem | ready | reframing | Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the … | C02, C07 |
 | C11 | theorem | ready | reframing | Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one … | C10 |
 | C12 | theorem | ready | reframing | In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = … | C04, C10 |
+| C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
+| C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05 |
+| C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
+
+### 5 · [Fields, matter, heat, flow](../topics/5__fields/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
 | C16 | theorem | ready | reframing | A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and the Doppler factor obeys (D₁D₂)² … | C07, C10 |
 | C17 | theorem | ready | reframing | Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to … | C01, C04 |
 | C18 | theorem | ready | reframing | Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = 1 − s². | C01 |
-| C19 | theorem | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
-| C20 | theorem | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
-| C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
-| C15 | checked result | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
-| C21 | checked result | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
-| C23 | checked result | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
+
+### 9 · [Tools, maps, reviews](../topics/9__reviews/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
+| C09 | theorem | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
 | C24 | checked result | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
-| C14 | position | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
-| C22 | position | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
-| C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05 |
-| C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
+
+No rows yet on: 6 Big open problems, 7 Pure-math branches, 8 Applied fields.
 
 ## How to review a row
 
