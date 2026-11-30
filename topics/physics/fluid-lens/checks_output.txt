@@ -1,0 +1,8 @@
+PASS into out of round trip
+PASS compose matches the law
+PASS wall is refused
+PASS field round trip and swirl check
+PASS vortex crowd circulation is 2pi per vortex
+PASS vortex crowd far field
+PASS churning dial
+7/7 checks pass

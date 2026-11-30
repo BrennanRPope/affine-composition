@@ -70,6 +70,7 @@ The rows below describe the v0.1.0 names.
 | lift ℓₖ | The affine chart x ↦ 1 + kx that turns ∘ₖ into multiplication. | In topology and category theory, lifting a map through a cover or a functor. | v0.1.0 |
 | flip φₖ | The map x ↦ x/(1 + kx) carrying ∘ₖ to ∘₋ₖ (odds ↔ probability). | In algebraic geometry, a flip is a kind of birational surgery (minimal model program). | v0.1.0 |
 | bend | Our word for the logarithm Lₖ of the law (whether to switch to Lₖ is still open). | In general relativity, light bending. | v0.1.0 |
+| fluid lens | The tool in `topics/physics/fluid-lens/`: map a setting into the fluid picture, run ordinary math, map back. | In optics, a fluid (liquid) lens is a variable-focus lens made of liquid. In topology, a lens space L(p, q) is a quotient of the 3-sphere. Neither is meant. | after v0.4.0 |
 
 ## Not collisions, but private names for known things
 

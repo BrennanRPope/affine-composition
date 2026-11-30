@@ -85,3 +85,6 @@ topics/shapes/shape-dial-survey/hb_check.py
 topics/physics/fluid-substrate/check_horizon.py
 topics/physics/fluid-substrate/check_turbulence.py
 topics/physics/fluid-substrate/check_colehopf_2d.py
+topics/physics/fluid-lens/examples.py
+topics/physics/fluid-lens/examples_swirl.py
+topics/physics/fluid-lens/examples_churn.py

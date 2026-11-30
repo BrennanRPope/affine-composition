@@ -35,3 +35,4 @@ topics/framework/semiring-audit/checks.py                        where the proof
 topics/physics/fluid-substrate/check_horizon.py                  sonic horizon at -1/k and the Hawking rate
 topics/physics/fluid-substrate/check_turbulence.py               zero cross term in the law's log coordinate
 topics/physics/fluid-substrate/check_colehopf_2d.py              Cole-Hopf in 2D: swirl as its wall, quantised loops
+topics/physics/fluid-lens/checks.py                              fluid lens: the law's lift, the Cole-Hopf field lens, 2pi vortex crowd, churning dial

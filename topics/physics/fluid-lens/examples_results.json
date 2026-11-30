@@ -1,0 +1,57 @@
+{
+ "A": {
+  "N": [
+   25,
+   50,
+   100,
+   200,
+   300,
+   400
+  ],
+  "truth": [
+   0.1457379306528009,
+   0.36773840759385756,
+   1.0213706584913966,
+   3.5364728599445887,
+   9.35583007174495,
+   22.748890588393337
+  ],
+  "lens": [
+   0.14574856980762774,
+   0.3678757180654641,
+   1.0230983219672618,
+   3.592961598683258,
+   9.645082430422441,
+   23.80702606136009
+  ],
+  "naive": [
+   0.10883617628897722,
+   0.22913174220303992,
+   0.5010157766176818,
+   1.2287950116582795,
+   2.364570617546721,
+   4.045830199885199
+  ],
+  "lens_err": 0.04651371761867917,
+  "naive_err": 0.8221526371070854,
+  "truth_noise": 0.025643952776440056
+ },
+ "B1": {
+  "dial": -10.0,
+  "max_err": 6.627795690050675e-08,
+  "max_u": 1.3647214411165638
+ },
+ "B2": {
+  "shares": {
+   "no swirl": 3.364246011232185e-32,
+   "no swirl accepted": true,
+   "plus one swirl": 0.06680521158591893,
+   "plus one swirl accepted": false,
+   "plus one swirl message": "6.7% of this flow is swirl; one real lift can't carry it (use the vortex layer)",
+   "mostly swirl": 0.8777019712382299,
+   "mostly swirl accepted": false,
+   "mostly swirl message": "87.8% of this flow is swirl; one real lift can't carry it (use the vortex layer)"
+  },
+  "roundtrip_err": 3.315403507286874e-14
+ }
+}

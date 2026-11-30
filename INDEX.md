@@ -11,6 +11,7 @@ Topics sit in six groups under `topics/`. DRAFT on a row means work saved mid-wa
 | Shared Lean library: 3,960 theorems, 183 modules | `lean-library/` | [page](lean-library/PROOF-LIBRARY-PAGE.md) |
 | Mathlib version of the Lean library: the 62 modules of the original library (1,750 theorems) on Mathlib's `PreQuasiregular`, plus the proof-complexity study. Built by CI | `lean-library-mathlib/` | see `PORT-NOTES.md` |
 | DRAFT: Mathlib candidates. The Tate curve over R⟦q⟧: c₄ = E₄, c₆ = −E₆, Δ = q · unit, split multiplicative reduction over k⸨q⸩, and E₄, E₆, Δ equal to the q-expansions of Mathlib's modular forms. Known mathematics; not yet sent to Mathlib. 41 theorems, built by CI | `lean-library-mathlib/MathlibCandidates/` | `MathlibCandidates` |
+| Fluid lens: a tool that treats a setting as a fluid, runs ordinary math there and translates back, in four layers with the same three steps (into, run, out_of). Things that compose by the law average from two numbers; swirl-free flows go through the Cole–Hopf move (a shock by plain heat flow, 7×10⁻⁸); swirl rides on a crowd of 2π vortices (0.8% off a Lamb–Oseen vortex with 1,600), but moving them is not linear; a churning dial settles to one smooth dial like 1/√L unless it churns at every scale or local walls open. Known mathematics packaged as a tool. 7 light checks in CI | `topics/physics/fluid-lens/` | [write-up](topics/physics/fluid-lens/README.md) |
 
 ## Framework: the law and its dials
 
