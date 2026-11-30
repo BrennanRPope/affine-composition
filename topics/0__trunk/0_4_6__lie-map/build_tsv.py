@@ -24,6 +24,7 @@ ST = "topics/4__gravity/4_5_3__string-theory/README.md"
 DEP = "topics/9__reviews/9_5_1__dependency-map/README.md"
 SU3 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt"
 EX = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_output.txt"
+EX8 = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_e8_output.txt"
 
 SPHERE = (R36, "all of SO(n-1) on the sphere S^(n-1)")
 CAYLEY_OK = (P45R, "it works for the rotation, unitary and symplectic groups")
@@ -68,16 +69,18 @@ r("D5", "compact", "D", 5, "so(10)", "T", [(R36, "S^10: 45 (SO(10) has 45)"), (R
   note="the law on a 10-sphere: SO(10) with one Standard Model generation")
 for n in range(6, 9):
     r(f"D{n}", "compact", "D", n, f"so({2*n})", "Tp", [SPHERE], note="sphere result, not run at this size")
-r("G2", "compact", "G", 2, "G2", "N", [(P45, "but not an automorphism (outside G2)"), (P45, "G2 miss grows like k^3"),
-  (R36, "octonion product's own symmetries: 14 (G2)")], note="the law misses G2 at order k^3 and doesn't see the octonions")
+r("G2", "compact", "G", 2, "G2", "T", [(P45, "but not an automorphism (outside G2)"), (P45, "G2 miss grows like k^3"),
+  (R36, "octonion product's own symmetries: 14 (G2)"), (EX8, "dims 14, 52, 78, 133, 248 = G2, F4, E6, E7, E8")],
+  note="the law on the octonions misses G2 at order k^3 (a bound kept); stacked twice (law on a line acting on binary cubics, plus the law on a line) it gives G2(2) (0.4.7 round 2)")
 r("F4", "compact", "F", 4, "F4", "T", [(EX, "dims 3, 8, 21, 52 = so3, su3, sp3, F4"), (EX, "an F4 move applied to b")],
   note="the law's automorphisms on the Albert algebra; where the law stops grouping its miss is an F4 turn (0.4.7)")
 r("E6", "compact", "E", 6, "E6", "T", [(EX, "dims 8, 16, 35, 78 = sl3(R), sl3(C), su*(6), E6"), (EX, "su*(6), E6(-26)")],
   note="the symmetries of the law's wall N(1 + ka) = 0 on the Albert algebra, real form E6(-26) (0.4.7)")
 r("E7", "compact", "E", 7, "E7", "T", [(EX, "close into dims 21, 35, 66, 133")],
   note="shift + multiply + the law's undo generate the conformal algebra E7(-25) of the Albert algebra (0.4.7)")
-r("E8", "compact", "E", 8, "E8", "B", [(ES, "exact E8 root system"), (PB, "45 + 15 + 60 + 64 + 64"), EXC_FAIL],
-  note="roots built and split under SO(10)xSU(4); the law itself never acts on e8")
+r("E8", "compact", "E", 8, "E8", "T", [(ES, "exact E8 root system"), (PB, "45 + 15 + 60 + 64 + 64"), EXC_FAIL,
+  (EX8, "dims 14, 52, 78, 133, 248 = G2, F4, E6, E7, E8"), (EX8, "112 noncompact, 136 compact")],
+  note="the law stacked twice: E7 (the law's moves on the Albert algebra) on the wall's 56 cubic polynomials, plus the law on a line, joined by Jacobi: E8(-24) (0.4.7 round 2)")
 
 # real forms that matter for physics
 r("sl2R", "forms", "A1 split", 1, "sl(2,R) = so(2,1) = sp(2,R)", "T", [(GL, "theorem br_jacobi"), (P45, "so(1,2) -> SO(1,2) (boosts included)"),

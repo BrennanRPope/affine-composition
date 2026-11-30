@@ -6,21 +6,25 @@ Brennan, Nov 30: "I want to understand where my law ... is missing ... if we jus
 then "let's start a couple threads on the pieces that we know we haven't touched." This page takes the exceptionals;
 SU(3) is [0.4.5.1](../0_4_5__law-across-lie-families/0_4_5_1__su3/README.md), and the map of all of them is [0.4.6](../0_4_6__lie-map/README.md).
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **29 of 29 pass** (whole script under a
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **29 of 29 pass**, and round 2,
+[`checks_e8.py`](checks_e8.py) → [`checks_e8_output.txt`](checks_e8_output.txt), **8 of 8 pass** (each script under a
 second; numpy). Figures: [`figures.py`](figures.py) (Pillow).
 
 ## The result first
 
-**The law reaches three of the four rows of the magic square, up to and including E7, and stops short of E8.** On 3 × 3
+**The law reaches all four rows of the magic square, E8 included, once it is stacked twice (round 2).** On 3 × 3
 Hermitian octonion matrices (the Albert algebra), the symmetries of the law's wall are E6, the ones that also fix the
-identity are F4, and the law's own moves (shift, multiply) plus its undo a ↦ −a/(1 + k·a) generate E7. The law itself
-stops grouping at this level, even for real matrices, and its miss is exactly an F4 turn. One rung down, on 2 × 2
-values, the same three moves give the conformal group of 4-dimensional spacetime, so(4,2).
+identity are F4, and the law's own moves (shift, multiply) plus its undo a ↦ −a/(1 + k·a) generate E7. Stack once more,
+E7 acting on the wall's cubic polynomials (56 of them) next to the law on a line, and the Jacobi identity has exactly one
+way to join them: a 248-dimensional Lie algebra, E8(−24) (section 6). The law itself stops grouping at the 3 × 3 level,
+even for real matrices, and its miss is exactly an F4 turn. One rung down, on 2 × 2 values, the same three moves give the
+conformal group of 4-dimensional spacetime, so(4,2).
 
 ![fig1](figures/1-magic-square-map.png)
 
-All the Lie algebras on the map are known math (Freudenthal, Tits, Koecher). What is ours is the route: every cell in the
-green rows is computed from the law's own pieces (its wall, its multiplications, its undo), not looked up.
+All the Lie algebras on the map are known math (Freudenthal, Tits, Koecher), and so is the E8 construction (Freudenthal's
+triple systems). What is ours is the route: every cell is computed from the law's own pieces (its wall, its
+multiplications, its undo, and the law on a line), not looked up.
 
 ## The journey
 
@@ -109,12 +113,47 @@ spacetimes) the same check gives 10, 15, 28, 66 (G4): so(3,2), **so(4,2) = su(2,
 spacetime**, so(6,2) and so(10,2). On the way it rebuilds the Lorentz algebras 3, 6, 15, 45 as the 2 × 2 wall keepers,
 octonion case included, which 0.4.4 had only from the determinant formula. On the Albert algebra it gives E7(−25).
 
-### 6. E8: no foothold
+### 6. E8: no foothold (round 1), then stacking the law twice (round 2)
 
-The fourth row (F4, E6, E7, E8 again) is reached here only by Tits' formula der(A) + A₀ ⊗ J₀ + der(J), which reproduces
-all sixteen dimensions up to E8 = 248 once der(J) is taken from D2 (F1). That is a count, not the law. In the literature
-E8 acts "quasi-conformally" on a 57-dimensional space built from two copies of the Albert algebra and two numbers (a
-Freudenthal triple system); nothing on this page reaches it.
+Round 1 ended here. The fourth row (F4, E6, E7, E8 again) was reached only by Tits' formula der(A) + A₀ ⊗ J₀ + der(J),
+which reproduces all sixteen dimensions up to E8 = 248 once der(J) is taken from D2 (F1). That is a count, not the law,
+and this page said "E8 has no foothold".
+
+Brennan didn't accept that ("I still don't understand why we can't use the law there. I don't think that's correct"),
+and he was right. Round 2 ([`checks_e8.py`](checks_e8.py)) stacks the law twice:
+
+1. **Level one, the law on J.** Round 1's E7 (the law's shift, multiply and undo on the Albert algebra) moves points, so it
+   also moves functions of points. Take the functions the wall is made of: the constant 1, the linear functions ⟨a, x⟩,
+   the quadratic ⟨b, x#⟩ (x# is the adjoint, with x·x# = N(x)·1) and the norm N(x) itself, whose zero set N(1 + kx) = 0
+   is the wall. That is 1 + 27 + 27 + 1 = 56 functions. The law's moves keep that span once each function is weighted
+   by one fitted power of the move's volume change (H1, one weight per number system), and they act faithfully: 133
+   independent matrices on 56 functions (H2, H3). Exactly one bilinear form is kept by every move, and it is
+   antisymmetric, a symplectic form (H4).
+2. **Level two, the law on a line.** On a single number the law's shift, multiply and undo are sl2, the Möbius maps
+   (section 5). Let it act on a 2-dimensional space with its own symplectic form.
+3. **The join.** Put E7 + sl2 + (56 × 2) side by side, 133 + 3 + 112 = 248 dimensions. The bracket of two elements of
+   56 × 2 must land back in E7 + sl2, and the only maps available are the two invariant pairings (the moment maps of the
+   two symplectic forms). That leaves one free ratio between them. Jacobi on three elements of 56 × 2 is linear in that
+   ratio, so it either has a solution or it doesn't.
+
+It does. For every row the ratio exists (H5), the full Jacobi identity holds on random triples of the whole 248-dimensional
+algebra to 10⁻¹⁴ (H6), and the invariant form is nondegenerate with 112 noncompact and 136 compact directions, the real
+form **E8(−24)** (H7). The compact part, 136 = 133 + 3, is E7 plus su(2): the law's two levels.
+
+![fig6](figures/6-e8-by-stacking.png)
+
+The same stack runs down the whole column. With J = h3(R), h3(C), h3(H) the wall's polynomials are 14, 20, 32 functions and
+the stack gives F4, E6, E7 (52, 78, 133), the fourth row of the magic square from the bottom up. With J the real line and
+N(x) = x³ (the law's wall on one number, counted three times) the polynomials are the 4 binary cubics and the stack gives
+G2 (14). The real forms come out as G2(2), F4(4), E6(2), E7(−5), E8(−24), all the "quaternionic" ones (H7).
+
+**It is not automatic.** The control (H8) does the same stack with the law on a line acting on binary quintics, 6
+functions instead of 4: no ratio satisfies Jacobi (best miss 0.14, against 10⁻¹⁶ for the cubics). What closes is
+specifically the wall's cubic, the degree-3 norm whose zero set is the law's wall.
+
+**What the law does not do here.** The two levels are the law; the join between them is not. Its bracket is the standard
+moment-map pairing, and Jacobi picks the ratio. So the honest statement is: the law's moves, used twice, supply every
+piece of E8, and Jacobi glues them in exactly one way.
 
 ## Is anything here a lead?
 
@@ -123,6 +162,10 @@ Freudenthal triple system); nothing on this page reaches it.
   group of the 10-dimensional spacetime the levels page found. It also ties the conformal group so(4,2) of our own spacetime, a hole on the [Lie map](../0_4_6__lie-map/README.md). Testable next: does the dial k mean anything there (moving
   the pole of the undo is a translation, so on its own probably not), and does the quasi-conformal step to E8 have a
   law-shaped generator. The structure itself is Koecher's; only the reading "the inversion is the law's undo" is ours.
+- **Yes, the follow-up landed: the law stacked twice reaches E8(−24)** (round 2). Open next: whether the dial k can
+  vary between the two levels (two dials, one per level) and still close, and whether the join's one ratio has a
+  meaning in the law's letters. The construction is Freudenthal's; the reading "both levels are the law's moves, the
+  56 are the polynomials of the law's wall" is ours.
 - **A clean bound: the law stops grouping at the 3 × 3 level for every number system,** and its miss is an F4 (on O)
   derivation. Kept because it says exactly where the law ends.
 - **Not a lead: the Cayley route to the exceptionals** stays closed (0.4.5); this page goes round it, not through it.
@@ -136,7 +179,14 @@ Freudenthal triple system); nothing on this page reaches it.
   in rows 3 and 4 of figure 1 are complex types only.
 - The Albert algebra is built with Jordan's product on octonion matrices; that this is the exceptional Jordan algebra,
   and that F4 = Aut, E6 = norm-keeping maps, E7 = conformal algebra, are the cited theorems, which the checks agree with.
-- E8 and the fourth row are a count (F1), not a construction.
+- Round 1: E8 and the fourth row are a count (F1), not a construction. Round 2 constructs them (checks_e8.py, seed 47):
+  the representation is fitted on random points with one weight λ per number system; the invariant symplectic form is
+  solved from three random elements of the algebra and then checked against every generator (H4); the join's ratio is
+  fitted from four random triples and Jacobi is then checked on fresh random triples of the whole algebra (H6), not
+  proved. Dimensions of the stacked algebras are counted by construction (133 + 3 + 112); that it is simple, and so E8,
+  rests on the invariant form being nondegenerate (H7) and on the cited classification of real forms by their signature.
+- The join's bracket is the moment-map pairing chosen by hand (the only invariant maps available); the law does not
+  supply it. The control H8 shows the choice does not force closure.
 
 ## Known vs new
 
@@ -149,6 +199,9 @@ Freudenthal triple system); nothing on this page reaches it.
 | Law's inverse = quasi-inverse | Known: Jacobson 1945 (circle operation), McCrimmon (Jordan quasi-inverse) |
 | The law's associativity miss is k² × an inner derivation (F4 on O); on O it is k² × the associator | Identity known (trivial); reading as the law's bound new framing |
 | The law's undo is the inversion that, with shift and multiply, generates E7 | New framing of Koecher's construction; not found stated this way |
+| E8 = e7 + sl2 + 56 ⊗ 2, and the series G2, F4, E6, E7, E8 from a symplectic 4, 14, 20, 32, 56 through Freudenthal triple systems; the 56 as cubic polynomials 1, ⟨a,x⟩, ⟨b,x#⟩, N(x) | Known: Freudenthal 1954 (*Beziehungen der E7 und E8 zur Oktavenebene*); Faulkner 1971 (Lie algebras from ternary algebras); Landsberg and Manivel 2001 and 2006 (sub-exceptional series); Günaydin, Koepsell and Nicolai 2001 (E8(−24) quasi-conformal) |
+| Binary cubics close (G2), binary quintics don't | Expected from the theory of symplectic triple systems (Faulkner 1971; Yamaguti and Asano 1975); here only a numeric control, not checked against a stated theorem |
+| Both levels of the E8 stack are the law's own moves (law on J, law on a line), and the 56 is the space of the law's wall polynomials | New framing; not found stated this way |
 
 ## Name clashes
 

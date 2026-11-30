@@ -1,0 +1,10 @@
+PASS  H1 the cubic polynomials 1, <a,x>, <b,x#>, N(x) are closed under the law's moves (one weight fits)  (R (x^3): weight 1.5000, h3(R): weight 0.2500, h3(C): weight 0.1667, h3(H): weight 0.1000, h3(O): weight 0.0556)
+PASS  H2 their dimensions are 4, 14, 20, 32, 56
+PASS  H3 the law's moves act faithfully there: 3, 21, 35, 66, 133 = sl2, sp6, su(3,3), so*(12), E7  ([3, 21, 35, 66, 133])
+PASS  H4 each carries exactly one invariant form, and it is symplectic (antisymmetric)  (invariance miss under every move 1e-14, 1e-14, 9e-15, 9e-14, 7e-15)
+PASS  H5 joining with the law on a line closes (Jacobi solvable) with dims 14, 52, 78, 133, 248 = G2, F4, E6, E7, E8  (G2 14 (miss 1e-14), F4 52 (miss 1e-14), E6 78 (miss 1e-14), E7 133 (miss 7e-14), E8 248 (miss 1e-14))
+PASS  H6 full Jacobi on random triples of each stacked algebra, 248-dim E8 included  (G2 1e-14, F4 2e-14, E6 2e-14, E7 2e-13, E8 3e-14)
+PASS  H7 each invariant form is nondegenerate and counts noncompact minus compact = 2, 4, 2, -5, -24: G2(2), F4(4), E6(2), E7(-5), E8(-24), the quaternionic real forms; E8(-24) has 112 noncompact, 136 compact  (G2: 8 - 6 (invariance miss 4e-14), F4: 28 - 24 (invariance miss 7e-14), E6: 40 - 38 (invariance miss 1e-13), E7: 64 - 69 (invariance miss 3e-12), E8: 112 - 136 (invariance miss 1e-12))
+PASS  H8 control: binary cubics stack to G2 (14) but binary quintics have no Jacobi solution: the closure is not automatic  (cubic miss 4e-16, quintic best miss 0.14)
+
+8 of 8 checks pass
