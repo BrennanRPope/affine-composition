@@ -34,7 +34,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | Mark | Means | Count now |
 |---|---|---|
 | **W** working | someone is on it now | 0 |
-| **O** open | saved with a named gap; anyone may pick it up | 188 |
+| **O** open | saved with a named gap; anyone may pick it up | 189 |
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
