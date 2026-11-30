@@ -60,10 +60,10 @@ and either its pass count or the reason it failed.
 **Rerun one check.** Name its script. For example, the Boolean lattice, the theory's shape:
 
 ```
-python3 tools/run_checks.py topics/framework/boolean-lattice/checks.py
+python3 tools/run_checks.py topics/0__trunk/0_1_2__boolean-lattice/checks.py
 ```
 
-You should see `PASS  topics/framework/boolean-lattice/checks.py  (0s)  ok (92 pass)` and
+You should see `PASS  topics/0__trunk/0_1_2__boolean-lattice/checks.py  (0s)  ok (92 pass)` and
 `1 of 1 check scripts pass.` The runner compares each run with the script's saved output (`checks_output.txt` next to
 it) and fails if the pass count drops.
 
@@ -81,10 +81,10 @@ runs. Run directly, those scripts can fail with a missing-file error that has no
 | Slow | `python3 tools/run_checks.py --slow-only` | the long numeric runs in [`tools/checks_slow.txt`](../tools/checks_slow.txt), each over about a minute |
 
 Before the research run, build the one data file that is too large to commit, `dist13.json` (15 MB), which
-`topics/framework/new-ties/checks13.py` reads. It takes about 3 minutes, and CI does the same before its research run:
+`topics/1__dials/1_1_5__new-ties/checks13.py` reads. It takes about 3 minutes, and CI does the same before its research run:
 
 ```
-(cd topics/framework/new-ties && python3 dist13.py 1000000 4)
+(cd topics/1__dials/1_1_5__new-ties && python3 dist13.py 1000000 4)
 ```
 
 `--list` prints which scripts a run would check without running them, and `--jobs N` sets how many run at once.
@@ -131,7 +131,7 @@ and fails on anything else. These three need the build first, because they read 
 
 Three things build against Mathlib, all on the same pinned Lean and Mathlib versions: the Mathlib version of the
 library ([`lean-library-mathlib/`](../lean-library-mathlib/PORT-NOTES.md)), the Mathlib map
-([`topics/reviews/mathlib-map/`](../topics/reviews/mathlib-map/README.md)) and the one topic file that imports Mathlib.
+([`topics/9__reviews/9_1_4__mathlib-map/`](../topics/9__reviews/9_1_4__mathlib-map/README.md)) and the one topic file that imports Mathlib.
 They need elan (step 3) and a few GB of disk for Mathlib's prebuilt cache.
 
 ```
@@ -141,7 +141,7 @@ lake build
 lake env lean Check.lean  # axioms and sorry
 python3 tools/port_notes.py
 lake env lean tools/CheckNames.lean
-cd ../topics/reviews/mathlib-map
+cd ../topics/9__reviews/9_1_4__mathlib-map
 lake exe cache get && lake build && lake env lean Check.lean
 ```
 

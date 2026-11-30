@@ -1,4 +1,6 @@
-# Mathlib candidates (DRAFT)
+# Mathlib candidates
+
+**Tree [9.1.3-O](../../docs/TREE.md)** · open · 9 Tools, maps, reviews › 9.1 Lean library and Mathlib
 
 Files written in Mathlib's own style, meant to be offered to Mathlib once the theory is further
 along. Nothing here has been sent anywhere: no Mathlib pull request is planned yet (Brennan,
@@ -8,7 +10,7 @@ axiom beyond Lean's three standard ones.
 
 ## The Tate curve (Nov 27, 2026)
 
-Asked for by Brennan after the FLT tracking work ([`topics/big-problems/flt-tracking/`](../../topics/big-problems/flt-tracking/)):
+Asked for by Brennan after the FLT tracking work ([`topics/6__big-problems/6_5_2__flt-tracking/`](../../topics/6__big-problems/6_5_2__flt-tracking/)):
 the Tate curve was the one lead there that Mathlib had no definitions for.
 
 | File | What is proved |
@@ -58,7 +60,7 @@ merged before either goes to Mathlib.
 - Tate's uniformisation `K^×/q^ℤ ≅ E_q(K)`.
 - Where the circle operation meets this: at `q = 0` the curve is the node, whose smooth points
   form the multiplicative group with chord law the circle operation ∘₁ (`FLTLeads/SplitNode.lean`
-  in `topics/big-problems/flt-tracking/lean/`). The Tate curve deforms that group into `K^×/q^ℤ`. Stating this
+  in `topics/6__big-problems/6_5_2__flt-tracking/lean/`). The Tate curve deforms that group into `K^×/q^ℤ`. Stating this
   needs the uniformisation, so it stays a lead.
 
 ## Build

@@ -14,7 +14,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 HEAD = re.compile(r"^#{1,6}\s.*assumption", re.I | re.M)
 
-files = sorted(p for p in (ROOT / "topics").rglob("README.md") if "lean" not in p.parent.parts)
+# topics/<branch>/README.md is a branch's list of pages, not a write-up.
+files = sorted(p for p in (ROOT / "topics").rglob("README.md")
+               if "lean" not in p.parent.parts and p.parent.parent != ROOT / "topics")
 missing = [p for p in files if not HEAD.search(p.read_text(errors="replace"))]
 print(f"{len(files) - len(missing)} of {len(files)} topic write-ups have an Assumptions section.")
 for p in missing:

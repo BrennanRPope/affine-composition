@@ -1,0 +1,8 @@
+PASS E1 with supersymmetric partners from 1 TeV the three forces meet at 1.0e16 GeV, 1/α ≈ 26 (strong line 0.6 off at one loop) | M_G = 9.68e+15 GeV, 1/α_G = 26.04, strong line -0.62; known (Amaldi et al. 1991)
+PASS E2 running the meeting value back down predicts α_s(M_Z) = 0.110 against 0.118 measured (one loop; two loops and thresholds are known to move it up) | α_s(M_Z) = 0.1100
+PASS E3 minimal supersymmetric SU(5) antiscreens (b = +3), so gravity can't pin it: the door stays shut for the simplest version | b = 3N − ΣT = 15 − 12 = 3 > 0; same sign rule as ../4_4_1_1__fix-coupling A2
+PASS E4 with extra matter (b < 0) gravity can pin the unified coupling; every b from −1 to −22 works, each with its own gravity strength f | b floor -22.9 (below it the coupling blows up before Planck); f from 0.0032 (b=−1) to 1.686 (b=−22)
+PASS E5 so the door opens only by choosing: the matter content and gravity's strength are two knobs for one target, so 0.019 is traded, not predicted | same lesson as the clock dial in ../../../4_3__newton-g/ (one target, several knobs)
+PASS E6 the chain does reach gravity's weakness: with the one-loop meeting value the proton comes out 0.65 times as heavy and α_G 0.42 times the measured value, from a 7% change in α_s | m_p shrinks ×0.65, α_G ×0.42; a 7% change in α_s at the Z
+
+6 of 6 pass

@@ -2,78 +2,78 @@
 # scripts; the Lean proofs are the core). They run in .github/workflows/slow-checks.yml, started by hand.
 # Each line: a path, then its time (CI run 131 on Nov 27, or a local run where CI had no time yet).
 # A script goes here when it takes more than about a minute; every other check runs on every push.
-topics/shapes/affine-sphere/checks.py  341s
-topics/branches/biology/03-cell/checks.py  1508s
-topics/branches/biology/04-genetics/checks.py  182s
-topics/branches/combinatorics/checks.py  330s
-topics/shapes/conics/checks.py  217s
-topics/branches/consensus/checks.py  343s
-topics/framework/corner-weights/checks.py  114s
-topics/framework/curvature-dial-survey/checks.py  213s
-topics/framework/dial-audit/checks.py  243s
-topics/framework/dial-survey/checks.py  62s
-topics/framework/dial-survey/wall/wall_checks.py  166s
-topics/branches/dynamical-systems/checks.py  314s
-topics/framework/elliptic-modulus/checks.py  65s
-topics/branches/elliptic/rung_test.py  277s
-topics/framework/entropy-knots/checks.py  245s
-topics/framework/entropy-topology/checks.py  171s
-topics/physics/force-reach/new-force/sphere_dials_checks.py  75s
-topics/physics/forces-as-curvature/round13/checks.py  77s
-topics/physics/forces-as-curvature/round14/checks.py  71s
-topics/physics/forces-as-curvature/round15/checks.py  64s
-topics/physics/forces-as-curvature/round16/checks.py  123s
-topics/physics/forces-as-curvature/round17/checks.py  313s
-topics/physics/forces-as-curvature/round24/checks.py  81s local
-topics/physics/forces-as-curvature/round26/checks.py  87s local
-topics/physics/forces-as-curvature/round8/checks.py  105s
-topics/framework/fractional-rungs/e-every-height/e_every_height.py  72s
-topics/framework/fractional-rungs/symbolic_proofs.py  343s
-topics/physics/gr-bridges/checks.py  297s
-topics/physics/gravity-from-theory/spinning-river/checks.py  2971s
-topics/branches/hat-primes/checks.py  416s
-topics/framework/height-flow/horn_invariants.py  233s
-topics/physics/holographic-entropy-cube/checks2.py  69s
-topics/shapes/hypersphere/division-algebras/magic/checks_magic.py  86s
-topics/shapes/hypersphere/division-algebras/magic/checks_misalign.py  130s
-topics/shapes/hypersphere/division-algebras/magic/order2/checks_order2.py  303s
-topics/shapes/hypersphere/division-algebras/magic/twobody2/checks_kinetic.py  2813s
-topics/shapes/hypersphere/division-algebras/magic/twobody2/checks_mixed2.py  265s
-topics/shapes/hypersphere/division-algebras/magic/twobody2/checks_static.py  62s
-topics/shapes/hypersphere/division-algebras/magic/twobody2/checks_twobody2.py  181s
-topics/shapes/hypersphere/orbits/checks_orbits.py  68s
-topics/big-problems/klein-flow/checks.py  127s
-topics/big-problems/klein-flow/periodic-box/checks.py  269s
-topics/physics/lee-yang/checks.py  123s
-topics/framework/new-ties/checks11.py  177s
-topics/framework/new-ties/checks12.py  run alone, 11.4 GB
-topics/framework/new-ties/checks17.py  71s
-topics/framework/new-ties/checks18.py  71s
-topics/framework/new-ties/checks19.py  472s
-topics/framework/new-ties/checks20.py  319s
-topics/physics/physics-bridges/checks.py  98-270s local
-topics/framework/pi/constants_hunt.py  79s
-topics/physics/precession/checks.py  86s
-topics/physics/probability-entanglement/checks2.py  89s
-topics/branches/q-across/flow_check.py  72s
-topics/big-problems/riemann/checks.py  407s
-topics/shapes/shape-dial-survey/checks.py  316s
-topics/shapes/shape-dial-survey/even_p_check.py  111s
-topics/shapes/shape-dial-survey/even_p_proof_check.py  over 150s local
-topics/shapes/shape-dial-survey/general_p_far.py  474s
-topics/shapes/shape-dial-survey/hb_check.py  over 150s local
-topics/shapes/shape-dial-survey/interlace_check.py  105s
-topics/shapes/shape-dial-survey/lobe_law_check.py  430s
-topics/shapes/shape-dial-survey/new_laws.py  89s
-topics/shapes/shape-dial-survey/p3_certificate.py  603s
-topics/shapes/shape-dial-survey/pendulum_leeyang_check.py  96s local
-topics/shapes/shape-dial-survey/proof_checks.py  93s
-topics/shapes/shape-dial-survey/strip_check.py  120s
-topics/shapes/simplex/checks.py  150s
-topics/framework/size-dial-residual/checks.py  1741s
-topics/physics/solitons-rungs/checks.py  62s
-topics/physics/spin-i-tie/clock-test/checks.py  133s local
-topics/branches/topology/checks.py  61s
-topics/physics/tunnelling/rewind_checks.py  317s
-topics/shapes/wall-shapes/checks.py  222s
-topics/physics/why-i/dial-map/checks.py  76s
+topics/2__shapes/2_1_4__affine-sphere/checks.py  341s
+topics/8__applied/8_2__biology/8_2_3__03-cell/checks.py  1508s
+topics/8__applied/8_2__biology/8_2_4__04-genetics/checks.py  182s
+topics/7__pure-math/7_5_1__combinatorics/checks.py  330s
+topics/2__shapes/2_4_1__conics/checks.py  217s
+topics/8__applied/8_4_5__consensus/checks.py  343s
+topics/1__dials/1_4_3__corner-weights/checks.py  114s
+topics/1__dials/1_3_1__curvature-dial-survey/checks.py  213s
+topics/1__dials/1_1_3__dial-audit/checks.py  243s
+topics/1__dials/1_1_4__dial-survey/checks.py  62s
+topics/1__dials/1_1_4__dial-survey/1_1_4_1__wall/wall_checks.py  166s
+topics/7__pure-math/7_2_6__dynamical-systems/checks.py  314s
+topics/1__dials/1_3_2__elliptic-modulus/checks.py  65s
+topics/7__pure-math/7_4_2__elliptic/rung_test.py  277s
+topics/1__dials/1_8_1__entropy-knots/checks.py  245s
+topics/1__dials/1_8_2__entropy-topology/checks.py  171s
+topics/5__fields/5_1_2__force-reach/5_1_2_2__new-force/sphere_dials_checks.py  75s
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_9__round13/checks.py  77s
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_10__round14/checks.py  71s
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_11__round15/checks.py  64s
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_12__round16/checks.py  123s
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_13__round17/checks.py  313s
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_20__round24/checks.py  81s local
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_22__round26/checks.py  87s local
+topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_4__round8/checks.py  105s
+topics/0__trunk/0_2_2__fractional-rungs/0_2_2_1__e-every-height/e_every_height.py  72s
+topics/0__trunk/0_2_2__fractional-rungs/symbolic_proofs.py  343s
+topics/4__gravity/4_2_2__gr-bridges/checks.py  297s
+topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/checks.py  2971s
+topics/7__pure-math/7_4_3__hat-primes/checks.py  416s
+topics/1__dials/1_7_1__height-flow/horn_invariants.py  233s
+topics/4__gravity/4_5_4__holographic-entropy-cube/checks2.py  69s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/checks_magic.py  86s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/checks_misalign.py  130s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/order2/checks_order2.py  303s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/twobody2/checks_kinetic.py  2813s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/twobody2/checks_mixed2.py  265s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/twobody2/checks_static.py  62s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/twobody2/checks_twobody2.py  181s
+topics/2__shapes/2_1_3__hypersphere/2_1_3_1__orbits/checks_orbits.py  68s
+topics/6__big-problems/6_2_6__klein-flow/checks.py  127s
+topics/6__big-problems/6_2_6__klein-flow/6_2_6_1__periodic-box/checks.py  269s
+topics/5__fields/5_2_3__lee-yang/checks.py  123s
+topics/1__dials/1_1_5__new-ties/checks11.py  177s
+topics/1__dials/1_1_5__new-ties/checks12.py  run alone, 11.4 GB
+topics/1__dials/1_1_5__new-ties/checks17.py  71s
+topics/1__dials/1_1_5__new-ties/checks18.py  71s
+topics/1__dials/1_1_5__new-ties/checks19.py  472s
+topics/1__dials/1_1_5__new-ties/checks20.py  319s
+topics/4__gravity/4_5_2__physics-bridges/checks.py  98-270s local
+topics/0__trunk/0_3_2__pi/constants_hunt.py  79s
+topics/4__gravity/4_1_3__precession/checks.py  86s
+topics/3__quantum/3_3_2__probability-entanglement/checks2.py  89s
+topics/7__pure-math/7_4_4__q-across/flow_check.py  72s
+topics/6__big-problems/6_1_1__riemann/checks.py  407s
+topics/2__shapes/2_2_5__shape-dial-survey/checks.py  316s
+topics/2__shapes/2_2_5__shape-dial-survey/even_p_check.py  111s
+topics/2__shapes/2_2_5__shape-dial-survey/even_p_proof_check.py  over 150s local
+topics/2__shapes/2_2_5__shape-dial-survey/general_p_far.py  474s
+topics/2__shapes/2_2_5__shape-dial-survey/hb_check.py  over 150s local
+topics/2__shapes/2_2_5__shape-dial-survey/interlace_check.py  105s
+topics/2__shapes/2_2_5__shape-dial-survey/lobe_law_check.py  430s
+topics/2__shapes/2_2_5__shape-dial-survey/new_laws.py  89s
+topics/2__shapes/2_2_5__shape-dial-survey/p3_certificate.py  603s
+topics/2__shapes/2_2_5__shape-dial-survey/pendulum_leeyang_check.py  96s local
+topics/2__shapes/2_2_5__shape-dial-survey/proof_checks.py  93s
+topics/2__shapes/2_2_5__shape-dial-survey/strip_check.py  120s
+topics/2__shapes/2_1_2__simplex/checks.py  150s
+topics/1__dials/1_2_4__size-dial-residual/checks.py  1741s
+topics/5__fields/5_4_1__solitons-rungs/checks.py  62s
+topics/3__quantum/3_2__spin-i-tie/3_2_2__clock-test/checks.py  133s local
+topics/7__pure-math/7_3_1__topology/checks.py  61s
+topics/3__quantum/3_5_3__tunnelling/rewind_checks.py  317s
+topics/2__shapes/2_4_2__wall-shapes/checks.py  222s
+topics/3__quantum/3_1__why-i/3_1_4__dial-map/checks.py  76s

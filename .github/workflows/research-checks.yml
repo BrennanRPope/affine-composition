@@ -39,10 +39,10 @@ jobs:
 
       - name: Rebuild data files too large to commit (new-ties dist13.json, 15 MB, read by checks13.py)
         # About 3 minutes on 4 cores, only in the part that runs checks13.py. The repo keeps
-        # dist13_summary.json; topics/framework/new-ties/.gitignore keeps the full file out.
+        # dist13_summary.json; topics/1__dials/1_1_5__new-ties/.gitignore keeps the full file out.
         run: |
-          if python tools/run_checks.py --research --shard ${{ matrix.shard }}/3 --list | grep -qx 'topics/framework/new-ties/checks13.py'; then
-            cd topics/framework/new-ties && python dist13.py 1000000 4
+          if python tools/run_checks.py --research --shard ${{ matrix.shard }}/3 --list | grep -qx 'topics/1__dials/1_1_5__new-ties/checks13.py'; then
+            cd topics/1__dials/1_1_5__new-ties && python dist13.py 1000000 4
           else
             echo "checks13.py is not in this part; nothing to rebuild"
           fi

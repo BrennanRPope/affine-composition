@@ -3,5 +3,5 @@
 # run_checks.py reports these as SKIP while the module can't be imported, and runs them once it can.
 # new-ties rounds 5 and 6 use python-flint's ball arithmetic (arb). CI installs it (Brennan said yes on Nov 27), so in CI these run;
 # the entries stay so a local run without python-flint skips them instead of failing.
-topics/framework/new-ties/checks5.py flint
-topics/framework/new-ties/checks6.py flint
+topics/1__dials/1_1_5__new-ties/checks5.py flint
+topics/1__dials/1_1_5__new-ties/checks6.py flint

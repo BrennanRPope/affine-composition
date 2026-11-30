@@ -2,7 +2,7 @@
 # per-script timeout. With one thread each (as every other pooled check has), these four
 # took most of run 46066647703's two hours and the job hit its time limit. No check is
 # skipped or changed. Path, then the script's single-thread time in that run.
-topics/physics/gravity-from-theory/spinning-river/checks.py  2760s
-topics/shapes/hypersphere/division-algebras/magic/twobody2/checks_kinetic.py  2704s
-topics/framework/size-dial-residual/checks.py  1881s
-topics/branches/biology/03-cell/checks.py  1650s
+topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/checks.py  2760s
+topics/2__shapes/2_1_3__hypersphere/division-algebras/magic/twobody2/checks_kinetic.py  2704s
+topics/1__dials/1_2_4__size-dial-residual/checks.py  1881s
+topics/8__applied/8_2__biology/8_2_3__03-cell/checks.py  1650s

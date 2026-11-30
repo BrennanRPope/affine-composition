@@ -1,6 +1,6 @@
 import re,glob,collections,sys
 tsv=[l.split('\t') for l in open('build/theorems.tsv').read().strip().split('\n')]
-order=['FusedAlgebra.Base','FusedAlgebra.Rungs','FusedAlgebra.Cube']
+order=['FusedAlgebra.Lean_0_1__Base','FusedAlgebra.Lean_0_2_1__Rungs','FusedAlgebra.Lean_0_1_2__Cube']
 mods=sorted(set(r[0] for r in tsv), key=lambda m:(order.index(m) if m in order else 9, m))
 docs={}
 for f in glob.glob('FusedAlgebra/**/*.lean', recursive=True):

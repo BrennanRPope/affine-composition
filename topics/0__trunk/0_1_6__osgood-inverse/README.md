@@ -1,0 +1,8 @@
+# Inverse of the Osgood test
+
+**Tree [0.1.6-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+
+- page/index.html: the published page (with figures/row*.png)
+- checks.py: numeric checks (22/22 pass), output in checks_output.txt / checks.json
+- figures.py: draws figures/osgood_inverse.png and the row crops
+- lean/Lean_0_1_6__OsgoodInverse.lean: 53 theorems, core Lean, no sorry, not yet compiled; see its header for how to add it to lean-library

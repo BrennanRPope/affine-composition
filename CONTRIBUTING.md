@@ -16,7 +16,7 @@ in. The [code of conduct](CODE_OF_CONDUCT.md) applies to every part of the proje
 - [Get set up](#get-set-up)
 - [Design principles](#design-principles)
 - [What every change needs](#what-every-change-needs)
-- [What DRAFT means](#what-draft-means)
+- [Tree codes and status marks](#tree-codes-and-status-marks)
 - [How to add a topic](#how-to-add-a-topic)
 - [Checks, saved output and SHA256SUMS](#checks-saved-output-and-sha256sums)
 - [Lean proofs](#lean-proofs)
@@ -85,10 +85,10 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 ### The other design principles (Brennan, Nov 26, 2026)
 
 - **New facts go to the goals.** Try each not-in-print result against quantum gravity and the theory of everything
-  first, then the Millennium problems, and record the outcome in `topics/reviews/new-facts-levers/`.
-- **Look at the dial map first.** For any problem, find the neighbouring work on `topics/framework/dial-map/` before starting.
+  first, then the Millennium problems, and record the outcome in `topics/9__reviews/9_3_4__new-facts-levers/`.
+- **Look at the dial map first.** For any problem, find the neighbouring work on `topics/1__dials/1_1_1__dial-map/` before starting.
 - **Neighbours include Mathlib.** Search Mathlib's Lean proofs, not just papers, for lemmas to depend on or borrow;
-  record useful links in `topics/reviews/mathlib-map/`.
+  record useful links in `topics/9__reviews/9_1_4__mathlib-map/`.
 - **Watch for new dials** in the affine-composition vein, and add any you find to the dial map.
 
 One more rule runs through the whole project: an outcome must be geometric, with a geometric underpinning we're sure
@@ -123,37 +123,44 @@ of, before it counts as a result.
 
 A pull request that is missing one of these can still be opened. Say what is missing and why.
 
-## What DRAFT means
+## Tree codes and status marks
 
-DRAFT at the top of a write-up, or on its row in [INDEX.md](INDEX.md), means one of two things: the work is **still
-being worked on**, or it **holds an open lead** that is worth looking at but not settled. Either way, it has passed its
-own checks but has not been reviewed by anyone outside the project, and nothing in it is claimed as a discovery
-unless it is proved.
+Every page has a code that says where it hangs on the repo's tree, and a mark that says its state
+([docs/TREE.md](docs/TREE.md) has the whole scheme). `3.3.1-O` is main branch 3 (quantum), branch line 3.3 (the Born
+rule), page 1, and it is open. The number never changes; the mark moves:
 
-A settled page drops the DRAFT label, even when its answer is negative (a closed lead is still a finished page).
-INDEX.md lists finished explorations together at the end. Whether a page is settled is the maintainer's call, so a
-pull request may suggest removing DRAFT but should say why.
+- **W** working: someone is on it now.
+- **O** open: saved with a named gap; anyone may pick it up. The page says what's missing.
+- **S** solid: settled, proved in Lean or checked by a framework check, with the geometric underpinning sure.
+- **X** dead end, kept: the road stops here, and the page stays because it marks a bound of the law.
 
-A new topic starts as DRAFT. The title line reads `# DRAFT · <title>`, and the first paragraph after the Names note
-starts with `**DRAFT, <date>.**`.
+These marks replace the old DRAFT label. Nothing on a W or O page is claimed as a discovery unless it is proved, and a
+negative answer is a settled page too (X). Whether a page is S or X is the maintainer's call, so a pull request may
+suggest a new mark but should say why.
+
+A new page starts as W (or O if you stop with a gap named).
 
 ## How to add a topic
 
 A topic is one question, with its answer and its evidence, in one folder.
 
-1. **Pick the group.** Folders sit under `topics/<group>/<topic>/`, where the group is one of `framework` (the law,
-   its dials, the cube, the rungs), `shapes`, `physics`, `big-problems`, `branches` (other fields) or `reviews` (maps,
-   audits, naming, Mathlib). Pages that aren't topics (glossaries, ledgers, plans) go in `docs/`. Look at the dial map
-   and INDEX.md first: the question may belong in an existing topic as a new section.
-2. **Write the README.** Use lowercase words with hyphens for the folder name. A skeleton:
+1. **Pick the branch and the code.** Folders sit under `topics/<branch>/`, one of `0__trunk` (the law), `1__dials`,
+   `2__shapes`, `3__quantum`, `4__gravity`, `5__fields`, `6__big-problems`, `7__pure-math`, `8__applied` or
+   `9__reviews`. Pick the branch line in [docs/TREE.md](docs/TREE.md) and take the next free number on it (or under the
+   page your question grows from); numbers are never reused. Pages that aren't topics (glossaries, ledgers, plans) go
+   in `docs/`. Look at the dial map and INDEX.md first: the question may belong in an existing page as a new section.
+2. **Write the README.** Name the folder with the code in underscores, a double underscore, then lowercase words with
+   hyphens: `3_3_2__my-question`. A Lean file in it is `Lean_3_3_2__MyName.lean`. A skeleton:
 
    ```
-   # DRAFT · <the question, in plain words>
+   # <the question, in plain words>
+
+   **Tree [3.3.2-W](../../../docs/TREE.md)** · working · 3 Quantum › 3.3 Born rule and probability
 
    > **Names:** some words or symbols on this page (...) also mean something else in standard math, physics or
    > computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-   **DRAFT, <date>.** <One paragraph: the verdict first, then what it rests on.>
+   **<date>.** <One paragraph: the verdict first, then what it rests on.>
 
    Checked: <N> checks (`checks.py`, output in `checks_output.txt`)<, M Lean theorems (`lean/<File>.lean`)>.
 
@@ -171,9 +178,10 @@ A topic is one question, with its answer and its evidence, in one folder.
 3. **Add a check script,** `checks.py`, that tests every claim it can, and save its output next to it (see the next
    section).
 4. **Add the pictures** and the script that draws them (`figures.py` by convention).
-5. **List it in INDEX.md,** in its group's table, with DRAFT at the start of the row and a one-line verdict.
+5. **Register it.** Add its row to [docs/TREE.tsv](docs/TREE.tsv) and to its branch line's table in INDEX.md with a
+   one-line verdict, then run `python3 tools/tree.py`.
 6. **Record the novelty.** Known vs new in the README or a row in docs/KNOWN-VS-NEW.md. If anything is marked new,
-   try it against the main goals and add a line to `topics/reviews/new-facts-levers/`.
+   try it against the main goals and add a line to `topics/9__reviews/9_3_4__new-facts-levers/`.
 7. **Keep large generated data out of git** (see [docs/DATA.md](docs/DATA.md)): commit the script that makes it, and a
    small summary file if the checks need one.
 
@@ -190,8 +198,8 @@ instead, as [docs/SETUP.md](docs/SETUP.md) says: some older scripts name the aut
 runner points them at the repo.
 
 ```
-cd topics/<group>/<topic> && python3 checks.py > checks_output.txt && cd -
-python3 tools/run_checks.py topics/<group>/<topic>/checks.py
+cd topics/<branch>/<page> && python3 checks.py > checks_output.txt && cd -
+python3 tools/run_checks.py topics/<branch>/<page>/checks.py
 ```
 
 **Which run it joins.** Every script is in exactly one of three runs. A script named `checks*.py` is a research check
@@ -210,7 +218,7 @@ line, so a reader can confirm the files are the ones the write-up describes. To 
 lists, regenerate the hash for that file** and commit both. Keep the same file order and paths relative to the folder:
 
 ```
-cd topics/<group>/<topic>
+cd topics/<branch>/<page>
 sha256sum README.md checks.py checks_output.txt > SHA256SUMS   # list every file it listed before, plus any new ones
 sha256sum -c SHA256SUMS
 ```
@@ -222,7 +230,7 @@ the figures.
 
 - The library in [`lean-library/`](lean-library/README.md) uses core Lean 4 only (no Mathlib), at the version pinned
   in `lean-library/lean-toolchain`.
-- Put a new file under `lean-library/FusedAlgebra/Topics/`, start it with `import FusedAlgebra.Base` and
+- Put a new file under `lean-library/FusedAlgebra/Topics/`, start it with `import FusedAlgebra.Lean_0_1__Base` and
   `open CircleOp`, and add it to `lean-library/build.sh` and `lean-library/FusedAlgebra.lean`.
 - After `bash lean-library/build.sh` passes, regenerate the theorem list and the ledger and commit what they write:
 
@@ -233,7 +241,7 @@ the figures.
   ```
 
 - Work that needs Mathlib goes in [`lean-library-mathlib/`](lean-library-mathlib/PORTING-GUIDE.md) or the
-  [Mathlib map](topics/reviews/mathlib-map/README.md); CI builds both.
+  [Mathlib map](topics/9__reviews/9_1_4__mathlib-map/README.md); CI builds both.
 - A topic folder may keep its own copy of the Lean file it was first written in; `tools/topic_lean.py` checks that
   those still build.
 
@@ -244,7 +252,7 @@ topic, so the idea can be placed on the dial map and checked against the literat
 what it builds on, what you think is new, and what evidence you have (a proof, a check, a picture). Small additions to
 an existing topic can go straight to a pull request.
 
-A result that holds up gets its own folder as a DRAFT topic. If it could help working mathematicians (a formal check,
+A result that holds up gets its own folder and tree code. If it could help working mathematicians (a formal check,
 a sharp open question, a measurable number, a negative result that saves effort), it may also join the "What's here
 that could help mathematicians" catalogue in the README, with its status and an honest novelty label.
 A lead goes on the README's "Leads worth a first look" only if it clears the five boxes in
@@ -267,8 +275,8 @@ A check that fails on your machine but passes in CI is usually a setup problem: 
   and standard axioms only, ASSUMPTIONS.md and theorems.tsv are current, every topic Lean file still builds, and the
   framework checks pass. If your change touches research or slow checks, run those too
   (`python3 tools/run_checks.py <paths>`) and say so in the pull request.
-- **Commit messages** follow the repo's style: the topic or area, a colon, what changed in plain words, and `(DRAFT)`
-  when the work is still a draft. For example: `boolean-lattice: the Lucas corner weights at n = 5 (DRAFT)`.
+- **Commit messages** follow the repo's style: the topic or area, a colon, what changed in plain words, and the page's tree
+  code and mark when it helps. For example: `boolean-lattice (0.1.2-O): the Lucas corner weights at n = 5`.
 - **Keep a pull request to one topic or one kind of change** where you can. A long pull request is fine when it is
   one piece of work.
 - **Don't change VERSION or add a release section to CHANGELOG.md.** Releases are the maintainer's call

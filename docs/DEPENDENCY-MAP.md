@@ -1,4 +1,4 @@
-<!-- Synced from topics/reviews/dependency-map/README.md, with links pointing into that folder. Its data, scripts, graph.json and prerequisites.csv live there. -->
+<!-- Synced from topics/9__reviews/9_5_1__dependency-map/README.md, with links pointing into that folder. Its data, scripts, graph.json and prerequisites.csv live there. -->
 
 # Prerequisites for a G dial, and how our results depend on each other
 
@@ -13,13 +13,13 @@ The dependency graph has no cycles and no orphans. Five results are held up only
 
 Nothing here edits the write-ups or the Lean library.
 
-![scorecard](../topics/reviews/dependency-map/figures/d1-prerequisite-scorecard.png)
+![scorecard](../topics/9__reviews/9_5_1__dependency-map/figures/d1-prerequisite-scorecard.png)
 
 ## 1. The prerequisites, placed on the Bronstein cube
 
 Each corner of the cube switches on a different set of constants (c, G, ħ). The c and ħ edges are proven rigid deformations (Lévy-Nahas 1967; Vey 1975, BFFLS 1978). The G edges have no such theorem, which is the gap a G dial would fill. Every unmet prerequisite but one sits at the quantum-gravity corner or the QFT corner.
 
-![cube](../topics/reviews/dependency-map/figures/d2-prerequisites-on-the-cube.png)
+![cube](../topics/9__reviews/9_5_1__dependency-map/figures/d2-prerequisites-on-the-cube.png)
 
 ### The full list
 
@@ -54,7 +54,7 @@ Each corner of the cube switches on a different set of constants (c, G, ħ). The
 
 c, ħ and Λ each pass six tests. G passes the ones that are about limits and fails the one that matters: no theorem says switching G on is a rigid deformation. Like ħ in path-integral-strong, a G dial can only ever fix a dimensionless ratio: Għ/c³·E², Gm_p²/(ħc) ≈ 5.9×10⁻³⁹, or GΛħ/c³ ≈ 3×10⁻¹²².
 
-![yardstick](../topics/reviews/dependency-map/figures/d6-g-dial-yardstick.png)
+![yardstick](../topics/9__reviews/9_5_1__dependency-map/figures/d6-g-dial-yardstick.png)
 
 **Checklist for the G-dial work** (the other thread's candidates, Barbero–Immirzi, MacDowell–Mansouri, Planck κ, Newton–Cartan/Carroll, Jacobson and teleparallel, can be scored against it):
 
@@ -70,9 +70,9 @@ c, ħ and Λ each pass six tests. G passes the ones that are about limits and fa
 
 33 results, 51 links, and 7 outside inputs (used in 9 places, shown as red tags). Arrows point from a result to what uses it. Line style says how each link is backed.
 
-![graph](../topics/reviews/dependency-map/figures/d3-dependency-graph.png)
+![graph](../topics/9__reviews/9_5_1__dependency-map/figures/d3-dependency-graph.png)
 
-![backing](../topics/reviews/dependency-map/figures/d4-how-links-are-backed.png)
+![backing](../topics/9__reviews/9_5_1__dependency-map/figures/d4-how-links-are-backed.png)
 
 Lean backing is strong at the foundation and thins out as the claims get physical. Of the 51 links, 9 are proved in Lean, 25 are numeric or symbolic checks, 7 rest on a cited theorem and 10 are prose readings. Every link into the open G-dial node is prose, which is right for a question still open.
 
@@ -88,7 +88,7 @@ Lean backing is strong at the foundation and thins out as the claims get physica
   - the G-dial node itself.
 - **The ledger is softer than it reads.** Its supports: stability theorems (cited), ħ's direction (prose), Λ as κ₁ (checked), c as the signature dial (prose), ħ fixed only as a ratio (prose).
 
-![weak links](../topics/reviews/dependency-map/figures/d7-weak-links.png)
+![weak links](../topics/9__reviews/9_5_1__dependency-map/figures/d7-weak-links.png)
 
 Three links read as stronger than they are:
 
@@ -103,15 +103,15 @@ Two smaller things:
 
 ## 4. The Lean library behind the path
 
-![lean](../topics/reviews/dependency-map/figures/d5-lean-islands.png)
+![lean](../topics/9__reviews/9_5_1__dependency-map/figures/d5-lean-islands.png)
 
 Fifteen modules hang off Base. The five newest (WhyI, EIPi, Checkerboard, CheckerboardPotential, PathNames) import nothing and re-define what Base already proves: their own circle operation, wedge and 2×2 matrices. Their theorems are true, but the library doesn't know they are about the same operation as Base's. Every path theorem is an identity over Int, Rat or Gaussian integers. None states a limit, a convergence, a measure or a complex exponential, so e, π and every continuum step are backed by numerics, not Lean. The shared build folder holds no compiled file for OrderDial or PathNames; the README records their first compiles, and there's no Lean here to recheck.
 
 ## 5. What each write-up assumes
 
-![assumptions](../topics/reviews/dependency-map/figures/d8-assumptions-matrix.png)
+![assumptions](../topics/9__reviews/9_5_1__dependency-map/figures/d8-assumptions-matrix.png)
 
-The full per-write-up table is in [assumptions.md](../topics/reviews/dependency-map/assumptions.md). Three things stand out:
+The full per-write-up table is in [assumptions.md](../topics/9__reviews/9_5_1__dependency-map/assumptions.md). Three things stand out:
 
 - **9 of the 15 path write-ups have an Assumptions section.** The six without one are order-dial, relativity, twisted-boosts, general-relativity, gr-bridges and electromagnetism.
 - **Inputs repeat.** The Hamiltonian, the size of ħ and the metric with its second-order law are put in by hand again and again.

@@ -17,7 +17,7 @@ Lean 4.37.0-rc1 with mathlib v4.37.0-rc1. The core-Lean library is untouched.
   "ported" rows name a declaration that really exists in the port.
 - Nothing is marked "not ported".
 - Also built here since Nov 25: the proof-complexity study (`ProofComplexity/`, 17 proofs of six
-  known results, copied unchanged from `topics/reviews/proof-complexity/lean/` on main). It is a separate
+  known results, copied unchanged from `topics/9__reviews/9_2_3__proof-complexity/lean/` on main). It is a separate
   library in the same package, with its own options matching where it was first compiled, and
   `Check.lean` checks it the same way. It is not part of the port and has no name table.
 - Also built here since Nov 27: the Mathlib candidates (`MathlibCandidates/`, DRAFT), files in
@@ -60,7 +60,7 @@ where `*` means mult-add and `1` means `0`. `FusedAlgebra/Basic.lean` builds on 
 | cube layers, factorial | `Nat.choose`, `Nat.factorial` |
 
 The `✳` notation is scoped, so it clashes with nothing. It has the same precedence as `+` (as in
-`topics/shapes/tesseract/TesseractCoords.lean`), so write `1 + (a ✳ b)` with parentheses.
+`topics/2__shapes/2_1_1__tesseract/TesseractCoords.lean`), so write `1 + (a ✳ b)` with parentheses.
 
 Lemma names follow mathlib: `multAdd_lift` became `one_add_multAdd`, `mpow_lift` became
 `one_add_mpow`, `foldMA` became `multAddList`, and so on. The complete old-to-new tables for

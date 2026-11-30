@@ -8,10 +8,34 @@ A version changes only when VERSION is bumped, not with each commit. Every new D
 
 | Version | Released | DOI | What changed |
 |---|---|---|---|
+| [v0.5.0](#v050) | Nov 30, 2026 | (minted on release) | Headline: the repo as a tree. Every page has a permanent decimal code (the law is the trunk, 0; nine branches; 57 branch lines; 382 pages) and a status mark, W working, O open, S solid, X dead end kept, which replaces DRAFT. Folders and Lean files carry the codes. Also the law's history page. Lean library unchanged at 3,960 theorems. |
 | [v0.4.0](#v040) | Nov 29, 2026 | [10.5281/zenodo.24660408](https://doi.org/10.5281/zenodo.24660408) | Headline: the law reaches every useful shape (DRAFT): one system of knobs, the law's own equations for Q⁵ and K3, and the law forcing all four knobs. Also one equation for the time helix, the naming pass (NAMES.md), Navier–Stokes rounds 6 to 10 ending at Miller's proved blow-up, spinning-river rounds 35 to 40, the strong-coupling hunt behind gravity's weakness, a Mathlib map of 17 modules, the DRAFT label limited to open work, and a narrower per-push CI. Lean library 3,960 theorems in 183 modules. |
 | [v0.3.0](#v030) | Nov 28, 2026 | [10.5281/zenodo.24622769](https://doi.org/10.5281/zenodo.24622769) | Headline: what time could be (time study, DRAFT). Also the quantum–gravity bridges study, unimodular gravity, the Navier–Stokes blow-up hunt and the known-vs-yours tally. Lean library 3,957 theorems in 183 modules; CI split into three quick jobs. |
 | [v0.2.0](#v020) | Nov 27, 2026 | [10.5281/zenodo.24589932](https://doi.org/10.5281/zenodo.24589932) | Headline: shared-centre fractals (new ties, DRAFT). The two-layer names (Fused Hyperoperation Algebra and Affine Composition Theory), 89 new topic folders, a Mathlib version of the library. Lean library 3,875 theorems in 181 modules. |
 | [v0.1.0](#v010) | Nov 25, 2026 | [10.5281/zenodo.24539305](https://doi.org/10.5281/zenodo.24539305) | First public release: the a + b + k·ab framework, a Lean library of 3,003 theorems in 119 modules, lens results for gravity and electromagnetism, and the licenses. |
+
+## v0.5.0
+
+Fifth release, one day after v0.4.0 (Nov 29 to Nov 30, 2026). An organizational release: Brennan asked for a minor version bump to go with it ("when we have an organizational change we probably should bump the version"). No proof changed. Checked by its own scripts, not reviewed by anyone outside the project, and not claimed as a discovery unless proved.
+
+### Headline: the repo as a tree
+
+Brennan asked for "something like a Dewey Decimal System ... a simple string of letters, numbers, and decimals", with the pages as "leaves on a tree": the law as the trunk, "here's the branch it's coming off of ... and then here's how far we've explored down this way".
+
+- **Codes** (docs/TREE.md): every page has a permanent code, `main branch . branch line . page`, with rounds and follow-ups going deeper (`6.1.1.2` is Riemann round 3). Branch 0 is the trunk, the law itself; 1 dials, 2 shapes, 3 quantum, 4 gravity, spacetime and time, 5 fields and matter, 6 big open problems, 7 pure-math branches, 8 applied fields, 9 tools, maps and reviews. Numbers are never reused; a new page takes the next free number.
+- **Status marks replace DRAFT.** W working, O open (saved with a named gap), S solid (settled), X dead end kept (a bound of the law, kept because it is instructive). The first marks: 174 O, 192 S, 16 X. They were sorted once from the old labels (DRAFT became O, finished or unlabeled became S, closed negative results became X); a page's mark moves as the work does.
+- **Registry and check**: docs/TREE.tsv lists every page (code, mark, folder, title, other branches it touches), and `tools/tree.py` (standard library only, run in CI) checks that every code is well formed and used once, that its parent exists, that every coded folder is registered and named after its code, and that each page's header agrees with the registry.
+- **Folders carry the codes**, with underscores for dots and a double underscore before a short name: `topics/3__quantum/3_3_1__born-from-law/`. Each page opens with a tree line under its title, for example `Tree 3.3.1-O · open · 3 Quantum › 3.3 Born rule and probability`. Every folder keeps its README.md, so GitHub still shows the page when the folder opens. Dots appear only in text.
+- **Lean files carry the codes** too, as `Lean_<code>__<Name>.lean` (`Lean_3_1__WhyI.lean`, `Lean_0_1__Base.lean`), so a downloaded file still says where it sits and what it is. The Mathlib side (lean-library-mathlib, and topic files that import Mathlib) keeps Mathlib-style names. The library is unchanged: 3,960 theorems.
+- **INDEX.md is now the tree**: one section per branch, one table per branch line, rounds indented under their page.
+- **Old paths still run**: `tools/run_checks.py` maps working-folder paths from before the move onto the new folders.
+
+### Also new since v0.4.0 (marked O unless settled)
+
+- Where the law appeared before this repo (topics/0__trunk/0_6__law-history/), as a journey: Pascal and Fermat (1654), ring theory's circle operation (1940s), Tsallis (1988), quantum gravity's deformed addition (1990s), and a lead in the Gołąb–Schinzel equation and Popa groups.
+- Does the whole Born rule fall out of the law? (topics/3__quantum/3_3_1__born-from-law/): partly; one assumption is left open.
+- The law mapped onto a vortex crowd, with Bell at the heart (topics/1__dials/1_9__vortex-temperature/), written as the journey.
+- Known math put through the law as end-to-end tests (topics/0__trunk/0_5__known-math-gallery/), and the fluid lens and fluid substrate pages.
 
 ## v0.4.0
 
@@ -19,17 +43,17 @@ Fourth release, one day after v0.3.0 (Nov 28 to Nov 29, 2026). Checked by its ow
 
 ### Headline: the law reaches every useful shape (DRAFT)
 
-- One system of knobs (topics/shapes/shape-knobs/): five topological knobs (rungs, holes, twists, gluing twist, cell attaching), combined by a + b + k·ab, plus the geometry dials, reach the useful shapes; Q⁵, K3 and exotic spheres were left outside.
-- The law reaches the ones the knobs missed (topics/shapes/law-reaches-shapes/): with k read as the degree of the equation that cuts a shape out, −1 composed n + 2 times at k = d gives its Euler number (all 64 shapes with n, d up to 8), and dimension and degree fix Q⁵'s twist list and K3's −E8 ⊕ −E8 ⊕ 3H grid.
-- The law forces all four knobs (topics/shapes/law-forces-knobs/): several equations are divided differences of the same law power (330 shapes; K3 = 24 three ways), cone pinches fill the holes knob between whole counts, Hirzebruch's χ_y gives K3's signature with the plane law, and commuting Adams steps limit the number systems to four. Every useful shape on the list is reached.
-- Along the way: a dial from the sphere to the doughnut (topics/shapes/sphere-to-torus-dial/), where the Euler number moves smoothly from 2 to 0 and composes by the law, and the 120-cell as the unwrapped form of Poincaré's dodecahedral space (topics/shapes/shape-dials/ section 8), now compiled in the Mathlib map.
+- One system of knobs (topics/2__shapes/2_2_1__shape-knobs/): five topological knobs (rungs, holes, twists, gluing twist, cell attaching), combined by a + b + k·ab, plus the geometry dials, reach the useful shapes; Q⁵, K3 and exotic spheres were left outside.
+- The law reaches the ones the knobs missed (topics/2__shapes/2_2_3__law-reaches-shapes/): with k read as the degree of the equation that cuts a shape out, −1 composed n + 2 times at k = d gives its Euler number (all 64 shapes with n, d up to 8), and dimension and degree fix Q⁵'s twist list and K3's −E8 ⊕ −E8 ⊕ 3H grid.
+- The law forces all four knobs (topics/2__shapes/2_2_2__law-forces-knobs/): several equations are divided differences of the same law power (330 shapes; K3 = 24 three ways), cone pinches fill the holes knob between whole counts, Hirzebruch's χ_y gives K3's signature with the plane law, and commuting Adams steps limit the number systems to four. Every useful shape on the list is reached.
+- Along the way: a dial from the sphere to the doughnut (topics/2__shapes/2_2_6__sphere-to-torus-dial/), where the Euler number moves smoothly from 2 to 0 and composes by the law, and the 120-cell as the unwrapped form of Poincaré's dodecahedral space (topics/2__shapes/2_2_4__shape-dials/ section 8), now compiled in the Mathlib map.
 
 ### Also new since v0.3.0 (all DRAFT unless settled)
 
-- One equation for the time helix (topics/physics/time-study/one-equation/), with six follow-up rounds and a summary, and a corrected Born page: any step that mixes the readings forces the square.
-- Where gravity's weakness could come from (topics/physics/time-study/g-weakness/): the forces meet, what could fix the strong coupling at the Planck scale, whether spacetime's dimension near Planck could (it pins hypercharge, never the strong force; d = 4.021 would work, with no known mechanism), and the last door. No derivation of G yet.
-- Navier–Stokes as crossing flat flows, rounds 6 to 10 (topics/big-problems/ns-two-planes/), ending with Miller's proved blow-up as the far end of a map (section 18).
-- The spinning river, rounds 35 to 40 (topics/physics/gravity-from-theory/spinning-river/), ending with horizons that move.
+- One equation for the time helix (topics/4__gravity/4_4__time-study/4_4_2__one-equation/), with six follow-up rounds and a summary, and a corrected Born page: any step that mixes the readings forces the square.
+- Where gravity's weakness could come from (topics/4__gravity/4_4__time-study/4_4_1__g-weakness/): the forces meet, what could fix the strong coupling at the Planck scale, whether spacetime's dimension near Planck could (it pins hypercharge, never the strong force; d = 4.021 would work, with no known mechanism), and the last door. No derivation of G yet.
+- Navier–Stokes as crossing flat flows, rounds 6 to 10 (topics/6__big-problems/6_2_4__ns-two-planes/), ending with Miller's proved blow-up as the far end of a map (section 18).
+- The spinning river, rounds 35 to 40 (topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/), ending with horizons that move.
 - Naming pass: [NAMES.md](docs/NAMES.md), a credit glossary built around the affine dial names (homothety k, curvature dial d, ℓp exponent p, cubic form C); a +⁽ˢ⁾ b replaces B_s; figures relabeled.
 - Known vs new: the running tally [KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md) now has 149 items (79 known, 33 yours, 37 unsure), with the time study's rows and its Nov 28 lit check, and row Y7, the q → 1 slope of Bradley's q-MZVs, proved. It now counts toward the 1.0 known-vs-new rule.
 - The bridge paper's Part 1.1, the rotation test, and twelve more time-study folders (probability to edge-pieces). The unimodular fit is not in this release; its pages point to the supernova data it used, on the data teams' own GitHub releases.
@@ -47,7 +71,7 @@ Fourth release, one day after v0.3.0 (Nov 28 to Nov 29, 2026). Checked by its ow
 
 Third release, one day after v0.2.0 (Nov 27 to Nov 28, 2026). As before, almost everything new is marked **DRAFT**: checked by its own scripts and by CI, not reviewed by anyone outside the project, and not claimed as a discovery unless proved.
 
-### Headline: what time could be (topics/physics/time-study/, DRAFT)
+### Headline: what time could be (topics/4__gravity/4_4__time-study/, DRAFT)
 
 - One shared time axis survives a passing gravitational wave, provided each place's winding rate may change in time: a four-leaf pattern of faster and slower winding then carries the wave's whole tidal pull, and a rate fixed in time fails.
 - Read as a composition chain (each point a function that passes its output to the next), the law gives the time axis's tilt, the arrow of time and the speed limit (tilt/). From the rate pattern, the wave's direction and c alone, the twist comes out as exactly i × the rate pattern, with no field equations (twist/). The four-leaf shape follows with one input added, "balanced for every observer", which is what Einstein's vacuum equation says for a wave (shape/).
@@ -55,10 +79,10 @@ Third release, one day after v0.2.0 (Nov 27 to Nov 28, 2026). As before, almost 
 
 ### Also new since v0.2.0 (all DRAFT)
 
-- Unimodular gravity as the one place in gravity where the why-i derivation of i goes through unchanged (topics/physics/why-i/unimodular/; the physics is known, the reading is ours), and the why-i paper widened to a small bridge toward gravity (topics/physics/why-i/bridge-paper/).
-- The quantum–gravity bridges as one study (topics/physics/bridges-study/), with its three candidate bridges run and four follow-ups, ending with the clock slowdown and the helix as the real and imaginary parts of one composition.
-- The spinning river, rounds 23 to 34 (topics/physics/gravity-from-theory/spinning-river/), now 152 checks; the spin-i-tie study and its sub-studies (topics/physics/spin-i-tie/); Navier–Stokes as crossing flat flows, rounds 1 to 5, ending in a blow-up hunt that finds no blow-up in real flow (topics/big-problems/ns-two-planes/); every force as curvature (topics/physics/forces-as-curvature/); Riemann studies on the cusp tail, the cusp size and the k dial (topics/big-problems/riemann/); new-ties rounds 14 to 22; torsion as the law's order gap (topics/framework/torsion-dial/); and the physics bridges survey (topics/physics/physics-bridges/).
-- A naming review (topics/reviews/naming-review/) and a running known-vs-yours tally, [KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md): 65 known, 31 yours, 31 unsure.
+- Unimodular gravity as the one place in gravity where the why-i derivation of i goes through unchanged (topics/3__quantum/3_1__why-i/3_1_11__unimodular/; the physics is known, the reading is ours), and the why-i paper widened to a small bridge toward gravity (topics/3__quantum/3_1__why-i/3_1_10__bridge-paper/).
+- The quantum–gravity bridges as one study (topics/4__gravity/4_5_1__bridges-study/), with its three candidate bridges run and four follow-ups, ending with the clock slowdown and the helix as the real and imaginary parts of one composition.
+- The spinning river, rounds 23 to 34 (topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/), now 152 checks; the spin-i-tie study and its sub-studies (topics/3__quantum/3_2__spin-i-tie/); Navier–Stokes as crossing flat flows, rounds 1 to 5, ending in a blow-up hunt that finds no blow-up in real flow (topics/6__big-problems/6_2_4__ns-two-planes/); every force as curvature (topics/4__gravity/4_2_5__forces-as-curvature/); Riemann studies on the cusp tail, the cusp size and the k dial (topics/6__big-problems/6_1_1__riemann/); new-ties rounds 14 to 22; torsion as the law's order gap (topics/1__dials/1_6_3__torsion-dial/); and the physics bridges survey (topics/4__gravity/4_5_2__physics-bridges/).
+- A naming review (topics/9__reviews/9_4_2__naming-review/) and a running known-vs-yours tally, [KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md): 65 known, 31 yours, 31 unsure.
 - The Klein-bottle blow-up check is closed and kept as a one-time record, out of the automatic checks.
 
 ### The library and the build
@@ -70,12 +94,12 @@ Third release, one day after v0.2.0 (Nov 27 to Nov 28, 2026). As before, almost 
 
 Second release, two days after v0.1.0 (Nov 25 to Nov 27, 2026). Most of what is new here is marked **DRAFT**: a first write-up, checked by its own scripts and by CI, but not reviewed by anyone outside the project. Nothing in this release is claimed as a discovery unless it is proved, and even the proved results below are unreviewed.
 
-### Headline: shared-centre fractals (topics/framework/new-ties/, DRAFT)
+### Headline: shared-centre fractals (topics/1__dials/1_1_5__new-ties/, DRAFT)
 
 - When several maps share a centre, the size (dimension) of the fractal they build solves one closed equation. On the line, Bárány and Verma (arXiv:2507.05835, 2025) already proved this formula for almost every choice of parameters; that part is theirs. The plane version, and exact sizes for whole families of specific examples on the line and in the plane, are ours.
 - Proved here: the size is exactly min(d, D*) for an explicit dense family with any pattern of class sizes; any accidental collision drops the size below D*, with a concrete break; and on the collision surface, under three stated conditions, the size of a break is exactly min(1, s_F) (resting on Hochman 2014).
 - Rounds 10 to 13 attack the original break: no second collision for whole ranges of bad pairs covering 72.7% of the windows (computer-assisted, exact), and for every bad pair with a ≤ 10⁶. The original break's exact size is still open; the write-up explains why this route cannot finish it.
-- 58 Lean theorems in the library (Topics.NewTies, Topics.NewTies11) and 178 numeric checks, all run in CI.
+- 58 Lean theorems in the library (Topics.Lean_1_1_5__NewTies, Topics.Lean_1_1_5__NewTies11) and 178 numeric checks, all run in CI.
 
 ### The library and the build
 

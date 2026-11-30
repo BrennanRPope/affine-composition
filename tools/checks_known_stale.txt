@@ -5,6 +5,6 @@
 # and the library mirror by lean-library/build.sh.
 # new-ties rounds 5 and 6 read lean/compile_output.txt and expect the 16- and 22-theorem NewTies.lean of
 # those rounds; rounds 7 to 9 grew the file to 41 theorems and round 10 to 53, so checks9 Y11 (41) is stale too.
-topics/framework/new-ties/checks5.py V7
-topics/framework/new-ties/checks6.py V11
-topics/framework/new-ties/checks9.py Y11
+topics/1__dials/1_1_5__new-ties/checks5.py V7
+topics/1__dials/1_1_5__new-ties/checks6.py V11
+topics/1__dials/1_1_5__new-ties/checks9.py Y11

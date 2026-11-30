@@ -14,7 +14,7 @@ Four switches to standard names are still open and are not applied here: f₊ fo
 
 Names that also mean something else elsewhere are on [NAMING-COLLISIONS.md](NAMING-COLLISIONS.md). Which claims are
 known and which are ours is on [the running tally](KNOWN-VS-NEW.md). The full list of moves, with checks and use
-counts, is in the [operations catalog](../topics/framework/operations-catalog/README.md).
+counts, is in the [operations catalog](../topics/0__trunk/0_1_3__operations-catalog/README.md).
 
 The "Ours?" column says **known** when both the idea and the name are in print, **symbol ours** when the map is known
 and only our shorthand is new, and **ours** when nothing was found after searching. "Ours" means only that nothing
@@ -57,7 +57,7 @@ The flip is the slide with c = k, so φₖ and σ_k are one map with two names.
 ## 3. Affine differential geometry: the shape dials and the readings
 
 These come from Blaschke's affine differential geometry (1923), the geometry where straight lines and areas are kept
-and lengths and angles are not. The rule from the [affine names write-up](../topics/framework/affine-names/README.md) holds here:
+and lengths and angles are not. The rule from the [affine names write-up](../topics/0__trunk/0_1_4__affine-names/README.md) holds here:
 **dials are inputs, readings are outputs only.**
 
 | Project term | Symbol | Standard name | First source | Ours? |
@@ -80,7 +80,7 @@ and lengths and angles are not. The rule from the [affine names write-up](../top
 | height flow | E^t, with E(x) = eˣ − 1 | regular (fractional) iteration; the Abel function is the Fatou coordinate | Kneser 1950; Szekeres 1958; Écalle | known |
 | height-s operation (formerly B_s) | a +⁽ˢ⁾ b = E^s(E^(−s)a + E^(−s)b) | none found; the nearest prior work is Bennett's commutative hyperoperations | Bennett 1915 (nearest) | ours |
 | climb a rung | E₊(∗), with +⁽ˢ⁺¹⁾ = E₊(+⁽ˢ⁾) | conjugation by E; Bennett climbs the same way with exp | Bennett 1915 | known move |
-| hypernatural logarithm and exponential | lnₛ, expₛ | the natural log and exp at every height, one family continuous in height | none | name ours; it clashes with the hypernatural numbers *ℕ of nonstandard analysis (see the [naming review](../topics/reviews/naming-review/README.md)) |
+| hypernatural logarithm and exponential | lnₛ, expₛ | the natural log and exp at every height, one family continuous in height | none | name ours; it clashes with the hypernatural numbers *ℕ of nonstandard analysis (see the [naming review](../topics/9__reviews/9_4_2__naming-review/README.md)) |
 
 ## 5. Counting, chance and size
 
@@ -99,7 +99,7 @@ and lengths and angles are not. The rule from the [affine names write-up](../top
 
 ## Plain words, mapped once
 
-- **dial:** a parameter. The base dials are the only inputs (`topics/framework/affine-names/`).
+- **dial:** a parameter. The base dials are the only inputs (`topics/0__trunk/0_1_4__affine-names/`).
 - **reading:** an invariant computed from the dials, used as an output only.
 - **wall:** the centre −1/k, the absorbing element (section 1).
 - **way back:** the quasi-inverse (section 1).

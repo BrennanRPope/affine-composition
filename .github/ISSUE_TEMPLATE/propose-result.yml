@@ -17,7 +17,7 @@ body:
     id: builds-on
     attributes:
       label: What it builds on
-      description: Papers, books, arXiv numbers or Mathlib names (author, year, where). Neighbouring work on the dial map (topics/framework/dial-map/) if any.
+      description: Papers, books, arXiv numbers or Mathlib names (author, year, where). Neighbouring work on the dial map (topics/1__dials/1_1_1__dial-map/) if any.
     validations:
       required: true
   - type: textarea

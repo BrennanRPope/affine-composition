@@ -15,7 +15,7 @@ after searching, never that nobody has it.*
 - **One correction:** the extended law's "new dial c" from the helix round is the repo's existing d dial (the same
   two-dial family, Coleman–McGuinness 1991). The helix reading on it is still open (U1).
 
-![Counts per group](../topics/reviews/known-vs-new/fig1-tally.png)
+![Counts per group](../topics/9__reviews/9_3_1__known-vs-new/fig1-tally.png)
 
 *Figure 1. Items per group. Blue came from the Nov 27 audit, orange was added Nov 28.*
 
@@ -208,7 +208,7 @@ not a full survey. "Appears new" means nothing was found, never that nobody has 
 | One chain, one i, for the wave and quantum phase (U17) | **close to known** | Kolkowitz et al. 2016, PRD 94, 124043 (clocks in a wave); Przanowski et al. 2023 (wave as E + iB) | seeing both in one chain |
 | The law a + b + kab as a model of time | **appears new** | the law is the Tsallis q-sum (see `affine-names/`); Biró 2008, arXiv 0809.4675, studies (x+y+axy)/(1+xy/c²) with Einstein addition, but time there is only bookkeeping | using the law itself as time's step |
 
-![Lit check](../topics/physics/time-study/lit-check/lc1_verdicts.png)
+![Lit check](../topics/4__gravity/4_4__time-study/4_4_6__lit-check/lc1_verdicts.png)
 
 *Lit check picture: each claim, its verdict, and the part that stays new here.*
 

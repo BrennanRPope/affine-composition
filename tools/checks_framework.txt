@@ -7,34 +7,34 @@
 # Each line: a path, then what it tests.
 #
 # End-to-end: known math put through the law (fits at their k, misses recorded with their repairs)
-topics/framework/known-math-gallery/checks_end_to_end.py        known math through the law, end to end (Brennan, Nov 30: "the best ideas for integration tests, or end to end tests")
+topics/0__trunk/0_5__known-math-gallery/checks_end_to_end.py        known math through the law, end to end (Brennan, Nov 30: "the best ideas for integration tests, or end to end tests")
 # The cube
-topics/framework/boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
-topics/framework/cube-weights/checks.py                          which parts of the n-cube can carry a weight
-topics/framework/cube-weighting-names/checks.py                  the k^(m-1) cube weighting
-topics/framework/corner-weights/lean/identities_sympy_check.py   every identity in CornerWeights.lean, by sympy
-topics/framework/lucas-weights/checks.py                         the Lucas corner formula
+topics/0__trunk/0_1_2__boolean-lattice/checks.py                       the n-cube (Boolean lattice) as the theory's shape
+topics/1__dials/1_4_4__cube-weights/checks.py                          which parts of the n-cube can carry a weight
+topics/0__trunk/0_1_5__cube-weighting-names/checks.py                  the k^(m-1) cube weighting
+topics/1__dials/1_4_3__corner-weights/lean/identities_sympy_check.py   every identity in CornerWeights.lean, by sympy
+topics/1__dials/1_3_4__lucas-weights/checks.py                         the Lucas corner formula
 # The rungs
-topics/framework/hyperoperation-ladder/checks.py                 the hyperoperation ladder (HyperLadder.lean)
-topics/framework/fractional-rungs/regular_iteration.py           the s-ladder at real rung height
-topics/framework/rung-shape/symbolic_checks.py                   every statement in RungShape.lean, by sympy
-topics/framework/rung-shape/rung_shape.py                        the smooth shape through every rung
-topics/framework/rung-shape/sheet_vs_flow.py                     the rung sheet as a slice of the flow surface
+topics/0__trunk/0_2_1__hyperoperation-ladder/checks.py                 the hyperoperation ladder (HyperLadder.lean)
+topics/0__trunk/0_2_2__fractional-rungs/regular_iteration.py           the s-ladder at real rung height
+topics/0__trunk/0_2_3__rung-shape/symbolic_checks.py                   every statement in RungShape.lean, by sympy
+topics/0__trunk/0_2_3__rung-shape/rung_shape.py                        the smooth shape through every rung
+topics/0__trunk/0_2_3__rung-shape/sheet_vs_flow.py                     the rung sheet as a slice of the flow surface
 # The dials
-topics/framework/repetition-dial/checks.py                       the repetition dial (1.0 checklist item 1)
-topics/framework/zoom-dial/checks.py                             the zoom dial (1.0 checklist item 2)
-topics/framework/order-dial/checks.py                            the order axis of the circle operation
-topics/shapes/shape-directions/checks.py                      the shape's directions
-topics/shapes/shape-directions/lean_mirror.py                 every statement in ShapeDirections.lean, by sympy
+topics/1__dials/1_2_3__repetition-dial/checks.py                       the repetition dial (1.0 checklist item 1)
+topics/1__dials/1_5_2__zoom-dial/checks.py                             the zoom dial (1.0 checklist item 2)
+topics/1__dials/1_6_1__order-dial/checks.py                            the order axis of the circle operation
+topics/2__shapes/2_2_7__shape-directions/checks.py                      the shape's directions
+topics/2__shapes/2_2_7__shape-directions/lean_mirror.py                 every statement in ShapeDirections.lean, by sympy
 # The operation itself
-topics/framework/operations-catalog/checks.py                    the moves the theory keeps using
-topics/shapes/shape-set-operations/checks.py                  set operations on shapes, a core technique
-topics/framework/semiring-audit/checks.py                        where the proofs already use semirings
+topics/0__trunk/0_1_3__operations-catalog/checks.py                    the moves the theory keeps using
+topics/2__shapes/2_2_9__shape-set-operations/checks.py                  set operations on shapes, a core technique
+topics/0__trunk/0_4_3__semiring-audit/checks.py                        where the proofs already use semirings
 # Light unit tests from research pages. Brennan, Nov 29, on the fluid page's checks: add them to CI unless
 # they are heavy, light unit tests only. Each runs in a few seconds and fails by assert. Left out: the same
 # page's check_colehopf_1d.py (23 s, a sweep plus a Monte Carlo ensemble) and check_quantum_turbulence.py
 # (about 4 minutes, a simulation that reports measurements).
-topics/physics/fluid-substrate/check_horizon.py                  sonic horizon at -1/k and the Hawking rate
-topics/physics/fluid-substrate/check_turbulence.py               zero cross term in the law's log coordinate
-topics/physics/fluid-substrate/check_colehopf_2d.py              Cole-Hopf in 2D: swirl as its wall, quantised loops
-topics/physics/fluid-lens/checks.py                              fluid lens: the law's lift, the Cole-Hopf field lens, 2pi vortex crowd, churning dial
+topics/5__fields/5_3_1__fluid-substrate/check_horizon.py                  sonic horizon at -1/k and the Hawking rate
+topics/5__fields/5_3_1__fluid-substrate/check_turbulence.py               zero cross term in the law's log coordinate
+topics/5__fields/5_3_1__fluid-substrate/check_colehopf_2d.py              Cole-Hopf in 2D: swirl as its wall, quantised loops
+topics/5__fields/5_3_2__fluid-lens/checks.py                              fluid lens: the law's lift, the Cole-Hopf field lens, 2pi vortex crowd, churning dial

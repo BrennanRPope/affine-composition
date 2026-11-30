@@ -7,7 +7,7 @@ How decisions are made in this project, and who makes them.
 Brennan Pope ([BrennanRPope](https://github.com/BrennanRPope)) started the project and is its maintainer. He decides:
 
 - **What merges.** Pull requests are reviewed and merged by the maintainer once CI passes.
-- **What counts as a result.** Whether a page is settled or stays DRAFT, what joins the "What's here that could help
+- **What counts as a result.** A page's status mark (W, O, S or X; [TREE.md](TREE.md)), what joins the "What's here that could help
   mathematicians" catalogue, and which leads clear the five boxes in [LEADS.md](LEADS.md) for the README.
 - **Names and notation.** New names follow the literature first ([CONTRIBUTING.md](../CONTRIBUTING.md)); where a choice
   is left, it is the maintainer's. The 1.0 names are frozen once 1.0 ships.
