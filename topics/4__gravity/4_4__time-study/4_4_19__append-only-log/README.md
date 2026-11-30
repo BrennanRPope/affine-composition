@@ -1,0 +1,284 @@
+# Is the universe an append-only log? Information kept, entropy as scattering, and time's arrow as how hard the log is to read back
+
+**Tree [4.4.19-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · also at 1.8 (entropy as a dial) and 7.5 (information)
+
+> **Names:** some words on this page (log, index, view, snapshot) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play. Here "log" is a record that only grows (as in computing), not a logarithm.
+
+![The idea in one picture: reality writes a log of law steps, the entries scatter, and a view acts as the index that reads one slice back](figures/al1_log_scatter_view.png)
+
+**Status: an open hypothesis, not a result.** Nov 30, 2026. The law (a ∘ₖ b = a + b + k·ab, every step undoable away from
+the wall) can check a few pieces of the idea, and those checks pass. The idea as a whole, that time's arrow *is* the gap
+between cheap writing and hard reading, is a reading of known physics. It is not derived from the law, and the law alone
+gives no arrow (step 6).
+
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **10 of 10 pass** (exact fractions, under a
+second). Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/)
+al1 to al3. Hashes: [`SHA256SUMS`](SHA256SUMS).
+
+## The result first
+
+**The law's steps lose nothing: any chain of them written forward can be undone exactly, so a world built from them is a
+log that is never erased. What fades is our ability to read it: once the record is spread over many carriers, a coarse
+view sees disorder, and that spreading is what entropy measures, while the exact record underneath stays whole.**
+
+1. **Writing loses nothing (L1).** 300 law steps forward, then their undo elements in reverse, give the start back
+   exactly, on dials k = 0, 1, −1 and 3/7.
+2. **A snapshot keeps the state but drops the path (L2, L3).** Folding the log into one element gives the same state
+   wherever the fold is made. But different logs fold to the same element, so a snapshot is an array that overwrites:
+   it says where you are, not how you got there.
+3. **One carrier never scatters (L4), a bound on the law.** A law step is a straight line, y = mx + b, so it keeps every
+   blob a blob and only stretches it. Scattering needs many carriers, each with its own step.
+4. **Many carriers scatter, and entropy is the scattering (L5).** 400 carriers start in one bin of a 20-bin view; the
+   coarse entropy climbs from 0 to 2.97 of a possible 3.00 while all 400 stay exact and distinct.
+5. **The record is all still there (L6).** Undo every step exactly and the clump comes back, entropy 0.
+6. **The steps carry no arrow (L7), the main tension.** The picture at time −t is exactly the picture at +t, so entropy
+   rises away from the clumped moment in both directions. The arrow still needs a clumped start as an input, as
+   [4.4.2.6](../4_4_2__one-equation/4_4_2_6__record-arrow/) found for records.
+7. **Reading back needs the whole index (L8, L9).** Undo with the steps known to only 2, 3 or 4 digits and the echo is
+   lost near t = 5, 42 and 414: each digit buys about ten times more time. Knowing the exact steps of one slice reads that
+   slice back while the rest stays scattered.
+8. **A view is a law element (L10).** In the view y = x − v·t, carriers that share the step v read as one clump inside a
+   crowd at near-maximum entropy.
+
+## How it came up
+
+On a voice call on Nov 30, Brennan said: "for me, information is never lost", and "we don't have the information about
+what the universe looks like beyond a certain horizon... That doesn't mean it doesn't exist."
+
+He split two questions that are easy to run together. On the tree that falls with nobody near: "It still existed... but
+that doesn't mean that reality stored the value. Reality could have thrown it away." Whether a thing happened is one
+question; whether reality keeps a record of it is another. And: "information at its core is logic... Where it becomes
+physical is when we actually store it somewhere."
+
+Then he brought in two ways software stores things. An **array** overwrites in place: reads are fast, history is gone.
+A **linked list, event log or append-only log** (event sourcing) only ever adds: writes are cheap, reads are slow, because
+to know the present you replay or index the past. He said the universe may have mechanisms like either, and asked whether
+any of it can be tested.
+
+**The tension.** Physics points both ways.
+
+- Quantum theory's evolution is unitary: run exactly backward, any state returns. On that view nothing is ever lost,
+  which is Brennan's position. Hawking's black-hole paradox was the hardest test of it, and he conceded in 2004 that
+  black holes give the information back.
+- Yet everyday things plainly do not run backward: ink spreads, eggs break. And erasing a bit has a measured price:
+  Landauer's principle says erasure releases at least kT ln 2 of heat per bit, and Bérut and coworkers measured that
+  bound in 2012. A world that overwrote would pay heat for every overwrite.
+- Penrose's idea that gravity makes quantum states collapse would be a true overwrite, an erasure built into nature.
+
+**The idea.** On the call the assistant offered a hunch, and Brennan said he loved it: reality keeps the log, but the log
+scatters so widely that it acts like an overwrite. It is a perfect record that nobody can read back. Writing forward is
+easy and reading back is hard, and that gap may be time's arrow. A good view, the law's change of view, acts like an index
+or snapshot that makes part of the log readable again.
+
+**Brennan's addition.** A minute later he put entropy in the same picture: "I'd like to also, um, think of entropy as the
+scattering itself... It'll go, move from order to disorder." On this page that is made precise: the log is kept, and
+entropy measures how widely it has spread. So entropy rises while nothing is erased. In the usual terms, coarse-grained
+entropy grows while the fine-grained record stays fixed under reversible steps. That is Gibbs's old picture of ink in
+water, and here it is the second half of the hypothesis.
+
+## The steps, including the misses
+
+Each step is one check in [`checks.py`](checks.py). Everything is done in exact fractions, so "nothing is lost" means
+exact equality, not equality to rounding. An element a on dial k is the map y = mx + b with slope m = 1 + k·a and
+intercept b = a ([0.7](../../../0__trunk/0_7__slope-intercept/)); composing the maps composes the elements by the law, and
+the undo element is a⁻¹ = −a/(1 + k·a).
+
+### Step 1: a log of law steps loses nothing (L1)
+
+Write 300 random law steps, then apply their undo elements in reverse order. On all four dials tried the start comes back
+exactly. This is the group property of the law away from the wall a = −1/k, so it is known math; associativity for every
+k and the k = 1 inverse are proved in the Lean library (`circK_assoc`, `circInv_circ`, `circ_circInv`,
+`no_circInv_at_wall`). For an append-only reading it means: if reality's steps are law steps, writing them never destroys
+the means to go back.
+
+### Step 2: a snapshot is an array (L2, L3)
+
+Event-sourced software keeps snapshots so that reads don't replay the whole log. The law has snapshots built in: by
+associativity the whole log folds into one element, and the fold can be made at any point (L2). Replaying the log and
+applying the snapshot give the same state.
+
+But the snapshot forgets which log made it (L3). The logs [1/3, 2/5] and [−1/4, 6/5] fold to the same element 4/5 on
+dial k = 1/2, and since the one-number law is commutative, so does [2/5, 1/3]: a snapshot on one dial drops even the
+order. So the law separates Brennan's two questions exactly:
+
+- **The state** (where the carrier is) is never lost: the snapshot is undoable.
+- **The path** (which steps happened) is kept only if something keeps the log. The snapshot alone throws it away, as the
+  tree's fall can be real without reality keeping it.
+
+In a closed world the steps are themselves carried by other carriers (the surroundings), so the path ends up written
+into the joint state of everything, not into the one carrier. Unitarity covers that joint state. Whether the path is kept
+is then the question of whether the surroundings' record is kept, which is the rest of this page.
+
+### Step 3, a miss: one carrier never scatters (L4)
+
+The first try at scattering was to follow one blob of points through a long chain of law steps on dial 2/3. It does not
+scatter. A law step is a straight line, so the blob stays one blob with every point in the same order (or all flipped),
+and its width changes by exactly |M|, the product of the slopes (L4). Its entropy changes by log|M| and nothing else, and
+that change is undone with the steps.
+
+This is a bound on the law, kept on purpose: **the law's own step cannot turn order into disorder for a single carrier.**
+It also answers an item left open on the [time study page](../), which asked whether k > 0 composition makes
+coarse-grained entropy grow: for one carrier, only by the stretch log|M|, with no mixing. Scattering has to come from
+many carriers, each with its own step.
+
+### Step 4: many carriers scatter, and entropy is the scattering (L5)
+
+![400 carriers on a loop spread from one bin to all twenty; coarse entropy rises from the clumped moment in both directions while the exact record stays constant](figures/al2_scatter_entropy.png)
+
+Take 400 carriers on a loop of length 1 (a closed box), all starting inside [0, 0.01), which is one bin of a 20-bin
+coarse view. Each carrier gets its own law step on dial k = 0, a shift by its own amount: a velocity. Then let time run.
+
+The coarse entropy, the Shannon entropy of the 20-bin histogram, goes from 0 at t = 0 to 2.97 by t = 100, against a
+maximum of ln 20 = 3.00. All 400 positions stay distinct and exact; nothing merges and nothing is erased. The disorder is
+in what the view can tell apart, not in the record. This is Brennan's "entropy as the scattering itself", order moving to
+disorder, made exact.
+
+A side finding worth keeping: with steps of small denominator the carriers come back together. With velocities in
+thousandths, all 400 line up on tenths at t = 100 and the entropy falls back toward 2.3. That is a Poincaré recurrence,
+and it too says the record was never lost. The check uses steps with a large prime denominator to keep it out of the way.
+
+### Step 5: the record is all still there (L6)
+
+At t = 100, undo every carrier's step exactly: all 400 land on their exact starts and the coarse entropy is 0 again. This
+is Loschmidt's old objection to a one-way entropy law, and it has a laboratory version: Hahn's spin echo (1950), where
+spins that have fanned out until their signal vanishes are flipped and refocus into an echo. Scattered records can be read
+back, given the steps.
+
+### Step 6, the tension: the steps carry no arrow (L7)
+
+The carriers' velocities come in ± pairs from the same start, so the picture at time −t is exactly the picture at +t (L7,
+and the right panel above). Entropy rises away from the clumped moment toward the future and toward the past alike.
+
+So the hypothesis does not derive time's arrow. It moves the question to why the log started clumped, which is the "past
+hypothesis" of the physics literature (Albert 2000). Page [4.4.2.6](../4_4_2__one-equation/4_4_2_6__record-arrow/) found
+the same for records: they point away from a blank moment, whichever side of now it sits on. The record arrow, the entropy
+arrow and the reading arrow of this page are one arrow, fed by one extra input.
+
+### Step 7: reading back needs the whole index (L8, L9)
+
+![Left: undoing with the steps rounded to 2, 3 or 4 digits loses the echo near t = 5, 42 and 414. Right: knowing the exact steps of 100 carriers reads that slice back while the other 300 stay scattered](figures/al3_reading_back.png)
+
+Now undo with each step known to only d decimal digits. The share of carriers that land back in their start bin drops
+below one half near t = 5, 42 and 414 for d = 2, 3 and 4 (L8). Each extra digit of the record buys about ten times more
+time. The record is perfect; a reader with less than all of it loses the past at a rate set by how much they're missing.
+
+Here the loss grows only in proportion to time, because free carriers don't amplify errors. In chaotic systems small
+errors grow exponentially, so reading back gets exponentially harder; that is known physics (the Loschmidt echo
+literature) and is not tested here with law steps.
+
+An index for one slice reads that slice back (L9). Knowing the exact steps of every fourth carrier undoes those 100 alone:
+their entropy goes back to 0 while the other 300 stay at 2.97.
+
+### Step 8: a view is a law element (L10)
+
+Add 50 carriers that share one step v to the scattered crowd. In the view y = x − v·t, which is itself a law element (the
+shift −v·t on dial 0), those 50 sit still and read as one clump, entropy 0, while the crowd as a whole sits at 2.90 (L10).
+In physics this is a co-moving frame, Galilean and well known. In this project's language it is the law's change of view:
+the right view makes a slice of the log readable, which is the "index" of the hypothesis.
+
+## Can any of it be tested?
+
+Brennan asked this directly. Honest answers, each with what it would show:
+
+- **Does reality keep the log at all?** The first half of the hypothesis is ordinary unitary quantum theory, so it predicts
+  nothing new. Its live rival is objective collapse (Diósi–Penrose, GRW, CSL), which would erase information. Collapse
+  models predict tiny heating and spontaneous radiation. An underground experiment at Gran Sasso (Donadi and coworkers,
+  published 2020–21) ruled out the simplest, parameter-free version of Diósi–Penrose; other versions remain open. **If
+  collapse is ever seen, the log has erasures and the first half of this page fails.** That is a bound to keep.
+- **Can scattered records be read back?** Yes, when the steps are known and controlled: spin echoes, Loschmidt echoes and
+  quantum eraser experiments (Scully–Drühl 1982; Kim and coworkers 2000) all do it, and all fail as control precision runs
+  out. Step 7 is a cartoon of that.
+- **Do black holes keep the log?** The current picture (Page's curve, 1993; Hayden and Preskill's "black holes as mirrors",
+  2007) is that information comes out, but scrambled across the radiation: kept, and very hard to read. That is the
+  hypothesis in its strongest setting, and it is known physics, not ours.
+- **Does overwriting cost?** Landauer's bound says erasure has a minimum heat price, and reversible computing (Bennett
+  1973) can in principle avoid it. An array universe would pay that price on every overwrite; a log universe need not.
+- **A test from the law itself?** None yet. The nearest candidate is open item 3 below: if "the best view" can be scored
+  by how much entropy it removes, that is a number one could compute and compare.
+
+## What's open
+
+1. **Derive the arrow.** The clumped start is an input here, as in [4.4.2.6](../4_4_2__one-equation/4_4_2_6__record-arrow/).
+   Nothing in the law yet says the log had to start clumped.
+2. **Where do many different steps come from?** One carrier can't scatter (step 3). Scattering here comes from giving each
+   carrier its own step and a closed box, both put in by hand. Whether the law at many places (many dials, many centres,
+   as in the vortex pages) supplies that on its own is open.
+3. **Which view reads the most back?** A view that removes the most coarse entropy from a scattered state is a precise
+   form of "finding the best view". Scoring views that way, and searching over law elements and the plane law's
+   non-commuting steps, is untried.
+4. **State or path?** The law keeps the state of every carrier. Whether reality also keeps the path, the log rather than
+   the snapshot, is Brennan's tree-in-the-forest question, and step 2 only sharpens it.
+5. **The plane law could mix.** On the plane, law steps don't commute, so a single carrier might fold and scatter where the
+   one-number law can't. That is the natural next check.
+6. **Penrose.** If gravity collapses states, information is erased and the hypothesis needs an exception at that scale.
+
+## Assumptions
+
+- **The law's steps.** An element a on dial k acts as y = (1 + k·a)x + a, used only away from the wall a = −1/k, where it
+  has an undo element. Steps are rational numbers so every check is exact.
+- **Modeling choices in the scattering demo, not from the law:** the carriers live on a loop of length 1 (the wrap is a
+  closed box put in by hand); each carrier has its own step on dial k = 0 (a shift); the 400 carriers start clumped in
+  one bin (the clumped start is an input); velocities come in ± pairs from shared starts so that time symmetry is exact;
+  steps have a large prime denominator to keep recurrences out of the window.
+- **Entropy.** "Coarse entropy" is the Shannon entropy of a 20-bin histogram, in nats; the bin count is a choice. "The
+  exact record" is the list of positions and steps, kept exactly; for a finite set of distinct points under a bijection
+  its information never changes. For one carrier on a dial k ≠ 0 the differential entropy of a blob shifts by log|M|
+  (L4), so "fine-grained entropy is fixed" holds for the shift dial and for the count of distinct states, not for
+  differential entropy under a stretch.
+- **Echo.** "Back" means within 0.01 of the true start on the loop; steps are rounded to d decimal digits.
+- **What is checked how.** L1 to L10 are exact checks in fractions on chosen examples, not proofs. The group facts behind
+  L1 to L3 are proved in Lean for the library's cases named in step 1; nothing new on this page is in Lean.
+- **The hypothesis itself** (time's arrow as the gap between writing and reading) is a reading, not a theorem, and is not
+  checked by anything here.
+
+## Known vs new
+
+| Claim | Status | Source |
+|---|---|---|
+| Law steps are undoable away from the wall; chains fold associatively | known (group math), proved in the library | Lean `circK_assoc`, `circInv_circ`; [0.1](../../../0__trunk/) |
+| Unitary evolution keeps information; black holes give it back | known | Hawking 2004 concession, published 2005; Page 1993 |
+| Information leaves a black hole scrambled, hard to read | known | Hayden–Preskill 2007; Sekino–Susskind 2008 |
+| Erasure costs at least kT ln 2 per bit; reversible computing can avoid it | known | Landauer 1961; Bennett 1973; measured by Bérut et al. 2012 |
+| Coarse-grained entropy grows while fine-grained entropy is fixed under reversible steps | known | Gibbs 1902 (coarse-graining); Ehrenfests |
+| Exact reversal undoes the spread; spin echo does it in the lab | known | Loschmidt 1876; Hahn 1950 |
+| Reversible laws give an arrow only with a low-entropy start | known | Albert 2000 (past hypothesis); Zeh |
+| Scattered which-path records can be erased or read back | known | Scully–Drühl 1982; Kim et al. 2000 |
+| Gravity-induced collapse would erase information; simplest Diósi–Penrose ruled out | known | Penrose 1996; Diósi 1989; Donadi et al. 2020–21 (Gran Sasso) |
+| One carrier under the law never scatters; entropy changes only by log\|M\| (L4) | known math (an affine map is monotone), stated here as a bound on the law | — |
+| A snapshot of law steps keeps the state and drops the path; on one dial it drops the order too (L3) | known math (commutative group), new framing as array vs log | — |
+| Reading back with d-digit steps lasts about 10ᵈ times longer per digit for free carriers (L8) | known physics in a toy, linear because nothing is chaotic | — |
+| Time's arrow is the gap between cheap writing and hard reading of a kept log; entropy is the scattering | **open hypothesis**, a reading of known pieces; Brennan's question and framing, Nov 30 | tally row U29 |
+
+No new mathematical fact is claimed, so nothing goes to the [new-facts levers](../../../9__reviews/9_3_4__new-facts-levers/)
+yet. Tally rows: K42 (the physics anchors) and U29 (the hypothesis) in [KNOWN-VS-NEW.md](../../../../docs/KNOWN-VS-NEW.md).
+
+## Sources
+
+- R. Landauer, "Irreversibility and heat generation in the computing process", *IBM J. Res. Dev.* (1961).
+- C. H. Bennett, "Logical reversibility of computation", *IBM J. Res. Dev.* (1973).
+- A. Bérut et al., "Experimental verification of Landauer's principle linking information and thermodynamics",
+  *Nature* (2012).
+- E. L. Hahn, "Spin echoes", *Phys. Rev.* (1950).
+- M. O. Scully and K. Drühl, quantum eraser proposal, *Phys. Rev. A* (1982); Y.-H. Kim et al., "A delayed choice quantum
+  eraser", *Phys. Rev. Lett.* (2000).
+- S. W. Hawking, "Information loss in black holes", *Phys. Rev. D* (2005), after his 2004 concession; D. N. Page,
+  "Information in black hole radiation", *Phys. Rev. Lett.* (1993).
+- P. Hayden and J. Preskill, "Black holes as mirrors", *JHEP* (2007); Y. Sekino and L. Susskind, "Fast scramblers",
+  *JHEP* (2008).
+- R. Penrose, "On gravity's role in quantum state reduction", *Gen. Rel. Grav.* (1996); L. Diósi, *Phys. Rev. A* (1989).
+- S. Donadi et al., "Underground test of gravity-related wave function collapse", *Nature Physics* (online 2020, issue
+  2021).
+- J. W. Gibbs, *Elementary Principles in Statistical Mechanics* (1902); D. Z. Albert, *Time and Chance* (2000); H. D. Zeh,
+  *The Physical Basis of the Direction of Time*.
+- M. Fowler, "Event Sourcing" (2005), for the software picture of logs and snapshots.
+
+## Files
+
+| File | What it is |
+|---|---|
+| [`checks.py`](checks.py) | the 10 exact checks L1 to L10 |
+| [`checks_output.txt`](checks_output.txt) | saved output, 10 of 10 pass |
+| [`results.json`](results.json) | coarse entropy over time, echo-loss times, each check's line |
+| [`figures.py`](figures.py) | draws the three figures (numpy, matplotlib) |
+| [`figures/`](figures/) | al1 the idea, al2 scattering and entropy, al3 reading back |
+| [`SHA256SUMS`](SHA256SUMS) | hashes of the files above |

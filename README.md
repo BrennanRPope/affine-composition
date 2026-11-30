@@ -7,6 +7,8 @@
 [![axioms: 3 standard](https://img.shields.io/badge/axioms-3%20standard-blue)](ASSUMPTIONS.md)
 [![sorry: 0](https://img.shields.io/badge/sorry-0-brightgreen)](ASSUMPTIONS.md)
 
+**The guiding principle: an idea, not a catalog.** More than anything, that is what this work is doing: trying to stay one idea, a theory, rather than a catalog of facts (Brennan, Nov 30, 2026). A theory is a compression. It stays small while what it explains grows, so each addition has to explain something it wasn't built for, and a fact added only for its own sake doesn't belong in the core.
+
 > *"This work is all about changing perspective in a way that is repeatable and consistent and deterministic."* (Brennan Pope, Nov 30, 2026)
 
 A change of perspective here is a move, like a change of units or of frame. The law makes the moves deterministic (the same move always does the same thing) and associative (stacked moves land in the same place however you group them). That is all the line claims.

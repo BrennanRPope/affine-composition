@@ -409,6 +409,7 @@ Folder: [topics/4__gravity/](topics/4__gravity/).
 | **4.4.16-S** | Time study: does the law force 2 states per step? Mostly: it allows only 2 or 1, and 1 gives no area steps; what stays assumed is that horizon steps wind. 6 checks | [folder](topics/4__gravity/4_4__time-study/4_4_16__forced-two/) |
 | **4.4.17-S** | Time study: four or two? Two, once states are counted rather than phases: ψ, iψ, −ψ and −iψ are one state, and every structure from the time helix gives 2. 6 checks | [folder](topics/4__gravity/4_4__time-study/4_4_17__four-or-two/) |
 | **4.4.18-S** | Time study: does the helix's winding force horizon steps to twist? Yes, for gauge-free fields (light's and the wave's own): a step that winds always twists, giving 2 states and an area step of 4 ln 2. 6 checks | [folder](topics/4__gravity/4_4__time-study/4_4_18__winding-twist/) |
+| **4.4.19-O** | Time study, an open hypothesis: is the universe an append-only log? The law's steps lose nothing (a chain written forward undoes exactly; a snapshot keeps the state but drops the path), one carrier never scatters (a bound), many carriers scatter while the exact record stays whole, so entropy is the scattering; reading back needs the whole index (each digit of the steps buys about ten times more time), and a view is the index for a slice. The steps carry no arrow: the clumped start is still an input. 10 checks Also at 1.8, 7.5. | [folder](topics/4__gravity/4_4__time-study/4_4_19__append-only-log/) |
 
 ### 4.5 Quantum-gravity bridges
 

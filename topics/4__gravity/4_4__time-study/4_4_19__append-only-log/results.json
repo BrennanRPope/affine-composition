@@ -1,0 +1,60 @@
+{
+ "coarse_entropy": {
+  "0": -0.0,
+  "1": 2.9664797447828373,
+  "2": 2.9837213160272373,
+  "5": 2.9601067701436277,
+  "10": 2.95906662323548,
+  "20": 2.9711997329984334,
+  "50": 2.9834313031346946,
+  "100": 2.9734717121773437
+ },
+ "S_max": 2.995732273553991,
+ "echo_lost_at": {
+  "2": 5,
+  "3": 42,
+  "4": 414
+ },
+ "checks": {
+  "L1 a chain of 300 law steps, then their undo elements in reverse, returns the start exactly on dials k = 0, 1, -1, 3/7": {
+   "pass": true,
+   "info": "exact equality in fractions on all four dials"
+  },
+  "L2 folding the whole log into one element (a snapshot) gives the same final state as replaying it, and a fold made at any point agrees": {
+   "pass": true,
+   "info": "snapshot state = replayed state, folds at 0, 17, 30, 59, 60 agree"
+  },
+  "L3 a snapshot keeps the state but not the path: the logs [1/3, 2/5], [-1/4, b2] and the reordered [2/5, 1/3] fold to the same element": {
+   "pass": true,
+   "info": "all three fold to 4/5; b2 = 6/5"
+  },
+  "L4 one carrier never scatters: 40 law steps keep the order of 200 points in a blob (or flip it) and scale its width by exactly |M|": {
+   "pass": true,
+   "info": "order kept, width x |M| exactly; log|M| = -4.066 (the whole entropy change)"
+  },
+  "L5 entropy is the scattering: coarse entropy of 400 carriers rises from 0 to near its maximum ln 20, while all 400 stay distinct (nothing merges, nothing is erased)": {
+   "pass": true,
+   "info": "S(0) = 0.000, S(10) = 2.959, S(100) = 2.973, max 2.996"
+  },
+  "L6 the log is kept: undoing every carrier's step exactly at t = 100 returns all 400 to their exact starts, and the coarse entropy back to 0": {
+   "pass": true,
+   "info": "exact return (Loschmidt / spin-echo reversal)"
+  },
+  "L7 the steps carry no arrow: the configuration at time -t is exactly the one at +t, so entropy grows away from the clumped moment both ways": {
+   "pass": true,
+   "info": "t = 1, 7, 33, 100: identical sets of positions"
+  },
+  "L8 reading back needs the full index: with steps rounded to d digits the echo is lost after a time that grows about tenfold per digit": {
+   "pass": true,
+   "info": "echo lost (fidelity < 1/2) near t = 5, 42, 414 for d = 2, 3, 4; ratios 8.4, 9.9"
+  },
+  "L9 an index for a slice reads that slice back: undoing the known steps of 100 carriers returns their clump (entropy 0) while the other 300 stay scattered": {
+   "pass": true,
+   "info": "slice S = 0.000, rest S = 2.970"
+  },
+  "L10 a view is a law element: in the view y = x - v t (the k = 0 element -v t) the 50 carriers sharing step v read as one clump (entropy 0) inside a crowd at near-maximum entropy": {
+   "pass": true,
+   "info": "crowd S in the lab view = 2.899; the group in its own view S = 0.000"
+  }
+ }
+}

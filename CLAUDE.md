@@ -3,6 +3,7 @@
 A fresh session should read [README.md](README.md) and then [INDEX.md](INDEX.md) before doing anything else. [docs/SETUP.md](docs/SETUP.md) says how to install what the checks and the Lean build need and how to run them, and [CONTRIBUTING.md](CONTRIBUTING.md) says what a change needs. [docs/IN-PROGRESS.md](docs/IN-PROGRESS.md) is a historical log from when the repo was first assembled; main is the record now.
 
 Conventions:
+- Guiding principle (Brennan, Nov 30, 2026), first in README.md: an idea, not a catalog. Keep the work one idea; each addition must explain something it wasn't built for, and a fact added only for its own sake stays out of the core.
 - Brennan's rule: an outcome must be geometric, with a geometric underpinning we're sure of, before it counts.
 - Be honest about what is already known math and what might be new.
 - Lean is core Lean 4 only (no mathlib) unless a file says otherwise.
