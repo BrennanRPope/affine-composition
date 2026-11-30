@@ -17,12 +17,12 @@ B7	compact	B	7	so(15)	Tp	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__
 B8	compact	B	8	so(17)	Tp	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/checks_output.txt::all of SO(n-1) on the sphere S^(n-1)		sphere result, not run at this size
 C1	compact	C	1	sp(1)	T	topics/0__trunk/0_4_5__law-across-lie-families/checks_output.txt::su(2): det Cayley = 1		= su(2)
 C2	compact	C	2	sp(2)	T	topics/0__trunk/0_4_5__law-across-lie-families/checks_output.txt::so(5) -> SO(5) ;; topics/0__trunk/0_4_5__law-across-lie-families/checks_output.txt::sp(4,R) -> Sp(4,R)		= so(5); its split form sp(4,R) checked too
-C3	compact	C	3	sp(3)	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Cayley works by the cited theorem; never run here
-C4	compact	C	4	sp(4)	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Cayley works by the cited theorem; never run here
-C5	compact	C	5	sp(5)	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Cayley works by the cited theorem; never run here
-C6	compact	C	6	sp(6)	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Cayley works by the cited theorem; never run here
-C7	compact	C	7	sp(7)	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Cayley works by the cited theorem; never run here
-C8	compact	C	8	sp(8)	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Cayley works by the cited theorem; never run here
+C3	compact	C	3	sp(3)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::compact sp(n), n = 3..8: Cayley lands in Sp(n)		Cayley run at this size in 0.4.5.2
+C4	compact	C	4	sp(4)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::compact sp(n), n = 3..8: Cayley lands in Sp(n)		Cayley run at this size in 0.4.5.2
+C5	compact	C	5	sp(5)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::compact sp(n), n = 3..8: Cayley lands in Sp(n)		Cayley run at this size in 0.4.5.2
+C6	compact	C	6	sp(6)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::compact sp(n), n = 3..8: Cayley lands in Sp(n)		Cayley run at this size in 0.4.5.2
+C7	compact	C	7	sp(7)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::compact sp(n), n = 3..8: Cayley lands in Sp(n)		Cayley run at this size in 0.4.5.2
+C8	compact	C	8	sp(8)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::compact sp(n), n = 3..8: Cayley lands in Sp(n)		Cayley run at this size in 0.4.5.2
 D2	compact	D	2	so(4)	T	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/checks_output.txt::S^4: 6 (SO(4) has 6) ;; topics/0__trunk/0_4_4__law-at-levels/README.md::(4,0), (3,1), (2,2), (1,3), (0,4)		= su(2)+su(2)
 D3	compact	D	3	so(6)	Tp	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/checks_output.txt::all of SO(n-1) on the sphere S^(n-1)		= su(4)
 D4	compact	D	4	so(8)	Tp	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/checks_output.txt::all of SO(n-1) on the sphere S^(n-1)	triality	covered by the sphere result; triality never touched
@@ -43,7 +43,7 @@ so23	forms	B2 anti-de Sitter	2	so(2,3) anti-de Sitter	T	topics/3__quantum/3_1__w
 so15	forms	D3 Lorentz	3	so(1,5) = sl(2,H)	T	topics/0__trunk/0_4_4__law-at-levels/README.md::2, 3, 5 or 9 space directions		quaternion entries give 1+5
 so19	forms	D5 Lorentz	5	so(1,9) = sl(2,O)	B	topics/0__trunk/0_4_4__law-at-levels/README.md::The octonion line here is the determinant formula only		octonion entries give 1+9 by the determinant, but the law loses its grouping
 sp4R	forms	C2 split	2	sp(4,R)	T	topics/0__trunk/0_4_5__law-across-lie-families/checks_output.txt::sp(4,R) -> Sp(4,R)		the law's Cayley lands in Sp(4,R)
-sp2nR	forms	Cn split	3	sp(2n,R), n ≥ 3	Tp	topics/0__trunk/0_4_5__law-across-lie-families/README.md::it works for the rotation, unitary and symplectic groups		Hamiltonian mechanics with 3+ degrees of freedom: never run
+sp2nR	forms	Cn split	3	sp(2n,R), n ≥ 3	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::split sp(2n,R), n = 3..8: Cayley keeps the symplectic form ;; topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt::3 degrees of freedom: 1000 law-built midpoint steps keep the energy and the form		Cayley = implicit midpoint; run to n = 8 and on 3 degrees of freedom in 0.4.5.2
 so24	forms	D3 conformal	3	so(2,4) = su(2,2) conformal	U		SO\(2, ?4\)|so\(2, ?4\)|SO\(4, ?2\)|SU\(2, ?2\)|su\(2, ?2\)|conformal group|conformal algebra	nothing in the repo
 su21	forms	A non-compact	2	su(2,1), su(3,1)	T	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt::s = -1 on the CP2 dial is su(2,1) ;; topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt::s<0 su(3,1) (6,9,0)		the s dial on su(3) and su(4) at s < 0 (0.4.5.1)
 supq	forms	A non-compact	4	su(p,q), p+q ≥ 5	U		SU\(p, ?q\)|su\(p, ?q\)|SU\((4, ?1|3, ?2|2, ?3|1, ?4)\)|su\((4, ?1|3, ?2|2, ?3|1, ?4)\)	nothing in the repo

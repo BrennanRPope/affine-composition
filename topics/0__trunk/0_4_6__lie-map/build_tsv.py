@@ -2,6 +2,7 @@
 Kept as a script so the rows read as code review. Run: python3 build_tsv.py"""
 import csv
 P45 = "topics/0__trunk/0_4_5__law-across-lie-families/checks_output.txt"
+P451 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt"
 P45R = "topics/0__trunk/0_4_5__law-across-lie-families/README.md"
 R36 = "topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/checks_output.txt"
 P44 = "topics/0__trunk/0_4_4__law-at-levels/README.md"
@@ -57,7 +58,8 @@ for n in range(4, 9):
 r("C1", "compact", "C", 1, "sp(1)", "T", [(P45, "su(2): det Cayley = 1")], note="= su(2)")
 r("C2", "compact", "C", 2, "sp(2)", "T", [(P45, "so(5) -> SO(5)"), (P45, "sp(4,R) -> Sp(4,R)")], note="= so(5); its split form sp(4,R) checked too")
 for n in range(3, 9):
-    r(f"C{n}", "compact", "C", n, f"sp({n})", "Tp", [CAYLEY_OK], note="Cayley works by the cited theorem; never run here")
+    r(f"C{n}", "compact", "C", n, f"sp({n})", "T", [(P451, "compact sp(n), n = 3..8: Cayley lands in Sp(n)")],
+      note="Cayley run at this size in 0.4.5.2")
 r("D2", "compact", "D", 2, "so(4)", "T", [(R36, "S^4: 6 (SO(4) has 6)"), (P44, "(4,0), (3,1), (2,2), (1,3), (0,4)")], note="= su(2)+su(2)")
 r("D3", "compact", "D", 3, "so(6)", "Tp", [SPHERE], note="= su(4)")
 r("D4", "compact", "D", 4, "so(8)", "Tp", [SPHERE], absent=r"triality", note="covered by the sphere result; triality never touched")
@@ -83,7 +85,9 @@ r("so23", "forms", "B2 anti-de Sitter", 2, "so(2,3) anti-de Sitter", "T", [(DM, 
 r("so15", "forms", "D3 Lorentz", 3, "so(1,5) = sl(2,H)", "T", [(P44, "2, 3, 5 or 9 space directions")], note="quaternion entries give 1+5")
 r("so19", "forms", "D5 Lorentz", 5, "so(1,9) = sl(2,O)", "B", [(P44, "The octonion line here is the determinant formula only")], note="octonion entries give 1+9 by the determinant, but the law loses its grouping")
 r("sp4R", "forms", "C2 split", 2, "sp(4,R)", "T", [(P45, "sp(4,R) -> Sp(4,R)")], note="the law's Cayley lands in Sp(4,R)")
-r("sp2nR", "forms", "Cn split", 3, "sp(2n,R), n ≥ 3", "Tp", [CAYLEY_OK], note="Hamiltonian mechanics with 3+ degrees of freedom: never run")
+r("sp2nR", "forms", "Cn split", 3, "sp(2n,R), n ≥ 3", "T", [(P451, "split sp(2n,R), n = 3..8: Cayley keeps the symplectic form"),
+  (P451, "3 degrees of freedom: 1000 law-built midpoint steps keep the energy and the form")],
+  note="Cayley = implicit midpoint; run to n = 8 and on 3 degrees of freedom in 0.4.5.2")
 r("so24", "forms", "D3 conformal", 3, "so(2,4) = su(2,2) conformal", "U", [],
   absent=r"SO\(2, ?4\)|so\(2, ?4\)|SO\(4, ?2\)|SU\(2, ?2\)|su\(2, ?2\)|conformal group|conformal algebra", note="nothing in the repo")
 r("su21", "forms", "A non-compact", 2, "su(2,1), su(3,1)", "T", [(SU3, "s = -1 on the CP2 dial is su(2,1)"), (SU3, "s<0 su(3,1) (6,9,0)")],

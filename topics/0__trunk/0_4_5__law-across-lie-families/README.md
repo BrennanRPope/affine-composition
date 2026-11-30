@@ -34,6 +34,8 @@ So "1 + k·a in every family" exists only as the exponential (or as Cayley where
 in the compact classical families and stops at SU(n ≥ 3) and the exceptionals: a negative result we keep, because it
 bounds the law.
 
+**Rounds.** [0.4.5.1](0_4_5_1__su3/README.md): SU(3), where the Cayley lift's miss is the cubic Casimir. [0.4.5.2](0_4_5_2__symplectic/README.md): the symplectic family Sp(2n) in full (the law's three moves are three integrators; k as the size of ħ on Heisenberg matrices).
+
 ## What is known, by whom
 
 | Piece of the plan | Known as | Sources |

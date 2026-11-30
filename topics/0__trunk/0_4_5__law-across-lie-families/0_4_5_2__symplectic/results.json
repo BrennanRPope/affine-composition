@@ -1,0 +1,182 @@
+[
+ {
+  "name": "sp(4): slopes multiply, (I+kA)(I+kB) = I + k(A o B)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "bare lift I + kA leaves Sp(4); the miss is exactly k^2 A^T J A",
+  "pass": true,
+  "detail": "|miss| 1.413"
+ },
+ {
+  "name": "sp(2) = sl(2): det(I + kA) = 1 + k^2 det A (the bare lift's area miss)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "sp(4) is not closed under the law (A o B leaves sp(4)) ...",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "... but the law's commutator A o B - B o A = k[A,B] stays in sp(4)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Cayley (I+kA)(I-kA)^-1 lands in Sp(2n) for n = 1, 2, 3",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Cayley_k(A) is the slope of A o_k undo(-A) (the law builds it)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "split sp(2n,R), n = 3..8: Cayley keeps the symplectic form to rounding",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "compact sp(n), n = 3..8: Cayley lands in Sp(n) = Sp(2n,C) and U(2n) at once",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "3 degrees of freedom: 1000 law-built midpoint steps keep the energy and the form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "the law's wall det(I+kA)=0 and Cayley's wall det(I-kA)=0 are the same set on all of sp(2n)",
+  "pass": true,
+  "detail": "a random non-Hamiltonian 4x4 fails"
+ },
+ {
+  "name": "sp(2) elliptic (det A > 0): no wall for any real k",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "sp(2) hyperbolic (det A = -lam^2): wall at k = +-1/lam",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "sp(2) parabolic (det A = 0): Cayley = I + 2kA = exp(2kA), no wall",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "elliptic Cayley turns by 2 arctan(k w), not k w",
+  "pass": true,
+  "detail": "1.4766 rad"
+ },
+ {
+  "name": "in sl(2) = Minkowski 3-space the wall is the hyperboloid a^2 + u^2 - v^2 = 1/k^2",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "sp(4) has a type sp(2) lacks: the quartet +-a+-ib, which never meets the wall",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "group commutator of Cayley images = I + 4k^2[A,B] + O(k^3)",
+  "pass": true,
+  "detail": "residual slope 2.99"
+ },
+ {
+  "name": "one implicit-midpoint step = Cayley with k = h/2",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "explicit Euler is the bare lift (k = h); energy grows by 1 + h^2 w^2 every step",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "implicit Euler is the slope of undo(-hA); energy shrinks by 1/(1 + h^2 w^2) every step",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "midpoint = explicit Euler half step after implicit Euler half step (law: A o undo(-A))",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "midpoint keeps the energy exactly over 1000 steps; turns 2 arctan(wh/2) per step",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "integrator wall: the midpoint step is singular at h = 2/lam (the law's wall k = 1/lam)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "nonlinear pendulum: the midpoint step map is symplectic (det of Jacobian = 1)",
+  "pass": true,
+  "detail": "det 1.000000000"
+ },
+ {
+  "name": "law on Heisenberg matrices: corner z = z1 + z2 + k x1 y2, associative",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "no wall: I + kN is invertible for every k (N nilpotent, quasi-regular)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "H(2): the law's commutator is k * omega(v, w) in the corner, zero elsewhere",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "k = 0 makes it abelian (the dial k plays hbar)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "in symmetric coordinates the law is t1 + t2 + (k/2) omega(v1, v2)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Sp(4) acts on H(2) by automorphisms of the law; a random GL(4) does not (Jacobi group Sp x| H)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "block law [[A,b],[0,0]] composes as y = (I+kA)x + b: intercept b + d + kAd (Sp(2n) x| R^2n)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "s = 1 is sp(2) itself: [E,F] = H, [H,E] = 2E in 2x2 matrices",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Jacobi holds for every s (a one-parameter family of Lie algebras)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "s > 0 and s < 0 are both sp(2) (Killing form nondegenerate, signature 2 + 1 -); no third stop",
+  "pass": true,
+  "detail": "(-1, 1, 1) (-1, 1, 1)"
+ },
+ {
+  "name": "s = 0 is the Heisenberg algebra: [E,F] = H with H central, Killing form zero",
+  "pass": true,
+  "detail": ""
+ }
+]

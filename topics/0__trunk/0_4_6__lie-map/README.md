@@ -16,13 +16,13 @@ there, and every "untouched" algebra really is absent from every other topic pag
 **The biggest holes are the exceptional algebras F4, E6 and E7 (nothing at all), the unitary family from SU(5) up (never
 run; SU(3) is a measured failure whose size is now known), and the non-compact forms beyond Lorentz: the conformal group
 so(2,4), sl(n, R) for n ≥ 4 and the larger su(p,q).** The rotation families B and D are the best-covered part of the map, the kinematical groups from de
-Sitter down to Galilei are all in, and the symplectic family is tied only at its first two ranks.
+Sitter down to Galilei are all in, and the symplectic family, tied only at its first two ranks when the map was made, is now run through rank 8 ([0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md)).
 
 ![The compact simple Lie algebras by family and rank, coloured by how far the law has reached](figures/1-compact-families.png)
 
 ![Physics' real forms and the non-semisimple algebras, coloured the same way](figures/2-physics-forms.png)
 
-Tally: T 27, N 2, Tp 18, Np 4, B 6, U 6
+Tally: T 34, N 2, Tp 11, Np 4, B 6, U 6
 
 (T tied in, N bounded, Tp tied by pattern, Np bounded by pattern, B brushed, U untouched; 63 rows.)
 
@@ -39,7 +39,7 @@ Tally: T 27, N 2, Tp 18, Np 4, B 6, U 6
    turn on a sphere, has exactly SO(n−1) as its symmetry on S^(n−1), checked on S² up to S¹⁰. So so(2), so(3), so(4),
    so(5), so(7) and so(10) are tied by a check, and every other so(n) by the same statement. The guess had missed this.
 4. **The second: the symplectic family is less of a gap than guessed, but still thin.** 0.4.5 shows the law's Cayley lands
-   in Sp(4, R), and sp(2) is so(5). Past rank 2 nothing is run; the claim that it works rests on the cited theorem.
+   in Sp(4, R), and sp(2) is so(5). Past rank 2 nothing was run; the claim that it works rested on the cited theorem. (Later the same day, [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md) ran it to rank 8.)
 5. **The two measured failures.** SU(3) and G2 aren't untouched, they're bounded: 0.4.5 checks that the law's construction
    leaves SU(3) (the determinant drifts off 1) and leaves G2 (the miss grows like k³), and round 36 checks that the law on
    the octonions' 7-sphere sees SO(7), not G2. These stay on the map in orange, because a place the law fails is part of
@@ -67,8 +67,8 @@ Tally: T 27, N 2, Tp 18, Np 4, B 6, U 6
 - **Rotations B and D.** so(3), so(4), so(5), so(7), so(10) tied (round 36; so(10) also carries one Standard Model
   generation); the rest by the same statement. so(8)'s triality, the doorway to the octonions and the exceptionals, is
   never touched.
-- **Symplectic C.** sp(1) and sp(2) tied (they are su(2) and so(5)); sp(4, R) checked; sp(3) up and sp(2n, R) for n ≥ 3 only
-  by the cited theorem.
+- **Symplectic C.** sp(1) and sp(2) tied (they are su(2) and so(5)); sp(4, R) checked; sp(3) to sp(8) and sp(2n, R) for n = 3 to 8 run
+  in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md) (before that, only by the cited theorem).
 - **Exceptional.** G2 bounded; F4, E6, E7 untouched; E8 brushed.
 - **Physics' real forms.** sl(2, R) = so(2,1) tied (Lean bracket and Killing form in 7.1.3, Cayley with boosts in 0.4.5);
   Lorentz so(1,3), so(2,2) and the other signatures tied in 0.4.4; so(1,5) = sl(2, H) tied by the quaternion signature
@@ -88,7 +88,7 @@ Tally: T 27, N 2, Tp 18, Np 4, B 6, U 6
 2. **SU(5) and up.** Why: SU(5) is the first grand unified group, and the unitary family is where the law's Cayley lift
    starts to fail. 0.4.5.1 found SU(3)'s miss is its cubic Casimir. First test: does the SU(4) and SU(5) miss stay a
    function of the Casimirs (C2, C3, C4, ...), so that the law's border along the whole A family has one formula?
-3. **Symplectic past rank 2.** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).
+3. **Symplectic past rank 2 (done in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md): Cayley lands for n = 3 to 8 and keeps a 3-degree-of-freedom energy exactly).** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).
    First test: the Cayley transform is the implicit midpoint rule, a known symplectic integrator. Run the law-built Cayley
    on a linear Hamiltonian with three or more degrees of freedom and check it keeps the symplectic form exactly.
 4. **Conformal so(2,4) and the other non-compact forms.** Why: conformal symmetry governs massless physics, twistors and

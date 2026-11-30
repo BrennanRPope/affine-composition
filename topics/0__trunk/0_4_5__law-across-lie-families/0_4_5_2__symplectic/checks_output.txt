@@ -1,0 +1,38 @@
+PASS  sp(4): slopes multiply, (I+kA)(I+kB) = I + k(A o B)
+PASS  bare lift I + kA leaves Sp(4); the miss is exactly k^2 A^T J A  (|miss| 1.413)
+PASS  sp(2) = sl(2): det(I + kA) = 1 + k^2 det A (the bare lift's area miss)
+PASS  sp(4) is not closed under the law (A o B leaves sp(4)) ...
+PASS  ... but the law's commutator A o B - B o A = k[A,B] stays in sp(4)
+PASS  Cayley (I+kA)(I-kA)^-1 lands in Sp(2n) for n = 1, 2, 3
+PASS  Cayley_k(A) is the slope of A o_k undo(-A) (the law builds it)
+PASS  split sp(2n,R), n = 3..8: Cayley keeps the symplectic form to rounding
+PASS  compact sp(n), n = 3..8: Cayley lands in Sp(n) = Sp(2n,C) and U(2n) at once
+PASS  3 degrees of freedom: 1000 law-built midpoint steps keep the energy and the form
+PASS  the law's wall det(I+kA)=0 and Cayley's wall det(I-kA)=0 are the same set on all of sp(2n)  (a random non-Hamiltonian 4x4 fails)
+PASS  sp(2) elliptic (det A > 0): no wall for any real k
+PASS  sp(2) hyperbolic (det A = -lam^2): wall at k = +-1/lam
+PASS  sp(2) parabolic (det A = 0): Cayley = I + 2kA = exp(2kA), no wall
+PASS  elliptic Cayley turns by 2 arctan(k w), not k w  (1.4766 rad)
+PASS  in sl(2) = Minkowski 3-space the wall is the hyperboloid a^2 + u^2 - v^2 = 1/k^2
+PASS  sp(4) has a type sp(2) lacks: the quartet +-a+-ib, which never meets the wall
+PASS  group commutator of Cayley images = I + 4k^2[A,B] + O(k^3)  (residual slope 2.99)
+PASS  one implicit-midpoint step = Cayley with k = h/2
+PASS  explicit Euler is the bare lift (k = h); energy grows by 1 + h^2 w^2 every step
+PASS  implicit Euler is the slope of undo(-hA); energy shrinks by 1/(1 + h^2 w^2) every step
+PASS  midpoint = explicit Euler half step after implicit Euler half step (law: A o undo(-A))
+PASS  midpoint keeps the energy exactly over 1000 steps; turns 2 arctan(wh/2) per step
+PASS  integrator wall: the midpoint step is singular at h = 2/lam (the law's wall k = 1/lam)
+PASS  nonlinear pendulum: the midpoint step map is symplectic (det of Jacobian = 1)  (det 1.000000000)
+PASS  law on Heisenberg matrices: corner z = z1 + z2 + k x1 y2, associative
+PASS  no wall: I + kN is invertible for every k (N nilpotent, quasi-regular)
+PASS  H(2): the law's commutator is k * omega(v, w) in the corner, zero elsewhere
+PASS  k = 0 makes it abelian (the dial k plays hbar)
+PASS  in symmetric coordinates the law is t1 + t2 + (k/2) omega(v1, v2)
+PASS  Sp(4) acts on H(2) by automorphisms of the law; a random GL(4) does not (Jacobi group Sp x| H)
+PASS  block law [[A,b],[0,0]] composes as y = (I+kA)x + b: intercept b + d + kAd (Sp(2n) x| R^2n)
+PASS  s = 1 is sp(2) itself: [E,F] = H, [H,E] = 2E in 2x2 matrices
+PASS  Jacobi holds for every s (a one-parameter family of Lie algebras)
+PASS  s > 0 and s < 0 are both sp(2) (Killing form nondegenerate, signature 2 + 1 -); no third stop  ((-1, 1, 1) (-1, 1, 1))
+PASS  s = 0 is the Heisenberg algebra: [E,F] = H with H central, Killing form zero
+
+36 of 36 checks pass
