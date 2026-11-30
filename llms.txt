@@ -5,7 +5,7 @@
 Guide for reviewers and agents:
 
 - The guiding principle is "an idea, not a catalog": a result belongs in the core only if the theory rests on it or it marks where the law stops.
-- Start from the claims table. Each row is one sentence on a ladder, strongest first: theorem (proved in Lean), checked result (checked by a script), position (a reading we stand behind but haven't proved through the law) and draft (an idea still being worked out). The rung comes from the labels: evidence proven, checked or hypothesis, or kind position. Novelty is known, reframing, new or unsure; kind is result, bound or position. Each row names its exact Lean theorems, check scripts, tree page and the rows it uses, and each position says what is proved, what is only a reading, and what Lean link would move it up.
+- Start from the claims table. Each row is one sentence on a ladder, strongest first: theorem (proved in Lean), checked result (checked by a script), position (a reading we stand behind but haven't proved through the law) and open (a conjecture or unsettled question). The rung comes from the labels: evidence proven, checked or hypothesis, or kind position. Novelty is known, reframing, new or unsure; kind is result, bound or position. Each row names its exact Lean theorems, check scripts, tree page and the rows it uses, and each position says what is proved, what is only a reading, and what Lean link would move it up. A separate write-up column (ready or draft) says whether the human page is finished; it says nothing about strength, since a Lean proof can be done while its page is rough.
 - Review the statement, not only the proof. The useful question is whether the one sentence says what the Lean statement says, with the same hypotheses.
 - Every page has a permanent tree code with a status mark: W working, O open, S solid, X dead end kept. Codes are never reused.
 - Run checks with `python3 tools/run_checks.py <path>`, never the script on its own. Rebuild the proofs with `bash lean-library/build.sh`.
@@ -13,8 +13,8 @@ Guide for reviewers and agents:
 
 ## Start here
 
-- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each, from theorems down to drafts, as a tree from the law
-- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources, proved, promote)
+- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each, from theorems down to open questions, as a tree from the law
+- [claims.tsv](docs/claims.tsv): the same table as tab-separated data (id, claim, evidence, novelty, kind, page, lean, checks, depends, sources, proved, promote, write-up)
 - [README.md](README.md): the idea, from y = mx + b, and where it sits in known mathematics
 - [ASSUMPTIONS.md](ASSUMPTIONS.md): which axioms the Lean library uses, and what Lean can't see
 

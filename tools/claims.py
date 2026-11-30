@@ -18,11 +18,13 @@ the claims it uses. This script fails if any of those links is broken:
 The rows sit on a confidence ladder (Brennan, Nov 30, 2026), strongest first:
 theorem (proved in Lean), checked result (checked by a script), position (a reading we stand behind
 but haven't proved through the law; "a claim is a stronger statement than what we ended up with ...
-more of a position") and draft (an idea still being worked out, "at the bottom of a table like this").
-The rung is worked out from the row: kind "position" makes a position, otherwise evidence proven,
-checked or hypothesis makes a theorem, a checked result or a draft. Each position says what is
-proved, what is only a reading, and what Lean link would move it up. No row may use a position or a
-draft, except another draft.
+more of a position") and open (a conjecture or unsettled question). The rung is worked out from the
+row: kind "position" makes a position, otherwise evidence proven, checked or hypothesis makes a
+theorem, a checked result or an open row. Each position says what is proved, what is only a reading,
+and what Lean link would move it up. No row may use a position, and only open rows may use open rows.
+
+Apart from the rung, the write-up column says whether the human page is finished (ready) or still rough
+(draft); a Lean proof can be done while its page is rough. A page marked W on the tree must be draft.
 
     python3 tools/claims.py           # check, and rewrite docs/CLAIMS.md
     python3 tools/claims.py --check   # check, and fail if docs/CLAIMS.md is out of date (CI)
@@ -51,15 +53,20 @@ TIERS = {
     "theorem": ("Theorems", "proved in Lean, with no sorry and only the three standard axioms", "evidence proven"),
     "checked result": ("Checked results", "checked by a runnable script (numeric or exact), not proved", "evidence checked"),
     "position": ("Positions", "a reading we stand behind but haven't proved through the law", "kind position"),
-    "draft": ("Drafts", "an idea still being worked out; its checks cover only pieces of it", "evidence hypothesis"),
+    "open": ("Open", "a conjecture or unsettled question; its checks cover only pieces of it", "evidence hypothesis"),
 }
 
 
 def tier(r):
     if r["kind"] == "position":
         return "position"
-    return {"proven": "theorem", "checked": "checked result", "hypothesis": "draft"}[r["evidence"]]
+    return {"proven": "theorem", "checked": "checked result", "hypothesis": "open"}[r["evidence"]]
 
+
+WRITEUP = {
+    "ready": "the human page is finished enough to read as the account of the work",
+    "draft": "the page is still rough; the rung is unaffected (a Lean proof can be done before its page is)",
+}
 
 KIND = {
     "result": "result",
@@ -117,7 +124,7 @@ def validate(rows, theorems, tree):
     errors = []
     seen = set()
     positions = set()
-    drafts = set()
+    opens = set()
     for r in rows:
         cid = r["id"]
         if not re.fullmatch(r"C\d\d", cid):
@@ -154,12 +161,16 @@ def validate(rows, theorems, tree):
                 errors.append(f"{cid}: a position needs its proved and promote notes")
             positions.add(cid)
         if r["kind"] != "position" and r["evidence"] == "hypothesis":
-            drafts.add(cid)
+            opens.add(cid)
+        if r.get("write-up") not in WRITEUP:
+            errors.append(f"{cid}: write-up must be one of {sorted(WRITEUP)}")
+        elif r["page"] in tree and tree[r["page"]]["status"] == "W" and r["write-up"] != "draft":
+            errors.append(f"{cid}: its page {r['page']} is marked W (working), so its write-up must be draft")
         for d in r["depends"].split():
             if d in positions:
                 errors.append(f"{cid}: uses {d}, which is a position, not a claim")
-            if d in drafts and cid not in drafts:
-                errors.append(f"{cid}: uses {d}, which is a draft; only another draft may use one")
+            if d in opens and cid not in opens:
+                errors.append(f"{cid}: uses {d}, which is open; only another open row may use one")
         if len(r["claim"]) > 400:
             errors.append(f"{cid}: claim is over 400 characters; keep it to one sentence")
         seen.add(cid)
@@ -195,7 +206,7 @@ def render(all_rows, tree, framework):
         return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + " …"
 
     def details(r):
-        lines = [f"- **Page:** {page_link(r['page'])} {cell(tree[r['page']]['title'])}"]
+        lines = [f"- **Page:** {page_link(r['page'])} {cell(tree[r['page']]['title'])} (write-up {r['write-up']})"]
         if r["lean"].split():
             names = []
             for e in r["lean"].split():
@@ -220,7 +231,7 @@ def render(all_rows, tree, framework):
     on = {t: [r for r in all_rows if tier(r) == t] for t in TIERS}
     count = lambda key, val: sum(1 for r in all_rows if r[key] == val)
     out = []
-    out.append("# Core claims: from theorems down to drafts\n")
+    out.append("# Core claims: from theorems down to open questions\n")
     out.append("<!-- Generated by tools/claims.py from docs/claims.tsv. Edit the .tsv, then run the script. -->\n")
     out.append(
         "This is the reviewer's way in. It lists what the theory stands on, each in one sentence, each labeled, "
@@ -232,7 +243,9 @@ def render(all_rows, tree, framework):
     out.append("## The ladder\n")
     out.append(
         "Every row sits on one rung, strongest first, so a reader knows how much weight each can bear "
-        "(Brennan, Nov 30, 2026). The rung is worked out from the row's labels, never set by hand.\n"
+        "(Brennan, Nov 30, 2026). The rung is worked out from the row's labels, never set by hand. A separate "
+        "write-up column says whether the page is ready or still a draft; that is about the prose, not the "
+        "strength, since a Lean proof can be done while its page is rough.\n"
     )
     out.append("| Rung | Rows | Means | Set by |\n|---|---|---|---|")
     for t, (title, means, setby) in TIERS.items():
@@ -240,7 +253,8 @@ def render(all_rows, tree, framework):
     out.append(
         f"\nBy novelty: {count('novelty', 'known')} known, {count('novelty', 'reframing')} known results read "
         f"through the law, {count('novelty', 'new')} not found in print, {count('novelty', 'unsure')} unsure. "
-        f"{count('kind', 'bound')} are bounds. No row uses a position, and only drafts use drafts. A theorem's rung says its proof is "
+        f"{count('kind', 'bound')} are bounds. Write-ups: {count('write-up', 'ready')} ready, "
+        f"{count('write-up', 'draft')} draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is "
         "checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.\n"
     )
     out.append("## How to review a row\n")
@@ -263,6 +277,8 @@ def render(all_rows, tree, framework):
         out.append(f"| novelty | **{k}** | {v} |")
     for k, v in KIND.items():
         out.append(f"| kind | **{k}** | {v} |")
+    for k, v in WRITEUP.items():
+        out.append(f"| write-up | **{k}** | {v} |")
     out.append(
         "\nA check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); "
         "*by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) "
@@ -280,7 +296,8 @@ def render(all_rows, tree, framework):
         r = by_id[cid]
         extra = [d for d in r["depends"].split()[1:]]
         tail = f"   (also uses {', '.join(extra)})" if extra else ""
-        out.append(f"{'    ' * depth}{cid} [{tier(r)}, {r['novelty']}{', bound' if r['kind'] == 'bound' else ''}]"
+        out.append(f"{'    ' * depth}{cid} [{tier(r)}, {r['novelty']}{', bound' if r['kind'] == 'bound' else ''}"
+                   f"{', write-up draft' if r['write-up'] == 'draft' else ''}]"
                    f" {short(r['claim'], 90)}{tail}")
         for c in children[cid]:
             walk(c, depth + 1)
@@ -305,7 +322,7 @@ def render(all_rows, tree, framework):
             "stronger statement\" than these, \"more of a position\". Each says what is proved, what is only a "
             "reading, and what Lean link would move it up."
         ),
-        "draft": "Ideas still being worked out. Their checks cover only pieces; none is a result.",
+        "open": "Conjectures and unsettled questions. Their checks cover only pieces; none is a result yet.",
     }
     for t, (title, means, setby) in TIERS.items():
         out.append(f"## {title}\n")
@@ -328,7 +345,7 @@ def render(all_rows, tree, framework):
         "authority. Lean's three standard axioms are listed in [ASSUMPTIONS.md](../ASSUMPTIONS.md).\n"
         "- Several Lean files work over the integers or the rationals with fractions cleared, so an identity proved "
         "there is a polynomial identity, not a statement about every field. The row's notes say so where it matters.\n"
-        "- A checked result rests on a script: numeric checks are evidence, not proof. A draft is not a "
+        "- A checked result rests on a script: numeric checks are evidence, not proof. An open row is not a "
         "result even when its checks pass.\n"
         "- Physical claims assume the textbook model they name (special relativity, Schwarzschild, the wave "
         "equation); none of them is a new prediction.\n"
@@ -341,7 +358,7 @@ def render(all_rows, tree, framework):
         "true but explains nothing new stays on its page. Ids are permanent and never reused. Name the claims it "
         "uses (they must sit above it), the Lean theorems and checks behind it, and a source for anything known. "
         "Then run `python3 tools/claims.py`; CI runs it with `--check` and fails on a broken link or a stale page. "
-        "A row moves up the ladder when its evidence does: a draft that gets a check becomes a checked result, a "
+        "A row moves up the ladder when its evidence does: an open row that gets a check becomes a checked result, a "
         "checked result that gets a Lean proof becomes a theorem, and a position that gets the Lean link it names "
         "becomes a theorem or a checked result (change its kind and its sentence). The id stays.\n"
     )
