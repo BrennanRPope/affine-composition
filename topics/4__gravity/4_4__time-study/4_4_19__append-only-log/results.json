@@ -1,4 +1,56 @@
 {
+ "depth": {
+  "d": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40
+  ],
+  "cat_lose_t": [
+   3.5833333333333335,
+   6.583333333333333,
+   9.833333333333334,
+   12.083333333333334,
+   15.25,
+   18.333333333333332,
+   21.166666666666668,
+   24.166666666666668,
+   26.833333333333332
+  ],
+  "cat_back_lose_t": [
+   5.0,
+   7.916666666666667,
+   10.916666666666666,
+   14.083333333333334,
+   16.916666666666668,
+   19.5,
+   22.166666666666668,
+   25.5,
+   28.0
+  ],
+  "shear_lose_t": [
+   30.666666666666668,
+   480.4166666666667,
+   18632.0,
+   224849.16666666666,
+   2390517.25,
+   39029257.25,
+   802764234.0,
+   25867205698.25,
+   590179774121.0834
+  ],
+  "cat_bits_per_step": 1.3740458015267176,
+  "KS_bits": 1.3884838272612348,
+  "snapshot_bits_T1000": {
+   "cat": 1389,
+   "shear": 10
+  }
+ },
  "coarse_entropy": {
   "0": -0.0,
   "1": 2.9664797447828373,
@@ -55,6 +107,26 @@
   "L10 a view is a law element: in the view y = x - v t (the k = 0 element -v t) the 50 carriers sharing step v read as one clump (entropy 0) inside a crowd at near-maximum entropy": {
    "pass": true,
    "info": "crowd S in the lab view = 2.899; the group in its own view S = 0.000"
+  },
+  "L11 the shear and Arnold's cat map are law elements at k = 1 on matrices (I + A), compose by the law, have determinant 1 and undo exactly on the torus": {
+   "pass": true,
+   "info": "matrix law = matrix product; 20 points x 50 cat steps forward and back return exactly"
+  },
+  "L12 replaying a chaotic stream (the cat map) costs a fixed number of start digits per step, its Kolmogorov-Sinai entropy: about 1.39 bits per step": {
+   "pass": true,
+   "info": "measured 1.37 bits per step; KS entropy ln(phi^2)/ln 2 = 1.388"
+  },
+  "L13 replaying a regular stream (the shear) costs one more start digit each time the replay length doubles: digits grow like log2 t, not like t": {
+   "pass": true,
+   "info": "log2 of the replay length grows 1.05 per digit; lengths 30 to 590179774121 for d = 8 to 40"
+  },
+  "L14 1000 steps fold into one snapshot in about 15 law compositions for either stream, but the cat map's snapshot needs about 1.39 bits per step folded while the shear's needs about log2 1000": {
+   "pass": true,
+   "info": "compositions 15 and 15; snapshot entries 1389 bits (cat) vs 10 bits (shear)"
+  },
+  "L15 replay cost is the same toward the past as toward the future (the cat map's undo is chaotic at the same rate), so depth too grows away from a simple start in both directions": {
+   "pass": true,
+   "info": "backward 1.39 bits per step vs forward 1.37"
   }
  }
 }

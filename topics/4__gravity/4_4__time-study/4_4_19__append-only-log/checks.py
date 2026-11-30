@@ -168,7 +168,105 @@ in_view = coarse_view(100, -100 * grp_v)
 chk("L10 a view is a law element: in the view y = x - v t (the k = 0 element -v t) the 50 carriers sharing step v read as one clump (entropy 0) inside a crowd at near-maximum entropy",
     in_view == 0 and lab > 0.9 * Smax, f"crowd S in the lab view = {lab:.3f}; the group in its own view S = {abs(in_view):.3f}")
 
-out = {"coarse_entropy": {str(t): S[t] for t in S}, "S_max": Smax, "echo_lost_at": lose,
+# ---------------- Many event streams: regular ones and chaotic ones (L11 to L15) ----------------
+# The law one level up: matrices. Element A on dial k is the move v -> (I + kA) v; composing elements is
+# A o B = A + B + k A B, which is the matrix product (I + kA)(I + kB) = I + k(A o B).
+# Two streams on the torus (the unit square with its edges glued), both law elements at k = 1:
+#   shear  S = I + A_s, A_s = [[0,1],[0,0]]: (x, y) -> (x + y, y), a regular stream
+#   cat    C = I + A_c, A_c = [[1,1],[1,0]]: (x, y) -> (2x + y, x + y), Arnold's cat map, a chaotic stream
+def mmul(P, Q):
+    return [[P[0][0]*Q[0][0] + P[0][1]*Q[1][0], P[0][0]*Q[0][1] + P[0][1]*Q[1][1]],
+            [P[1][0]*Q[0][0] + P[1][1]*Q[1][0], P[1][0]*Q[0][1] + P[1][1]*Q[1][1]]]
+def madd(P, Q): return [[P[i][j] + Q[i][j] for j in range(2)] for i in range(2)]
+I2 = [[1, 0], [0, 1]]
+def mcomp(A, B, k):  # the law on matrices
+    AB = mmul(A, B)
+    return [[A[i][j] + B[i][j] + k * AB[i][j] for j in range(2)] for i in range(2)]
+A_s, A_c = [[0, 1], [0, 0]], [[1, 1], [1, 0]]
+S_, C_ = madd(I2, A_s), madd(I2, A_c)
+C_inv = [[1, -1], [-1, 2]]
+def act(M, v): return ((M[0][0]*v[0] + M[0][1]*v[1]) % 1, (M[1][0]*v[0] + M[1][1]*v[1]) % 1)
+def tdist(u, v):
+    return max(min(abs(u[i] - v[i]) % 1, 1 - abs(u[i] - v[i]) % 1) for i in range(2))
+
+# L11: both streams are law elements, undoable on the torus (determinant 1, integer entries), so they keep the log.
+okc = True
+rng_pts = [(F(random.randint(0, 2**60), 2**60), F(random.randint(0, 2**60), 2**60)) for _ in range(20)]
+for v0 in rng_pts:
+    v = v0
+    for _ in range(50): v = act(C_, v)
+    for _ in range(50): v = act(C_inv, v)
+    okc &= (v == v0)
+law_ok = all(madd(I2, mcomp(X, Y, 1)) == mmul(madd(I2, X), madd(I2, Y)) for X in (A_s, A_c) for Y in (A_s, A_c))
+chk("L11 the shear and Arnold's cat map are law elements at k = 1 on matrices (I + A), compose by the law, have determinant 1 and undo exactly on the torus",
+    law_ok and okc and mmul(C_, C_inv) == I2, "matrix law = matrix product; 20 points x 50 cat steps forward and back return exactly")
+
+# Replay cost: start a reader with the true start known to d binary digits, and find when their replay first leaves the
+# true stream's coarse cell (distance > 1/20). Exact arithmetic; the true start has 200 random binary digits.
+def trunc(v, d): return tuple(F(math.floor(c * 2**d), 2**d) for c in v)
+def lose_cat(v0, d, M):
+    u, w, t = v0, trunc(v0, d), 0
+    while tdist(u, w) <= F(1, 20):
+        u, w, t = act(M, u), act(M, w), t + 1
+    return t
+def lose_shear(v0, d):  # the shear's t-step snapshot is [[1, t], [0, 1]], so jump straight to time t
+    u0, w0 = v0, trunc(v0, d)
+    def off(t):
+        St = [[1, t], [0, 1]]
+        return tdist(act(St, u0), act(St, w0)) > F(1, 20)
+    lo, hi = 0, 1
+    while not off(hi): lo, hi = hi, hi * 2
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if off(mid): hi = mid
+        else: lo = mid
+    return hi
+starts = [(F(random.randint(0, 2**200), 2**200), F(random.randint(0, 2**200), 2**200)) for _ in range(12)]
+ds = list(range(8, 41, 4))
+cat_t = [sum(lose_cat(v, d, C_) for v in starts) / len(starts) for d in ds]
+cat_back = [sum(lose_cat(v, d, C_inv) for v in starts) / len(starts) for d in ds]
+shear_t = [sum(lose_shear(v, d) for v in starts) / len(starts) for d in ds]
+def slope(xs, ys):
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+lam = math.log((3 + math.sqrt(5)) / 2)              # the cat map's Lyapunov exponent = its Kolmogorov-Sinai entropy (Pesin)
+bits_per_step = 1 / slope(ds, cat_t)                 # digits of the start the reader needs per step replayed
+shear_doubling = slope(ds, [math.log2(t) for t in shear_t])
+
+# L12: a chaotic stream costs a fixed number of start digits per step replayed, and that rate is its KS entropy.
+chk("L12 replaying a chaotic stream (the cat map) costs a fixed number of start digits per step, its Kolmogorov-Sinai entropy: about 1.39 bits per step",
+    abs(bits_per_step - lam / math.log(2)) < 0.15,
+    f"measured {bits_per_step:.2f} bits per step; KS entropy ln(phi^2)/ln 2 = {lam / math.log(2):.3f}")
+
+# L13: a regular stream costs only about one extra digit each time the replay length doubles.
+chk("L13 replaying a regular stream (the shear) costs one more start digit each time the replay length doubles: digits grow like log2 t, not like t",
+    abs(shear_doubling - 1) < 0.1, f"log2 of the replay length grows {shear_doubling:.2f} per digit; lengths {int(shear_t[0])} to {int(shear_t[-1])} for d = 8 to 40")
+
+# L14: the snapshot always exists (associativity), but for the chaotic stream it is as big as the replay it saves.
+def mpow(M, t):  # square and multiply, counting law compositions
+    R_, P, n = I2, M, 0
+    while t:
+        if t & 1: R_, n = mmul(R_, P), n + 1
+        t >>= 1
+        if t: P, n = mmul(P, P), n + 1
+    return R_, n
+T = 1000
+Ct, nc = mpow(C_, T); St, ns = mpow(S_, T)
+cbits = max(abs(e) for row in Ct for e in row).bit_length()
+sbits = max(abs(e) for row in St for e in row).bit_length()
+chk("L14 1000 steps fold into one snapshot in about 15 law compositions for either stream, but the cat map's snapshot needs about 1.39 bits per step folded while the shear's needs about log2 1000",
+    nc <= 2 * math.log2(T) + 2 and ns <= 2 * math.log2(T) + 2 and abs(cbits / T - lam / math.log(2)) < 0.01 and sbits == T.bit_length() and St == [[1, T], [0, 1]],
+    f"compositions {nc} and {ns}; snapshot entries {cbits} bits (cat) vs {sbits} bits (shear)")
+
+# L15: no arrow from depth on its own either: replaying the chaotic stream backward costs exactly what forward does.
+chk("L15 replay cost is the same toward the past as toward the future (the cat map's undo is chaotic at the same rate), so depth too grows away from a simple start in both directions",
+    abs(1 / slope(ds, cat_back) - bits_per_step) < 0.15,
+    f"backward {1 / slope(ds, cat_back):.2f} bits per step vs forward {bits_per_step:.2f}")
+
+DEPTH = {"d": ds, "cat_lose_t": cat_t, "cat_back_lose_t": cat_back, "shear_lose_t": shear_t,
+         "cat_bits_per_step": bits_per_step, "KS_bits": lam / math.log(2), "snapshot_bits_T1000": {"cat": cbits, "shear": sbits}}
+
+out = {"depth": DEPTH, "coarse_entropy": {str(t): S[t] for t in S}, "S_max": Smax, "echo_lost_at": lose,
        "checks": R}
 json.dump(out, open("results.json", "w"), indent=1, default=str)
 npass = sum(v["pass"] for v in R.values())

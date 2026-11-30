@@ -8,4 +8,9 @@ PASS L7 the steps carry no arrow: the configuration at time -t is exactly the on
 PASS L8 reading back needs the full index: with steps rounded to d digits the echo is lost after a time that grows about tenfold per digit  echo lost (fidelity < 1/2) near t = 5, 42, 414 for d = 2, 3, 4; ratios 8.4, 9.9
 PASS L9 an index for a slice reads that slice back: undoing the known steps of 100 carriers returns their clump (entropy 0) while the other 300 stay scattered  slice S = 0.000, rest S = 2.970
 PASS L10 a view is a law element: in the view y = x - v t (the k = 0 element -v t) the 50 carriers sharing step v read as one clump (entropy 0) inside a crowd at near-maximum entropy  crowd S in the lab view = 2.899; the group in its own view S = 0.000
-10 of 10 pass
+PASS L11 the shear and Arnold's cat map are law elements at k = 1 on matrices (I + A), compose by the law, have determinant 1 and undo exactly on the torus  matrix law = matrix product; 20 points x 50 cat steps forward and back return exactly
+PASS L12 replaying a chaotic stream (the cat map) costs a fixed number of start digits per step, its Kolmogorov-Sinai entropy: about 1.39 bits per step  measured 1.37 bits per step; KS entropy ln(phi^2)/ln 2 = 1.388
+PASS L13 replaying a regular stream (the shear) costs one more start digit each time the replay length doubles: digits grow like log2 t, not like t  log2 of the replay length grows 1.05 per digit; lengths 30 to 590179774121 for d = 8 to 40
+PASS L14 1000 steps fold into one snapshot in about 15 law compositions for either stream, but the cat map's snapshot needs about 1.39 bits per step folded while the shear's needs about log2 1000  compositions 15 and 15; snapshot entries 1389 bits (cat) vs 10 bits (shear)
+PASS L15 replay cost is the same toward the past as toward the future (the cat map's undo is chaotic at the same rate), so depth too grows away from a simple start in both directions  backward 1.39 bits per step vs forward 1.37
+15 of 15 pass

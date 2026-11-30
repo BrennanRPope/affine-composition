@@ -7,7 +7,7 @@ after searching, never that nobody has it.*
 
 ## The answer first
 
-- **80 known, 33 new here, 38 unsure** (151 items so far; the time study's five rows were lit-checked Nov 28, see below).
+- **81 known, 33 new here, 38 unsure** (152 items so far; the time study's five rows were lit-checked Nov 28, see below).
 - The core law, the two-dial law and most physics rounds are known math or physics. **20 of the known items are new
   framings of known results**, which is real work but not a new result.
 - What's new here is mostly **links between fields** and **formal (Lean) work**, plus a few results: the fused hyperoperation
@@ -30,7 +30,7 @@ Rules for sorting:
 - **New here:** a real search found nothing, or the audit found the pieces but not the link. Say exactly what's new.
 - **Unsure:** the search was thin or not done. These are the next literature checks.
 
-## Known (80)
+## Known (81)
 
 | # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
@@ -114,6 +114,7 @@ Rules for sorting:
 | U16 | 'Balanced' as the rest state of the neighbour chain; speed limit does the main cut to the four-leaf | new framing; lit check Nov 28: the cut and 'balanced for every observer' are in print (Pirani 1957; Bondi-Pirani-Robinson 1959; Baez-Bunn 2005); the neighbour-average reading is new here | `time-study/shape` | 2026-11-28 |
 | U17 | One rung-1 chain carries both the wave's twist and quantum phase through the same i | new framing; lit check Nov 28: close to known. Clocks in a wave picking up a phase gap: Kolkowitz et al. 2016 (PRD 94, 124043); the wave's E + iB as one complex field: Przanowski et al. 2023. Seeing both in one chain is a reading, not a derivation | `time-study/quantum` | 2026-11-28 |
 | K42 | Unitary evolution keeps information and black holes return it scrambled; erasure costs at least kT ln 2 per bit (measured); coarse-grained entropy grows while fine-grained is fixed under reversible steps; spin echo reverses the spread; the arrow needs a low-entropy start; simplest Diósi–Penrose collapse ruled out underground | Landauer 1961; Bennett 1973; Bérut et al. 2012; Hahn 1950; Gibbs 1902; Albert 2000; Page 1993; Hayden-Preskill 2007; Hawking 2005; Penrose 1996; Diósi 1989; Donadi et al. 2021 | `time-study/append-only-log` | 2026-11-30 |
+| K43 | Chaotic maps cost their Kolmogorov-Sinai entropy per step to predict (= sum of positive Lyapunov exponents; = a trajectory's information growth rate); the cat map is an invertible chaotic torus map with entropy ln phi^2; logical depth and computational irreducibility as definitions | Kolmogorov 1958; Sinai 1959; Pesin 1977; Brudno 1983; Arnold-Avez 1968; Bennett 1988; Wolfram 2002 | `time-study/append-only-log` | 2026-11-30 |
 
 ## New here (33)
 
@@ -194,7 +195,7 @@ Rules for sorting:
 | U26 | Horizon steps ride the chain's speed-limit fixed point, so the law allows only 1 or 2 states per step; 1 gives no area step, so a stepped (winding) horizon carries 2. Leftover assumption: horizon steps wind | reading, not lit-checked | `time-study/forced-two` | 2026-11-28 |
 | U27 | At a horizon the time helix's winding is locked to the twist for gauge-free steps (h = +-w), so the helix's own winding forces 2 states; leftover assumption: horizon steps are gauge-free | reading, not lit-checked | `time-study/winding-twist` | 2026-11-28 |
 | U28 | On the time helix's grid the edge labels sit at winding 0, twist 0, so the 2 winding states per step stay 2; but if edge labels count the area step forks: 2.77 (don't count), 5.55 (one 2-valued label), 7.17 (3-valued) | reading, not lit-checked | `time-study/edge-pieces` | 2026-11-29 |
-| U29 | Open hypothesis (Brennan's framing): reality keeps an append-only log of law steps; the log scatters across carriers so a coarse view sees disorder (entropy is the scattering itself), and time's arrow is the gap between cheap writing and hard reading; a view is the index that reads a slice back. A reading of known pieces; the arrow still needs a clumped start | reading, not lit-checked | `time-study/append-only-log` | 2026-11-30 |
+| U29 | Open hypothesis (Brennan's framing): reality keeps an append-only log of law steps; the log scatters across carriers so a coarse view sees disorder (entropy is the scattering itself), and time's arrow is the gap between cheap writing and hard reading; a view is the index that reads a slice back. Round 2: entropy as the cost of rerunning many event streams (KS entropy for chaotic ones) and logical depth as the arrow; depth swaps a clumped start for a simple one but still grows both ways. A reading of known pieces | reading, not lit-checked | `time-study/append-only-log` | 2026-11-30 |
 
 ## Lit check: the time study (Nov 28)
 

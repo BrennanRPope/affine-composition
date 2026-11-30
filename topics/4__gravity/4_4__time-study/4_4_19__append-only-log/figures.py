@@ -101,3 +101,33 @@ ax.set_title("An index for a slice reads that slice back")
 ax.legend(fontsize=9, loc="upper right")
 fig.tight_layout(); fig.savefig("figures/al3_reading_back.png", dpi=130); plt.close(fig)
 print("wrote figures/al1_log_scatter_view.png, al2_scatter_entropy.png, al3_reading_back.png")
+
+# ---------- Figure 4: many event streams, regular and chaotic ----------
+import json
+D = json.load(open("results.json"))["depth"]
+rng = np.random.default_rng(7)
+P0 = np.c_[0.3 + 0.08 * rng.random(600), 0.3 + 0.08 * rng.random(600)]
+def run(M, P, t):
+    for _ in range(t): P = (P @ np.array(M).T) % 1
+    return P
+fig = plt.figure(figsize=(15, 6))
+gs = fig.add_gridspec(2, 4, width_ratios=[1, 1, 1, 1.6])
+for r, (M, name, col) in enumerate([([[1, 1], [0, 1]], "regular stream (shear)\nA = [[0,1],[0,0]]", GREEN),
+                                     ([[2, 1], [1, 1]], "chaotic stream (cat map)\nA = [[1,1],[1,0]]", ORANGE)]):
+    for c, t in enumerate([0, 3, 8]):
+        ax = fig.add_subplot(gs[r, c]); P = run(M, P0, t)
+        ax.scatter(P[:, 0], P[:, 1], s=1.5, c=col); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
+        ax.set_xticks([]); ax.set_yticks([]); ax.set_aspect("equal"); ax.set_title(f"t = {t}", fontsize=10)
+        if c == 0: ax.set_ylabel(name, fontsize=9.5, color=col)
+ax = fig.add_subplot(gs[:, 3])
+d = np.array(D["d"])
+ax.plot(D["cat_lose_t"], d, "o-", color=ORANGE, label="chaotic (cat map): about 1.39 digits per step,\nits Kolmogorov–Sinai entropy")
+ax.plot(D["cat_back_lose_t"], d, "x--", color=ORANGE, alpha=0.6, label="the same stream replayed backward")
+ax.plot(D["shear_lose_t"], d, "s-", color=GREEN, label="regular (shear): one more digit\neach time the replay doubles")
+ax.set_xscale("log"); ax.set_xlabel("steps replayed before the replay leaves the true cell")
+ax.set_ylabel("binary digits of the start the reader holds")
+ax.set_title("Piecing a stream back together: the cost of rerunning it")
+ax.legend(fontsize=9, loc="lower right")
+fig.suptitle("Many event streams, each a chain of law steps y = (I + A)x on the torus", fontsize=12)
+fig.tight_layout(); fig.savefig("figures/al4_regular_and_chaotic_streams.png", dpi=130); plt.close(fig)
+print("wrote figures/al4_regular_and_chaotic_streams.png")

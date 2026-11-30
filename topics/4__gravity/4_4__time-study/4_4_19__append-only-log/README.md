@@ -9,11 +9,12 @@
 **Status: an open hypothesis, not a result.** Nov 30, 2026. The law (a ∘ₖ b = a + b + k·ab, every step undoable away from
 the wall) can check a few pieces of the idea, and those checks pass. The idea as a whole, that time's arrow *is* the gap
 between cheap writing and hard reading, is a reading of known physics. It is not derived from the law, and the law alone
-gives no arrow (step 6).
+gives no arrow (step 6). A second round the same day (below) adds Brennan's picture of many event streams and his candidate
+source for the arrow, logical depth, and checks what the law can say about it.
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **10 of 10 pass** (exact fractions, under a
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **15 of 15 pass** (exact fractions, about a
 second). Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/)
-al1 to al3. Hashes: [`SHA256SUMS`](SHA256SUMS).
+al1 to al4. Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 ## The result first
 
@@ -39,6 +40,11 @@ view sees disorder, and that spreading is what entropy measures, while the exact
    slice back while the rest stays scattered.
 8. **A view is a law element (L10).** In the view y = x − v·t, carriers that share the step v read as one clump inside a
    crowd at near-maximum entropy.
+9. **Round 2: chaotic streams cost a fixed number of digits per step to replay (L11 to L15).** A regular stream (a shear)
+   needs one more digit of its start each time the replay doubles in length; a chaotic one (Arnold's cat map, also a law
+   element) needs about 1.39 more binary digits for every single step, which is its Kolmogorov–Sinai entropy. A snapshot
+   always exists, but for the chaotic stream it is as big as the replay it saves. Depth as the arrow swaps "a clumped start"
+   for "a simple start", but it still grows both ways from that start (L15).
 
 ## How it came up
 
@@ -176,6 +182,75 @@ shift −v·t on dial 0), those 50 sit still and read as one clump, entropy 0, w
 In physics this is a co-moving frame, Galilean and well known. In this project's language it is the law's change of view:
 the right view makes a slice of the log readable, which is the "index" of the hypothesis.
 
+## Round 2: many event streams, and depth as the arrow
+
+Later on the same call Brennan carried the software picture further. Rerunning an event stream "takes time and it takes
+effort and it takes energy", so in computing "they create separate jobs that are creating these snapshots in time so that
+you can query the data as opposed to ... querying the event stream". And the universe has not one stream but "a very large
+number": "the way each one relates to the other might be very similar ... with geometry you can see these all behave the
+same ... you can trust the behavior of these kinds of event streams. But these other event streams over here ... They're
+chaotic ... But they're still all event streams. At the core." His reading of entropy, offered with "I could be wrong":
+it is "that measure of ... how hard it is to piece that information back together in an orderly way, having to rerun the
+transactions to be able to see it, and I think nature kind of has to do this sometimes and it's expensive." Nature, on
+this picture, keeps no snapshot jobs of its own.
+
+He also gave a position on what makes the future new. New information is new the way the next digits of pi are new:
+fixed by a rule, yet not known until someone works them out. It is made explicit, not drawn at random. He agreed this is
+Bennett's **logical depth** (how long the shortest description takes to run) and Wolfram's **computational
+irreducibility** (no shortcut beats running the steps), and said: "I'm on that side of the debate." So the candidate arrow
+is depth piling up step by step. Bennett's slow-growth law says depth can only build up gradually, so a deep state is
+evidence of a long history.
+
+### What the law can check
+
+![Two families of streams on the torus. The shear keeps a clump as one thin band; the cat map scatters it within eight steps. Right: digits of the start needed to replay the stream, one per doubling for the shear, about 1.39 per step for the cat map, the same backward](figures/al4_regular_and_chaotic_streams.png)
+
+**Both kinds of stream are law steps (L11).** One level up from numbers, the law acts on matrices: the element A on dial k
+is the move v ↦ (I + kA)v, and composing elements by A ∘ B = A + B + k·AB is exactly multiplying the matrices. On the
+torus (a square with its edges glued) two elements at k = 1 make the two kinds of stream Brennan described:
+
+- **A regular stream:** the shear, A = [[0, 1], [0, 0]], so (x, y) ↦ (x + y, y). A clump becomes a thin band and stays one.
+- **A chaotic stream:** Arnold's cat map, A = [[1, 1], [1, 0]], so (x, y) ↦ (2x + y, x + y). A clump is smeared over the
+  whole torus within about eight steps.
+
+Both have determinant 1 and integer entries, so both undo exactly on the torus: 50 cat steps forward and back return 20
+exact starting points exactly. So the chaotic streams keep the log too, as he said: "they're still all event streams".
+
+**Piecing it back together costs digits (L12, L13).** Give a reader the true start to d binary digits and let them rerun
+the stream. Count the steps until their replay leaves the true one's coarse cell.
+
+- For the **shear**, the replay lasts from about 30 steps at d = 8 to about 6 × 10¹¹ steps at d = 40. One more digit
+  doubles the replay length, so replaying t steps costs only about log₂ t digits (L13).
+- For the **cat map**, each step replayed costs about 1.37 more binary digits (measured). The exact rate is
+  ln(φ²)/ln 2 = 1.39, the map's Lyapunov exponent, which by Pesin's formula is its **Kolmogorov–Sinai entropy rate**
+  (L12). Brudno's theorem says the same number is the rate at which a typical trajectory's information content grows.
+
+So Brennan's "how hard it is to piece it back together" has a known, measurable form: for a chaotic stream it is the KS
+entropy, the cost per step of rerunning the transactions, and it is the same number however the stream is read.
+
+**Snapshots exist, but they don't make chaos cheap (L14).** Associativity means any run of law steps folds into one
+element, so a snapshot is always available: 1000 steps fold in 15 compositions by repeated squaring, for either stream.
+But the snapshot's own size tells the story. The shear's 1000-step snapshot is [[1, 1000], [0, 1]], 10 bits. The cat map's
+has entries of 1389 bits, 1.39 bits per step folded. The cost of rerunning has not gone away; it has moved from time into
+digits. In Brennan's terms, a snapshot job for a regular stream is cheap and one view summarises many streams; for a
+chaotic stream the snapshot is as expensive as the replay it saves.
+
+This is also a **bound on the law kept on purpose**: the law's composition is the opposite of irreducible. A run of
+identical law steps can always be shortcut by folding. Any depth in a log of law steps has to come from what is written
+in it (which step comes next, like which digit of pi comes next), or from the cost of the digits, not from composing.
+
+### What depth fixes, and what it doesn't
+
+- **It fixes the first limit's form.** The first round found that entropy rising needs a clumped, low-entropy start
+  (step 6). Depth doesn't need that: a start can look completely disordered and still be shallow, like the digits of pi,
+  which look random but come from a short rule. So depth swaps "a clumped start" for "a simple start", a start with a
+  short description. Whether that is a weaker or more natural assumption is open.
+- **It doesn't fix the two-way symmetry.** The cat map's undo is chaotic at the same rate, so replaying toward the past
+  costs exactly what replaying toward the future does: 1.39 bits per step both ways (L15). From a simple moment, depth
+  grows in both directions of time, just as entropy did. The arrow still points away from a special moment; depth changes
+  what makes the moment special, not the fact that one is needed.
+- **The earlier limit stays on the page as a bound.** The steps alone give no direction (L7), and that is still true.
+
 ## Can any of it be tested?
 
 Brennan asked this directly. Honest answers, each with what it would show:
@@ -210,7 +285,11 @@ Brennan asked this directly. Honest answers, each with what it would show:
    the snapshot, is Brennan's tree-in-the-forest question, and step 2 only sharpens it.
 5. **The plane law could mix.** On the plane, law steps don't commute, so a single carrier might fold and scatter where the
    one-number law can't. That is the natural next check.
-6. **Penrose.** If gravity collapses states, information is erased and the hypothesis needs an exception at that scale.
+6. **Depth needs a simple start, and still points both ways (L15).** Which is the better extra input, a clumped start or a
+   short description, is open; neither comes from the law yet.
+7. **Varying steps.** The law's own composition can always be folded (L14), so irreducibility must come from a log whose
+   steps vary. Whether a log of varying law steps can be shown to have no shortcut is untried.
+8. **Penrose.** If gravity collapses states, information is erased and the hypothesis needs an exception at that scale.
 
 ## Assumptions
 
@@ -225,8 +304,13 @@ Brennan asked this directly. Honest answers, each with what it would show:
   its information never changes. For one carrier on a dial k ≠ 0 the differential entropy of a blob shifts by log|M|
   (L4), so "fine-grained entropy is fixed" holds for the shift dial and for the count of distinct states, not for
   differential entropy under a stretch.
+- **Round 2 (L11 to L15).** The streams live on the torus, the unit square with its edges glued (a modeling choice, like the
+  loop in round 1). The two streams are fixed law elements at k = 1 on 2×2 matrices; a reader's start is the true start
+  cut to d binary digits; "leaves the true cell" means the two replays differ by more than 1/20 in some coordinate; 12
+  random starts with 200 binary digits each, d from 8 to 40. The digits-per-step rate is a fitted slope compared with the
+  known value within 0.15 bits; logical depth itself is not computed (it isn't computable in general), only replay cost.
 - **Echo.** "Back" means within 0.01 of the true start on the loop; steps are rounded to d decimal digits.
-- **What is checked how.** L1 to L10 are exact checks in fractions on chosen examples, not proofs. The group facts behind
+- **What is checked how.** L1 to L15 are exact checks in fractions on chosen examples, not proofs. The group facts behind
   L1 to L3 are proved in Lean for the library's cases named in step 1; nothing new on this page is in Lean.
 - **The hypothesis itself** (time's arrow as the gap between writing and reading) is a reading, not a theorem, and is not
   checked by anything here.
@@ -247,10 +331,16 @@ Brennan asked this directly. Honest answers, each with what it would show:
 | One carrier under the law never scatters; entropy changes only by log\|M\| (L4) | known math (an affine map is monotone), stated here as a bound on the law | — |
 | A snapshot of law steps keeps the state and drops the path; on one dial it drops the order too (L3) | known math (commutative group), new framing as array vs log | — |
 | Reading back with d-digit steps lasts about 10ᵈ times longer per digit for free carriers (L8) | known physics in a toy, linear because nothing is chaotic | — |
+| Chaotic maps cost their Kolmogorov–Sinai entropy per step to predict; KS entropy = sum of positive Lyapunov exponents; it is also the information growth rate of a trajectory | known | Kolmogorov 1958; Sinai 1959; Pesin 1977; Brudno 1983 |
+| Arnold's cat map is a chaotic, invertible automorphism of the torus with entropy ln φ² | known | Arnold and Avez 1968 |
+| Logical depth grows slowly; some processes have no shortcut | known definitions and claims, debated | Bennett 1988; Wolfram 2002 |
+| The shear and the cat map are law elements at k = 1 on matrices; replay cost per step = KS entropy (L11 to L13) | known math, new framing as the law's regular and chaotic event streams | — |
+| A snapshot (fold) always exists by associativity, but for a chaotic stream it is as big as the replay it saves (L14) | known math, stated here as a bound: the law's composition is never irreducible | — |
+| Depth as the arrow swaps a clumped start for a simple start, and still grows both ways (L15) | **open**; Brennan's position (Bennett, Wolfram), the two-way bound checked here | tally row U29 |
 | Time's arrow is the gap between cheap writing and hard reading of a kept log; entropy is the scattering | **open hypothesis**, a reading of known pieces; Brennan's question and framing, Nov 30 | tally row U29 |
 
 No new mathematical fact is claimed, so nothing goes to the [new-facts levers](../../../9__reviews/9_3_4__new-facts-levers/)
-yet. Tally rows: K42 (the physics anchors) and U29 (the hypothesis) in [KNOWN-VS-NEW.md](../../../../docs/KNOWN-VS-NEW.md).
+yet. Tally rows: K42 (the physics anchors), K43 (chaos, KS entropy and depth) and U29 (the hypothesis) in [KNOWN-VS-NEW.md](../../../../docs/KNOWN-VS-NEW.md).
 
 ## Sources
 
@@ -270,15 +360,20 @@ yet. Tally rows: K42 (the physics anchors) and U29 (the hypothesis) in [KNOWN-VS
   2021).
 - J. W. Gibbs, *Elementary Principles in Statistical Mechanics* (1902); D. Z. Albert, *Time and Chance* (2000); H. D. Zeh,
   *The Physical Basis of the Direction of Time*.
+- A. N. Kolmogorov (1958) and Ya. G. Sinai (1959) on the entropy of dynamical systems; Ya. B. Pesin, *Russian Math.
+  Surveys* (1977); A. A. Brudno, *Trans. Moscow Math. Soc.* (1983); V. I. Arnold and A. Avez, *Ergodic Problems of
+  Classical Mechanics* (1968).
+- C. H. Bennett, "Logical depth and physical complexity", in *The Universal Turing Machine: A Half-Century Survey*
+  (1988); S. Wolfram, *A New Kind of Science* (2002), on computational irreducibility.
 - M. Fowler, "Event Sourcing" (2005), for the software picture of logs and snapshots.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| [`checks.py`](checks.py) | the 10 exact checks L1 to L10 |
-| [`checks_output.txt`](checks_output.txt) | saved output, 10 of 10 pass |
-| [`results.json`](results.json) | coarse entropy over time, echo-loss times, each check's line |
-| [`figures.py`](figures.py) | draws the three figures (numpy, matplotlib) |
-| [`figures/`](figures/) | al1 the idea, al2 scattering and entropy, al3 reading back |
+| [`checks.py`](checks.py) | the 15 exact checks: L1 to L10 (round 1), L11 to L15 (round 2) |
+| [`checks_output.txt`](checks_output.txt) | saved output, 15 of 15 pass |
+| [`results.json`](results.json) | coarse entropy over time, echo-loss times, round 2 replay costs, each check's line |
+| [`figures.py`](figures.py) | draws the four figures (numpy, matplotlib) |
+| [`figures/`](figures/) | al1 the idea, al2 scattering and entropy, al3 reading back, al4 regular and chaotic streams |
 | [`SHA256SUMS`](SHA256SUMS) | hashes of the files above |
