@@ -20,6 +20,11 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 [`snapshots.npz`](snapshots.npz) (about a minute). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/)
 (about 6 s). Helpers and the solver: [`vpins.py`](vpins.py). No Lean in this pass.
 
+Round 2 (same day, charts that deform; §10 to §15): checks [`checks2.py`](checks2.py) →
+[`checks2_output.txt`](checks2_output.txt), **16 of 16 pass** in under a second. Runs: [`runs2.py`](runs2.py) (2D
+encounters, about 80 s) and [`tubes3d.py`](tubes3d.py) (3D tubes, about 4 minutes on four cores). Pictures:
+[`figures2.py`](figures2.py) → figures 7 to 11. Helpers: [`ovals.py`](ovals.py).
+
 Plain names, as on 6.2.7: a law element acts as y = m·x + b with **slope m = 1 + k·a** and **intercept b = a**. A turn
 by α about a point c is m = e^{iα}, b = c(1 − m): the element a = b on dial **k = −1/c**, whose **wall** −1/k is c.
 That centre is the **pin**. A **chart** is the pin's own polar coordinates (log r, θ). Spin means vorticity; a vortex's
@@ -64,6 +69,48 @@ Is it new? The fluid mechanics, the merge criterion, the topology and every brid
 ours is the reading in the law's letters, the generator form of the merge rule, the φ = ψ^i phrasing of
 Madelung-versus-Cole–Hopf as a quarter turn of each chart, and the measured error budget of the per-pin picture on these
 runs.
+
+### Round 2 result first: charts that deform
+
+**One oval per vortex cuts the error about 3× while vortices are apart, and does nothing at merger. Merging vortices
+squash unevenly (round core, oval skirt), so they need a stack of shapes, one per ring, plus a shift. Each vortex's
+oval can be read off its neighbour's flow, and the moment no steady oval is left, the vortex is about to merge or be
+stripped. The law composes only the turn part. Past affine, nothing composes in a finite way.**
+
+1. **One affine chart per vortex (an oval).** Error while apart falls from 2.4–4.8% to 0.9–1.5% (3.2–3.6× on every
+   encounter). At the merger peak it stays at 19.5%, against 22% for round charts (figure 7).
+2. **Where affine stops (a bound on the law).** Near merger the core of each vortex stays nearly round while its skirt
+   goes strongly oval toward the other: the shape changes with distance from the pin, which no single affine map can
+   do. An oval per ring brings the merger peak to 11%; adding the shift mode (m = 1, the cores going lopsided) brings
+   it to 2.3%, and triangles, squares and pinches (m = 3, 4) add little. After the merge the error is the radial
+   profile, not the shape (3% with the measured profile, 11% with a Gaussian). A weak vortex being stripped needs high
+   modes, up to m = 8 (filaments). These steps cost hundreds of numbers per vortex, so they measure how much shape
+   there is, not a compact chart.
+3. **The encounters Brennan listed.** Same spin squashes each vortex along the line between them, opposite spin across
+   it (figures 8, 9). Unequal pairs squash the weak one far more (axis ratio up to 4.7 at 2 : 1). Dipoles and far pairs
+   stay mildly oval and one oval each is enough for them.
+4. **Each oval read off its neighbours.** The steady elliptical patch in the neighbour's strain (Moore–Saffman, Kida)
+   gives the direction to within 8° (90th percentile, 152 ovals) and the stretch to about 0.76 of its value while the
+   strain is weak. When the neighbour's strain leaves no near-round steady oval, the vortex merges or is stripped later
+   (equal pair: lost at t = 16, merged at t = 31; weak vortex at 2 : 1: lost at t = 6, gone at t = 25); the far pair
+   and the dipoles never lose it and never merge. This is the known merger criterion, seen per chart.
+5. **What composes.** The law is y = m·x + b, turns and scales. An oval needs one more slope: y = m·x + n·x̄ + b, with
+   the conjugate slope n giving the stretch. Affine generators add exactly in a merge, about a matrix-weighted pin (the
+   round-1 rule is its n = 0 case). But the merged vortex keeps none of the ovals: it winds them into arms and goes
+   round within about five time units. Beyond affine, two shape fields bracket into a higher one (degree 2 gives
+   degree 3), so there is no finite family to compose in; the group there is all area-keeping maps of the plane
+   (Arnold).
+6. **3D, coarse.** Same-spin parallel tubes flatten most (axis ratio 2.8, starting to merge as in 2D). Tubes crossing at
+   45°, 90° or 135° barely flatten (at most 1.3): they meet over only a short stretch. Our first guess, that crossing
+   tubes squash more, missed. Antiparallel tubes flatten across the line between them (like the 2D dipole) and start
+   to reconnect where the bend brings them closest: 15% of the circulation leaves the tubes there by t = 8, against 5%
+   from plain spreading where they are far apart.
+
+**Does this open a lead?** A narrow one. The per-chart reading of the merger criterion (lose the steady oval, merge
+soon after) is a cheap, local test that a "field of walls" rule would have to pass, and it is now measured on six
+encounters. On the law itself it is a bound: the law's own letters hold the turn of each chart and where merged charts
+go, and one conjugate slope n holds the oval while apart, but the uneven squash of a real merger is outside any finite
+family of maps. Nothing here bears on the 3D Navier–Stokes problem.
 
 ---
 
@@ -263,6 +310,126 @@ flow with a two-component ψ; and a hydrodynamic Schrödinger equation adds visc
 the same idea those papers chase. This page says where the gap is: the partial Wick angle that keeps vortices loses
 real-valued spin, and the one that gets viscosity loses vortices.
 
+## 10. Round 2: Brennan asks how vortices deform each other
+
+After round 1, Brennan said he wouldn't assume vortices stay round: "It's more the question of it's being able to
+understand how they deform each other", like per-object collision physics in a 3D game. He added that they "would
+squash each other in different ways depending on which direction that they ran into each other ... from orthogonal to
+almost parallel ... spinning in different directions", and that it "might be pinching it" too, not only turning into an
+oval: "all of these are transformations that I can understand could be programmed into a graphics model, so it seems
+like we could also be able to figure out the math behind it."
+
+So this round gives each vortex a chart that can stretch and shear, not only turn, and climbs a ladder of deformations
+past that. Six 2D encounters (the same solver as round 1, N = 128, ν = 5 × 10⁻⁴, cores 0.15, vortex 1 of spin 1):
+same spin at 1 : 1, 2 : 1 and 4 : 1 one unit apart, same spin 1 : 1 at 1.6 apart, and opposite spin at 1 : 1 and 2 : 1.
+Then five coarse 3D runs of two tubes meeting at angles.
+
+## 11. One oval per vortex: a third of the error while apart, nothing at merger
+
+An oval chart is an elliptical Gaussian: pin, spin and a 2 × 2 spread Σ. Its shape comes from the second moments of the
+vortex's own cell above a fifth of its peak, and its size from the peak. As an affine map of the plane that is
+y = m·x + n·x̄ + b in complex numbers: the law's slope m does the turn and scale, the conjugate slope n stretches a
+circle into an ellipse with axis ratio (|m| + |n|)/(|m| − |n|) (Beltrami coefficient μ = n/m̄). The law's elements are
+exactly the slice n = 0 (G1, G2).
+
+![Figure 7: the deformation ladder on the merging pair](figures/7-deformation-ladder.png)
+
+While the vortices are apart the oval charts cut the velocity error by a factor of 3.2 to 3.6 on every encounter (H1;
+figure 7a, red against dashed grey). At merger they buy almost nothing: 19.5% against 22% at the worst frame (H2).
+That was the first miss of the round: the gap round 1 found (23–26% at merger) does not close with ovals.
+
+Figure 7c shows why. Measured ring by ring out from the pin, the oval part of a merging vortex is small in the core
+(0.06–0.2 of the round part) and large in the skirt (1 to 1.4), leaning toward the other vortex. The squash changes with
+distance from the pin. One affine map applies the same stretch at every radius, so it cannot hold this.
+
+## 12. The deformation ladder: what each step buys
+
+Each step keeps more of each vortex's own spin field, by angular Fourier mode about its pin, with amplitudes free in
+every ring one grid step wide (figure 7b, H3 to H5):
+
+| Step | Merger peak (1 : 1) | Mean over the run (1 : 1) | Numbers per vortex |
+|---|---|---|---|
+| round Gaussian (round 1) | 22% | 9.8% | 4 |
+| one oval (one affine chart) | 19.5% | 7.6% | 6 |
+| round, measured profile (m = 0) | 14% | 5.4% | about 170 |
+| an oval per ring (m = 0, 2) | 11% | 2.1% | about 490 |
+| + shift (m = 1) | 2.3% | 0.9% | about 790 |
+| + triangle (m = 3) | 1.5% | 0.7% | about 1,080 |
+| + square or pinch (m = 4) | 1.3% | 0.5% | about 1,340 |
+| up to m = 8 | 1.3% | 0.4% | about 2,100 |
+
+Three things stand out. The shift mode (m = 1) is what fixes the merger: the two cores go lopsided toward each other,
+and an oval per ring alone leaves 11% (a second miss, kept: we expected the ovals to carry it). After the merge the error
+is the radial profile, not the shape: the round chart with the measured profile is under 3% while the round Gaussian
+stays at 11% (H4). Brennan's pinches (m = 3, 4) add little to a merger, but a weak vortex being stripped needs them and
+more: at 4 : 1, m ≤ 4 leaves 5% and m ≤ 8 halves it (H5; the filaments). The cost column is honest: past one oval
+these steps are measurements of how much shape there is, not compact charts.
+
+## 13. The encounters: who squashes whom, and which way
+
+![Figure 8: six encounters](figures/8-encounters.png)
+
+Same spin squashes each vortex along the line between them; opposite spin squashes it across the line (figure 9b).
+Equal pairs squash both a little until merger nears; at 2 : 1 the weak one goes to axis ratio 4.7 before it is wound in;
+at 4 : 1 the weak one is stripped within three time units. The far pair and both dipoles stay mildly oval for the whole
+run, and one oval each is enough for them (under 1.5% error). Merges and stripping need the ladder (figure 8a).
+
+## 14. Reading each oval off its neighbours
+
+![Figure 9: ovals from neighbours](figures/9-ovals-from-neighbours.png)
+
+Each vortex feels its neighbour's flow as a strain plus a turn. The classical answer to "what oval does a vortex take in
+a strain" is the steady elliptical patch (Moore and Saffman 1971, Kida 1981): its own flow inside (Kirchhoff's, checked
+against the solver in G5) plus the neighbour's strain, in the frame turning with the pair, must leave its shape fixed.
+We solved that for every vortex on every frame from its neighbour's pin and spin alone, and compared:
+
+- **Direction:** within 8° for 90% of 152 ovals while the strain is weak (K2): along the line for same spin, across it
+  for opposite spin.
+- **Stretch:** proportional, the measured axis ratio minus one at about 0.76 of the patch's (a Gaussian is softer than
+  a patch). In weak strain the patch gives 1 + e/(ω/4 − Ω), which the solver reproduces (K1).
+- **When the steady oval is lost, a merge follows (K3).** Past a strain of about 0.03 of its own spin, no near-round
+  steady oval exists. The equal pair loses it at t = 16 and merges at t = 31. The weak vortex at 2 : 1 loses it at
+  t = 6 and is gone at t = 25. The weak vortex at 4 : 1 never has one and is stripped by t = 3. The far pair and the
+  dipoles never lose it and never merge.
+
+This is the known criterion (Saffman and Szeto 1980; Melander, Zabusky and McWilliams 1988; Legras and Dritschel 1993;
+Meunier et al. 2002), read as a property of each chart and its neighbour.
+
+## 15. What composes, and 3D
+
+![Figure 10: what composes](figures/10-what-composes.png)
+
+**Inside affine, generators add.** Two affine charts' flows L₁(z − c₁) + L₂(z − c₂) are one flow (L₁ + L₂)(z − c) about
+c = (L₁ + L₂)⁻¹(L₁c₁ + L₂c₂), exactly (G3). For pure turns that is round 1's spin-weighted mean pin. So the law's merge
+rule extends to ovals as a rule for adding generators.
+
+**But the merged vortex doesn't keep the ovals.** Its axis ratio relaxes from 1.12 to 1.04 (equal pair) and from 1.40
+to 1.02 (2 : 1) within about five time units (figure 10c): the oval part winds into arms and the vortex goes round. A
+merge adds generators; it is not a product of two charts, and nothing about the oval is conserved through it.
+
+**Past affine there is no finite family.** Affine vector fields close under the bracket; quadratic ones bracket into
+cubic ones (G4), and so on up. The maps that keep area form one infinite-dimensional group (Arnold 1966, the group whose
+geodesics are the 2D Euler flows). So Brennan's pinches are real, but they do not compose in a finite way: each step up
+the ladder brings the next. That is a bound on how far the law's letters reach in fluid charts: turn and scale (m), plus
+one conjugate slope (n) for a stretch, and no further in closed form.
+
+![Figure 11: tubes in 3D](figures/11-tubes-in-3d.png)
+
+**3D, coarse.** Two Gaussian tubes (circulation 1, core 0.4, 1.2 apart where they meet) in a periodic box at N = 48 and
+circulation/viscosity 200, run to t = 8 with a small pseudo-spectral solver; we track the oval of each tube's own
+cross-section where they meet.
+
+- Same-spin parallel tubes flatten most, to axis ratio 2.8, and start to merge, as in 2D (L1).
+- Tubes crossing at 45°, 90° and 135° flatten only to 1.24–1.31: they meet over a short stretch and each turns the other
+  rather than squashing it. Our first guess, that crossing tubes squash more, missed (kept as a bound, L1).
+- Antiparallel tubes, bent toward each other, flatten across the line between them (70–81° from it), like the 2D
+  dipole (L2), and start to reconnect where they are closest: the circulation along the tubes through the crest plane
+  falls 15% by t = 8, against 5% where they are far apart (L3). That is the start of reconnection, the fifth chart
+  event round 1 asked about, where tubes re-pair.
+
+Out of reach at this size: full reconnection and the bridges it leaves (Kida and Takaoka 1994 need higher resolution),
+how a tube's oval varies along it, and sweeping the angle finely. The 3D numbers are coarse and one run each.
+
 ## Assumptions
 
 - **2D, periodic box, small runs.** N = 128 grid (64 in the quick checks), Reynolds numbers G/ν of 2000–4000. The box
@@ -278,6 +445,17 @@ real-valued spin, and the one that gets viscosity loses vortices.
 - **The Burgers vortex is taken as its exact axisymmetric formula,** not run in 3D.
 - **Checked numerically only.** D5 and F1/F2 are exact identities and could go into Lean (with complex numbers built by
   hand in core Lean); this pass did not add them.
+- **Round 2: ovals are measured, not fitted.** An oval's shape comes from second moments above 0.2 of the peak, its
+  size from the peak (exact for an elliptical Gaussian). The ladder's steps are least-squares fits per one-grid-step
+  ring, with as many modes as each ring can fit; their parameter counts are hundreds per vortex.
+- **Round 2: the neighbour prediction uses a uniform patch** (the Moore–Saffman/Kida model) in the strain of the
+  neighbour taken as a round Lamb–Oseen vortex, in the frame turning at (G₁ + G₂)/(2πd²). Real vortices are Gaussian,
+  which is why the stretch comes out at 0.76 of the patch's.
+- **Round 2: 3D is coarse.** N = 48 (core 0.4 is three grid steps), circulation/viscosity 200, t ≤ 8, one run per
+  angle, cross-sections restricted to each tube's own core on its side of the mid-plane. The reconnection measure is
+  the circulation of one sign through a half-plane, with a far-plane control.
+- **Round 2 checks G1–G4 are exact identities checked numerically** (affine composition, generator sum, bracket
+  degree); they could go into Lean.
 
 ## Known vs new
 
@@ -299,18 +477,35 @@ real-valued spin, and the one that gets viscosity loses vortices.
 | Merge rule as the law's generators adding (weighted pin, k = 0 for a dipole), made exact by impulse conservation | ours (a reading of known conservation) | D5, D6, E1 |
 | φ = ψ^i: Cole–Hopf and Madelung as a quarter turn of each chart's log, swapping vortex and sink | ours (a phrasing of the known imaginary-time link) | F1, F2 |
 | Error budget of round per-pin charts: 2–8% apart, 23–26% at merger, 6–8% after | ours (measured on these runs) | figures 3, 4; C1, E4 |
+| Elliptical patch in strain: steady shape, axis ratio 1 + e/(ω/4 − Ω) in weak strain; no steady shape past a strain limit | known | Moore and Saffman 1971; Kida, J. Phys. Soc. Jpn. 50 (1981); Lamb 1932 art. 159 (Kirchhoff) |
+| Losing the steady elliptical shape comes before merger or stripping | known | Saffman and Szeto, Phys. Fluids 23 (1980); Melander, Zabusky and McWilliams, J. Fluid Mech. 195 (1988); Legras and Dritschel, Appl. Sci. Res. 51 (1993); Meunier et al. 2002 |
+| Moment (elliptical) models of vortex interaction | known | Melander, Zabusky and Styczek, J. Fluid Mech. 167 (1986) |
+| Axisymmetrization of an elliptical vortex | known | Melander, McWilliams and Zabusky, J. Fluid Mech. 178 (1987); Le Dizès and Verga, J. Fluid Mech. 467 (2002) |
+| Affine maps of the plane as y = m·x + n·x̄ + b; Beltrami coefficient n/m̄ and axis ratio | known | Ahlfors, Lectures on Quasiconformal Mappings (1966) |
+| Area-preserving maps form an infinite-dimensional group whose geodesics are ideal 2D flows | known | Arnold, Ann. Inst. Fourier 16 (1966) |
+| Antiparallel tubes reconnect; crest-plane circulation as the measure | known | Kida and Takaoka, Annu. Rev. Fluid Mech. 26 (1994); Boratav, Pelz and Zabusky, Phys. Fluids A 4 (1992) |
+| The law's elements are the n = 0 slice of affine charts; an oval needs the conjugate slope n | ours (a reading) | G1, G2 |
+| Merge rule for oval charts: affine generators add about a matrix-weighted pin (round 1's rule is n = 0) | ours (a reading of a linear identity) | G3 |
+| Error budget of the deformation ladder on six encounters: one oval 3.2–3.6× better apart, no help at merger; per-ring ovals + m = 1 under 2.3% | ours (measured on these runs) | figures 7, 8; H1–H5 |
+| Merging vortices squash unevenly in radius (round core, oval skirt), so one affine chart can't hold them | ours (measured; consistent with known filamentation of the skirt) | figure 7c |
+| Per-chart reading of the merger criterion on six encounters: lost steady oval comes before merge or stripping, never otherwise | ours (a measurement of a known criterion) | figure 9; K2, K3 |
+| Coarse 3D: parallel tubes flatten most, crossing ones barely; antiparallel flatten across the line and start to reconnect | ours (coarse measurement; the reconnection itself is known) | figure 11; L1–L3 |
 
 ## Open
 
 - **A field of walls, with a spec.** A dial that varies by place, with walls at the pins, must reproduce: pins moving by
   each other's charts (C2, E5), walls widening at 4ν (A5), and walls fusing at the spin-weighted mean with spins adding
   (D5, E1). Whether one rule does all three is the open question this page sharpens.
-- **Oval charts.** Adding each chart's second moment (an oval instead of a circle) should cut most of the 2–8% error
-  while apart; that is the moment-model idea in vortex dynamics, untried here.
+- **Oval charts (round 2: done).** One oval per vortex cuts the error about 3× while apart and not at merger (§11–§12).
+- **A compact chart past affine.** The ladder's steps are hundreds of numbers per vortex. Whether a few numbers per
+  vortex (say, an oval whose stretch grows with radius, or a core oval plus a skirt oval) hold a merger is open.
+- **The neighbour reading as a spec for the field of walls.** A place-varying dial would have to give each wall an
+  oval set by its neighbours' strain, and lose it where a merge follows (K2, K3).
 - **A partial Wick angle that keeps real spin.** Every known bridge either quantizes spin or loses vortices. A dial
   between them that keeps classical merging would be the reverse-Wick lead proper; none is known to me.
-- **3D.** Charts on vortex lines (tubes), with reconnection as a fifth event. Untried.
-- **Lean.** D5 and F1/F2 are short identities.
+- **3D (round 2: a coarse start).** Tube cross-sections flatten as in 2D for parallel tubes and barely for crossing
+  ones; antiparallel tubes start to reconnect (§15). Open: full reconnection, ovals that vary along a tube, finer grids.
+- **Lean.** D5, F1/F2 and round 2's G1 to G4 are short identities.
 
 ## Files
 
@@ -322,3 +517,10 @@ real-valued spin, and the one that gets viscosity loses vortices.
 | [`checks.py`](checks.py) | 30 checks in groups A to F |
 | [`checks_output.txt`](checks_output.txt) | saved output |
 | [`figures.py`](figures.py) | the six figures |
+| [`ovals.py`](ovals.py) | round 2 helpers: affine charts as (m, n), oval charts from a spin field, the deformation ladder's mode fits, the steady elliptical patch in a neighbour's strain |
+| [`runs2.py`](runs2.py) | the six 2D encounters, with every step of the ladder and the neighbour prediction on each frame |
+| [`runs2_results.json`](runs2_results.json), [`snapshots2.npz`](snapshots2.npz) | saved round 2 output |
+| [`tubes3d.py`](tubes3d.py) | the coarse 3D solver and five tube encounters |
+| [`tubes3d_results.json`](tubes3d_results.json), [`tubes3d.npz`](tubes3d.npz) | saved 3D output (cross-section ovals, circulations, three snapshots each) |
+| [`checks2.py`](checks2.py), [`checks2_output.txt`](checks2_output.txt) | 16 round 2 checks in groups G, H, K, L, and their saved output |
+| [`figures2.py`](figures2.py) | figures 7 to 11 |
