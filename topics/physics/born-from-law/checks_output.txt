@@ -1,0 +1,8 @@
+PASS T1 symmetry alone does not force the square: wiggle sums to 1 on every state (err 2.2e-16), stays in [0,1], survives every turn (drift 2.2e-16, complex 6.7e-16), yet differs from x^2 by up to 0.077
+PASS T2 composition by the law keeps only powers: lift is a homomorphism (err 1.3e-15); worst |f(xy)-f(x)f(y)|: square 5.6e-16, power 1.5 4.4e-16, wiggle 1.0e-01, mix (x^2+x^4)/2 1.6e-02, phase-dependent 6.9e-01
+PASS T3 one mixing turn picks q = 2: zero drift only at q = 2.00; drift at q=1: 0.414, q=3: 0.293
+PASS T4 no-signalling under the shared rotation picks q = 2: normalised rule factorises for every q (err 2.2e-16); Alice's chance moves with Bob's turn by 0.013 at q=1, 2.2e-16 at q=2, 0.010 at q=3
+PASS T5 weighted deterministic rotation gives cos^2(D/2); uniform does not: projection-weighted: worst miss 0.0006; uniform (sawtooth 1 - D/pi): worst miss 0.105
+PASS T6 Born curve is affine in the law's element a: 1 - Im(a)/2 vs cos^2(D/2): err 2.2e-16
+PASS T7 half turn = opposite settings exclude: exclusive at 180 deg gives amplitude angle 0.500*D (spin, half turn); at 90 deg gives 1.000*D (polarisation)
+7 of 7 checks pass

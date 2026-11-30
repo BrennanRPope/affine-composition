@@ -183,6 +183,10 @@ deterministic rotation instead of being put in?** Mapping 3 is the natural place
 along a shared rotation is where a square could appear. Until then the Bell part is a clean re-reading of known quantum
 mechanics in the law's terms, not a derivation of it.
 
+*Follow-up, Nov 30:* [`../born-from-law/`](../born-from-law/README.md) takes this up. The Born square (A3) comes from the
+law's composition plus plain probability, with one assumption left (chance looks only at its own amplitude, weakened to
+no-signalling); the half turn (A2) comes from "opposite settings exclude", a fact about spin, not the law.
+
 What the journey teaches, in short: a fit that a definition forces is not a finding (step 2); a negative result still
 marks a bound worth keeping (step 2); the useful question is "what could this mapping get wrong?" (steps 4 to 6); and
 Bell's theorem is a design rule, not an obstacle: it told us the shared rotation has to be non-local, and the law's

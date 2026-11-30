@@ -28,6 +28,9 @@ a turn by any angle except 0°, 90° (a swap) or 180° changes total odds. C: wh
 
 ## What this changes
 
+- *Correction, Nov 30 ([`../../born-from-law/`](../../born-from-law/README.md)):* "the law alone fixes q = 2" holds only
+  among powers |amplitude|^q. A non-square rule (the wiggle rule) passes every two-outcome turn. What restricts the chance to a
+  power is the law's composition (chances of composed steps multiply), so the full chain is composition first, then one turn.
 - The born round's line "order does matter is what forces the square" is too strong. Its two-axis case works because the x turn
   mixes the readings, not because the order matters; the x turn alone would do. I haven't edited that page, since another thread
   owns it.
