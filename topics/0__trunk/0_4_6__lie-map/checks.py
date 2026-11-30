@@ -1,7 +1,7 @@
 """Checks that the Lie map's data (lie_map.tsv) matches the pages it cites. Standard library only, under a second.
 L1 every row has a known status; L2 every cited token is really in the cited file (whitespace collapsed);
 L3 every row marked tied, bounded, pattern or brushed cites something, and untouched rows cite nothing;
-L4 untouched rows: their search pattern finds nothing in any topic page (outside this page and 0.4.5's literature table);
+L4 untouched rows: their search pattern finds nothing in any topic page (outside this page and 0.4.5's own literature table);
 L5 every cited topic file sits in a page registered in docs/TREE.tsv; L6 the tally in README.md matches the data.
 Run through the runner: python3 tools/run_checks.py (or python3 checks.py from this folder)."""
 import csv, re, sys
@@ -47,7 +47,7 @@ odd = [r["id"] for r in rows if (r["status"] == "U") == bool(r["evidence"])]
 say(not odd, "L3", "reached rows cite evidence, untouched rows cite none", ", ".join(odd))
 
 pages = [f for f in (ROOT / "topics").rglob("*.md")
-         if "0_4_6__lie-map" not in str(f) and "0_4_5__law-across-lie-families" not in str(f)]
+         if "0_4_6__lie-map" not in str(f) and not str(f).endswith("0_4_5__law-across-lie-families/README.md")]
 corpus = {f: f.read_text(encoding="utf-8", errors="ignore") for f in pages}
 hits = []
 for r in rows:

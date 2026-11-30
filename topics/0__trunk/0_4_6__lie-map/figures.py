@@ -48,14 +48,14 @@ legend(ax, 0.07)
 fig.savefig("figures/1-compact-families.png", dpi=150, bbox_inches="tight"); plt.close(fig)
 
 # ---- figure 2: physics' real forms and the inhomogeneous side
-fig, ax = plt.subplots(figsize=(12.5, 7.2))
+fig, ax = plt.subplots(figsize=(13.5, 7.2))
 lines = [
     ("kinematical\n(the s dial and\ncurvature)", [("so14", "de Sitter\nso(1,4)"), ("so23", "anti-de Sitter\nso(2,3)"), ("poin", "Poincaré\niso(1,3)"),
                                               ("gal", "Galilei"), ("barg", "Bargmann"), ("nh", "Newton–Hooke"), ("carr", "Carroll")]),
     ("signatures", [("sl2R", "so(2,1)=sl(2,R)"), ("so22", "so(2,2)"), ("so13", "Lorentz\nso(1,3)=sl(2,C)"), ("so15", "so(1,5)\n=sl(2,H)"),
                     ("so19", "so(1,9)\n=sl(2,O)"), ("so24", "conformal\nso(2,4)")]),
-    ("matrix and\nsymplectic", [("gln", "gl(n)"), ("un", "u(n)"), ("sp4R", "sp(4,R)"), ("sp2nR", "sp(2n,R)\nn ≥ 3"), ("slnR", "sl(3,R)\nsl(n,R)"),
-                                ("supq", "su(2,1)\nsu(p,q)")]),
+    ("matrix and\nsymplectic", [("gln", "gl(n)"), ("un", "u(n)"), ("sp4R", "sp(4,R)"), ("sp2nR", "sp(2n,R)\nn ≥ 3"), ("sl3R", "sl(3,R)"), ("su21", "su(2,1)\nsu(3,1)"),
+                                ("slnR", "sl(n,R)\nn ≥ 4"), ("supq", "su(p,q)\np+q ≥ 5")]),
     ("solvable,\nnilpotent,\nEuclidean", [("aff1", "ax+b\naff(1)"), ("an3", "an(3)\nκ-Poincaré"), ("heis", "Heisenberg"), ("iso2", "iso(2)"),
                                          ("iso3", "iso(3)"), ("kac", "Kac–Moody\nVirasoro")]),
 ]
@@ -67,8 +67,8 @@ for i, (name, items) in enumerate(lines):
 for a, b in [(1, 2), (2, 3)]:   # contractions: (A)dS -> Poincaré -> Galilei
     ax.annotate("", xy=(b * 1.45 - 0.02, 3.4), xytext=(a * 1.45 + 1.32, 3.4), arrowprops=dict(arrowstyle="->", color="#333"))
 ax.text(3.0, 4.35, "contraction: curvature → 0, then 1/c² → 0 (the s dial)", ha="center", fontsize=8.5, color="#333")
-ax.text(4.8, 4.75, "Physics' real forms and the non-semisimple side", ha="center", fontsize=13, weight="bold")
-ax.set_xlim(-2.0, 10.3); ax.set_ylim(-1.9, 5.0); ax.axis("off")
+ax.text(5.2, 4.75, "Physics' real forms and the non-semisimple side", ha="center", fontsize=13, weight="bold")
+ax.set_xlim(-2.0, 11.7); ax.set_ylim(-1.9, 5.0); ax.axis("off")
 legend(ax, 0.09)
 fig.savefig("figures/2-physics-forms.png", dpi=150, bbox_inches="tight"); plt.close(fig)
 print("wrote 2 figures")

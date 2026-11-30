@@ -13,18 +13,18 @@ there, and every "untouched" algebra really is absent from every other topic pag
 
 ## The result first
 
-**The biggest holes are the exceptional algebras F4, E6 and E7 (nothing at all), the unitary family past SU(2) (SU(3) is a
-measured failure and SU(5) on up is never run), and the non-compact forms beyond Lorentz: the conformal group so(2,4),
-sl(n,R) and su(p,q).** The rotation families B and D are the best-covered part of the map, the kinematical groups from de
+**The biggest holes are the exceptional algebras F4, E6 and E7 (nothing at all), the unitary family from SU(5) up (never
+run; SU(3) is a measured failure whose size is now known), and the non-compact forms beyond Lorentz: the conformal group
+so(2,4), sl(n, R) for n ≥ 4 and the larger su(p,q).** The rotation families B and D are the best-covered part of the map, the kinematical groups from de
 Sitter down to Galilei are all in, and the symplectic family is tied only at its first two ranks.
 
 ![The compact simple Lie algebras by family and rank, coloured by how far the law has reached](figures/1-compact-families.png)
 
 ![Physics' real forms and the non-semisimple algebras, coloured the same way](figures/2-physics-forms.png)
 
-Tally: T 24, N 2, Tp 19, Np 4, B 6, U 6
+Tally: T 27, N 2, Tp 18, Np 4, B 6, U 6
 
-(T tied in, N bounded, Tp tied by pattern, Np bounded by pattern, B brushed, U untouched; 61 rows.)
+(T tied in, N bounded, Tp tied by pattern, Np bounded by pattern, B brushed, U untouched; 63 rows.)
 
 ## How the map was made (the journey)
 
@@ -51,12 +51,17 @@ Tally: T 24, N 2, Tp 19, Np 4, B 6, U 6
 7. **What's left is where nothing turned up.** F4, E6 and E7 appear nowhere. E8 is brushed: its 240 roots are built in
    [2.1.6](../../2__shapes/2_1_6__exceptional-shapes/README.md) and split under SO(10) × SU(4) in
    [4.5.2](../../4__gravity/4_5_2__physics-bridges/README.md), but the law never acts on e8 itself.
+8. **The map moved while it was being drawn.** A parallel round on SU(3) landed on main mid-way
+   ([0.4.5.1](../0_4_5__law-across-lie-families/0_4_5_1__su3/README.md)): the law's miss on SU(3) is exactly its cubic
+   Casimir, and the law's s dial runs su(3) to su(2,1) and sl(3, R), and su(4) to su(3,1). Four boxes changed colour (su(4),
+   su(2,1), su(3,1), sl(3, R) went to tied). Redrawing also caught a miss in this page's own check: the absence search had
+   skipped every page under 0.4.5, sub-pages included, so it couldn't see 0.4.5.1. It now skips only 0.4.5's literature page.
 
 ## Where it reaches, by part of the map
 
 - **Unitary A.** su(2) tied many ways (0.4.4's half turn, 0.4.5, round 36's S³, Lean `TwistedBoosts` and `EllipticS3`).
-  su(3) bounded (0.4.5). su(4) = so(6) only through the sphere statement, never run at size 6; in its own 4-dim form the
-  Cayley route fails as for su(3). su(5) brushed: a running-coupling number for the SU(5) unified theory in
+  su(3) bounded, with the miss's exact size (0.4.5, 0.4.5.1). su(4) = so(6) tied by 0.4.5.1's s dial; in its own 4-dim
+  form the Cayley route still fails as for su(3). su(5) brushed: a running-coupling number for the SU(5) unified theory in
   [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md), no law result. su(6) up:
   bounded by the cited theorem, never run.
 - **Rotations B and D.** so(3), so(4), so(5), so(7), so(10) tied (round 36; so(10) also carries one Standard Model
@@ -67,8 +72,8 @@ Tally: T 24, N 2, Tp 19, Np 4, B 6, U 6
 - **Exceptional.** G2 bounded; F4, E6, E7 untouched; E8 brushed.
 - **Physics' real forms.** sl(2, R) = so(2,1) tied (Lean bracket and Killing form in 7.1.3, Cayley with boosts in 0.4.5);
   Lorentz so(1,3), so(2,2) and the other signatures tied in 0.4.4; so(1,5) = sl(2, H) tied by the quaternion signature
-  count; so(1,9) = sl(2, O) brushed (determinant formula only, the law loses its grouping there). Conformal so(2,4),
-  su(p,q) and sl(n, R) untouched. gl(n) is the matrix law itself (I + kA, wall det(I + kA) = 0); u(n) keeps Cayley.
+  count; so(1,9) = sl(2, O) brushed (determinant formula only, the law loses its grouping there). su(2,1), su(3,1) and
+  sl(3, R) tied by 0.4.5.1's s dial. Conformal so(2,4), the larger su(p,q) and sl(n, R) for n ≥ 4 untouched. gl(n) is the matrix law itself (I + kA, wall det(I + kA) = 0); u(n) keeps Cayley.
 - **Non-semisimple.** The ax+b group (the law's own group, Lean 0.7 and 7.1.3), the Heisenberg group (Lean 3.4.2 and 3.1),
   Galilei, Bargmann, Poincaré, iso(2) and κ-Poincaré's an(3) are tied. iso(3) sits inside the 3+1 algebras without its own
   check. Newton–Hooke and Carroll are named, not checked. Kac–Moody and Virasoro are named on the string page only.
@@ -80,9 +85,9 @@ Tally: T 24, N 2, Tp 19, Np 4, B 6, U 6
    (0.4.5), so the honest first test is one level up: run the law on 3 × 3 octonion Hermitian matrices (the Albert algebra,
    whose symmetry is F4) and measure how far the law's lift strays from keeping its Jordan product, the same way 0.4.5
    measured G2's k³ miss.
-2. **SU(n ≥ 3) beyond a failure.** Why: SU(3) is the strong force; today the law reaches colour only as a piece of SO(10).
-   First test: the law's own chain (1 + kA/N)^N tends to the exponential, which does stay in SU(3); measure how fast its
-   determinant returns to 1 as N grows, and whether the rate is a clean power.
+2. **SU(5) and up.** Why: SU(5) is the first grand unified group, and the unitary family is where the law's Cayley lift
+   starts to fail. 0.4.5.1 found SU(3)'s miss is its cubic Casimir. First test: does the SU(4) and SU(5) miss stay a
+   function of the Casimirs (C2, C3, C4, ...), so that the law's border along the whole A family has one formula?
 3. **Symplectic past rank 2.** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).
    First test: the Cayley transform is the implicit midpoint rule, a known symplectic integrator. Run the law-built Cayley
    on a linear Hamiltonian with three or more degrees of freedom and check it keeps the symplectic form exactly.

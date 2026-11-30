@@ -21,6 +21,7 @@ WI = "topics/3__quantum/3_1__why-i/README.md"
 FM = "topics/4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md"
 ST = "topics/4__gravity/4_5_3__string-theory/README.md"
 DEP = "topics/9__reviews/9_5_1__dependency-map/README.md"
+SU3 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt"
 
 SPHERE = (R36, "all of SO(n-1) on the sphere S^(n-1)")
 CAYLEY_OK = (P45R, "it works for the rotation, unitary and symplectic groups")
@@ -39,10 +40,11 @@ def r(id, part, fam, rank, name, status, ev=(), absent="", note=""):
 r("A1", "compact", "A", 1, "su(2)", "T", [(P45, "su(2): det Cayley = 1"), (P44, "it takes 4π to come home"),
   (R36, "S^3: 3 (SO(3) has 3)"), (TB, "for `q = 1` it is `SU(2)`"), (ES3, "unit quaternions as `2 × 2` matrices")],
   note="= so(3) = sp(1); the half turn (4π) falls out of the law on 2x2 values")
-r("A2", "compact", "A", 2, "su(3)", "N", [(P45, "su(3): det Cayley != 1"), (R36, "colour is the rotation of 6 of them")],
-  note="the law's Cayley lands in U(3), not SU(3); colour reached only as a subgroup of SO(10)")
-r("A3", "compact", "A", 3, "su(4)", "Tp", [SPHERE, (PB, "45 + 15 + 60 + 64 + 64")],
-  note="= so(6): the sphere result covers it, never run at size 6; in its 4-dim form Cayley fails as for su(3)")
+r("A2", "compact", "A", 2, "su(3)", "N", [(P45, "su(3): det Cayley != 1"), (SU3, "the miss is the d-symbol (cubic Casimir)"),
+  (R36, "colour is the rotation of 6 of them")],
+  note="the law's Cayley lands in U(3), one phase off SU(3), and the phase is the cubic Casimir (0.4.5.1)")
+r("A3", "compact", "A", 3, "su(4)", "T", [(SU3, "dial on su(4): s>0 su(4) (0,15,0)"), SPHERE, (PB, "45 + 15 + 60 + 64 + 64")],
+  note="= so(6); the law's s dial runs su(4) to u(3) ⋉ C³ and su(3,1) (0.4.5.1); its 4-dim Cayley still fails as for su(3)")
 r("A4", "compact", "A", 4, "su(5)", "B", [(FM, "Minimal supersymmetric SU(5) antiscreens"), SU_FAIL],
   note="only a running-coupling number for the SU(5) GUT; no law result")
 for n in range(5, 9):
@@ -84,8 +86,12 @@ r("sp4R", "forms", "C2 split", 2, "sp(4,R)", "T", [(P45, "sp(4,R) -> Sp(4,R)")],
 r("sp2nR", "forms", "Cn split", 3, "sp(2n,R), n ≥ 3", "Tp", [CAYLEY_OK], note="Hamiltonian mechanics with 3+ degrees of freedom: never run")
 r("so24", "forms", "D3 conformal", 3, "so(2,4) = su(2,2) conformal", "U", [],
   absent=r"SO\(2, ?4\)|so\(2, ?4\)|SO\(4, ?2\)|SU\(2, ?2\)|su\(2, ?2\)|conformal group|conformal algebra", note="nothing in the repo")
-r("supq", "forms", "A non-compact", 2, "su(2,1), su(p,q)", "U", [], absent=r"SU\(2, ?1\)|su\(2, ?1\)|SU\(1, ?2\)|su\(p, ?q\)|SU\(p, ?q\)", note="nothing in the repo")
-r("slnR", "forms", "A split", 2, "sl(3,R), sl(n,R)", "U", [], absent=r"SL\(3, ?R\)|sl\(3, ?R\)|SL\(n, ?R\)|sl\(n, ?R\)|SL\(3\)|sl\(3\)", note="the law reaches GL(n) but never asks for det = 1")
+r("su21", "forms", "A non-compact", 2, "su(2,1), su(3,1)", "T", [(SU3, "s = -1 on the CP2 dial is su(2,1)"), (SU3, "s<0 su(3,1) (6,9,0)")],
+  note="the s dial on su(3) and su(4) at s < 0 (0.4.5.1)")
+r("supq", "forms", "A non-compact", 4, "su(p,q), p+q ≥ 5", "U", [],
+  absent=r"SU\(p, ?q\)|su\(p, ?q\)|SU\((4, ?1|3, ?2|2, ?3|1, ?4)\)|su\((4, ?1|3, ?2|2, ?3|1, ?4)\)", note="nothing in the repo")
+r("sl3R", "forms", "A split", 2, "sl(3,R)", "T", [(SU3, "s = -1 on the rotor dial is sl(3,R)")], note="the s dial on su(3) around so(3) (0.4.5.1)")
+r("slnR", "forms", "A split", 3, "sl(n,R), n ≥ 4", "U", [], absent=r"SL\((4|5|n), ?R\)|sl\((4|5|n), ?R\)", note="the law reaches GL(n) but det = 1 is asked only at n = 3")
 r("gln", "forms", "reductive", 0, "gl(n)", "T", [(P44, "has an eigenvalue −1/k")], note="the matrix law itself: I + kA is any invertible matrix, wall det(I + kA) = 0")
 r("un", "forms", "reductive", 0, "u(n)", "T", [(P45, "u(3) -> U(3)")], note="Cayley keeps U(n)")
 
