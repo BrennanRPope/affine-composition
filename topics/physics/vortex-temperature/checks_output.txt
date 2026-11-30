@@ -1,0 +1,15 @@
+PASS energy matches a direct pair sum
+PASS lift as boltzmann weight makes the law add energies
+PASS crowd phase and stream function are harmonic partners
+PASS middle of the dial is random
+PASS order rises along the dial
+PASS negative temperature clumps positive temperature pairs
+PASS clumped energy composes by a scale not by the law
+PASS wall is the absorbing element
+PASS two vortices composed by the law move like the point vortex crowd
+PASS one k predicts at least one of n random and clumped
+PASS kirchhoff velocity matches the energy
+PASS shared rotation composed by the law gives minus cosine
+PASS tsirelson reached and local mechanisms stop at 2
+PASS no signal bob rate ignores alice setting
+14/14 checks pass

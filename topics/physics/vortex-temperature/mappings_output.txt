@@ -1,0 +1,23 @@
+GP dipole d =  4.0: core speed 0.3010, point-vortex 1/d = 0.2500, ratio 1.204
+GP dipole d =  6.0: core speed 0.1754, point-vortex 1/d = 0.1667, ratio 1.053
+GP dipole d =  8.0: core speed 0.1234, point-vortex 1/d = 0.1250, ratio 0.987
+GP dipole d = 12.0: core speed 0.0846, point-vortex 1/d = 0.0833, ratio 1.015
+sampling beta*N   -120: p 0.500  k -1.990  wall at +0.502  max error n=3..10 0.0044
+sampling beta*N    -90: p 0.500  k -1.981  wall at +0.505  max error n=3..10 0.0070
+sampling beta*N    -60: p 0.500  k -1.958  wall at +0.511  max error n=3..10 0.0205
+sampling beta*N    -40: p 0.500  k -1.142  wall at +0.875  max error n=3..10 0.1070
+sampling beta*N    -25: p 0.500  k -1.040  wall at +0.962  max error n=3..10 0.0343
+sampling beta*N    -12: p 0.500  k -1.016  wall at +0.984  max error n=3..10 0.0146
+sampling beta*N      0: p 0.500  k -1.000  wall at +1.000  max error n=3..10 0.0002
+sampling beta*N     12: p 0.500  k -0.989  wall at +1.011  max error n=3..10 0.0100
+sampling beta*N     25: p 0.500  k -0.983  wall at +1.017  max error n=3..10 0.0165
+sampling beta*N     40: p 0.500  k -0.995  wall at +1.005  max error n=3..10 0.0048
+sampling beta*N     60: p 0.500  k -0.981  wall at +1.019  max error n=3..10 0.0186
+sampling beta*N     90: p 0.500  k -0.980  wall at +1.020  max error n=3..10 0.0193
+sampling beta*N    120: p 0.500  k -0.978  wall at +1.022  max error n=3..10 0.0216
+deterministic beta*N      0: k -0.991 (sampling -1.000)  same-spin 0.452 (sampling 0.465)  law err 0.0084
+deterministic beta*N    -25: k -1.014 (sampling -1.040)  same-spin 0.546 (sampling 0.573)  law err 0.0136
+deterministic beta*N    -40: k -1.235 (sampling -1.142)  same-spin 0.769 (sampling 0.736)  law err 0.1449
+deterministic beta*N    -60: k -1.950 (sampling -1.958)  same-spin 1.000 (sampling 1.000)  law err 0.0265
+runs dropped 0 energy drift of kept runs (max relative) 0.004008094939632652  wall absorbing err 4.577566798522237e-16
+wrote figures 4-7

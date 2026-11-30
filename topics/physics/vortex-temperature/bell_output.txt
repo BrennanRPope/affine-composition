@@ -1,0 +1,9 @@
+cosine_max_err 7.771561172376096e-16
+lam_independence 9.992007221626409e-16
+chsh_exact 2.82842712474619
+chsh_scan_max 2.8277737272155776
+local_tables_max 2
+chsh_sampled_nonlocal 2.829675
+chsh_sampled_local 1.9997599999999998
+bob_rates_over_alice_settings [0.49973, 0.4990575, 0.4997025, 0.499185]
+churn_sigma_where_bell_is_lost 0.8325546111576977

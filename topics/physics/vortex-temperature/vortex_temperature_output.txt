@@ -1,0 +1,29 @@
+beta*N   -120  dipole 1.023  same-spin neighbour 1.000  energy/vortex +2.6598
+beta*N    -90  dipole 0.918  same-spin neighbour 1.000  energy/vortex +2.4689
+beta*N    -60  dipole 0.951  same-spin neighbour 1.000  energy/vortex +1.8918
+beta*N    -40  dipole 0.499  same-spin neighbour 0.736  energy/vortex +0.0849
+beta*N    -25  dipole 0.336  same-spin neighbour 0.573  energy/vortex -0.0510
+beta*N    -12  dipole 0.308  same-spin neighbour 0.531  energy/vortex -0.0736
+beta*N      0  dipole 0.280  same-spin neighbour 0.465  energy/vortex -0.0986
+beta*N     12  dipole 0.257  same-spin neighbour 0.442  energy/vortex -0.1110
+beta*N     25  dipole 0.249  same-spin neighbour 0.421  energy/vortex -0.1180
+beta*N     40  dipole 0.246  same-spin neighbour 0.375  energy/vortex -0.1300
+beta*N     60  dipole 0.234  same-spin neighbour 0.343  energy/vortex -0.1371
+beta*N     90  dipole 0.203  same-spin neighbour 0.284  energy/vortex -0.1555
+beta*N    120  dipole 0.230  same-spin neighbour 0.269  energy/vortex -0.1643
+beta*N   -120  kappa  +0.223  err: sum 0.564  law 0.013  offset 0.009  root 0.128
+beta*N    -90  kappa  +0.242  err: sum 0.566  law 0.022  offset 0.018  root 0.132
+beta*N    -60  kappa  +0.311  err: sum 0.568  law 0.072  offset 0.060  root 0.138
+beta*N    -40  kappa  +1.173  err: sum 0.749  law 0.692  offset 0.456  root nan
+beta*N    -25  kappa  +0.245  err: sum 0.521  law 0.508  offset 0.437  root nan
+beta*N    -12  kappa  +0.139  err: sum 0.353  law 0.346  offset 0.329  root nan
+beta*N      0  kappa  -0.007  err: sum 0.241  law 0.241  offset 0.241  root nan
+beta*N     12  kappa  -0.079  err: sum 0.211  law 0.207  offset 0.201  root nan
+beta*N     25  kappa  -0.077  err: sum 0.184  law 0.179  offset 0.175  root nan
+beta*N     40  kappa  -0.175  err: sum 0.197  law 0.173  offset 0.158  root nan
+beta*N     60  kappa  -0.190  err: sum 0.196  law 0.166  offset 0.145  root nan
+beta*N     90  kappa  -0.217  err: sum 0.209  law 0.166  offset 0.135  root nan
+beta*N    120  kappa  -0.223  err: sum 0.207  law 0.158  offset 0.125  root nan
+across clumped temperatures: {'temperatures': [-120.0, -90.0, -60.0], 'kappa': 0.2417, 'err_law': 0.0755, 'scale_c': 2.3016, 'err_scale': 0.0109, 'err_root_rule': 0.1318}
+lift identity worst rel err 5.050926205011343e-15
+crowd phase vs Onsager stream function, Cauchy-Riemann worst rel err 1.7718117340371292e-10
