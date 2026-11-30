@@ -159,6 +159,10 @@ Each candidate, checked:
 - **The wall.** The axis has a wall at the bottom, so the bottom looks special. It isn't, in the law's own measure: 200
   steps toward the wall never reach it (a₂₀₀ = −1 + (2/3)²⁰⁰ exactly), and a step toward the wall and its undo climb the
   same distance |ln m|. The wall is as far away as infinity, and the undo map swaps the two ends. **Miss.**
+  *Correction (round 2, [4.4.21](../4_4_21__written-edge/) try 1):* this miss holds for the steps that can be undone.
+  With the wall itself included, it is the law's absorbing element and infinity is not an element; the end-swap
+  u ↦ 1/u respects multiplication but jumps at the wall, so continuity does pick a side. It does so only through the
+  element that erases, at infinite distance, so it is kept as a bound; 4.4.21 finds a cleaner source (uneven memory).
 - **The sign of k.** The wall sits on one side of zero, at −1/k, and that side looks like a direction. But a → −a carries
   the law on dial k exactly onto the law on dial −k: the sign of k is an orientation of the number line, a convention.
   **Miss.**
@@ -296,7 +300,7 @@ question 2 with the arrow added: append rows only at the top and see what change
 
 ## What's open
 
-1. **Where does the bit come from?** Not from the law at one place. Whether many law steps at many places can carry it,
+1. **Where does the bit come from?** Round 2 ([4.4.21](../4_4_21__written-edge/)): from an uneven write rule, which leaves a readable direction with every write undoable. Not from the law at one place. Whether many law steps at many places can carry it,
    for instance by a boundary where the log starts (Brennan's "grown"), is untried.
 2. **Is the bit the same as the clumped start?** 4.4.19 needs a clumped or simple start; this page needs a choice of half.
    A log that starts at one row and only grows upward has both at once. Whether either implies the other is open.
