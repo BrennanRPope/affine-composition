@@ -34,7 +34,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | Mark | Means | Count now |
 |---|---|---|
 | **W** working | someone is on it now | 0 |
-| **O** open | saved with a named gap; anyone may pick it up | 183 |
+| **O** open | saved with a named gap; anyone may pick it up | 185 |
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
@@ -92,7 +92,7 @@ can be written `1.9 : 5.3` where a short form helps.
 | **1.2** | Homothety dial k | 4 pages |
 | **1.3** | Curvature dial d (plane law) | 5 pages |
 | **1.4** | Odds t and corner weights | 6 pages |
-| **1.5** | Size r, zoom and fractal dials | 5 pages |
+| **1.5** | Size r, zoom and fractal dials | 6 pages |
 | **1.6** | Order dial q and composition order | 5 pages |
 | **1.7** | Height flow | 2 pages |
 | **1.8** | Entropy as a dial | 2 pages |

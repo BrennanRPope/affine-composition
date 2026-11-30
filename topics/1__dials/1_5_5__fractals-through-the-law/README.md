@@ -159,6 +159,11 @@ the picture by 1/k; at k = 0 self-composition is just 2x and there is no fractal
 
 *Figure 5. Same set at k = 1 and k = 0.4: the dial is a zoom, nothing more.*
 
+**Round 2 ([1.5.5.1](1_5_5_1__mandelbrot/README.md)).** The "then shift" above is a shift by plain addition, the law at
+dial 0, so this already used two dials. Giving the shift its own dial k′ makes the step exactly u ↦ u² + c with
+c = (k − k′)s(1 + k′s): the set comes from the dial difference, and one dial for both moves gives nothing. Centres,
+bulbs and escape all read through the law there; the boundary does not.
+
 ## Step 6. Chaos: the same words, read forwards
 
 Run the Cantor maps backwards and you get a chaotic map. The slope-3 tent map's two branches are law maps with walls at

@@ -1,0 +1,14 @@
+PASS M1 (x o_k x) o_k' s, in the chart u = (1 + k's)(1 + kx), is u -> u^2 + c with c = (k - k')s(1 + k's)
+PASS M2 one dial for both moves (k' = k): c = 0 for every shift, so no Mandelbrot set (the round-1 bound again)
+PASS M3 shift by plain addition (k' = 0): c = k s, round 1's result
+PASS M4 shifting by the k'-wall (s = -1/k') gives c = 0: the wall absorbs, and c = 0 is the main cardioid's centre
+PASS M5 the critical points of the step are the k-wall (x = -1/k) and, for every x, the shift s = -1/k'
+PASS M6 two dials k = 1, k' = 1/2: the set of shifts is exactly M pulled back through c(s)  [agree 1.0000]
+PASS M7 shifts where the wall returns to the wall after exactly p steps: 1, 1, 3, 6, 15, 27 (p = 1..6)  [[1, 1, 3, 6, 15, 27]]
+PASS M8 the real period-3 centre is the 'airplane' c = -1.7549, where the wall's orbit closes after 3 steps  [[-1.7548776662466927]]
+PASS M9 main cardioid edge: there |slope at the fixed point| = |2 * lift| = 1
+PASS M10 period-2 bulb: the composed slope 2w1 * 2w2 equals 4(c + 1), so the bulb is |c + 1| < 1/4
+PASS M11 ...and inside that disk the wall's orbit settles onto the 2-cycle, outside it doesn't
+PASS M12 once |lift| passes 2 the orbit always runs to infinity (escape radius 2)
+
+12 of 12 checks pass

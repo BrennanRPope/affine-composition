@@ -58,6 +58,7 @@ code	status	path	title	also_at
 1.5.3	S	topics/1__dials/1_5_3__fractal-boxes	Fractal boxes: does a box of fractional dimension give a fractional power set? (Nov 25, 2026)	
 1.5.4	S	topics/1__dials/1_5_4__fractal-dials	Hidden dials of a half box	
 1.5.5	O	topics/1__dials/1_5_5__fractals-through-the-law	Fractals through the law: where they collapse, what they need, and the bridges to chaos and turbulence	1.6, 6.2, 1.9
+1.5.5.1	O	topics/1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot	The Mandelbrot set through the law: two dials per step (Nov 30, 2026)	1.6
 1.6.1	S	topics/1__dials/1_6_1__order-dial	Composition, order and the collection laws (Nov 25, 2026)	
 1.6.2	S	topics/1__dials/1_6_2__order-dial-survey	Order-dial survey: which proved laws slide into one another	
 1.6.3	X	topics/1__dials/1_6_3__torsion-dial	Torsion: a new dial, or derived?	
