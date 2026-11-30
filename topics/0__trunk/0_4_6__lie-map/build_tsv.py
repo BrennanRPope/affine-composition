@@ -23,6 +23,7 @@ FM = "topics/4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/R
 ST = "topics/4__gravity/4_5_3__string-theory/README.md"
 DEP = "topics/9__reviews/9_5_1__dependency-map/README.md"
 SU3 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt"
+EX = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_output.txt"
 
 SPHERE = (R36, "all of SO(n-1) on the sphere S^(n-1)")
 CAYLEY_OK = (P45R, "it works for the rotation, unitary and symplectic groups")
@@ -69,9 +70,12 @@ for n in range(6, 9):
     r(f"D{n}", "compact", "D", n, f"so({2*n})", "Tp", [SPHERE], note="sphere result, not run at this size")
 r("G2", "compact", "G", 2, "G2", "N", [(P45, "but not an automorphism (outside G2)"), (P45, "G2 miss grows like k^3"),
   (R36, "octonion product's own symmetries: 14 (G2)")], note="the law misses G2 at order k^3 and doesn't see the octonions")
-r("F4", "compact", "F", 4, "F4", "U", [], absent=F4P, note="nothing in the repo; Cayley fails by the cited theorem")
-r("E6", "compact", "E", 6, "E6", "U", [], absent=E6P, note="nothing in the repo")
-r("E7", "compact", "E", 7, "E7", "U", [], absent=E7P, note="nothing in the repo")
+r("F4", "compact", "F", 4, "F4", "T", [(EX, "dims 3, 8, 21, 52 = so3, su3, sp3, F4"), (EX, "an F4 move applied to b")],
+  note="the law's automorphisms on the Albert algebra; where the law stops grouping its miss is an F4 turn (0.4.7)")
+r("E6", "compact", "E", 6, "E6", "T", [(EX, "dims 8, 16, 35, 78 = sl3(R), sl3(C), su*(6), E6"), (EX, "su*(6), E6(-26)")],
+  note="the symmetries of the law's wall N(1 + ka) = 0 on the Albert algebra, real form E6(-26) (0.4.7)")
+r("E7", "compact", "E", 7, "E7", "T", [(EX, "close into dims 21, 35, 66, 133")],
+  note="shift + multiply + the law's undo generate the conformal algebra E7(-25) of the Albert algebra (0.4.7)")
 r("E8", "compact", "E", 8, "E8", "B", [(ES, "exact E8 root system"), (PB, "45 + 15 + 60 + 64 + 64"), EXC_FAIL],
   note="roots built and split under SO(10)xSU(4); the law itself never acts on e8")
 
@@ -83,13 +87,13 @@ r("so22", "forms", "D2 split", 2, "so(2,2)", "T", [(P44, "(4,0), (3,1), (2,2), (
 r("so14", "forms", "B2 de Sitter", 2, "so(1,4) de Sitter", "T", [(DM, "de Sitter and anti-de Sitter are rigid (H^2 = 0)")], note="reproduced as Cayley-Klein matrices; k is one Cayley-Klein label (3.1.1)")
 r("so23", "forms", "B2 anti-de Sitter", 2, "so(2,3) anti-de Sitter", "T", [(DM, "de Sitter and anti-de Sitter are rigid (H^2 = 0)")], note="as de Sitter")
 r("so15", "forms", "D3 Lorentz", 3, "so(1,5) = sl(2,H)", "T", [(P44, "2, 3, 5 or 9 space directions")], note="quaternion entries give 1+5")
-r("so19", "forms", "D5 Lorentz", 5, "so(1,9) = sl(2,O)", "B", [(P44, "The octonion line here is the determinant formula only")], note="octonion entries give 1+9 by the determinant, but the law loses its grouping")
+r("so19", "forms", "D5 Lorentz", 5, "so(1,9) = sl(2,O)", "T", [(P44, "The octonion line here is the determinant formula only"), (EX, "Lorentz [3, 6, 15, 45]")], note="the wall keepers of 2x2 octonion values, built (0.4.7); the law itself loses its grouping there")
 r("sp4R", "forms", "C2 split", 2, "sp(4,R)", "T", [(P45, "sp(4,R) -> Sp(4,R)")], note="the law's Cayley lands in Sp(4,R)")
 r("sp2nR", "forms", "Cn split", 3, "sp(2n,R), n ≥ 3", "T", [(P451, "split sp(2n,R), n = 3..8: Cayley keeps the symplectic form"),
   (P451, "3 degrees of freedom: 1000 law-built midpoint steps keep the energy and the form")],
   note="Cayley = implicit midpoint; run to n = 8 and on 3 degrees of freedom in 0.4.5.2")
-r("so24", "forms", "D3 conformal", 3, "so(2,4) = su(2,2) conformal", "U", [],
-  absent=r"SO\(2, ?4\)|so\(2, ?4\)|SO\(4, ?2\)|SU\(2, ?2\)|su\(2, ?2\)|conformal group|conformal algebra", note="nothing in the repo")
+r("so24", "forms", "D3 conformal", 3, "so(2,4) = su(2,2) conformal", "T", [(EX, "so(4,2) = su(2,2)")],
+  note="shift + multiply + the law's undo on 2x2 complex values (0.4.7)")
 r("su21", "forms", "A non-compact", 2, "su(2,1), su(3,1)", "T", [(SU3, "s = -1 on the CP2 dial is su(2,1)"), (SU3, "s<0 su(3,1) (6,9,0)")],
   note="the s dial on su(3) and su(4) at s < 0 (0.4.5.1)")
 r("supq", "forms", "A non-compact", 4, "su(p,q), p+q ≥ 5", "U", [],

@@ -1,0 +1,31 @@
+PASS  A1 octonions are alternative (x x)y = x(x y), and |xy| = |x||y|
+PASS  A2 h3(O) is a Jordan algebra: (a^2.b).a = a^2.(b.a)  (miss 2.8e-14)
+PASS  A3 on real symmetric 3x3 the generic norm N is the determinant
+PASS  B1 the law is commutative and 0 is its identity
+PASS  B2 the law does NOT group on h3(B), already for real symmetric 3x3 (Jordan product isn't associative)  (R 1.74, C 1.44, H 7.44, O 10.91)
+PASS  B3 the miss is exactly k^2 [L_c, L_a] b
+PASS  B4 [L_c, L_a] is a derivation of h3(O): the law's miss is an F4 move applied to b
+PASS  B5 on powers of one value (power-associative) the law groups  (miss 9.1e-13)
+PASS  B6 in a frame (diagonal values) the law groups, with inverse -a/(1+ka) off the wall
+PASS  C1 N(1 + kX) = 1 + tr(X) k + s2(X) k^2 + N(X) k^3 (the wall polynomial)
+PASS  C2 the wall is three real sheets: N(1 + kX) has 3 real roots k = -1/lambda for every X (200 random)  (200/200)
+PASS  C3 N(1 + k(a o b)) != N(1+ka) N(1+kb) (miss), but N(U_x y) = N(x)^2 N(y) and U_x 1 = x^2  (law miss 20.64, U miss 2.8e-11)
+PASS  D0 the gradient formula for N matches an exact five-point derivative
+PASS  D1 symmetries of the wall N = 0 (structure algebra str0): dims 8, 16, 35, 78 = sl3(R), sl3(C), su*(6), E6  ([8, 16, 35, 78])
+PASS  D2 the part fixing the identity: dims 3, 8, 21, 52 = so3, su3, sp3, F4  ([3, 8, 21, 52])
+PASS  D3 all 52 are derivations of h3(O) (F4 = automorphisms = symmetries of the law itself)
+PASS  D4 noncompact minus compact = 2, 0, -7, -26: sl3(R), sl3(C), su*(6), E6(-26)  (R 5-3, C 8-8, H 14-21, O 26-52)
+PASS  D5 the law's own multiplication moves the wall by its trace: dN_x(a.x) = tr(a) N(x)
+PASS  D6 E6 = F4 + {L_a : tr a = 0}: 52 turns plus 26 boosts that are the law's own multiplications  (rank 78)
+PASS  D7 the law's lift 1 + k L_a misses the wall's symmetry; exp(k L_a) keeps it (cf. Cayley in 0.4.5)  (lift miss 0.569, exp miss 2.0e-14)
+PASS  D8 the law's multiplications L_a and their brackets span 79 = E6 + scale: the whole structure algebra  (rank 79)
+PASS  E1 G2: inner derivations of O span dimension 14
+PASS  E2 on O the law's miss is k^2 times the associator (the G2-invariant 3-form's object)
+PASS  F1 Tits' formula der(A) + A0 x J0 + der(J), with der(J) from D2, gives the magic square up to E8 = 248  ([[3, 8, 21, 52], [8, 16, 35, 78], [21, 35, 66, 133], [52, 78, 133, 248]])
+PASS  F2 the count translations + structure + inversions: 3 = sl2, 66 = so(10,2), 133 = E7 (G3 builds it)  ({'R (sl2)': 3, 'h2(O) (so(10,2))': 66, 'h3(O) (E7)': 133})
+PASS  G1 the law's undo a -> -1/k + (1/k)(1+ka)^-1 really undoes (a o undo(a) = 0) and is its own undo
+PASS  G2 the undo is not affine: its derivative is -U_{(1+ka)^-1}, a structure map (it keeps the wall's shape)
+PASS  G3 translations + the law's multiplications + the law's undo close into dims 21, 35, 66, 133 = sp6(R), su(3,3), so*(12), E7  (R 21 (closure miss 6e-16), C 35 (closure miss 1e-15), H 66 (closure miss 1e-15), O 133 (closure miss 2e-15))
+PASS  G4 on 2 x 2 values the wall keepers are Lorentz (3, 6, 15, 45, as 0.4.4) and shift + multiply + undo give 10, 15, 28, 66 = so(3,2), so(4,2) = su(2,2), so(6,2), so(10,2): the conformal algebras of 3-, 4-, 6-, 10-dim spacetime  (Lorentz [3, 6, 15, 45], conformal [10, 15, 28, 66])
+
+29 of 29 checks pass
