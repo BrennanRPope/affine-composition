@@ -228,7 +228,9 @@ def render(all_rows, tree, framework):
             lines.append(f"- **Sources and notes:** {r['sources']}")
         return lines
 
-    on = {t: [r for r in all_rows if tier(r) == t] for t in TIERS}
+    wu_order = {"ready": 0, "draft": 1}
+    on = {t: sorted((r for r in all_rows if tier(r) == t), key=lambda r: wu_order[r["write-up"]])
+          for t in TIERS}
     count = lambda key, val: sum(1 for r in all_rows if r[key] == val)
     out = []
     out.append("# Core claims: from theorems down to open questions\n")
@@ -257,6 +259,19 @@ def render(all_rows, tree, framework):
         f"{count('write-up', 'draft')} draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is "
         "checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.\n"
     )
+    out.append("## The table\n")
+    out.append(
+        "Every row, sorted by strength first (theorem, checked result, position, open) and then by write-up "
+        "(ready before draft), as Brennan asked on Nov 30, 2026. Each row's full entry is further down; the "
+        "Uses column keeps the links back to the law, and the tree below draws them.\n"
+    )
+    out.append("| Id | Rung | Write-up | Novelty | Claim | Uses |\n|---|---|---|---|---|---|")
+    for t in TIERS:
+        for r in on[t]:
+            nov = r["novelty"] + (", bound" if r["kind"] == "bound" else "")
+            out.append(f"| {r['id']} | {t} | {r['write-up']} | {nov} | {cell(short(r['claim'], 120))} | "
+                       f"{', '.join(r['depends'].split()) or '–'} |")
+    out.append("")
     out.append("## How to review a row\n")
     out.append(
         "1. Read the one sentence, then the Lean statement it names (the names are in "
@@ -287,7 +302,7 @@ def render(all_rows, tree, framework):
 
     out.append("## The tree\n")
     out.append(
-        "The law (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after "
+        "The same rows as links back to the law, for following what rests on what. The law (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after "
         "it. Positions are left out, since none of them uses the law.\n"
     )
     out.append("```")

@@ -17,6 +17,39 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 By novelty: 7 known, 12 known results read through the law, 3 not found in print, 4 unsure. 4 are bounds. Write-ups: 26 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
+## The table
+
+Every row, sorted by strength first (theorem, checked result, position, open) and then by write-up (ready before draft), as Brennan asked on Nov 30, 2026. Each row's full entry is further down; the Uses column keeps the links back to the law, and the tree below draws them.
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
+| C01 | theorem | ready | known | The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and … | – |
+| C02 | theorem | ready | known | The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b). | C01 |
+| C03 | theorem | ready | known | At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the k = 1 … | C01 |
+| C04 | theorem | ready | known | Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 the wall −1 has no way back, … | C01, C02 |
+| C05 | theorem | ready | known | The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines … | C01, C02, C04 |
+| C06 | theorem | ready | known | Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in the two orders, so for … | C05 |
+| C07 | theorem | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
+| C08 | theorem | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
+| C09 | theorem | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
+| C10 | theorem | ready | reframing | Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the … | C02, C07 |
+| C11 | theorem | ready | reframing | Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one … | C10 |
+| C12 | theorem | ready | reframing | In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = … | C04, C10 |
+| C16 | theorem | ready | reframing | A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and the Doppler factor obeys (D₁D₂)² … | C07, C10 |
+| C17 | theorem | ready | reframing | Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to … | C01, C04 |
+| C18 | theorem | ready | reframing | Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = 1 − s². | C01 |
+| C19 | theorem | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
+| C20 | theorem | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
+| C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
+| C15 | checked result | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
+| C21 | checked result | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
+| C23 | checked result | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
+| C24 | checked result | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
+| C14 | position | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
+| C22 | position | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
+| C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05 |
+| C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
+
 ## How to review a row
 
 1. Read the one sentence, then the Lean statement it names (the names are in [theorems.tsv](../lean-library/theorems.tsv); the source is under `lean-library/`). The sentence should say what the statement says and nothing more. This is where review matters most: a proof can be right and its statement still miss the point.
@@ -45,7 +78,7 @@ A check marked *CI* runs on every push (it is in [checks_framework.txt](../tools
 
 ## The tree
 
-The law (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after it. Positions are left out, since none of them uses the law.
+The same rows as links back to the law, for following what rests on what. The law (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after it. Positions are left out, since none of them uses the law.
 
 ```
 C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, …
