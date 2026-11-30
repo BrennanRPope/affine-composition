@@ -6,7 +6,7 @@ This is the reviewer's way in. It lists the claims the theory stands on, each in
 
 Read it as a tree. Each claim names the claims it uses, the law (C01) is the root, and the tree below shows how much hangs off one rule. A claim that hangs off nothing is listed as such: it is in the repo, but the law does not explain it.
 
-**26 claims:** 18 proven in Lean, 5 checked by script, 3 hypotheses or open. By novelty: 8 known, 11 known results read through the law, 3 not found in print, 4 unsure. 4 are bounds.
+**26 claims:** 18 proven in Lean, 5 checked by script, 3 hypotheses or open. By novelty: 7 known, 12 known results read through the law, 3 not found in print, 4 unsure. 4 are bounds.
 
 ## How to review a claim
 
@@ -57,6 +57,7 @@ C01 [proven, known] The law a ∘ₖ b = a + b + k·ab is commutative and associ
     C17 [proven, reframing] Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall …   (also uses C04)
     C18 [proven, reframing] Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = …
     C19 [proven, reframing] With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering …
+        C20 [proven, reframing, bound] The law's dials halve the power set by joining but never by iteration: a dial rule gives …
     C21 [checked, new] In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the …
     C24 [checked, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
 ```
@@ -64,7 +65,6 @@ C01 [proven, known] The law a ∘ₖ b = a + b + k·ab is commutative and associ
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a result belongs in the core:
 
 - **C14** If B² = −H², (B + J)² = −(H + 1)² and (B − J)² = −(H − 1)² in a ring where 2x = 0 forces x = 0, then J commutes with H and B commutes with … ([3.1.8-S](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md))
-- **C20** There is no family of monotone maps F k on the natural numbers with F (k + 1) ∘ F (k + 1) = F k and F 0 strictly growing, so with the … ([1.4.5-S](../topics/1__dials/1_4_5__fractional-powerset/README.md))
 - **C22** For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + p² (always at even … ([2.2.5-O](../topics/2__shapes/2_2_5__shape-dial-survey/README.md))
 
 ## The claims
@@ -245,13 +245,14 @@ With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points
 - **Uses:** C01
 - **Sources and notes:** Elementary; the power-set reading is ours
 
-### C20 · proven · known · bound
+### C20 · proven · reframing · bound
 
-There is no family of monotone maps F k on the natural numbers with F (k + 1) ∘ F (k + 1) = F k and F 0 strictly growing, so with the axiom of choice there is no dyadic dial of power sets.
+The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and no size rule with f 0 = 1 has f (f n) = 2ⁿ; with the axiom of choice there is no dyadic dial at all, since no monotone family F k on the natural numbers has F (k + 1) ∘ F (k + 1) = F k with F 0 strictly growing.
 
 - **Page:** [1.4.5-S](../topics/1__dials/1_4_5__fractional-powerset/README.md) Fractional power set: a dial between X and P(X) (Nov 25, 2026)
-- **Lean:** `FractionalPowerset.no_dyadic_dial`
-- **Sources and notes:** Without choice the obstruction goes away (Karagila 2014); building the dial there is an open lead
+- **Lean:** `PowersetDials.no_iterate_half`, `FractionalPowerset.no_dyadic_dial`
+- **Uses:** C19
+- **Sources and notes:** The size obstruction under choice is standard (well-ordered sizes can't descend forever); without choice it goes away (Jech–Sochor; Karagila 2014) and building the dial there is an open lead. That the law's dials miss the iteration half is ours and elementary
 
 ### C21 · checked · new
 
