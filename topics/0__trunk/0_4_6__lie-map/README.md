@@ -61,8 +61,7 @@ Tally: T 39, N 2, Tp 11, Np 4, B 5, U 2
    wall's symmetries are E6(−26), those fixing the identity F4, and shift + multiply + the law's undo generate E7; on 2 × 2
    values the same moves give the conformal algebras so(3,2), so(4,2) = su(2,2), so(6,2), so(10,2), and the wall keepers
    rebuild so(1,9) from octonion matrices. Five rows changed (F4, E6, E7, so(2,4) to tied; so(1,9) from brushed to tied).
-   The data and tally are updated; the two figures still show the earlier colours until they are redrawn (figures.py needs
-   matplotlib, which the session that made this change didn't have).
+   The data, tally and both figures are updated.
 
 ## Where it reaches, by part of the map
 
