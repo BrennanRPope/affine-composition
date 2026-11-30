@@ -32,6 +32,7 @@ topics/2__shapes/2_2_7__shape-directions/lean_mirror.py                 every st
 topics/0__trunk/0_1_3__operations-catalog/checks.py                    the moves the theory keeps using
 topics/2__shapes/2_2_9__shape-set-operations/checks.py                  set operations on shapes, a core technique
 topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py                 cube to simplex to sphere on the law's dial (0.5 s)
+topics/2__shapes/2_2_11__shape-space/checks.py                         the shape space (n, k, p) (0.2 s)
 topics/0__trunk/0_4_3__semiring-audit/checks.py                        where the proofs already use semirings
 # Light unit tests from research pages. Brennan, Nov 29, on the fluid page's checks: add them to CI unless
 # they are heavy, light unit tests only. Each runs in a few seconds and fails by assert. Left out: the same
