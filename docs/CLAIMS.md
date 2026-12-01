@@ -78,10 +78,10 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
 | C30 | theorem | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
 | C31 | theorem | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
-| C35 | theorem | ready | reframing | Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and … | C01 |
+| C36 | theorem | ready | reframing | Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and … | C01 |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
-| C36 | checked result | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C35 |
+| C37 | checked result | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -162,8 +162,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
-    C35 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
-        C36 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
+    C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
+        C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -379,13 +379,13 @@ No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combin
 - **Checks:** [`topics/4__gravity/4_1_4__derivative-rungs/checks.py`](../topics/4__gravity/4_1_4__derivative-rungs/checks.py) (by hand)
 - **Sources and notes:** Elementary (a homomorphic image of an associative operation is associative); the ladder's associativity theorem is on 0.2.1. Assumes the label reaches every value; the physics premise that boosts compose as a group is standard.
 
-### C35 · theorem · reframing
+### C36 · theorem · reframing
 
 Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and k·b give exactly 1 + k(a ∘ₖ b), while a piece stacked below another composes as maps y = mx + b (m its whole weight, b the rest), which is associative but not commutative: the law is the rule for what is unordered, and order lives in the composition of lines.
 
-- **Page:** [4.4.23-O](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
-- **Lean:** [`par_count`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib), [`two_points_law`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib), [`antichain_count`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib), [`ser_is_comp`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib), [`ser_assoc`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib), [`comp_assoc`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib)
-- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/checks.py`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/checks.py) (by hand)
+- **Page:** [4.4.24-O](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
+- **Lean:** [`par_count`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`two_points_law`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`antichain_count`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`ser_is_comp`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`ser_assoc`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`comp_assoc`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py) (by hand)
 - **Uses:** C01
 - **Sources and notes:** Order ideals of disjoint unions and ordinal sums (Stanley, Enumerative Combinatorics 1, ch. 3); Birkhoff 1937. The list descriptions of side-by-side and stacked down-sets are definitions in the Lean file, matched to brute force in checks S1. Series-parallel orders are exactly the N-free ones (Valdes, Tarjan and Lawler 1982), and sprinkled 1+1 causal sets almost always contain an N (checks S3), so this counts toy orders, not spacetime.
 
@@ -450,14 +450,14 @@ In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung
 - **Uses:** C10
 - **Sources and notes:** Rindler 2006 (acceleration transformation, proper acceleration); Olver 1986 (prolongation to jets). Checked exactly to rung 5; Lean covers only the stretch w and its cocycle in Doppler factors.
 
-### C36 · checked result · reframing · bound
+### C37 · checked result · reframing · bound
 
 In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the lines y = px and y = (1 − p)x + p, run from one even seed, writes transitive percolation exactly (so covariance and Bell causality hold), spending n(n − 1)/2 seed digits for n elements; chaotic sources pass and regular ones fail.
 
-- **Page:** [4.4.23-O](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
-- **Lean:** [`cyl_slope`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib), [`cyl_split`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/lean/Lean_4_4_23__DownSetGrowth.lean) (Mathlib)
-- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/checks.py`](../topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/checks.py) (by hand)
-- **Uses:** C35
+- **Page:** [4.4.24-O](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
+- **Lean:** [`cyl_slope`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`cyl_split`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py) (by hand)
+- **Uses:** C36
 - **Sources and notes:** Rideout and Sorkin, Phys. Rev. D 61, 024002 (2000), arXiv gr-qc/9904062; inverse-transform sampling and Bernoulli shifts (Ornstein 1970); Fine 1982 on classical hidden variables. Lean proves the interval widths and splits in any commutative ring; that a uniform seed then gives independent bits needs measure theory and is checked (W1). The dust bound is read off eq. 12 and checked on random couplings (G2); the source test (W2) is sampled; normality of the digits of √2 is a known open problem.
 
 ## Positions

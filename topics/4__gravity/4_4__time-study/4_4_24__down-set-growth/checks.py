@@ -1,4 +1,4 @@
-# 4.4.23 checks: the partial power set as the causal order's down-sets, Rideout-Sorkin growth, and a deterministic
+# 4.4.24 checks: the partial power set as the causal order's down-sets, Rideout-Sorkin growth, and a deterministic
 # writer made of law steps. Exact fractions and integers throughout. Pure Python, no libraries. About 2 seconds.
 import json, random, time
 from fractions import Fraction as F

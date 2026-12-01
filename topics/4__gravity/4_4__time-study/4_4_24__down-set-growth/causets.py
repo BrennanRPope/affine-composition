@@ -1,4 +1,4 @@
-# Small tools for causal sets and their down-sets (4.4.23). Pure Python, no libraries.
+# Small tools for causal sets and their down-sets (4.4.24). Pure Python, no libraries.
 # A causal set on elements 0..n-1 is a strict order given as a set of pairs (i, j) meaning i < j ("i is in j's past").
 # Every tool here is known math (Birkhoff 1937; Rideout and Sorkin 1999; Mattern 1989); the names follow the literature.
 from itertools import permutations, combinations

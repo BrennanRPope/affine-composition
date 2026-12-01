@@ -1,4 +1,4 @@
-# Pictures for 4.4.23 (the partial power set). numpy + matplotlib. Reads results.json from checks.py.
+# Pictures for 4.4.24 (the partial power set). numpy + matplotlib. Reads results.json from checks.py.
 import json, math
 import numpy as np
 import matplotlib

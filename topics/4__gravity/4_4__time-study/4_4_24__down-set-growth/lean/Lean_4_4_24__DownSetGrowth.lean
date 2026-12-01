@@ -1,5 +1,5 @@
 /-
-  4.4.23 The partial power set: down-sets, series and parallel, and a writer made of maps
+  4.4.24 The partial power set: down-sets, series and parallel, and a writer made of maps
   ======================================================================================
 
   Companion: the README.md one folder up and its

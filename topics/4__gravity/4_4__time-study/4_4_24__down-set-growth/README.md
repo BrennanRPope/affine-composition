@@ -1,6 +1,6 @@
 # Is the partial power set the causal order's down-sets? And is Rideout and Sorkin's random growth a deterministic log seen from above?
 
-**Tree [4.4.23-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · also at 1.4 (the power set dials) · follows [4.4.19](../4_4_19__append-only-log/) to [4.4.22](../4_4_22__written-dial/) and [1.4.6](../../../1__dials/1_4_6__fractional-powerset-dials/)
+**Tree [4.4.24-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · also at 1.4 (the power set dials) · follows [4.4.19](../4_4_19__append-only-log/) to [4.4.22](../4_4_22__written-dial/) and [1.4.6](../../../1__dials/1_4_6__fractional-powerset-dials/)
 
 > **Names:** "partial power set" is Brennan's phrase for a slice of all subsets; here it is made exact as the
 > **down-sets** of an order (order ideals; Rideout and Sorkin's **partial stems**). It is not the *fractional* power set
@@ -14,8 +14,8 @@
 Checks: [`checks.py`](checks.py) (tools in [`causets.py`](causets.py)) → [`checks_output.txt`](checks_output.txt),
 **11 of 11 pass**, about 0.5 seconds, exact fractions and integers. Numbers in [`results.json`](results.json). Pictures:
 [`figures.py`](figures.py) → [`figures/`](figures/) ps1 to ps3. Hashes: [`SHA256SUMS`](SHA256SUMS). Lean (core Lean, no
-mathlib): [`lean/Lean_4_4_23__DownSetGrowth.lean`](lean/Lean_4_4_23__DownSetGrowth.lean), compiled by CI's topic-file
-build (it could not be compiled here). Claims C35 and C36 in [CLAIMS.md](../../../../docs/CLAIMS.md).
+mathlib): [`lean/Lean_4_4_24__DownSetGrowth.lean`](lean/Lean_4_4_24__DownSetGrowth.lean), compiled by CI's topic-file
+build (it could not be compiled here). Claims C36 and C37 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The answer first
 
@@ -357,6 +357,6 @@ a simple seed, and a rule for where each element is born. That is the open targe
   G2, W1 to W3, T1, T2.
 - [`figures.py`](figures.py) → [`figures/`](figures/): ps1 the partial power set, ps2 series/parallel and the bound, ps3
   the writer under the dice.
-- [`lean/Lean_4_4_23__DownSetGrowth.lean`](lean/Lean_4_4_23__DownSetGrowth.lean): the series/parallel counts and the
+- [`lean/Lean_4_4_24__DownSetGrowth.lean`](lean/Lean_4_4_24__DownSetGrowth.lean): the series/parallel counts and the
   writer's intervals.
 - [`SHA256SUMS`](SHA256SUMS).
