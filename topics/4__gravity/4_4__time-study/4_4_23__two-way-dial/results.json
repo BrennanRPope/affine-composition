@@ -1,0 +1,93 @@
+{
+ "T1": {
+  "pass": true,
+  "check": "T1 duality",
+  "info": "2000 random triples (exact): the slope 1 + k*a reads the same as 'a on dial k' or 'k on dial a', and dials compose by the law with a value as the dial. Nothing new: it is the law's own symmetry"
+ },
+ "T2": {
+  "pass": true,
+  "check": "T2 carry",
+  "info": "500 random cases (exact), p = -1, 0, 1, 2: every carry a -> a (kj/ki)^p respects the change of units, and only p = 1 keeps the slope. Keeping the slope is the one-way coupling of 4.4.22; any other carry is a connection that lets the dial steer the climb"
+ },
+ "T3": {
+  "pass": true,
+  "check": "T3 one-move",
+  "info": "1000 random cases (exact): composing on one shared dial gives a map on that dial (the dial is frozen); composing whole maps multiplies the slopes (the climb ignores the dials, 4.4.22 D5). Two moves per write are needed for the dial to both move and steer"
+ },
+ "T4": {
+  "pass": true,
+  "check": "T4 reads-back",
+  "info": "ring of 61 cells, 150 writes mod p: running the same rule from the last two rows gives the first two rows back exactly. Each half is the law on one dial, which is a commutative group, so the old entry is the new one undone against its neighbours"
+ },
+ "T5": {
+  "pass": true,
+  "check": "T5 push-back",
+  "info": "200 of 200 random rows: every entry keeps its slope, one cell's dial is changed, and the next slopes change (in 4.4.22 they never do). The dial moved at 61 of 61 cells on the last write. The coupling runs both ways"
+ },
+ "T6": {
+  "pass": true,
+  "check": "T6 no-arrow",
+  "info": "40 writes mod p: read backward, the two-way log obeys its own rule exactly, with no undo and no mirror; so does the log on a fixed varying dial. A record of this rule can't show which way it was written"
+ },
+ "T7": {
+  "pass": true,
+  "check": "T7 old-results",
+  "info": "mod p: one dial in, the dial never moves (80 writes) and the values are exactly the 4.4.20 log; no content, the dials obey the grid wave equation on their own (waves of geometry in empty space); flat, the values obey it (4.4.22's flat case)"
+ },
+ "T8": {
+  "pass": true,
+  "check": "T8 cone",
+  "info": "one cell's dial changed: the change reaches exactly one more cell per write, both ways, and never further (30 writes)"
+ },
+ "T9": {
+  "pass": true,
+  "check": "T9 first-order",
+  "info": "7 cells, exact fractions: the free-wave prediction misses by 3.54e-06 at e = 1e-3 and 3.53e-08 at e = 1e-4 (ratio 100.1, about 100): to first order value and dial are two free waves; the push-back is second order"
+ },
+ "T10_settle": {
+  "0.0": [
+   6.878764974982609,
+   1.0000000711883685
+  ],
+  "0.1": [
+   6.883858608439283,
+   0.9998848562694825
+  ]
+ },
+ "T10_table": {
+  "0.0/two": [
+   0.005792384419084427,
+   27.58053721326287
+  ],
+  "0.0/fixed": [
+   0.00022793849658373186,
+   1.0
+  ],
+  "0.02/two": [
+   0.4692818985939616,
+   27.599731015720156
+  ],
+  "0.02/fixed": [
+   0.46417540083056047,
+   1.0
+  ],
+  "0.1/two": [
+   2.143450937151578,
+   27.67364635358723
+  ],
+  "0.1/fixed": [
+   2.2998365453953635,
+   1.0
+  ]
+ },
+ "T10": {
+  "pass": true,
+  "check": "T10 smooth-start",
+  "info": "128 cells, 200 writes, 5 seeds: the climb's spread is the same within 10% with and without push-back (ripple 0.1: 2.14 vs 2.30); the dial's ripples grow 27.6, 27.6, 27.7 times for value ripples 0, 0.02, 0.1: the same, so the content does not make the geometry clump. That growth is the grid's two marginal modes: with them taken out, the dial's ripples never pass 6.9 times (no content) or 6.9 times (ripple 0.1), and come back to within 1.00 times their start: waves that pass and return, not clumps"
+ },
+ "T11": {
+  "pass": true,
+  "check": "T11 matrix-dial",
+  "info": "maps of the plane, 21 cells, 30 writes mod p: the matrix slopes agree everywhere for two intercept seeds while all 21 intercepts differ. The whole matrix runs alone, not only its determinant (this corrects 4.4.22's 'what's open' item 1): a dial per pair of directions still needs a carry like T2's to push back"
+ }
+}
