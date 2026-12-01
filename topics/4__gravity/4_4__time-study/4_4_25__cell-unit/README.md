@@ -158,7 +158,9 @@ physics, not ours, and it is order of magnitude only.
 
 1. **Write the log on random cells.** The log's rule needs neighbours on a grid. On a causal set there are none; the
    d'Alembertian there is known (Sorkin 2007; Benincasa and Dowker 2010). Does the law's write-and-undo have a version
-   on a sprinkling, and does it stay exactly undoable?
+   on a sprinkling, and does it stay exactly undoable? *Tried on [4.4.27](../4_4_27__random-cells/):* yes, by a
+   one-to-one pairing of small diamonds that picks no frame, but some cells need values from outside and the log loses
+   its waves (C57, C58).
 2. **Where does the free information live?** A version of the log whose free values sit on a boundary would meet the
    area bound.
 3. **Can the cell's size come from the law plus one physical input?** Today it needs two (ħ and G).

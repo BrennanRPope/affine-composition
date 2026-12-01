@@ -40,16 +40,21 @@ writer by its signatures".**
 - *Tried:* [4.4.25](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/), a Planck-sized cell of the log.
 - *Came out:* **mixed.** A cell works as a unit of spacetime, but a regular grid of them picks a frame and a direction,
   and one free value per cell holds more than a black hole can (claim C53). Randomly placed cells avoid the frame and
-  direction problems, which fits the second half of the hunch only if the placement has a deterministic cause.
+  direction problems, which fits the second half of the hunch only if the placement has a deterministic cause. On
+  [4.4.27](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/) random cells keep the law's exact undo with no
+  frame, but the log loses its waves there (C57, C58).
 - *Known:* discreteness at the Planck scale is a common working guess in quantum gravity (causal sets, loop gravity);
   the Lorentz problem of regular grids is known.
 
 **"There's a deterministic cause to the randomness"** (on Rideout–Sorkin growth of causal sets, which he felt may be
 "one step above mine").
 - *Context:* reading about causal sets after the time's-arrow work.
-- *Tried:* 4.4.24, down-sets of the causal order (on a branch, not yet on main).
-- *Came out:* **held, at a price**, per that page: Rideout–Sorkin growth reads as a deterministic log seen from above.
-  Not reviewed on main yet.
+- *Tried:* 4.4.24, down-sets of the causal order (on a branch, not yet on main); then
+  [4.4.27](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/), the self-writing log on random cells.
+- *Came out:* **held, at a price**, per 4.4.24: Rideout–Sorkin growth reads as a deterministic log seen from above (not
+  reviewed on main yet). 4.4.27 found where such a cause would act: on random cells the log undoes exactly only through a
+  one-to-one pairing, and some cells are births that no diamond writes, so their values must come in from outside
+  (claim C57). Whether a deterministic writer feeds them is untested.
 - *Known:* Rideout and Sorkin 1999 (classical sequential growth); the deterministic reading is ours.
 
 **A smooth granularity dial for Navier–Stokes, not a switch ("I really hate the Switch idea").**
