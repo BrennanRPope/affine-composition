@@ -48,3 +48,4 @@ topics/6__big-problems/6_8__medium-problems-and-uses/checks.py            medium
 topics/6__big-problems/6_2_9__granularity-dial/checks.py                   granularity dial: graphics fluid as Navier-Stokes at nu + C U h, wall at the pixel, wavelet dial, run it backwards
 topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.py   arrow from drops: back-to-start error is the drops added like spreads; split vs graphics; stretching miss
 topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/6_2_9_1_1__in-3d/checks.py   arrow from drops in 3D: squares rule fails for small drops, the flow's stretch predicts the miss, big drops saturate
+topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py   graphics fluid refined 32² to 768²: closes on Navier–Stokes smoothly, no kink or floor

@@ -11,6 +11,18 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"Is there a smooth difference at the end? Like where you're throwing no information away and it becomes an Navier
+Stokes"**, then **"how far it can go down smoothly"** (on a call, after the 3D run).
+- *Context:* *(guess)* the granularity dial (6.2.9) runs from the graphics fluid to Navier–Stokes, and the 3D run had
+  shown coarse views losing more than they drop; he wanted to know whether the fine end of the dial is reached smoothly
+  or with a jump.
+- *Tried:* [6.2.9.2](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/): Stam's fluid on ten
+  grids from 32² to 768² against fine Navier–Stokes, and out and back with no viscosity.
+- *Came out:* **held.** The gap closes smoothly with no kink or floor, reaching first order once the grid is finer than
+  the smallest swirls (claim C57). Two caveats: Navier–Stokes still keeps viscosity, so its end is not lossless (that
+  sits in the molecules underneath); and with no viscosity the approach after roll-up is smooth but slow.
+- *Known:* first-order convergence of semi-Lagrangian schemes (Staniforth and Côté 1991); the measured curve is ours.
+
 **Testing the edges of the no-signalling rule: "it feels like we'd still be able to ... send the information ... back
 ... a short time ... while ... things are still being worked out ... as a probability"; "there may be some traces of what
 reality will be"; "maybe there's a real way that the fabric is leaning".**
@@ -24,7 +36,7 @@ reality will be"; "maybe there's a real way that the fabric is leaning".**
   6×10⁻¹⁶). But the future does leave a lean in the earlier record: sorted by a later outcome, weak readings lean
   toward it, even past the values the system can take. It is readable only in hindsight, as his own "only because it's
   being written in that future time" says. In the law's log the fabric leans forward by simulation, exactly h writes
-  for a reader 2h+1 cells wide, then nothing (claim C58).
+  for a reader 2h+1 cells wide, then nothing (claim C59).
 - *Known:* no-signalling (Ghirardi, Rimini and Weber 1980); weak values and the two-state vector picture (Aharonov,
   Albert and Vaidman 1988); retrocausal readings (Price, Wharton). The log's horizon is ours.
 
@@ -38,7 +50,7 @@ wrong."**
   supplies.
 - *Came out:* **held for the law.** Quantum odds need 0.046 bits of the later settings in the source; the law's log
   from a typical start gives exactly 0, in all 1576 placements tried, even where the past cones overlap. A
-  superdeterministic writer would have to rig the start by hand (claim C57). This doesn't refute superdeterminism in
+  superdeterministic writer would have to rig the start by hand (claim C58). This doesn't refute superdeterminism in
   general.
 - *Known:* superdeterminism ('t Hooft) and its price (Hall 2010, 2011) are known; the zero-bit result for the law's log
   is ours.

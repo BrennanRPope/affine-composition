@@ -251,6 +251,9 @@ mechanics, known, and it is the same move as a coherent vortex seen at a coarse 
 
 ## Open
 
+- **Refined in [6.2.9.2](6_2_9_2__refine-to-ns/README.md):** how far the graphics end goes smoothly. All the way: from
+  32² to 768² it closes on Navier–Stokes with no kink and no floor, at first order once past the smallest swirls.
+
 - **Chased in [6.2.9.1](6_2_9_1__arrow-from-drops/README.md):** whether section 6's order holds as a rule. It does,
   within a factor of 2: back-to-start error is the drops added in squares, like spreads, for every filter tried.
 

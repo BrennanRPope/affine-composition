@@ -14,7 +14,7 @@
 [`checks_output.txt`](checks_output.txt), **7 of 7 pass** (H4 and H7 exact, by ranks over prime fields with a direct
 run of the law as a cross-check; H1, H2, H5 and H6 floating point; H3 a convex optimisation; about nine seconds).
 Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) hb1 to hb5.
-Hashes: [`SHA256SUMS`](SHA256SUMS). Claims C57 and C58 in [CLAIMS.md](../../../../../docs/CLAIMS.md). No new Lean:
+Hashes: [`SHA256SUMS`](SHA256SUMS). Claims C58 and C59 in [CLAIMS.md](../../../../../docs/CLAIMS.md). No new Lean:
 the Lean behind this page is 4.4.26's (the law's order is gauge, the matrix law's isn't, and a local writer stays
 within Bell's bound).
 
