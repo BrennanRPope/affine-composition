@@ -247,6 +247,8 @@ Each entry says how solid it is (**proved in Lean**, **exact computation**, **nu
 
 13. **The Cayley map's miss on SU(3) is the cubic Casimir.** (1 + kA)(1 − kA)⁻¹ on su(3) lands in U(3) with det phase exactly −2·atan(k³ det H / (1 + k² tr H²/2)), A = iH, so it stays in SU(3) only on the cone det H = 0; SU(2) never misses because it has no d-symbol. *Open:* is Lemire–Popov–Reichstein's equivariant Cayley map for SL₃ this map with a correction cancelling det H? *Status:* exact identity, 23 numeric checks. *New?* Elementary; not found stated. [`topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/`](topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/)
 
+14. **No deterministic growth in Rideout and Sorkin's family except dust.** In their generic classical sequential growth (eq. 12 of gr-qc/9904062), the newcomer above k elements of an antichain has weight t_k, so a rule with no chance in it forces every t_k = 0 for k ≥ 1: nothing is ever related. A deterministic cause must hide in extra state; a chaotic writer built from affine maps then writes transitive percolation exactly, at the cost of the full entropy as seed, while regular maps fail. *Status:* the bound is a two-line reading of their formula, checked on random couplings; the writer is checked exactly for four elements. *New?* Small; not found stated, the writer itself is inverse-transform sampling. [`topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/`](topics/4__gravity/4_4__time-study/4_4_23__down-set-growth/)
+
 ### Known results, usefully reframed
 
 Known mathematics, but the one-picture reading may help someone teaching or connecting fields. No novelty is claimed.

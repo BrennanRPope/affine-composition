@@ -248,7 +248,9 @@ below, marks its direction in the record whatever the memory, with birth order s
 
 1. **Causal memory, next step.** Done in try 8: memory by links is label invariant and every branching record shows its
    direction. Open: whether growth that is itself deterministic (where the next element is born, not only its value)
-   can come from the law, and whether it keeps label invariance.
+   can come from the law, and whether it keeps label invariance. [4.4.23](../4_4_23__down-set-growth/) recasts the question as "which
+   down-set does the newcomer sit on": in Rideout and Sorkin's growth the only deterministic rule is the dust universe,
+   and a deterministic writer must be chaotic and spend the full entropy as seed.
 2. **The climb as chain length.** Compare the law's summed climb along chains with the longest-chain proper time.
 3. **Where does unevenness come from?** Whether a symmetric law at many places (many dials, many centres) produces uneven
    effective memory, the way coarse-graining does.
