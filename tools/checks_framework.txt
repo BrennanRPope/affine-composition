@@ -46,3 +46,4 @@ topics/7__pure-math/7_2_9__jet-solver/checks.py                            jet s
 topics/7__pure-math/7_2_10__textbook-side-by-side/checks.py               textbook side by side: 39 Stewart worked examples, the law's answer against the textbook's
 topics/6__big-problems/6_8__medium-problems-and-uses/checks.py            medium problems and real-world uses: union-closed bits, transparency, rounding, attribution
 topics/6__big-problems/6_2_9__granularity-dial/checks.py                   granularity dial: graphics fluid as Navier-Stokes at nu + C U h, wall at the pixel, wavelet dial, run it backwards
+topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.py   arrow from drops: back-to-start error is the drops added like spreads; split vs graphics; stretching miss

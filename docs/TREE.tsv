@@ -310,6 +310,7 @@ code	status	path	title	also_at
 6.2.7	O	topics/6__big-problems/6_2_7__vortex-pins	One polar pin per vortex: redoing the crowded polar view	2.3, 5.3, 1.5
 6.2.8	O	topics/6__big-problems/6_2_8__viscous-pins	One polar pin per vortex in viscous Navier–Stokes: charts with a life cycle	2.3, 3, 1.5
 6.2.9	O	topics/6__big-problems/6_2_9__granularity-dial	The granularity dial: Navier–Stokes and the graphics fluid as one system	1.2, 4.4, 5.3
+6.2.9.1	O	topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops	What a coarse view drops sets its arrow of time	4.4
 6.3	O	topics/6__big-problems/6_3__yang-mills-gap	The Yang–Mills mass gap through Root Composition Theory	
 6.4.1	O	topics/6__big-problems/6_4_1__three-body	Three bodies on the 3-sphere: which orbits keep it, and finding orbits as minimums	
 6.4.2	O	topics/6__big-problems/6_4_2__three-body-word-formula	From an orbit's word to its start	

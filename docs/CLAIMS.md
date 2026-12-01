@@ -16,6 +16,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 | C28 | theorem | result | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | Base 2 (the law's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. | Drops to 2 if the write speed as light speed stays a picture with no further use. |
 | C30 | theorem | bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | Base 2 (sharp edge: the dial never feeds back, and the write is its own mirror) + famous-problem lift (time's arrow): closes the evolving-dial route to an arrow. | – |
 | C35 | theorem | bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). | A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations. |
+| C51 | checked result | result | Run out and back with no viscosity, a coarse view misses its start by its drops added like spreads, B ≈ √(Σ dₙ²) … | Base 2 (joins what a coarse view drops and how far it fails to run backwards into one measured rule, with drops adding as spreads at k = 0) + famous-problem lift (time's arrow). | Falls to 2 if the factor-of-2 rule fails on a forced or 3D flow, or turns up in print for filtered simulations; rises in base only with a derivation of the squares rule from the law. |
 | C25 | open | result | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | Base 3 if it holds: it would derive time's arrow from the law (entropy as how hard the record is to read back), which the law wasn't built for. | Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows. |
 
 **Why 3+1**
@@ -41,7 +42,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 14 at 1 (restates), 14 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 14 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 14 at 1 (restates), 14 at 2 (unifies), 14 at 3 (core). 8 of the 14 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 15 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +61,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 16 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 17 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 10 known, 28 known results read through the law, 4 not found in print, 5 unsure. 17 are bounds. Write-ups: 47 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 10 known, 29 known results read through the law, 4 not found in print, 5 unsure. 17 are bounds. Write-ups: 48 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -127,6 +128,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C45 | checked result | 3 | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
 | C46 | checked result | 3 | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
 | C47 | checked result | 3 | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
+| C51 | checked result | 3 | ready | reframing | Run out and back with no viscosity, a coarse view misses its start by its drops added like spreads, B ≈ √(Σ dₙ²) … | C05, C50 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -219,6 +221,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C06 [theorem, known] Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in …
         C13 [checked result, reframing, bound] A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's …   (also uses C12)
         C23 [checked result, unsure, bound] The law runs unchanged on matrices, number systems and tensors, and allows every …   (also uses C06, C07)
+        C51 [checked result, reframing] Run out and back with no viscosity, a coarse view misses its start by its drops added …   (also uses C50)
     C07 [theorem, known] The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x …   (also uses C05)
         C16 [theorem, reframing] A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and …   (also uses C10)
     C08 [theorem, reframing] On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, …
@@ -704,6 +707,16 @@ Farge and Schneider's coherent wavelet split, run as a granularity dial, is with
 - **Importance 2 (unifies):** Base 2 (joins Farge and Schneider's coherent split, its drifting self-set threshold and the reversibility of each setting into one smooth dial; the split itself is known). *Hinges on:* Takes the time's-arrow step if back-to-start error is shown to follow what a setting drops as a rule, not on one laminar flow.
 - **Uses:** C48
 - **Sources and notes:** Farge, Schneider and Kevlahan 1999; Farge, Pellegrino and Schneider 2001; Farge and Schneider 2001 (coherent vortex simulation); Azzalini, Farge and Schneider 2005 (iterated threshold); Donoho and Johnstone 1994
+
+### C51 · checked result · reframing
+
+Run out and back with no viscosity, a coarse view misses its start by its drops added like spreads, B ≈ √(Σ dₙ²) within a factor of 2, for 27 filter settings on a shear layer and on 2D turbulence; the coherent split's drops grow like √interval (a spread), the graphics solver's add plainly (a drift), and letting the flow stretch the drops overshoots 2 to 6×.
+
+- **Page:** [6.2.9.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/README.md) What a coarse view drops sets its arrow of time (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.py) (CI)
+- **Importance 3 (core):** Base 2 (joins what a coarse view drops and how far it fails to run backwards into one measured rule, with drops adding as spreads at k = 0) + famous-problem lift (time's arrow). *Hinges on:* Falls to 2 if the factor-of-2 rule fails on a forced or 3D flow, or turns up in print for filtered simulations; rises in base only with a derivation of the squares rule from the law.
+- **Uses:** C05, C50
+- **Sources and notes:** Gibbs 1902 and P. and T. Ehrenfest 1911 (coarse-graining irreversibility); Loschmidt 1876, Peres 1984, Jalabert and Pastawski 2001 (reversal and echoes); Farge, Schneider and Kevlahan 1999 (coherent split)
 
 ## Positions
 

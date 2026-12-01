@@ -251,6 +251,9 @@ mechanics, known, and it is the same move as a coherent vortex seen at a coarse 
 
 ## Open
 
+- **Chased in [6.2.9.1](6_2_9_1__arrow-from-drops/README.md):** whether section 6's order holds as a rule. It does,
+  within a factor of 2: back-to-start error is the drops added in squares, like spreads, for every filter tried.
+
 - A smooth dial between the two ends: soft (Wiener-style) shrinkage instead of the hard keep-or-drop, so the kept
   weight of each coefficient changes continuously with the grain.
 - A turbulent test (forced 2D turbulence, or 3D) where the incoherent part really is noise and the eddy viscosity has a
