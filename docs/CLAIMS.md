@@ -42,7 +42,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 14 at 1 (restates), 14 at 2 (unifies), 14 at 3 (core). 8 of the 14 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 15 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 15 at 1 (restates), 15 at 2 (unifies), 14 at 3 (core). 8 of the 14 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 17 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,12 +60,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 17 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 18 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 10 known, 29 known results read through the law, 4 not found in print, 5 unsure. 17 are bounds. Write-ups: 48 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 10 known, 31 known results read through the law, 4 not found in print, 5 unsure. 18 are bounds. Write-ups: 50 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -122,6 +122,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C30 | theorem | 3 | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
 | C31 | theorem | 2 | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
 | C35 | theorem | 3 | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | C01, C30 |
+| C54 | theorem | 1 | ready | reframing | A writer of the law's log hides its order and cost: an event's seed composed with the values just below it is the same … | C01, C04, C27 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C44 | checked result | 3 | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
@@ -129,6 +130,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C46 | checked result | 3 | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
 | C47 | checked result | 3 | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
 | C51 | checked result | 3 | ready | reframing | Run out and back with no viscosity, a coarse view misses its start by its drops added like spreads, B ≈ √(Σ dₙ²) … | C05, C50 |
+| C55 | checked result | 2 | ready | reframing, bound | Of eight traces a writer of the law's log would leave, the record shows its rules (a light cone, nothing erased off … | C27, C28, C29, C54 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -233,6 +235,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C21 [theorem, new] In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the …
     C24 [checked result, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
     C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
+        C55 [checked result, reframing, bound] Of eight traces a writer of the law's log would leave, the record shows its rules (a …   (also uses C28, C29, C54)
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
@@ -247,6 +250,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C44 [checked result, reframing] Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the …   (also uses C02)
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
     C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
+    C54 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -539,6 +543,17 @@ Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (
 - **Uses:** C01, C02, C04
 - **Sources and notes:** Tsallis 1988 (q-exponential, q = 1 − k); Box and Cox 1964; Nivanen, Le Méhauté and Wang 2003 and Borges 2004 (q-sum and q-product); homotheties of the line; Newton's binomial series. What is not proved: the curve for k not of the form ±1/m, the k → 0 limit and the flow dy/dt = y^(1 − k) need real numbers and are checked symbolically on 1.2.5.
 
+### C54 · theorem · reframing
+
+A writer of the law's log hides its order and cost: an event's seed composed with the values just below it is the same for every reshuffle, so every birth order of a causal set writes the same field (the matrix law's order shows); and composing with w is one-to-one off the wall and merges all inputs at it, so records are lost, and Landauer heat paid, only at the wall.
+
+- **Page:** [4.4.26-O](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/README.md) Looking for the log's writer by its signatures (its rules show, its hand hides: order, tick, cost and dice can't be seen from inside) (write-up ready)
+- **Lean:** `WriterSignatures.writeAt_perm`, `WriterSignatures.writeAt_seed`, `WriterSignatures.matrix_order_shows`, `WriterSignatures.wall_erases`, `WriterSignatures.off_wall_reads_back`, `WriterSignatures.erasure_only_at_wall`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/checks.py`](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (restates two known facts, Rideout and Sorkin's covariance and Landauer's erasure cost, as the law's commutativity and its wall). *Hinges on:* Rises to 2 if the same two properties are shown to force each other (a writer that hides its order must also be free except at the wall).
+- **Uses:** C01, C04, C27
+- **Sources and notes:** Birth order as gauge, discrete general covariance (Rideout and Sorkin 1999); erasure costs kT ln 2, reversible writes need not (Landauer 1961; Bennett 1973). Checked: 1 field from 40 birth orders on 150 sprinkled events for the scalar law, 40 for the matrix law; mod 101 every dial's only eraser is its wall.
+
 ## Checked results
 
 Checked by a script. Evidence, not proof: each holds on the cases the script tries.
@@ -717,6 +732,17 @@ Run out and back with no viscosity, a coarse view misses its start by its drops 
 - **Importance 3 (core):** Base 2 (joins what a coarse view drops and how far it fails to run backwards into one measured rule, with drops adding as spreads at k = 0) + famous-problem lift (time's arrow). *Hinges on:* Falls to 2 if the factor-of-2 rule fails on a forced or 3D flow, or turns up in print for filtered simulations; rises in base only with a derivation of the squares rule from the law.
 - **Uses:** C05, C50
 - **Sources and notes:** Gibbs 1902 and P. and T. Ehrenfest 1911 (coarse-graining irreversibility); Loschmidt 1876, Peres 1984, Jalabert and Pastawski 2001 (reversal and echoes); Farge, Schneider and Kevlahan 1999 (coherent split)
+
+### C55 · checked result · reframing · bound
+
+Of eight traces a writer of the law's log would leave, the record shows its rules (a light cone, nothing erased off the wall), an arrow and count = volume need inputs, and its order, tick, cost and dice are hidden: a Planck grid's tick slows light by (1/48)(E/E_Pl)², a local deterministic writer stays at CHSH ±2, and one bit outside the cone gives −cos θ with no signal in either write order.
+
+- **Page:** [4.4.26-O](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/README.md) Looking for the log's writer by its signatures (its rules show, its hand hides: order, tick, cost and dice can't be seen from inside) (write-up ready)
+- **Lean:** `WriterSignatures.chsh_local`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/checks.py`](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge: answers what a reader inside the log can find of its writer: the rules show, the hand hides). *Hinges on:* Rises with the open lead: a non-commuting write rule from the law whose order stays gauge for every measurement would be a hidden writer that is also quantum; falls to 1 if the full scorecard is in print.
+- **Uses:** C27, C28, C29, C54
+- **Sources and notes:** Count = volume and random sprinkling (Bombelli, Lee, Meyer and Sorkin 1987; Bombelli, Henson and Sorkin 2009); Bell 1964; CHSH 1969; one bit simulates the singlet (Toner and Bacon 2003); lattice dispersion (Taflove and Hagness 2005); photon-timing bound (Fermi LAT, Abdo et al. 2009); superdeterminism ('t Hooft 2016) not tested.
 
 ## Positions
 
