@@ -1,0 +1,11 @@
+PASS C0 virtual level: energy books exact, middle level barely filled, transfer only when energies match  <H> drift 3.9e-15; virtual level at most 0.013 full (~4(g/D)^2 = 0.010); |f> reaches 1.000 at d = 0, only 0.102 at d = 0.3
+PASS C1 Feynman's e^{iS} is the law at k = i; the action is the law's flat coordinate  exact steps: worst |1 + i(a1 o ... o an) - e^(iS)| = 1.4e-15, flat coordinate = dS to 1.1e-16; naive steps a = S/N converge with slope -1.010 (error ~ S^2/2N)
+PASS C2 the path sum is a product of law lifts and converges to e^(-iHt)  625 enumerated paths match the lift product to 6.9e-18; 40-site ring, error 0.135 -> 0.0079, slope -1.021
+PASS C3 collapse = summing only the paths through the written record; no record keeps the cross term; pairs only  paths-through-record vs collapse-then-evolve differ by 5.6e-17; with no record the cross term moves 0.451 of the odds; Sorkin I2 = 0.378, I3 = 7.8e-17; next write's centre within 0.37 sites of x0 + 2 sin(k0) t
+PASS C4 the write is an append: undo needs every copy; energy exact only when the reading commutes with energy  visibility 1 -> 0 after the write, back to 1 with all n copies, 0 with n-1 (n = 1..4); writing Z commutes with energy (0e+00); writing X from the ground state adds w/2 = 0.500 with no payer (commutator 1.41)
+PASS C5 WAY: an exactly energy-balanced write of X needs a reservoir; failure 1/M flat, ~1/M^2 at best, 1 with none  energy commutator 0e+00 for every write; failure flat = 1/M exactly; best reservoir 0.146 (M=4) -> 0.00060 (M=64), slope -1.98; M = 1 fails with chance 1
+PASS C6 GRW's hit heats with no payer; the same map written by a kick to a partner balances energy event by event  grid <p^2> gain 0.12500 vs hbar^2/(2 rC^2) = 0.12500; kick-written state = GRW state to 1e-10; elastic collisions balance energy to 9e-16; GRW for a nucleon: 5.0e-44 J/s, ~8e-14 K per year
+PASS C7 Diosi-Penrose: the collapse clock built from hbar and G  tau ~ R^-5.00; tau = 1 s at R = 0.48 micron; tau(1 nm) = 2.7e+13 s, tau(1 mm) = 2.7e-17 s
+PASS C8 the future leans in hindsight only: ABL odds can be far from Born, but average back to Born exactly  largest ABL lean 0.923; averaged over the later outcome, back to Born to 7.8e-16 (2000 random cases)
+
+9 of 9 checks pass

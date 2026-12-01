@@ -1,0 +1,161 @@
+{
+ "C0": {
+  "pass": true,
+  "check": "C0 virtual level: energy books exact, middle level barely filled, transfer only when energies match",
+  "info": "<H> drift 3.9e-15; virtual level at most 0.013 full (~4(g/D)^2 = 0.010); |f> reaches 1.000 at d = 0, only 0.102 at d = 0.3",
+  "energy_drift": 3.9093348783852955e-15,
+  "virtual_max": 0.012608020682158744,
+  "transfer_matched": 0.9999432241222072,
+  "transfer_mismatched": 0.10190573244894335
+ },
+ "C1": {
+  "pass": true,
+  "check": "C1 Feynman's e^{iS} is the law at k = i; the action is the law's flat coordinate",
+  "info": "exact steps: worst |1 + i(a1 o ... o an) - e^(iS)| = 1.4e-15, flat coordinate = dS to 1.1e-16; naive steps a = S/N converge with slope -1.010 (error ~ S^2/2N)",
+  "worst_exact": 1.4179982405450594e-15,
+  "worst_flat": 1.1408264404174252e-16,
+  "naive_errors": [
+   0.08773112860193366,
+   0.04310276744156142,
+   0.02134333237011737,
+   0.01061769394551392,
+   0.0052951228230665275,
+   0.002644102370577208
+  ],
+  "naive_slope": -1.0098183648389158
+ },
+ "C2": {
+  "pass": true,
+  "check": "C2 the path sum is a product of law lifts and converges to e^(-iHt)",
+  "info": "625 enumerated paths match the lift product to 6.9e-18; 40-site ring, error 0.135 -> 0.0079, slope -1.021",
+  "enumerate_err": 6.938893903907228e-18,
+  "ring_errors": [
+   0.13485972935659285,
+   0.06533551235155435,
+   0.03215534755440381,
+   0.015951002906800953,
+   0.007944014515290008
+  ],
+  "ring_slope": -1.0205115306415877
+ },
+ "C3": {
+  "pass": true,
+  "check": "C3 collapse = summing only the paths through the written record; no record keeps the cross term; pairs only",
+  "info": "paths-through-record vs collapse-then-evolve differ by 5.6e-17; with no record the cross term moves 0.451 of the odds; Sorkin I2 = 0.378, I3 = 7.8e-17; next write's centre within 0.37 sites of x0 + 2 sin(k0) t",
+  "p_record_left": 0.6638459119579688,
+  "conditioning_err": 5.551115123125783e-17,
+  "cross_term": 0.45128943216476963,
+  "I2": 0.37802546491467953,
+  "I3": 7.806255641895632e-17,
+  "classical_track_err": 0.3657539023892866
+ },
+ "C4": {
+  "pass": true,
+  "check": "C4 the write is an append: undo needs every copy; energy exact only when the reading commutes with energy",
+  "info": "visibility 1 -> 0 after the write, back to 1 with all n copies, 0 with n-1 (n = 1..4); writing Z commutes with energy (0e+00); writing X from the ground state adds w/2 = 0.500 with no payer (commutator 1.41)",
+  "visibility_rows": [
+   [
+    1,
+    0.9999999999999998,
+    0.0,
+    0.9999999999999998,
+    0.0
+   ],
+   [
+    2,
+    0.9999999999999998,
+    0.0,
+    0.9999999999999998,
+    0.0
+   ],
+   [
+    3,
+    0.9999999999999998,
+    0.0,
+    0.9999999999999998,
+    0.0
+   ],
+   [
+    4,
+    0.9999999999999998,
+    0.0,
+    0.9999999999999998,
+    0.0
+   ]
+  ],
+  "comm_z": 0.0,
+  "comm_x": 1.4142135623730947,
+  "energy_injected": 0.5
+ },
+ "C5": {
+  "pass": true,
+  "check": "C5 WAY: an exactly energy-balanced write of X needs a reservoir; failure 1/M flat, ~1/M^2 at best, 1 with none",
+  "info": "energy commutator 0e+00 for every write; failure flat = 1/M exactly; best reservoir 0.146 (M=4) -> 0.00060 (M=64), slope -1.98; M = 1 fails with chance 1",
+  "way_rows": [
+   [
+    1,
+    1.0,
+    1.0
+   ],
+   [
+    2,
+    0.5000000000000004,
+    0.5000000000000004
+   ],
+   [
+    4,
+    0.25000000000000033,
+    0.14644660940672694
+   ],
+   [
+    8,
+    0.12500000000000078,
+    0.03806023374435652
+   ],
+   [
+    16,
+    0.06250000000000044,
+    0.00960735979838434
+   ],
+   [
+    32,
+    0.03125000000000089,
+    0.0024076366639016467
+   ],
+   [
+    64,
+    0.01562500000000011,
+    0.0006022718974139085
+   ]
+  ],
+  "best_slope": -1.9834083091981194
+ },
+ "C6": {
+  "pass": true,
+  "check": "C6 GRW's hit heats with no payer; the same map written by a kick to a partner balances energy event by event",
+  "info": "grid <p^2> gain 0.12500 vs hbar^2/(2 rC^2) = 0.12500; kick-written state = GRW state to 1e-10; elastic collisions balance energy to 9e-16; GRW for a nucleon: 5.0e-44 J/s, ~8e-14 K per year",
+  "grw_gain_grid": 0.12500000000000025,
+  "grw_gain_theory": 0.125,
+  "kick_err": 1.45429229355161e-10,
+  "elastic_err": 8.635067969306773e-16,
+  "grw_dEdt_nucleon_J_per_s": 4.979865032271933e-44,
+  "grw_dT_per_year_K": 7.588920882787839e-14,
+  "mean_recoil_energy": 0.000892563358128815
+ },
+ "C7": {
+  "pass": true,
+  "check": "C7 Diosi-Penrose: the collapse clock built from hbar and G",
+  "info": "tau ~ R^-5.00; tau = 1 s at R = 0.48 micron; tau(1 nm) = 2.7e+13 s, tau(1 mm) = 2.7e-17 s",
+  "tau_slope": -5.0,
+  "R_for_1s_m": 4.840720008328532e-07,
+  "tau_1nm": 26579684213039.426,
+  "tau_1mm": 2.6579684213039436e-17
+ },
+ "C8": {
+  "pass": true,
+  "check": "C8 the future leans in hindsight only: ABL odds can be far from Born, but average back to Born exactly",
+  "info": "largest ABL lean 0.923; averaged over the later outcome, back to Born to 7.8e-16 (2000 random cases)",
+  "largest_lean": 0.9226016874379577,
+  "average_err": 7.771561172376096e-16
+ }
+}
