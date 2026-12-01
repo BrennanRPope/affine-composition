@@ -523,6 +523,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **23:20.** Brennan, 23:09: "let's look at what the critics say"; 23:11: "Gravity might be able to perform a bulk operation" ([4.4.29.24](4_4_29_24__the-critics/README.md)). Kobakhidze's neutrons, COW and Visser miss us: our pull is an ordinary energy, conservative, no entropy. Verlinde 2016's galaxy tests miss us, but like GR we leave flat rotation curves to dark matter. Free fall, Nordtvedt, GW170817 and a Planck grain pass; a proton-size grain is ruled out. Gravity-mediated entanglement is open: one shared mode of the net entangles two masses fully when it rings and decoheres them when it relaxes. Mean-field gravity would be hurt by Page and Geilker (1981); we don't take it.
 
+**23:30.** Brennan, on the call: the field as the game, the particles as the players, find a price; 22:44–22:45, prices differ between players and each checks only its neighbours ([4.4.29.25](4_4_29_25__budget-price/README.md)). The price of one more unit of energy at a cell is its clock rate, which is the measured redshift; the frame budget is free in empty space and costs the push (ρ + p) in matter; neighbour-only prices agree only as temperature × clock rate (Tolman), news moves one cell per tick, and held loops are what can't settle. Mutual sync is a potential game whose Nash equilibrium is the frame-sync state. Known physics read as economics; nothing added.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

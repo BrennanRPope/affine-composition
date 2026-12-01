@@ -50,6 +50,26 @@ thread carries by length**
 - *Known:* Bell, CHSH, Tsirelson; nonlinear rules signal (Gisin 1990); monogamy (Toner and Verstraete 2006);
   superdeterminism's cost (Hall 2010); ER = EPR (threads of entanglement as geometry) and Wheeler's one electron are
   nearby ideas; Yukawa 1935. The one-cell reading with the axioms' half turn is ours.
+**"The game being the field, and the particles being the players": find a price, local prices, neighbours only**
+- *Context:* on a call, ~22:40–22:45, after the frame budget of 4.4.29.21 (rate × length fixed per cell) had come out
+  of frame sync. He has an economics degree and asked to use "economics tools like supply and demand ... to see if
+  there's some things where we can find a price." Asked what the price is of: "Yes, and then are you talking about the
+  s the overall supply?" Then: "prices can be different between players, and not be the o universal price because
+  people don't know the universal price yet until it reaches them," and "it's only checking its neighbor's prices, not
+  all of the prices in the whole universe." *(guess)* The budget sounded like a market constraint to him, and he wanted
+  no cell to know more than its neighbours, as no shared clock already says.
+- *Tried:* [4.4.29.25](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md): the
+  theory's budgets as constraints with shadow prices (supply, the frame budget, held turns); heat traded only between
+  neighbours down a well; news of a price on a lattice; mutual sync as a game.
+- *Came out:* **all three hold, and each lands on something measured or known.** The price of the overall supply at a
+  cell is its clock offset, and the price of one more unit of energy is the clock rate: gravitational redshift. Local
+  prices do differ by place; trading only with neighbours, the obvious rule "same local temperature" left a free lunch
+  (a miss), and the rule that settles is temperature × clock rate (Tolman). Nobody ever needs the universal price. What
+  never settles is a turn held around a loop, a permanent arbitrage. As a game, Nash is the frame-sync state; no new state.
+- *Known:* the clock rate is the Lagrange multiplier of GR's energy constraint (Arnowitt, Deser and Misner 1959–62);
+  Tolman–Ehrenfest (1930); potential games (Monderer and Shapley 1996); arbitrage as curvature (Malaney 1996, Ilinski
+  1997). The economics reading of the theory's own budgets is ours.
+
 **"Gravity might be able to perform a bulk operation. Or pressure might be able to perform a bulk operation."**
 - *Context:* 23:09–23:11, on a call, right after sorting gravity as a crowd force. He asked to run the critics of
   emergent gravity against the model ("let's look at what the critics say"), and when the entanglement test came up

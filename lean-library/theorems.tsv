@@ -2314,6 +2314,14 @@ FusedAlgebra.Topics.Lean_4_4_29_23__WholeJet	WholeJet.jets_agree_first_two
 FusedAlgebra.Topics.Lean_4_4_29_23__WholeJet	WholeJet.jets_split_from_three	
 FusedAlgebra.Topics.Lean_4_4_29_23__WholeJet	WholeJet.power_not_assoc	
 FusedAlgebra.Topics.Lean_4_4_29_23__WholeJet	WholeJet.tower_grouping	
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.best_response_cheapest	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.frame_budget_free	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.frame_budget_price	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.gradient_loop_one	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.loop_unchanged_by_prices	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.numeraire	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.potential_game	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.shadow_price_is_potential	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	
