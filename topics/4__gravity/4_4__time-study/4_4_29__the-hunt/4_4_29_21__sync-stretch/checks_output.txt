@@ -1,0 +1,30 @@
+T1  the dance: a clock held slow pulls its neighbours, they pull theirs; the offset reaches 5 cells by step 10, 13 by 100, 20 by 1000; at rest it falls as r^-0.95 (Newton's 1/r).
+T1  the cells: with sync on rate differences and a spring on each link, a link stretches as U^2.00 and falls as r^-4.00: second order (U^2/r^4), where GR needs first order (U, 1/r). At the Sun's edge, where U is two millionths, a stretch growing like U^2 is millionths of what is needed, unless the sync cost is made huge by hand.
+T1  why: 'no shared clock' (axiom 2) means only differences between clocks are real; adding one amount to every clock changes nothing. So no sync cost can depend on a clock's rate itself, only on differences, and a difference is a slope (1/r^2), never U itself (1/r). A first-order stretch would need the length to follow the rate itself: that is the patch.
+T1  PASS (rule-it-out, negative): syncing rates alone, however it ripples, cannot give the stretch.
+T2  no charge for moving points forces the sync cost's numbers to {c2: -2*c1, c3: 2*c1, c4: -c1} (in units of c1): the Fierz-Pauli cost (1939).
+T2  the static equations with that cost: ['8*Psi*c1*kappa**2 - rho', '4*c1*kappa**2*(Phi - Psi)', '4*c1*kappa**2*(Phi - Psi)']
+T2  with that cost, a static mass gives clock part Phi = rho/(8*c1*kappa**2), ruler part Psi = rho/(8*c1*kappa**2): gamma = Psi/Phi = 1.
+T2  cost numbers c2, c3, c4 = 0, 0, 0 (c1 = 1): gamma = 0
+T2  cost numbers c2, c3, c4 = 0, 0, 1 (c1 = 1): gamma = 1/4
+T2  cost numbers c2, c3, c4 = 0, 1, 0 (c1 = 1): gamma = -1/6
+T2  cost numbers c2, c3, c4 = 1, 1, 1 (c1 = 1): gamma = 7/30
+T2  in general (c1 = 1, c2, c3, c4 = g2, g3, g4): gamma = (4*g2*g4 - g3**2 + 4*g4)/(2*(4*g2*g4 + 2*g2 - g3**2 + 2*g3 + 6*g4 + 2))
+T2  PASS (a): with the cost's numbers free, gamma is free too, so the test can tell.
+T2  PASS (b): asking only that the sync cost not charge for moving points forces gamma = 1. The mass pushes only the clock part; the rulers stretch by the same amount because a frame's clock and rulers can only be synced together. No number tuned.
+T3  budget, radial, clock rate exp(-M/r) (the lift, 4.4.29.18): light bending 1.0000 of measured, Mercury 0.6667 of measured
+T3  budget, radial, clock rate squared 1 - 2M/r: light bending 1.0000 of measured, Mercury 1.0000 of measured
+T3  budget, every direction, rate exp(-U) (the patch of 4.4.29.20; isotropic r): light bending 1.0000 of measured, Mercury 1.0000 of measured
+T3  PASS (rule-it-out, negative): the budget along the pull, with the clock rate the axioms give (exp(-M/r), from the lift), gets the light right but Mercury only 0.667 (2/3: PPN beta = 2). It needs the rate to be sqrt(1 - 2M/r) instead, and then it is exactly Schwarzschild, horizon and all.
+T3  inside a star (Schwarzschild's uniform interior, R = 4GM/c^2): at the centre -g_tt*g_rr = 0.314, not 1. The budget fails inside matter, as it must where pressure is not minus the density (T^t_t != T^r_r).
+T3  frame sync (T2) gives the budget at first order for free: its static solution has the ruler part equal to the clock part (Psi = Phi), so rate x length = (1 - U)(1 + U) = 1 - U^2. Past first order the budget is a choice: isotropic it is the patch (no horizon), radial with rate^2 = 1 - 2M/r it is Schwarzschild.
+T4  frame sync's fair cost, for a static clock part Phi and cell size Psi: 8*Psi*c1*kappa**2*(2*Phi - Psi)  (per wave; kappa^2 = slope^2)
+T4  frame sync's fair cost (no clock stiffness of its own) (a, b, c = 0, -1, 2): gamma = 1.0000 at every distance (spread 2.2e-16)
+T4  add a clock stiffness a = 1 (a, b, c = 1, -1, 2): gamma = 1.0000 at every distance (spread 5.1e-16)
+T4  halve the cross term (a, b, c = 0, -1, 1): gamma = 0.5000 at every distance (spread 1.1e-16)
+T4  separate springs for clocks and sizes (a, b, c = 1, 1, 0): gamma = 0.0000 at every distance (spread 0.0e+00)
+T4  flip the size term's sign (a, b, c = 0, 1, 2): gamma = -1.0000 at every distance (spread 2.2e-16)
+T4  on the lattice, stationarity gives  Lap(2b Psi + c Phi) = 0  everywhere, so Psi = -c/(2b) Phi exactly, at every node; gamma = -c/(2b), whatever a is, as long as 4ab != c^2.
+T4  PASS (rule-it-out): 'cheapest' alone does not fix gamma: it is the ratio of two numbers in the cost, -c/(2b), free until something sets it. Frame sync's fairness to moving points sets c = -2b and gamma = 1; any other choice is a fit. Its cost has the size term negative: the cheapest shape is a balance point (stationary), not a bottom, as in GR's own action (the conformal-factor problem) and as in mechanics' action.
+T4  the budget follows from the minimum: where the mass has no pressure (nothing couples to Psi), the cheapest shape has Psi = Phi at every node, so rate x length = 1 to first order. Where pressure couples to Psi (inside a star), Psi != Phi and the budget breaks, which matches T3.
+T4  beta is not reached by a quadratic cost (second order needs the cost's own self-sync: Deser 1970 gets GR from it). The lift's exponential rate gives beta = 1 in the isotropic form (4.4.29.18), consistent with GR to that order.

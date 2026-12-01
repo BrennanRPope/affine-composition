@@ -507,6 +507,11 @@ light bends half as much as measured and Mercury turns a third. One added rule, 
 same factor, gives both in full; it is a forced fit, predicts a 4.6% wider black-hole shadow and no horizon, and waits
 on Brennan's yes. The whirl page also gained the loop sign: a held −1 survives every re-zeroing of the clocks (Lean).
 
+**22:00.** Can the stretch come free from clock sync ([4.4.29.21](4_4_29_21__sync-stretch/README.md))? Not from
+syncing rates: the dance ripples out to 1/r, but only differences between clocks are real, so cells stretch by U², far
+too little. Yes if each point syncs a whole frame, clock and rulers together, with the cheapest cost that doesn't charge
+for moving points: γ = 1 with nothing tuned, and the fixed spacetime budget per cell follows from it. Asked, not added.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -548,6 +553,7 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_18__clock-sync/](4_4_29_18__clock-sync/README.md): local clocks that tend to agree (4.4.29.18)
 - [4_4_29_19__whirl/](4_4_29_19__whirl/README.md): the skipping-rope whirl and spin ½ (4.4.29.19)
 - [4_4_29_20__does-space-curve/](4_4_29_20__does-space-curve/README.md): does space curve from the axioms alone (4.4.29.20)
+- [4_4_29_21__sync-stretch/](4_4_29_21__sync-stretch/README.md): can the stretch come free from clock sync (4.4.29.21)
 - `figures/ob5_gemini_yarn_black_hole.png`, `figures/ob6_gemini_yarn_spiral.png`: Brennan's Gemini pictures (brainstorm)
 - [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)

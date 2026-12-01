@@ -118,6 +118,11 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   length is the inverse of its clock's rate (rate × length = 1)**. It composes by the lift (Lean), predicts a
   black-hole shadow 4.6% wider than general relativity and no horizon, and is a forced fit. Not in the axioms unless
   Brennan says yes.
+- **Clocks as frames (4.4.29.21): asked, waiting on Brennan.** Brennan called the rule above "a patch". Syncing rates
+  can't give the stretch (only differences between clocks are real; Lean). If each point's clock is a whole frame, a
+  clock plus three rulers (the shape one complex dial already has, C47), and frames sync with the cheapest cost that
+  doesn't charge for moving points, γ = 1 follows with nothing tuned, and the fixed spacetime budget per cell follows
+  from it. That widens axiom 2 (own clock → own frame), so it is not in the axioms unless Brennan says yes.
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)
@@ -133,6 +138,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Clocks alone as gravity: a clock field leaves space flat, so light bends half as much as measured (4.4.29.18;
   Nordström's scalar gravity fails the same way).
 - Slack and springs as the stretch: moving the net's points never curves space (4.4.29.20; Saint-Venant 1864, Lean).
+- Rate sync as the stretch: only differences between clocks are real, so syncing rates stretches cells by U², not U
+  (4.4.29.21, Lean).
 
 ## How to use this page
 

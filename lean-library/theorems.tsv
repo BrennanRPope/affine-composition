@@ -2294,6 +2294,9 @@ FusedAlgebra.Topics.Lean_4_4_29_20__SpaceCurve	SpaceCurve.length_fixed_by_rate	p
 FusedAlgebra.Topics.Lean_4_4_29_20__SpaceCurve	SpaceCurve.no_displacement_gives_gr	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_20__SpaceCurve	SpaceCurve.reciprocal_composes	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_20__SpaceCurve	SpaceCurve.strain_flat	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_21__SyncStretch	SyncStretch.cheapest_ratio	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_21__SyncStretch	SyncStretch.frame_sync_gamma_one	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_21__SyncStretch	SyncStretch.shift_blind	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	

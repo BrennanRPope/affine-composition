@@ -11,6 +11,26 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"They're all in this dance together", a fixed spacetime budget per cell, and "the thing that's the cheapest": can
+the stretch come free from clock sync?**
+- *Context:* 21:05–21:36, on a call, after 4.4.29.20 found the axioms leave space flat and one added rule (a slow clock's
+  cell stretches) fixes it. His words: "Yes, it feels like a patch." At 21:07: syncing two clocks puts both out of step
+  with their neighbours, "they're all in this dance together", so the sync ripples outward. At 21:35, to the voice
+  assistant's hunch that each cell keeps a fixed budget of time times space: "probably correct", but it "could be
+  reworded ... that hints more at the underlying mechanics". At 21:36: "I don't think it's just bookkeeping. I think it's
+  kind of like action ... where it's just going to do the thing that's the cheapest."
+- *Tried:* [4.4.29.21](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/): the dance on a
+  grid; sync of rates with free link lengths; sync of whole frames (clock plus rulers) with every possible fair cost; the
+  budget as a rule, by exact geodesics; one cheapest cost over the net with clocks and cell sizes together.
+- *Came out:* **the dance holds; the stretch needs frames.** The sync does ripple out to Newton's 1/r. Syncing rates alone
+  stretches cells only by U² (only differences between clocks are real, so sync never sees the offset; Lean). Syncing
+  whole frames with the cheapest cost that doesn't charge for moving points forces γ = 1 with nothing tuned (Lean), and
+  the budget follows from it where nothing pushes on the rulers, failing inside stars as GR does. "Cheapest" alone
+  leaves γ to two numbers in the cost; fairness to moving points sets them. Mechanism wordings offered on the page.
+  Needs each point to carry rulers as well as a clock: asked, not added.
+- *Known:* Fierz–Pauli 1939; Feynman's gravitation lectures; Deser 1970; Jacobson 2007 (g_tt g_rr = −1); the action
+  principle.
+
 **The jet keeps what a derivative throws away**
 - *Context:* around 20:36, during a calculus refresher on a call: he hates that taking a derivative throws information
   away (the + C that integration can't recover), and said "the jet itself might be able to fill in the blanks or there
