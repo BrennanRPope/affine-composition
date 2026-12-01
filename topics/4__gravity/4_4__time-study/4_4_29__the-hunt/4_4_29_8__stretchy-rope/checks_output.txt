@@ -1,0 +1,6 @@
+R1 a stretchier rope makes a bigger tangle: PASS  {'core_radius': {'0.25': 4.394, '0.5': 3.109, '1.0': 2.201, '2.0': 1.548, '4.0': 1.096}, 'falls_as_lam_power': -0.501, 'expected': -0.5}
+R2 miss: the rope alone never binds like tangles, at any stretchiness: PASS  {'double_over_two_singles': {'0.25': 1.168, '1.0': 1.349, '4.0': 1.125}}
+R3 with link turns, a stretchy rope makes like tangles attract, a stiff one makes them repel: PASS  {'double_over_two_singles': {'0.25': 0.9191, '0.5': 0.9584, '1.0': 1.0011, '2.0': 1.0471, '4.0': 1.0963}, 'one_tangle_energy_at_lam_1_over_pi': 0.9942}
+R4 a stretchy rope holds an electron's three tangles together; a stiff one doesn't: PASS  {'stretchy_0.25_cores': [3, 3, 1, 1, 1, 1, 1, 1, 1], 'stiff_4_spread': [1.53, 2.69, 3.14, 3.14, 3.57, 3.57, 3.7, 3.7, 3.73], 'balanced_1_spread': [1.53, 1.53, 1.53, 1.53, 1.53, 1.65, 1.65, 1.81, 1.97]}
+R5 the merged electron's size is set by stretchiness; its field holds three whole turns: PASS  {'triple_core_radius': {'0.125': 5.976, '0.25': 4.788, '0.5': 3.826}, 'flux_in_turns': 3.0001}
+5 of 5 checks pass

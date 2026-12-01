@@ -11,6 +11,21 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"A stretchier rope might behave differently": the stretchiness of the rope that makes up the tangles**
+- *Context:* 18:16, by message, after the particle list's miss that nothing binds or sizes a particle: "is it possible
+  to look at the stretchiness of the the rope that makes up the tangles to see if a stretchier rope might behave
+  differently." *(guess)* It carries on his cords-behind-a-desk picture of matter as tangles, where a softer cord
+  tangles more tightly.
+- *Tried:* [4.4.29.8](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_8__stretchy-rope/) (5 checks):
+  stretchiness read as how cheaply the coils' width can change, swept from stiff to stretchy.
+- *Came out:* **held for size; held for binding with one added piece.** A stretchier rope makes a bigger tangle
+  (core ~ 1/√stiffness). Alone it never binds like tangles. Once each neighbouring pair compares through a law turn of
+  its own, a stretchy rope makes like tangles attract and an electron's three merge into one tangle sized by the
+  stretchiness; a stiff rope makes them fly apart; at the balance point they feel no force. Miss: merging loses the
+  three strands, and stretchiness doesn't size the pair-of-coils knot.
+- *Known:* Ginzburg–Landau (1950); Abrikosov (1957); Bogomolny (1976); Jacobs and Rebbi (1979): the type I and II
+  divide of superconductors. The law's coils and link turns as the rope would be ours.
+
 **Particles as knots and tangles, kept "in our front pocket"**
 - *Context:* 16:23–16:24 on a call. Thinking of cords behind a desk that "get all clumped and twisted together ... I'm
   wondering if matter is tangles", then "it'd be interesting to have a particle model that's based on different knots
