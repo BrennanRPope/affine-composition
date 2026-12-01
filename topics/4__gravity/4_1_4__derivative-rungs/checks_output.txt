@@ -1,0 +1,16 @@
+PASS R1a velocity rung: u' = (u + v)/(1 + uv)
+PASS R1b velocity rung is the law: d(u') = d(u) + d(v) + d(u) d(v)
+PASS R2a proper acceleration = cosh^3(theta) * lab acceleration
+PASS R2b ... and the boosted lab acceleration gives the same proper acceleration
+PASS R3 every lab rung n = 1..5 has slope w^(n+1) under the boost, w = dt/dt'
+PASS R4 acceleration rung multiplies: a' = w^3 a exactly
+PASS R5a jerk rung has a shift b3 != 0 (affine, not pure multiplication)
+PASS R5b the shift is (acceleration)^2 times a factor of D and B alone
+PASS R5c the shift is 3 a^2 (u - u') w^4 / (1 - u^2): jerk' = w^4 (jerk + 3a^2 (u - u')/(1 - u^2))
+PASS R5d snap rung also has a shift, built from lower rungs only
+PASS R6 jerk rung's (slope - 1)/shift changes with the state (21084635/248832 vs 21084635/995328): affine, but on no fixed dial
+PASS R7a stretch cocycle w(D,B1) w(B1 D,B2) = w(D,B1 B2)
+PASS R7b jerk maps compose as y = mx + b maps do: (m2 m1, m2 b1 + b2) is the one-boost map
+PASS R8 c -> infinity: u' -> u + v, a' -> a, jerk' -> jerk (Galilean: add, then nothing) [7.0, 2.0, 5.0]
+PASS R9 power is not associative: (2^2)^3 = 64 but 2^(2^3) = 256
+15 pass, 0 fail

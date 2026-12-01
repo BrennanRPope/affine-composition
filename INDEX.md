@@ -311,6 +311,7 @@ Folder: [topics/4__gravity/](topics/4__gravity/).
 | **4.1.1-S** | Relativity | [folder](topics/4__gravity/4_1_1__relativity/) · [page](topics/4__gravity/4_1_1__relativity/index.html) |
 | **4.1.2-S** | Twisted boosts and Gravity Probe B | [folder](topics/4__gravity/4_1_2__twisted-boosts/) |
 | **4.1.3-S** | Precession. Thomas, Foucault and Berry precession from one swap rule of the circle operation (known physics, cube reading ours); open lead: frame dragging from the swap rule. 23 Lean theorems. Also at 3.2. | [folder](topics/4__gravity/4_1_3__precession/) |
+| **4.1.4-S** | Derivative rungs under a boost (Brennan's hunch: add at velocity, multiply at acceleration, power at jerk, ...). Half right: velocity adds and lab acceleration multiplies (by w³, w = dt/dt′), but jerk and every higher rung only multiply-and-shift (y = mx + b, slope w^(n+1)); in proper time every rung above velocity is unchanged. Proved bound: boosts form a group and the ladder is associative only at add and multiply, so no derivative rung can combine by power or higher. 4 Lean theorems, 15 checks. Also at 0.2. | [folder](topics/4__gravity/4_1_4__derivative-rungs/) |
 
 ### 4.2 Curved space and general relativity
 

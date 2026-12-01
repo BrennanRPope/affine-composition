@@ -2042,6 +2042,10 @@ FusedAlgebra.Topics.Lean_4_1_3__Precession	Precession.swap_keeps_size	propext, C
 FusedAlgebra.Topics.Lean_4_1_3__Precession	Precession.swap_pure	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_1_3__Precession	Precession.torque_horizontal	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_1_3__Precession	Precession.torque_perp_axle	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_1_4__DerivativeRungs	DerivativeRungs.assoc_of_surj_hom	
+FusedAlgebra.Topics.Lean_4_1_4__DerivativeRungs	DerivativeRungs.no_high_rung	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_1_4__DerivativeRungs	DerivativeRungs.stretch_cocycle	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_1_4__DerivativeRungs	DerivativeRungs.time_stretch	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_1__GeneralRelativity	GeneralRelativity.beta_one	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_1__GeneralRelativity	GeneralRelativity.boost_x_keeps_form	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_1__GeneralRelativity	GeneralRelativity.boost_y_keeps_form	propext, Classical.choice, Quot.sound

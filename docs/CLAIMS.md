@@ -20,12 +20,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 21 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 5 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 22 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 6 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 8 known, 15 known results read through the law, 3 not found in print, 4 unsure. 6 are bounds. Write-ups: 30 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 16 known results read through the law, 3 not found in print, 4 unsure. 8 are bounds. Write-ups: 32 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -77,7 +77,9 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C28 | theorem | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
 | C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
 | C30 | theorem | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
+| C31 | theorem | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
+| C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -133,6 +135,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C02 [theorem, known] The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b).
         C10 [theorem, reframing] Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with …   (also uses C07)
             C11 [theorem, reframing] Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), …
+            C32 [checked result, known, bound] In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ …
         C15 [checked result, reframing] One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k …
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
@@ -158,6 +161,10 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
 ```
+
+**Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
+
+- **C31** No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher hyperoperation: … ([4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md))
 
 ## Theorems
 
@@ -359,6 +366,15 @@ Written on whole maps y = mx + b, the self-writing log carries its own dial k = 
 - **Uses:** C01, C28
 - **Sources and notes:** Fixed point of a composed affine map (known; 1.5.5); slope is a homomorphism of the affine group (textbook); reversible cellular automata (Toffoli and Margolus 1987); a one-number dial gives at most Nordström's scalar gravity (4.2.2). What is not proved: the climb running alone is proved for the page's write, not for every rule made of compositions and undos (the induction is not written out); the flat and curved pictures and the one-sided rule's need for a mirror stay checked results on 4.4.22; two-way coupling would need a connection or the direction dial, untried.
 
+### C31 · theorem · reframing · bound
+
+No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher hyperoperation: boosts form a group, a group carries only associative rules onto its labels, and the hyperoperation ladder is associative only at addition and multiplication.
+
+- **Page:** [4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md) Does each derivative rung (velocity, acceleration, jerk, ...) climb one hyperoperation under a boost? (Dec 1, 2026) (write-up ready)
+- **Lean:** `DerivativeRungs.assoc_of_surj_hom`, `DerivativeRungs.no_high_rung`, `HyperLadder.lad_assoc_iff`
+- **Checks:** [`topics/4__gravity/4_1_4__derivative-rungs/checks.py`](../topics/4__gravity/4_1_4__derivative-rungs/checks.py) (by hand)
+- **Sources and notes:** Elementary (a homomorphic image of an associative operation is associative); the ladder's associativity theorem is on 0.2.1. Assumes the label reaches every value; the physics premise that boosts compose as a group is standard.
+
 ## Checked results
 
 Checked by a script. Evidence, not proof: each holds on the cases the script tries.
@@ -409,6 +425,16 @@ Proofs through the law are not shorter: on six known results, the route through 
 - **Checks:** [`topics/9__reviews/9_2_3__proof-complexity/checks.py`](../topics/9__reviews/9_2_3__proof-complexity/checks.py) (by hand)
 - **Uses:** C01
 - **Sources and notes:** A negative result; all 17 proofs compile against Mathlib
+
+### C32 · checked result · known · bound
+
+In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab rung dⁿx/dtⁿ transforms as y ↦ wⁿ⁺¹y + b with w = dt/dt′ = 1/(γ(1 + uv)) and b built from lower rungs: lab acceleration multiplies (b = 0) and jerk and every higher rung multiply-and-shift, on no fixed dial.
+
+- **Page:** [4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md) Does each derivative rung (velocity, acceleration, jerk, ...) climb one hyperoperation under a boost? (Dec 1, 2026) (write-up ready)
+- **Lean:** `DerivativeRungs.time_stretch`, `DerivativeRungs.stretch_cocycle`
+- **Checks:** [`topics/4__gravity/4_1_4__derivative-rungs/checks.py`](../topics/4__gravity/4_1_4__derivative-rungs/checks.py) (by hand)
+- **Uses:** C10
+- **Sources and notes:** Rindler 2006 (acceleration transformation, proper acceleration); Olver 1986 (prolongation to jets). Checked exactly to rung 5; Lean covers only the stretch w and its cocycle in Doppler factors.
 
 ## Positions
 
