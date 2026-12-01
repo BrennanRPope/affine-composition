@@ -34,6 +34,14 @@ under topics/), which must be its page's branch or one the page is also at, and 
 headline (theorems only). CLAIMS.md opens with the headlines, then lists every row grouped by branch,
 strongest first, then ready write-ups before drafts (Brennan, Nov 30, 2026).
 
+Each row also carries an importance score, 0 to 3, beside its rung (Brennan, Dec 1, 2026: "the rigor is
+one thing but the actual how important is this we didn't actually get to"). The written rule is
+docs/IMPORTANCE.md: a base score from the README's guiding principle (0 foundation, 1 restates, 2 unifies or
+marks a sharp edge, 3 explains something the law wasn't built for), plus one step up, capped at 3, for a real
+lead on a famous problem, named in the "famous" column. Every score has a one-line reason, and a hinges note
+when open work would move it. CLAIMS.md opens with the core list: every row at 3, grouped by famous problem,
+with its rung beside it.
+
     python3 tools/claims.py           # check, and rewrite docs/CLAIMS.md and docs/headlines.csv
     python3 tools/claims.py --check   # check, and fail if either is out of date (CI)
 """
@@ -45,7 +53,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "docs", "claims.csv")
 HEADLINES = os.path.join(ROOT, "docs", "headlines.csv")
-HEADLINE_COLS = ["id", "branch", "branch name", "claim", "lean", "page"]
+HEADLINE_COLS = ["id", "branch", "branch name", "importance", "claim", "lean", "page"]
 OUT = os.path.join(ROOT, "docs", "CLAIMS.md")
 
 EVIDENCE = {
@@ -71,6 +79,16 @@ def tier(r):
     if r["kind"] == "position":
         return "position"
     return {"proven": "theorem", "checked": "checked result", "hypothesis": "open"}[r["evidence"]]
+
+
+IMPORTANCE = {
+    "0": ("foundation", "the law's own algebra; everything rests on it, it explains nothing beyond itself"),
+    "1": ("restates", "one known fact in the law's notation, or a limit of one tool or one example"),
+    "2": ("unifies", "joins facts known apart into one move, or marks a sharp edge of the law's reach"),
+    "3": ("core", "explains something the law wasn't built for, or a real lead on a famous problem"),
+}
+# Famous problems a row may name for the lift (docs/IMPORTANCE.md); add one when a row first gives a real lead.
+FAMOUS = ["time's arrow", "why 3+1", "gravity and quantum gravity", "union-closed sets", "Navier–Stokes"]
 
 
 WRITEUP = {
@@ -208,10 +226,37 @@ def validate(rows, theorems, tree, branches):
                 errors.append(f"{cid}: uses {d}, which is a position, not a claim")
             if d in opens and cid not in opens:
                 errors.append(f"{cid}: uses {d}, which is open; only another open row may use one")
+        imp = r.get("importance", "")
+        if imp not in IMPORTANCE:
+            errors.append(f"{cid}: importance must be 0, 1, 2 or 3 (docs/IMPORTANCE.md)")
+        if not r.get("importance-why", "").strip():
+            errors.append(f"{cid}: importance needs its one-line reason (importance-why)")
+        fam = r.get("famous", "")
+        if fam and fam not in FAMOUS:
+            errors.append(f"{cid}: famous must be one of {FAMOUS} or empty")
+        b0 = base_score(r)
+        if b0 is None:
+            errors.append(f"{cid}: importance-why must open with 'Base 0' to 'Base 3' (or 'Foundation:' for 0)")
+        elif imp in IMPORTANCE and int(imp) != (min(3, b0 + 1) if fam else b0):
+            errors.append(f"{cid}: importance {imp} doesn't follow from base {b0}"
+                          + (" plus the famous-problem step" if fam else ""))
+        elif r["kind"] == "bound" and b0 == 3:
+            errors.append(f"{cid}: a bound's base stops at 2; it reaches 3 only through a famous-problem lead")
+        if fam and b0 == 0:
+            errors.append(f"{cid}: a foundation row (base 0) takes no famous-problem step")
         if len(r["claim"]) > 400:
             errors.append(f"{cid}: claim is over 400 characters; keep it to one sentence")
         seen.add(cid)
     return errors
+
+
+def base_score(r):
+    """The base score a row's reason opens with: 'Base 2 ...', or 'Foundation: ...' for 0."""
+    why = r.get("importance-why", "")
+    if why.startswith("Foundation:"):
+        return 0
+    m = re.match(r"Base ([0-3])\b", why)
+    return int(m.group(1)) if m else None
 
 
 def cell(s):
@@ -259,6 +304,10 @@ def render(all_rows, tree, framework, branches):
                 where = "CI" if c in framework else "by hand"
                 cs.append(f"[`{c}`](../{c}) ({where})")
             lines.append(f"- **Checks:** {', '.join(cs)}")
+        imp = f"- **Importance {r['importance']} ({IMPORTANCE[r['importance']][0]}):** {r['importance-why']}"
+        if r["importance-hinges"].strip():
+            imp += f" *Hinges on:* {r['importance-hinges']}"
+        lines.append(imp)
         if r["depends"].split():
             lines.append(f"- **Uses:** {', '.join(r['depends'].split())}")
         if r["sources"].strip():
@@ -279,6 +328,38 @@ def render(all_rows, tree, framework, branches):
         "here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. "
         "Brennan asked for this on Nov 30, 2026: \"reviewability is king\".\n"
     )
+    rank0 = {t: i for i, t in enumerate(TIERS)}
+    core = [r for r in all_rows if r["importance"] == "3"]
+    if core:
+        out.append("## Core list: what matters most\n")
+        out.append(
+            "Rigor says how sure we are; importance says how much a row matters (Brennan, Dec 1, 2026). Each row "
+            "carries a score from 0 to 3 under the written rule in [IMPORTANCE.md](IMPORTANCE.md): a base score from "
+            "the guiding principle (a theory is a compression, so what counts is explaining something the law wasn't "
+            "built for), plus one step up for a real lead on a famous problem, which Brennan added: \"if we found "
+            "something in a lead on a famous problem, it feels like that would be important.\" The score treats "
+            "the sentence as if it holds; the rung beside it says how sure we are. These are the rows at 3, grouped "
+            "by the problem they bear on, strongest rung first. A bound counts as much as a result: knowing where "
+            "the law stops is part of the theory.\n")
+        groups = [f for f in FAMOUS if any(r["famous"] == f for r in core)] + [""]
+        for f in groups:
+            here = sorted((r for r in core if r["famous"] == f), key=lambda r: (rank0[tier(r)], r["id"]))
+            if not here:
+                continue
+            out.append(f"**{f[0].upper() + f[1:] if f else 'No famous problem'}**\n")
+            out.append("| Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |\n|---|---|---|---|---|---|")
+            for r in here:
+                out.append(f"| {r['id']} | {tier(r)} | {r['kind']} | {cell(short(r['claim'], 120))} | "
+                           f"{cell(r['importance-why'])} | {cell(r['importance-hinges']) or '–'} |")
+            out.append("")
+        n = {k: sum(1 for r in all_rows if r["importance"] == k) for k in IMPORTANCE}
+        base3 = [r["id"] for r in core if base_score(r) == 3]
+        out.append(
+            "By importance: " + ", ".join(f"{n[k]} at {k} ({IMPORTANCE[k][0]})" for k in IMPORTANCE) + ". "
+            f"{sum(1 for r in core if r['kind'] == 'bound')} of the {len(core)} rows at 3 are bounds. "
+            f"Rows at 3 on their own reach, without the famous-problem step: {', '.join(base3) or 'none'}. "
+            f"{sum(1 for r in all_rows if r['importance-hinges'].strip())} scores hinge on open work; each says how "
+            "in its entry below.\n")
     heads = [r for r in all_rows if r.get("headline") == "yes"]
     if heads:
         out.append("## Headlines\n")
@@ -286,7 +367,7 @@ def render(all_rows, tree, framework, branches):
                    "[headlines.csv](headlines.csv), and the full table is [claims.csv](claims.csv); both open in "
                    "Excel.\n")
         for r in heads:
-            out.append(f"- **{r['id']}** {r['claim']}")
+            out.append(f"- **{r['id']}** (importance {r['importance']}) {r['claim']}")
         out.append("")
     out.append("## The ladder\n")
     out.append(
@@ -321,10 +402,10 @@ def render(all_rows, tree, framework, branches):
             continue
         folder = next(d for d in os.listdir(os.path.join(ROOT, "topics")) if d.startswith(code + "__"))
         out.append(f"### {code} · [{name}](../topics/{folder}/)\n")
-        out.append("| Id | Rung | Write-up | Novelty | Claim | Uses |\n|---|---|---|---|---|---|")
+        out.append("| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |\n|---|---|---|---|---|---|---|")
         for r in here:
             nov = r["novelty"] + (", bound" if r["kind"] == "bound" else "")
-            out.append(f"| {r['id']} | {tier(r)} | {r['write-up']} | {nov} | {cell(short(r['claim'], 120))} | "
+            out.append(f"| {r['id']} | {tier(r)} | {r['importance']} | {r['write-up']} | {nov} | {cell(short(r['claim'], 120))} | "
                        f"{', '.join(r['depends'].split()) or '–'} |")
         out.append("")
     empty = [f"{c} {n}" for c, n in branches.items() if not any(r["branch"] == c for r in all_rows)]
@@ -352,6 +433,9 @@ def render(all_rows, tree, framework, branches):
         out.append(f"| kind | **{k}** | {v} |")
     for k, v in WRITEUP.items():
         out.append(f"| write-up | **{k}** | {v} |")
+    for k, (name, v) in IMPORTANCE.items():
+        out.append(f"| importance | **{k}** {name} | {v}; the rule is [IMPORTANCE.md](IMPORTANCE.md) |")
+    out.append("| famous | a famous problem | the problem a row gives a real lead on, which lifts its score by one |")
     out.append(
         "\nA check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); "
         "*by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) "
@@ -428,7 +512,8 @@ def render(all_rows, tree, framework, branches):
     out.append("## Adding a row, or moving one up\n")
     out.append(
         "Add a row to [claims.csv](claims.csv) only if the theory rests on it or it bounds the law; a fact that is "
-        "true but explains nothing new stays on its page. Ids are permanent and never reused. Name the claims it "
+        "true but explains nothing new stays on its page. Ids are permanent and never reused. Score its importance "
+        "under [IMPORTANCE.md](IMPORTANCE.md), with a one-line reason that opens with its base score. Name the claims it "
         "uses (they must sit above it), the Lean theorems and checks behind it, and a source for anything known. "
         "Then run `python3 tools/claims.py`; CI runs it with `--check` and fails on a broken link or a stale page. "
         "A row moves up the ladder when its evidence does: an open row that gets a check becomes a checked result, a "
@@ -446,7 +531,7 @@ def headlines_csv(rows, branches):
     for r in rows:
         if r.get("headline") == "yes":
             w.writerow({"id": r["id"], "branch": r["branch"], "branch name": branches[r["branch"]],
-                        "claim": r["claim"], "lean": r["lean"], "page": r["page"]})
+                        "importance": r["importance"], "claim": r["claim"], "lean": r["lean"], "page": r["page"]})
     return "\ufeff" + buf.getvalue()
 
 
