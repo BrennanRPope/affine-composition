@@ -54,7 +54,7 @@ the grain's rule proved in 6.2.9 (`GranularityDial.kernel_spread`). A drift inst
 ([C25](../../../../docs/CLAIMS.md)): nothing is lost by the law itself, and the arrow is what a view throws away. Here
 that gets a number. A coarse view's irreversibility is set by the variance it discards, at a steady rate the way a
 diffusion's is. That is testable on any flow and any filter with the tools in this folder. What it is not: a proof,
-a 3D result, or new physics. That coarse-graining makes reversible laws look irreversible goes back to Gibbs (1902) and
+a 3D result (in 3D it fails, [6.2.9.1.1](6_2_9_1_1__in-3d/)), or new physics. That coarse-graining makes reversible laws look irreversible goes back to Gibbs (1902) and
 the Ehrenfests (1911). The quantitative rule and the spread/drift split are what's ours, and only measured.
 
 ## 1. The question, and what 6.2.9 already had
@@ -129,8 +129,9 @@ are not passive errors carried along. Kept as a bound: the stretching dial is th
 
 ## Open
 
-- A forced or 3D flow, where the dropped part is a true cascade: does B ≈ D still hold, and does the spread rate match
-  the flow's dissipation rate?
+- A forced flow: does the spread rate match the flow's dissipation rate?
+- 3D: run in [6.2.9.1.1](6_2_9_1_1__in-3d/). The squares rule fails there for small drops; the flow's stretch gets
+  hold of them, so the rule above is 2D only.
 - A derivation of B ≈ D: why the drops add in squares though they point the same way. A guess worth testing: the
   setting re-projects each interval, so only the part of a drop not already removed counts.
 - What the graphics solver's drift rate is in the law's terms (6.2.9's C·U·h would predict it).
