@@ -71,4 +71,36 @@ theorem minus_one_not_identity : minusOne ≠ plusOne := by decide
 /-- The 4π turn lifts to +1: two more steps of i come home. -/
 theorem four_pi_lift : Quat.mul (Quat.mul qi qi) (Quat.mul qi qi) = plusOne := by decide
 
+/-! ## The held turn around a loop, where order matters
+
+  4.4.29.18 proved (commuting clocks) that a turn held around a loop can't be synced away. Where order matters,
+  re-zeroing the clocks turns a loop's holonomy H into g·H·g⁻¹ (`loop_conj`, three links). The half-turn sign
+  −1 commutes with everything, so it survives every re-zeroing (`sign_flip_stays`, `held_half_turn`): a knot turned
+  once leaves −1 held around the loop of strings tying it in, and no sync removes it. -/
+section Loop
+variable {R : Type} [Ring R]
+
+theorem loop_conj (g0 g1 g2 g0i g1i g2i L1 L2 L3 : R) (h1 : g1i * g1 = 1) (h2 : g2i * g2 = 1) :
+    (g0 * L1 * g1i) * (g1 * L2 * g2i) * (g2 * L3 * g0i) = g0 * (L1 * L2 * L3) * g0i := by
+  have c : ∀ a b X : R, a * b = 1 → a * (b * X) = X := fun a b X h => by
+    rw [← Semiring.mul_assoc, h, Semiring.one_mul]
+  simp only [Semiring.mul_assoc]
+  rw [c g1i g1 _ h1, c g2i g2 _ h2]
+
+theorem sign_flip_stays (g gi : R) (h : g * gi = 1) : g * (-1) * gi = -1 := by
+  rw [Ring.mul_neg, Semiring.mul_one, Ring.neg_mul, h]
+
+theorem held_half_turn (g0 g1 g2 g0i g1i g2i L1 L2 L3 : R) (h0 : g0 * g0i = 1) (h1 : g1i * g1 = 1)
+    (h2 : g2i * g2 = 1) (hH : L1 * L2 * L3 = -1) :
+    (g0 * L1 * g1i) * (g1 * L2 * g2i) * (g2 * L3 * g0i) = -1 := by
+  rw [loop_conj g0 g1 g2 g0i g1i g2i L1 L2 L3 h1 h2, hH, sign_flip_stays g0 g0i h0]
+
+end Loop
+
+#print axioms loop_conj
+#print axioms sign_flip_stays
+#print axioms held_half_turn
+#print axioms two_pi_lift
+#print axioms minus_one_moves_nothing
+
 end Whirl
