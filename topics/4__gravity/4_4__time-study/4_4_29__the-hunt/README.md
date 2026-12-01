@@ -6,13 +6,13 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 15:56; rewrite each session)
+## Where we are now (Dec 1, 2026, 15:57; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Clues:** nine. Tested and holding: an extra axis that pulls odds along sin(phase gap) (clues 2, 3); a tight coil
   that pulls the path sum onto least action (clue 1, partly). Known physics: erasing costs energy, 1/r² (4, 8). Open:
   no loop, written once, makes gravity, gravity as a crowd effect (5, 6, 7, 9), plus direction and smallest size.
-- **Suspects:** 105 logged (the brainstorm is still open; nothing in it is judged good or bad, only included). Best fit so far: a Bohmian particle; then a Rindler horizon, the tight coil, the time
+- **Suspects:** 106 logged (the brainstorm is still open; nothing in it is judged good or bad, only included). Best fit so far: a Bohmian particle; then a Rindler horizon, the tight coil, the time
   helix, a coiled thread, a braid, a de Broglie clock. No suspect fits every clue: coils fit the probability clues,
   crowds fit the gravity clues.
 - **Next:** Brennan picks a few suspects; then the one, two, crowd universe test (section 5). Two parked tests on
@@ -49,7 +49,7 @@ established.
 ## 3. Suspects
 
 Nouns, each a physical object or structure, with how probability and how information would come out of it: 100 from the
-first brainstorm, 5 more from the call at 15:54 (id N103 was a duplicate and is unused). Brennan brought 8, Claude 97. **Brennan's rule for the brainstorm** (15:55): "we're not trying
+first brainstorm, 6 more from the call at 15:54–15:56 (id N103 was a duplicate and is unused). Brennan brought 9, Claude 97. **Brennan's rule for the brainstorm** (15:55): "we're not trying
 to say anything good or bad. It's more just should it even be included?" Everything offered so far is included. The
 fit and clue marks below only sort the list and give the later tests a starting order; they are not verdicts. Ranked by fit (5 = known to give both from one mechanism; 4 = both with one open step; 3 = one, plausibly the other;
 2 = one; 1 = outlandish), then by clues met.
@@ -180,15 +180,16 @@ cell**; envariance (Zurek 2005), Gleason, the density matrix, typical sequences,
 | 94 | **A pseudorandom generator** (N086) | Claude | 2 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | ✓ | ? | Odds look fair | Bits = seed length | No reason for the square |
 | 95 | **A quasicrystal** (N092) | Claude | 2 | · | · | · | · | ✓ | · | · | · | · | 1 of 9 | · | every scale | Fixed tile frequencies | Growing description | Like the hat tile |
 | 96 | **A crystal defect** (N101) | Claude | 2 | · | · | · | ✓ | ? | ? | ? | · | ? | 1 of 9 | · | smallest | Odds of where the flaw sits and moves | The flaw is a record the lattice keeps; healing it costs energy | Gravity as flaws: paths bend as in curved spacetime; odds not derived |
-| 97 | **A DNA strand** (N091) | Claude | 1 | ✓ | · | · | ✓ | ✓ | · | · | · | · | 3 of 9 | · | ? | Mutation odds | Four letters per base | Information only, nothing basic |
-| 98 | **A spinning soliton bubble** (N025) | Claude | 1 | ✓ | · | · | ? | · | · | · | ✓+ | · | 2 of 9 | · | ? | None known | Its winding states | Kept for the story; unstable, no odds |
-| 99 | **A quark** (N040) | Claude | 1 | · | · | · | ? | ✓ | · | · | ✓ | · | 2 of 9 | · | ? | Usual quantum odds | Colour and flavour bits | No new link |
-| 100 | **A slinky** (N094) | Claude | 1 | ✓ | · | · | · | ✓ | · | · | · | · | 2 of 9 | · | ? | Wave odds on a coil | Turns counted | A picture of the coil, not a source |
-| 101 | **An observer's brain** (N096) | Claude | 1 | · | · | · | ✓ | ✓ | ? | · | · | · | 2 of 9 | ✓ | ? | Odds settle at awareness | Memory as bits | No mechanism, no evidence |
-| 102 | **A cosmic string** (N029) | Claude | 1 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | · | ? | None directly | A conical deficit records it | Hypothetical and silent on odds |
-| 103 | **A Planck star** (N073) | Claude | 1 | · | · | · | ? | · | · | · | ✓+ | · | 1 of 9 | · | smallest | Odds of its bounce time | Stores what fell in | Speculative |
-| 104 | **A crystal lattice** (N093) | Claude | 1 | · | · | · | · | ✓ | · | · | · | · | 1 of 9 | · | smallest | Thermal odds of defects | Defects as bits | A regular grid; see the crystal defect and the glass |
-| 105 | **A clock escapement** (N095) | Claude | 1 | · | · | · | ✓ | · | · | · | · | · | 1 of 9 | ✓ | ? | None | Ticks as counted information | Turns a coil into counts; no odds |
+| 97 | **A very sticky pinball** (N107) | Brennan | 2 | · | · | ? | ? | ? | · | ? | ? | ? | 0 of 9 | ? | ? | Odds from where the bounces send them | Where they have clumped is the record | Pressure outward, clumping up close; the one, two, crowd test runs on it directly |
+| 98 | **A DNA strand** (N091) | Claude | 1 | ✓ | · | · | ✓ | ✓ | · | · | · | · | 3 of 9 | · | ? | Mutation odds | Four letters per base | Information only, nothing basic |
+| 99 | **A spinning soliton bubble** (N025) | Claude | 1 | ✓ | · | · | ? | · | · | · | ✓+ | · | 2 of 9 | · | ? | None known | Its winding states | Kept for the story; unstable, no odds |
+| 100 | **A quark** (N040) | Claude | 1 | · | · | · | ? | ✓ | · | · | ✓ | · | 2 of 9 | · | ? | Usual quantum odds | Colour and flavour bits | No new link |
+| 101 | **A slinky** (N094) | Claude | 1 | ✓ | · | · | · | ✓ | · | · | · | · | 2 of 9 | · | ? | Wave odds on a coil | Turns counted | A picture of the coil, not a source |
+| 102 | **An observer's brain** (N096) | Claude | 1 | · | · | · | ✓ | ✓ | ? | · | · | · | 2 of 9 | ✓ | ? | Odds settle at awareness | Memory as bits | No mechanism, no evidence |
+| 103 | **A cosmic string** (N029) | Claude | 1 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | · | ? | None directly | A conical deficit records it | Hypothetical and silent on odds |
+| 104 | **A Planck star** (N073) | Claude | 1 | · | · | · | ? | · | · | · | ✓+ | · | 1 of 9 | · | smallest | Odds of its bounce time | Stores what fell in | Speculative |
+| 105 | **A crystal lattice** (N093) | Claude | 1 | · | · | · | · | ✓ | · | · | · | · | 1 of 9 | · | smallest | Thermal odds of defects | Defects as bits | A regular grid; see the crystal defect and the glass |
+| 106 | **A clock escapement** (N095) | Claude | 1 | · | · | · | ✓ | · | · | · | · | · | 1 of 9 | ✓ | ? | None | Ticks as counted information | Turns a coil into counts; no odds |
 
 **Most clues met** (whatever the fit): A graviton (6); A Rindler horizon (5); A string (5); A horizon pixel (5); A holographic screen (5); A tensor-network node (5); A rewriting hypergraph (5); A world line (5); A scattered photon (5); A tight coil (4).
 
@@ -237,6 +238,14 @@ what happens". Claude offered a glass, defects with no regular lattice, as the v
 The foam fits his hunch that things pop in and out below while balancing overall, but sits badly with written once;
 he's still deciding. Then the rule for this phase: nothing is judged, only included, and all of these are in (the
 soliton, the ribbon, the foam and the Möbius strip were already on the list). Open: the foam, and his pick for the first test.
+
+**15:56.** Brennan brought a suspect of his own: very sticky pinballs. They bounce around and push outward, "but then
+they also have this quality where if they get close then they want to clump together really badly ... they want free,
+but they also get stuck." Claude pointed to two places the same pair of urges already shows up: a real gas, whose
+molecules press outward but attract up close and condense into droplets (van der Waals), and the universe itself,
+expanding while matter clumps into galaxies. It fits the gravity-as-a-crowd clue and his test well: one pinball can't
+clump, two only can if they meet, and a crowd decides between pressure and clumping. Open: is the stickiness
+gravity, or only short-range, like a gas's?
 
 ## 5. Tests to run (none run yet)
 
