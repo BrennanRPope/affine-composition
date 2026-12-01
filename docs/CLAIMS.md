@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 19 at 1 (restates), 24 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 27 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 20 at 1 (restates), 25 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 29 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 30 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 32 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 40 known results read through the law, 6 not found in print, 5 unsure. 25 are bounds. Write-ups: 62 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 42 known results read through the law, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 64 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -141,6 +141,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C63 | checked result | 2 | ready | new, bound | On random cells the log's local rules fail and its waves are lost: making every small diamond obey the law freezes the … | C62 |
 | C64 | checked result | 2 | ready | reframing, bound | Diósi–Penrose's clock ħ/E_G is exactly one write per 8π of squared clock-slope mismatch (ℓ_P\|∇Δm\|)² summed over Planck … | C60 |
 | C65 | checked result | 1 | ready | reframing | The time helix's second axis is the pull of probability: odds move between two readings at W\|a\|\|b\| sin(phase gap) and … | C61 |
+| C66 | checked result | 1 | ready | reframing | Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's … | C65 |
+| C67 | checked result | 2 | ready | reframing, bound | The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx … | – |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -279,6 +281,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
 - **C31** No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher hyperoperation: … ([4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md))
 - **C61** Feynman's path weight is the law at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly e^{iS/ħ}, each step's flat … ([4.4.28-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/README.md))
 - **C65** The time helix's second axis is the pull of probability: odds move between two readings at W|a||b| sin(phase gap) and never with the first … ([4.4.28.1-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/README.md))
+- **C66** Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's state space (n … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
+- **C67** The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
 
 ## Theorems
 
@@ -887,6 +891,25 @@ The time helix's second axis is the pull of probability: odds move between two r
 - **Importance 1 (restates):** Base 1 (restates the probability current and stationary phase through the helix's second axis and the law at k = i; gives Brennan's 'pull of probability' an exact form). *Hinges on:* Rises to 2 if the pull's link (the second axis) is shown to come from the law rather than being added.
 - **Uses:** C61
 - **Sources and notes:** Probability current (Schrödinger 1926; Madelung); stationary phase (Fresnel; Feynman 1948).
+
+### C66 · checked result · reframing
+
+Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's state space (n strands: CP^(n-2), an (n-1)-level system); reading the two legs as amplitudes, the pull of probability W|a||b| sin(gap) is W(2/√3)·signed area/size, and the Born overlap is one minus the misfit left after the best overlay.
+
+- **Page:** [4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md) The triple helix: three space strands turning together around time (rigid = the time helix; its shapes = a qubit; the pull of probability = the triangle's area; the law braids only as its turn; no 1/r² from shapes) (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (restates known shape-space geometry as the time helix plus a qubit, and puts the pull of probability and the Born overlap on one object, Brennan's triple helix). *Hinges on:* Rises to 2 if the shape's motion (the mixing) comes from the law or the log rather than being put in, or if the dropped size is shown to carry a crowd's 1/r² pull.
+- **Uses:** C65
+- **Sources and notes:** Kendall 1984 (shape spaces CP^(n-2)); Montgomery 2002 and Iwai 1987 (shape sphere, height = signed area).
+
+### C67 · checked result · reframing · bound
+
+The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope leaves (m²−m+1)(b₁−b₂), so they differ only at m = e^(±iπ/3) (k·a a cube root of unity), where two crossings make the triple helix's 120° turn and a full turn is the identity, losing the spinor sign.
+
+- **Page:** [4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md) The triple helix: three space strands turning together around time (rigid = the time helix; its shapes = a qubit; the pull of probability = the triangle's area; the law braids only as its turn; no 1/r² from shapes) (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge: the law's affine maps carry no braid of three strands beyond the triple helix's own turn, so braids must come from outside the law). *Hinges on:* Falls to 1 if a braid is never needed; a braid forced by a later result would make this the reason it lies outside the law.
+- **Sources and notes:** de Rham; Burde 1967 (affine representations of knot groups at roots of the Alexander polynomial); B3 as the trefoil group.
 
 ## Positions
 

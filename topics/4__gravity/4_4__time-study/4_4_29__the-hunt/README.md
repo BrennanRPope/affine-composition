@@ -6,17 +6,22 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 15:58; rewrite each session)
+## Where we are now (Dec 1, 2026, 16:10; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
+- **Following now:** Brennan's **triple helix**, three space strands turning together around time, never swapping
+  ([4.4.29.1](4_4_29_1__triple-helix/README.md)). Rigid, it is the time helix. Changing shape, it carries a qubit
+  (n strands: an (n − 1)-level system). Its signed area is the pull of probability, and its best overlay is the Born
+  rule. The law asks for no braid. **Missing:** gravity, because shapes give no 1/r². That has to come from the size
+  they leave out.
 - **Clues:** nine. Tested and holding: an extra axis that pulls odds along sin(phase gap) (clues 2, 3); a tight coil
   that pulls the path sum onto least action (clue 1, partly). Known physics: erasing costs energy, 1/r² (4, 8). Open:
   no loop, written once, makes gravity, gravity as a crowd effect (5, 6, 7, 9), plus direction and smallest size.
-- **Suspects:** 106 logged (the brainstorm is still open; nothing in it is judged good or bad, only included). Best fit so far: a Bohmian particle; then a Rindler horizon, the tight coil, the time
-  helix, a coiled thread, a braid, a de Broglie clock. No suspect fits every clue: coils fit the probability clues,
-  crowds fit the gravity clues.
-- **Next:** Brennan picks a few suspects; then the one, two, crowd universe test (section 5). Two parked tests on
-  probability and information (fine-grained counting, Landauer cost of a record) wait in the task notes.
+- **Suspects:** 106 logged. The brainstorm is **paused, not ended**; if it resumes, it comes in rounds of about ten.
+  Nothing on the list is judged, only included.
+- **Next:** what drives the triangle's shape (the law or the log, rather than mixing put in by hand), and whether a
+  crowd's size can give 1/r². Brennan's higher-level braids, several helices maybe making particles, wait untested.
+  Two parked tests on probability and information wait in the task notes.
 
 ![The riddle: the 30 best-fitting suspects against every clue](figures/ob1_clue_grid.png)
 
@@ -253,14 +258,41 @@ of the other, and that the time helix is a single coil, so a second strand is a 
 noticed: the Born rule squares an amplitude by pairing it with its mirror (ψ times ψ*), two coils winding opposite ways,
 which is a two-strand picture. Untested. Open: is the second strand the second axis we already needed, or something new?
 
-## 5. Tests to run (none run yet)
+**16:00–16:02.** Brennan wondered about a quadruple helix, three directions of space and one of time, and turned it
+down himself: "space and time aren't very symmetric, really". Time carries the opposite sign, so the call landed on
+three space strands with time as the line they wind along. "That feels good," he said, and stopped the brainstorm to
+follow it. He later called a hundred "a little crazy ... ten probably made more sense", and added that "there's
+nothing saying we can't just go back to brainstorming". So the list is paused as it stands, and any next round is
+about ten. First the strands were a braid. Then Brennan: "the space strands just seems simpler as a helix to me. And I
+don't know why we would add the braid unless there was a reason." A **triple helix** then, three strands turning
+together, never swapping, with a braid allowed back only if a result forces it. He kept one hunch for later: several
+helices "might braid together. For certain things". Claude wondered aloud whether those braids are particles, which
+Bilson-Thompson's braided preons (2005) would suggest.
 
-Nothing here runs until Brennan picks suspects.
+**16:02–16:10.** Claude followed the triple helix ([4.4.29.1](4_4_29_1__triple-helix/README.md)):
+
+- **Turning together, it is the time helix.** It carries one phase, and the law makes the turn.
+- **Changing shape, its triangles fill a sphere.** That is the same sphere as a qubit's states.
+- **The pull of probability from the earlier page is the triangle's signed area.** It is strongest when equilateral
+  and zero when flat.
+- **The Born overlap is how well two shapes sit on each other.**
+- **Brennan's reason test:** the law braids three strands only as the helix's own turn of a third, so nothing forced
+  the braid.
+- **One, two, a crowd:** one strand gives a phase; two add a size; three are the first with a shape; a crowd carries a
+  bigger quantum system. None gives a pull: shapes have no length, so 1/r² can't come from them.
+
+Open: does the law or the log drive the shape, and can a crowd's size give gravity?
+
+## 5. Tests to run
+
+Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
 
 1. **One, two, a crowd** (Brennan). For each suspect picked, build a toy universe with one of the objects, then two, then a
    crowd, and watch where anything gravity-like first appears: a pull between test bodies that falls as 1/r², later
    GR's corrections up close. If clue 9 holds, one alone shows no pull and the pull appears only as the crowd grows. A
    suspect whose single copy already pulls fails clue 9; one that never pulls fails clue 7.
+   **First run, triple helix (16:10):** no pull at any count, because shapes carry no length. So the helix fails clue 7
+   as it stands. The crowd's size, which the shapes drop, is where to look next.
 
 ## Assumptions
 
@@ -278,3 +310,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [candidates.csv](candidates.csv): the suspects, with clue scores (UTF-8)
 - [render.py](render.py): sorts the CSV into the table above
 - [figure.py](figure.py): the clue-grid picture
+- [4_4_29_1__triple-helix/](4_4_29_1__triple-helix/README.md): the first suspect followed (4.4.29.1)

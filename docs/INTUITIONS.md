@@ -11,6 +11,26 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**The triple helix over the braid: "I don't know why we would add the braid unless there was a reason"**
+- *Context:* 15:58–16:02 on a call, right after the double helix pulled at him. He first tried a quadruple helix, "the
+  three dimensions of space and then the one dimension of time", and turned it down himself: "that doesn't feel right
+  to me because space and time aren't very symmetric, really". Time carries the opposite sign in relativity, which
+  led to three space strands with time as the line they wind along. That was first put to him as a braid ("That feels
+  good ... I want to stop the brainstorming and just go forward with that idea"). Then: "maybe the space strands just
+  seems simpler as a helix to me", three strands turning together and never swapping. He added a higher-level hunch:
+  several space helices "might braid together. For certain things, perhaps."
+- *Tried:* [4.4.29.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/), 8 checks.
+- *Came out:*
+  - **The helix choice held.** The law braids three strands only as the helix's own turn of a third (C67), so nothing
+    forced a braid.
+  - **The rigid triple helix is the time helix.** It carries one phase.
+  - **Letting the triangle change shape gives a qubit.** Its shapes form the sphere of a two-state system.
+  - **The pull of probability is the triangle's signed area** (C66).
+  - **Miss:** shapes give no 1/r² pull, so gravity has to come from the size they leave out.
+  - **The higher-level braids** (on the call: maybe particles) are untested.
+- *Known:* the shape sphere and Kendall's shape spaces; affine pictures of the trefoil group at roots of t² − t + 1;
+  Bilson-Thompson's braided preons (2005). The triple helix as space's strands is his.
+
 **The double helix: "it's just kind of clear that that's a very useful shape"**
 - *Context:* 15:57 on a call, while new suspects were read to him for the hunt. Of the double helix: "I thought about
   the double helix a few times, and I've said, 'No, that's DNA.' ... I don't know why I thought that". The time helix

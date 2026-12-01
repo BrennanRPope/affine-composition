@@ -1,0 +1,9 @@
+T1 law makes the turn: PASS  {'turn_composed_error': 2.220446049250313e-16, 'k_a_for_third_turn': [-1.5, 0.866025], 'note': 'the three strands sit a third of a turn apart: m = e^{2 pi i/3}, so k a = e^{2 pi i/3} - 1'}
+T2 rigid triple helix = time helix: PASS  {'shape_point': [-0.0, 0.0, 1.0], 'shape_drift': 5.551115123125783e-16, 'phase_gained': 12.566370614359172, 'turning_angle': 12.566370614359172}
+T3 shape sphere: PASS  {'equilateral': [[-0.0, 0.0, 1.0], [0.0, 0.0, -1.0]], 'max_height_of_flat_triangles': 0.0, 'collision_angles_deg': [60.0, 180.0, 300.0], 'invariance_error': 2.220446049250313e-16}
+T4 pull = signed area: PASS  {'flow_formula_error': 4.0834626235941585e-08, 'area_formula_error': 4.52138326778595e-13, 'equilateral_rate_over_W': 0.5000000000000001, 'flat_rate': 0.0}
+T5 Born overlap = best overlay: PASS  {'worst_error': 4.5028871498153933e-07, 'shape_space_real_dim_by_strands': {2: 0, 3: 2, 4: 4, 5: 6, 6: 8}, 'note': 'n strands: shapes form CP^(n-2) (Kendall 1984), the pure states of an (n-1)-level system'}
+T6 the law gives no braid but the helix's turn: PASS  {'identity_error': 7.229248575812844e-15, 's1s2_slope': [-0.5, 0.866025404], 'full_turn': [1.0, 4.440892098500626e-16], 'note': "m^2 - m + 1 is the trefoil's Alexander polynomial (B3 is the trefoil's group)"}
+T7 speed limit sets the coil's width: PASS  {'electron_max_radius_m': 3.8615926772428334e-13, 'proton_max_radius_m': 2.103089102066989e-16, 'note': "the reduced Compton wavelength, the radius of Schrodinger's zitterbewegung loop"}
+T8 gravity needs the dropped size: PASS  {'shape_change_on_resize': 1.1443916996305594e-16, 'newton_ratio': 0.3333333333333333, 'lambda': 3.0}
+8 of 8 checks pass
