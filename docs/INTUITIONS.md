@@ -11,6 +11,39 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**Particles as knots and tangles, kept "in our front pocket"**
+- *Context:* 16:23–16:24 on a call. Thinking of cords behind a desk that "get all clumped and twisted together ... I'm
+  wondering if matter is tangles", then "it'd be interesting to have a particle model that's based on different knots
+  and different tangles". He was told of Kelvin's knotted-vortex atoms, skyrmions and knotted solitons, and of
+  Bilson-Thompson's three braided ribbons, which give the first generation of particles with twists as charge. When
+  that was called a back-pocket idea he said: "Let's keep it in our front pocket", then asked to read the whole paper
+  and see how the law fits. It carries on his 16:02 hunch that several helices might braid "for certain things".
+- *Tried:* not yet. Next: read Bilson-Thompson (2005) and Bilson-Thompson, Markopoulou and Smolin (2006) against the
+  law; then, in the crowd test, whether crowded coils tangle and whether a tangle is stuck and acts like a particle.
+- *Came out:* open.
+- *Known:* Kelvin's vortex atoms (1867); Skyrme (1961); Faddeev and Niemi's knotted solitons (1997); Bilson-Thompson
+  (2005). The law's coils as the strands would be ours.
+
+**Crowded coils: a pressure, "the way the coils fit together might describe the material", and "empty space might be
+just all the coils lining up in the same direction"**
+- *Context:* 16:20–16:21 on a call, straight after hearing the law can build the qubit's helix. He asked whether the
+  helices crowding together make a pressure, like his sticky pinballs (15:56) that push out yet clump when close.
+- *Tried:* not yet; it is the crowd test, queued after the paper above.
+- *Came out:* open.
+- *Known:* Volovik's superfluid vacuum (empty space as an ordered medium, particles as its excitations); Kleinert's
+  defects as curvature and torsion; Verlinde's and Jacobson's gravity from crowds. The law's coils as the medium would
+  be ours.
+
+**"We're starting to sound like the dials we have in our law", and "I'm wondering if we could model this shape in our law"**
+- *Context:* 16:18–16:19 on a call, hearing the qubit's Bloch helix described: a coil whose width and angle carry the
+  odds and the interference.
+- *Tried:* [4.4.29.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_2__where-odds-come-from/) P4–P5.
+- *Came out:* **held.** At k = i the law's lift is an arrow: widths multiply, angles add. One step composed with
+  itself traces a reading's coil; two readings make the Bloch helix, with fixed height and a turn at the energy gap.
+  Correction kept: for one reading's arrow the width gives the odds (width²) and the information (−2 × log width), but
+  for the Bloch helix the height gives the odds and the width gives the size of the pull.
+- *Known:* the Bloch sphere and its precession are textbook; building it from the law is a reframing.
+
 **The triple helix over the braid: "I don't know why we would add the braid unless there was a reason"**
 - *Context:* 15:58–16:02 on a call, right after the double helix pulled at him. He first tried a quadruple helix, "the
   three dimensions of space and then the one dimension of time", and turned it down himself: "that doesn't feel right
@@ -77,9 +110,14 @@ the idea was already in print, so that nobody reads a match with the literature 
   ... gets logged").
 - *Tried:* two checks (fine-grained counting of equal-weight branches, and the Landauer cost of a record) were written
   and parked on his word; the brainstorm became the hunt (4.4.29).
-- *Came out:* **not yet tested**, by his choice.
-- *Known:* the shared formula (Shannon's −log p on Born weights; Zurek's envariance; Landauer) is known; whether one
-  physical object gives both is the open question.
+- *Came out:* **held for one known account (16:13–16:19, [4.4.29.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_2__where-odds-come-from/)).**
+  In the pilot wave the odds are not knowing where a particle started; its own steering (our pull of probability)
+  mixes any start into the Born odds, and the same mixing erases what was known about the start (5 of 5 checks). That
+  is one root for both, and it became hunt clue 10. Costs kept: nonlocal, needs a preferred way of slicing time, and
+  the start must be smooth. Miss: plain entropy fell in the box test; the gap from the Born odds is the right measure.
+  Whether the hunt's object supplies the hidden start is open.
+- *Known:* the shared formula (Shannon's −log p on Born weights; Zurek's envariance; Landauer) is known, and so is
+  the pilot wave's relaxation (Valentini 1991); whether one physical object gives both is the open question.
 
 **Probability is "a mod over a very tight coil", with "some sort of physical pull"**
 - *Context:* 15:30 on a call, a minute after the extra-axis hunch below, while hearing about Feynman's arrows.

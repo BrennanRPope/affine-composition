@@ -6,22 +6,24 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 16:10; rewrite each session)
+## Where we are now (Dec 1, 2026, 16:24; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
-- **Following now:** Brennan's **triple helix**, three space strands turning together around time, never swapping
-  ([4.4.29.1](4_4_29_1__triple-helix/README.md)). Rigid, it is the time helix. Changing shape, it carries a qubit
-  (n strands: an (n − 1)-level system). Its signed area is the pull of probability, and its best overlay is the Born
-  rule. The law asks for no braid. **Missing:** gravity, because shapes give no 1/r². That has to come from the size
-  they leave out.
-- **Clues:** nine. Tested and holding: an extra axis that pulls odds along sin(phase gap) (clues 2, 3); a tight coil
-  that pulls the path sum onto least action (clue 1, partly). Known physics: erasing costs energy, 1/r² (4, 8). Open:
-  no loop, written once, makes gravity, gravity as a crowd effect (5, 6, 7, 9), plus direction and smallest size.
+- **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
+  The best fit is the pilot wave: the odds are not knowing where it started, its own steering (our pull) mixes them
+  into the Born odds, and the same mixing erases what was known. That is **clue 10**, so probability and information
+  share one root. The law's two dials at k = i build the qubit's Bloch helix: width carries odds and information,
+  angle carries interference.
+- **Following:** Brennan's **triple helix** ([4.4.29.1](4_4_29_1__triple-helix/README.md)). It carries the time helix,
+  a qubit, the pull and the Born rule, but no gravity, because shapes give no 1/r².
+- **Next, the crowd test:** do crowded coils make a pressure, and does it clump (gravity-like) or push out? Does
+  empty space look like coils all lined up, matter like a spot where they don't line up, or like a tangle that can't
+  come undone? (Brennan, 16:20–16:23.)
+- **Front pocket (Brennan, 16:24):** particles as knots and tangles, "a particle model that's based on different knots
+  and different tangles", with his braided helices. Known version: Bilson-Thompson's three braided ribbons (2005)
+  give the first generation of particles, with twists as charge. After the crowd test: do tangles of the law's coils
+  give that catalogue, and what would make the law braid after all (4.4.29.1 found it braids only as the helix's turn)?
 - **Suspects:** 106 logged. The brainstorm is **paused, not ended**; if it resumes, it comes in rounds of about ten.
-  Nothing on the list is judged, only included.
-- **Next:** what drives the triangle's shape (the law or the log, rather than mixing put in by hand), and whether a
-  crowd's size can give 1/r². Brennan's higher-level braids, several helices maybe making particles, wait untested.
-  Two parked tests on probability and information wait in the task notes.
 
 ![The riddle: the 30 best-fitting suspects against every clue](figures/ob1_clue_grid.png)
 
@@ -48,6 +50,7 @@ established.
 | 7 | It makes gravity, not just feels it | Brennan | The hunt, Dec 1 | open; a known version of the idea is Verlinde 2011 |
 | 8 | What it gives off spreads over a surface, so its pull falls as 1/r², with GR's corrections up close (✓+ where it could give those corrections too) | Claude, with Brennan's yes | Newton's law as GR's weak, slow limit | known physics; open as a property of the object |
 | 9 | Gravity is a crowd effect of many of them; one alone carries none | Brennan | "A congregation of these creates gravity ... like a crowd" | open; known versions: Jacobson 1995, Verlinde 2011 |
+| 10 | Its odds are not knowing where it started; its own motion mixes them into &#124;ψ&#124;², and that same mixing erases what is known about the start | Brennan (asked for one root for probability and information), Claude | Pilot wave (de Broglie, Bohm); Valentini's relaxation ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)) | known physics; open as a property of the object; suspects not yet scored against it |
 | open | Does it have a direction (one-way time)? | Claude | the hunt, Dec 1 | not settled |
 | open | Does it have a smallest size, or look the same at every scale? | Claude | the hunt, Dec 1 | not settled |
 
@@ -283,6 +286,24 @@ Bilson-Thompson's braided preons (2005) would suggest.
 
 Open: does the law or the log drive the shape, and can a crowd's size give gravity?
 
+**16:13–16:19.** Brennan felt lost ("I'm wanting to have an aha moment") and asked the root question: how does
+probability work at its core, physically, and would information come from the same place? We parked the triple
+helix's follow-ups and compared six accounts ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)). The pilot wave
+fits best. Its odds are not knowing where a particle started; its steering, which is our pull of probability, mixes any
+start into the Born odds; and that mixing erases what was known about the start. That became clue 10. Kept as costs:
+it is nonlocal and needs a preferred way of slicing time. Miss, kept: plain entropy fell in our box test; the right
+measure is the gap from the Born odds.
+
+**16:18–16:19.** Brennan: "we're starting to sound like the dials we have in our law", and "I'm wondering if we could
+model this shape in our law." We could. At k = i the law's lift is an arrow: widths multiply and angles add. One step
+composed with itself traces a reading's coil, and two readings make the qubit's Bloch helix. One correction to what
+Brennan heard on the call: for the Bloch helix, the height carries the odds and the width carries the size of the pull.
+"Width sets the odds" is right only for one reading's arrow, where information is −2 × log(width).
+
+**16:20–16:23.** Brennan pointed the next test: can these coils make a pressure by crowding? "The way the coils fit
+together might describe the material"; "empty space might be just all the coils lining up in the same direction";
+and, with cords tangling behind a desk in mind, "I'm wondering if matter is tangles." That is the crowd test, next.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -311,3 +332,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [render.py](render.py): sorts the CSV into the table above
 - [figure.py](figure.py): the clue-grid picture
 - [4_4_29_1__triple-helix/](4_4_29_1__triple-helix/README.md): the first suspect followed (4.4.29.1)
+- [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
