@@ -197,4 +197,6 @@ import FusedAlgebra.Topics.Lean_4_5_5_1__OneDial
 import FusedAlgebra.Topics.Lean_6_2_9__GranularityDial
 import FusedAlgebra.Topics.Lean_4_4_25__CellUnit
 import FusedAlgebra.Topics.Lean_4_4_26__WriterSignatures
+import FusedAlgebra.Topics.Lean_4_4_29_14__KeptTurns
+import FusedAlgebra.Topics.Lean_4_4_29_15__RopeFromLaw
 import FusedAlgebra.Lean_9_4_1__Deprecated
