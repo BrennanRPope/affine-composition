@@ -42,7 +42,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C36 (branch 4): Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights …
 - C37 (branch 4): In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made …
 - C38 (branch 6): On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path …
-- C40 (branch 4): The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with …
+- C42 (branch 4): The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -156,7 +156,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C37 | beyond the core pieces | (none) |
 | C38 | beyond the core pieces | (none) |
 | C39 | worked | jets |
-| C40 | beyond the core pieces | (none) |
+| C42 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 

@@ -83,7 +83,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
-| C40 | checked result | ready | reframing, bound | The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd … | C37 |
+| C42 | checked result | ready | reframing, bound | The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd … | C37 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -184,7 +184,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
-            C40 [checked result, reframing, bound] The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator …
+            C42 [checked result, reframing, bound] The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator …
     C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
 ```
 
@@ -531,7 +531,7 @@ At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example
 - **Uses:** C33, C34
 - **Sources and notes:** Divergence of the heat equation's formal power series (Kovalevskaya 1875). Split from C34 on Dec 1, 2026.
 
-### C40 · checked result · reframing · bound
+### C42 · checked result · reframing · bound
 
 The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd increment is one), and a seed of about log₂(bits read) bits grows causal sets that no test here tells from a strong reference; 8- and 16-bit seeds fail at a million bits, and as switches only the rule and the state size matter.
 

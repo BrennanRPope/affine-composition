@@ -19,7 +19,7 @@ followed by a second round on short seeds (Step 7). Checks: [`checks.py`](checks
 (about 30 and 4 seconds, run by hand). Numbers in [`results.json`](results.json). Pictures:
 [`figures.py`](figures.py) → [`figures/`](figures/) ps1 to ps3; ps4 and ps5 come from the two heavy runs. Hashes: [`SHA256SUMS`](SHA256SUMS). Lean (core Lean, no
 mathlib): [`lean/Lean_4_4_24__DownSetGrowth.lean`](lean/Lean_4_4_24__DownSetGrowth.lean), compiled by CI's topic-file
-build (it could not be compiled here). Claims C36, C37 and C40 in [CLAIMS.md](../../../../docs/CLAIMS.md).
+build (it could not be compiled here). Claims C36, C37 and C42 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The answer first
 
@@ -71,7 +71,7 @@ to be chaotic, and inside their own rules the only growth that is deterministic 
 8. **The price (W2, W3).** The seed is spent, never saved: n elements use n(n − 1)/2 digits, the full entropy of the
    growth. Chaotic writers pass for the dice (the digits of √2, the cat map); regular ones fail (a rotation, a rational
    seed). That cost per element is exactly the entropy of [4.4.19](../4_4_19__append-only-log/)'s chaotic streams.
-9. **Second round: a short seed passes the tests (Step 7, Q1 to Q8, claim C40).** The law step on whole numbers mod
+9. **Second round: a short seed passes the tests (Step 7, Q1 to Q8, claim C42).** The law step on whole numbers mod
    2^w is a linear congruential generator, and every such generator with an odd increment is a law step (proved in
    Lean). A 64-bit seed, a 32-bit seed, or law squaring with a 32-bit seed grows causal sets that no test here tells
    from a strong reference. What it takes is a seed of about log₂(bits read) bits, not one as big as the growth.
