@@ -11,6 +11,19 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"I think gravity is derived": two kinds of force, exchange and crowd**
+- *Context:* ~23:00–23:08, on a call, after the whole jet (4.4.29.23) showed gravity coming from frame sync across the
+  whole net. His words: "I think gravity is derived"; "maybe we've been trying to unify gravity with the other nuclear
+  forces and electromagnetism, but maybe we need to categorize it differently"; and earlier, gravity "is because it's a
+  crowding effect... a network effect". Offered the words exchange (fundamental) and crowd (emergent) forces, with
+  pressure and a rubber band's pull as examples: "Yes. Yeah, because I think it's just very clear where we stand if we
+  categorize it in that way."
+- *Tried:* added as a way to sort, not a claim: [docs/AXIOMS.md](AXIOMS.md) section 7.
+- *Came out:* **a framing, untested.** It fits what the hunt has so far: charge as a held turn on one rope, gravity from
+  the whole net's sync. Two tests would give it teeth: no single-thread carrier for gravity, and gravity weakening
+  where the net is thin.
+- *Known:* emergent and entropic gravity (Sakharov 1967, Jacobson 1995, Verlinde 2011).
+
 **"Like strings in the sense that there's this infinite, um, dimensional view, that needs to be accounted for", and "the
 whole jet ... the whole enchilada"**
 - *Context:* 22:20–22:40, on a call, after 4.4.29.21 gave light and Mercury in full. He asked to apply the whole

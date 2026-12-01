@@ -151,6 +151,27 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Rate sync as the stretch: only differences between clocks are real, so syncing rates stretches cells by U², not U
   (4.4.29.21, Lean).
 
+## 7. Two kinds of force (a way to sort, not a claim)
+
+Brennan's framing, Dec 1, 2026, ~23:05, on a call: "I think gravity is derived"; "maybe we've been trying to unify
+gravity with the other nuclear forces and electromagnetism, but maybe we need to categorize it differently"; earlier,
+gravity "is because it's a crowding effect... a network effect". Offered the split below (with pressure and a rubber
+band's pull as everyday examples), he said "Yes. Yeah, because I think it's just very clear where we stand if we
+categorize it in that way." This section sorts forces; it is not an axiom or a core result and proves nothing.
+
+| | exchange forces | crowd forces |
+|---|---|---|
+| carried by | single threads between knots | the whole net at once |
+| examples | electromagnetism, weak, strong | gravity |
+| in the work so far | the rope's held turn as charge (4.4.29.15, .19, .22); a ladder of thread lengths setting each force's range is a hypothesis on another thread, not yet tested | frame and clock sync gives Newton's pull, light bending and Mercury (4.4.29.18, .21, .23) |
+| everyday picture | a rope pulled between two people | pressure, or a rubber band's pull, which come from many parts at once |
+| waves | the force's own carrier (photon, gluon, W and Z) | ripples of the whole net, like sound; they need a sync that rings (4.4.29.23) |
+
+Known precedent: gravity as emergent or entropic, from the thermodynamics of the net or of horizons (Sakharov 1967;
+Jacobson 1995; Verlinde 2011); ordinary elastic and pressure forces as crowd effects of many particles. What would
+make the split more than a way to sort: a crowd force should have no single carrier tied to one thread, and should
+weaken where the net is thin. Neither is tested.
+
 ## How to use this page
 
 - Before proposing that something be added to the axioms or the core results, find it here. If it is already in
