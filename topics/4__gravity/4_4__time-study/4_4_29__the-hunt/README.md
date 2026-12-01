@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 18:35; rewrite each session)
+## Where we are now (Dec 1, 2026, 18:55; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
@@ -38,9 +38,12 @@
 - **Solitons again** ([4.4.29.9](4_4_29_9__solitons-and-tangles/README.md), Brennan's question): not a coincidence.
   The same rope carries dark solitons; the still one is a tangle's cross-section, in 2D they break into tangles, and
   the shallow ones are the KdV solitons of 5.4.1 (same cube). Partly generic: KdV is every medium's shallow limit.
-- **Where the runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull, and a
-  stretchy rope with link turns sizes and binds. Still missing: three strands that stay close without merging, and a
-  field sourced by energy (gravity).
+- **Held electron** ([4.4.29.10](4_4_29_10__held-electron/README.md)): with a **pair** of coils per point, one stiff
+  and one stretchy, like tangles attract far off and repel close up, so an electron's three hold at one size and stay
+  three. The stiff coil keeps three cores; the stretchy coil makes a shared bag. **Miss:** equal coils merge or scatter.
+- **Where the runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull; a pair of
+  coils (one stiff, one stretchy) with link turns sizes and binds an electron with its three strands kept. Still
+  missing: a field sourced by energy (gravity), and the same in 3D.
 - **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
   ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
   turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
@@ -382,6 +385,13 @@ through zero width, the profile of any line through a tangle; in a flat crowd a 
 pairs. The shallow ones obey KdV, and two of them form the law's cube of 5.4.1. Generic part, kept: KdV is the
 shallow limit of nearly every wave medium.
 
+**18:42–18:55.** Brennan said "Yes, try it" to keeping an electron's three tangles close without merging. Run on
+[4.4.29.10](4_4_29_10__held-electron/README.md). One coil can't: it merges or scatters them. A pair of coils, one
+stiff and one stretchy, can: far off the stretchy coil pulls, close up the stiff coil and the link turns push, so two
+like tangles have a favourite distance (about 3 to 4). Three started close spread out, three started wide drew in, and
+both settled at the same size with three cores. The stretchy coil wraps them in one shared dip, like a bag. Known
+physics (type-1.5 superconductors). **Miss, kept:** equal coils fail, and colour itself isn't tested yet.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -422,3 +432,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_7__particle-list/](4_4_29_7__particle-list/README.md): the particle list (4.4.29.7)
 - [4_4_29_8__stretchy-rope/](4_4_29_8__stretchy-rope/README.md): a stretchy rope (4.4.29.8)
 - [4_4_29_9__solitons-and-tangles/](4_4_29_9__solitons-and-tangles/README.md): solitons and tangles (4.4.29.9)
+- [4_4_29_10__held-electron/](4_4_29_10__held-electron/README.md): a held electron (4.4.29.10)

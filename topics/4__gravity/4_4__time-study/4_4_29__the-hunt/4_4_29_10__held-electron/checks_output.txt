@@ -1,0 +1,5 @@
+H1 one stiff and one stretchy coil give like tangles a favourite distance: PASS  {'pair_energy_vs_spacing': {'1.0': 1.1, '2.0': 0.182, '3.0': -0.166, '4.0': -0.172, '5.0': -0.104, '6.0': -0.043, '7.0': 0.0}, 'favourite_spacing': 4.0, 'both_stiff': [1.874, 0.711, 0.171, 0.038, 0.008, 0.002, 0.0], 'both_stretchy': [-0.85, -0.81, -0.671, -0.411, -0.109, 0.01, 0.0]}
+H2 three like tangles settle at one spread from either side, three cores kept: PASS  {'from_close_spread': [0.58, 2.08, 2.08, 2.08, 2.08, 2.08, 2.05, 2.05, 2.05], 'from_wide_spread': [3.01, 2.58, 2.25, 2.08, 2.08, 2.08, 2.08, 2.08, 2.08], 'triangle_sides': [3.54, 3.64, 3.64], 'pair_favourite_spacing': 4.0}
+H3 the stiff coil keeps three cores, the stretchy coil stays thin over the whole cluster, flux 3 turns: PASS  {'flux_in_turns': 3.0001, 'stiff_coil_cores': 3, 'stiff_coil_width_at_centre': 0.989, 'stretchy_coil_width_at_centre': 0.178}
+H4 miss: equal stretchiness merges or scatters; the two coils must differ: PASS  {'both_lam_1_cores_over_time': [3, 3, 3, 2, 1, 1, 1]}
+4 of 4 checks pass
