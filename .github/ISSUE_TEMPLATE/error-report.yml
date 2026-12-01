@@ -11,7 +11,7 @@ body:
     attributes:
       label: Where
       description: The file, and the section, line or theorem name.
-      placeholder: topics/0__trunk/0_1_2__boolean-lattice/README.md, section "The shape"
+      placeholder: topics/0__trunk/0_1_2__boolean-lattice/README.md, section "The shape" (or page 0.1.2)
     validations:
       required: true
   - type: dropdown
@@ -34,6 +34,11 @@ body:
       description: What the page says, and what you think is true instead.
     validations:
       required: true
+  - type: textarea
+    id: ran
+    attributes:
+      label: What you ran
+      description: Optional. If a script, check or proof misbehaves, the command, what you expected and what you got.
   - type: textarea
     id: evidence
     attributes:

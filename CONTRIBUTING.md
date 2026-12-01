@@ -269,7 +269,18 @@ A lead goes on the README's "Leads worth a first look" only if it clears the fiv
 
 ## Reporting a mistake
 
-Use the [error report](.github/ISSUE_TEMPLATE/error-report.yml) form. Point to the file and the line or section, say
+Anyone can report a problem; you don't need to be a contributor. [Open an issue](https://github.com/BrennanRPope/affine-composition/issues/new/choose)
+and pick the form that fits:
+
+- **[Report a mistake](.github/ISSUE_TEMPLATE/error-report.yml):** a claim, proof, check, citation or novelty label that
+  looks wrong, or a script that doesn't do what it says.
+- **[Challenge a claim](.github/ISSUE_TEMPLATE/challenge-claim.yml):** one of the core claims in
+  [docs/CLAIMS.md](docs/CLAIMS.md) (C01, C02, …) looks false, overstated, mislabeled or already known.
+- **[Setup problem](.github/ISSUE_TEMPLATE/setup-problem.yml):** a check or the Lean build fails on your machine.
+- **[Question](.github/ISSUE_TEMPLATE/question.yml)** or **[propose a result](.github/ISSUE_TEMPLATE/propose-result.yml):**
+  anything else, from "what does this page mean" to a new idea.
+
+For a mistake, use the [error report](.github/ISSUE_TEMPLATE/error-report.yml) form. Point to the file and the line or section, say
 what you think is wrong, and, if you can, how to see it: a counterexample, a source, or a check that fails. Reports
 that a "new" result is already known are especially welcome, with the citation.
 
