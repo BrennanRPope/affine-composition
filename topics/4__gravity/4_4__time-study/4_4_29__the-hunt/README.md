@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 16:24; rewrite each session)
+## Where we are now (Dec 1, 2026, 18:10; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
@@ -20,8 +20,12 @@
   space; a misaligned spot smooths away; a **tangle** (coils turning once round a point) is stuck, carries the same
   whole turn count that was charge in the ribbons, and has a core sized by the width dial. Two tangles pull or push as
   1/d (flat 1/r²). **Miss:** the pull is charge-like (mixed signs cancel), not gravity-like.
-- **Next:** tangles in 3D (knotted lines, where strands must pass through each other), and whether a tangle's energy
-  can pull like gravity.
+- **Gravity from energy** ([4.4.29.5](4_4_29_5__gravity-from-energy/README.md)): every tangle thins the coils round
+  it the same for either sign, and every tangle is cheaper where coils are thin, so every tangle draws every other in.
+  **Miss:** that pull fades fast (about 1/d²) and a +1 with a −1 cancels far away, though their energy stays. The
+  crowd has mass, but its mass doesn't source a field.
+- **Next (Brennan, 17:55, "try all three"):** tangles in 3D (knotted lines, where strands must pass through each
+  other), then the particle list.
 - **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
   ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
   turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
@@ -328,6 +332,13 @@ can't change smoothly, and its core is sized by the width dial. Two tangles pull
 **Miss, kept:** that is charge's pattern, not gravity's; a mixed clump of 400 pulled 70 times weaker than a same-sign
 one. Gravity would need the tangles' energy to pull.
 
+**17:55–18:10.** Brennan: "wow. I would actually want to try all three." First, gravity from energy
+([4.4.29.5](4_4_29_5__gravity-from-energy/README.md)). Every tangle thins the coils round it as ξ²/r², the same for
+either sign, and a tangle costs width² as much, so tangles do draw each other in regardless of sign. **Miss, kept:**
+the thinning follows the coils' turning, not the energy, so a neutral pair's thinning cancels (1/r⁴) while its
+energy stays positive, and the pull fades about as 1/d². Mass without a field: gravity would need energy to source a
+field of its own (GR, Jacobson, Verlinde).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -340,6 +351,8 @@ Brennan picked the triple helix; the first run of the test below is on [4.4.29.1
    as it stands. The crowd's size, which the shapes drop, is where to look next.
    **Second run, a crowd of law coils (16:55,** [4.4.29.4](4_4_29_4__crowd-of-coils/README.md)**):** one tangle alone
    pulls nothing; two pull as 1/d by sign; a mixed crowd cancels. Charge-like, so it fails clue 9's gravity as it stands.
+   **Third run, the tangles' energy (18:10,** [4.4.29.5](4_4_29_5__gravity-from-energy/README.md)**):** a pull that
+   ignores sign does appear, but it is short-ranged and a neutral crowd's field cancels, so clue 7 still fails.
 
 ## Assumptions
 
@@ -361,3 +374,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
 - [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the law (4.4.29.3)
 - [4_4_29_4__crowd-of-coils/](4_4_29_4__crowd-of-coils/README.md): the crowd test (4.4.29.4)
+- [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)

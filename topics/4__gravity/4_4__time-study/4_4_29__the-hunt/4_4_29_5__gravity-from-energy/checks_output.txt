@@ -1,0 +1,6 @@
+E1 a tangle thins the coils as xi^2/r^2, either sign: PASS  {'thinning_plus': [0.12317, 0.05517, 0.0239, 0.01175], 'thinning_minus': [0.12317, 0.05517, 0.0239, 0.01175], 'xi2_over_r2': [0.09, 0.04592, 0.0225, 0.01148], 'relative_gaps_shrinking': [0.369, 0.201, 0.062, 0.024], 'note': 'the gap near the core is the next term, about xi^4/r^4'}
+E2 a tangle costs width^2 as much: PASS  {'cost_ratios': {'1.0': 1.0, '0.9': 0.81, '0.8': 0.64}}
+E3 a sign-blind pull, short-ranged: PASS  {'interaction_energy': [np.float64(-4.514), np.float64(-2.3332), np.float64(-1.3907), np.float64(-0.6739), np.float64(-0.4055)], 'falls_as_d_power': -1.748, 'note': 'energy rises toward 0 with distance: an attraction for either sign'}
+E4 miss: a neutral pair's thinning cancels (1/r^4): PASS  {'same_sign_pair_falls_as_r^-': 1.998, 'neutral_pair_falls_as_r^-': 3.997}
+E5 the law's crowd has mass but no field from it: PASS  {'thinning_at_60_from_50_neutral_pairs': 0.015331842669375931, 'thinning_at_60_from_one_tangle': 0.0025, 'clump_energy_positive': 345.14, 'note': "Newton/Poisson would give a pull set by the clump's energy, adding for every pair"}
+5 of 5 checks pass

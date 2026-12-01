@@ -38,7 +38,10 @@ just all the coils lining up in the same direction"**
 - *Came out:* **empty space held; pressure untested.** Lined-up coils cost nothing and carry gapless ripples. A
   misaligned spot with no net turn smooths away, but a tangle (coils turning once round a point) is stuck, with a
   whole turn count and a core sized by the width dial. Two tangles pull or push as 1/d by sign. Miss: that is
-  charge-like, not gravity-like. The outward pressure needs a width cost the law doesn't fix.
+  charge-like, not gravity-like. The outward pressure needs a width cost the law doesn't fix. Follow-up (17:55, his
+  "try all three"; [4.4.29.5](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_5__gravity-from-energy/),
+  5 checks): every tangle thins the coils round it and is cheaper where coils are thin, so tangles draw each other in
+  regardless of sign, but only at short range, and a neutral crowd's field cancels.
 - *Known:* Volovik's superfluid vacuum (empty space as an ordered medium, particles as its excitations); Kleinert's
   defects as curvature and torsion; Verlinde's and Jacobson's gravity from crowds. The law's coils as the medium would
   be ours.
@@ -108,6 +111,10 @@ just all the coils lining up in the same direction"**
   clues, 100 suspects scored against each, a journal, and his one-two-crowd test planned for when he picks.
 - *Came out:* **open.** A first read: no suspect fits every clue; the coil family fits the probability clues and the
   crowd family fits the gravity clues.
+  First runs of his test with the law's coils: a flat crowd's pull is charge-like
+  ([4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/)); the tangles' energy
+  gives a pull that ignores sign but fades fast and cancels in a neutral crowd: mass without a field
+  ([4.4.29.5](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_5__gravity-from-energy/)). Still open.
 - *Known:* gravity from entropy or a crowd of degrees of freedom: Jacobson 1995, Verlinde 2011. The noun-hunt framing
   and the clue list are his.
 
