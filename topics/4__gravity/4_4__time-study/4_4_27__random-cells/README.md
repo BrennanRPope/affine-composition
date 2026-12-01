@@ -15,7 +15,7 @@ direction, and that random cells would avoid both. Brennan said to keep that lea
 I'm very interested to hear about the results of both"). Checks: [`checks.py`](checks.py) →
 [`checks_output.txt`](checks_output.txt), **7 of 7 pass** in about a second. Pictures: [`figures.py`](figures.py) →
 [`figures/`](figures/) rc1 to rc4 (about 20 s; numbers in [`results.json`](results.json)). Helpers:
-[`randomcells.py`](randomcells.py). Hashes: [`SHA256SUMS`](SHA256SUMS). Claims C57 and C58 in
+[`randomcells.py`](randomcells.py). Hashes: [`SHA256SUMS`](SHA256SUMS). Claims C58 and C59 in
 [CLAIMS.md](../../../../docs/CLAIMS.md). No Lean: everything here is a numerical check.
 
 ## The result first
@@ -107,7 +107,7 @@ crooked, and the crooks add up instead of cancelling. The local diamond rule is 
 | Links per cell grow with density (nonlocality) | Known (Moore 1988; Bombelli, Henson and Sorkin 2009) |
 | A wave operator on a causal set needs nonlocal sums | Known (Sorkin 2007; Benincasa and Dowker 2010; Aslanbeigi, Saravani and Sorkin 2014); the 2D retarded propagator as half the causal matrix (Johnston 2008) |
 | Growing a causal set one cell at a time | Known (Rideout and Sorkin 1999) |
-| The law's self-writing log on random cells: all-diamond rule freezes, smallest-diamond rule can't undo, a pairing undoes exactly with no frame but needs births and loses waves | New, as far as we found (C57, C58) |
+| The law's self-writing log on random cells: all-diamond rule freezes, smallest-diamond rule can't undo, a pairing undoes exactly with no frame but needs births and loses waves | New, as far as we found (C58, C59) |
 
 ## Open
 

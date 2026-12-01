@@ -11,6 +11,18 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"Is there a smooth difference at the end? Like where you're throwing no information away and it becomes an Navier
+Stokes"**, then **"how far it can go down smoothly"** (on a call, after the 3D run).
+- *Context:* *(guess)* the granularity dial (6.2.9) runs from the graphics fluid to Navier–Stokes, and the 3D run had
+  shown coarse views losing more than they drop; he wanted to know whether the fine end of the dial is reached smoothly
+  or with a jump.
+- *Tried:* [6.2.9.2](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/): Stam's fluid on ten
+  grids from 32² to 768² against fine Navier–Stokes, and out and back with no viscosity.
+- *Came out:* **held.** The gap closes smoothly with no kink or floor, reaching first order once the grid is finer than
+  the smallest swirls (claim C57). Two caveats: Navier–Stokes still keeps viscosity, so its end is not lossless (that
+  sits in the molecules underneath); and with no viscosity the approach after roll-up is smooth but slow.
+- *Known:* first-order convergence of semi-Lagrangian schemes (Staniforth and Côté 1991); the measured curve is ours.
+
 **"Is it reality's writer?"**, about the spinning twisted bubble (the Bartnik–McKinnon soliton), then **"Let's look for a
 writer by its signatures".**
 - *Context:* *(guess)* the append-only log raised the question of what writes it; the bubble came up as a striking
@@ -42,7 +54,7 @@ writer by its signatures".**
   and one free value per cell holds more than a black hole can (claim C53). Randomly placed cells avoid the frame and
   direction problems, which fits the second half of the hunch only if the placement has a deterministic cause. On
   [4.4.27](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/) random cells keep the law's exact undo with no
-  frame, but the log loses its waves there (C57, C58).
+  frame, but the log loses its waves there (C58, C59).
 - *Known:* discreteness at the Planck scale is a common working guess in quantum gravity (causal sets, loop gravity);
   the Lorentz problem of regular grids is known.
 
@@ -54,7 +66,7 @@ writer by its signatures".**
 - *Came out:* **held, at a price**, per 4.4.24: Rideout–Sorkin growth reads as a deterministic log seen from above (not
   reviewed on main yet). 4.4.27 found where such a cause would act: on random cells the log undoes exactly only through a
   one-to-one pairing, and some cells are births that no diamond writes, so their values must come in from outside
-  (claim C57). Whether a deterministic writer feeds them is untested.
+  (claim C58). Whether a deterministic writer feeds them is untested.
 - *Known:* Rideout and Sorkin 1999 (classical sequential growth); the deterministic reading is ours.
 
 **A smooth granularity dial for Navier–Stokes, not a switch ("I really hate the Switch idea").**

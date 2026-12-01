@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 15 at 1 (restates), 21 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 20 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 16 at 1 (restates), 21 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 21 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 23 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 24 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 33 known results read through the law, 6 not found in print, 5 unsure. 21 are bounds. Write-ups: 55 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 34 known results read through the law, 6 not found in print, 5 unsure. 21 are bounds. Write-ups: 56 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -133,8 +133,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C53 | checked result | 2 | ready | known, bound | The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its size needs ħ and G; a regular … | C28, C46, C52 |
 | C54 | checked result | 2 | ready | reframing, bound | In 3D turbulence (48³, out and back with no viscosity) the 2D squares rule fails: settings that drop little miss their … | C05, C51 |
 | C56 | checked result | 2 | ready | reframing, bound | Of eight traces a writer of the law's log would leave, the record shows its rules (a light cone, nothing erased off … | C27, C28, C29, C55 |
-| C57 | checked result | 2 | ready | new | On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly when each cell is written by the … | C27, C52, C53 |
-| C58 | checked result | 2 | ready | new, bound | On random cells the log's local rules fail and its waves are lost: making every small diamond obey the law freezes the … | C57 |
+| C58 | checked result | 2 | ready | new | On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly when each cell is written by the … | C27, C52, C53 |
+| C59 | checked result | 2 | ready | new, bound | On random cells the log's local rules fail and its waves are lost: making every small diamond obey the law freezes the … | C58 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -154,6 +154,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C48 | checked result | 2 | ready | reframing | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
+| C57 | checked result | 1 | ready | reframing | Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve … | C48 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -218,6 +219,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
             C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
+            C57 [checked result, reframing] Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -241,8 +243,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C24 [checked result, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
     C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
         C56 [checked result, reframing, bound] Of eight traces a writer of the law's log would leave, the record shows its rules (a …   (also uses C28, C29, C55)
-        C57 [checked result, new] On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly …   (also uses C52, C53)
-            C58 [checked result, new, bound] On random cells the log's local rules fail and its waves are lost: making every small …
+        C58 [checked result, new] On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly …   (also uses C52, C53)
+            C59 [checked result, new, bound] On random cells the log's local rules fail and its waves are lost: making every small …
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
         C52 [checked result, reframing] One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can …   (also uses C46)
         C53 [checked result, known, bound] The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its …   (also uses C46, C52)
@@ -785,7 +787,17 @@ Of eight traces a writer of the law's log would leave, the record shows its rule
 - **Uses:** C27, C28, C29, C55
 - **Sources and notes:** Count = volume and random sprinkling (Bombelli, Lee, Meyer and Sorkin 1987; Bombelli, Henson and Sorkin 2009); Bell 1964; CHSH 1969; one bit simulates the singlet (Toner and Bacon 2003); lattice dispersion (Taflove and Hagness 2005); photon-timing bound (Fermi LAT, Abdo et al. 2009); superdeterminism ('t Hooft 2016) not tested.
 
-### C57 · checked result · new
+### C57 · checked result · reframing
+
+Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve with no kink or floor, its rate climbing smoothly to first order (0.84 to 0.98) once the grid passes the smallest swirls; with no viscosity, after roll-up, it closes only like h^0.3 to h^0.5.
+
+- **Page:** [6.2.9.2-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/README.md) How far the graphics fluid refines smoothly toward Navier–Stokes (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py) (CI)
+- **Importance 1 (restates):** Base 1 (restates expected first-order convergence of a semi-Lagrangian scheme, measured to show the granularity dial of C48 reaches Navier–Stokes smoothly with no switch). *Hinges on:* Would rise to 2 if the slow inviscid rate after roll-up gets a reading through the law, or if a 3D or forced run shows a kink or floor.
+- **Uses:** C48
+- **Sources and notes:** Stam 1999; Staniforth and Côté 1991 and Falcone and Ferretti 1998 (semi-Lagrangian convergence); Brown and Minion 1995 (the shear-layer test)
+
+### C58 · checked result · new
 
 On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly when each cell is written by the law from one small diamond in a one-to-one pairing, which picks no frame (a boost leaves it unchanged), but some cells are written by no diamond and need values from outside (27% of middle cells at 1600 cells, falling with density).
 
@@ -795,14 +807,14 @@ On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exa
 - **Uses:** C27, C52, C53
 - **Sources and notes:** Random sprinkling and no preferred frame (Bombelli, Lee, Meyer and Sorkin 1987; Bombelli, Henson and Sorkin 2009); growing links (Moore 1988); sequential growth (Rideout and Sorkin 1999).
 
-### C58 · checked result · new · bound
+### C59 · checked result · new · bound
 
 On random cells the log's local rules fail and its waves are lost: making every small diamond obey the law freezes the log to a handful of free values (18 at 800 cells; grid 55), writing each cell from its smallest diamond cannot run backward, and the paired log written from a wave drifts away, its miss growing with time and with the number of cells.
 
 - **Page:** [4.4.27-O](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/README.md) Can the self-writing log run on randomly placed cells? (yes, by a one-to-one pairing that picks no frame, but values enter at births and waves are lost) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_27__random-cells/checks.py`](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (sharp edge: no local diamond rule is a wave equation on random cells, matching causal-set theory's need for nonlocal wave operators).
-- **Uses:** C57
+- **Uses:** C58
 - **Sources and notes:** Nonlocal causal-set wave operators (Sorkin 2007; Benincasa and Dowker 2010; Aslanbeigi, Saravani and Sorkin 2014; Johnston 2008).
 
 ## Positions
