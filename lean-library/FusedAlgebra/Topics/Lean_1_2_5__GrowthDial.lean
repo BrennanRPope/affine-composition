@@ -1,0 +1,150 @@
+/-
+  1.2.5 The growth dial
+  =====================
+
+  Companion: topics/1__dials/1_2_5__growth-dial/README.md, checks.py and figures.py.
+  Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. `grind` does the ring arithmetic.
+
+  Brennan (Dec 1, 2026): look at exponential growth, and at dials that show different functions as
+  you turn them; zero, one, infinity and time on one dial. The growth curve at dial k is
+  Z_k(t) = (1 + k·t)^(1/k): a line at k = 1, a polynomial of degree m at k = 1/m, e^t at k = 0, and a
+  curve that blows up in finite time for k < 0. What is proved here, over any commutative ring
+  (the wall statement over a field):
+
+    1. Geometry, one step (`stretch_about_wall`): every step of the law is a stretch about the wall
+       w = −1/k (k·w = −1) by the factor 1 + k·a. At k = 0 the factor is 1 and the step is a
+       translation (`translate_at_zero`): the centre has run off to infinity.
+    2. Dynamics, many steps (`wpow_from_wall`): n steps of the same a stretch the distance from the
+       wall by (1 + k·a)^n, which is compounding. At k = 0, n steps add n·a (`wpow_at_zero`): linear.
+    3. The curve's own clock (`clock_pow`, `periods_pow`): for k = 1/m, Z = (1 + k·t)^m, and
+       Z(s ∘ₖ t) = Z(s)·Z(t); n periods of a give Z(a)^n. Each curve is exponential in a clock
+       whose ticks combine by the law; only k = 0 is exponential in a clock whose ticks add.
+    4. The wall is where size reaches zero (`size_zero_at_wall`), or, on the blow-up side where
+       Z = 1/(1 + |k|t)^m, where size has no finite value (`no_size_at_wall`).
+    5. The rungs at t = 0 (`rung`): the n-th derivative of Z_k at 0 is ∏_{j<n} (1 − j·k). Every
+       rung is 1 at k = 0 (`rung_at_zero`, e^t); the line stops after its slope at k = 1
+       (`rung_line_stops`); at k = −1 the rungs are n! (`rung_at_neg_one`, the geometric series
+       1/(1 − t)). The same factor 1 − n·k is what one more derivative of the flow y′ = y^(1 − k)
+       brings down; that step is checked symbolically in checks.py, not here.
+
+  What is not proved here: real powers and limits (core Lean has no real numbers): the curve for
+  k not of the form ±1/m, e^t as the k → 0 limit, the continuous-compounding limit, the radius of
+  convergence, the flow itself and every numerical claim. Those are checked in checks.py.
+-/
+import FusedAlgebra.Lean_0_1__Base
+
+namespace GrowthDial
+
+open Lean.Grind
+open CircleOp
+
+set_option linter.unusedSectionVars false
+
+section Ring
+variable {R : Type} [CommRing R]
+
+/-- One step of the law is a stretch about the wall w (k·w = −1) by the factor 1 + k·a. -/
+theorem stretch_about_wall (k a x w : R) (hw : k * w = -1) :
+    circK k a x - w = (1 + k * a) * (x - w) := by
+  unfold circK
+  have h : (1 + k * a) * (x - w) = x - w + k * a * x - a * (k * w) := by grind
+  rw [h, hw]
+  grind
+
+/-- At k = 0 every step moves every point by the same amount a: a translation. -/
+theorem translate_at_zero (a x : R) : circK 0 a x - x = a := by
+  unfold circK; grind
+
+/-- n steps of a, measured from the wall, stretch by (1 + k·a)^n: compounding. -/
+theorem wpow_from_wall (k a w : R) (hw : k * w = -1) (n : Nat) :
+    wpow k a n - w = (1 + k * a) ^ n * (0 - w) := by
+  induction n with
+  | zero => simp only [wpow]; rw [Semiring.pow_zero]; grind
+  | succ n ih =>
+    simp only [wpow]
+    rw [circK_comm, stretch_about_wall k a _ w hw, ih, Semiring.pow_succ]
+    grind
+
+/-- The whole number n as an element of the ring: 1 + 1 + … + 1. -/
+def natR : Nat → R
+  | 0 => 0
+  | n + 1 => natR n + 1
+
+/-- At k = 0, n steps of a add up to n·a: the line. -/
+theorem wpow_at_zero (a : R) (n : Nat) : wpow 0 a n = natR n * a := by
+  induction n with
+  | zero => simp only [wpow, natR]; grind
+  | succ n ih => simp only [wpow, natR]; rw [ih]; unfold circK; grind
+
+/-- Powers spread over a product: (x·y)^m = x^m·y^m. -/
+theorem mul_pow' (x y : R) (m : Nat) : (x * y) ^ m = x ^ m * y ^ m := by
+  induction m with
+  | zero => rw [Semiring.pow_zero, Semiring.pow_zero, Semiring.pow_zero]; grind
+  | succ m ih => rw [Semiring.pow_succ, Semiring.pow_succ, Semiring.pow_succ, ih]; grind
+
+/-- The curve's own clock (k = 1/m, Z(t) = (1 + k·t)^m): Z(s ∘ₖ t) = Z(s)·Z(t). -/
+theorem clock_pow (k s t : R) (m : Nat) :
+    (1 + k * circK k s t) ^ m = (1 + k * s) ^ m * (1 + k * t) ^ m := by
+  rw [circK_lift, mul_pow']
+
+/-- n periods of a multiply the size by Z(a) each time: Z(a^(∘ₖ n)) = Z(a)^n. -/
+theorem periods_pow (k a : R) (m n : Nat) :
+    (1 + k * wpow k a n) ^ m = ((1 + k * a) ^ m) ^ n := by
+  rw [wpow_lift]
+  induction n with
+  | zero =>
+    rw [Semiring.pow_zero, Semiring.pow_zero]
+    induction m with
+    | zero => rw [Semiring.pow_zero]
+    | succ m ih => rw [Semiring.pow_succ, ih]; grind
+  | succ n ih => rw [Semiring.pow_succ, Semiring.pow_succ, mul_pow', ih]
+
+/-- At the wall the base 1 + k·w is 0, so the size (1 + k·w)^(m+1) is zero. -/
+theorem size_zero_at_wall (k w : R) (hw : k * w = -1) (m : Nat) :
+    (1 + k * w) ^ (m + 1) = 0 := by
+  have h : 1 + k * w = 0 := by rw [hw]; grind
+  rw [Semiring.pow_succ, h]
+  grind
+
+/-- ∏_{j<n} (1 − j·k): the n-th rung (derivative) of the growth curve at t = 0. -/
+def rung (k : R) : Nat → R
+  | 0 => 1
+  | n + 1 => rung k n * (1 - natR n * k)
+
+/-- n! as an element of the ring. -/
+def factR : Nat → R
+  | 0 => 1
+  | n + 1 => factR n * (natR n + 1)
+
+/-- At k = 0 every rung is 1: the Taylor series of e^t. -/
+theorem rung_at_zero (n : Nat) : rung (0 : R) n = 1 := by
+  induction n with
+  | zero => rfl
+  | succ n ih => simp only [rung]; rw [ih]; grind
+
+/-- At k = 1 the curve is the line 1 + t: every rung past the slope is 0. -/
+theorem rung_line_stops (n : Nat) : rung (1 : R) (n + 2) = 0 := by
+  induction n with
+  | zero => simp only [rung, natR]; grind
+  | succ n ih => simp only [rung] at ih ⊢; rw [ih]; grind
+
+/-- At k = −1 the rungs are n!: the geometric series 1/(1 − t) = 1 + t + t² + …. -/
+theorem rung_at_neg_one (n : Nat) : rung (-1 : R) n = factR n := by
+  induction n with
+  | zero => rfl
+  | succ n ih => simp only [rung, factR]; rw [ih]; grind
+
+end Ring
+
+section Field
+variable {K : Type} [Field K]
+
+/-- On the blow-up side the size is 1/(1 + k·t)^(m+1); at the wall no finite size exists. -/
+theorem no_size_at_wall (k w : K) (hw : k * w = -1) (m : Nat) (y : K) :
+    (1 + k * w) ^ (m + 1) * y ≠ 1 := by
+  rw [size_zero_at_wall k w hw m]
+  grind
+
+end Field
+
+end GrowthDial

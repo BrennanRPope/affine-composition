@@ -43,6 +43,11 @@ PASS fit 10a  at k = 0 the write rule is Fibonacci's: 1, 1, 2, 3, 5, 8, ...
 PASS fit 10b  at k = 1 the lift 1 + L multiplies, a(n) = a(n−1)·a(n−2), so 1 + L is 2^F: 2, 2, 4, 8, 32, 256, ...
 PASS fit 10c  every write reads back: the entry before is the way back of last ∘ next, so the whole log runs backward exactly
 PASS time  entry 10. Fibonacci, and the sequence 2^F, written by the law finished within 1 s
+PASS fit 11a  5% in twelve monthly slices, composed by the law at k = 1, is the bank's (1 + r/12)^12 − 1, exactly
+PASS fit 11b  monthly, daily and a million slices fall short of continuous growth e^r − 1 by a gap that shrinks: 1.09e-4, 3.60e-6, 1.31e-9
+PASS fit 11c  the gap is about r²e^r/(2N): within 0.3% at monthly, 0.01% at daily, 1e-7 at a million
+PASS fit 11d  at any dial k the slices close on (e^(k·r) − 1)/k (here k = −1/2, a million slices, to 1e-9): e^r − 1 is the k = 1 member of the growth dial's family (page 1.2.5)
+PASS time  entry 11. Compounding more often closes on e, k = 1 finished within 1 s
 PASS time  whole suite finished within 10 s wall clock
 
-46/46 checks pass
+51/51 checks pass

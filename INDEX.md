@@ -108,6 +108,7 @@ Folder: [topics/1__dials/](topics/1__dials/).
 | **1.2.2-O** | Where k moves (lead R4): a forgotten hidden state with one "on" level keeps the one-dial law; a geometric ladder or linear interference bends it onto the plane dial (Ali–Mikhail–Haq, Kosambi–Felsenstein); Haldane crowding is not a frozen hidden state. | [folder](topics/1__dials/1_2_2__where-k-moves/) |
 | **1.2.3-S** | The repetition dial: copies per element fall out of k (1/k cells); crowding between elements stays outside | [folder](topics/1__dials/1_2_3__repetition-dial/) |
 | **1.2.4-S** | Size weighting as a dial, and what the circle operation leaves over (the 54.5%) | [folder](topics/1__dials/1_2_4__size-dial-residual/) · [page](topics/1__dials/1_2_4__size-dial-residual/index.html) |
+| **1.2.5-S** | The growth dial: the law's weight (1 + k·t)^(1/k) as size in time, a line at k = 1, e^t at k = 0, blow-up for k < 0; zero, one, infinity and time on one dial; geometric and dynamic views meeting at the wall; compounding toward e (issue #20) | [folder](topics/1__dials/1_2_5__growth-dial/) |
 
 ### 1.3 Curvature dial d (plane law)
 
