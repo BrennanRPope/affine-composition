@@ -8,7 +8,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
 - **40 columns** in the map: 11 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (43 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 26 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **Claims (44 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 27 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the law down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (26):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (27):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -46,6 +46,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C44 (branch 4): Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) …
 - C45 (branch 4): Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations …
 - C46 (branch 4): The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large …
+- C47 (branch 4): A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -164,6 +165,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C44 | beyond the core pieces | (none) |
 | C45 | beyond the core pieces | (none) |
 | C46 | beyond the core pieces | (none) |
+| C47 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 

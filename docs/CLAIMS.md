@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 12 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 13 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 25 known results read through the law, 4 not found in print, 5 unsure. 16 are bounds. Write-ups: 43 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 26 known results read through the law, 4 not found in print, 5 unsure. 16 are bounds. Write-ups: 44 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -87,6 +87,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C44 | checked result | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
 | C45 | checked result | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
 | C46 | checked result | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
+| C47 | checked result | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -192,6 +193,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C43 [checked result, reframing, bound] Read as the slope of the e-folding time, the dial k measured on real growth turns: world …
     C44 [checked result, reframing] Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the …   (also uses C02)
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
+    C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -557,7 +559,7 @@ Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin
 
 ### C45 · checked result · reframing · bound
 
-Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the law at dial 2i and boosts at dial 2, with one complex lift e^(η+iθ); so the law gives 3 + 1 if its dial is single and complex, while 4 + 0 and 2 + 2 need two dials, and nothing yet forces one.
+Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the law at dial 2i and boosts at dial 2, with one complex lift e^(η+iθ); so the law gives 3 + 1 if its dial is single and complex, while 4 + 0 and 2 + 2 need two dials; the law alone does not force one (4.5.5.1 narrows it to three requirements).
 
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
@@ -571,6 +573,16 @@ The law adds no length unit to spin networks: Penrose's chances depend only on r
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
 - **Uses:** C04, C44
+
+### C47 · checked result · reframing
+
+A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and quaternion dials, only the complex one has axis motions that commute (one law per axis), one wall (one time, an arrow) and a turn (spin ½), giving 3 + 1; each of the three is a requirement held, not derived from the law.
+
+- **Page:** [4.5.5.1-O](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/README.md) Why only one complex dial? (write-up ready)
+- **Lean:** `OneDial.split_law_u`, `OneDial.split_law_v`, `OneDial.split_zero_divisor`, `OneDial.complex_size`, `OneDial.quat_ij_ne_ji`, `OneDial.quat_law_not_grouped`
+- **Checks:** [`topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py`](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py) (by hand)
+- **Uses:** C01, C23, C45
+- **Sources and notes:** Kugo and Townsend 1983, Sudbery 1984, Baez and Huerta 2010 (division algebras and spacetime dimension); Yaglom 1979 (planar number systems); Koecher 1957 and Vinberg 1963 (one time, convex cones); Tegmark 1997. New here is reading the three as requirements on the law's dial; the lead is why the motions keeping an axis compose by one law.
 
 ## Positions
 

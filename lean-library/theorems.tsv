@@ -2250,6 +2250,12 @@ FusedAlgebra.Topics.Lean_4_5_4__HoloGluing	HoloGluing.ptolemy	propext, Classical
 FusedAlgebra.Topics.Lean_4_5_4__HoloGluingField	HoloGluingField.flip_glue	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__HoloGluingField	HoloGluingField.gluing	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__HoloGluingField	HoloGluingField.shadow	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5_1__OneDial	OneDial.complex_size	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5_1__OneDial	OneDial.quat_ij_ne_ji	
+FusedAlgebra.Topics.Lean_4_5_5_1__OneDial	OneDial.quat_law_not_grouped	
+FusedAlgebra.Topics.Lean_4_5_5_1__OneDial	OneDial.split_law_u	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5_1__OneDial	OneDial.split_law_v	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5_1__OneDial	OneDial.split_zero_divisor	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.casimir_self	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.dim_lift	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.half_turn	propext, Classical.choice, Quot.sound

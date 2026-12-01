@@ -31,7 +31,9 @@ dial.
 [0.4.8](../../0__trunk/0_4_8__perspective-maps/README.md) was whether "one complex number" hides the choice of 3 + 1.
 Check B1 says what the choice is exactly: 3 + 1 is the only signature, in any dimension, whose rotations and boosts form
 one complex algebra; 4 + 0 and 2 + 2 are two real dials each. So the law gives 3 + 1 if its dial is single and complex.
-i is forced on [3.1.8](../../3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md); "single" is not derived. That is
+i is forced on [3.1.8](../../3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md); "single" is not derived here. The
+follow-up, [4.5.5.1](4_5_5_1__one-dial/README.md), narrows it to three requirements (and notes that 0.4.4's round 4 and
+round 21 had already picked one time direction). That is
 worth one more round, because it is a yes-or-no question about the law and it bears on the main goal. The distances
 half closes as a bound: angles are scale-free (B2), the law's own scale, its wall, lands on spin −½ where there are no
 states (B3), and every known programme (loop gravity, causal sets, 3D gravity) puts its length unit in by hand. The law
@@ -246,10 +248,10 @@ None of these derives the signature or the length unit; all take G as given.
 
 ## Open
 
-- **Why one dial?** The law gives 3 + 1 if its dial is single and complex. Is there a reason inside the law that the
-  symmetry of spacetime is one complex dial and not two real or two imaginary ones? A test: the two-dial worlds 4 + 0
-  and 2 + 2 have two independent walls on the sky; does anything on [0.4.9](../../0__trunk/0_4_9__conjugacy/README.md)
-  or the time pages rule a second wall out?
+- **Why one dial?** Taken up on [4.5.5.1](4_5_5_1__one-dial/README.md): "single and complex" is exactly one time and
+  three space directions, and it comes from three requirements (one law per axis, one wall, a turn about the axis), each
+  held on another page, none derived from the law alone. Still open there: why the motions that keep an axis compose by
+  one law.
 - **Penrose's experiment with boosts.** What replaces "move one unit" in SL(2, C)? The unitary representations are
   infinite-dimensional, so there is no unit to move. Lorentzian spin foams sidestep this with γ; we haven't tried.
 - **Composing chances.** We didn't test whether successive transfers compose by any law; only the single chance was
