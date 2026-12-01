@@ -20,7 +20,7 @@ writer by its signatures".**
   deterministic underneath), each checked against the law and known physics.
 - *Came out:* **the writer's rules show, its hand hides.** The record shows a speed limit and that nothing is erased
   except at the wall; an arrow and count = volume need an input; the order of writes, a Planck tick, a heat cost per
-  write and the dice can't be seen from inside (claims C54, C55). The speed-limit part bears on his "processing limit"
+  write and the dice can't be seen from inside (claims C55, C56). The speed-limit part bears on his "processing limit"
   hunch below, which stays untested as a claim about light.
 - *Known:* birth order as gauge is Rideout–Sorkin's discrete general covariance; heat only on erasure is Landauer and
   Bennett; a hidden signal that fakes Bell's odds is Toner–Bacon. The reading of the law's two properties (it commutes,

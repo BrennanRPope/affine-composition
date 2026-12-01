@@ -17,7 +17,7 @@ floating-point runs; about five seconds). Numbers in [`results.json`](results.js
 (core Lean, no mathlib) in
 [`Lean_4_4_26__WriterSignatures.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_26__WriterSignatures.lean)
 (7 theorems): birth order can't change what the scalar law writes, the matrix law's order can, the wall is the law's
-only eraser, and a local writer stays within Bell's bound. Claims C54 and C55 in
+only eraser, and a local writer stays within Bell's bound. Claims C55 and C56 in
 [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The result first
@@ -224,7 +224,7 @@ caution that the append-only universe is a hypothesis (C25).
 | One bit of communication simulates the singlet exactly | known (Toner and Bacon 2003) | S7 |
 | A lattice wave equation slows short waves by direction (numerical dispersion); at Courant 1 in 1+1 there is none | known (numerical analysis; Taflove and Hagness for the FDTD case) | S8 |
 | Lorentz violation from Planck-scale discreteness is bounded by photon timing from GRB 090510 | known (Abdo et al. 2009) | S8 |
-| The writer's order hidden by the law's own commutativity, its cost hidden by the law's undo, both failing exactly at the wall and in the matrix law; the scorecard as one reading ("rules show, hand hides"); the lead that a hidden writer must stop commuting to be quantum | new here, as a framing of the known pieces | C54, C55 |
+| The writer's order hidden by the law's own commutativity, its cost hidden by the law's undo, both failing exactly at the wall and in the matrix law; the scorecard as one reading ("rules show, hand hides"); the lead that a hidden writer must stop commuting to be quantum | new here, as a framing of the known pieces | C55, C56 |
 
 ## Sources
 
