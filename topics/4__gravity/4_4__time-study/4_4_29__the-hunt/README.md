@@ -521,6 +521,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **22:50.** Brennan, 22:35: "the whole jet ... the whole enchilada"; 22:38, how strings map on; 22:40, chain it to the data ([4.4.29.23](4_4_29_23__whole-jet/README.md)). The operation's limit, the lift, fixes every order of the clock, and with rulers to match it is the exponential metric: equal to GR wherever the solar system and binary pulsars can see, apart in strong fields (no horizon, shadow 4.6% wider). Every rung above the lift adds 7″ to Mercury, so the tower stops at the lift. Frame sync on a chain has a plucked string's shapes and rings 1 : 2 : 3 only if a clock's rate carries momentum, which the Hulse–Taylor decay requires. Correction: a clock straight in U (g_tt = 1 − 2U) overshoots Mercury by a third (4/3), it doesn't miss by a third.
 
+**23:20.** Brennan, 23:09: "let's look at what the critics say"; 23:11: "Gravity might be able to perform a bulk operation" ([4.4.29.24](4_4_29_24__the-critics/README.md)). Kobakhidze's neutrons, COW and Visser miss us: our pull is an ordinary energy, conservative, no entropy. Verlinde 2016's galaxy tests miss us, but like GR we leave flat rotation curves to dark matter. Free fall, Nordtvedt, GW170817 and a Planck grain pass; a proton-size grain is ruled out. Gravity-mediated entanglement is open: one shared mode of the net entangles two masses fully when it rings and decoheres them when it relaxes. Mean-field gravity would be hurt by Page and Geilker (1981); we don't take it.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
