@@ -4,15 +4,54 @@
 
 This is the reviewer's way in. It lists what the theory stands on, each in one sentence, each labeled, each pointing to the exact Lean theorem or check script behind it and to the page where the work is told in full. It is kept small on purpose: the README's guiding principle is an idea, not a catalog, so a row goes here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. Brennan asked for this on Nov 30, 2026: "reviewability is king".
 
+## Core list: what matters most
+
+Rigor says how sure we are; importance says how much a row matters (Brennan, Dec 1, 2026). Each row carries a score from 0 to 3 under the written rule in [IMPORTANCE.md](IMPORTANCE.md): a base score from the guiding principle (a theory is a compression, so what counts is explaining something the law wasn't built for), plus one step up for a real lead on a famous problem, which Brennan added: "if we found something in a lead on a famous problem, it feels like that would be important." The score treats the sentence as if it holds; the rung beside it says how sure we are. These are the rows at 3, grouped by the problem they bear on, strongest rung first. A bound counts as much as a result: knowing where the law stops is part of the theory.
+
+**Time's arrow**
+
+| Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
+|---|---|---|---|---|---|
+| C27 | theorem | bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | Base 2 (sharp edge, group algebra) + famous-problem lift (time's arrow): the law alone gives no arrow, so any arrow must come from something added. | – |
+| C28 | theorem | result | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | Base 2 (the law's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. | Drops to 2 if the write speed as light speed stays a picture with no further use. |
+| C30 | theorem | bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | Base 2 (sharp edge: the dial never feeds back, and the write is its own mirror) + famous-problem lift (time's arrow): closes the evolving-dial route to an arrow. | – |
+| C35 | theorem | bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). | A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations. |
+| C25 | open | result | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | Base 3 if it holds: it would derive time's arrow from the law (entropy as how hard the record is to read back), which the law wasn't built for. | Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows. |
+
+**Why 3+1**
+
+| Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
+|---|---|---|---|---|---|
+| C23 | checked result | bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | Base 2 (sharp edge: the law allows every signature) + famous-problem lift (why 3+1): the law alone does not pick one time direction; readouts and mixing do. | Checked, not proved; a proof would not move the score, a counterexample would. |
+| C45 | checked result | bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | Base 2 (sharp edge: only so(3, 1) is one complex algebra; the law alone doesn't force a single complex dial) + famous-problem lift (why 3+1). | – |
+| C47 | checked result | result | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | Base 2 (a single complex dial is exactly 3 + 1, built on the known sl(2, C) = so(3, 1)) + famous-problem lift (why 3+1). | Rises to base 3 if the three requirements (commuting axis motions, one wall, a turn) come from the law instead of being held. |
+
+**Gravity and quantum gravity**
+
+| Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
+|---|---|---|---|---|---|
+| C13 | checked result | bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | Base 2 (sharp edge: a place-only dial can't curve 3D or 4D space) + famous-problem lift (gravity): says what the law must add to reach Einstein, a metric. | Hinges on the edge being checked, not proved; if a Lean proof shows a weaker addition suffices, the edge moves. |
+| C44 | checked result | result | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | Base 2 (Penrose's chance exact at every spin with sides shifted by ½; the law's link is the lift 1 + 2j) + famous-problem lift (quantum gravity: spin networks to distances). | Hinges on a literature check: if the exact formula is in print it stays a reframing; the law's part is one step of the lift. |
+| C46 | checked result | bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | Base 2 (sharp edge: the law adds no length unit to spin networks) + famous-problem lift (quantum gravity: where the Planck scale comes from). | – |
+| C26 | open | result | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | Base 3 if it holds: it would explain why the Newman–Janis shift works, a puzzle in gravity, from i being a dial setting. | Open: the page says the law does not explain it yet. |
+
+**Union-closed sets**
+
+| Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
+|---|---|---|---|---|---|
+| C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
+
+By importance: 6 at 0 (foundation), 14 at 1 (restates), 14 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 14 scores hinge on open work; each says how in its entry below.
+
 ## Headlines
 
 The few theorems to read first, all proved in Lean. The same list is [headlines.csv](headlines.csv), and the full table is [claims.csv](claims.csv); both open in Excel.
 
-- **C01** The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
-- **C02** The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b).
-- **C05** The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines gives the line of a ∘ₖ b, every one keeps the centre −1/k fixed, and the slope is 0 exactly at a = −1/k.
-- **C10** Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
-- **C12** In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = M/r, and full light bending forces γ = 1.
+- **C01** (importance 0) The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
+- **C02** (importance 0) The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b).
+- **C05** (importance 0) The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines gives the line of a ∘ₖ b, every one keeps the centre −1/k fixed, and the slope is 0 exactly at a = −1/k.
+- **C10** (importance 2) Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
+- **C12** (importance 1) In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = M/r, and full light bending forces γ = 1.
 
 ## The ladder
 
@@ -33,95 +72,95 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 ### 0 · [Trunk: the law](../topics/0__trunk/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C01 | theorem | ready | known | The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and … | – |
-| C02 | theorem | ready | known | The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b). | C01 |
-| C03 | theorem | ready | known | At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the k = 1 … | C01 |
-| C04 | theorem | ready | known | Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 the wall −1 has no way back, … | C01, C02 |
-| C05 | theorem | ready | known | The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines … | C01, C02, C04 |
-| C06 | theorem | ready | known | Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in the two orders, so for … | C05 |
-| C07 | theorem | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
-| C08 | theorem | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
-| C23 | checked result | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C01 | theorem | 0 | ready | known | The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and … | – |
+| C02 | theorem | 0 | ready | known | The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b). | C01 |
+| C03 | theorem | 0 | ready | known | At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the k = 1 … | C01 |
+| C04 | theorem | 0 | ready | known | Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 the wall −1 has no way back, … | C01, C02 |
+| C05 | theorem | 0 | ready | known | The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines … | C01, C02, C04 |
+| C06 | theorem | 0 | ready | known | Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in the two orders, so for … | C05 |
+| C07 | theorem | 2 | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
+| C08 | theorem | 1 | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
+| C23 | checked result | 3 | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
 
 ### 1 · [Dials](../topics/1__dials/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C19 | theorem | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
-| C20 | theorem | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
-| C40 | theorem | ready | reframing | Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n … | C01, C02, C04 |
-| C41 | checked result | ready | reframing, bound | The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) … | C40 |
-| C43 | checked result | ready | reframing, bound | Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to … | C40 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C19 | theorem | 1 | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
+| C20 | theorem | 1 | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
+| C40 | theorem | 2 | ready | reframing | Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n … | C01, C02, C04 |
+| C41 | checked result | 2 | ready | reframing, bound | The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) … | C40 |
+| C43 | checked result | 2 | ready | reframing, bound | Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to … | C40 |
 
 ### 2 · [Shapes](../topics/2__shapes/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C21 | theorem | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
-| C22 | position | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C21 | theorem | 1 | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
+| C22 | position | 1 | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
 
 ### 3 · [Quantum](../topics/3__quantum/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C15 | checked result | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
-| C14 | position | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C15 | checked result | 2 | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
+| C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
 
 ### 4 · [Gravity, spacetime, time](../topics/4__gravity/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C10 | theorem | ready | reframing | Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the … | C02, C07 |
-| C11 | theorem | ready | reframing | Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one … | C10 |
-| C12 | theorem | ready | reframing | In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = … | C04, C10 |
-| C27 | theorem | ready | known, bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | C01 |
-| C28 | theorem | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
-| C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
-| C30 | theorem | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
-| C31 | theorem | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
-| C35 | theorem | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | C01, C30 |
-| C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
-| C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
-| C44 | checked result | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
-| C45 | checked result | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
-| C46 | checked result | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
-| C47 | checked result | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
-| C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
-| C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C10 | theorem | 2 | ready | reframing | Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the … | C02, C07 |
+| C11 | theorem | 1 | ready | reframing | Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one … | C10 |
+| C12 | theorem | 1 | ready | reframing | In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = … | C04, C10 |
+| C27 | theorem | 3 | ready | known, bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | C01 |
+| C28 | theorem | 3 | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
+| C29 | theorem | 2 | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
+| C30 | theorem | 3 | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
+| C31 | theorem | 2 | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
+| C35 | theorem | 3 | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | C01, C30 |
+| C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
+| C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
+| C44 | checked result | 3 | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
+| C45 | checked result | 3 | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
+| C46 | checked result | 3 | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
+| C47 | checked result | 3 | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
+| C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
+| C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
 ### 5 · [Fields, matter, heat, flow](../topics/5__fields/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C16 | theorem | ready | reframing | A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and the Doppler factor obeys (D₁D₂)² … | C07, C10 |
-| C17 | theorem | ready | reframing | Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to … | C01, C04 |
-| C18 | theorem | ready | reframing | Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = 1 − s². | C01 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C16 | theorem | 2 | ready | reframing | A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and the Doppler factor obeys (D₁D₂)² … | C07, C10 |
+| C17 | theorem | 2 | ready | reframing | Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to … | C01, C04 |
+| C18 | theorem | 1 | ready | reframing | Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = 1 − s². | C01 |
 
 ### 6 · [Big open problems](../topics/6__big-problems/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C38 | checked result | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
-| C48 | checked result | ready | reframing | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
-| C49 | checked result | ready | known, bound | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
-| C50 | checked result | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
+| C48 | checked result | 2 | ready | reframing | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
+| C49 | checked result | 1 | ready | known, bound | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
+| C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C33 | theorem | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the law r ∘ₖ s; the … | C01 |
-| C34 | theorem | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
-| C39 | checked result | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's … | C33, C34 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C33 | theorem | 2 | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the law r ∘ₖ s; the … | C01 |
+| C34 | theorem | 1 | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
+| C39 | checked result | 1 | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
 
-| Id | Rung | Write-up | Novelty | Claim | Uses |
-|---|---|---|---|---|---|
-| C09 | theorem | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
-| C24 | checked result | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
+| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|---|
+| C09 | theorem | 1 | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
+| C24 | checked result | 2 | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
 
 No rows yet on: 8 Applied fields.
 
@@ -148,6 +187,11 @@ No rows yet on: 8 Applied fields.
 | kind | **position** | position: a reading or stance we hold that is not proved through the law; listed apart from the claims |
 | write-up | **ready** | the human page is finished enough to read as the account of the work |
 | write-up | **draft** | the page is still rough; the rung is unaffected (a Lean proof can be done before its page is) |
+| importance | **0** foundation | the law's own algebra; everything rests on it, it explains nothing beyond itself; the rule is [IMPORTANCE.md](IMPORTANCE.md) |
+| importance | **1** restates | one known fact in the law's notation, or a limit of one tool or one example; the rule is [IMPORTANCE.md](IMPORTANCE.md) |
+| importance | **2** unifies | joins facts known apart into one move, or marks a sharp edge of the law's reach; the rule is [IMPORTANCE.md](IMPORTANCE.md) |
+| importance | **3** core | explains something the law wasn't built for, or a real lead on a famous problem; the rule is [IMPORTANCE.md](IMPORTANCE.md) |
+| famous | a famous problem | the problem a row gives a real lead on, which lifts its score by one |
 
 A check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); *by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) is the page's status on the [tree](TREE.md), which covers more than this one row.
 
@@ -217,6 +261,7 @@ The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_comm`, `CircleOp.circK_assoc`, `CircleOp.circK_zero`
 - **Checks:** [`topics/0__trunk/0_1_3__operations-catalog/checks.py`](../topics/0__trunk/0_1_3__operations-catalog/checks.py) (CI)
+- **Importance 0 (foundation):** Foundation: the law's own algebra (a formal group law); everything rests on it, it explains nothing beyond itself.
 - **Sources and notes:** Multiplicative formal group law (Bochner 1946, Lazard 1955); at k = 1 the circle operation of ring theory (Perlis 1942, Jacobson 1945)
 
 ### C02 · theorem · known
@@ -225,6 +270,7 @@ The lift turns the law into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 +
 
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_lift`
+- **Importance 0 (foundation):** Foundation: the lift that turns the law into multiplication; most other rows are one use of it.
 - **Uses:** C01
 - **Sources and notes:** Same sources as C01
 
@@ -234,6 +280,7 @@ At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) �
 
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_weight_zero`, `CircleOp.circK_scale`
+- **Importance 0 (foundation):** Foundation: every nonzero dial is the k = 1 law in other units.
 - **Uses:** C01
 - **Sources and notes:** Rescaling of formal group laws; one curved and one flat one-parameter subgroup of the ax + b group
 
@@ -243,6 +290,7 @@ Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k)
 
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_wall`, `CircleOp.no_circInv_at_wall`, `CircleOp.circInv_circ`
+- **Importance 0 (foundation):** Foundation: the wall and the way back, the law's own algebra.
 - **Uses:** C01, C02
 - **Sources and notes:** Quasiregular elements and the adjoint group (Perlis 1942, Jacobson 1945)
 
@@ -253,6 +301,7 @@ The element a on dial k is the line y = mx + b with slope m = 1 + k·a and inter
 - **Page:** [0.7-S](../topics/0__trunk/0_7__slope-intercept/README.md) The law in the letters of y = mx + b, and its polar view (write-up ready)
 - **Lean:** `SlopeIntercept.lawMap_comp`, `SlopeIntercept.lawMap_fixes_wall`, `SlopeIntercept.slope_zero_iff`
 - **Checks:** [`topics/0__trunk/0_7__slope-intercept/checks.py`](../topics/0__trunk/0_7__slope-intercept/checks.py) (CI)
+- **Importance 0 (foundation):** Foundation: the law reread as lines y = mx + b sharing a centre.
 - **Uses:** C01, C02, C04
 - **Sources and notes:** The affine group of the line; maps sharing a centre are homotheties
 
@@ -263,6 +312,7 @@ Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b
 - **Page:** [0.7-S](../topics/0__trunk/0_7__slope-intercept/README.md) The law in the letters of y = mx + b, and its polar view (write-up ready)
 - **Lean:** `SlopeIntercept.order_gap_dials`
 - **Checks:** [`topics/0__trunk/0_7__slope-intercept/checks.py`](../topics/0__trunk/0_7__slope-intercept/checks.py) (CI)
+- **Importance 0 (foundation):** Foundation: lines on different dials don't commute; the law's own algebra, used by the signature rows.
 - **Uses:** C05
 - **Sources and notes:** Elementary affine geometry: affine maps commute exactly when they share a fixed point
 
@@ -272,6 +322,7 @@ The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ 
 
 - **Page:** [0.4.1-S](../topics/0__trunk/0_4_1__landscape/README.md) Landscape map of fused laws (write-up ready)
 - **Lean:** `LandscapeMap.assoc_num`, `LandscapeMap.assoc_den`, `SlopeIntercept.plane_law_as_map`, `LandscapeMap.units_num`, `LandscapeMap.units_den`, `LandscapeMap.discriminant`
+- **Importance 2 (unifies):** Base 2: one (k, d) plane holds rotations, shears and boosts, split by k² = 4d; known (Cayley–Klein, Yaglom).
 - **Uses:** C01, C05
 - **Sources and notes:** Coleman and McGuinness 1991 (rational formal group laws); Lie and Klein's one-parameter Möbius groups. The associativity theorems are cross-multiplied polynomial identities over the integers
 
@@ -282,6 +333,7 @@ On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, a
 - **Page:** [0.2.1-S](../topics/0__trunk/0_2_1__hyperoperation-ladder/README.md) The hyperoperation ladder, made complete (write-up ready)
 - **Lean:** `HyperLadder.lad_comm_iff`, `HyperLadder.lad_assoc_iff`, `HyperLadder.lad_identity_iff`, `HyperLadder.lad_left_dist_iff`, `HyperLadder.lad_right_dist_iff`
 - **Checks:** [`topics/0__trunk/0_2_1__hyperoperation-ladder/checks.py`](../topics/0__trunk/0_2_1__hyperoperation-ladder/checks.py) (CI)
+- **Importance 1 (restates):** Base 1: known facts about the hyperoperation ladder, organised; the root of the mult-add idea.
 - **Uses:** C01
 - **Sources and notes:** Goodstein 1947 ladder read through x ↦ 1 + x; each fact elementary, the complete formal statement is ours
 
@@ -291,6 +343,7 @@ At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of 
 
 - **Page:** [9.1.4-S](../topics/9__reviews/9_1_4__mathlib-map/README.md) Mathlib map: what Mathlib already has that is ours (write-up ready)
 - **Lean:** [`circK_one_eq_quasiregular_mul`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/CircleOperation.lean) (Mathlib), [`mem_jacobson_iff_wayBack`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/Jacobson.lean) (Mathlib)
+- **Importance 1 (restates):** Base 1: the Jacobson radical through quasiregularity, known ring theory in the law's notation.
 - **Uses:** C01, C04
 - **Sources and notes:** The Jacobson radical by quasiregularity is textbook ring theory; the Lean link to Mathlib is ours
 
@@ -300,6 +353,7 @@ Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘
 
 - **Page:** [4.1.1-S](../topics/4__gravity/4_1_1__relativity/README.md) Special relativity's velocity addition through the circle operation (Nov 25, 2026) (write-up ready)
 - **Lean:** `Relativity.dop_vel`, `Relativity.landscape_walls`
+- **Importance 2 (unifies):** Base 2: velocity addition, the light-speed limit (the walls) and the Doppler factor (the lift) in one move; known.
 - **Uses:** C02, C07
 - **Sources and notes:** Einstein 1905; the rapidity and Doppler readings are standard
 
@@ -309,6 +363,7 @@ Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 �
 
 - **Page:** [4.1.2-S](../topics/4__gravity/4_1_2__twisted-boosts/README.md) Twisted boosts: non-collinear boosts in the circle-operation picture (Nov 25, 2026) (write-up ready)
 - **Lean:** `TwistedBoosts.twist_half_angle`
+- **Importance 1 (restates):** Base 1: the Thomas–Wigner twist, known (Ungar's gyrovectors), read off the law's cross term.
 - **Uses:** C10
 - **Sources and notes:** Thomas precession and the Wigner rotation (Thomas 1926, Wigner 1939)
 
@@ -318,6 +373,7 @@ In Schwarzschild's metric the clock and radial-ruler deficits are circle inverse
 
 - **Page:** [4.2.1-S](../topics/4__gravity/4_2_1__general-relativity/README.md) General relativity through the circle operation (Nov 25, 2026) (write-up ready)
 - **Lean:** `GeneralRelativity.deficits_inverse`, `GeneralRelativity.full_bending_iff`
+- **Importance 1 (restates):** Base 1: the one known fact g_tt·g_rr = −1 read as law inverses; γ = 1 comes from the light-bending formula, not the law.
 - **Uses:** C04, C10
 - **Sources and notes:** Painlevé 1921, Gullstrand 1922, Hamilton and Lisle 2008 (the river model); the PPN parameter γ
 
@@ -327,6 +383,7 @@ A dial boost keeps the wave equation free of a cross term exactly when c²·d = 
 
 - **Page:** [5.1.1-S](../topics/5__fields/5_1_1__electromagnetism/README.md) Electromagnetism through the circle operation (Nov 25, 2026) (write-up ready)
 - **Lean:** `Electromagnetism.wave_cross_zero_iff`, `Electromagnetism.doppler_circ`
+- **Importance 2 (unifies):** Base 2: the wave equation's own symmetry picks the light-cone dial c²·d = −1, and Doppler factors compose by the law; known (Voigt, Lorentz).
 - **Uses:** C07, C10
 - **Sources and notes:** Standard special relativity of the wave equation; the dial reading is ours and makes no new prediction
 
@@ -336,6 +393,7 @@ Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on th
 
 - **Page:** [5.2.4-S](../topics/5__fields/5_2_4__dial-point-processes/README.md) Point processes on the dial (Nov 25, 2026) (write-up ready)
 - **Lean:** `DialPointProcesses.fold_append`, `DialPointProcesses.wall_absorbs`, `DialPointProcesses.fano_line`
+- **Importance 2 (unifies):** Base 2: fermion, Poisson and boson point processes as one dial k = −1, 0, +1; known (Shirai–Takahashi 2003), the page finds no further lead.
 - **Uses:** C01, C04
 - **Sources and notes:** Sugeno 1974 (λ-measures), Tsallis 1988 (q-algebra), Shirai and Takahashi 2003 (α-determinantal point processes), Morris 1982
 
@@ -345,6 +403,7 @@ Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) �
 
 - **Page:** [5.2.1-S](../topics/5__fields/5_2_1__thermodynamics/README.md) Thermodynamics (write-up ready)
 - **Lean:** `ThermoFused.curzon_ahlborn_half`
+- **Importance 1 (restates):** Base 1: engines in series multiply 1 − η, the law at k = −1; Curzon–Ahlborn as the half step is a nice picture of a root.
 - **Uses:** C01
 - **Sources and notes:** Curzon and Ahlborn 1975; the k = −1 reading is ours
 
@@ -354,6 +413,7 @@ With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points
 
 - **Page:** [1.4.6-S](../topics/1__dials/1_4_6__fractional-powerset-dials/README.md) The power set with one dial per element (Nov 25, 2026) (write-up ready)
 - **Lean:** `PowersetDials.half_dial`, `PowersetDials.partner_fixed_iff`
+- **Importance 1 (restates):** Base 1: √2 − 1 as the law's square root of 1 at k = 1; one line of algebra, reaches nothing outside its page.
 - **Uses:** C01
 - **Sources and notes:** Elementary; the power-set reading is ours
 
@@ -363,6 +423,7 @@ The law's dials halve the power set by joining but never by iteration: a dial ru
 
 - **Page:** [1.4.5-S](../topics/1__dials/1_4_5__fractional-powerset/README.md) Fractional power set: a dial between X and P(X) (Nov 25, 2026) (write-up ready)
 - **Lean:** `PowersetDials.no_iterate_half`, `FractionalPowerset.no_dyadic_dial`
+- **Importance 1 (restates):** Base 1 (bound, one example): no half-iterate of 2ⁿ under these conditions, a known kind of result (functional square roots).
 - **Uses:** C19
 - **Sources and notes:** The size obstruction under choice is standard (well-ordered sizes can't descend forever); without choice it goes away (Jech–Sochor; Karagila 2014) and building the dial there is an open lead. That the law's dials miss the iteration half is ours and elementary
 
@@ -373,6 +434,7 @@ In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whol
 - **Page:** [2.2.10-O](../topics/2__shapes/2_2_10__cube-simplex-sphere/README.md) Cube, simplex and sphere on one dial: what each step gives up (write-up ready)
 - **Lean:** `CubeSimplex.fold_cube`, `CubeSimplex.fold_simplex`, `CubeSimplex.either_unit`, `CubeSimplex.fold_either`
 - **Checks:** [`topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py`](../topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py) (CI)
+- **Importance 1 (restates):** Base 1: a new shape family, cube to simplex on one dial, but it explains nothing outside itself yet. *Hinges on:* Rises if the cube-to-simplex dial is used by another result.
 - **Uses:** C01
 - **Sources and notes:** The region itself is in 2.2.9; reading it as a cube-to-simplex dial was not found in print
 
@@ -383,6 +445,7 @@ The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a co
 - **Page:** [4.4.20-O](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log? (write-up ready)
 - **Lean:** `GrownHelix.undo_comp`, `GrownHelix.undo_unique`, `GrownHelix.fold_reverse_undo`, `GrownHelix.turn_rule_contains_undo`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge, group algebra) + famous-problem lift (time's arrow): the law alone gives no arrow, so any arrow must come from something added.
 - **Uses:** C01
 - **Sources and notes:** Loschmidt 1876 (reversible steps pick no direction); inverse of a product reversed (textbook group theory); a submonoid of a finite group is a subgroup. What is not proved: the climb's two arrows (they need real logarithms), and that no other part of the law supplies the missing bit (argued on 4.4.20, try 5).
 
@@ -393,6 +456,7 @@ The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i
 - **Page:** [4.4.20-O](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log? (write-up ready)
 - **Lean:** `GrownHelix.writes_mirror`, `GrownHelix.writes_prev_unique`, `GrownHelix.light_cone`, `GrownHelix.waves_solve`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (the law's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. *Hinges on:* Drops to 2 if the write speed as light speed stays a picture with no further use.
 - **Uses:** C01
 - **Sources and notes:** Reversible cellular automata (Fredkin; Toffoli and Margolus 1987); discrete d'Alembert solution of the 1+1 wave equation; Lieb and Robinson 1972 for the cone bound. What is not proved: that these products are all the solutions, that a change reaches the cone's edge, and the physical reading that light is the writing; c's value is a choice of units (4.4.20, try 8).
 
@@ -403,6 +467,7 @@ Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs lik
 - **Page:** [4.4.21-O](../topics/4__gravity/4_4__time-study/4_4_21__written-edge/README.md) Can the law give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers) (write-up ready)
 - **Lean:** `WrittenEdge.write_reads_back`, `WrittenEdge.narayana_reads_back`, `WrittenEdge.ownMirror_iff`, `WrittenEdge.narayana_not_mirror`, `WrittenEdge.count_rules`, `WrittenEdge.two_entry_mirror`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_21__written-edge/checks.py`](../topics/4__gravity/4_4__time-study/4_4_21__written-edge/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 1 (known reciprocal-polynomial test over a small family) + famous-problem lift (time's arrow): separates reading back from mirror symmetry.
 - **Uses:** C01
 - **Sources and notes:** Lamb and Roberts 1998 (time-reversal symmetry; a reversible linear map has a self-reciprocal characteristic polynomial); Narayana's cows sequence (OEIS A000930). The count and the palindrome rule over all integers are ours. What is not proved: that failing the test rules out every linear relabelling (standard linear algebra, not redone), and that the record shows its direction (forward one growing mode, backward two), which needs the roots of x³ − x² − 1 and stays a checked result on 4.4.21.
 
@@ -413,6 +478,7 @@ Written on whole maps y = mx + b, the self-writing log carries its own dial k = 
 - **Page:** [4.4.22-O](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/README.md) Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way) (write-up ready)
 - **Lean:** `WrittenDial.dial_mean`, `WrittenDial.dial_mean_maps`, `WrittenDial.same_dial`, `WrittenDial.slope_comp`, `WrittenDial.slope_of_write`, `WrittenDial.climb_runs_alone`, `WrittenDial.sandwich_mirror`, `WrittenDial.sandwich_mirror_maps`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge: the dial never feeds back, and the write is its own mirror) + famous-problem lift (time's arrow): closes the evolving-dial route to an arrow.
 - **Uses:** C01, C28
 - **Sources and notes:** Fixed point of a composed affine map (known; 1.5.5); slope is a homomorphism of the affine group (textbook); reversible cellular automata (Toffoli and Margolus 1987); a one-number dial gives at most Nordström's scalar gravity (4.2.2). What is not proved: the climb running alone is proved for the page's write, not for every rule made of compositions and undos (the induction is not written out); the flat and curved pictures and the one-sided rule's need for a mirror stay checked results on 4.4.22; two-way coupling would need a connection or the direction dial, untried.
 
@@ -423,6 +489,7 @@ No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combin
 - **Page:** [4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md) Does each derivative rung (velocity, acceleration, jerk, ...) climb one hyperoperation under a boost? (Dec 1, 2026) (write-up ready)
 - **Lean:** `DerivativeRungs.assoc_of_surj_hom`, `DerivativeRungs.no_high_rung`, `HyperLadder.lad_assoc_iff`
 - **Checks:** [`topics/4__gravity/4_1_4__derivative-rungs/checks.py`](../topics/4__gravity/4_1_4__derivative-rungs/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge): no derivative rung combines by power; settles the hope of higher hyperoperations in kinematics.
 - **Sources and notes:** Elementary (a homomorphic image of an associative operation is associative); the ladder's associativity theorem is on 0.2.1. Assumes the label reaches every value; the physics premise that boosts compose as a group is standard.
 
 ### C33 · theorem · reframing
@@ -432,6 +499,7 @@ On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one 
 - **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the law for differential equations (write-up ready)
 - **Lean:** `JetSolver.eps_corner`, `JetSolver.sample_hom`, `JetSolver.product_rule_step`, `JetSolver.rates_by_law`, `JetSolver.forward_reversed`, `JetSolver.law_inv_cancel`, `JetSolver.backward_is_law_inverse`, `JetSolver.symmetric_reversed`
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
+- **Importance 2 (unifies):** Base 2: explicit, implicit and symmetric time steps as moves of the law, with the symmetric one undone by running time back; known methods joined.
 - **Uses:** C01
 - **Sources and notes:** Finite differences and Newton's form (Boole 1860, Jordan 1939); dual numbers with ε² = kε and the time-scale product rule (Hilger 1988); adjoint and symmetric one-step methods (Hairer, Lubich and Wanner 2006); Crank and Nicolson 1947. Proved at order 1 only; the higher orders are checked in checks.py.
 
@@ -442,6 +510,7 @@ An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real ra
 - **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the law for differential equations (write-up ready)
 - **Lean:** `JetSolver.stable_iff`, `JetSolver.centred_on_wall`, `JetSolver.heat_top_calm`, `JetSolver.heat_top_wall`, `JetSolver.heat_top_edge`, `JetSolver.heat_top_blowup`
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
+- **Importance 1 (restates):** Base 1 (bound, one tool): the known forward-Euler limit, seen as an interval centred on the wall.
 - **Uses:** C01, C33
 - **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis). New here is only the reading: the stability region is centred on the law's wall. Proved for real rates; the complex disc (the oscillator) is checked in checks.py. Split on Dec 1, 2026: the k = 0 divergence is now C39.
 
@@ -452,6 +521,7 @@ A dial that pushes back gives time no direction: carrying values between dials a
 - **Page:** [4.4.23-O](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/README.md) Does a dial that pushes back give time a direction? (no, as in general relativity; and the law's two-way rule does not clump) (write-up ready)
 - **Lean:** `TwoWayDial.duality`, `TwoWayDial.undo_cancel`, `TwoWayDial.write_relation`, `TwoWayDial.reads_back`, `TwoWayDial.time_symmetric`, `TwoWayDial.fixed_dial_stays`, `TwoWayDial.fixed_dial_write`, `TwoWayDial.climb_feels_dial`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). *Hinges on:* A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations.
 - **Uses:** C01, C30
 - **Sources and notes:** Einstein's equations are time-symmetric and general relativity's arrow is a boundary condition (Past Hypothesis, Albert 2000; Weyl curvature hypothesis, Penrose 1979); gravitational clumping (Lynden-Bell and Wood 1968; Padmanabhan 1990); two-headed arrows (Carroll and Chen 2004; Barbour, Koslowski and Mercati 2014); reversible second-order rules (Toffoli and Margolus 1987). What is not proved: that the two halves are free waves at first order and that a smooth start does not clump (an exact limit check and a floating-point run on 4.4.23), and that the whole matrix slope runs alone on maps of the plane (textbook, checked); the carry (values kept, p = 0) is a choice the law does not make.
 
@@ -462,6 +532,7 @@ Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (
 - **Page:** [1.2.5-S](../topics/1__dials/1_2_5__growth-dial/README.md) The growth dial: exponential growth as one turn of the law's dial (write-up ready)
 - **Lean:** `GrowthDial.stretch_about_wall`, `GrowthDial.translate_at_zero`, `GrowthDial.wpow_from_wall`, `GrowthDial.wpow_at_zero`, `GrowthDial.clock_pow`, `GrowthDial.periods_pow`, `GrowthDial.size_zero_at_wall`, `GrowthDial.no_size_at_wall`, `GrowthDial.rung_at_zero`, `GrowthDial.rung_line_stops`, `GrowthDial.rung_at_neg_one`
 - **Checks:** [`topics/1__dials/1_2_5__growth-dial/checks.py`](../topics/1__dials/1_2_5__growth-dial/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2: line, polynomial, exponential and blow-up as one dial; known (Tsallis q-exponential, Box–Cox).
 - **Uses:** C01, C02, C04
 - **Sources and notes:** Tsallis 1988 (q-exponential, q = 1 − k); Box and Cox 1964; Nivanen, Le Méhauté and Wang 2003 and Borges 2004 (q-sum and q-product); homotheties of the line; Newton's binomial series. What is not proved: the curve for k not of the form ±1/m, the k → 0 limit and the flow dy/dt = y^(1 − k) need real numbers and are checked symbolically on 1.2.5.
 
@@ -476,6 +547,7 @@ A dial that varies only by place cannot give non-constant curvature in 3D or 4D 
 - **Page:** [4.2.2-S](../topics/4__gravity/4_2_2__gr-bridges/README.md) Curved space from the circle operation: four bridges to Einstein (write-up ready)
 - **Lean:** `GRBridges.sand_assoc`
 - **Checks:** [`topics/4__gravity/4_2_2__gr-bridges/checks.py`](../topics/4__gravity/4_2_2__gr-bridges/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge: a place-only dial can't curve 3D or 4D space) + famous-problem lift (gravity): says what the law must add to reach Einstein, a metric. *Hinges on:* Hinges on the edge being checked, not proved; if a Lean proof shows a weaker addition suffices, the edge moves.
 - **Uses:** C05, C12
 - **Sources and notes:** Schur's theorem; Jacobson 1995, teleparallel gravity, Lovelock 1971, Deser 1970. The Lean theorem covers only the matrix sandwich law the page uses
 
@@ -486,6 +558,7 @@ One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerbo
 - **Page:** [3.1.2-S](../topics/3__quantum/3_1__why-i/3_1_2__checkerboard/README.md) Feynman's checkerboard and Kac's telegraph as one weighted-circle chain (write-up ready)
 - **Lean:** `Checkerboard.circ_chain`
 - **Checks:** [`topics/3__quantum/3_1__why-i/3_1_2__checkerboard/checks.py`](../topics/3__quantum/3_1__why-i/3_1_2__checkerboard/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2: Feynman's checkerboard and Kac's telegraph walk as two settings of one chain; the link is known (Gaveau–Jacobson–Kac–Schulman 1984).
 - **Uses:** C02
 - **Sources and notes:** Gaveau, Jacobson, Kac and Schulman 1984 link the two; the one-chain identity is ours. The Lean theorem covers only the chain's lift
 
@@ -495,6 +568,7 @@ The law runs unchanged on matrices, number systems and tensors, and allows every
 
 - **Page:** [0.4.4-O](../topics/0__trunk/0_4_4__law-at-levels/README.md) The law at more levels: matrices, number systems, tensors (Nov 30, 2026) (write-up ready)
 - **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge: the law allows every signature) + famous-problem lift (why 3+1): the law alone does not pick one time direction; readouts and mixing do. *Hinges on:* Checked, not proved; a proof would not move the score, a counterexample would.
 - **Uses:** C05, C06, C07
 - **Sources and notes:** The Lorentz group as the symmetries of the dial diag(1, −1, −1, −1) is textbook; which pieces are new is not settled
 
@@ -504,6 +578,7 @@ Proofs through the law are not shorter: on six known results, the route through 
 
 - **Page:** [9.2.3-X](../topics/9__reviews/9_2_3__proof-complexity/README.md) Do proofs through the operation come out shorter than standard proofs? (write-up ready)
 - **Checks:** [`topics/9__reviews/9_2_3__proof-complexity/checks.py`](../topics/9__reviews/9_2_3__proof-complexity/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge): on six known results, proofs through the law were never shorter; answers a question every reviewer asks.
 - **Uses:** C01
 - **Sources and notes:** A negative result; all 17 proofs compile against Mathlib
 
@@ -514,6 +589,7 @@ In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung
 - **Page:** [4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md) Does each derivative rung (velocity, acceleration, jerk, ...) climb one hyperoperation under a boost? (Dec 1, 2026) (write-up ready)
 - **Lean:** `DerivativeRungs.time_stretch`, `DerivativeRungs.stretch_cocycle`
 - **Checks:** [`topics/4__gravity/4_1_4__derivative-rungs/checks.py`](../topics/4__gravity/4_1_4__derivative-rungs/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (bound, one example): lab rungs multiply-and-shift on no fixed dial; known kinematics.
 - **Uses:** C10
 - **Sources and notes:** Rindler 2006 (acceleration transformation, proper acceleration); Olver 1986 (prolongation to jets). Checked exactly to rung 5; Lean covers only the stretch w and its cocycle in Doppler factors.
 
@@ -523,6 +599,7 @@ On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric
 
 - **Page:** [6.8-O](../topics/6__big-problems/6_8__medium-problems-and-uses/README.md) Medium open problems and real-world uses: where the law fits, ranked, with four tried (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_8__medium-problems-and-uses/checks.py`](../topics/6__big-problems/6_8__medium-problems-and-uses/checks.py) (CI)
+- **Importance 3 (core):** Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). *Hinges on:* The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading.
 - **Uses:** C01, C02
 - **Sources and notes:** Frankl 1979 (conjecture); Gilmer 2022, Chase and Lovett 2022, Alweiss, Huang and Sellke 2022, Sawin 2022 (the (3 − √5)/2 bound and its entropy cause); Costa and Sadhu 2026 (best bound 0.38289). The bit settings and the GF(2) fact are elementary; new here is only the reading of the barrier as the law's equation.
 
@@ -532,6 +609,7 @@ At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example
 
 - **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the law for differential equations (write-up ready)
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
+- **Importance 1 (restates):** Base 1 (bound, one tool): Kovalevskaya's example shows the law's time step needs a finite space step.
 - **Uses:** C33, C34
 - **Sources and notes:** Divergence of the heat equation's formal power series (Kovalevskaya 1875). Split from C34 on Dec 1, 2026.
 
@@ -541,6 +619,7 @@ The geometric and dynamic views of the growth dial meet at the wall: one more de
 
 - **Page:** [1.2.5-S](../topics/1__dials/1_2_5__growth-dial/README.md) The growth dial: exponential growth as one turn of the law's dial (write-up ready)
 - **Checks:** [`topics/1__dials/1_2_5__growth-dial/checks.py`](../topics/1__dials/1_2_5__growth-dial/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge): the geometric and dynamic views meet at the wall, Taylor radius = time to the wall; known for this family.
 - **Uses:** C40
 - **Sources and notes:** Radius of convergence from the nearest singularity (Cauchy); the ODE y′ = yᵖ and its finite-time blow-up are textbook. New here is only the reading of the radius as the dial's wall.
 
@@ -550,6 +629,7 @@ Read as the slope of the e-folding time, the dial k measured on real growth turn
 
 - **Page:** [1.2.6-S](../topics/1__dials/1_2_6__real-growth-curves/README.md) Real growth curves on the growth dial: where they ride it, where they leave, and whether k turning explains it (write-up ready)
 - **Checks:** [`topics/1__dials/1_2_6__real-growth-curves/checks.py`](../topics/1__dials/1_2_6__real-growth-curves/checks.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_population.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_population.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_moore.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_moore.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge on real data): a turning k fits population but only ties Kapitza and foresaw nothing; answers 'does it predict?' honestly.
 - **Uses:** C40
 - **Sources and notes:** von Foerster, Mora and Amiot 1960 (hyperbolic population); Kapitza 1996 (Physics-Uspekhi 39, 57–71); Viboud, Simonsen and Chowell 2016 (the generalized-growth model, p = 1 − k); Moore 1965, 1975; data: UN, World Bank SP.POP.TOTL, Rupp's microprocessor trend data. New here is only the reading of k as dE/dt on real data and the score of a turning k against the known models.
 
@@ -560,6 +640,7 @@ Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Lean:** `SpinNetworks.dim_lift`, `SpinNetworks.casimir_self`, `SpinNetworks.length_sq`, `SpinNetworks.transfer_sum`, `SpinNetworks.transfer_geometry`, `SpinNetworks.half_turn`
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (Penrose's chance exact at every spin with sides shifted by ½; the law's link is the lift 1 + 2j) + famous-problem lift (quantum gravity: spin networks to distances). *Hinges on:* Hinges on a literature check: if the exact formula is in print it stays a reframing; the law's part is one step of the lift.
 - **Uses:** C01, C02
 - **Sources and notes:** Penrose 1971 (the large-spin limit); Racah 1942 and Edmonds 1957 (the 6j symbol with a ½ in it); Ponzano and Regge 1968 (lengths j + ½); Moussouris 1983, Major 1999. The closed form is a one-line rewrite and likely in print; the Lean proves the algebra, the equality with the 6j chance is checked for 240 triples.
 
@@ -569,6 +650,7 @@ Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i
 
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge: only so(3, 1) is one complex algebra; the law alone doesn't force a single complex dial) + famous-problem lift (why 3+1).
 - **Uses:** C01, C23
 - **Sources and notes:** Cartan 1914 and Knapp 2002 (real forms; so(3, 1) ≅ sl(2, C)); Penrose 1959 and Penrose and Rindler 1984 (Lorentz group on the sky, complex rapidity). The centroid computation runs for p + q ≤ 5; higher dimensions rest on the classification. New here is stating the isomorphism as the signature of a single complex dial.
 
@@ -578,6 +660,7 @@ The law adds no length unit to spin networks: Penrose's chances depend only on r
 
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (sharp edge: the law adds no length unit to spin networks) + famous-problem lift (quantum gravity: where the Planck scale comes from).
 - **Uses:** C04, C44
 
 ### C47 · checked result · reframing
@@ -587,6 +670,7 @@ A single complex dial is exactly one time and three space directions: of the rea
 - **Page:** [4.5.5.1-O](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/README.md) Why only one complex dial? (write-up ready)
 - **Lean:** `OneDial.split_law_u`, `OneDial.split_law_v`, `OneDial.split_zero_divisor`, `OneDial.complex_size`, `OneDial.quat_ij_ne_ji`, `OneDial.quat_law_not_grouped`
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py`](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py) (by hand)
+- **Importance 3 (core):** Base 2 (a single complex dial is exactly 3 + 1, built on the known sl(2, C) = so(3, 1)) + famous-problem lift (why 3+1). *Hinges on:* Rises to base 3 if the three requirements (commuting axis motions, one wall, a turn) come from the law instead of being held.
 - **Uses:** C01, C23, C45
 - **Sources and notes:** Kugo and Townsend 1983, Sudbery 1984, Baez and Huerta 2010 (division algebras and spacetime dimension); Yaglom 1979 (planar number systems); Koecher 1957 and Vinberg 1963 (one time, convex cones); Tegmark 1997. New here is reading the three as requirements on the law's dial; the lead is why the motions keeping an axis compose by one law.
 
@@ -597,6 +681,7 @@ Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burge
 - **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
 - **Lean:** `GranularityDial.interp_parabola`, `GranularityDial.interp_line`, `GranularityDial.kernel_total`, `GranularityDial.kernel_mean`, `GranularityDial.kernel_spread`, `GranularityDial.retention_compose`
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
+- **Importance 2 (unifies):** Base 2 (ties Stam's graphics solver to Navier–Stokes through the fluid lens, and a number comes out: the grain's viscosity C·U·h and the wall at the pixel; the mechanism, numerical viscosity, is known). *Hinges on:* Falls to 1 if the lens reading turns out to add nothing beyond implicit large-eddy simulation's known viscosity.
 - **Uses:** C03, C04
 - **Sources and notes:** Stam 1999 (stable fluids); Staniforth and Côté 1991 (semi-Lagrangian damping); Hopf 1950 and Cole 1951 (Burgers); Boris et al. 1992 and Grinstein, Margolin and Rider 2007 (implicit large-eddy simulation)
 
@@ -606,6 +691,7 @@ The grain is not one viscosity in 2D: graphics runs of a shear layer match Navie
 
 - **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
+- **Importance 1 (restates):** Base 1 (a limit of one tool: no single viscosity fits a coarse 2D run, and a per-vortex push restores energy but not shape).
 - **Uses:** C48
 - **Sources and notes:** Bell, Colella and Glaz 1989 (shear layer); Fedkiw, Stam and Jensen 2001 (vorticity confinement); Forster, Nelson and Stephen 1977, Yakhot and Orszag 1986, Germano et al. 1991 (scale flow of coefficients)
 
@@ -615,6 +701,7 @@ Farge and Schneider's coherent wavelet split, run as a granularity dial, is with
 
 - **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
+- **Importance 2 (unifies):** Base 2 (joins Farge and Schneider's coherent split, its drifting self-set threshold and the reversibility of each setting into one smooth dial; the split itself is known). *Hinges on:* Takes the time's-arrow step if back-to-start error is shown to follow what a setting drops as a rule, not on one laminar flow.
 - **Uses:** C48
 - **Sources and notes:** Farge, Schneider and Kevlahan 1999; Farge, Pellegrino and Schneider 2001; Farge and Schneider 2001 (coherent vortex simulation); Azzalini, Farge and Schneider 2005 (iterated threshold); Donoho and Johnstone 1994
 
@@ -631,6 +718,7 @@ One shared quarter turn J does the job of i for every Hamiltonian, and we read t
 - **Page:** [3.1.8-S](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md) Do rotations force quantum mechanics to use complex numbers? (Nov 26, 2026) (write-up ready)
 - **Lean:** `CircleOp.EnergyShift.A2_redundant`, `CircleOp.EnergyShift.J_comm_H`
 - **Checks:** [`topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py`](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1: one J for every Hamiltonian is known; reading it as a dial setting puts k = −i/ħ in rather than getting it out. No lift: not yet a lead on quantum theory. *Hinges on:* Rises to 3 (base 2 + quantum lift) if the setting k = −i/ħ is derived from the law instead of read in.
 - **Sources and notes:** Building blocks from Segal and Ashtekar–Magnon; the five-line proof was not found in print and needs an expert's check before it is called new
 
 ### C22 · position · new
@@ -642,6 +730,7 @@ For a spin spread evenly over the n-dimensional ℓp ball every zero of its fiel
 - **Page:** [2.2.5-O](../topics/2__shapes/2_2_5__shape-dial-survey/README.md) Shape-dial survey: which proved laws slide into one another (write-up ready)
 - **Lean:** [`rule_of_alternatesBelow`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/LeeYangCore.lean) (Mathlib)
 - **Checks:** [`topics/2__shapes/2_2_5__shape-dial-survey/checks.py`](../topics/2__shapes/2_2_5__shape-dial-survey/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1: the zeros rule is a hypothesis and the law reading is put in; no lead yet. *Hinges on:* Moves only if the rule n ≤ 1 + p² is proved and the law's region is what proves it.
 - **Sources and notes:** Built on Pólya, Laguerre, and Cartwright and Levinson; the rule itself was not found in print. The Lean theorem is conditional on named analytic inputs
 
 ## Open
@@ -654,6 +743,7 @@ Hypothesis: the universe is an append-only log of law steps, so information is n
 
 - **Page:** [4.4.19-O](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/README.md) Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py`](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py) (by hand)
+- **Importance 3 (core):** Base 3 if it holds: it would derive time's arrow from the law (entropy as how hard the record is to read back), which the law wasn't built for. *Hinges on:* Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows.
 - **Uses:** C04, C05, C27, C28, C29
 - **Sources and notes:** The checks pass on the pieces the law can test. The law alone gives no arrow, now proved (C27); the self-writing log and uneven memory are proved in C28 and C29. The hypothesis itself is about the universe and stays open. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
 
@@ -663,6 +753,7 @@ Open: shifting a non-spinning black hole's source along its axis by i·a (the Ne
 
 - **Page:** [4.2.4.4-O](../topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/README.md) The spinning river, and every idea of a frame (Nov 26, 2026) (write-up ready)
 - **Lean:** `CircleOp.SpinningRiver.kerr_radial_newton_plus_one`
+- **Importance 3 (core):** Base 3 if it holds: it would explain why the Newman–Janis shift works, a puzzle in gravity, from i being a dial setting. *Hinges on:* Open: the page says the law does not explain it yet.
 - **Uses:** C12
 - **Sources and notes:** Newman and Janis 1965; the field equations are checked to 50 digits, and Lean covers parts such as Carter's radial function
 
@@ -676,4 +767,4 @@ Open: shifting a non-spinning black hole's source along its axis by i·a (the Ne
 
 ## Adding a row, or moving one up
 
-Add a row to [claims.csv](claims.csv) only if the theory rests on it or it bounds the law; a fact that is true but explains nothing new stays on its page. Ids are permanent and never reused. Name the claims it uses (they must sit above it), the Lean theorems and checks behind it, and a source for anything known. Then run `python3 tools/claims.py`; CI runs it with `--check` and fails on a broken link or a stale page. A row moves up the ladder when its evidence does: an open row that gets a check becomes a checked result, a checked result that gets a Lean proof becomes a theorem, and a position that gets the Lean link it names becomes a theorem or a checked result (change its kind and its sentence). The id stays.
+Add a row to [claims.csv](claims.csv) only if the theory rests on it or it bounds the law; a fact that is true but explains nothing new stays on its page. Ids are permanent and never reused. Score its importance under [IMPORTANCE.md](IMPORTANCE.md), with a one-line reason that opens with its base score. Name the claims it uses (they must sit above it), the Lean theorems and checks behind it, and a source for anything known. Then run `python3 tools/claims.py`; CI runs it with `--check` and fails on a broken link or a stale page. A row moves up the ladder when its evidence does: an open row that gets a check becomes a checked result, a checked result that gets a Lean proof becomes a theorem, and a position that gets the Lean link it names becomes a theorem or a checked result (change its kind and its sentence). The id stays.
