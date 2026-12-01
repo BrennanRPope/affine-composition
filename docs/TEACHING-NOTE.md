@@ -41,6 +41,31 @@ memorise it.
    7.2.9 does exponential growth, the oscillator, heat and waves with this one move; a class can run
    [`jets.py`](../topics/7__pure-math/7_2_9__jet-solver/jets.py) in plain Python.
 
+## Beside the standard curriculum
+
+Brennan expects there will be alternative approaches to the standard curriculum. Several published ones already
+exist, and this note should sit beside them, not claim to be the first:
+
+- **Limits first** (the standard route, e.g. Stewart's *Calculus*): the derivative is a limit, finite steps come late
+  as Euler's method.
+- **Infinitesimals:** Keisler, *Elementary Calculus: An Infinitesimal Approach* (1976), on Robinson's nonstandard
+  analysis; and Thompson, *Calculus Made Easy* (1910), which works with "little bits" informally.
+- **Nilpotent infinitesimals:** Bell, *A Primer of Infinitesimal Analysis* (1998), with ε² = 0. That is this note's
+  jet at k = 0.
+- **Finite differences first:** Graham, Knuth and Patashnik, *Concrete Mathematics* (1994), ch. 2, a discrete calculus
+  with falling powers. That is this note's jet at k > 0.
+- **Several views of each idea:** Hughes-Hallett and others, *Calculus* (Harvard Calculus Consortium, 1994), the
+  "rule of four" (graphs, numbers, formulas, words).
+- **Steps and pictures in differential equations:** Blanchard, Devaney and Hall, *Differential Equations*, which teaches
+  slope fields and Euler's method alongside formulas.
+
+What this note adds is only a thread through them: the dial k slides one course between the finite-difference view
+(k > 0) and the infinitesimal view (k = 0), with compounding and the corner as the picture throughout. As a map onto
+the usual courses: lines and composition (algebra), percent and compounding (precalculus), the corner and the
+product rule (first-year calculus), stepping and stability (differential equations).
+
+**Open:** whether this is best as one extra unit inside the standard course or as a full alternative path. Not decided.
+
 ## When students ask "which method do I use?"
 
 Point them to the standard methods rather than a new list. The short map, with sources, is the "See this, do this"
