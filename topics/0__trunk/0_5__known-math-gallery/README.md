@@ -31,6 +31,7 @@ New entries slot in under their field; the numbers run on across sections.
 | Information and statistical physics | 4 Tsallis entropy | 8 averaging |
 | Optics and geometry | | 6 three lenses, 7 turns in 3D |
 | Everyday measurement | 9 Celsius to Fahrenheit (one dial) | 9 Celsius to Kelvin to Fahrenheit (two dials) |
+| Number sequences | 10 Fibonacci and 2^F, written by the law | |
 
 ## Fits as is
 
@@ -44,11 +45,13 @@ New entries slot in under their field; the numbers run on across sections.
 
 *Figure 2. Compound growth, at least one of two chances, and Tsallis entropy, each with the textbook answer and the law at its k.*
 
-**2. Compound growth, k = 1** (finance and growth). +10% then +20% is +32%; 5% a year for three years is 15.7625%; 20% off then 10% off is 28% off. The wall is −100%: once everything is lost, no later gain brings it back. Listed in the crawl map as row C13.
+**2. Compound growth, k = 1** (finance and growth). +10% then +20% is +32%; 5% a year for three years is 15.7625%; 20% off then 10% off is 28% off. The wall is −100%: once everything is lost, no later gain brings it back. Counted in percentage points the dial is k = 1/100 and 10 ∘ 20 = 32: the same step in other units, since k·(a ∘ₖ b) = (k·a) ∘₁ (k·b) (Lean: `CircleOp.circK_scale`, claim C03). Listed in the crawl map as row C13.
 
 **3. At least one of independent chances, k = −1** (probability). At least one six from two dice is 1/6 ∘₋₁ 1/6 = 11/36, and from four rolls it is 671/1296, just over a half (the Chevalier de Méré's problem, solved by Pascal and Fermat, 1654). The wall is 1: a certain event absorbs. Lean: `CircleOp.circK_either`, `CircleOp.wpow_neg_one`. Crawl map row C1.
 
 **4. Tsallis entropy of independent systems, k = 1 − q** (information and statistical physics). For two independent systems, S_q(A and B) = S_q(A) + S_q(B) + (1 − q)·S_q(A)·S_q(B) (Tsallis 1988). The test checks it exactly at q = 2 and q = 3; q = 1 is Shannon's entropy, where the law is plain adding. Here k is a free physical parameter, not ±1. Lean: `InformationFull.outer_shan_w`.
+
+**10. Fibonacci, and the sequence 2^F, written by the law** (number sequences). Write each new entry from the last two, next = last ∘ₖ the one before. At k = 0 that is Fibonacci's rule, 1, 1, 2, 3, 5, 8, ... At k = 1 the lift 1 + L multiplies instead, a(n) = a(n−1)·a(n−2), so 1 + L runs 2, 2, 4, 8, 32, 256, ..., which is 2 to the Fibonacci numbers (a known sequence). Every write reads back: the entry before is the way back of the last entry composed with the next, so the log runs backward exactly. This is the repo's write rule, the smallest self-writing log of the time study (claims C27 to C29; Lean: `WrittenEdge.write_reads_back`).
 
 ## Doesn't fit as is
 

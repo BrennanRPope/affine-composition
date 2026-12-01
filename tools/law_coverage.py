@@ -8,7 +8,9 @@ It works like code coverage. Each worked example is run under a tracer (sys.setp
 calls as they happen and records which pieces of the law they touch, from the calls' own values:
   - a call of the law (circ, law) at k = 0 exercises the flat dial; with an argument at -1/k it hits the wall;
     one that returns 0 from a nonzero input is a way back; the same pair in both orders is commutativity, both
-    groupings of three is associativity, and feeding a result back in with the same step is the law's power;
+    groupings of three is associativity, feeding a result back in with the same step is the law's power, writing
+    a new entry from the last result and an earlier one (next = last o_k old) is the write rule, and the same
+    step at two dials with every value scaled by the dials (k1 a1 = k2 a2, ...) is the units piece;
   - calls of the toolkit's named moves (law_inv, forward, the jet's D, S and solve, a line's as_line and stack,
     the two-dial law, the law on quaternions) count for the piece they implement, and stacking two lines whose
     dials (m - 1)/b differ is the two dials not commuting.
@@ -63,7 +65,7 @@ PIECES = [
     ("plane", "the two-dial law (a + b + k·ab)/(1 − d·ab)", "C07 C10"),
     ("levels", "the law on matrices, quaternions, tensors", "C23"),
     ("power", "repeating the law: its power, the first rung up", "C08"),
-    ("jets", "the step-k jet (ε² = k·ε) and the law as a time step", "C33 C34"),
+    ("jets", "the step-k jet (ε² = k·ε) and the law as a time step", "C33 C34 C36"),
     ("write", "the write rule next = last ∘ₖ old", "C27 C28 C29"),
 ]
 PIECE_IDS = [p[0] for p in PIECES]
@@ -125,6 +127,7 @@ class Probe:
         self.hits = set()
         self.ops = {}              # (op, k, key(x), key(y)) -> key(result), for direct law calls and jet products
         self.last = None           # (op, k, key(result), key(b)) of the previous law call, for the power
+        self.history = []          # (k, key(result)) of the recent law calls, for the write rule
         self.lines = {}            # op key -> example lines it was called from
 
     # -- naming ------------------------------------------------------------------------------------
@@ -239,6 +242,10 @@ class Probe:
             if None not in (ka, kb, kr) and _num(k):
                 if self.last == ("law", k, ka, kb):
                     self.hits.add("power")
+                past = [r for kk, r in self.history if kk == k]
+                if past and ka == past[-1] and kb in past[:-1] and ka != kb:
+                    self.hits.add("write")       # next = last o_k old: a log that writes itself from its own entries
+                self.history = (self.history + [(k, kr)])[-8:]
                 self.last = ("law", k, kr, kb)
                 self._record(("law", k, ka, kb), kr, line)
         elif name in ("forward", "backward"):
@@ -276,6 +283,13 @@ class Probe:
                 keys = [(op, k, a, b), (op, k, ab, c), (op, k, b, c), (op, k, a, bc)]
                 if bc is not None and keys[3] in ops and len({a, b, c}) > 1 and self._near(*keys):
                     self.hits.add("assoc")
+        laws = [(key, r) for key, r in ops.items() if key[0] == "law" and _num(key[1]) and key[1] != 0
+                and key[2][0] == key[3][0] == r[0] == "n"]
+        for (_, k1, x1, y1), r1 in laws:          # the same step in other units: k1 a1 = k2 a2, k1 b1 = k2 b2
+            for (_, k2, x2, y2), r2 in laws:
+                if k1 != k2 and all(_close(k1 * u[1], k2 * v[1]) for u, v in ((x1, x2), (y1, y2), (r1, r2))) \
+                        and self._near(("law", k1, x1, y1), ("law", k2, x2, y2)):
+                    self.hits.add("units")
         return set(self.hits)
 
 
@@ -757,7 +771,9 @@ def render_md(examples, claims, jet_rows, jet_steps):
     a("- **The tracer** (`sys.setprofile`) sees every Python call while an example runs. A call of the law (`circ`, "
       "`law`) is read by its values: k = 0 is the flat dial, an argument at −1/k is the wall, a result of 0 from a nonzero "
       "input is a way back, the same pair in both orders is commutativity, both groupings of three is associativity, "
-      "and a result fed back in with the same step is the law's power. Named moves (`law_inv`, `forward`, `backward`, "
+      "a result fed back in with the same step is the law's power, a new entry written from the last result and an "
+      "earlier one is the write rule, and the same step at two dials with every value scaled by the dials is the units "
+      "piece. Named moves (`law_inv`, `forward`, `backward`, "
       "`symmetric`, the jet's `D`, `S`, `solve`, a line's `as_line` and `stack`, `two_dial`, `lawq`) count for the "
       "piece they implement; stacking two lines whose dials (m − 1)/b differ is the two-dials gap; a jet product at "
       "step 0 is the flat dial, and dividing by a jet with a sample at 0 is the wall.")
@@ -822,6 +838,13 @@ def selftest():
     ]
     as_line = lambda a, k: (1 + k * a, a)
     cases.append(("lambda named by its variable", lambda: as_line(F(32), F(1, 40)), {"line", "lift"}))
+    cases.append(("units", lambda: (circ(F(10), F(20), F(1, 100)), circ(F(1, 10), F(1, 5), 1)), {"law", "units"}))
+
+    def log():                                  # a log that writes itself: next = last o_k the entry before
+        L = [F(1), F(2)]
+        for _ in range(4):
+            L.append(circ(L[-1], L[-2], 1))
+    cases.append(("write", log, {"law", "write"}))
     ok = True
     for name, fn, want in cases:
         got = run(fn)

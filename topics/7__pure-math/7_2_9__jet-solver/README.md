@@ -340,6 +340,7 @@ reads a symmetry off an equation and hands back the law's dial for it is the pie
 - The cone tank, transport, heat-kernel and plucked-string checks use the textbook set-ups named in the text; the heat
   kernel check is numerical (2·10⁻⁴), the transport and plucked-string checks are exact rationals.
 - `integrate` assumes the integrand is smooth on each piece; splits at kinks and jumps are chosen by hand.
+- Stability is proved in Lean for real rates (Dec 1, 2026, claim C34, `JetSolver.stable_iff`, `JetSolver.heat_top_wall`, `JetSolver.heat_top_edge`, `JetSolver.heat_top_blowup`, `JetSolver.heat_top_calm`): −2 ≤ kλ ≤ 0 is the interval centred on the wall, and the heat equation's top wiggle λ = −4/h² is erased at k = h²/4 and blows up past h²/2. The complex disc (the oscillator) and Kovalevskaya's divergence at k = 0 (claim C36) are checked numerically only.
 - The heat and wave checks use a periodic ring of cells. The heat convergence check (H2) and the oscillator drift (O5)
   are numerical; everything marked exact is checked with exact rationals.
 - The contest problems were read from the MIT Integration Bee 2013 qualifying-round answer sheet; a few were hard to

@@ -55,6 +55,8 @@ def entry_2():
     check("fit 2b  5% a year for three years is 15.7625%", chain([F(1,20)]*3, 1) == F(1261,8000))
     check("fit 2c  stacked discounts: 20% off then 10% off is 28% off", circ(F(-1,5), F(-1,10), 1) == F(-7,25))
     check("fit 2d  the wall: losing 100% can't be undone by any later gain", circ(F(-1), F(5), 1) == -1)
+    check("fit 2e  in percentage points the dial is k = 1/100 and 10 ∘ 20 = 32: the same step as 0.1 ∘₁ 0.2 = 0.32, in other units",
+          F(1, 100) * circ(F(10), F(20), F(1, 100)) == circ(F(1, 10), F(1, 5), 1) == F(8, 25))
     return results
 
 def entry_3():
@@ -174,7 +176,27 @@ def entry_9():
           and stack(half, half) == (F(49, 25), F(192, 5)))
     return results
 
-ENTRIES = [entry_1, entry_2, entry_3, entry_4, entry_5, entry_6, entry_7, entry_8, entry_9]
+def entry_10():
+    """10. Fibonacci, and the sequence 2^F, written by the law (field: number sequences)"""
+    results = []
+    check = lambda name, cond: results.append((name, bool(cond)))
+    def written(k, steps=8):                    # the write rule: next = last ∘ₖ the entry before it
+        log = [F(1), F(1)]
+        for _ in range(steps):
+            log.append(circ(log[-1], log[-2], k))
+        return log
+    fib = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
+    check("fit 10a  at k = 0 the write rule is Fibonacci's: 1, 1, 2, 3, 5, 8, ...", written(0) == fib)
+    check("fit 10b  at k = 1 the lift 1 + L multiplies, a(n) = a(n−1)·a(n−2), so 1 + L is 2^F: 2, 2, 4, 8, 32, 256, ...",
+          [1 + x for x in written(1)] == [2 ** f for f in fib])
+    log = written(1)
+    back = lambda a, k: -a / (1 + k * a)        # the way back
+    old = [circ(back(log[t], 1), log[t + 1], 1) for t in range(1, len(log) - 1)]
+    check("fit 10c  every write reads back: the entry before is the way back of last ∘ next, so the whole log runs backward exactly",
+          old == log[:-2])
+    return results
+
+ENTRIES = [entry_1, entry_2, entry_3, entry_4, entry_5, entry_6, entry_7, entry_8, entry_9, entry_10]
 
 def timed(fn):
     t = time.perf_counter(); res = fn(); return res, time.perf_counter() - t

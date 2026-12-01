@@ -9,6 +9,7 @@ PASS fit 2a  +10% then +20% is +32%
 PASS fit 2b  5% a year for three years is 15.7625%
 PASS fit 2c  stacked discounts: 20% off then 10% off is 28% off
 PASS fit 2d  the wall: losing 100% can't be undone by any later gain
+PASS fit 2e  in percentage points the dial is k = 1/100 and 10 ∘ 20 = 32: the same step as 0.1 ∘₁ 0.2 = 0.32, in other units
 PASS time  entry 2. Compound growth, k = 1 finished within 1 s
 PASS fit 3a  at least one six in two dice: 1/6 ∘₋₁ 1/6 = 11/36
 PASS fit 3b  de Méré: at least one six in four rolls = 671/1296 (just over a half)
@@ -38,6 +39,10 @@ PASS fit 9d  any scale that agrees with Celsius at −40 is on the same dial; sl
 PASS miss 9e (expected)  Kelvin then Fahrenheit is not Fahrenheit then Kelvin: the shifts differ by b₁b₂(k₁ − k₂)
 PASS miss 9f  repair: keep the whole pair (m, b) and stack it as (m₁m₂, m₁b₂ + b₁); 100 °C read both ways comes out right
 PASS time  entry 9. Temperature scales as y = mx + b: Celsius to Fahrenheit is the law at k = 1/40 finished within 1 s
+PASS fit 10a  at k = 0 the write rule is Fibonacci's: 1, 1, 2, 3, 5, 8, ...
+PASS fit 10b  at k = 1 the lift 1 + L multiplies, a(n) = a(n−1)·a(n−2), so 1 + L is 2^F: 2, 2, 4, 8, 32, 256, ...
+PASS fit 10c  every write reads back: the entry before is the way back of last ∘ next, so the whole log runs backward exactly
+PASS time  entry 10. Fibonacci, and the sequence 2^F, written by the law finished within 1 s
 PASS time  whole suite finished within 10 s wall clock
 
-41/41 checks pass
+46/46 checks pass

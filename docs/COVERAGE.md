@@ -6,29 +6,17 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 ## The numbers
 
-- **15 of 16 pieces** are exercised by at least one worked example (14 seen by the tracer, 1 only declared).
-- **38 columns** in the map: 9 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (35 rows in docs/claims.csv):** 15 worked (every core piece they rest on has an example; 3 of them only through a declared piece), 1 partly, 0 with no worked example, and 19 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
+- **39 columns** in the map: 10 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
+- **Claims (36 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 19 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the law down the side, worked examples across](coverage.svg)
 
 ## The gaps
 
-**Pieces no worked example exercises:**
-
-- `units`: every nonzero dial is k = 1 in other units (C03)
-
-**Pieces only declared, never seen by the tracer** (an example says it uses them, but writes the move inline):
-
-- `write`: the write rule next = last ∘ₖ old, declared by J10, J13, T5
-
-**Pieces with a single example:** `line` (G9); `twodials` (G9); `plane` (G5); `levels` (G7).
+**Pieces with a single example:** `units` (G2); `line` (G9); `twodials` (G9); `plane` (G5); `levels` (G7).
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
-
-**Claims, partly worked:** C03.
-
-**Claims, worked, partly by declaration:** C27, C28, C29.
 
 **Claims no worked example reaches (19):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
@@ -58,22 +46,22 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 
 | Piece | What it is | Claims | Examples using it |
 |---|---|---|---|
-| `law` | the law a ∘ₖ b = a + b + k·ab | C01 | G1, G2, G3, G4, G5, G6, G7, G8, G9, J2, J5, S3 |
+| `law` | the law a ∘ₖ b = a + b + k·ab | C01 | G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, J2, J5, S3 |
 | `identity` | 0 does nothing (the identity) | C01 | G1, G3, J2, J5 |
 | `commute` | order doesn't matter on one dial | C01 | G7, J2 |
 | `assoc` | grouping doesn't matter | C01 | G8, J2, S9 |
 | `lift` | the lift m = 1 + k·a turns the law into multiplying | C02 | G1*, G9, J6, J8, J13*, S7, T3, T5* |
-| `flat` | k = 0 is plain adding | C03 | J2, J4, J7, J9, J10*, J11, J12, J13*, S2, S3, S4, S5, S7, S9, S11, T1, T2, T4, T5*, T7, T8, T9, T10 |
-| `units` | every nonzero dial is k = 1 in other units | C03 | **none** |
+| `flat` | k = 0 is plain adding | C03 | G10, J2, J4, J7, J9, J10*, J11, J12, J13*, S2, S3, S4, S5, S7, S9, S11, T1, T2, T4, T5*, T7, T8, T9, T10 |
+| `units` | every nonzero dial is k = 1 in other units | C03 | G2 |
 | `wall` | the wall −1/k absorbs | C04 | G1, G2, G3, J4, J8, J11, J12, S2, S4, T1, T4 |
 | `wayback` | the way back −a/(1 + k·a) | C04 | G9, J4, J6, J8, J9, J11, J12, S2, S3, S4, S7, S9, T1, T3, T4, T7, T8, T10 |
 | `line` | the element as the line y = mx + b, dial k = (m − 1)/b | C05 C30 | G9 |
 | `twodials` | two dials don't commute: gap b₁b₂(k₁ − k₂) | C06 | G9 |
 | `plane` | the two-dial law (a + b + k·ab)/(1 − d·ab) | C07 C10 | G5 |
 | `levels` | the law on matrices, quaternions, tensors | C23 | G7 |
-| `power` | repeating the law: its power, the first rung up | C08 | G2, G3, J5 |
-| `jets` | the step-k jet (ε² = k·ε) and the law as a time step | C33 C34 | J2, J3, J4, J5, J6, J7, J8, J9, J11, J12, S2, S3, S4, S5, S7, S9, S11, T1, T2, T3, T4, T6, T7, T8, T9, T10 |
-| `write` | the write rule next = last ∘ₖ old | C27 C28 C29 | J10*, J13*, T5* |
+| `power` | repeating the law: its power, the first rung up | C08 | G2, G3, G10, J5 |
+| `jets` | the step-k jet (ε² = k·ε) and the law as a time step | C33 C34 C36 | J2, J3, J4, J5, J6, J7, J8, J9, J11, J12, S2, S3, S4, S5, S7, S9, S11, T1, T2, T3, T4, T6, T7, T8, T9, T10 |
+| `write` | the write rule next = last ∘ₖ old | C27 C28 C29 | G10, J5, J10*, J13*, T5* |
 
 \* declared with `# uses:`, not seen by the tracer.
 
@@ -82,7 +70,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | Id | Example | Pieces |
 |---|---|---|
 | G1 | 1. Doppler and redshift stacking, k = 1 (1 + z multiplies) | law, identity, lift*, wall |
-| G2 | 2. Compound growth, k = 1 | law, wall, power |
+| G2 | 2. Compound growth, k = 1 | law, units, wall, power |
 | G3 | 3. At least one of independent chances, k = −1 | law, identity, wall, power |
 | G4 | 4. Tsallis entropy of independent systems, k = 1 − q (Tsallis 1988) | law |
 | G5 | 5. Relativistic velocity addition (speeds in units of c) | law, plane |
@@ -90,10 +78,11 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | G7 | 7. Turns in 3D (unit quaternions), where order matters | law, commute, levels |
 | G8 | 8. Averaging | law, assoc |
 | G9 | 9. Temperature scales as y = mx + b: Celsius to Fahrenheit is the law at k = 1/40 | law, lift, wayback, line, twodials |
+| G10 | 10. Fibonacci, and the sequence 2^F, written by the law | law, flat, power, write |
 | J2 | Step 2: the number (a jet), and its corner (checks J1a, J1b, J1c, J2c, J2d, J3a, J3b, J3c) | law, identity, commute, assoc, flat, jets |
 | J3 | Step 3: the rate, the sum back, and the power rule made exact (checks J2a, J2b) | jets |
 | J4 | Step 4: dividing, and the wall (checks J4a, J4b, J4c, J5) | flat, wall, wayback, jets |
-| J5 | Step 5: exponential growth, one solver, two settings (checks E1a, E1b, E1c, E1d) | law, identity, power, jets |
+| J5 | Step 5: exponential growth, one solver, two settings (checks E1a, E1b, E1c, E1d) | law, identity, power, jets, write |
 | J6 | Step 6: the harmonic oscillator, and the miss that taught the most (checks O1, O2a, O2b, O2c, O2d, O3, O4a, O4b, O4c, O4d, O5) | lift, wayback, jets |
 | J7 | Step 7: a nonlinear equation, where the textbook needs a trick (checks N1, N2, N3) | flat, jets |
 | J8 | Step 8: the heat equation, and stability as the wall (checks H1, H2, H3a, H3b, H3c) | lift, wall, wayback, jets |
@@ -126,7 +115,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 |---|---|---|
 | C01 | worked | law, identity, commute, assoc |
 | C02 | worked | lift |
-| C03 | partly worked | flat, units |
+| C03 | worked | flat, units |
 | C04 | worked | wall, wayback |
 | C05 | worked | line |
 | C06 | worked | twodials |
@@ -148,9 +137,9 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C22 | beyond the core pieces | (none) |
 | C23 | worked | levels |
 | C24 | beyond the core pieces | (none) |
-| C27 | worked, partly by declaration | write |
-| C28 | worked, partly by declaration | write |
-| C29 | worked, partly by declaration | write |
+| C27 | worked | write |
+| C28 | worked | write |
+| C29 | worked | write |
 | C30 | worked | line |
 | C25 | beyond the core pieces | (none) |
 | C26 | beyond the core pieces | (none) |
@@ -159,10 +148,11 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C33 | worked | jets |
 | C34 | worked | jets |
 | C35 | beyond the core pieces | (none) |
+| C36 | worked | jets |
 
 ## How it reads the examples
 
-- **The tracer** (`sys.setprofile`) sees every Python call while an example runs. A call of the law (`circ`, `law`) is read by its values: k = 0 is the flat dial, an argument at −1/k is the wall, a result of 0 from a nonzero input is a way back, the same pair in both orders is commutativity, both groupings of three is associativity, and a result fed back in with the same step is the law's power. Named moves (`law_inv`, `forward`, `backward`, `symmetric`, the jet's `D`, `S`, `solve`, a line's `as_line` and `stack`, `two_dial`, `lawq`) count for the piece they implement; stacking two lines whose dials (m − 1)/b differ is the two-dials gap; a jet product at step 0 is the flat dial, and dividing by a jet with a sample at 0 is the wall.
+- **The tracer** (`sys.setprofile`) sees every Python call while an example runs. A call of the law (`circ`, `law`) is read by its values: k = 0 is the flat dial, an argument at −1/k is the wall, a result of 0 from a nonzero input is a way back, the same pair in both orders is commutativity, both groupings of three is associativity, a result fed back in with the same step is the law's power, a new entry written from the last result and an earlier one is the write rule, and the same step at two dials with every value scaled by the dials is the units piece. Named moves (`law_inv`, `forward`, `backward`, `symmetric`, the jet's `D`, `S`, `solve`, a line's `as_line` and `stack`, `two_dial`, `lawq`) count for the piece they implement; stacking two lines whose dials (m − 1)/b differ is the two-dials gap; a jet product at step 0 is the flat dial, and dividing by a jet with a sample at 0 is the wall.
 - **The gallery** (0.5): each entry is one example. **The jet solver** (7.2.9): each check is traced on its own (the pieces used since the previous check), and checks are grouped by the README step that first names them. **The textbook side by side** (7.2.10): each check is traced on its own, with its helper `sbs.py`, and grouped by the chapter sections of its checks.py. **The teachers' note:** every table whose header has "Textbook" is read row by row; a row gets the pieces of the checks it points to ("Step 12", a check id, a link to a page whose checks are then traced too, or a Stewart section such as §3.4, matched to the 7.2.10 check for that section and, when a section has several, the one whose name shares the most words with the row). New rows, such as more side-by-sides from a textbook, are picked up on the next run.
 - **To add a source** or a named move, edit the lists at the top of `tools/law_coverage.py`.
 

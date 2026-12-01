@@ -20,12 +20,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 24 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 7 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 26 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 6 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 18 known results read through the law, 4 not found in print, 4 unsure. 10 are bounds. Write-ups: 35 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 19 known results read through the law, 4 not found in print, 4 unsure. 11 are bounds. Write-ups: 36 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -56,7 +56,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|
-| C21 | checked result | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
+| C21 | theorem | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
 | C22 | position | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
 
 ### 3 · [Quantum](../topics/3__quantum/)
@@ -97,7 +97,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | Id | Rung | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|
 | C33 | theorem | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the law r ∘ₖ s; the … | C01 |
-| C34 | checked result | ready | reframing, bound | With the law as the time step, an explicit step of y′ = λy is stable exactly when its lift 1 + kλ lies in the unit … | C01, C33 |
+| C34 | theorem | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
+| C36 | checked result | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
 
@@ -162,14 +163,15 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C18 [theorem, reframing] Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = …
     C19 [theorem, reframing] With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering …
         C20 [theorem, reframing, bound] The law's dials halve the power set by joining but never by iteration: a dial rule gives …
-    C21 [checked result, new] In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the …
+    C21 [theorem, new] In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the …
     C24 [checked result, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
     C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
     C33 [theorem, reframing] On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine …
-    C34 [checked result, reframing, bound] With the law as the time step, an explicit step of y′ = λy is stable exactly when its …   (also uses C33)
+        C36 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
+    C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
 ```
 
@@ -337,6 +339,16 @@ The law's dials halve the power set by joining but never by iteration: a dial ru
 - **Uses:** C19
 - **Sources and notes:** The size obstruction under choice is standard (well-ordered sizes can't descend forever); without choice it goes away (Jech–Sochor; Karagila 2014) and building the dial there is an open lead. That the law's dials miss the iteration half is ours and elementary
 
+### C21 · theorem · new
+
+In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's own dial runs from cube to simplex.
+
+- **Page:** [2.2.10-O](../topics/2__shapes/2_2_10__cube-simplex-sphere/README.md) Cube, simplex and sphere on one dial: what each step gives up (write-up ready)
+- **Lean:** `CubeSimplex.fold_cube`, `CubeSimplex.fold_simplex`, `CubeSimplex.either_unit`, `CubeSimplex.fold_either`
+- **Checks:** [`topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py`](../topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py) (CI)
+- **Uses:** C01
+- **Sources and notes:** The region itself is in 2.2.9; reading it as a cube-to-simplex dial was not found in print
+
 ### C27 · theorem · known · bound
 
 The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is unique; a log reversed with every entry undone folds to the undo of the original, in any semiring (so for matrices too); and on turns by fractions of a full turn, any set closed under composition holds an undo of each of its turns.
@@ -396,6 +408,16 @@ On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one 
 - **Uses:** C01
 - **Sources and notes:** Finite differences and Newton's form (Boole 1860, Jordan 1939); dual numbers with ε² = kε and the time-scale product rule (Hilger 1988); adjoint and symmetric one-step methods (Hairer, Lubich and Wanner 2006); Crank and Nicolson 1947. Proved at order 1 only; the higher orders are checked in checks.py.
 
+### C34 · theorem · reframing · bound
+
+An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 exactly when −2 ≤ kλ ≤ 0, the unit interval centred on the wall kλ = −1, so the heat equation's top wiggle (λ = −4/h²) is erased at k = h²/4, reaches −1 at h²/2 and blows up past it.
+
+- **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the law for differential equations (write-up ready)
+- **Lean:** `JetSolver.stable_iff`, `JetSolver.centred_on_wall`, `JetSolver.heat_top_calm`, `JetSolver.heat_top_wall`, `JetSolver.heat_top_edge`, `JetSolver.heat_top_blowup`
+- **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
+- **Uses:** C01, C33
+- **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis). New here is only the reading: the stability region is centred on the law's wall. Proved for real rates; the complex disc (the oscillator) is checked in checks.py. Split on Dec 1, 2026: the k = 0 divergence is now C36.
+
 ### C35 · theorem · new · bound
 
 A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law with roles swapped gives a two-way rule that undoes exactly, returns the plain law on a uniform dial, and is its own time reverse with nothing undone or mirrored, as Einstein's equations are; started smooth it does not clump.
@@ -430,15 +452,6 @@ One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerbo
 - **Uses:** C02
 - **Sources and notes:** Gaveau, Jacobson, Kac and Schulman 1984 link the two; the one-chain identity is ours. The Lean theorem covers only the chain's lift
 
-### C21 · checked result · new
-
-In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's own dial runs from cube to simplex.
-
-- **Page:** [2.2.10-O](../topics/2__shapes/2_2_10__cube-simplex-sphere/README.md) Cube, simplex and sphere on one dial: what each step gives up (write-up ready)
-- **Checks:** [`topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py`](../topics/2__shapes/2_2_10__cube-simplex-sphere/checks.py) (CI)
-- **Uses:** C01
-- **Sources and notes:** The region itself is in 2.2.9; reading it as a cube-to-simplex dial was not found in print
-
 ### C23 · checked result · unsure · bound
 
 The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only the readouts and mixing pick a single time direction, (1, n).
@@ -467,14 +480,14 @@ In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung
 - **Uses:** C10
 - **Sources and notes:** Rindler 2006 (acceleration transformation, proper acceleration); Olver 1986 (prolongation to jets). Checked exactly to rung 5; Lean covers only the stretch w and its cocycle in Doppler factors.
 
-### C34 · checked result · reframing · bound
+### C36 · checked result · reframing · bound
 
-With the law as the time step, an explicit step of y′ = λy is stable exactly when its lift 1 + kλ lies in the unit disc centred on the wall kλ = −1, so the heat equation's top wiggle lands on the wall (is erased) at k = h²/4 and blows up past h²/2; and at k = 0 the heat equation's own time series can diverge (Kovalevskaya's example), so a finite space step is needed, not just tidier.
+At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's time step needs a finite space step to work, not just to be tidier.
 
 - **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the law for differential equations (write-up ready)
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
-- **Uses:** C01, C33
-- **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis); divergence of the heat equation's formal series (Kovalevskaya 1875). New here is only the reading: the stability disc is centred on the law's wall.
+- **Uses:** C33, C34
+- **Sources and notes:** Divergence of the heat equation's formal power series (Kovalevskaya 1875). Split from C34 on Dec 1, 2026.
 
 ## Positions
 
