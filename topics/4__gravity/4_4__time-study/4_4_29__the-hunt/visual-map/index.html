@@ -1,0 +1,161 @@
+<title>The Hunt, Pictured</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a partner's sketchbook of a hunt, clear and calm
+   IDEA a rope-maker's pattern sheet: the rope drawn first, then what it can tie
+   PICTURE a live field of paired coils; tap to tie a tangle and watch the coils swirl round it
+   COLOUR white ground, ink, red = stiff coil, blue = stretchy coil, green = the shared turn; board green/amber/grey
+   TYPE Sofia Sans Condensed 800 + Instrument Sans
+   LAYOUT title over full-width live rope; on a phone the rope sits right under the title, buttons below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#16181c,#eef0f3);--soft:light-dark(#5d6470,#a9b0bb);--line:light-dark(#e3e6ea,#2a2f36);--panel:light-dark(#f5f6f8,#171a1f);--red:light-dark(#cf4329,#ff7a5c);--blue:light-dark(#2a62c9,#7aa7ff);--green:light-dark(#2e8b62,#5fd09c);--amber:light-dark(#b9770e,#f2b544);--grey:light-dark(#8a919b,#7c838d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+p{margin:.4em 0 0;max-width:68ch}.lede{font-size:18px;color:var(--soft)}
+.fig{position:relative;height:clamp(300px,46vw,470px);border-radius:14px;background:var(--panel);margin-top:18px;touch-action:manipulation}
+.fig>canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:14px;cursor:pointer}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+button{font:600 15px "Instrument Sans",sans-serif;padding:10px 14px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--soft)}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--soft);margin-top:10px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cap{font-size:15px;margin-top:8px;min-height:3em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:18px}
+.card{background:var(--panel);border-radius:14px;padding:16px}
+.card svg{width:100%;height:auto;display:block}
+.card h3{font:600 17px "Instrument Sans",sans-serif;margin:10px 0 2px}
+.card p{font-size:15px;margin:0;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;margin-top:8px}
+.ok{background:color-mix(in srgb,var(--green) 16%,transparent);color:var(--green)}.miss{background:color-mix(in srgb,var(--amber) 18%,transparent);color:var(--amber)}
+.valley{grid-column:1/-1}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:18px}
+.col{border-top:6px solid;padding-top:10px}.col h3{font:600 18px "Instrument Sans",sans-serif;margin:0 0 6px}
+.col ul{margin:0;padding-left:18px}.col li{margin:6px 0;font-size:15px}
+.g{border-color:var(--green)}.a{border-color:var(--amber)}.o{border-color:var(--grey)}
+.kill{margin-top:20px;background:var(--panel);border-radius:14px;padding:16px}.kill ol{margin:6px 0 0;padding-left:20px}.kill li{margin:4px 0}
+.map{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
+.node{background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 14px;font-weight:600}
+.arrow{color:var(--soft);font-size:22px}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:14px}
+.br{border:1px dashed var(--grey);border-radius:10px;padding:10px 12px;font-size:15px}.br b{display:block}
+small{color:var(--soft)}
+</style>
+
+<section class="band"><div class="wrap">
+<h1>What we're hunting, drawn</h1>
+<p class="lede">Our suspect is a woven rope. Every point of space holds two little coils, a stiff one and a stretchy one, and each point shares a turn with its neighbours. Particles are the places where the rope is tangled.</p>
+<div class="fig" id="ropeFig"><canvas id="rope" aria-label="A field of paired coils; tap to tie a tangle"></canvas></div>
+<div class="ctl" id="ropeCtl">
+<button data-p="empty">Empty space</button><button data-p="one" aria-pressed="true">One tangle</button><button data-p="electron">An electron</button><button data-p="quark">A quark</button><button data-p="pair">Opposite pair</button>
+</div>
+<div class="key"><span><i class="sw" style="background:var(--red)"></i>stiff coil (hard to stretch)</span><span><i class="sw" style="background:var(--blue)"></i>stretchy coil (easy to stretch)</span><span><i class="sw" style="background:var(--green)"></i>shared turn between neighbours</span><span>shorter arrow = thinner coil</span></div>
+<p class="cap" id="ropeCap"></p>
+<small>Tap the rope to tie another tangle. The swirl is the whirlpool: walk once round a tangle and every coil turns all the way round once.</small>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+<h2>What the runs found</h2>
+<p>One picture per result. Green is a hit, amber a miss we kept.</p>
+<div class="grid">
+<div class="card valley" style="background:var(--bg)">
+<svg id="valley" viewBox="0 0 900 260" role="img" aria-label="Ball in a valley with an edge"></svg>
+<div class="ctl"><button id="kSmall">Small kick</button><button id="kBig">Kick just over the edge</button><button id="kReset">Reset</button></div>
+<h3>The happy valley (4.4.29.12)</h3>
+<p id="vCap">The electron sits at the bottom. Below the edge, no kick ever breaks it. Just above the edge it rattles around for a long time, then a piece slips out. The edge is energy, not a knot.</p>
+<span class="tag ok">valley: hit</span> <span class="tag miss">topological lock: miss</span>
+</div>
+<div class="card" style="background:var(--bg)"><svg viewBox="0 0 320 200" role="img" aria-label="Three cores in one shared bag">
+<ellipse cx="160" cy="100" rx="118" ry="82" fill="var(--blue)" opacity=".16"/><ellipse cx="160" cy="100" rx="78" ry="56" fill="var(--blue)" opacity=".18"/>
+<circle cx="125" cy="78" r="13" fill="var(--red)"/><circle cx="198" cy="92" r="13" fill="var(--red)"/><circle cx="148" cy="134" r="13" fill="var(--red)"/>
+<path d="M125 78 L198 92 L148 134Z" fill="none" stroke="var(--soft)" stroke-dasharray="4 4"/>
+<text x="160" y="190" text-anchor="middle" font-size="13" fill="var(--soft)">three cores, one shared stretchy bag</text></svg>
+<h3>A held electron (4.4.29.10)</h3><p>The stiff coil keeps three separate cores; the stretchy coil wraps them in one bag. Too close they push, too far they pull, so they settle at one size and stay three.</p><span class="tag ok">hit</span></div>
+<div class="card" style="background:var(--bg)"><svg viewBox="0 0 320 200" role="img" aria-label="The odd strand ends in the middle of a row">
+<g opacity=".35"><line x1="80" y1="60" x2="240" y2="140" stroke="var(--soft)"/><line x1="80" y1="140" x2="240" y2="60" stroke="var(--soft)"/><line x1="60" y1="100" x2="260" y2="100" stroke="var(--soft)"/></g>
+<line x1="70" y1="100" x2="250" y2="100" stroke="var(--ink)" stroke-width="2"/>
+<circle cx="70" cy="100" r="12" fill="var(--red)"/><circle cx="250" cy="100" r="12" fill="var(--red)"/><circle cx="160" cy="100" r="11" fill="var(--blue)"/>
+<text x="160" y="80" text-anchor="middle" font-size="13" fill="var(--ink)">odd strand</text>
+<text x="160" y="185" text-anchor="middle" font-size="13" fill="var(--soft)">faint lines: the row can point any way</text></svg>
+<h3>A quark (4.4.29.11)</h3><p>The odd strand always ends in the middle. But the row can point any way, so there aren't three separate colours. The uncharged strand falls apart, and the charge comes out 5/6, not 2/3.</p><span class="tag ok">quark ≠ electron: hit</span> <span class="tag miss">colour, charge: miss</span></div>
+<div class="card" style="background:var(--bg)"><svg viewBox="0 0 320 200" role="img" aria-label="A dip falling to zero width">
+<line x1="20" y1="50" x2="300" y2="50" stroke="var(--line)"/><text x="24" y="42" font-size="12" fill="var(--soft)">full width</text>
+<path d="M20 50 C110 50 125 50 140 90 C150 130 155 160 160 160 C165 160 170 130 180 90 C195 50 210 50 300 50" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<circle cx="160" cy="160" r="4" fill="var(--ink)"/><text x="170" y="175" font-size="12" fill="var(--ink)">width zero, a half turn</text>
+<text x="160" y="195" text-anchor="middle" font-size="13" fill="var(--soft)">a slice through any tangle looks like this</text></svg>
+<h3>Solitons again (4.4.29.9)</h3><p>A lone dip in the rope that travels without spreading. The deepest one is a slice through a tangle. The shallow ones are the same waves as our earlier soliton page. Not a coincidence, though partly just how waves work.</p><span class="tag ok">hit</span></div>
+<div class="card" style="background:var(--bg)"><svg viewBox="0 0 320 200" role="img" aria-label="Stretchy pulls, balance does nothing, stiff pushes">
+<g font-size="13" text-anchor="middle">
+<circle cx="40" cy="80" r="11" fill="var(--blue)"/><circle cx="80" cy="80" r="11" fill="var(--blue)"/><path d="M52 104 h16" stroke="var(--ink)" marker-end="url(#ah)"/><path d="M68 112 h-16" stroke="var(--ink)" marker-end="url(#ah)"/><text x="60" y="140" fill="var(--ink)">stretchy</text><text x="60" y="158" fill="var(--soft)">pull together</text>
+<circle cx="140" cy="80" r="11" fill="var(--soft)"/><circle cx="180" cy="80" r="11" fill="var(--soft)"/><text x="160" y="140" fill="var(--ink)">balanced</text><text x="160" y="158" fill="var(--soft)">no force</text>
+<circle cx="240" cy="80" r="11" fill="var(--red)"/><circle cx="280" cy="80" r="11" fill="var(--red)"/><path d="M252 108 h-22" stroke="var(--ink)" marker-end="url(#ah)"/><path d="M268 108 h22" stroke="var(--ink)" marker-end="url(#ah)"/><text x="260" y="140" fill="var(--ink)">stiff</text><text x="260" y="158" fill="var(--soft)">push apart</text></g>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs></svg>
+<h3>Stiff or stretchy rope (4.4.29.8)</h3><p>How easily the rope stretches decides whether two like tangles pull, push, or ignore each other. The held electron needs one of each.</p><span class="tag ok">hit</span></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+<h2>The board</h2>
+<div class="board">
+<div class="col g"><h3>Found</h3><ul><li>Charge is a whole number of turns that can't change smoothly</li><li>A qubit from the law's two dials</li><li>Mass is a tangle's energy; its size is set by how stretchy the rope is</li><li>Exactly the ribbon model's 15 particles</li><li>A held electron, three strands at one size</li><li>A quark told apart from an electron</li><li>A happy valley with an edge</li></ul></div>
+<div class="col a"><h3>Missed, kept</h3><ul><li>Gravity: tangles pull, but it fades fast and cancels (4.4.29.5)</li><li>No three colours in a flat crowd</li><li>Charge 5/6, not 2/3</li><li>The figure-eight orbit dies in the tangles' pull</li><li>No knot locks the electron shut</li><li>Second coil, shared turns and stiffness are added by hand</li></ul></div>
+<div class="col o"><h3>Open tests</h3><ul><li>Why the electron is stable anyway: kept turns, nothing lighter to decay into</li><li>Radioactivity: steady half-lives?</li><li>Gravity from heavy knots, in empty space and in a woven background</li><li>The quark in 3D: three colours?</li><li>Reading, writing and who's allowed to</li><li>Spin one half, generations, confinement</li></ul></div>
+</div>
+<div class="kill"><b>What would rule the rope out</b><ol><li>Heavy knots never pull each other as 1/r², adding up with count and mass</li><li>No three locked colours in 3D</li><li>No tangle needs two full turns to come back to itself (spin one half)</li><li>The charges −1, +2/3, −1/3 can't all come out together</li><li>Each particle needs its own hand-picked stiffness</li></ol></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+<h2>How it connects</h2>
+<div class="map"><span class="node">The law</span><span class="arrow">→</span><span class="node">Coils (at k = i)</span><span class="arrow">→</span><span class="node">The woven rope</span><span class="arrow">→</span><span class="node">Tangles</span><span class="arrow">→</span><span class="node">Particles</span></div>
+<div class="branches">
+<div class="br"><b>Gravity</b>Heavy knots, empty space vs woven background. Next.</div>
+<div class="br"><b>Colour</b>The quark's row in 3D: does it lock to one of three strands?</div>
+<div class="br"><b>Spin one half</b>Does any tangle need two full turns to come back?</div>
+<div class="br"><b>Reading and writing</b>The grid of operations, and which tangles may do which.</div>
+</div>
+<p><small>Built from the hunt pages 4.4.29.1 to 4.4.29.13 of Root Composition. Pictures are sketches of the runs, not the runs themselves.</small></p>
+</div></section>
+
+<script>{
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C=document.getElementById('rope'),F=document.getElementById('ropeFig'),cap=document.getElementById('ropeCap');
+const PRE={empty:{t:[],c:'Empty space: every coil the same width and lined up. Nothing to see, which is the point.'},
+one:{t:[[.5,.5,1,1]],c:'One tangle: walk round it and both coils turn all the way round once. Near the centre the stiff coil thins only in a small core; the stretchy one thins over a wide patch.'},
+electron:{t:[[.42,.4,1,1],[.58,.42,1,1],[.5,.62,1,1]],c:'An electron: three tangles held at one size. Three small stiff cores sit inside one wide stretchy dip.'},
+quark:{t:[[.36,.5,1,1],[.5,.5,0,1],[.64,.5,1,1]],c:'A quark: the middle strand turns only the stretchy coil. It always ends in the middle of the row.'},
+pair:{t:[[.38,.5,1,1],[.62,.5,-1,-1]],c:'Opposite tangles: their turns cancel far away. Brought together they wipe each other out.'}};
+let T=PRE.one.t.map(a=>a.slice()),phase=0;
+function draw(){const W=F.clientWidth,H=F.clientHeight,dpr=devicePixelRatio||1;C.width=W*dpr;C.height=H*dpr;const g=C.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+const step=W<520?30:38,nx=Math.floor(W/step),ny=Math.floor(H/step),ox=(W-(nx-1)*step)/2,oy=(H-(ny-1)*step)/2,red=css('--red'),blue=css('--blue'),green=css('--green');
+const field=(x,y)=>{let a1=phase,a2=phase*.8,w1=1,w2=1;for(const[tx,ty,n1,n2]of T){const dx=x-tx*W,dy=y-ty*H,r=Math.hypot(dx,dy),th=Math.atan2(dy,dx);a1+=n1*th;a2+=n2*th;if(n1)w1*=Math.tanh(r/(step*.55));if(n2)w2*=Math.tanh(r/(step*2.2))}return[a1,a2,w1,w2]};
+g.strokeStyle=green;g.globalAlpha=.35;g.lineWidth=1.5;g.beginPath();
+for(let i=0;i<nx;i++){g.moveTo(ox+i*step,oy);g.lineTo(ox+i*step,oy+(ny-1)*step)}for(let j=0;j<ny;j++){g.moveTo(ox,oy+j*step);g.lineTo(ox+(nx-1)*step,oy+j*step)}g.stroke();g.globalAlpha=1;
+for(let i=0;i<nx;i++)for(let j=0;j<ny;j++){const x=ox+i*step,y=oy+j*step,[a1,a2,w1,w2]=field(x,y);
+arrow(g,x,y,a1,step*.46*(.15+.85*w1),red,2.2);arrow(g,x,y,a2,step*.34*(.15+.85*w2),blue,1.8)}}
+function arrow(g,x,y,a,L,col,lw){const ex=x+L*Math.cos(a),ey=y+L*Math.sin(a);g.strokeStyle=col;g.fillStyle=col;g.lineWidth=lw;g.beginPath();g.moveTo(x,y);g.lineTo(ex,ey);g.stroke();
+const h=Math.min(5,L*.45);g.beginPath();g.moveTo(ex,ey);g.lineTo(ex-h*Math.cos(a-.5),ey-h*Math.sin(a-.5));g.lineTo(ex-h*Math.cos(a+.5),ey-h*Math.sin(a+.5));g.fill()}
+function setP(k){T=PRE[k].t.map(a=>a.slice());cap.textContent=PRE[k].c;document.querySelectorAll('#ropeCtl button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===k));draw()}
+document.getElementById('ropeCtl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setP(b.dataset.p)});
+C.addEventListener('click',e=>{const r=C.getBoundingClientRect();if(T.length>=6)T.shift();T.push([(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height,1,1]);cap.textContent='You tied a tangle. Each one makes every coil around it turn once.';draw()});
+const ro=new ResizeObserver(draw);ro.observe(F);setP('one');
+if(!reduce){let last=0;const tick=t=>{if(t-last>60){phase+=.03;draw();last=t}requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+/* happy valley */
+const S=document.getElementById('valley'),vcap=document.getElementById('vCap');const W=900;
+const edgeX=.82,yOf=x=>{const base=x<=edgeX?(1-Math.cos(Math.min(1,Math.abs(x-.4)/.42)*Math.PI))/2:1-(x-edgeX)*2.4;return 40+(1-base)*170};
+let bx=.4,vx=0,mode='rest',passes=0,escapeAt=0,timer=null;
+function vdraw(){let d='';for(let i=0;i<=200;i++){const x=i/200*1.1-.05;d+=(i?'L':'M')+(x/1.05*W+20).toFixed(1)+' '+yOf(x).toFixed(1)}
+const px=bx/1.05*W+20,py=yOf(bx)-14;
+S.innerHTML=`<path d="${d}" fill="none" stroke="${css('--ink')}" stroke-width="3"/><line x1="${edgeX/1.05*W+20}" y1="20" x2="${edgeX/1.05*W+20}" y2="240" stroke="${css('--amber')}" stroke-dasharray="6 6"/><text x="${edgeX/1.05*W+28}" y="30" font-size="15" fill="${css('--amber')}">the edge</text><text x="${.4/1.05*W+20}" y="245" font-size="15" text-anchor="middle" fill="${css('--soft')}">the electron, at rest</text><circle cx="${px}" cy="${py}" r="13" fill="${css('--blue')}"/>`}
+function run(kind){clearInterval(timer);bx=.4;passes=0;mode=kind;escapeAt=kind==='big'?3+Math.floor(Math.random()*4):-1;let dir=1,amp=kind==='small'?.22:.41,t=0;
+vcap.textContent=kind==='small'?'A small kick: it rattles back and forth inside the valley and never gets out.':'Just over the edge: it rattles around, missing the way out several times, then slips over. In the real run this wait was hundreds of time units, and different every time.';
+timer=setInterval(()=>{t+=.08;bx=.4+amp*Math.sin(t*1.2)*dir;if(Math.abs(Math.sin(t*1.2))>.995&&Math.sin(t*1.2)>0){passes++}
+if(kind==='big'&&passes>=escapeAt&&bx>.79){clearInterval(timer);let x=bx;timer=setInterval(()=>{x+=.012;bx=x;vdraw();if(x>1.04){clearInterval(timer);vcap.textContent='Out: one tangle has left the electron. That random wait before escaping is what a half-life looks like.'}},30)}
+if(kind==='small')amp=Math.max(.08,amp*.999);vdraw()},30)}
+document.getElementById('kSmall').onclick=()=>run('small');document.getElementById('kBig').onclick=()=>run('big');document.getElementById('kReset').onclick=()=>{clearInterval(timer);bx=.4;vdraw()};
+vdraw();
+}</script>

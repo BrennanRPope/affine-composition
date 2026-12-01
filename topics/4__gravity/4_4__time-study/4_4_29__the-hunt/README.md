@@ -6,7 +6,12 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 19:28; rewrite each session)
+## Where we are now (Dec 1, 2026, 19:40; rewrite each session)
+
+![The hunt at a glance: the chain from the law to particles, the open branches, and the board](figures/ob2_hunt_map.png)
+
+*Pictured (Brennan asked, 19:20, for help seeing it): a live version, with a rope you can tie tangles in and a valley
+you can kick, is [visual-map/index.html](visual-map/index.html).*
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **The suspect, defined** ([4.4.29.13](4_4_29_13__the-suspect/README.md)): **a woven rope, where every point holds two
@@ -422,6 +427,11 @@ stretchy, with a shared turn on each link, and particles are its tangles. The pa
 gap with the run that settles it, and five ways it could be ruled out. Queued against it: radioactivity, heavy-knot
 gravity (empty space and a woven background), the quark in 3D, and the read/write grid.
 
+**19:30–19:40.** Brennan: "it's a little difficult for me to visualize ... help me visualize what we're running into."
+Drew the hunt as a page ([visual-map/](visual-map/index.html)): the rope as a field of paired arrows you can tie
+tangles in, one picture per result, a valley to kick, the board and the chain from the law to particles. From now on
+each result comes with a picture.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -453,6 +463,7 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [candidates.csv](candidates.csv): the suspects, with clue scores (UTF-8)
 - [render.py](render.py): sorts the CSV into the table above
 - [figure.py](figure.py): the clue-grid picture
+- [visual-map/](visual-map/index.html): the hunt pictured (live page, and `map_figure.py` for the static map above)
 - [4_4_29_1__triple-helix/](4_4_29_1__triple-helix/README.md): the first suspect followed (4.4.29.1)
 - [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
 - [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the law (4.4.29.3)
