@@ -47,8 +47,8 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   it... flag it. Let's add it, but flag it." The rule: **a neighbour is a thread in the log, not a place. A meeting can
   leave a thread whose two ends move apart. Such a thread carries no trade or sync, so nothing is sent along it and
   gravity doesn't see it, but its two ends are one cell: reading either end settles both. A trade with an outsider
-  breaks it.** Why: without it the axioms stop at Bell's 2 (C70, Lean) and experiment passes it; with it the pair reaches
-  exactly 2√2 and sends nothing (C71), and the gravity results stand (C72). Chosen to match entanglement, not derived,
+  breaks it.** Why: without it the axioms stop at Bell's 2 (C71, Lean) and experiment passes it; with it the pair reaches
+  exactly 2√2 and sends nothing (C72), and the gravity results stand (C73). Chosen to match entanglement, not derived,
   so every use is a forced fit ([3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
   and its own rulers, synced as one frame; frames tend to agree with their neighbours. Nothing else is assumed: no length unit, no number of dimensions, no time direction, no
@@ -164,9 +164,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Slack and springs as the stretch: moving the net's points never curves space (4.4.29.20; Saint-Venant 1864, Lean).
 - Rate sync as the stretch: only differences between clocks are real, so syncing rates stretches cells by U², not U
   (4.4.29.21, Lean).
-- Entanglement from a shared start (common descent): stays at Bell's 2 (C70, Lean; 3.3.3).
+- Entanglement from a shared start (common descent): stays at Bell's 2 (C71, Lean; 3.3.3).
 - Long threads that sync or trade like short ones: they send messages faster than sync and change the field around a
-  mass by up to 31%; any leftover message on a long thread is a message (C72; 3.3.3).
+  mass by up to 31%; any leftover message on a long thread is a message (C73; 3.3.3).
 
 ## 7. Two kinds of force (a way to sort, not a claim)
 
