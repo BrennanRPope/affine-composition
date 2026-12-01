@@ -1,0 +1,17 @@
+[PASS] G1 a o_k x - w = (1 + k a)(x - w): every step stretches about the wall: 200 random k, a, x (Lean: GrowthDial.stretch_about_wall)
+[PASS] G2 k = 0: every point moves by a (translation); the wall runs off as 1/|k|: |wall| = 10, 1000, 1e+06 at k = 0.1, 0.001, 1e-6 (Lean: translate_at_zero)
+[PASS] G3 k = 1/m gives the m-cube (1 + t/m)^m: line, square, cube, ...: m = 1, 2, 3, 5 (the n slices of e on 0.3.1; the 1/k cells of 1.2.3)
+[PASS] G4 n-th rung of Z_k at 0 is prod_{j<n}(1 - j k), for symbolic k: k=1: [1.0, 1.0, 0.0, -0.0] (line); k=0: [1.0, 1.0, 1.0, 1.0] (e^t); k=-1: [1.0, 1.0, 2.0, 6.0, 24.0] = n! (Lean: rung_*)
+[PASS] D1 dZ/dt = Z^(1-k), Z(0) = 1 (symbolic k): k = 1: constant speed; k = 0: speed = size; k = -1: speed = size^2
+[PASS] D2 n steps: wpow - w = (1 + k a)^n (0 - w); at k = 0, n a: k = -0.8 ... 3, n up to 20 (Lean: wpow_from_wall, wpow_at_zero)
+[PASS] D3 (1 + r/N)^N - 1 -> e^r - 1, gap about r^2 e^r / (2N): r = 5%: gaps 1.09e-04, 3.60e-06, 1.31e-09 at N = 12, 365, 1e6
+[PASS] D4 slices of a at dial k -> (e^(ka) - 1)/k; at k = 0 every slicing gives a: k = -2 ... 2, N = 20000
+[PASS] D5 Z(s o_k t) = Z(s) Z(t) at every k; Z(s + t) = Z(s) Z(t) only at k = 0: plain-clock miss Z(1) - Z(1/2)^2 = 2.160, 0.184, 0.141, 0.191, 0.250 at k = -0.7 ... 1 (Lean: clock_pow)
+[PASS] M1 dynamics makes the geometric rungs: d^n y/dt^n = prod_{j<n}(1 - j k) y^(1 - n k): n = 1 ... 5, symbolic k
+[PASS] M2 Taylor radius at t = 0 equals the distance to the wall (k = 1/m: a polynomial, no limit): k=-1.0: 1.000 vs 1.000; k=-0.5: 2.000 vs 2.000; k=0.4: 2.501 vs 2.500; k=2.0: 0.500 vs 0.500
+[PASS] M3 at k = -1/2 the series matches at t = 1.5 and diverges at t = 2.5: error 0.0e+00 inside, partial sum 1.9e+22 outside
+[PASS] M4 Euler steps of y' = y are the law's power at dial h, and close on e: (1 + h)^(1/h) = 2.718146, e = 2.718282
+[PASS] R1 order-n decay is the dial at k = 1 - n; run-out time = wall: order 0: empties at t = 1; order 0.5: empties at t = 2; order 1: never empties; order 2: never empties
+[PASS] R2 population fit 1750-1960: k near -1, a wall this century; after 1970 the dial turns positive: k = -1.009, wall 2037.6, rms 2.3%; 2010 predicted 8.20 vs 6.92 bn; local k mean -1.06 to 1960, 0.23 to 1.48 since 1970
+
+15/15 checks pass

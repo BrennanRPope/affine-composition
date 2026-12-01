@@ -20,12 +20,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 26 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 7 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 8 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 20 known results read through the law, 4 not found in print, 4 unsure. 12 are bounds. Write-ups: 37 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 22 known results read through the law, 4 not found in print, 4 unsure. 13 are bounds. Write-ups: 39 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -51,6 +51,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|
 | C19 | theorem | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
 | C20 | theorem | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
+| C40 | theorem | ready | reframing | Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n … | C01, C02, C04 |
+| C41 | checked result | ready | reframing, bound | The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) … | C40 |
 
 ### 2 · [Shapes](../topics/2__shapes/)
 
@@ -180,6 +182,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
     C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
+    C40 [theorem, reframing] Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at …   (also uses C02, C04)
+        C41 [checked result, reframing, bound] The geometric and dynamic views of the growth dial meet at the wall: one more derivative …
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -435,6 +439,16 @@ A dial that pushes back gives time no direction: carrying values between dials a
 - **Uses:** C01, C30
 - **Sources and notes:** Einstein's equations are time-symmetric and general relativity's arrow is a boundary condition (Past Hypothesis, Albert 2000; Weyl curvature hypothesis, Penrose 1979); gravitational clumping (Lynden-Bell and Wood 1968; Padmanabhan 1990); two-headed arrows (Carroll and Chen 2004; Barbour, Koslowski and Mercati 2014); reversible second-order rules (Toffoli and Margolus 1987). What is not proved: that the two halves are free waves at first order and that a smooth start does not clump (an exact limit check and a floating-point run on 4.4.23), and that the whole matrix slope runs alone on maps of the plane (textbook, checked); the carry (values kept, p = 0) is a choice the law does not make.
 
+### C40 · theorem · reframing
+
+Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n steps compound by mⁿ, and the weight Z_k(t) = (1 + k·t)^(1/k) is exponential in its own clock, Z(s ∘ₖ t) = Z(s)·Z(t), with rungs ∏(1 − j·k): a line at k = 1, degree m at k = 1/m, e^t at k = 0, blow-up for k < 0.
+
+- **Page:** [1.2.5-S](../topics/1__dials/1_2_5__growth-dial/README.md) The growth dial: exponential growth as one turn of the law's dial (write-up ready)
+- **Lean:** `GrowthDial.stretch_about_wall`, `GrowthDial.translate_at_zero`, `GrowthDial.wpow_from_wall`, `GrowthDial.wpow_at_zero`, `GrowthDial.clock_pow`, `GrowthDial.periods_pow`, `GrowthDial.size_zero_at_wall`, `GrowthDial.no_size_at_wall`, `GrowthDial.rung_at_zero`, `GrowthDial.rung_line_stops`, `GrowthDial.rung_at_neg_one`
+- **Checks:** [`topics/1__dials/1_2_5__growth-dial/checks.py`](../topics/1__dials/1_2_5__growth-dial/checks.py) (by hand)
+- **Uses:** C01, C02, C04
+- **Sources and notes:** Tsallis 1988 (q-exponential, q = 1 − k); Box and Cox 1964; Nivanen, Le Méhauté and Wang 2003 and Borges 2004 (q-sum and q-product); homotheties of the line; Newton's binomial series. What is not proved: the curve for k not of the form ±1/m, the k → 0 limit and the flow dy/dt = y^(1 − k) need real numbers and are checked symbolically on 1.2.5.
+
 ## Checked results
 
 Checked by a script. Evidence, not proof: each holds on the cases the script tries.
@@ -504,6 +518,15 @@ At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
 - **Uses:** C33, C34
 - **Sources and notes:** Divergence of the heat equation's formal power series (Kovalevskaya 1875). Split from C34 on Dec 1, 2026.
+
+### C41 · checked result · reframing · bound
+
+The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) brings down exactly the rung factor 1 − n·k, and the Taylor series built from the rungs at t = 0 has radius 1/|k|, the time to the wall, so the jet at one point knows when the flow reaches zero or infinity.
+
+- **Page:** [1.2.5-S](../topics/1__dials/1_2_5__growth-dial/README.md) The growth dial: exponential growth as one turn of the law's dial (write-up ready)
+- **Checks:** [`topics/1__dials/1_2_5__growth-dial/checks.py`](../topics/1__dials/1_2_5__growth-dial/checks.py) (by hand)
+- **Uses:** C40
+- **Sources and notes:** Radius of convergence from the nearest singularity (Cauchy); the ODE y′ = yᵖ and its finite-time blow-up are textbook. New here is only the reading of the radius as the dial's wall.
 
 ## Positions
 
