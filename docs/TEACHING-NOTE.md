@@ -66,6 +66,21 @@ product rule (first-year calculus), stepping and stability (differential equatio
 
 **Open:** whether this is best as one extra unit inside the standard course or as a full alternative path. Not decided.
 
+**Either way, it needs side-by-sides.** Brennan's point: whichever path, the one-idea approach has to be shown next to
+many of the textbook's own worked examples, the textbook's method in one column and the law's in the other. A few
+exist on [7.2.9](../topics/7__pure-math/7_2_9__jet-solver/README.md):
+
+| Textbook example | Textbook method | With the law | Where |
+|---|---|---|---|
+| Cone tank filling (Stewart §3.9) | related rates: differentiate V(h), solve for dh/dt | write h′ = F(h), one solve | Step 12 |
+| y′ = y² | separation of variables | one solve, same series | Step 7 |
+| y″ + y = 0 | characteristic equation | each rate steps by its lift 1 + kλ | Step 6 |
+| Gaussian integral | square it, switch to polar | same switch; the law doesn't make it, the person does | Step 11 |
+| Plucked string | d'Alembert's formula | one cell per step is exact | Step 13 |
+
+**Open, and the main job:** many more of these, taken in order from a standard textbook's worked examples, including
+the ones where the law does not help, so the comparison is honest.
+
 ## When students ask "which method do I use?"
 
 Point them to the standard methods rather than a new list. The short map, with sources, is the "See this, do this"
