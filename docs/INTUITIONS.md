@@ -16,7 +16,7 @@ the idea was already in print, so that nobody reads a match with the literature 
   cell of the self-writing log might, and the test of that was running.
 - *Tried:* [4.4.25](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/): boosts, counting cells in causal diamonds.
 - *Came out:* **held.** A boost squashes a cell but keeps its spacetime area; counting cells gives spacetime area in every
-  frame, while a length alone contracts and a duration alone dilates (claim C51).
+  frame, while a length alone contracts and a duration alone dilates (claim C52).
 - *Known:* yes, it is causal-set theory's starting point (Sorkin: number of events = spacetime volume), and it carries
   Sorkin's known estimate of the cosmological constant's size.
 
@@ -24,7 +24,7 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Context:* a call about his early ideas and whether the universe could be a fractal or like the hat tile.
 - *Tried:* [4.4.25](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/), a Planck-sized cell of the log.
 - *Came out:* **mixed.** A cell works as a unit of spacetime, but a regular grid of them picks a frame and a direction,
-  and one free value per cell holds more than a black hole can (claim C52). Randomly placed cells avoid the frame and
+  and one free value per cell holds more than a black hole can (claim C53). Randomly placed cells avoid the frame and
   direction problems, which fits the second half of the hunch only if the placement has a deterministic cause.
 - *Known:* discreteness at the Planck scale is a common working guess in quantum gravity (causal sets, loop gravity);
   the Lorentz problem of regular grids is known.
@@ -59,7 +59,7 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Tried:* [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/), and again in 4.4.25.
 - *Came out:* **held in the toy.** A log that writes itself by the law is the wave equation, and its signals run at
   exactly the write speed, one cell per tick (C28). Catches: the light cone opens to the past as well as the future, and
-  the grid picks a frame. The write speed fixes c but not the cell's size (C52).
+  the grid picks a frame. The write speed fixes c but not the cell's size (C53).
 - *Known:* light speed as a lattice's update speed is an old idea in cellular-automaton physics; the law's version is
   ours.
 

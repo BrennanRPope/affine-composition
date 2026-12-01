@@ -14,7 +14,7 @@ think the length might be a spacetime quantity. Not just a space quantity." Chec
 [`checks_output.txt`](checks_output.txt), **10 of 10 pass** in about a tenth of a second. Pictures:
 [`figures.py`](figures.py) → [`figures/`](figures/) cu1 to cu5. Helpers: [`cellunit.py`](cellunit.py). Hashes: [`SHA256SUMS`](SHA256SUMS). Lean:
 [`Lean_4_4_25__CellUnit.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_25__CellUnit.lean) (4 theorems).
-Claims C51 and C52 in [CLAIMS.md](../../../../docs/CLAIMS.md).
+Claims C52 and C53 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The result first
 
