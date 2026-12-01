@@ -83,6 +83,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
 | Kept turn counts; the cheapest state with its counts can't decay | (4.4.29.14) | `KeptTurns.total_append`, `cheapest_cannot_decay` | 4.4.29.14 |
 | Strains compose by the operation (stretch ratios multiply) | (4.4.29.16) | `Springs.stretches_compose` | 4.4.29.16 |
 | Sync of rates sees only differences, so it can't stretch space at first order; frame sync's fair cost forces ruler part = clock part (γ = 1) | C69 | `SyncStretch.shift_blind`, `frame_sync_gamma_one`, `cheapest_ratio` | [4.4.29.21](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md) |
+| The shadow price of the supply budget is the clock-offset difference (one more unit raises the best cost by exactly the price); with frame sync's fair cost the frame budget's price is the push on the rulers, zero with none; only relative prices are real | C70 | `BudgetPrice.shadow_price_is_potential`, `frame_budget_price`, `frame_budget_free`, `numeraire` | [4.4.29.25](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md) |
 
 The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](../lean-library/THEOREMS.md).
 
@@ -100,6 +101,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | A 1/r² pull from the loose coil's width, if it has no spring of its own; a dragging pattern matching Lense–Thirring | (4.4.29.16) | [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md) |
 | The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
 | **Space stretches as much as clocks slow (γ = 1)**, from frame sync (core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned; the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars | C69 | 4.4.29.21 |
+| **The price of energy at a place is its clock rate** (core result since Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the borrowed coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter | C70 | 4.4.29.25 |
 
 ## 4. Borrowed (added by hand), with how each might be derived
 
