@@ -96,4 +96,61 @@ theorem symmetric_reversed (k l : K) (h1 : 1 - k * l ≠ 0) (h2 : 1 + k * l ≠ 
 
 end Field
 
+/-! ## Stability: the explicit step and the wall (claim C34, Dec 1, 2026)
+
+One explicit step of y' = λy multiplies y by its lift m = 1 + kλ. For a real rate the step neither
+grows nor flips past −1 exactly when −1 ≤ m ≤ 1, that is −2 ≤ kλ ≤ 0: the unit interval centred on
+the wall kλ = −1 (the real slice of the unit disc). The heat equation on a grid of spacing h has top
+wiggle rate λ = −4/h², written here as λ·s = −4 with s = h²: it lands on the wall (m = 0, erased in
+one step) at k = s/4, reaches m = −1 at k = s/2, and blows up past it. Not proved here: Kovalevskaya's
+divergent series at k = 0, which checks.py shows by numbers. -/
+
+section Stability
+
+/-- The step stays within the unit interval exactly when −2 ≤ kλ ≤ 0. -/
+theorem stable_iff (k l : Rat) : (-1 ≤ 1 + k * l ∧ 1 + k * l ≤ 1) ↔ (-2 ≤ k * l ∧ k * l ≤ 0) := by
+  constructor <;> intro h <;> constructor <;> grind
+
+/-- The interval is centred on the wall: the lift is within 1 of 0 exactly when kλ is within 1 of −1. -/
+theorem centred_on_wall (k l : Rat) :
+    (-1 ≤ 1 + k * l ∧ 1 + k * l ≤ 1) ↔ (-1 ≤ k * l - (-1) ∧ k * l - (-1) ≤ 1) := by
+  constructor <;> intro h <;> constructor <;> grind
+
+/-- The heat equation's top wiggle (λ·h² = −4) lands on the wall at k = h²/4: one step erases it. -/
+theorem heat_top_wall (s l : Rat) (hl : l * s = -4) : 1 + (s / 4) * l = 0 := by
+  grind
+
+/-- At k = h²/2 the top wiggle's lift is −1: it flips sign each step without shrinking. -/
+theorem heat_top_edge (s l : Rat) (hl : l * s = -4) : 1 + (s / 2) * l = -1 := by
+  grind
+
+/-- Past k = h²/2 the top wiggle's lift is below −1, so the step blows up. -/
+theorem heat_top_blowup (s k l : Rat) (hs : 0 < s) (hl : l * s = -4) (hk : s / 2 < k) :
+    1 + k * l < -1 := by
+  have hkl : k * (l * s) = k * (-4) := by rw [hl]
+  by_cases hc : 1 + k * l < -1
+  · exact hc
+  · have hX : 0 ≤ 1 + k * l + 1 := by grind
+    have hm := Rat.mul_nonneg hX (show (0 : Rat) ≤ s by grind)
+    grind
+
+/-- Up to k = h²/4 the top wiggle's lift stays in [0, 1]: it decays without flipping. -/
+theorem heat_top_calm (s k l : Rat) (hs : 0 < s) (hl : l * s = -4) (hk0 : 0 ≤ k) (hk : k ≤ s / 4) :
+    0 ≤ 1 + k * l ∧ 1 + k * l ≤ 1 := by
+  have hkl : k * (l * s) = k * (-4) := by rw [hl]
+  constructor
+  · by_cases hc : 0 ≤ 1 + k * l
+    · exact hc
+    · have hm := OrderedRing.mul_lt_mul_of_pos_left (show (0 : Rat) < -(1 + k * l) by grind) hs
+      grind
+  · have hl0 : l ≤ 0 := by
+      by_cases hc : l ≤ 0
+      · exact hc
+      · have hm := Rat.mul_nonneg (show (0 : Rat) ≤ l by grind) (show (0 : Rat) ≤ s by grind)
+        grind
+    have hm := Rat.mul_nonneg hk0 (show (0 : Rat) ≤ -l by grind)
+    grind
+
+end Stability
+
 end JetSolver

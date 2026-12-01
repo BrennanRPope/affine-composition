@@ -317,6 +317,7 @@ code	status	path	title	also_at
 6.5.3	S	topics/6__big-problems/6_5_3__fermat-counterexample-map	Fermat counterexample map	
 6.6	S	topics/6__big-problems/6_6__p-vs-np	P vs NP: what can't work, and where the circle operation touches it	
 6.7	S	topics/6__big-problems/6_7__unsolved-problems-lens	Unsolved problems through the mult-add lens	
+6.8	O	topics/6__big-problems/6_8__medium-problems-and-uses	Medium open problems and real-world uses: where the law fits, ranked, with four tried	7.5.1, 7.2.5, 8.4
 7.1.1	S	topics/7__pure-math/7_1_1__abstract-algebra	Algebra atlas	
 7.1.2	S	topics/7__pure-math/7_1_2__linear-algebra	Linear algebra	
 7.1.3	S	topics/7__pure-math/7_1_3__groups-lie	Group theory and Lie groups through the circle operation (Nov 25, 2026)	

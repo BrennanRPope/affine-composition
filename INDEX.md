@@ -71,7 +71,7 @@ Folder: [topics/0__trunk/](topics/0__trunk/).
 
 | Code | Page | Links |
 |---|---|---|
-| **0.5-S** | Known math in the law: a gallery of fits (Doppler and redshift stacking, compound growth, at least one of two chances, Tsallis entropy) and misses with their repairs (velocity addition, three lenses, 3D turns, averaging), and temperature scales as y = mx + b (a fit and a miss); every entry is an end-to-end test (41 checks, run in parallel in CI, 1 s per entry, 10 s per suite). All known; settled. | [folder](topics/0__trunk/0_5__known-math-gallery/) |
+| **0.5-S** | Known math in the law: a gallery of fits (Doppler and redshift stacking, compound growth, at least one of two chances, Tsallis entropy) and misses with their repairs (velocity addition, three lenses, 3D turns, averaging), and temperature scales as y = mx + b (a fit and a miss); every entry is an end-to-end test (41 checks, run in parallel in CI, 1 s per entry, 10 s per suite). All known; settled. | [folder](topics/0__trunk/0_5__known-math-gallery/) · [coverage map](docs/COVERAGE.md) |
 
 ### 0.6 Where the law appeared before (history)
 
@@ -576,6 +576,12 @@ Folder: [topics/6__big-problems/](topics/6__big-problems/).
 |---|---|---|
 | **6.7-S** | Unsolved problems through the circle-operation lens | [folder](topics/6__big-problems/6_7__unsolved-problems-lens/) · [write-up](topics/6__big-problems/6_7__unsolved-problems-lens/README.md) |
 
+### 6.8 Medium problems and real-world uses
+
+| Code | Page | Links |
+|---|---|---|
+| **6.8-O** | Medium open problems and real-world uses, ranked by how well the law fits: a grip on union-closed sets (its known barrier is the law's equation p ∘₋₁ p = 1 − p) and on transparency layers, rounding error and attribution linking; no grip on sum–product or the open Erdős number-theory problems; Köthe's conjecture, stated in the law's words, refuted by others in 2026 | [folder](topics/6__big-problems/6_8__medium-problems-and-uses/) · [write-up](topics/6__big-problems/6_8__medium-problems-and-uses/README.md) |
+
 ## 7 Pure-math branches
 
 Folder: [topics/7__pure-math/](topics/7__pure-math/).
@@ -603,7 +609,7 @@ Folder: [topics/7__pure-math/](topics/7__pure-math/).
 | **7.2.6-S** | Dynamical systems | [folder](topics/7__pure-math/7_2_6__dynamical-systems/) |
 | **7.2.7-S** | Measure and probability | [folder](topics/7__pure-math/7_2_7__measure-probability/) |
 | **7.2.8-S** | Statistics from the circle operation | [folder](topics/7__pure-math/7_2_8__statistics/) · [page](topics/7__pure-math/7_2_8__statistics/index.html) |
-| **7.2.9-S** | The jet solver: one small algebra (jets with the law as the step) and one solver for differential equations, from exponential growth to heat, wave and contest integrals; stability is the wall | [folder](topics/7__pure-math/7_2_9__jet-solver/) · [teachers' note, draft](docs/TEACHING-NOTE.md) |
+| **7.2.9-S** | The jet solver: one small algebra (jets with the law as the step) and one solver for differential equations, from exponential growth to heat, wave and contest integrals; stability is the wall | [folder](topics/7__pure-math/7_2_9__jet-solver/) · [teachers' note, draft](docs/TEACHING-NOTE.md) · [coverage map](docs/COVERAGE.md) |
 | **7.2.10-W** | The textbook side by side: 39 of Stewart's worked examples, limits to series, the textbook's method beside the law's; the law helps on 15 (mostly by giving a reason), same on 14, no help on 10 (existence, infinity, finding antiderivatives) | [folder](topics/7__pure-math/7_2_10__textbook-side-by-side/) · [teachers' note, draft](docs/TEACHING-NOTE.md) |
 
 ### 7.3 Topology and knots
@@ -757,6 +763,7 @@ Folder: [topics/9__reviews/](topics/9__reviews/).
 
 | File | What it is |
 |---|---|
+| [docs/COVERAGE.md](docs/COVERAGE.md) | Coverage map of the law: which pieces of the law the worked examples (gallery 0.5, jet solver 7.2.9, teachers' note) exercise, traced as they run, with a heat map, a CSV and the gaps; made by `tools/law_coverage.py` |
 | [topics/6__big-problems/6_5_2__flt-tracking/lean/](topics/6__big-problems/6_5_2__flt-tracking/lean/) | FLT leads checked in Lean with Mathlib (part of 6.5.2) |
 | [topics/8__applied/8_2__biology/LEAN-HANDOFF.md](topics/8__applied/8_2__biology/LEAN-HANDOFF.md) | Biology Lean handoff notes (history: all 11 files are now in the library) |
 | [topics/9__reviews/9_4_1__names-review/THEORY-NAME.md](topics/9__reviews/9_4_1__names-review/THEORY-NAME.md) | Theory name: Affine Composition Theory, built on Fused Hyperoperation Algebra |
