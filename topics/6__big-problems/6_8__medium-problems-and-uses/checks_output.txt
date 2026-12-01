@@ -1,0 +1,16 @@
+PASS A1 bits stay bits only at k = -1 (union, OR) and k = -2 (symmetric difference, XOR): found [-2.0, -1.0]
+PASS A2 the reason: 1 o_k 1 = 2 + k, which is a bit only for k = -2 or k = -1
+PASS A3 Frankl holds for all 4958 union-closed families on 4 points with a nonempty member (4960 union-closed families in all)
+PASS A4 at k = -2 the same question has an exact answer: in all 67 XOR-closed families every point is in exactly half the members or in none
+PASS A5 the barrier p* = (3 - sqrt 5)/2 = 0.381966 solves p o p = 1 - p; its lift is 1/phi = 0.618034; best known 0.3828852549667978 sits just past it and below 1/2
+PASS A6 why it is a barrier: the union's entropy gain H(p o p) - H(p) is positive below p* and turns at 0.381 (the mirror H(x) = H(1 - x) brings p o p back to H(p) when p o p = 1 - p)
+PASS B1 'over' is the move y = mx + b with m = 1 - alpha and b = alpha*colour; stacking multiplies slopes, so coverage composes by the law at k = -1 in either order
+PASS B2 the order error is a1*a2*(s1 - s2), the README's commutator b1*b2*(k1 - k2) with k = -1/colour
+PASS B3 two layers commute exactly when they share a colour (one dial line through (0, 1))
+PASS B4 blended OIT is exact on one dial (6 layers, one colour: error 4.4e-16) and only approximate off it (mixed colours: mean error 0.102)
+PASS C1 n relative errors of size u compose at k = 1 to (1 + u)^n - 1, never above Higham's gamma_n = nu/(1 - nu)
+PASS C2 the law's log turns the n-fold composition into a sum: log(1 + theta_n) = sum of log(1 + delta_i)
+PASS C3 real float32 sums (n = 1e2 to 1e5): error / (sqrt(n) u) stays between 0.05 and 5 (0.28, 0.26, 0.23, 0.16), while error / gamma_n falls (0.0281, 0.0083, 0.0023, 0.0005)
+PASS D1 Carino's coefficients (the law's log over the plain difference) make 12 monthly excess returns add up to the compounded excess exactly; plain adding misses by up to 0.0351 (the corner terms)
+slowest check under 1 s: yes; whole file under 10 s: yes
+14 of 14 checks pass
