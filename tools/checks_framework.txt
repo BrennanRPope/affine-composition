@@ -42,3 +42,5 @@ topics/5__fields/5_3_1__fluid-substrate/check_horizon.py                  sonic 
 topics/5__fields/5_3_1__fluid-substrate/check_turbulence.py               zero cross term in the law's log coordinate
 topics/5__fields/5_3_1__fluid-substrate/check_colehopf_2d.py              Cole-Hopf in 2D: swirl as its wall, quantised loops
 topics/5__fields/5_3_2__fluid-lens/checks.py                              fluid lens: the law's lift, the Cole-Hopf field lens, 2pi vortex crowd, churning dial
+topics/7__pure-math/7_2_9__jet-solver/checks.py                            jet solver: one solver for ODEs at every step k, stability as the wall, contest integrals, three simplest PDEs
+topics/7__pure-math/7_2_10__textbook-side-by-side/checks.py               textbook side by side: 39 Stewart worked examples, the law's answer against the textbook's

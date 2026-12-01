@@ -222,10 +222,12 @@ shows exactly which piece (the determinant) would still be one-way.
 
 ## What's open
 
-1. **The direction dial.** Write the log on matrices (a dial on each pair of directions). Only the determinant is forced
+1. **The direction dial.** *(Corrected Dec 1 by [4.4.23](../4_4_23__two-way-dial/), check T11: on maps of the plane the whole
+   matrix slope runs alone under compositions, not only its determinant, so this needs a carry to push back. The
+   original text follows.)* Write the log on matrices (a dial on each pair of directions). Only the determinant is forced
    to run alone; does the rest give two-way coupling between geometry and content, and does anything like Einstein's
    equation's structure show up? Untried.
-2. **A connection.** A rule that reads a neighbour's dial and uses it as a number (comparing dials across places) can push
+2. **A connection.** *(Tried on [4.4.23](../4_4_23__two-way-dial/): carrying values between dials gives push-back, and no arrow.)* A rule that reads a neighbour's dial and uses it as a number (comparing dials across places) can push
    back on the climb. Which such rule, if any, the law singles out is open; any choice is new input.
 3. **Lean, the rest.** D1, D3, D5 and D9 are proved (Dec 1). Still open in Lean: the climb running alone for *every*
    rule made of compositions and undos (proved for the page's write; the induction over all words is not written out),
