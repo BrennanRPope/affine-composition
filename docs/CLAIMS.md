@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 9 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 12 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 23 known results read through the law, 4 not found in print, 4 unsure. 14 are bounds. Write-ups: 40 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 25 known results read through the law, 4 not found in print, 5 unsure. 16 are bounds. Write-ups: 43 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -84,6 +84,9 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C35 | theorem | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | C01, C30 |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
+| C44 | checked result | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
+| C45 | checked result | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
+| C46 | checked result | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -160,6 +163,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
         C25 [open, unsure] Hypothesis: the universe is an append-only log of law steps, so information is never …   (also uses C05, C27, C28, C29)
+        C46 [checked result, unsure, bound] The law adds no length unit to spin networks: Penrose's chances depend only on ratios of …   (also uses C44)
     C05 [theorem, known] The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = …   (also uses C02, C04)
         C06 [theorem, known] Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in …
         C13 [checked result, reframing, bound] A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's …   (also uses C12)
@@ -186,6 +190,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C40 [theorem, reframing] Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at …   (also uses C02, C04)
         C41 [checked result, reframing, bound] The geometric and dynamic views of the growth dial meet at the wall: one more derivative …
         C43 [checked result, reframing, bound] Read as the slope of the e-folding time, the dial k measured on real growth turns: world …
+    C44 [checked result, reframing] Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the …   (also uses C02)
+    C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -538,6 +544,33 @@ Read as the slope of the e-folding time, the dial k measured on real growth turn
 - **Checks:** [`topics/1__dials/1_2_6__real-growth-curves/checks.py`](../topics/1__dials/1_2_6__real-growth-curves/checks.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_population.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_population.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_moore.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_moore.py) (by hand)
 - **Uses:** C40
 - **Sources and notes:** von Foerster, Mora and Amiot 1960 (hyperbolic population); Kapitza 1996 (Physics-Uspekhi 39, 57–71); Viboud, Simonsen and Chowell 2016 (the generalized-growth model, p = 1 − k); Moore 1965, 1975; data: UN, World Bank SP.POP.TOTL, Rupp's microprocessor trend data. New here is only the reading of k as dE/dt on real data and the score of a turning k against the known models.
+
+### C44 · checked result · reframing
+
+Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows is exactly (1 + cos θ)/2 for the triangle with sides a, b + ½ and c + ½, at every spin and not only in the large-spin limit; each length j + ½ is half the number of states 2j + 1, which is the law's lift at k = 2, and the Casimir j(j + 1) is (j ∘₂ j)/2.
+
+- **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
+- **Lean:** `SpinNetworks.dim_lift`, `SpinNetworks.casimir_self`, `SpinNetworks.length_sq`, `SpinNetworks.transfer_sum`, `SpinNetworks.transfer_geometry`, `SpinNetworks.half_turn`
+- **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
+- **Uses:** C01, C02
+- **Sources and notes:** Penrose 1971 (the large-spin limit); Racah 1942 and Edmonds 1957 (the 6j symbol with a ½ in it); Ponzano and Regge 1968 (lengths j + ½); Moussouris 1983, Major 1999. The closed form is a one-line rewrite and likely in print; the Lean proves the algebra, the equality with the 6j chance is checked for 240 triples.
+
+### C45 · checked result · reframing · bound
+
+Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the law at dial 2i and boosts at dial 2, with one complex lift e^(η+iθ); so the law gives 3 + 1 if its dial is single and complex, while 4 + 0 and 2 + 2 need two dials, and nothing yet forces one.
+
+- **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
+- **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
+- **Uses:** C01, C23
+- **Sources and notes:** Cartan 1914 and Knapp 2002 (real forms; so(3, 1) ≅ sl(2, C)); Penrose 1959 and Penrose and Rindler 1984 (Lorentz group on the sky, complex rapidity). The centroid computation runs for p + q ≤ 5; higher dimensions rest on the classification. New here is stating the isomorphism as the signature of a single complex dial.
+
+### C46 · checked result · unsure · bound
+
+The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the law's own scale, its wall −1/k, sits at spin −½ on the k = 2 dial, where there are no states; loop gravity's γ·ℓ_P² and causal sets' density remain inputs.
+
+- **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
+- **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
+- **Uses:** C04, C44
 
 ## Positions
 

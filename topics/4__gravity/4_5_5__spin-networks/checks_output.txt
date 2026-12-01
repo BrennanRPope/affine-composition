@@ -1,0 +1,15 @@
+[PASS] P1 Penrose's chance is exact 3D geometry with lengths spin + 1/2: 240 spin triples, exact fractions: 6j chance = (b+c-a+1)(a+c-b)/(2a(2b+1)) = (1+cos θ)/2 (Lean: SpinNetworks.transfer_sum, transfer_geometry, half_turn)
+[PASS] P2 lengths spin (no +1/2) miss by about 1/j; the limit is Penrose's (1 + cos θ)/2: 3-4-5 triangle scaled by 2..128: errors 9.8e-03, 2.6e-03, 6.5e-04, 1.6e-04, slope -0.99
+[PASS] P3 (1 + cos θ)/2 = cos²(θ/2): Penrose's chance is a unit spin's Born chance along a 3D direction: 50 angles; 30-40-50 right triangle gives 0.5021
+[PASS] P4 four spin-1/2 coupled to zero: J1·(J2×J3) has eigenvalues ±√3/4, so the node has volume: singlet space dim 2, eigenvalues of i·J1·(J2×J3) = [-0.433013  0.433013]
+[PASS] D1 {6j} ≈ cos(Σ(j+1/2)θ + π/4)/√(12πV): spins are edge lengths j + 1/2 of a tetrahedron: m=1: +0.04328 vs +0.04476; m=2: +0.01644 vs +0.01645; m=4: +0.00297 vs +0.00281; m=8: -0.00213 vs -0.00216; regular j=10: -0.002919 vs -0.002825; regular j=20: -0.005029 vs -0.005034; regular j=30: +0.000410 vs +0.000403
+[PASS] D2 lift at k = 2 is the number of states 2j + 1; Casimir = (j o_2 j)/2; length = lift/2: symbolic; Clebsch-Gordan splits the lift into lifts for all spins to 11/2 (Lean: SpinNetworks.dim_lift, casimir_self, length_sq)
+[PASS] D3 causal sets: longest chain of N points in a 1+1 diamond is 2√N − 1.77 N^(1/6): proper time by counting: N=1000: 58.5 vs 57.6; N=10000: 193.8 vs 191.8
+[PASS] L1 one axis: rotations = the law at k = 2i, boosts = the law at k = 2 (charts from 0.4.8): tan(θ/2) and tanh(η/2) addition, lifts e^{iθ} and e^{η}: a Lorentz map with an axis has complex lift e^{η+iθ}
+[PASS] L2 SU(2) keeps every angle on the sky; a general Lorentz map keeps only the cross-ratio: 30 random pairs; largest angle change under SL(2,C): 1.66 (cosine units)
+[PASS] L3 G = U·H: every SL(2,C) map is an SU(2) rotation after a boost (3 + 3 numbers): 30 random maps; spin networks keep U (|lift| = 1), the boost H is what they lack
+[PASS] B1 only signature 3+1 has a Lorentz algebra that is one complex dial (sl(2,C)); 4+0 and 2+2 are two real dials: centroid dimension per so(p,q), C = holds a J with J² = −1: (2,0):1 (1,1):1 (3,0):1 (2,1):1 (4,0):2 (3,1):2C (2,2):2 (5,0):1 (4,1):1 (3,2):1
+[PASS] B2 Penrose's chances depend only on ratios of spins at large spin: angles fix shape, not size: (3,4,6)·λ for λ = 10, 100, 1000: 0.73045, 0.72930, 0.72918 → 0.72917
+[PASS] B3 at k = 2 the wall −1/k is spin −1/2 (lift 0, no states): the law adds no length unit to spins: a length scale needs a dial with units; in loop gravity the unit is γ·ℓ_P² with γ set by black-hole counting
+
+13/13 checks pass

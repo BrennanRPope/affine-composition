@@ -192,4 +192,5 @@ import FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial
 import FusedAlgebra.Topics.Lean_7_2_9__JetSolver
 import FusedAlgebra.Topics.Lean_2_2_10__CubeSimplex
 import FusedAlgebra.Topics.Lean_1_2_5__GrowthDial
+import FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks
 import FusedAlgebra.Lean_9_4_1__Deprecated

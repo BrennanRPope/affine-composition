@@ -2250,6 +2250,12 @@ FusedAlgebra.Topics.Lean_4_5_4__HoloGluing	HoloGluing.ptolemy	propext, Classical
 FusedAlgebra.Topics.Lean_4_5_4__HoloGluingField	HoloGluingField.flip_glue	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__HoloGluingField	HoloGluingField.gluing	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__HoloGluingField	HoloGluingField.shadow	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.casimir_self	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.dim_lift	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.half_turn	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.length_sq	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.transfer_geometry	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks	SpinNetworks.transfer_sum	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_6_1__WarpWormhole	WarpWormhole.cross_ratio_cocycle	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_6_1__WarpWormhole	WarpWormhole.glue_is_union	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_6_1__WarpWormhole	WarpWormhole.river_light	propext, Classical.choice, Quot.sound

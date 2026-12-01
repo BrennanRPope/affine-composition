@@ -431,6 +431,7 @@ Folder: [topics/4__gravity/](topics/4__gravity/).
 | **4.5.2-O** | Physics bridges: where the law meets SO(10), heterotic strings, M-theory (Englert 1982), Einstein–Cartan (Cartan–Schouten 1926), loop quantum gravity and spin foams, Kaluza–Klein, Page–Wootters and Pin±; four are the same mathematics, the rest arithmetic or resemblance. Not a lead; 9 checks. | [folder](topics/4__gravity/4_5_2__physics-bridges/) |
 | **4.5.3-S** | String theory: what it rests on, G as (coupling)² × length^(D−2), T-duality as the k = 1 inverse | [folder](topics/4__gravity/4_5_3__string-theory/) |
 | **4.5.4-O** | The holographic entropy cone as the cube corner sum at k = −1 (physics published; cube reading ours; third pass: softened min cuts keep monogamy, proved; AdS3 gluing proved by shadows; 19 Lean theorems) Also at 2.1. | [folder](topics/4__gravity/4_5_4__holographic-entropy-cube/) |
+| **4.5.5-O** | Penrose's spin networks, from angles to distances: Penrose's chance of moving one spin-½ unit is exactly (1 + cos θ)/2 for the triangle with sides a, b + ½, c + ½ at every spin (lengths = half the lift 2j + 1 at k = 2, the same j + ½ as Ponzano–Regge's tetrahedron); rotations are the law at dial 2i and boosts at dial 2, so Lorentz is one complex dial, and only 3 + 1 among all signatures is one complex dial (centroid test); no length unit comes out (the wall at k = 2 is spin −½). 13 checks, 6 figures, 6 Lean theorems. Also at 3.3. | [folder](topics/4__gravity/4_5_5__spin-networks/) |
 
 ### 4.6 Exotic spacetimes
 
