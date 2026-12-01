@@ -11,6 +11,20 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**Solitons again: "just a coincidence ... or ... solitons are a pretty basic idea"**
+- *Context:* 18:18, hearing that the stretchy rope's tangles are close kin of solitons: "solitons were something that we
+  had found pretty early on in our work as something that this law points to. So I'm curious if that's just a
+  coincidence that we're running into solitons again here, or if it's just that solitons are a pretty basic idea."
+  The early find is 5.4.1, where KdV's two-soliton formula is the law's cube.
+- *Tried:* [4.4.29.9](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_9__solitons-and-tangles/)
+  (5 checks).
+- *Came out:* **both, and the link is real.** The same rope carries dark solitons sized by its stretchiness. The
+  deepest is the cross-section of a tangle, and in a flat crowd a straight one breaks into tangle pairs. The shallow
+  ones obey KdV, and two of them form 5.4.1's cube. Generic part: KdV is the shallow limit of nearly every wave
+  medium, so meeting it again is partly "solitons are basic".
+- *Known:* dark solitons, Hirota's formula, Zakharov and Kuznetsov's KdV limit, the snake instability, and Ward's
+  self-duality are all known. One rope tying the old page to the tangles is our reading.
+
 **"A stretchier rope might behave differently": the stretchiness of the rope that makes up the tangles**
 - *Context:* 18:16, by message, after the particle list's miss that nothing binds or sizes a particle: "is it possible
   to look at the stretchiness of the the rope that makes up the tangles to see if a stretchier rope might behave

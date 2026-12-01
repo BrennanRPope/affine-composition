@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 19:15; rewrite each session)
+## Where we are now (Dec 1, 2026, 18:35; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
@@ -35,6 +35,9 @@
   tangle's size. The rope alone never binds like tangles, but with a law turn on every link, a stretchy rope makes
   them attract and an electron's three merge into one sized triple tangle; a stiff rope makes them fly apart.
   **Miss:** the link turns are an added piece, and merging loses the three strands.
+- **Solitons again** ([4.4.29.9](4_4_29_9__solitons-and-tangles/README.md), Brennan's question): not a coincidence.
+  The same rope carries dark solitons; the still one is a tangle's cross-section, in 2D they break into tangles, and
+  the shallow ones are the KdV solitons of 5.4.1 (same cube). Partly generic: KdV is every medium's shallow limit.
 - **Where the runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull, and a
   stretchy rope with link turns sizes and binds. Still missing: three strands that stay close without merging, and a
   field sourced by energy (gravity).
@@ -364,13 +367,20 @@ the ribbon model's 15 states survive. That explains the paper's assumed "no mixi
 colour turns are one turn of the triplet, the electron's whole twist, which the law's moving dial reads as −1.
 **Miss, kept:** an electron's three like tangles flew apart; nothing in the crowd binds them.
 
-**18:50–19:15.** Brennan, 18:16: "is it possible to look at the stretchiness of the the rope that makes up the
+**18:16–18:26.** Brennan, 18:16: "is it possible to look at the stretchiness of the the rope that makes up the
 tangles to see if a stretchier rope might behave differently." Run on [4.4.29.8](4_4_29_8__stretchy-rope/README.md).
 A stretchier rope makes a bigger tangle (core ~ 1/√λ). Alone it never binds like tangles, at any stretchiness. Once
 each neighbouring pair compares through a law turn of its own, stretchiness decides: stretchy, the electron's three
 merge into one tangle sized by the stretchiness, with three whole turns in its field; stiff, they fly apart; at the
 balance point, no force. Known physics (type I and II superconductors). **Miss, kept:** merging loses the three
 strands, so colour has nothing to hold on to.
+
+**18:27–18:35.** Brennan, 18:18, on solitons turning up again: "I'm curious if that's just a coincidence ... or if
+it's just that solitons are a pretty basic idea." Run on [4.4.29.9](4_4_29_9__solitons-and-tangles/README.md). Both.
+The rope that makes the tangles also carries dark solitons, sized by the same stretchiness. The deepest is a half turn
+through zero width, the profile of any line through a tangle; in a flat crowd a straight one breaks into ± tangle
+pairs. The shallow ones obey KdV, and two of them form the law's cube of 5.4.1. Generic part, kept: KdV is the
+shallow limit of nearly every wave medium.
 
 ## 5. Tests to run
 
@@ -411,3 +421,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)
 - [4_4_29_7__particle-list/](4_4_29_7__particle-list/README.md): the particle list (4.4.29.7)
 - [4_4_29_8__stretchy-rope/](4_4_29_8__stretchy-rope/README.md): a stretchy rope (4.4.29.8)
+- [4_4_29_9__solitons-and-tangles/](4_4_29_9__solitons-and-tangles/README.md): solitons and tangles (4.4.29.9)
