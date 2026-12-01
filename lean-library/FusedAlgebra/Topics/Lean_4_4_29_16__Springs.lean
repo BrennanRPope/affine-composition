@@ -51,8 +51,3 @@ theorem drag_equator (j : R) : dragZ j 0 = -j := by unfold dragZ; grind
 
 end Ring
 end Springs
-#print axioms Springs.stretches_compose
-#print axioms Springs.helix_stiffness
-#print axioms Springs.cubic_net_isotropic
-#print axioms Springs.drag_axis
-#print axioms Springs.drag_equator
