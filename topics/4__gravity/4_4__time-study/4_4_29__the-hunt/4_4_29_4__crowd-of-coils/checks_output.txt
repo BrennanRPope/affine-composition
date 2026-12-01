@@ -1,0 +1,7 @@
+K1 aligned coils: lowest, uniform, waves cost ~k^2: PASS  {'aligned_cost': 0.0, 'smallest_jiggle_cost': 76.182, 'ripple_cost_ratios_k2_over_k1_k4_over_k2': [3.99, 3.96]}
+K2 an untangled spot smooths away: PASS  {'cost_start': 9.674, 'cost_end': 0.00033, 'winding': 0.0}
+K3 a tangle stays; its cost grows as pi ln R: PASS  {'winding_on_three_loops': [1.0, 1.0, 1.0], 'cost_vs_lnR_slope': 3.1559, 'pi': 3.1416}
+K4 opposite tangles attract, like ones repel, force ~ 1/d: PASS  {'opposite_cost_vs_ln_d_slope': 6.254, 'two_pi': 6.283, 'like_pair_costs': [63.53, 59.25, 54.92, 50.57]}
+K5 miss: the pull is charge-like, not gravity-like: PASS  {'clump_of_400_same_sign_pull': 12.585, 'clump_of_400_mixed_sign_pull': 0.179, 'misfit_density_ratio_r8_over_r16': 4.018, 'note': 'energy density ~ 1/r^2 for either sign'}
+K6 the width dial sets the tangle's size: PASS  {'width_at_core_xi2_xi4': [0.206, 0.103], 'half_width_radius_xi2_xi4': [2.152, 3.976], 'ratio': 1.847}
+6 of 6 checks pass

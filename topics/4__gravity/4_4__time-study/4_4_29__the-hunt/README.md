@@ -16,9 +16,12 @@
   angle carries interference.
 - **Following:** Brennan's **triple helix** ([4.4.29.1](4_4_29_1__triple-helix/README.md)). It carries the time helix,
   a qubit, the pull and the Born rule, but no gravity, because shapes give no 1/r².
-- **Next, the crowd test (after the paper):** do crowded coils make a pressure, and does it clump (gravity-like) or push out? Does
-  empty space look like coils all lined up, matter like a spot where they don't line up, or like a tangle that can't
-  come undone? (Brennan, 16:20–16:23.)
+- **Crowd test, first run** ([4.4.29.4](4_4_29_4__crowd-of-coils/README.md)): coils all lined up act like empty
+  space; a misaligned spot smooths away; a **tangle** (coils turning once round a point) is stuck, carries the same
+  whole turn count that was charge in the ribbons, and has a core sized by the width dial. Two tangles pull or push as
+  1/d (flat 1/r²). **Miss:** the pull is charge-like (mixed signs cancel), not gravity-like.
+- **Next:** tangles in 3D (knotted lines, where strands must pass through each other), and whether a tangle's energy
+  can pull like gravity.
 - **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
   ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
   turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
@@ -318,6 +321,13 @@ full (figures not visible). What came out:
 - **Fix:** when each crossing reads the strand it passes, the crossing is a law step on a dial set by that strand.
   Then the braids are all told apart and a full twist of three strands gives −1 (C68).
 
+**16:40–16:55.** The crowd test ([4.4.29.4](4_4_29_4__crowd-of-coils/README.md)), with the coil as the object and the
+law's misfit between neighbours. Lined-up coils cost nothing and let ripples through: empty space, as Brennan guessed.
+A misaligned spot with no net turn smoothed away. A tangle, coils turning once round a point, stayed: its turn count
+can't change smoothly, and its core is sized by the width dial. Two tangles pulled or pushed with force 2π/d, by sign.
+**Miss, kept:** that is charge's pattern, not gravity's; a mixed clump of 400 pulled 70 times weaker than a same-sign
+one. Gravity would need the tangles' energy to pull.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -328,6 +338,8 @@ Brennan picked the triple helix; the first run of the test below is on [4.4.29.1
    suspect whose single copy already pulls fails clue 9; one that never pulls fails clue 7.
    **First run, triple helix (16:10):** no pull at any count, because shapes carry no length. So the helix fails clue 7
    as it stands. The crowd's size, which the shapes drop, is where to look next.
+   **Second run, a crowd of law coils (16:55,** [4.4.29.4](4_4_29_4__crowd-of-coils/README.md)**):** one tangle alone
+   pulls nothing; two pull as 1/d by sign; a mixed crowd cancels. Charge-like, so it fails clue 9's gravity as it stands.
 
 ## Assumptions
 
@@ -348,3 +360,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_1__triple-helix/](4_4_29_1__triple-helix/README.md): the first suspect followed (4.4.29.1)
 - [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
 - [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the law (4.4.29.3)
+- [4_4_29_4__crowd-of-coils/](4_4_29_4__crowd-of-coils/README.md): the crowd test (4.4.29.4)

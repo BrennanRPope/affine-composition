@@ -19,8 +19,9 @@ the idea was already in print, so that nobody reads a match with the literature 
   that was called a back-pocket idea he said: "Let's keep it in our front pocket", then asked to read the whole paper
   and see how the law fits. It carries on his 16:02 hunch that several helices might braid "for certain things".
 - *Tried:* both papers read in full and checked against the law,
-  [4.4.29.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/) (7 checks). Whether
-  crowded coils tangle waits for the crowd test.
+  [4.4.29.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/) (7 checks). In a flat
+  crowd ([4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/)) a tangle is
+  stuck, carries the charge's turn count, has a core and pulls by sign; knotted tangles in 3D are untested.
 - *Came out:* **fits in part.** A half twist is the law's half turn. The charge (a 2π twist = e/3) is the coil's turn
   count, which the lift forgets and the helix keeps. Colour is the triple helix's turn of a third. Miss: on one dial
   the law sees braids only as lattice steps. When each crossing reads the strand it passes, the law braids fully and
@@ -32,8 +33,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 just all the coils lining up in the same direction"**
 - *Context:* 16:20–16:21 on a call, straight after hearing the law can build the qubit's helix. He asked whether the
   helices crowding together make a pressure, like his sticky pinballs (15:56) that push out yet clump when close.
-- *Tried:* not yet; it is the crowd test, queued after the paper above.
-- *Came out:* open.
+- *Tried:* [4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/) (6 checks): a
+  flat crowd of the law's coils, neighbours paying the law's misfit.
+- *Came out:* **empty space held; pressure untested.** Lined-up coils cost nothing and carry gapless ripples. A
+  misaligned spot with no net turn smooths away, but a tangle (coils turning once round a point) is stuck, with a
+  whole turn count and a core sized by the width dial. Two tangles pull or push as 1/d by sign. Miss: that is
+  charge-like, not gravity-like. The outward pressure needs a width cost the law doesn't fix.
 - *Known:* Volovik's superfluid vacuum (empty space as an ordered medium, particles as its excitations); Kleinert's
   defects as curvature and torsion; Verlinde's and Jacobson's gravity from crowds. The law's coils as the medium would
   be ours.
