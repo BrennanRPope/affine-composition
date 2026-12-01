@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 15:57; rewrite each session)
+## Where we are now (Dec 1, 2026, 15:58; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Clues:** nine. Tested and holding: an extra axis that pulls odds along sin(phase gap) (clues 2, 3); a tight coil
@@ -246,6 +246,12 @@ molecules press outward but attract up close and condense into droplets (van der
 expanding while matter clumps into galaxies. It fits the gravity-as-a-crowd clue and his test well: one pinball can't
 clump, two only can if they meet, and a crowd decides between pressure and clumping. Open: is the stickiness
 gravity, or only short-range, like a gas's?
+
+**15:57.** The double helix pulled at Brennan: "I thought about the double helix a few times, and I've said, 'No,
+that's DNA.' ... it's just kind of clear that that's a very useful shape." Claude noted that each strand stores a copy
+of the other, and that the time helix is a single coil, so a second strand is a natural next step. One more thing Claude
+noticed: the Born rule squares an amplitude by pairing it with its mirror (ψ times ψ*), two coils winding opposite ways,
+which is a two-strand picture. Untested. Open: is the second strand the second axis we already needed, or something new?
 
 ## 5. Tests to run (none run yet)
 

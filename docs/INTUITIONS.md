@@ -11,6 +11,27 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**The double helix: "it's just kind of clear that that's a very useful shape"**
+- *Context:* 15:57 on a call, while new suspects were read to him for the hunt. Of the double helix: "I thought about
+  the double helix a few times, and I've said, 'No, that's DNA.' ... I don't know why I thought that". The time helix
+  ([4.4.2.2](../topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_2__born/README.md)) is a single coil that needed a second
+  axis for superposition to show up, which may be what drew him to a second strand *(guess)*. It was pointed out to
+  him that each strand of a double helix stores a copy of the other.
+- *Tried:* listed as a suspect in [4.4.29](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/) (N104), unjudged
+  under his brainstorm rule; not tested.
+- *Came out:* **open.**
+- *Known:* the shape is Watson and Crick's (1953). As a source of probability and information for this hunt it is not
+  in print as far as we know.
+
+**Very sticky pinballs: "they want free, but they also get stuck"**
+- *Context:* 15:56 on a call, during the hunt's brainstorm, right after his rule that suspects are included, not
+  judged. Balls bounce around and push outward, but clump hard if they get too close.
+- *Tried:* listed as a suspect (N107); it fits his one, two, crowd test directly. Not tested.
+- *Came out:* **open.**
+- *Known:* the same pair of urges is a real gas (pressure plus a short-range pull, van der Waals 1873) and, at the
+  largest scale, expansion against clumping into galaxies. Whether the stickiness can be gravity rather than a short
+  range pull is the open part.
+
 **The hunt: "it needs to be a noun and it needs to be not just a property ... what is that elephant at the bottom"**
 - *Context:* said on a call at 15:39, after the first brainstorm list for one source of probability and information
   came back full of abstract quantities (Fisher information, area, counts). He gave the reason: "a twist, for example,
