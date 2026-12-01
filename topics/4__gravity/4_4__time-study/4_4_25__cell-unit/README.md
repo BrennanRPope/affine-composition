@@ -160,7 +160,7 @@ physics, not ours, and it is order of magnitude only.
    d'Alembertian there is known (Sorkin 2007; Benincasa and Dowker 2010). Does the law's write-and-undo have a version
    on a sprinkling, and does it stay exactly undoable? *Tried on [4.4.27](../4_4_27__random-cells/):* yes, by a
    one-to-one pairing of small diamonds that picks no frame, but some cells need values from outside and the log loses
-   its waves (C58, C59).
+   its waves (C60, C61).
 2. **Where does the free information live?** A version of the log whose free values sit on a boundary would meet the
    area bound.
 3. **Can the cell's size come from the law plus one physical input?** Today it needs two (ħ and G).
