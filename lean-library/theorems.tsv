@@ -3429,6 +3429,14 @@ FusedAlgebra.Topics.Lean_7_2_8__Statistics	StatFused.xor_complement	propext, Cla
 FusedAlgebra.Topics.Lean_7_2_8__Statistics	StatFused.xor_ind	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_2_8__Statistics	StatFused.xor_lift	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_2_8__Statistics	StatFused.xor_table	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.backward_is_law_inverse	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.eps_corner	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.forward_reversed	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.law_inv_cancel	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.product_rule_step	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.rates_by_law	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.sample_hom	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_9__JetSolver	JetSolver.symmetric_reversed	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_3_2__KnotTheory	KnotTheory.alexander_T2	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_3_2__KnotTheory	KnotTheory.closeD_circ	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_3_2__KnotTheory	KnotTheory.closeD_tsum	propext, Classical.choice, Quot.sound

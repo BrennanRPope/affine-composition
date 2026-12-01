@@ -601,6 +601,7 @@ Folder: [topics/7__pure-math/](topics/7__pure-math/).
 | **7.2.6-S** | Dynamical systems | [folder](topics/7__pure-math/7_2_6__dynamical-systems/) |
 | **7.2.7-S** | Measure and probability | [folder](topics/7__pure-math/7_2_7__measure-probability/) |
 | **7.2.8-S** | Statistics from the circle operation | [folder](topics/7__pure-math/7_2_8__statistics/) · [page](topics/7__pure-math/7_2_8__statistics/index.html) |
+| **7.2.9-S** | The jet solver: one small algebra (jets with the law as the step) and one solver for differential equations, from exponential growth to heat, wave and contest integrals; stability is the wall | [folder](topics/7__pure-math/7_2_9__jet-solver/) · [teachers' note, draft](docs/TEACHING-NOTE.md) |
 
 ### 7.3 Topology and knots
 
