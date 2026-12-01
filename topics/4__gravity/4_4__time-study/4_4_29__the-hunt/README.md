@@ -16,13 +16,14 @@
   angle carries interference.
 - **Following:** Brennan's **triple helix** ([4.4.29.1](4_4_29_1__triple-helix/README.md)). It carries the time helix,
   a qubit, the pull and the Born rule, but no gravity, because shapes give no 1/r².
-- **Next, the crowd test:** do crowded coils make a pressure, and does it clump (gravity-like) or push out? Does
+- **Next, the crowd test (after the paper):** do crowded coils make a pressure, and does it clump (gravity-like) or push out? Does
   empty space look like coils all lined up, matter like a spot where they don't line up, or like a tangle that can't
   come undone? (Brennan, 16:20–16:23.)
-- **Front pocket (Brennan, 16:24):** particles as knots and tangles, "a particle model that's based on different knots
-  and different tangles", with his braided helices. Known version: Bilson-Thompson's three braided ribbons (2005)
-  give the first generation of particles, with twists as charge. After the crowd test: do tangles of the law's coils
-  give that catalogue, and what would make the law braid after all (4.4.29.1 found it braids only as the helix's turn)?
+- **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
+  ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
+  turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
+  turn of a third. When each crossing reads the strand it passes, the law braids fully and a full twist gives −1.
+  Open: does that moving dial give charge or spin?
 - **Suspects:** 106 logged. The brainstorm is **paused, not ended**; if it resumes, it comes in rounds of about ten.
 
 ![The riddle: the 30 best-fitting suspects against every clue](figures/ob1_clue_grid.png)
@@ -304,6 +305,19 @@ Brennan heard on the call: for the Bloch helix, the height carries the odds and 
 together might describe the material"; "empty space might be just all the coils lining up in the same direction";
 and, with cords tangling behind a desk in mind, "I'm wondering if matter is tangles." That is the crowd test, next.
 
+**16:24–16:40.** Brennan moved the knots-and-tangles idea to the front pocket and asked to read Bilson-Thompson's
+paper in full and see how the law fits ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)). Both papers were read in
+full (figures not visible). What came out:
+
+- **A twist is the law's turn.** A half twist is the law's half turn.
+- **Charge is the coil's turn count.** The lift reads turns mod one, so it can't see a ribbon's 2π charge; the
+  helix's height counts the turns and keeps it.
+- **Colour is the triple helix's turn of a third.**
+- **Miss, kept:** on one dial the law sees a braid only as a turn and a step on a triangular lattice, so some braids
+  look alike.
+- **Fix:** when each crossing reads the strand it passes, the crossing is a law step on a dial set by that strand.
+  Then the braids are all told apart and a full twist of three strands gives −1 (C68).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -333,3 +347,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [figure.py](figure.py): the clue-grid picture
 - [4_4_29_1__triple-helix/](4_4_29_1__triple-helix/README.md): the first suspect followed (4.4.29.1)
 - [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
+- [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the law (4.4.29.3)

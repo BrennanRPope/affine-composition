@@ -18,9 +18,13 @@ the idea was already in print, so that nobody reads a match with the literature 
   Bilson-Thompson's three braided ribbons, which give the first generation of particles with twists as charge. When
   that was called a back-pocket idea he said: "Let's keep it in our front pocket", then asked to read the whole paper
   and see how the law fits. It carries on his 16:02 hunch that several helices might braid "for certain things".
-- *Tried:* not yet. Next: read Bilson-Thompson (2005) and Bilson-Thompson, Markopoulou and Smolin (2006) against the
-  law; then, in the crowd test, whether crowded coils tangle and whether a tangle is stuck and acts like a particle.
-- *Came out:* open.
+- *Tried:* both papers read in full and checked against the law,
+  [4.4.29.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/) (7 checks). Whether
+  crowded coils tangle waits for the crowd test.
+- *Came out:* **fits in part.** A half twist is the law's half turn. The charge (a 2π twist = e/3) is the coil's turn
+  count, which the lift forgets and the helix keeps. Colour is the triple helix's turn of a third. Miss: on one dial
+  the law sees braids only as lattice steps. When each crossing reads the strand it passes, the law braids fully and
+  a full twist of three strands gives −1 (C68). Spin, dynamics and the generations stay open, as in the papers.
 - *Known:* Kelvin's vortex atoms (1867); Skyrme (1961); Faddeev and Niemi's knotted solitons (1997); Bilson-Thompson
   (2005). The law's coils as the strands would be ours.
 

@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 20 at 1 (restates), 25 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 29 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 25 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 30 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 32 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 33 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 42 known results read through the law, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 64 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 43 known results read through the law, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 65 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -143,6 +143,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C65 | checked result | 1 | ready | reframing | The time helix's second axis is the pull of probability: odds move between two readings at W\|a\|\|b\| sin(phase gap) and … | C61 |
 | C66 | checked result | 1 | ready | reframing | Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's … | C65 |
 | C67 | checked result | 2 | ready | reframing, bound | The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx … | – |
+| C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it … | C67 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -283,6 +284,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
 - **C65** The time helix's second axis is the pull of probability: odds move between two readings at W|a||b| sin(phase gap) and never with the first … ([4.4.28.1-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/README.md))
 - **C66** Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's state space (n … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
 - **C67** The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
+- **C68** A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it passes; read this … ([4.4.29.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/README.md))
 
 ## Theorems
 
@@ -910,6 +912,16 @@ The law cannot braid three strands: on one dial it commutes, and across dials th
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (sharp edge: the law's affine maps carry no braid of three strands beyond the triple helix's own turn, so braids must come from outside the law). *Hinges on:* Falls to 1 if a braid is never needed; a braid forced by a later result would make this the reason it lies outside the law.
 - **Sources and notes:** de Rham; Burde 1967 (affine representations of knot groups at roots of the Alexander polynomial); B3 as the trefoil group.
+
+### C68 · checked result · reframing
+
+A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it passes; read this way the law's crossings are Burau's: they braid at every slope, tell all three-strand braids apart, and make the full twist t³, −1 at t = e^(iπ/3), the sign C67 lost.
+
+- **Page:** [4.4.29.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/README.md) Bilson-Thompson's braided ribbons read through the law (a half twist is the law's half turn; charge is the coil's turn count, which the lift forgets and the helix keeps; one dial sees braids only as lattice steps; strands that read each other braid fully, full twist −1) (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (restates Burau's representation in the law's terms; it shows where C67's bound stops: braids need strands that read each other, not a law from outside). *Hinges on:* Rises to 2 if the moving dial (k set by a neighbour) turns out to be what gives Bilson-Thompson's twists their charge or the spinor sign.
+- **Uses:** C67
+- **Sources and notes:** Burau 1936; Magnus and Peluso 1969 (Burau faithful on three strands); Bilson-Thompson 2005; Bilson-Thompson Markopoulou Smolin 2006.
 
 ## Positions
 

@@ -1,0 +1,8 @@
+B1 tweedle = half turn; the lift forgets charge: PASS  {'half_turn_error': 8.881784197001252e-16, 'helon_lifts': {'UU': 1.0, 'EE': 1.0, 'UE': 1.0}, 'note': "a half turn composed with itself is the law's identity; a ribbon's 2 pi twist is invisible to the lift"}
+B2 charge is the unrolled twist: PASS  {'total_twist_over_pi': 6.0, 'lift_closes': True, 'charge_in_e': 1.0}
+B3 fifteen states, charges in thirds: PASS  {'states': 15, 'count_by_charge': {-1.0: 1, -0.666667: 3, -0.333333: 3, 0.0: 1, 0.333333: 3, 0.666667: 3, 1.0: 1}, 'note': 'the 3s are one triplet with its odd strand in each of three places: the three colours'}
+B4 colour = the helix's third of a turn: PASS  {'odd_strand_places': [2, 1, 0], 's1s2_turn_degrees': 120.0}
+B5 the plait is a lattice step: PASS  {'steps': {'B': [0.5, 0.866025], 'C': [-0.5, -0.866025], 'P': [-0.5, 0.866025], 'CP': [0.5, -0.866025]}, 'plait_powers_distance': [1.0, 2.0, 3.0]}
+B6 miss: the single dial can't tell all braids apart: PASS  {'commutator_burau_distance_from_identity': 22.153601, 'commutator_in_law': [np.float64(1.0), np.float64(0.0)]}
+B7 strands reading each other braid fully; full twist -1: PASS  {'braid_rule_and_dial_error': np.float64(6.4047456679787536e-15), 'full_twist_at_e^{i pi/3}': [[-1.0, 0.0], [0.0, -1.0]], 'note': 'Burau is faithful on three strands (Magnus-Peluso); its full twist is t^3 times the identity'}
+7 of 7 checks pass
