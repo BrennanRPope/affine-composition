@@ -1,0 +1,4 @@
+[PASS] M1 transistors: fixed k fits at |k| < 0.01, doubling every 2.0 years; plain k = 0 forecasts best: k = -0.0026; doubling 1.98 years; error after 2005 / 2010: exponential 0.36 / 0.33, fixed dial 1.47 / 1.46, turning dial inf / 1.88, slowing exponential 1.07 / 1.26
+[PASS] M2 clock speed leaves k = 0 after 2003; logistic fits best, the turning dial second, any fixed k far behind: by 2021 the 1971-2003 line is 51 times too high; AIC exponential -9.5, fixed dial -32.1, turning dial -83.5, logistic -88.8
+
+2/2 pass

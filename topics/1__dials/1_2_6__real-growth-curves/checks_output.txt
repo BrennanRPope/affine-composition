@@ -1,0 +1,7 @@
+[PASS] D1 N = (1 + k r t)^(1/k) has E = 1/r + k t, so dE/dt = k: E = k*t + 1/r
+[PASS] D2 dE/dt = 1 - N N''/N'^2 for any curve; N = t^alpha gives k = 1/alpha: power law: k = 1/alpha
+[PASS] D3 Kapitza 1996 is a turning dial: k = 1 - 2x arccot x, x = (T - t)/tau: k -> -1.0 long before T (von Foerster), k = 1 at T, k = 0 at x = 0.429, then k rises by about 2 pi per tau: 61.84 at x = -10, 124.67 at x = -20
+[PASS] D4 the turning dial u = u0 + integral of 1/E is computed exactly: closed form against trapezoid quadrature, three parameter sets
+[PASS] D5 bounded k: ln N grows without end; k turning without end: ln N levels off: k = 1/2: ln N = 6.5, 15.6, 24.9 at t = 1e2, 1e4, 1e6; E = 2 + 0.137 t^2 (k = 0.274 t): ln N -> 3.001, N -> 20.1
+
+5/5 pass

@@ -1,0 +1,7 @@
+[PASS] P1 population 1750-1960: fixed k near -1, a wall this century, and the data leave by 1965: k = -1.005, wall 2038; first 5% miss in 1965 (+5.5%)
+[PASS] P2 k read off the data: about -1 to 1960, crosses 0 near 1967, positive in every decade since: mean k 1775-1955 = -1.00; shortest e-folding time 48 years, centred on 1967; k since then 0.23 to 2.02
+[PASS] P3 whole record: turning k beats fixed k by far; Kapitza (3 numbers) edges the turning dial (4): rms / AIC: fixed dial 7.1% / -94.6, turning dial 4.2% / -112.1, logistic 17.6% / -60.0, Kapitza 4.2% / -114.6
+[PASS] P4 hold-out: fitted to 1980 the dial curves hit their wall; fitted to 2005 the turning dial beats fixed k and logistic and trails Kapitza: error after 2005: fixed dial 36%, turning dial 18%, logistic 25%, Kapitza 15%
+[PASS] P5 fitted to the level of N, both turning models put the turn 15 to 30 years after the data's: k = 0 in 1984 (turning dial), 1993 (Kapitza), 1967 (data)
+
+5/5 pass

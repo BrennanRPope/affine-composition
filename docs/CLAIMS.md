@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 8 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 9 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 22 known results read through the law, 4 not found in print, 4 unsure. 13 are bounds. Write-ups: 39 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 23 known results read through the law, 4 not found in print, 4 unsure. 14 are bounds. Write-ups: 40 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -53,6 +53,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C20 | theorem | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
 | C40 | theorem | ready | reframing | Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n … | C01, C02, C04 |
 | C41 | checked result | ready | reframing, bound | The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) … | C40 |
+| C43 | checked result | ready | reframing, bound | Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to … | C40 |
 
 ### 2 · [Shapes](../topics/2__shapes/)
 
@@ -184,6 +185,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
     C40 [theorem, reframing] Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at …   (also uses C02, C04)
         C41 [checked result, reframing, bound] The geometric and dynamic views of the growth dial meet at the wall: one more derivative …
+        C43 [checked result, reframing, bound] Read as the slope of the e-folding time, the dial k measured on real growth turns: world …
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -527,6 +529,15 @@ The geometric and dynamic views of the growth dial meet at the wall: one more de
 - **Checks:** [`topics/1__dials/1_2_5__growth-dial/checks.py`](../topics/1__dials/1_2_5__growth-dial/checks.py) (by hand)
 - **Uses:** C40
 - **Sources and notes:** Radius of convergence from the nearest singularity (Cauchy); the ODE y′ = yᵖ and its finite-time blow-up are textbook. New here is only the reading of the radius as the dial's wall.
+
+### C43 · checked result · reframing · bound
+
+Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to 1960 and crossed 0 near 1967, a k turning in time beats a fixed k but only ties Kapitza's 1996 model (itself a turning dial), transistor counts stay at k = 0, and a ceiling needs k without bound.
+
+- **Page:** [1.2.6-S](../topics/1__dials/1_2_6__real-growth-curves/README.md) Real growth curves on the growth dial: where they ride it, where they leave, and whether k turning explains it (write-up ready)
+- **Checks:** [`topics/1__dials/1_2_6__real-growth-curves/checks.py`](../topics/1__dials/1_2_6__real-growth-curves/checks.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_population.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_population.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_moore.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_moore.py) (by hand)
+- **Uses:** C40
+- **Sources and notes:** von Foerster, Mora and Amiot 1960 (hyperbolic population); Kapitza 1996 (Physics-Uspekhi 39, 57–71); Viboud, Simonsen and Chowell 2016 (the generalized-growth model, p = 1 − k); Moore 1965, 1975; data: UN, World Bank SP.POP.TOTL, Rupp's microprocessor trend data. New here is only the reading of k as dE/dt on real data and the score of a turning k against the known models.
 
 ## Positions
 

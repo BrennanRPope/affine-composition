@@ -109,6 +109,7 @@ Folder: [topics/1__dials/](topics/1__dials/).
 | **1.2.3-S** | The repetition dial: copies per element fall out of k (1/k cells); crowding between elements stays outside | [folder](topics/1__dials/1_2_3__repetition-dial/) |
 | **1.2.4-S** | Size weighting as a dial, and what the circle operation leaves over (the 54.5%) | [folder](topics/1__dials/1_2_4__size-dial-residual/) · [page](topics/1__dials/1_2_4__size-dial-residual/index.html) |
 | **1.2.5-S** | The growth dial: the law's weight (1 + k·t)^(1/k) as size in time, a line at k = 1, e^t at k = 0, blow-up for k < 0; zero, one, infinity and time on one dial; geometric and dynamic views meeting at the wall; compounding toward e (issue #20) | [folder](topics/1__dials/1_2_5__growth-dial/) |
+| **1.2.6-S** | Real growth curves on the dial: k is the slope of the e-folding time; world population sat at k ≈ −1 for two centuries and turned through 0 near 1967; a k turning in time beats a fixed k but only ties Kapitza 1996, which is itself a turning dial (k = 1 − 2x·arccot x); transistors per chip still at k = 0 through 2021, clock speed stopped in 2003; a ceiling needs k without bound | [folder](topics/1__dials/1_2_6__real-growth-curves/) |
 
 ### 1.3 Curvature dial d (plane law)
 
