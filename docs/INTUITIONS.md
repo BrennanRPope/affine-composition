@@ -11,6 +11,38 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**Testing the edges of the no-signalling rule: "it feels like we'd still be able to ... send the information ... back
+... a short time ... while ... things are still being worked out ... as a probability"; "there may be some traces of what
+reality will be"; "maybe there's a real way that the fabric is leaning".**
+- *Context:* right after 4.4.26 found that the only way a deterministic writer matches Bell's odds is one write outside
+  the light cone, and while the hidden-writer lead was being chased. On the same call he said you might see things from
+  the future "but that's only because it's being written in that future time". (Spoken; may be misheard.)
+- *Tried:* [4.4.26.1](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/)
+  H5 to H7: no-signalling against random operations, sharp and weak; weak readings sorted by a later outcome; how far a
+  reader of the law's log can see ahead.
+- *Came out:* **half held.** No signal gets back: no-signalling is a theorem and showed no edge (largest change
+  6×10⁻¹⁶). But the future does leave a lean in the earlier record: sorted by a later outcome, weak readings lean
+  toward it, even past the values the system can take. It is readable only in hindsight, as his own "only because it's
+  being written in that future time" says. In the law's log the fabric leans forward by simulation, exactly h writes
+  for a reader 2h+1 cells wide, then nothing (claim C58).
+- *Known:* no-signalling (Ghirardi, Rimini and Weber 1980); weak values and the two-state vector picture (Aharonov,
+  Albert and Vaidman 1988); retrocausal readings (Price, Wharton). The log's horizon is ours.
+
+**"My hunch is that the uh, writer will not be writing things in the future secretly. Um, that seems completely
+wrong."**
+- *Context:* 4.4.26 ended on a lead: a writer whose order is hidden is held to Bell's bound, so how could it be quantum?
+  One known way out is a hidden state that already knows the detector settings chosen later (superdeterminism). He
+  said this while asking for the lead to be chased. (Spoken; may be misheard.)
+- *Tried:* [4.4.26.1](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/)
+  H3 and H4: how much a source must know of later settings to reach quantum odds, and how much the law's own log
+  supplies.
+- *Came out:* **held for the law.** Quantum odds need 0.046 bits of the later settings in the source; the law's log
+  from a typical start gives exactly 0, in all 1576 placements tried, even where the past cones overlap. A
+  superdeterministic writer would have to rig the start by hand (claim C57). This doesn't refute superdeterminism in
+  general.
+- *Known:* superdeterminism ('t Hooft) and its price (Hall 2010, 2011) are known; the zero-bit result for the law's log
+  is ours.
+
 **"Is it reality's writer?"**, about the spinning twisted bubble (the Bartnik–McKinnon soliton), then **"Let's look for a
 writer by its signatures".**
 - *Context:* *(guess)* the append-only log raised the question of what writes it; the bubble came up as a striking

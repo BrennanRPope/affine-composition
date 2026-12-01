@@ -188,12 +188,14 @@ caution that the append-only universe is a hypothesis (C25).
    Bell's bound. Quantum odds need writes that fail to commute or reach outside the cone. Is there a write rule, from the
    law at the matrix level (where the repo's quantum results live: one mixing turn for the Born square, [3.3.1](../../../3__quantum/3_3_1__born-from-law/)),
    whose order is still gauge for everything a reader can measure? That would be a writer that is hidden and quantum at
-   once. Untried.
+   once. Narrowed on [4.4.26.1](4_4_26_1__hidden-order-bell/): not as a hidden writer of the scalar law (a finite-speed
+   bit shows its speed); what's left is the law's matrix form commuting across sites and not within one.
 2. **The wall as a horizon.** If the wall is a horizon, S6 puts the writer's heat at horizons, while the Page curve says
    records come back out. Which reading of the wall survives?
 3. **A random grid's tick.** S8 is for a regular grid. Causal sets avoid a frame but bring non-locality; how the law's
    self-writing log behaves on random cells is 4.4.25's open item too.
-4. **Superdeterminism as a dial.** The third way out of Bell (settings correlated with the hidden rule) wasn't tested.
+4. **Superdeterminism as a dial.** The third way out of Bell (settings correlated with the hidden rule). Tested on
+   [4.4.26.1](4_4_26_1__hidden-order-bell/): it costs 0.046 bits, and the law's log from a typical start gives 0.
 
 ## Assumptions
 
