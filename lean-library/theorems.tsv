@@ -2177,6 +2177,24 @@ FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.tphi_bloc
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.two_pn_miss	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.two_velocity_spin_factor	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.velocity_addition	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.copies_mem	
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.copies_val	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.fold_append	propext
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.fold_reverse_undo	propext
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.light_cone	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.turn_rule_contains_undo	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.undo_comp	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.undo_unique	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.waves_solve	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.writes_mirror	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.writes_prev_unique	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.count_rules	
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.narayana_not_mirror	
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.narayana_reads_back	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.ownMirror_iff	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.recip3_monic	
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.two_entry_mirror	propext
+FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.write_reads_back	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	

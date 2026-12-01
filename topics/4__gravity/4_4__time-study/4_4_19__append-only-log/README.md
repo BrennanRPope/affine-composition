@@ -10,7 +10,9 @@
 the wall) can check a few pieces of the idea, and those checks pass. The idea as a whole, that time's arrow *is* the gap
 between cheap writing and hard reading, is a reading of known physics. It is not derived from the law, and the law alone
 gives no arrow (step 6). A second round the same day (below) adds Brennan's picture of many event streams and his candidate
-source for the arrow, logical depth, and checks what the law can say about it.
+source for the arrow, logical depth, and checks what the law can say about it. **Dec 1, 2026:** "the law alone gives
+no arrow" is now proved in Lean as claim C27, and the logs of 4.4.20 and 4.4.21 as C28 and C29
+([CLAIMS.md](../../../../docs/CLAIMS.md)); the hypothesis itself is about nature and stays open (C25).
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **15 of 15 pass** (exact fractions, about a
 second). Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/)

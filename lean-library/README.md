@@ -6,7 +6,7 @@ One library for every Lean proof in the project, all built on one base of
 circle-operation laws, so each new proof starts from the same foundation.
 
 **Status:** every module compiles with core Lean 4.37.0-rc1 (no mathlib).
-3,985 theorems in the 184 modules `build.sh` compiles (Nov 30, 2026), none
+4,003 theorems in the 186 modules `build.sh` compiles (Dec 1, 2026), none
 uses `sorry`, and every one uses only Lean's three standard axioms.
 `Check.lean` verifies this on every build. The live count is the number of
 rows in `theorems.tsv`, also given at the top of

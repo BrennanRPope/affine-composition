@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" font-family="Helvetica, Arial, sans-serif">
+<rect width="960" height="560" fill="#ffffff"/>
+<text x="480.0" y="34" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">Time's arrow in the law: what is proved, checked and open (Dec 1, 2026)</text>
+<text x="480.0" y="58" text-anchor="middle" font-size="14" fill="#555">Strongest on the left. Each box names its claim row (C) or its check on pages 4.4.20 (H) and 4.4.21 (W).</text>
+<rect x="20.0" y="76" width="290" height="354" rx="10" fill="#e6f2e6" stroke="#2e7d32" stroke-width="2"/>
+<text x="165.0" y="102" text-anchor="middle" font-size="17" font-weight="bold" fill="#2e7d32">Proved in Lean</text>
+<text x="165.0" y="121" text-anchor="middle" font-size="12" fill="#2e7d32">theorem rung</text>
+<rect x="30.0" y="136" width="270" height="75" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1"/>
+<text x="38.0" y="154" font-size="13" font-weight="bold" fill="#222">No arrow from the law alone (C27)</text>
+<text x="42.0" y="172" font-size="12" fill="#333">· undo of a ∘ b = undo a ∘ undo b, unique</text>
+<text x="42.0" y="189" font-size="12" fill="#333">· reversed log of undos folds to the undo</text>
+<text x="42.0" y="206" font-size="12" fill="#333">· turns: any closed set holds its undos</text>
+<rect x="30.0" y="221" width="270" height="92" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1"/>
+<text x="38.0" y="239" font-size="13" font-weight="bold" fill="#222">Self-writing log (C28)</text>
+<text x="42.0" y="257" font-size="12" fill="#333">· same rule run backward</text>
+<text x="42.0" y="274" font-size="12" fill="#333">· row before fixed by two rows</text>
+<text x="42.0" y="291" font-size="12" fill="#333">· change spreads ≤ 1 cell per row</text>
+<text x="42.0" y="308" font-size="12" fill="#333">· f(i − t) ∘ g(i + t) solves it</text>
+<rect x="30.0" y="323" width="270" height="92" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1"/>
+<text x="38.0" y="341" font-size="13" font-weight="bold" fill="#222">Uneven memory (C29)</text>
+<text x="42.0" y="359" font-size="12" fill="#333">· next = last ∘ old reads back exactly</text>
+<text x="42.0" y="376" font-size="12" fill="#333">· mirror test ⇔ palindromic rule</text>
+<text x="42.0" y="393" font-size="12" fill="#333">· 18 of 162 symmetric; Narayana not</text>
+<text x="42.0" y="410" font-size="12" fill="#333">· every two-entry rule symmetric</text>
+<rect x="335.0" y="76" width="290" height="354" rx="10" fill="#fff4e0" stroke="#b26a00" stroke-width="2"/>
+<text x="480.0" y="102" text-anchor="middle" font-size="17" font-weight="bold" fill="#b26a00">Checked by computation</text>
+<text x="480.0" y="121" text-anchor="middle" font-size="12" fill="#b26a00">stays on the pages</text>
+<rect x="345.0" y="136" width="270" height="58" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1"/>
+<text x="353.0" y="154" font-size="13" font-weight="bold" fill="#222">Record shows its direction (W4, W5)</text>
+<text x="357.0" y="172" font-size="12" fill="#333">· forward settles on ρ = 1.4656</text>
+<text x="357.0" y="189" font-size="12" fill="#333">· backward swings: two growing modes</text>
+<rect x="345.0" y="204" width="270" height="58" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1"/>
+<text x="353.0" y="222" font-size="13" font-weight="bold" fill="#222">Cone is exact; mass fills it (H10–H12)</text>
+<text x="357.0" y="240" font-size="12" fill="#333">· edge reached every row</text>
+<text x="357.0" y="257" font-size="12" fill="#333">· slower content inside</text>
+<rect x="345.0" y="272" width="270" height="41" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1"/>
+<text x="353.0" y="290" font-size="13" font-weight="bold" fill="#222">Arrow lives only on the climb (H4)</text>
+<text x="357.0" y="308" font-size="12" fill="#333">· one extra bit picks the side</text>
+<rect x="345.0" y="323" width="270" height="41" rx="6" fill="#ffffff" stroke="#b26a00" stroke-width="1"/>
+<text x="353.0" y="341" font-size="13" font-weight="bold" fill="#222">Causal sets (W10–W13)</text>
+<text x="357.0" y="359" font-size="12" fill="#333">· branching marks the direction</text>
+<rect x="650.0" y="76" width="290" height="354" rx="10" fill="#eef0f8" stroke="#3949ab" stroke-width="2"/>
+<text x="795.0" y="102" text-anchor="middle" font-size="17" font-weight="bold" fill="#3949ab">Open</text>
+<text x="795.0" y="121" text-anchor="middle" font-size="12" fill="#3949ab">conjecture or reading</text>
+<rect x="660.0" y="136" width="270" height="58" rx="6" fill="#ffffff" stroke="#3949ab" stroke-width="1"/>
+<text x="668.0" y="154" font-size="13" font-weight="bold" fill="#222">Universe as an append-only log (C25)</text>
+<text x="672.0" y="172" font-size="12" fill="#333">· a hypothesis about nature;</text>
+<text x="672.0" y="189" font-size="12" fill="#333">· no proof can settle it</text>
+<rect x="660.0" y="204" width="270" height="58" rx="6" fill="#ffffff" stroke="#3949ab" stroke-width="1"/>
+<text x="668.0" y="222" font-size="13" font-weight="bold" fill="#222">Where the bit comes from</text>
+<text x="672.0" y="240" font-size="12" fill="#333">· why would nature's write rule</text>
+<text x="672.0" y="257" font-size="12" fill="#333">· be uneven?</text>
+<rect x="660.0" y="272" width="270" height="58" rx="6" fill="#ffffff" stroke="#3949ab" stroke-width="1"/>
+<text x="668.0" y="290" font-size="13" font-weight="bold" fill="#222">Light is the writing</text>
+<text x="672.0" y="308" font-size="12" fill="#333">· a reading of C28, not a theorem;</text>
+<text x="672.0" y="325" font-size="12" fill="#333">· c's value is a unit choice</text>
+</svg>

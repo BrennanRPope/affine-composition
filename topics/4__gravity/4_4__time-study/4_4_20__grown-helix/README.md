@@ -12,6 +12,9 @@
 [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **12 of 12 pass** (exact fractions, Gaussian
 rationals and integers mod a prime; about half a second). Numbers in [`results.json`](results.json). Pictures:
 [`figures.py`](figures.py) → [`figures/`](figures/) gh1 to gh4. Hashes: [`SHA256SUMS`](SHA256SUMS).
+**Dec 1, 2026:** the law-level pieces are now proved in Lean, in
+[`Lean_4_4_20__GrownHelix.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_20__GrownHelix.lean) (11 theorems; claims C27 and C28 in
+[CLAIMS.md](../../../../docs/CLAIMS.md)). See [Round 2: proving it](#round-2-proving-it-in-lean-dec-1).
 
 ## The result first
 
@@ -278,6 +281,41 @@ light cones but not the scale: the causal order alone fixes spacetime's geometry
 and McCarthy 1976; Malament 1977), and counting elements supplies the rest. This page's results are consistent with that
 and add nothing new to it as physics. What is new is seeing where in the *law* each piece sits.
 
+## Round 2: proving it in Lean (Dec 1)
+
+Brennan asked on Nov 30 whether these results could get closer to being listed as theorems. Until then every one was a
+check on examples. This round took each H result and asked: can it be stated as one sentence about the law, true on any
+commutative ring and any dial, and proved in core Lean? What came out, and what didn't:
+
+![What is proved, checked and open about time's arrow after this round](../4_4_21__written-edge/figures/wr5_proved_checked_open.svg)
+
+1. **Try: "the law can't tell a log from its reverse" as stated. A miss, and why.** "Any fact stated in the law's terms" is
+   not one Lean statement; it is a claim about every statement at once. So this round proved the facts it rests on
+   instead. Undoing respects the law: the undo of a ∘ b is (undo a) ∘ (undo b) (`undo_comp`), and the undo is unique
+   (`undo_unique`). A log reversed with every entry undone folds to the undo of the original, in any semiring, so for the
+   lifts of matrices too, where order matters (`fold_reverse_undo`). These are textbook; the point is that the bound now
+   rests on proofs, not examples.
+2. **Turning carries no arrow (H3): proved for rational turns.** For turns by fractions of a full turn (Fin n), any set
+   closed under composition contains an undo of each of its turns (`turn_rule_contains_undo`). Irrational turns on the
+   continuous circle are not covered; there the known theorem (closed subsemigroups of a compact group are groups) is
+   still quoted.
+3. **The climb's two arrows (H4): not proved.** The climb is ln|m|, and core Lean has no real logarithm. What it reduces to,
+   "c ≥ 0 and −c ≥ 0 force c = 0", is one line, so restating it would add nothing. Stays a checked result.
+4. **The self-writing log (H10, H11): proved in its undo-free form.** Written as
+   L_i(t+1) ∘ L_i(t−1) = L_{i−1}(t) ∘ L_{i+1}(t), the rule is literally the same with t+1 and t−1 swapped (`writes_mirror`),
+   and two consecutive rows fix the row before (`writes_prev_unique`). Every f(i − t) ∘ g(i + t) is a solution, one signal
+   each way at exactly one cell per row (`waves_solve`).
+5. **The light cone: a surprise worth keeping.** The proof that a change spreads at most one cell per row (`light_cone`)
+   never used the law. It holds for any rule that builds a cell from its two neighbours and its own entry one row back.
+   So the cone bound is a fact about locality, not about the law, as the page already said for Lieb–Robinson. What the law
+   adds is the exact wave solutions in 4.
+6. **Not proved, kept as bounds on this round:** that the products in 4 are *all* the solutions (the grid splits into two
+   parity classes, more bookkeeping than this round spent), that a change actually reaches the cone's edge, and the
+   physical reading that light *is* the writing. Those stay checked results or readings.
+
+**Does it open a lead?** Not a new one. It firms up the floor under the arrow question: the law alone provably carries no
+arrow, so whatever gives time a direction has to be added, and 4.4.21's uneven memory is the candidate.
+
 ## What this means for the two questions
 
 **Question 1.** The law does not force one-way growth (try 1). It forces something weaker and still useful: an arrow, if
@@ -328,7 +366,9 @@ question 2 with the arrow added: append rows only at the top and see what change
   term is one integer law power. "Speed" means cells per tick; the cell size and tick are units.
 - **Speeds.** The s rung's composition is taken from 0.4.4 D4; s = 1/9 and 1/4 are examples.
 - **What is checked how.** H1 to H12 are exact checks on chosen examples, except the turn/climb ratio in H2 and the
-  irrational and q-fold turns in H3 (floating point, 10⁻¹²). Nothing on this page is in Lean. The two physical readings
+  irrational and q-fold turns in H3 (floating point, 10⁻¹²). Round 2 proves H1, H3 (rational turns only) and the
+  undo-free self-writing log's reversibility, cone bound and wave solutions in Lean, over any commutative ring (the
+  matrix reversal over any semiring); the turn theorem treats a turn as an element of Fin n. The two physical readings
   (the arrow as one bit on the climb; light as the log's write speed) are readings, not theorems.
 
 ## Known vs new
@@ -346,6 +386,8 @@ question 2 with the arrow added: append rows only at the top and see what change
 | Local update rules give a light cone; reversible second-order automata | known | Lieb and Robinson 1972; Fredkin; Toffoli and Margolus 1987 |
 | The leapfrog wave equation at Courant number 1 is exact (d'Alembert); its multiplicative form is the law's reversible write rule | known numerics (Courant, Friedrichs and Lewy 1928); the law reading is new framing | — |
 | A grown order with the light cone as its structure, arrow put in by hand; lattice breaks Lorentz invariance, sprinkling keeps it; order fixes geometry up to scale | known | Bombelli et al. 1987; Rideout and Sorkin 2000; Dowker, Henson and Sorkin 2004; Hawking, King and McCarthy 1976; Malament 1977 |
+| Undo respects the law; reversed logs of undos; closed sets of rational turns hold their undos; the self-writing log is its own mirror, has a cone, and is solved by f(i − t) ∘ g(i + t) | known math, **proved in Lean** here (claims C27, C28) | Lean_4_4_20__GrownHelix.lean |
+| The cone bound needs no law at all, only locality | known (Lieb and Robinson 1972), proved here for every local rule of this shape | `light_cone` |
 | The arrow is one bit on the climb (same as the cone's future half); light is the self-writing log's write speed | **open readings**, Brennan's questions and framing, Nov 30 | tally row U30 |
 
 No new mathematical fact is claimed, so nothing goes to the [new-facts levers](../../../9__reviews/9_3_4__new-facts-levers/).

@@ -12,7 +12,9 @@
 on a voice call. Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **13 of 13 pass** (exact
 fractions and integers mod a prime, plus labelled numeric roots; well under a second). Numbers in
 [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) wr1 to wr4. Hashes:
-[`SHA256SUMS`](SHA256SUMS).
+[`SHA256SUMS`](SHA256SUMS). **Dec 1, 2026:** W1, W3, W6's two-entry case and W7 are now proved in Lean, in
+[`Lean_4_4_21__WrittenEdge.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_21__WrittenEdge.lean) (7 theorems; claim C29 in [CLAIMS.md](../../../../docs/CLAIMS.md)).
+See [Round 3: proving it](#round-3-proving-it-in-lean-dec-1).
 
 ## The result first
 
@@ -201,6 +203,32 @@ deterministic and visible in the record.
 
 ![Uneven memory written by links on a sprinkled causal set; read backward only even memory on a chain has a mirror](figures/wr4_memory_on_a_causal_set.png)
 
+## Round 3: proving it in Lean (Dec 1)
+
+Brennan asked whether these results could be listed as theorems. Here is how far that got:
+
+![What is proved, checked and open about time's arrow after this round](figures/wr5_proved_checked_open.svg)
+
+1. **Every write reads back (W1): proved, on any commutative ring.** If last' undoes last, then last' ∘ (last ∘ old) = old
+   (`write_reads_back`), so a Narayana log is fixed by its last three entries (`narayana_reads_back`). No field is
+   needed: only that the entry being stepped over has an undo.
+2. **The mirror test (W3, W7): proved for every integer rule, not only the box.** checks.py tried a, b in −4..4 and found 18
+   symmetric rules, all palindromic. In Lean the test was written out exactly (monic reciprocal against p and against
+   p(−x)), and for every integer a, b with g = ±1 it holds exactly when b = a, g = −1 or b = −a, g = +1
+   (`ownMirror_iff`). The count, 18 of 162, is then a corollary, and Lean also checks it directly (`count_rules`).
+   Narayana's rule fails the test (`narayana_not_mirror`); every invertible two-entry rule passes (`two_entry_mirror`),
+   which is why Fibonacci leaves no trace.
+3. **A miss: "no relabelling turns it into its mirror".** The test compares characteristic polynomials. That failing it
+   rules out every linear relabelling is the standard fact that similar matrices share a characteristic polynomial. It
+   needs matrices and determinants, which core Lean doesn't have, so it is quoted (Lamb and Roberts 1998), not proved.
+4. **Not proved: the record shows its direction (W4, W5).** That needs the roots of x³ − x² − 1, which are irrational. The
+   first Lean step would be "x³ − x² − 1 has no rational root" (only ±1 could be one, and neither is). It stays a checked
+   result, and the causal-set results (W10 to W13) do too.
+
+**Does it open a lead?** One small step: the palindrome rule over all integers turns "symmetry is rare" from a count in a
+box into a rule, so the tuned case is now named exactly. The open question is unchanged: why nature's write rule would be
+uneven.
+
 ## What this means
 
 The law can give the written edge a direction without the wall, without erasing, and without leaving determinism: write
@@ -244,7 +272,9 @@ below, marks its direction in the record whatever the memory, with birth order s
   great-grandparent by another); W13's climbs are integers (the law on dial 0, equivalently ln of lifts). They check
   values written on a given set, not CST's growth probabilities, and W13's backward test allows only sign patterns by
   height parity as the possible mirror.
-- **What is checked how.** W1 to W10 are exact on chosen examples except as above. Nothing is in Lean. The readings (the
+- **What is checked how.** W1 to W10 are exact on chosen examples except as above. Round 3 proves W1 (any commutative ring, an
+  undo of the stepped-over entry assumed), and W3, W6's two-entry case and W7 for the polynomial test over all integers
+  in Lean; the link from the test to "no linear relabelling" is quoted, not proved. The readings (the
   arrow as uneven memory; the causal set lead) are readings, not theorems.
 
 ## Known vs new
@@ -255,6 +285,7 @@ below, marks its direction in the record whatever the memory, with birth order s
 | Narayana's cows c(t+1) = c(t) + c(t−2), growth the supergolden ratio, a Pisot number | known | OEIS A000930; Narayana Pandita (1356) |
 | Number of expanding directions is a topological conjugacy invariant of hyperbolic linear maps | known | standard (e.g. Katok and Hasselblatt 1995) |
 | The law's absorbing wall picks a side by continuity; the end-swap is algebraic but discontinuous | new as a statement about the law, one line of known math | — |
+| Every law write reads back; a three-entry rule with g = ±1 passes the mirror test exactly when palindromic (all integers); every two-entry rule passes | elementary; the palindrome rule and count are ours, **proved in Lean** (claim C29) | Lean_4_4_21__WrittenEdge.lean |
 | An uneven law write rule is undoable yet leaves a readable direction in its record; 144 of 162 three-entry rules do | **new reading** in the law (the math is known) | tally row U31 |
 | Causal sets: order + number = geometry, sequential growth, label invariance and Bell causality, Λ ~ 1/√V, Lorentz invariance from sprinkling, nonlocal d'Alembertian, Kleitman–Rothschild dominance, no quantum dynamics yet | known | Bombelli et al. 1987; Rideout and Sorkin 2000; Sorkin 1991, 2007; Ahmed et al. 2004; Dowker, Henson and Sorkin 2004; Benincasa and Dowker 2010; Kleitman and Rothschild 1975; Loomis and Carlip 2018; Surya 2019 |
 | A commutative law field on a causal set is independent of birth order; a non-commuting one is not | known math (commutativity), **new** as the link between the law and CST's label invariance | tally row U31 |

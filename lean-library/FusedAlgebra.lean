@@ -184,4 +184,6 @@ import FusedAlgebra.Topics.Lean_7_4_3_1__HiddenSpace
 import FusedAlgebra.Topics.Lean_1_1_5__NewTies11
 import FusedAlgebra.Topics.Lean_3_4_2__QuantumAction
 import FusedAlgebra.Foundations.Lean_0_4_3__RungOneLineage
+import FusedAlgebra.Topics.Lean_4_4_20__GrownHelix
+import FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge
 import FusedAlgebra.Lean_9_4_1__Deprecated

@@ -20,12 +20,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 17 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 20 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 5 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 7 known, 12 known results read through the law, 3 not found in print, 4 unsure. 4 are bounds. Write-ups: 26 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 8 known, 14 known results read through the law, 3 not found in print, 4 unsure. 5 are bounds. Write-ups: 29 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -73,8 +73,11 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C10 | theorem | ready | reframing | Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the … | C02, C07 |
 | C11 | theorem | ready | reframing | Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one … | C10 |
 | C12 | theorem | ready | reframing | In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = … | C04, C10 |
+| C27 | theorem | ready | known, bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | C01 |
+| C28 | theorem | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
+| C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
-| C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05 |
+| C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
 ### 5 · [Fields, matter, heat, flow](../topics/5__fields/)
@@ -134,7 +137,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
-        C25 [open, unsure] Hypothesis: the universe is an append-only log of law steps, so information is never …   (also uses C05)
+        C25 [open, unsure] Hypothesis: the universe is an append-only log of law steps, so information is never …   (also uses C05, C27, C28, C29)
     C05 [theorem, known] The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = …   (also uses C02, C04)
         C06 [theorem, known] Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in …
         C13 [checked result, reframing, bound] A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's …   (also uses C12)
@@ -149,6 +152,9 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C20 [theorem, reframing, bound] The law's dials halve the power set by joining but never by iteration: a dial rule gives …
     C21 [checked result, new] In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the …
     C24 [checked result, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
+    C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
+    C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
+    C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
 ```
 
 ## Theorems
@@ -311,6 +317,36 @@ The law's dials halve the power set by joining but never by iteration: a dial ru
 - **Uses:** C19
 - **Sources and notes:** The size obstruction under choice is standard (well-ordered sizes can't descend forever); without choice it goes away (Jech–Sochor; Karagila 2014) and building the dial there is an open lead. That the law's dials miss the iteration half is ours and elementary
 
+### C27 · theorem · known · bound
+
+The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is unique; a log reversed with every entry undone folds to the undo of the original, in any semiring (so for matrices too); and on turns by fractions of a full turn, any set closed under composition holds an undo of each of its turns.
+
+- **Page:** [4.4.20-O](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log? (write-up ready)
+- **Lean:** `GrownHelix.undo_comp`, `GrownHelix.undo_unique`, `GrownHelix.fold_reverse_undo`, `GrownHelix.turn_rule_contains_undo`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py) (by hand)
+- **Uses:** C01
+- **Sources and notes:** Loschmidt 1876 (reversible steps pick no direction); inverse of a product reversed (textbook group theory); a submonoid of a finite group is a subgroup. What is not proved: the climb's two arrows (they need real logarithms), and that no other part of the law supplies the missing bit (argued on 4.4.20, try 5).
+
+### C28 · theorem · reframing
+
+The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the row before from two consecutive rows, spreads a change at most one cell per row, and is solved by every f(i − t) ∘ₖ g(i + t), a signal running each way at exactly the write speed.
+
+- **Page:** [4.4.20-O](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log? (write-up ready)
+- **Lean:** `GrownHelix.writes_mirror`, `GrownHelix.writes_prev_unique`, `GrownHelix.light_cone`, `GrownHelix.waves_solve`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py) (by hand)
+- **Uses:** C01
+- **Sources and notes:** Reversible cellular automata (Fredkin; Toffoli and Margolus 1987); discrete d'Alembert solution of the 1+1 wave equation; Lieb and Robinson 1972 for the cone bound. What is not proved: that these products are all the solutions, that a change reaches the cone's edge, and the physical reading that light is the writing; c's value is a choice of units (4.4.20, try 8).
+
+### C29 · theorem · reframing
+
+Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a three-entry write rule c(t+1) = a·c(t) + b·c(t−1) + g·c(t−2) with g = ±1 passes the reciprocal-polynomial mirror test exactly when it is palindromic (18 of the 162 rules with a, b in −4..4, Narayana's not among them), while every invertible two-entry rule passes it.
+
+- **Page:** [4.4.21-O](../topics/4__gravity/4_4__time-study/4_4_21__written-edge/README.md) Can the law give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers) (write-up ready)
+- **Lean:** `WrittenEdge.write_reads_back`, `WrittenEdge.narayana_reads_back`, `WrittenEdge.ownMirror_iff`, `WrittenEdge.narayana_not_mirror`, `WrittenEdge.count_rules`, `WrittenEdge.two_entry_mirror`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_21__written-edge/checks.py`](../topics/4__gravity/4_4__time-study/4_4_21__written-edge/checks.py) (by hand)
+- **Uses:** C01
+- **Sources and notes:** Lamb and Roberts 1998 (time-reversal symmetry; a reversible linear map has a self-reciprocal characteristic polynomial); Narayana's cows sequence (OEIS A000930). The count and the palindrome rule over all integers are ours. What is not proved: that failing the test rules out every linear relabelling (standard linear algebra, not redone), and that the record shows its direction (forward one growing mode, backward two), which needs the roots of x³ − x² − 1 and stays a checked result on 4.4.21.
+
 ## Checked results
 
 Checked by a script. Evidence, not proof: each holds on the cases the script tries.
@@ -398,8 +434,8 @@ Hypothesis: the universe is an append-only log of law steps, so information is n
 
 - **Page:** [4.4.19-O](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/README.md) Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py`](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py) (by hand)
-- **Uses:** C04, C05
-- **Sources and notes:** The checks pass on the pieces the law can test; the law alone gives no arrow. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
+- **Uses:** C04, C05, C27, C28, C29
+- **Sources and notes:** The checks pass on the pieces the law can test. The law alone gives no arrow, now proved (C27); the self-writing log and uneven memory are proved in C28 and C29. The hypothesis itself is about the universe and stays open. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
 
 ### C26 · open · unsure
 
