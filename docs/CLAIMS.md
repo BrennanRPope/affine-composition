@@ -20,12 +20,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 22 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 23 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 6 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 16 known results read through the law, 3 not found in print, 4 unsure. 8 are bounds. Write-ups: 32 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 16 known results read through the law, 4 not found in print, 4 unsure. 9 are bounds. Write-ups: 33 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -78,6 +78,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
 | C30 | theorem | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
 | C31 | theorem | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
+| C33 | theorem | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | C01, C30 |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
@@ -160,6 +161,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
+    C33 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -374,6 +376,16 @@ No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combin
 - **Lean:** `DerivativeRungs.assoc_of_surj_hom`, `DerivativeRungs.no_high_rung`, `HyperLadder.lad_assoc_iff`
 - **Checks:** [`topics/4__gravity/4_1_4__derivative-rungs/checks.py`](../topics/4__gravity/4_1_4__derivative-rungs/checks.py) (by hand)
 - **Sources and notes:** Elementary (a homomorphic image of an associative operation is associative); the ladder's associativity theorem is on 0.2.1. Assumes the label reaches every value; the physics premise that boosts compose as a group is standard.
+
+### C33 · theorem · new · bound
+
+A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law with roles swapped gives a two-way rule that undoes exactly, returns the plain law on a uniform dial, and is its own time reverse with nothing undone or mirrored, as Einstein's equations are; started smooth it does not clump.
+
+- **Page:** [4.4.23-O](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/README.md) Does a dial that pushes back give time a direction? (no, as in general relativity; and the law's two-way rule does not clump) (write-up ready)
+- **Lean:** `TwoWayDial.duality`, `TwoWayDial.undo_cancel`, `TwoWayDial.write_relation`, `TwoWayDial.reads_back`, `TwoWayDial.time_symmetric`, `TwoWayDial.fixed_dial_stays`, `TwoWayDial.fixed_dial_write`, `TwoWayDial.climb_feels_dial`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/checks.py) (by hand)
+- **Uses:** C01, C30
+- **Sources and notes:** Einstein's equations are time-symmetric and general relativity's arrow is a boundary condition (Past Hypothesis, Albert 2000; Weyl curvature hypothesis, Penrose 1979); gravitational clumping (Lynden-Bell and Wood 1968; Padmanabhan 1990); two-headed arrows (Carroll and Chen 2004; Barbour, Koslowski and Mercati 2014); reversible second-order rules (Toffoli and Margolus 1987). What is not proved: that the two halves are free waves at first order and that a smooth start does not clump (an exact limit check and a floating-point run on 4.4.23), and that the whole matrix slope runs alone on maps of the plane (textbook, checked); the carry (values kept, p = 0) is a choice the law does not make.
 
 ## Checked results
 

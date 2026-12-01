@@ -2207,6 +2207,14 @@ FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.sandwich_mirror	propext
 FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.sandwich_mirror_maps	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.slope_comp	
 FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.slope_of_write	
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.climb_feels_dial	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.duality	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.fixed_dial_stays	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.fixed_dial_write	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.reads_back	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.time_symmetric	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.undo_cancel	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial	TwoWayDial.write_relation	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	
