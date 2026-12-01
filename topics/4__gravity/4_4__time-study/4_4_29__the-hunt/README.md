@@ -501,6 +501,12 @@ spin that changes while charge stays, and that pins the charge to the linking co
 quantum is spin 1, kept). The half comes from the knot tied into the net, the belt trick, already in the axioms at the
 quaternion level. Next: yarn twist and writhe, now tracking the linking count.
 
+**21:40.** Does space curve from the axioms alone ([4.4.29.20](4_4_29_20__does-space-curve/README.md)), Brennan's
+21:05 question? No. Moving the net's points never curves space (Saint-Venant, Lean), and the clocks touch only time, so
+light bends half as much as measured and Mercury turns a third. One added rule, a slow clock's cell stretched by the
+same factor, gives both in full; it is a forced fit, predicts a 4.6% wider black-hole shadow and no horizon, and waits
+on Brennan's yes. The whirl page also gained the loop sign: a held −1 survives every re-zeroing of the clocks (Lean).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -541,6 +547,7 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_17__literature/](4_4_29_17__literature/README.md): literature check (4.4.29.17)
 - [4_4_29_18__clock-sync/](4_4_29_18__clock-sync/README.md): local clocks that tend to agree (4.4.29.18)
 - [4_4_29_19__whirl/](4_4_29_19__whirl/README.md): the skipping-rope whirl and spin ½ (4.4.29.19)
+- [4_4_29_20__does-space-curve/](4_4_29_20__does-space-curve/README.md): does space curve from the axioms alone (4.4.29.20)
 - `figures/ob5_gemini_yarn_black_hole.png`, `figures/ob6_gemini_yarn_spiral.png`: Brennan's Gemini pictures (brainstorm)
 - [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)

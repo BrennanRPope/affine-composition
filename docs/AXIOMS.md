@@ -112,8 +112,12 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   not in the axioms.
 - **The sync process's form:** a soft sync of rates or Kuramoto-style phase sync? 4.4.29.18: phase sync locks every
   clock to one rate, so no clock runs slow; rate sync gives time dilation. Not decided.
-- **Space stretching with the clocks (γ = 1).** A clock field alone leaves space flat and fails light bending and
-  Mercury (4.4.29.18). Does the slack field supply the stretch? Untested.
+- **Space stretching with the clocks (γ = 1): asked, waiting on Brennan.** The axioms as they stand leave space flat:
+  clocks touch only time, and the slack field only moves points, which never curves space (4.4.29.20, Lean). So light
+  bends half and Mercury turns a third. The smallest rule that fixes both, with nothing else tuned: **a cell's rest
+  length is the inverse of its clock's rate (rate × length = 1)**. It composes by the lift (Lean), predicts a
+  black-hole shadow 4.6% wider than general relativity and no horizon, and is a forced fit. Not in the axioms unless
+  Brennan says yes.
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)
@@ -128,6 +132,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - A shared clock (every clock pulled toward one absolute rate) screens the sync pull to a short range (4.4.29.18).
 - Clocks alone as gravity: a clock field leaves space flat, so light bends half as much as measured (4.4.29.18;
   Nordström's scalar gravity fails the same way).
+- Slack and springs as the stretch: moving the net's points never curves space (4.4.29.20; Saint-Venant 1864, Lean).
 
 ## How to use this page
 

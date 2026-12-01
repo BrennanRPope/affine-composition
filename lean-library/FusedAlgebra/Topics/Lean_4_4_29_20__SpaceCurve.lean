@@ -71,11 +71,3 @@ theorem first_order_stretch (U : R) : (1 - U) * (1 + U) = 1 - U * U := by
 
 end SpaceCurve
 
-#print axioms SpaceCurve.strain_flat
-#print axioms SpaceCurve.gr_space_curved
-#print axioms SpaceCurve.no_displacement_gives_gr
-#print axioms SpaceCurve.reciprocal_composes
-#print axioms SpaceCurve.length_fixed_by_rate
-#print axioms SpaceCurve.first_order_stretch
-#print axioms Whirl.minus_one_not_identity
-#print axioms Whirl.four_pi_lift

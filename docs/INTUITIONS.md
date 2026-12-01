@@ -113,6 +113,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Known:* a helical spring's stiffness comes from its wire's torsion (k = G d⁴ / 8 D³ n); springs in series add as 1/k,
   in parallel as k; Kelvin's vortex atoms (1867); Sakharov's induced gravity (1967): gravity as the elasticity of the
   vacuum; Levin–Wen string-nets (2005).
+- *Later (Dec 1, 21:05–21:40, on "I really need to know if the curvature falls out"):* [4.4.29.20](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_20__does-space-curve/)
+  sharpened "requires stretchiness". A spring pulled longer never curves space (moving points is only relabelling flat
+  space; Saint-Venant 1864, Lean), so the stretch gravity needs is the other kind: rest lengths that change, like a
+  plate warmed unevenly. One added rule, a slow clock's cell is stretched by the same factor, gives the full light
+  bending and Mercury; it is a forced fit, waiting on his yes. *Known:* Saint-Venant, Kröner's defect theory, the
+  exponential metric (Yilmaz 1958).
 
 **A black hole as a tangle pulling in the universe's slack**
 - *Context:* 19:45–19:46, on Brennan's second Gemini picture (a heavy knot denting a woven net): "a black hole basically

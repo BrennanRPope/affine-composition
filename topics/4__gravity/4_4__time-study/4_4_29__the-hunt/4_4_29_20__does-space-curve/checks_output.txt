@@ -1,0 +1,17 @@
+S1  slack drawn in (centre of dilatation, u = A r/r^3): largest strain 7.40e-02, largest curvature 4.9e-17
+S1  a twist about z (u = w(r) z x r): largest strain 3.64e-01, largest curvature 2.7e-16
+S1  a random smooth wobble: largest strain 5.24e+00, largest curvature 6.2e-15
+S1  GR's space, h = 2U delta: curvature along the axis matches -d_i d_j U to 0.18 (grid), falls as r^-3.12; largest 7.69e-02, against at most 6.2e-15 for every displacement.
+S1  PASS (rule-it-out, negative): every way the net can move its points leaves space flat to rounding, because a displacement is only a relabelling of flat space. GR's space is curved, as 1/r^3 (tidal). So slack, springs and twists can't supply the stretch; neither can the clocks, which touch only time.
+S2  clocks only: light at the Sun's edge bends 0.876" (0.5000 of 4M/b); Mercury turns 14.33" per century (0.3333 of GR's 6piM/a(1-e^2)).
+S2  reciprocal cell: light at the Sun's edge bends 1.751" (1.0000 of 4M/b); Mercury turns 42.98" per century (1.0000 of GR's 6piM/a(1-e^2)).
+S2  GR: light at the Sun's edge bends 1.751" (1.0000 of 4M/b); Mercury turns 42.98" per century (1.0000 of GR's 6piM/a(1-e^2)).
+S2  PASS (rule-it-out, negative): the axioms as they stand give half the light bending and a third of Mercury's turn. Curvature does not fall out.
+S2  PASS: one added rule, a slow clock's cell is stretched by the same factor (rate x length = 1), gives the full 1.75" and 42.98" with no number tuned. Measured: 1.7512 +- 0.0016" (VLBI, Lambert and Le Poncin-Lafitte 2009, gamma within 2e-4), Mercury 42.98"; Cassini pins gamma = 1 to 2e-5 (Bertotti et al. 2003).
+S3  clocks only: photon ring at r = 1.000 M (isotropic), shadow edge b = 2.7183 M, -47.7% against GR
+S3  reciprocal cell: photon ring at r = 2.000 M (isotropic), shadow edge b = 5.4366 M, +4.6% against GR
+S3  GR: photon ring at r = 1.866 M (isotropic), shadow edge b = 5.1962 M, +0.0% against GR
+S3  clocks only: bending = 2.0000 M/b + 1.0009 pi (M/b)^2 + ...  (GR: 4 M/b + 15/4 pi (M/b)^2)
+S3  reciprocal cell: bending = 4.0000 M/b + 4.0009 pi (M/b)^2 + ...  (GR: 4 M/b + 15/4 pi (M/b)^2)
+S3  GR: bending = 4.0000 M/b + 3.7509 pi (M/b)^2 + ...  (GR: 4 M/b + 15/4 pi (M/b)^2)
+S3  The reciprocal cell agrees with GR to first order and parts from it after: shadow +4.6% (EHT on Sgr A*: shadow within about 10% of GR, so not yet ruled out); no horizon (exp(-2U) never reaches 0: the exponential metric, Yilmaz 1958; a wormhole, Boonserm et al. 2018); second-order bending c2 = 4.00 against 3.75 (a gap of 0.7 micro-arcsec at the Sun's edge, against GR's whole second-order term of 11; neither measured yet). Clocks alone make the shadow -48%, ruled out by the EHT as well.

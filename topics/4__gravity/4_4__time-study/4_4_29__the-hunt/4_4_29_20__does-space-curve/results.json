@@ -1,0 +1,66 @@
+{
+ "S1": {
+  "displacements": {
+   "slack drawn in (centre of dilatation, u = A r/r^3)": {
+    "strain": 0.07395933282462001,
+    "curvature": 4.85722573273506e-17
+   },
+   "a twist about z (u = w(r) z x r)": {
+    "strain": 0.3640708779179058,
+    "curvature": 2.693700297540236e-16
+   },
+   "a random smooth wobble": {
+    "strain": 5.241892608806179,
+    "curvature": 6.217248937900877e-15
+   }
+  },
+  "gr_slope": -3.1156427935862836,
+  "gr_largest": 0.07688957537667535
+ },
+ "S2": {
+  "clocks only": {
+   "bending_ratio": 0.500000078539823,
+   "bending_arcsec": 0.8755952993880034,
+   "precession_ratio": 0.3333338554005479,
+   "precession_arcsec_per_century": 14.326689105115546
+  },
+  "reciprocal cell": {
+   "bending_ratio": 1.0000003141593221,
+   "bending_arcsec": 1.7511908738524156,
+   "precession_ratio": 1.0000039731176857,
+   "precession_arcsec_per_century": 42.98017076459813
+  },
+  "GR": {
+   "bending_ratio": 1.0000002945243585,
+   "bending_arcsec": 1.7511908394678573,
+   "precession_ratio": 1.0000036213959727,
+   "precession_arcsec_per_century": 42.9801556475989
+  }
+ },
+ "c1": {
+  "clocks only": 1.999999801647776,
+  "reciprocal cell": 3.9999998016477853,
+  "GR": 3.9999998016477845
+ },
+ "S3": {
+  "ring": {
+   "clocks only": {
+    "photon_sphere": 1.0,
+    "b_crit": 2.718281828459045
+   },
+   "reciprocal cell": {
+    "photon_sphere": 2.0,
+    "b_crit": 5.43656365691809
+   },
+   "GR": {
+    "photon_sphere": 1.8660254037844386,
+    "b_crit": 5.196152422706632
+   }
+  },
+  "c2": {
+   "clocks only": 1.0009471083632893,
+   "reciprocal cell": 4.0009460337209815,
+   "GR": 3.7509462311181374
+  }
+ }
+}
