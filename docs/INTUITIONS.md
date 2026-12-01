@@ -11,6 +11,22 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"Gravity might be able to perform a bulk operation. Or pressure might be able to perform a bulk operation."**
+- *Context:* 23:09–23:11, on a call, right after sorting gravity as a crowd force. He asked to run the critics of
+  emergent gravity against the model ("let's look at what the critics say"), and when the entanglement test came up
+  (two masses each in two places; if gravity entangles them it can't be a plain classical go-between) he added: "I still
+  think even if it came out that way ... we might be able to say there's a way to have a bulk operation. In that sense.
+  ... I don't know if I'm predicting that gravity can't do it." *(guess)* He didn't want "crowd force" to be read as
+  "classical force" before it was checked.
+- *Tried:* a toy bulk operation ([4.4.29.24](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_24__the-critics/README.md),
+  K3): two masses push on one shared mode of the net that loses energy at some rate.
+- *Came out:* **the hunch holds in the toy.** A shared mode that rings and keeps its energy entangles the two masses
+  fully, as one coherent bulk operation; one that relaxes decoheres them instead. Whether the real net rings is open
+  (the pulsars already need it to). No prediction recorded: he made none, and the page makes none.
+- *Known:* collective modes entangle qubits, the trapped-ion gate (Cirac and Zoller 1995; Mølmer and Sørensen 1999);
+  whether gravity-mediated entanglement proves gravity quantum is debated (Hall and Reginatto 2018; Fragkos, Kopp and
+  Pikovski 2022).
+
 **"I think gravity is derived": two kinds of force, exchange and crowd**
 - *Context:* ~23:00–23:08, on a call, after the whole jet (4.4.29.23) showed gravity coming from frame sync across the
   whole net. His words: "I think gravity is derived"; "maybe we've been trying to unify gravity with the other nuclear

@@ -1,0 +1,33 @@
+K1 neutron level 1: 1.407 peV, turning height 13.7 um; our clock shifts it by 4.0e-22 of itself
+K1 neutron level 2: 2.460 peV, turning height 24.0 um; our clock shifts it by 7.0e-22 of itself
+K1 neutron level 3: 3.321 peV, turning height 32.4 um; our clock shifts it by 9.4e-22 of itself
+K1 neutron level 4: 4.083 peV, turning height 39.8 um; our clock shifts it by 1.2e-21 of itself
+K1 the entropic picture's entropy change across the first state (Verlinde's 2 pi m c dz / hbar): 4.1e+11 (in units of k_B)
+K1 our gravity enters the neutron's equation as an ordinary energy, m c^2 e^(-U): unitary, no entropy per step, so it keeps the bound states sharp and the COW phase m^2 g A lambda / (2 pi hbar^2) as Newton's, to 1 part in 10^20.
+K1 PASS: misses us (the objection is to entropy-per-step gravity, which our sync isn't), as long as the sync is noiseless.
+K2 galaxy strength: U = 2.8e-07 at 10 kpc, so our model is Newton here (the lift's and frames' corrections are U^2 ~ 8e-14).
+K2 Milky-Way-like baryons (5.9e+10 solar masses): our speed 183 km/s at 8 kpc, 117 at 20 kpc, 93 at 30 kpc (falling like Kepler); observed about 220-230, close to flat. MOND's flat speed 175; Verlinde's 173.
+K2 PASS (as a test): Verlinde's critics miss us, because we don't predict his extra pull; but our crowd force, like GR, leaves flat rotation curves unexplained without dark matter. A gap, kept.
+K3 two masses of 1e-14 kg, 450 um apart at closest, split 250 um, for 2.5 s: the branch phase difference is 0.13 rad, enough to witness entanglement if gravity can carry it.
+K3 bulk test: two masses, each in two places, push on one shared mode of the net. Static limit (polaron): the mode returns after one swing (t = 2 pi) leaving a phase 2 g^2/w x t = 0.785 rad x s1 s2 between the masses, as a static potential would; pi/4 is the most entangling.
+K3   mode loses energy at  0.0 x its frequency: most entanglement between the masses 1.000 (1 = maximal), at t = 6.30
+K3   mode loses energy at  0.1 x its frequency: most entanglement between the masses 0.761 (1 = maximal), at t = 6.30
+K3   mode loses energy at  0.3 x its frequency: most entanglement between the masses 0.520 (1 = maximal), at t = 6.20
+K3   mode loses energy at  1.0 x its frequency: most entanglement between the masses 0.249 (1 = maximal), at t = 6.20
+K3   mode loses energy at  3.0 x its frequency: most entanglement between the masses 0.080 (1 = maximal), at t = 8.30
+K3   mode loses energy at 10.0 x its frequency: most entanglement between the masses 0.009 (1 = maximal), at t = 12.50
+K3 bulk PASS: a shared mode of the net entangles the two masses fully when it rings and keeps its energy, and barely at all when it relaxes: then it leaks which-place information to the rest of the net and decoheres them instead.
+K3 if the net rings and stays coherent (each branch of the masses syncs its own clocks): entangles, with quantum theory's phase; open; the pulsars already require a ringing sync; BMV would confirm.
+K3 if the net relaxes or leaks into the rest of itself: decoheres the masses instead of entangling them; open, and gravity-induced decoherence of this kind is squeezed by Diosi-Penrose tests (Donadi et al. 2021).
+K3 if the net is sourced by the average mass (mean field): no entanglement; hurt: Page and Geilker 1981 saw a Cavendish balance follow the actual outcome, not the average.
+K3 PASS (as a test): the objection doesn't settle us. A crowd force can act as one coherent bulk operation and entangle, exactly when the net's sync rings and keeps its coherence. Whether the net does is open.
+K4 speed of gravity: a relaxing sync carries no wave at all; a ringing sync at the speed of light passes GW170817 (gravity and light arrived together after 130 million years). Needs the ringing (4.4.29.23).
+K4 free fall: every body reads the clock and rulers of the point it is at, so all fall alike: violation 0 in the model (MICROSCOPE tests this side). The source side, that all masses slow clocks alike, is borrowed (4.4.29.18, forced fit).
+K4 Nordtvedt (does gravity's own energy fall alike?): 4 beta - gamma - 3 = 0 for beta = gamma = 1, as in GR.
+K4 PASS: misses us, given the ringing sync and the borrowed source rule.
+K5 grain = Planck length: a 31 GeV photon slows by 8.1e-37, so arrives 1.9e-19 s late over ~7 billion years
+K5 grain = 1000 Planck lengths: a 31 GeV photon slows by 8.1e-31, so arrives 1.9e-13 s late over ~7 billion years
+K5 grain = a proton radius: a 31 GeV photon slows by 2.2e+03, so arrives 5.0e+20 s late over ~7 billion years
+K5 a symmetric net has no linear term (its slowdown goes as (k ell)^2), so the gamma-ray burst bound on linear violation doesn't touch it; a Planck-size grain is late by far less than the burst's millisecond spikes.
+K5 PASS: misses us at Planck size; a grain as big as a proton would be late by 5e+20 s, ruled out.
+ALL PASS
