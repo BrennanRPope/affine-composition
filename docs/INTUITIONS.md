@@ -50,6 +50,33 @@ thread carries by length**
 - *Known:* Bell, CHSH, Tsirelson; nonlinear rules signal (Gisin 1990); monogamy (Toner and Verstraete 2006);
   superdeterminism's cost (Hall 2010); ER = EPR (threads of entanglement as geometry) and Wheeler's one electron are
   nearby ideas; Yukawa 1935. The one-cell reading with the axioms' half turn is ours.
+**"I think gravity is derived": two kinds of force, exchange and crowd**
+- *Context:* ~23:00–23:08, on a call, after the whole jet (4.4.29.23) showed gravity coming from frame sync across the
+  whole net. His words: "I think gravity is derived"; "maybe we've been trying to unify gravity with the other nuclear
+  forces and electromagnetism, but maybe we need to categorize it differently"; and earlier, gravity "is because it's a
+  crowding effect... a network effect". Offered the words exchange (fundamental) and crowd (emergent) forces, with
+  pressure and a rubber band's pull as examples: "Yes. Yeah, because I think it's just very clear where we stand if we
+  categorize it in that way."
+- *Tried:* added as a way to sort, not a claim: [docs/AXIOMS.md](AXIOMS.md) section 7.
+- *Came out:* **a framing, untested.** It fits what the hunt has so far: charge as a held turn on one rope, gravity from
+  the whole net's sync. Two tests would give it teeth: no single-thread carrier for gravity, and gravity weakening
+  where the net is thin.
+- *Known:* emergent and entropic gravity (Sakharov 1967, Jacobson 1995, Verlinde 2011).
+
+**"Like strings in the sense that there's this infinite, um, dimensional view, that needs to be accounted for", and "the
+whole jet ... the whole enchilada"**
+- *Context:* 22:20–22:40, on a call, after 4.4.29.21 gave light and Mercury in full. He asked to apply the whole
+  hyperoperation chain (tetration and every rung above) to the gravity clock, then (22:38) how the vector space of a
+  plucked string maps onto what was found, "Does it fit? Well, already at the lower levels?", and (22:40) to chain it on
+  to the data if it came back well. *(guess)* the jet as "numbers storing every rung" from earlier calls.
+- *Tried:* [4.4.29.23](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/): higher rungs as the
+  rule joining slowdowns and as nested lifts on the clock; the lift's whole jet against GR's; sizes from GPS to black
+  holes; binary pulsars; the normal modes of frame sync on a chain under three ways of moving.
+- *Came out:* **the infinite view is already there; the tower stops at the lift.** The lift e^(−U) is an infinite jet
+  fixed by one number, and it matches GR wherever the solar system sees; higher rungs break Mercury (7″ each). Frame
+  sync has a string's modes and rings 1 : 2 : 3 at low levels only if agreeing has momentum, which the pulsars demand.
+  The exponential is where jets and modes meet: real rate, gravity's clock; imaginary rate, a string mode.
+- *Known:* the exponential metric (Papapetrou, Yilmaz), string and lattice modes; the rung ladder on Mercury is ours.
 
 **"They're all in this dance together", a fixed spacetime budget per cell, and "the thing that's the cheapest": can
 the stretch come free from clock sync?**
@@ -170,6 +197,9 @@ the stretch come free from clock sync?**
 - *Came out:* **half yes.** Stretch ratios compose by the operation (proved in Lean), and a helix spring's stiffness is its
   wire's twist (Lean). A plain spring net doesn't pull at all (Eshelby). The loose coil gives a 1/r² pull only if it has
   no spring of its own, which is borrowed; the held electron's loose coil has one, so its pull is screened.
+  Since then (22:45, [4.4.29.22](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_22__yarn/)): the yarn's twist and writhe. Frame sync makes bending and twist
+  cost alike, so a closed rope holds one turn flat and must coil at two (Michell's √3), twist trading for writhe at a
+  fixed linking count (Lean).
 - *Known:* a helical spring's stiffness comes from its wire's torsion (k = G d⁴ / 8 D³ n); springs in series add as 1/k,
   in parallel as k; Kelvin's vortex atoms (1867); Sakharov's induced gravity (1967): gravity as the elasticity of the
   vacuum; Levin–Wen string-nets (2005).

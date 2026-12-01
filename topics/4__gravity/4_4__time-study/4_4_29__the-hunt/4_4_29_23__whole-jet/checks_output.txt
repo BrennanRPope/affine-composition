@@ -1,0 +1,61 @@
+J1a power: (2^3)^2 = 64, 2^(3^2) = 512; tetration-height grouping of four 2s: 256 vs 65536. A rung above multiplication can't compose slowdowns: the answer depends on the order of syncing. PASS (ruled out as a composition rule)
+J1b     10 slowdowns adding to U = 0.3: groupings agree to 1.1e-16; total slope 0.736188 vs e^(-U) = 0.740818
+J1b    100 slowdowns adding to U = 0.3: groupings agree to 2.2e-16; total slope 0.740385 vs e^(-U) = 0.740818
+J1b   1000 slowdowns adding to U = 0.3: groupings agree to 1.8e-15; total slope 0.740774 vs e^(-U) = 0.740818
+J1b  10000 slowdowns adding to U = 0.3: groupings agree to 1.3e-15; total slope 0.740814 vs e^(-U) = 0.740818
+J1b PASS: the operation composes in any order and the many-small-steps limit is the lift, e^(-U).
+J1c rung 1 (clock = exp of the potential nested 1 time(s)): beta = 1, Mercury x 1 = 42.98"/century
+J1c rung 2 (clock = exp of the potential nested 2 time(s)): beta = 1/2, Mercury x 7/6 = 50.14"/century
+J1c rung 3 (clock = exp of the potential nested 3 time(s)): beta = 0, Mercury x 4/3 = 57.31"/century
+J1c rung 4 (clock = exp of the potential nested 4 time(s)): beta = -1/2, Mercury x 3/2 = 64.47"/century
+J1c PASS: each rung above the lift adds a sixth to Mercury's turn (+7.2"/century), hundreds of times the measured bound: the tower stops at the lift.
+J2 U^0: clock (g_tt) lift         1  GR       1   rulers (g_ij) lift        1  GR     1
+J2 U^1: clock (g_tt) lift        -2  GR      -2   rulers (g_ij) lift        2  GR     2
+J2 U^2: clock (g_tt) lift         2  GR       2   rulers (g_ij) lift        2  GR   3/2
+J2 U^3: clock (g_tt) lift      -4/3  GR    -3/2   rulers (g_ij) lift      4/3  GR   1/2
+J2 U^4: clock (g_tt) lift       2/3  GR       1   rulers (g_ij) lift      2/3  GR  1/16
+J2 U^5: clock (g_tt) lift     -4/15  GR    -5/8   rulers (g_ij) lift     4/15  GR     0
+J2 U^6: clock (g_tt) lift      4/45  GR     3/8   rulers (g_ij) lift     4/45  GR     0
+J2 U^7: clock (g_tt) lift    -8/315  GR   -7/32   rulers (g_ij) lift    8/315  GR     0
+J2 U^8: clock (g_tt) lift     2/315  GR     1/8   rulers (g_ij) lift    2/315  GR     0
+J2 first difference: clock at U^3, rulers at U^2. Lift's series converge for every U (entire); GR's clock series has radius 2 (the pole at U = -2; its zero at U = 2 is the horizon); GR's rulers are a quartic.
+J2 PASS: the whole jet agrees with GR everywhere the solar system can see (clock to U^2, rulers to U^1).
+J2 baseline clock 1 - 2U (last report's straight line): beta = 0, Mercury x 4/3 (with the rulers' gamma = 1)
+J2 baseline rate 1 - U: beta = 1/2, Mercury x 7/6 (with the rulers' gamma = 1)
+J2 baseline the lift, e^(-U): beta = 1, Mercury x 1 (with the rulers' gamma = 1)
+J2 baseline GR: beta = 1, Mercury x 1 (with the rulers' gamma = 1)
+J3 budget (clock rate x ruler length): lift = 1; GR = 1 - U**2/4, i.e. GR spends U^2/4 of the budget.
+J3 syncing across the stretched net with the budget kept: rest state <=> log(rate) is harmonic: True, so the feedback keeps the lift. GR's lapse obeys the same stretched-net rule but with its budget leaking.
+J3 check, GR's own clock on its own stretched net: div(Psi^2 grad N) = 0 (so GR is also stretched-net sync)
+J3 PASS
+J4 light bending lift: 4.000000 (M/b) + 4.000004 pi (M/b)^2 + 47.984 (M/b)^3
+J4 light bending GR: 4.000000 (M/b) + 3.750003 pi (M/b)^2 + 42.654 (M/b)^3
+J4 grazing the Sun (M/b = 2.122e-06): second-order bending differs by 0.73 micro-arcseconds
+J4 GPS orbit (Earth)        U = 1.67e-10: clock rates differ by 3.9e-31 (= 3.4e-26 s a day)
+J4 Earth surface            U = 6.96e-10: clock rates differ by 2.8e-29 (= 2.4e-24 s a day)
+J4 Mercury orbit (Sun)      U = 2.55e-08: clock rates differ by 1.4e-24 (= 1.2e-19 s a day)
+J4 Sun surface              U = 2.12e-06: clock rates differ by 8.0e-19 (= 6.9e-14 s a day)
+J4 white dwarf (Sirius B)   U = 2.55e-04: clock rates differ by 1.4e-12 (= 1.2e-07 s a day)
+J4 neutron star surface     U = 1.70e-01: clock rates differ by 4.1e-04 (= 3.5e+01 s a day)
+J4 neutron star C = M/R = 0.100: surface redshift GR 0.1180, lift 0.1183 (+0.2%)
+J4 neutron star C = M/R = 0.170: surface redshift GR 0.2309, lift 0.2332 (+1.0%)
+J4 neutron star C = M/R = 0.250: surface redshift GR 0.4142, lift 0.4296 (+3.7%)
+J4 neutron star C = M/R = 0.300: surface redshift GR 0.5811, lift 0.6313 (+8.6%)
+J4 neutron star C = M/R = 0.350: surface redshift GR 0.8257, lift 1.0475 (+26.9%)
+J4 black hole: shadow radius GR 3 sqrt3 M = 5.1962 M, lift 2e M = 5.4366 M (+4.6%); last stable orbit (areal) GR 6.0000 M, lift 6.3379 M; GR has a horizon at areal 2M, the lift none (a throat at areal e M = 2.7183 M: Boonserm et al. 2018's wormhole).
+J4 PASS (GR's known 4 M/b + 15 pi/4 (M/b)^2 and 6M recovered by the same code)
+J5 periastron advance per orbit / 2pi, lift: k = 3.00000 x + 14.5000 x^2 + 76.50 x^3
+J5 periastron advance per orbit / 2pi, GR: k = 3.00000 x + 13.5000 x^2 + 67.50 x^3
+J5 double pulsar J0737-3039: x = 4.35e-06; the lift moves its periastron advance by a fraction +1.4e-06 (test-mass estimate)
+J5 Hulse-Taylor B1913+16: x = 2.14e-06; the lift moves its periastron advance by a fraction +7.1e-07 (test-mass estimate)
+J5 PASS (GR's known k = 3x + 27/2 x^2 recovered)
+J6 the chain's modes (eigenvectors of sync: shapes it only scales) are sine waves with 1, 2, 3, ... humps, as on a string.
+J6 ratios to the first mode, n = 1..6:
+    ring  (rate of change has momentum, d2/dt2 = sync):  1.000 2.000 2.999 3.998 4.997 5.994
+    rotate (complex dial, d/dt = i sync):              1.00 4.00 9.00 15.99 24.97 35.93
+    relax (move toward neighbours, d/dt = sync):        decay rates 1.00 4.00 9.00 15.99 24.97 35.93, no oscillation
+J6 ringing vs 1:2:3: off by 0.008% at n = 2, 0.10% at n = 6, 0.40% at n = 12 (the net's grain bends the series as n nears the 120 clocks: top mode 77 x the first, not 120).
+J6 pluck one spot and watch it: relax crosses zero 0 times (it just fades); ring crosses 58 times.
+J6 rest shape under a held clock is the same for all three (it solves sync = source): peak 30.25, straight-line fall either side, the chain's version of Newton's 1/r.
+J6 PASS: frame sync rings like a plucked string at low levels only if a clock's rate of change carries momentum; the relaxing sync used so far for gravity's statics can't ring or carry a wave.
+ALL PASS

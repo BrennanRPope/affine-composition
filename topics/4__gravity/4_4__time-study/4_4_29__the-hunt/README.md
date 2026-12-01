@@ -517,6 +517,10 @@ synced as one piece, and the stretch (γ = 1) is a core result. With it Mercury 
 tuned: frame sync sets space to first order and the lift's e^(−U) sets the clock's second order (4.4.29.21, T5). The
 patch of 4.4.29.20 is no longer needed for light or Mercury.
 
+**22:45.** Twist and writhe ([4.4.29.22](4_4_29_22__yarn/README.md)): frame sync charges bending and twist alike, so a closed rope holds one held turn flat and must coil at two (Michell's √3); twist and writhe trade while the linking count, the charge, stays (Lean).
+
+**22:50.** Brennan, 22:35: "the whole jet ... the whole enchilada"; 22:38, how strings map on; 22:40, chain it to the data ([4.4.29.23](4_4_29_23__whole-jet/README.md)). The operation's limit, the lift, fixes every order of the clock, and with rulers to match it is the exponential metric: equal to GR wherever the solar system and binary pulsars can see, apart in strong fields (no horizon, shadow 4.6% wider). Every rung above the lift adds 7″ to Mercury, so the tower stops at the lift. Frame sync on a chain has a plucked string's shapes and rings 1 : 2 : 3 only if a clock's rate carries momentum, which the Hulse–Taylor decay requires. Correction: a clock straight in U (g_tt = 1 − 2U) overshoots Mercury by a third (4/3), it doesn't miss by a third.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

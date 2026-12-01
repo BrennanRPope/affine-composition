@@ -1,4 +1,4 @@
-**Tree [3.3.3-W](../../../docs/TREE.md)** · working · 3 Quantum › 3.3 Born rule and probability
+**Tree [3.3.3-W](../../../docs/TREE.md)** · working · **forced fit** · 3 Quantum › 3.3 Born rule and probability
 
 # Entanglement: one cell in two places
 
@@ -145,13 +145,25 @@ say it would treat them as next-door neighbors ... unless they became next-door 
 
 ## What would need a new axiom
 
-The one-cell picture needs a rule the axioms don't have. Proposed wording, **not added** (asked of Brennan):
+The one-cell picture needs a rule the axioms didn't have. Brennan, 23:18: "Let's add it, but then let's continue to try
+to derive it... flag it. Let's add it, but flag it." It is now **axiom 4, flagged as a patch** in
+[docs/AXIOMS.md](../../../docs/AXIOMS.md), borrowed until derived:
 
 > A neighbour is a thread in the log, not a place. A meeting can leave a thread whose two ends move apart. Such a thread
 > carries no trade or sync, so nothing is sent along it and gravity doesn't see it, but its two ends are one cell:
 > reading either end settles both. A trade with an outsider breaks it.
 
-With it, everything in section 4 follows (checked); without it, the axioms stop at 2.
+With it, everything in section 4 follows (checked); without it, the axioms stop at 2. Next step, to take the flag
+off: derive it from how a thread forms in a local trade under axioms 1 to 3 (a spin-trading meeting already opens the
+thread, E7; what's left is why sync can't run along it once the ends part, and why the reading is the half turn).
+
+## Forced fit
+
+- **Tuned:** one rule chosen, not derived: a long thread carries no trade or sync, and its two ends are one cell. No
+  number is tuned; the half-turn reading and 2√2 then follow.
+- **Against:** loophole-free Bell results (Hensen, Giustina, Shalm 2015; Rauch 2018) and no-signalling.
+- **Where it broke:** nothing in these checks; the rule is still added by hand, and Brennan called it a patch. It says
+  nothing about why threads form only at meetings beyond what E7 shows, or why most threads break (E9 models it).
 
 ## Ways out, in one table
 

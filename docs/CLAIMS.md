@@ -107,7 +107,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C70 | theorem | 2 | draft | known, bound | With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's … | – |
 | C15 | checked result | 2 | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
-| C71 | checked result | 2 | draft | reframing | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C70 |
+| C71 | checked result | 2 | draft | reframing, **forced fit** | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C70 |
 | C72 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C70 |
 | C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
 
@@ -195,6 +195,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C43 | checked result | Tuned: the dial k (one fixed k, a k turning in time, and Kapitza's model) fitted to the growth record. Against: the UN and World Bank population record and Rupp's chip trend data. Where it broke: fitted to the record up to 1970, 1980 or 1990, no curve saw the turn coming, and both turning models put the turn 17 to 26 years late. |
 | C48 | checked result | Tuned: the constant C in the effective viscosity ν + C·U·h, set per run (C = 0.17 to 0.33). Against: exact Cole–Hopf solutions of Burgers' equation. Where it broke: in 2D the grain is not one viscosity; the energy budget asks 1.65 to 2.4 times the viscosity the shapes ask (C49). |
 | C49 | checked result | Tuned: a larger viscosity ν chosen so Navier–Stokes matches the graphics runs of a shear layer. Against: the graphics fluid's own runs. Where it broke: the energy budget and the shapes ask viscosities 1.65 to 2.4 times apart, so no single tuned ν fits both, and vorticity confinement fixes the energy while missing the field by 191%. |
+| C71 | checked result | Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand. |
 
 ## How to review a row
 
@@ -973,7 +974,8 @@ If a pair is one cell in two places (reading either end settles both) and no acc
 - **Page:** [3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md) Entanglement: one cell in two places (Dec 1, 2026) (write-up draft)
 - **Lean:** `Entanglement.singlet_one_cell`, `Entanglement.half_turn_trades_nothing`, `Entanglement.sharp_rule_trades`
 - **Checks:** [`topics/3__quantum/3_3_3__entanglement/checks.py`](../topics/3__quantum/3_3_3__entanglement/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (unifies the Born chance C44 with Bell's cap: the same half turn that gives the chance caps the correlation). *Hinges on:* Needs a rule not in the axioms (a long thread that carries no trade), proposed to Brennan Dec 1; rises to 3 if that rule is derived from frame sync instead of added.
+- **Importance 2 (unifies):** Base 2 (unifies the Born chance C44 with Bell's cap: the same half turn that gives the chance caps the correlation). *Hinges on:* Uses axiom 4, added flagged as a patch on Brennan's yes (Dec 1, 23:18); rises to 3 if that rule is derived from frame sync and local trade instead of added.
+- **Forced fit:** Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand.
 - **Uses:** C44, C70
 - **Sources and notes:** Tsirelson 1980; Gisin 1990, 1991; Simon, Bužek and Gisin 2001 (nonlinear rules signal); Popescu and Rohrlich 1994; Toner and Verstraete 2006; Horodecki 1995. New here is the one-cell reading and the axioms' half turn as the forced rule.
 

@@ -42,6 +42,14 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   charge for sliding points around (sliding points is only relabelling, 4.4.29.20); at lowest order that cost is
   Fierz–Pauli's (4.4.29.21). That fairness is a working assumption of the derivation, not part of the axiom Brennan
   approved; it comes from a principle (relabelling), not from a target, and 4.4.29.21's Assumptions list it.
+- **Axiom 4, long threads (flagged: a patch, borrowed until derived).** Added Dec 1, 2026, 23:18, on Brennan's yes, in
+  his words: "that particular axiom sounds like a patch", then "Let's add it, but then let's continue to try to derive
+  it... flag it. Let's add it, but flag it." The rule: **a neighbour is a thread in the log, not a place. A meeting can
+  leave a thread whose two ends move apart. Such a thread carries no trade or sync, so nothing is sent along it and
+  gravity doesn't see it, but its two ends are one cell: reading either end settles both. A trade with an outsider
+  breaks it.** Why: without it the axioms stop at Bell's 2 (C70, Lean) and experiment passes it; with it the pair reaches
+  exactly 2√2 and sends nothing (C71), and the gravity results stand (C72). Chosen to match entanglement, not derived,
+  so every use is a forced fit ([3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
   and its own rulers, synced as one frame; frames tend to agree with their neighbours. Nothing else is assumed: no length unit, no number of dimensions, no time direction, no
   shared clock.
@@ -111,6 +119,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
+- **Axiom 4, long threads** (added flagged, Dec 1, 23:18; 3.3.3). *Might come from:* how a thread forms in a local
+  trade under axioms 1 to 3: a meeting that trades spin already opens the thread (3.3.3, E7), so what remains is to show
+  that frame sync can't run along it once the ends part, and that the half-turn reading follows.
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 
@@ -127,12 +138,15 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   form past first order (no horizon, a shadow 4.6% wider) stays a forced fit, not in the axioms.
 - **Frame sync past first order:** does the frames' own self-sync (Deser's completion, which is full general
   relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
-  Mercury tests; whether a horizon forms is open.
-- **Entanglement (asked Dec 1, 23:10):** the axioms as they stand stop at Bell's 2 (C70). The pair as one cell in two
-  places gives 2√2 and sends nothing (C71), but needs a rule the axioms lack. Proposed wording, not added: "A neighbour
-  is a thread in the log, not a place. A meeting can leave a thread whose two ends move apart. Such a thread carries no
-  trade or sync, so nothing is sent along it and gravity doesn't see it, but its two ends are one cell: reading either
-  end settles both. A trade with an outsider breaks it." (3.3.3)
+  Mercury tests; whether a horizon forms is open. 4.4.29.23: with rulers composing like clocks the whole jet is the
+  exponential metric, which parts from GR only where GR's budget (rate × length) leaks by U²/4; no horizon, shadow
+  4.6% wider. Asked whether it joins the core results; not added.
+- **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
+  gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
+  (4.4.29.23). Open; not added.
+- **Entanglement: decided, flagged** (Dec 1, 23:18). Added as axiom 4 (section 1) with a patch flag; it stays in
+  section 4 as borrowed until it is derived. Next step: derive it from how a thread forms in a local trade under axioms
+  1 to 3, so the flag can come off (3.3.3).
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)
@@ -153,6 +167,27 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Entanglement from a shared start (common descent): stays at Bell's 2 (C70, Lean; 3.3.3).
 - Long threads that sync or trade like short ones: they send messages faster than sync and change the field around a
   mass by up to 31%; any leftover message on a long thread is a message (C72; 3.3.3).
+
+## 7. Two kinds of force (a way to sort, not a claim)
+
+Brennan's framing, Dec 1, 2026, ~23:05, on a call: "I think gravity is derived"; "maybe we've been trying to unify
+gravity with the other nuclear forces and electromagnetism, but maybe we need to categorize it differently"; earlier,
+gravity "is because it's a crowding effect... a network effect". Offered the split below (with pressure and a rubber
+band's pull as everyday examples), he said "Yes. Yeah, because I think it's just very clear where we stand if we
+categorize it in that way." This section sorts forces; it is not an axiom or a core result and proves nothing.
+
+| | exchange forces | crowd forces |
+|---|---|---|
+| carried by | single threads between knots | the whole net at once |
+| examples | electromagnetism, weak, strong | gravity |
+| in the work so far | the rope's held turn as charge (4.4.29.15, .19, .22); a ladder of thread lengths setting each force's range was tested (3.3.3): a long thread has only two rungs, and range comes from sync leaking at each hop (Yukawa), not from thread length | frame and clock sync gives Newton's pull, light bending and Mercury (4.4.29.18, .21, .23) |
+| everyday picture | a rope pulled between two people | pressure, or a rubber band's pull, which come from many parts at once |
+| waves | the force's own carrier (photon, gluon, W and Z) | ripples of the whole net, like sound; they need a sync that rings (4.4.29.23) |
+
+Known precedent: gravity as emergent or entropic, from the thermodynamics of the net or of horizons (Sakharov 1967;
+Jacobson 1995; Verlinde 2011); ordinary elastic and pressure forces as crowd effects of many particles. What would
+make the split more than a way to sort: a crowd force should have no single carrier tied to one thread, and should
+weaken where the net is thin. Neither is tested.
 
 ## How to use this page
 
