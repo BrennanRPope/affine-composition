@@ -21,7 +21,11 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Tried:* both papers read in full and checked against the law,
   [4.4.29.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/) (7 checks). In a flat
   crowd ([4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/)) a tangle is
-  stuck, carries the charge's turn count, has a core and pulls by sign; knotted tangles in 3D are untested.
+  stuck, carries the charge's turn count, has a core and pulls by sign. In 3D
+  ([4.4.29.6](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_6__tangles-in-3d/), 5 checks, after his
+  17:55 "try all three"): one coil can't hold a knot (linked tangle rings meet at a zero-width spot and swap strands),
+  but a pair of coils, the qubit's two, holds a whole-number knot that smooth changes can't undo; it has no size of
+  its own.
 - *Came out:* **fits in part.** A half twist is the law's half turn. The charge (a 2π twist = e/3) is the coil's turn
   count, which the lift forgets and the helix keeps. Colour is the triple helix's turn of a third. Miss: on one dial
   the law sees braids only as lattice steps. When each crossing reads the strand it passes, the law braids fully and

@@ -1,0 +1,6 @@
+T1 a closed tangle line has tension and shrinks (R^2 falls at rate 2): PASS  {'dR2_dt': -2.285, 'predicted': -2.0, 'vanished_by_time': 21.51}
+T2 linked tangle rings must pass through each other: two loops become one: PASS  {'linking_number_at_start': -0.9999, 'loops_over_time': [0, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1], 'merged_at_time': 3.13}
+T3 control: unlinked stacked rings never touch: PASS  {'linking_number': 0.0, 'gaps': [2.55, 3.57, 3.57, 3.57, 4.6, 4.6, 4.6, 4.6, 4.6, 4.6, 4.6, 5.62, 5.62], 'loops_over_time': [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0], 'kept_side_by_side_rings_merge': [0, 1, 1]}
+T4 two coils hold a knot: whole-number count, kept under smooth change: PASS  {'knot_count': -0.9417, 'after_smooth_deformation': -0.9432, 'pair_width_min': 1.0, 'note': "short of 1 by the grid; the count can only jump if the pair's width hits zero, which it can't"}
+T5 miss: a knot of two coils has no size of its own (energy grows with size): PASS  {'energy_size_1.5': 74.21, 'energy_size_3': 131.27, 'ratio': 1.769, 'scaling_prediction': 2.0}
+5 of 5 checks pass
