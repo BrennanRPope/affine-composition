@@ -1,0 +1,59 @@
+# Claim an issue by commenting "/claim" on it, and give it back with "/release".
+# Borrowed from the Equational Theories Project, whose board moved tasks along automatically (Brennan, Dec 1, 2026:
+# one of the six Polymath patterns). It lets anyone mark a task as taken, including people who can't set labels.
+# Light on purpose: it runs only when an issue gets a comment that starts with one of the two commands, takes a few
+# seconds, and is separate from CI.
+name: Claim an issue
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+jobs:
+  claim:
+    if: >-
+      !github.event.issue.pull_request &&
+      (startsWith(github.event.comment.body, '/claim') || startsWith(github.event.comment.body, '/release'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const body = context.payload.comment.body.trim();
+            const who = context.payload.comment.user.login;
+            const issue = context.payload.issue;
+            const base = { owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number };
+            const labels = issue.labels.map(l => l.name);
+            const holders = issue.assignees.map(a => a.login);
+            const say = (text) => github.rest.issues.createComment({ ...base, body: text });
+            const drop = async (name) => {
+              if (labels.includes(name)) await github.rest.issues.removeLabel({ ...base, name });
+            };
+            if (issue.state !== 'open') return;
+            if (/^\/claim\b/.test(body)) {
+              const others = holders.filter(h => h !== who);
+              if (labels.includes('status: running') && others.length) {
+                await say(`@${who} this one is already taken by ${others.map(h => '@' + h).join(', ')}. ` +
+                          `Ask them here whether they'd like a hand, or pick another from docs/OPEN-TASKS.md.`);
+                return;
+              }
+              await drop('status: backlog');
+              await github.rest.issues.addLabels({ ...base, labels: ['status: running'] });
+              try {
+                await github.rest.issues.addAssignees({ ...base, assignees: [who] });
+              } catch (e) {
+                core.info(`Could not assign ${who}: ${e.message}`);
+              }
+              await say(`Thanks @${who}, it's yours. Open a pull request with \`Closes #${issue.number}\` when ` +
+                        `it's ready, or comment \`/release\` if you need to give it back.`);
+            } else if (/^\/release\b/.test(body)) {
+              if (!holders.includes(who)) return;
+              await github.rest.issues.removeAssignees({ ...base, assignees: [who] });
+              await drop('status: running');
+              await github.rest.issues.addLabels({ ...base, labels: ['status: backlog'] });
+              await say(`Released, thanks @${who}. It's free for anyone to pick up.`);
+            }

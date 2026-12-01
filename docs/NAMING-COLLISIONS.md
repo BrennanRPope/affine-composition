@@ -116,6 +116,8 @@ The rows below describe the v0.1.0 names.
 | k99, smallest swirl | On 6.2.9.2: the wavenumber below which 99% of a flow's enstrophy sits, used as the size of its smallest swirls. | Turbulence usually measures the smallest scale by the Kolmogorov (3D) or Kraichnan (2D) dissipation length; k99 is a plain stand-in, not either. | Dec 1, 2026 |
 | stretch (of an error) | On 6.2.9.1 and 6.2.9.1.1: how much the exact flow grows a small error over a given time. | Not vortex stretching (the growth of vorticity along stretched vortex lines), though in 3D that is one cause of it; in dynamical systems the same thing is error growth or a finite-time Lyapunov factor. | Dec 1, 2026 |
 | spread, drift (of a loss) | On 6.2.9.1: a loss whose size grows like the square root of the interval (variance in proportion to time) is a spread; one that grows in proportion to the interval is a drift. | In stochastic calculus, drift and diffusion are the two coefficients of an SDE; the meaning here is close but only a measured scaling. | Dec 1, 2026 |
+| claim, `/claim` | a row of docs/claims.csv (a core claim, C01, C02, ...); also the `/claim` comment that takes a GitHub issue | in open source, to claim an issue is to take a task; in mathematics, a claim is an unproved assertion | Dec 1, 2026 |
+| unblocked | on the claims map, a checked claim whose every dependency is proved in Lean | in project tools, a task with nothing in its way; here it does not mean Lean can state it | Dec 1, 2026 |
 
 ## Not collisions, but private names for known things
 
