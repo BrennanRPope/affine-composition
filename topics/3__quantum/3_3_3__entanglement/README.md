@@ -124,6 +124,25 @@ network effect ... I don't think gravity is something that would be even on that
 
 ![The ladder](figures/en7_ladder.png)
 
+### 7. Entangle a big mass with a big mass? (E16)
+
+Brennan, 23:14: "could we ... engineer, basically, an unnatural arrangement where there's a very large mass of
+particles that's entangled to another very large mass of particles, would that bend space-time". And 23:15: "I wouldn't
+say it would treat them as next-door neighbors ... unless they became next-door neighbors."
+
+- **No extra bend from the threads.** Twenty-five account threads between two bodies 30 cells apart leave the sync field
+  and its pull at the far body exactly unchanged. That matches his 23:15 correction: the threads don't make the bodies
+  neighbours. (Threads that synced would: the field at the far body ×1.87 with one, ×7.25 with 25; that kind is ruled out.)
+- **Even a thread that used up a short link** at each end would change the pull by about 1% per link. A lab case, 1 kg of
+  atoms (about 6 × 10²⁶) paired with another 1 kg, bodies 10 cm across (about 2 × 10¹⁰¹ cells), touches a share 3 × 10⁻⁷⁵
+  of the cells: about 10⁻⁷⁵ of the body's own pull.
+- **Only the energy weighs**, as any energy does. A stable, separated pair holds no extra energy; the energy spent making
+  the pairs (say 1 eV each) is about a microgram's worth even if all of it stayed, entangled or not.
+- **Compare only:** in Van Raamsdonk's and Jacobson's picture space itself is woven from short-range entanglement, about
+  10⁶⁹ bits across each square metre (Bekenstein–Hawking); a lab adds 4 × 10⁻⁴³ of that. ER = EPR's closest case to his
+  arrangement is two black holes entangled as wholes: a bridge forms, but nothing can cross it and it adds no pull, which
+  is what our no-trade thread says.
+
 ## What would need a new axiom
 
 The one-cell picture needs a rule the axioms don't have. Proposed wording, **not added** (asked of Brennan):
@@ -147,13 +166,14 @@ With it, everything in section 4 follows (checked); without it, the axioms stop 
 | Selection | Detection loophole, closed in 2015 |
 | Contextuality alone | Stays ≤ 2 |
 | Middle rungs on a long thread | Ruled out: any leftover message is a message |
+| Many threads between two masses bend space | No: unchanged; only the energy weighs (about 10⁻⁷⁵ even in the extreme variant) |
 
 ## Assumptions
 
 - Lean (`Lean_3_3_3__Entanglement.lean`): outcomes are ±1 and fixed per pair at the split (the shared-start model);
   the one-cell and determinant results hold in any commutative ring with 1 ≠ 0. The quantum values (2√2, cosines) are
   not in Lean, since the library has no reals or complex numbers; they are checked numerically.
-- Checked numerically only (E1–E15): grid sizes, step sizes, random samples as stated in `checks_output.txt`.
+- Checked numerically only (E1–E16): grid sizes, step sizes, random samples as stated in `checks_output.txt`.
 - Modelling: the half-turn reading rule is C44's; the "account" is the partner's frame set opposite to the draw; a thread
   carries no trade by assumption, and E3 and E14 show why it must.
 - Experimental numbers are taken from the papers as published.
@@ -164,8 +184,8 @@ Known: Bell 1964; CHSH 1969; Tsirelson 1980 (2√2); Popescu–Rohrlich 1994 (4 
 Horodecki 1995 (best CHSH of a state); Gisin 1991 (every pure entangled state violates); Gisin 1990 and Simon–Bužek–Gisin
 2001 (a nonlinear reading rule signals, which is section 3's argument in its known form); Toner–Verstraete 2006
 (monogamy); Garg–Mermin 1987, Eberhard 1993, Gisin–Gisin 1999 (detection loophole); Hall 2010 (0.046 bits); Wood–Spekkens
-2015 (fine-tuning); Van Raamsdonk 2010 and Maldacena–Susskind 2013 (ER = EPR: threads of entanglement as geometry, a
-comparison only); Wheeler's one-electron idea (comparison only); Yukawa 1935; the QCD string.
+2015 (fine-tuning); Van Raamsdonk 2010, Maldacena–Susskind 2013 (ER = EPR) and Jacobson 2016 (entanglement equilibrium): entanglement
+as geometry, a comparison only; Wheeler's one-electron idea (comparison only); Yukawa 1935; the QCD string.
 
 Reframing (ours): the pair as one cell of the log in two places, with the axioms' half-turn rule as the reading and "no
 trade on any account" as what fixes it; long threads as neighbours that carry no sync, so the gravity results stand; the

@@ -42,6 +42,11 @@ thread carries by length**
   a message; force range fits as a leak on the neighbour channel (Yukawa), and gravity is the no-leak, whole-net case,
   off the ladder as he said. The number ladder is an analogy: it lines up only in that the last rung's half turn is the
   quaternion level. Needs one new rule (a long thread carrying no trade): proposed, not added.
+  **Entangled masses (23:14):** "a very large mass of particles that's entangled to another very large mass of
+  particles, would that bend space-time"; at 23:15 he added that the threads wouldn't make them neighbours "unless they
+  became next-door neighbors". Came out: no extra bend; the field between two bodies joined by threads is exactly
+  unchanged, and only the energy spent weighs, as any energy does. Even a variant where each thread uses up a short link
+  gives about 10⁻⁷⁵ of the body's pull for 1 kg against 1 kg.
 - *Known:* Bell, CHSH, Tsirelson; nonlinear rules signal (Gisin 1990); monogamy (Toner and Verstraete 2006);
   superdeterminism's cost (Hall 2010); ER = EPR (threads of entanglement as geometry) and Wheeler's one electron are
   nearby ideas; Yukawa 1935. The one-cell reading with the axioms' half turn is ours.

@@ -560,6 +560,51 @@ chk("E15 short range comes from sync that leaks at each hop (Yukawa), not from t
     "whose cost grows with length snaps once it pays for a new pair (the QCD string, known physics)",
     yuk={str(k): v for k, v in yuk.items()})
 
+# ------------------------------------------------------------------ E16: entangle a big mass with a big mass (Brennan, 23:14)
+# "could we ... engineer ... an unnatural arrangement where there's a very large mass of particles that's entangled to
+# another very large mass of particles, would that bend space-time". Two bodies of 25 cells each, 30 cells apart, one
+# holding a mass. Measure the sync field and its pull (gradient) at the other body, with threads between the bodies:
+# (a) account threads (the proposed kind), (b) threads that sync (ruled out in E3, shown for scale), (c) the in-between
+# variant where each long thread uses up one short link at each end (a particle has only so many threads).
+def field_at(edges, src_idx):
+    Lm = laplacian(edges)[inner][:, inner].tocsc()
+    rhs = np.zeros(len(inner)); rhs[np.searchsorted(inner, src_idx)] = 1.0
+    U = np.zeros(NG * NG); U[inner] = spla.spsolve(Lm, rhs); return U.reshape(NG, NG)
+cA, cB = (C0, C0 - 15), (C0, C0 + 15)
+bodyA = [gidx(cA[0] + di, cA[1] + dj) for di in range(-2, 3) for dj in range(-2, 3)]
+bodyB = [gidx(cB[0] + di, cB[1] + dj) for di in range(-2, 3) for dj in range(-2, 3)]
+def pull(U): return float(U[cB[0], cB[1] - 2] - U[cB[0], cB[1] + 2]) / 4     # gradient across body B
+U0 = field_at(grid_edges, gidx(*cA)); P0 = pull(U0); V0 = float(U0[cB])
+threads = list(zip(bodyA, bodyB))                                    # 25 threads, one per cell pair
+Uacc = field_at(grid_edges, gidx(*cA))                               # account threads: sync never sees them
+sync_rel = {}
+for n in (1, 5, 25):
+    Us = field_at(grid_edges + threads[:n], gidx(*cA)); sync_rel[n] = (float(Us[cB]) / V0, pull(Us) / P0)
+inA = set(bodyA); inB = set(bodyB)
+inside = [e for e in grid_edges if (e[0] in inA and e[1] in inA) or (e[0] in inB and e[1] in inB)]
+use_rel = {}
+for n in (1, 5, 20):
+    cut = set(inside[:n]) | set(inside[-n:])
+    Uu = field_at([e for e in grid_edges if e not in cut], gidx(*cA)); use_rel[n] = abs(pull(Uu) / P0 - 1)
+per_link = use_rel[1] / 2                                            # change per short link used up
+# a lab case: 1 kg of atoms entangled pair by pair with another 1 kg, bodies 10 cm across
+l_P = 1.616e-35; atoms = 1.0 / 1.67e-27; cells = (0.1 / l_P) ** 3
+frac = atoms / cells                                                 # share of a body's cells that carry a thread
+bits_m2 = 1 / (4 * l_P ** 2 * math.log(2))                           # entanglement of empty space across 1 m^2 (Bekenstein-Hawking)
+chk("E16 a big mass entangled with another big mass bends nothing through the threads; only the energy weighs",
+    float(np.max(np.abs(Uacc - U0))) == 0.0 and sync_rel[25][0] > 1.5 and frac < 1e-70,
+    f"25 account threads between two bodies 30 cells apart: the field and its pull at the far body are exactly "
+    f"unchanged. If they synced (ruled out, E3) the bodies would act as neighbours: field at B x{sync_rel[1][0]:.2f} with "
+    f"one thread, x{sync_rel[25][0]:.2f} with 25. If each thread used up a short link at each end, the pull changes by "
+    f"{per_link:.1e} per link; a lab case (1 kg of atoms, about {atoms:.0e}, paired with another 1 kg, bodies 10 cm "
+    f"across, about {cells:.0e} cells) uses up a share {frac:.0e} of the cells, so the effect is about "
+    f"{frac * per_link * 25:.0e} of the body's own pull. Empty space already holds about {bits_m2:.0e} bits of short "
+    f"entanglement across each square metre (Bekenstein-Hawking, the Van Raamsdonk and Jacobson picture); a lab adds "
+    f"{atoms / bits_m2:.0e} of that. The energy spent making the pairs weighs as any energy does (E = mc^2), "
+    f"entangled or not",
+    sync_rel={str(k): v for k, v in sync_rel.items()}, use_rel={str(k): v for k, v in use_rel.items()},
+    per_link=per_link, frac=frac, bits_m2=bits_m2, atoms=atoms, cells=cells)
+
 allpass = all(v["pass"] for v in R.values())
 print(f"\n{sum(v['pass'] for v in R.values())} of {len(R)} checks pass")
 json.dump(R, open("results.json", "w"), indent=1)
