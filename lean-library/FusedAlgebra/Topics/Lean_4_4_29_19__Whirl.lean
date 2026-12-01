@@ -14,6 +14,8 @@
     3. on the operation's quaternion level, the full 2π turn about i lifts to −1, which moves no vector (q v q⁻¹ = v for
        q = −1) though it is not the identity; the 4π turn lifts to +1 (`two_pi_lift`, `minus_one_moves_nothing`,
        `four_pi_lift`). That is the arithmetic of Dirac's belt trick.
+    4. where order matters, re-zeroing the clocks turns a loop's held turn H into g·H·g⁻¹, and the sign −1 survives
+       every re-zeroing (`loop_conj`, `sign_flip_stays`, `held_half_turn`).
 -/
 import FusedAlgebra.Topics.Lean_0_4_4__LawNonComm
 
@@ -97,10 +99,5 @@ theorem held_half_turn (g0 g1 g2 g0i g1i g2i L1 L2 L3 : R) (h0 : g0 * g0i = 1) (
 
 end Loop
 
-#print axioms loop_conj
-#print axioms sign_flip_stays
-#print axioms held_half_turn
-#print axioms two_pi_lift
-#print axioms minus_one_moves_nothing
 
 end Whirl

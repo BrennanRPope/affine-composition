@@ -25,6 +25,25 @@ A **whirl** is a circular wave: each bit of rope moves in a small circle around 
 | W3 | **Rule-it-out:** can a knot tied into the net have a half spin? | On the unit quaternions (the operation's quaternion level): a full 2π turn moves no vector, but its lift ends at −1. 200 random wiggles of that loop all still end at −1 (largest end −1.0000): it can't be undone. The 4π loop shrinks to a point through loops that never pass the centre. So a 2π turn of a tied-in knot is a different state from no turn, and a 4π turn is the same: the 720° return spin ½ needs. |
 | W4 | Does the sorting match the particle list? | Matter (electron, quarks, neutrinos): knots, may be spin ½. Photon, gluons: whirls, spin 1, two hands (W2). W and Z: spin 1 with three states, which a whirl gets only if the rope has a spring of its own there (untested). Higgs: spin 0, the width's breathing (in form only; it rests on the borrowed width cost). Graviton: spin 2 as a stretch wave of the net (a reading, untested). |
 
+## The sign the knot holds, from the loop theorem
+
+Brennan said go on spin ½ (Dec 1, 21:01), and the plan was to build it from two core theorems already proved: a turn
+held around a loop can't be synced away (4.4.29.18, `ClockSync.loop_invariant`), and the half turn on the quaternion
+level (0.4.4). Put them together and the sign flip has a home.
+
+1. **Where order matters, re-zeroing turns a loop's held turn H into g·H·g⁻¹** (Lean `Whirl.loop_conj`, three
+   links). With commuting clocks that is just H again, which is 4.4.29.18's theorem.
+2. **The half-turn sign −1 commutes with everything, so no re-zeroing moves it** (`sign_flip_stays`): a loop of
+   strings that holds −1 holds it under every sync (`held_half_turn`).
+3. **A knot turned once leaves −1 held around the loop of strings that tie it in** (W3: the 2π turn's lift ends at
+   −1, and no wiggle changes that). Turned twice, the loop holds +1, which syncs away to nothing.
+
+So the 360° sign flip is not a picture laid on top: it is a held turn of the kind the clock axioms already keep,
+carried by the quaternion level of the operation. The rule-it-out question, whether the whirl alone gives the 720°
+return, is answered no (W2): the whirl's turning is whole. The 720° return comes from the knot and the loop of strings,
+from the axioms with nothing tuned, so nothing here is a forced fit. What is *not* shown is that the clocks on the
+strings are quaternion-valued in nature: the axioms allow it (the operation runs on quaternions), they don't force it.
+
 ## What it means for the hunt
 
 - **Charge is the linking count.** 4.4.29.14 and .15 used a kept turn count; this test says which count it must be. A count that only twist carries would be wiped by any whirl, so the yarn test (next) should track Lk, with Tw and Wr free to trade. Brennan's question of whether a quark's 2/3 is a third of a turn per strand becomes a question about Lk.
@@ -39,11 +58,12 @@ A **whirl** is a circular wave: each bit of rope moves in a small circle around 
 - "One quantum carries E = ħω" is borrowed from quantum mechanics, not derived from the axioms (ħ is a borrowed size, docs/AXIOMS.md section 4).
 - W3 shows the half spin is *allowed*: a knot's turn space has the two-sheeted structure of the quaternions. It doesn't show that the electron's knot takes it.
 - W4 is a sorting, not a derivation; the Higgs line rests on the borrowed width cost (w² − 1)².
-- Numerical only: W1, W2, W3's random wiggles. Exact (Lean): ω·L = E for a whirl, flat waves carry none, hands are opposite, and the quaternion lifts.
+- Numerical only: W1, W2, W3's random wiggles. Exact (Lean): ω·L = E for a whirl, flat waves carry none, hands are opposite, the quaternion lifts, and a held −1 around a loop surviving every re-zeroing.
+- The strings' clocks are taken to be quaternion-valued for the sign to be held; the axioms allow that, they don't force it.
 
 ## Lean
 
-`FusedAlgebra/Topics/Lean_4_4_29_19__Whirl.lean` (core Lean, no `sorry`): `Whirl.whirl_spin` (ω·L = −h·E for a whirl of hand h, given c² + s² = 1 and the wave law T·q² = μ·ω²), `flat_no_spin`, `hands_opposite`, and on the operation's quaternions `two_pi_lift` (i·i = −1), `minus_one_moves_nothing` ((−1)·v·(−1) = v for every quaternion v), `minus_one_not_identity`, `four_pi_lift`. The 0.4.4 theorems `half_turn` and `full_turn_home` are the general form.
+`FusedAlgebra/Topics/Lean_4_4_29_19__Whirl.lean` (core Lean, no `sorry`): `Whirl.whirl_spin` (ω·L = −h·E for a whirl of hand h, given c² + s² = 1 and the wave law T·q² = μ·ω²), `flat_no_spin`, `hands_opposite`, and on the operation's quaternions `two_pi_lift` (i·i = −1), `minus_one_moves_nothing` ((−1)·v·(−1) = v for every quaternion v), `minus_one_not_identity`, `four_pi_lift`; and for the held turn, `loop_conj`, `sign_flip_stays`, `held_half_turn`. The 0.4.4 theorems `half_turn` and `full_turn_home` are the general form.
 
 ## Known vs new
 
