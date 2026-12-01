@@ -11,6 +11,41 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"I liked these path integrals of Feynman seem promising ... we could look at it like, uh this is the path it it will
+probably take. Based on the path integrals, previous writings."**
+- *Context:* said on a call a minute after the collapse hunch below, while asking how the log's next entry is chosen.
+  *(guess)* The law's lifts had already been shown to write out a sum over histories (4.4.2.1), and the hindsight lean
+  of 4.4.26.1 had made "what the log has already written" feel like it should steer what comes next. (Spoken; may be
+  misheard.)
+- *Tried:* [4.4.28](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/) C1 to C3: Feynman's weight against
+  the law's lift at k = i; a lattice path sum as a product of lifts; the path sum restricted to the log's written
+  record, against collapse-then-evolve.
+- *Came out:* **held.** Feynman's e^{iS/ħ} is exactly the law's lift at k = i, with the action as the law's flat
+  coordinate (C61). Summing only the paths through what the log has written gives the next write's odds exactly as
+  collapse would (to 6×10⁻¹⁷), and those odds peak on the classical path. So "the path it will probably take, based on
+  previous writings" is the law's path sum filtered by the record. The square (odds = |amplitude|²) still needs 3.3.1's
+  extra assumption.
+- *Known:* path integrals from short-time steps (Feynman 1948); conditioning histories on records (consistent
+  histories, Sorkin's quantum measure). The reading through the law's lift and flat coordinate is ours.
+
+**"Overall, the conservation of energy and mass is, um respected. But at the lower levels, it just kind of pops in and
+out ... And where it finally ends up, and I don't know if that's the collapse of the wave function. It feels like it
+probably is."**
+- *Context:* on a call, after hearing about quantum mechanics "popping things into existence and out of existence",
+  and with the log pages' open question in view: where is each new entry born? He said yes to testing whether
+  collapse is the law writing a new entry while energy balances overall. (Spoken; may be misheard.)
+- *Tried:* [4.4.28](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/) C0 and C4 to C8: a virtual level
+  in a three-level model; a write as an append; energy at a write; the Wigner–Araki–Yanase cost; GRW heating against a
+  write with a payer; Diósi–Penrose's clock; the ABL rule.
+- *Came out:* **half held.** "Where it finally ends up" fits: a write is an append that interference can't come back
+  from without every copy of the record, and collapse is just the path sum through what is written. Energy does stay
+  balanced, but only because something pays (a partner or a reservoir); GRW-style collapse heats slightly with no payer,
+  and an exactly balanced write needs a reservoir, error 1/M (C60). The "popping in and out" itself is a picture of the
+  maths: the virtual level borrows nothing, and the energy books never move. Which outcome and when stay outside the
+  law; Diósi–Penrose's ħ/E_G clock is the lead.
+- *Known:* virtual particles as perturbation terms; decoherence (Zeh, Zurek); GRW, CSL and Diósi–Penrose; the WAY
+  theorem. The log reading is ours.
+
 **"Is there a smooth difference at the end? Like where you're throwing no information away and it becomes an Navier
 Stokes"**, then **"how far it can go down smoothly"** (on a call, after the 3D run).
 - *Context:* *(guess)* the granularity dial (6.2.9) runs from the graphics fluid to Navier–Stokes, and the 3D run had
