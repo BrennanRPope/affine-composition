@@ -33,7 +33,6 @@ theorem lift (k a b : R) (hk : ∀ x : R, k * x = x * k) :
     rw [Semiring.right_distrib, Semiring.one_mul, Semiring.left_distrib, Semiring.mul_one]; grind
   have e2 : k * a * (k * b) = k * (k * a * b) := by
     rw [Semiring.mul_assoc k a, ← Semiring.mul_assoc a k b, ← hk a]
-    simp only [Semiring.mul_assoc]
   rw [e1, e2, Semiring.left_distrib, Semiring.left_distrib]; grind
 
 theorem zero_circ (k a : R) : circN k 0 a = a := by
