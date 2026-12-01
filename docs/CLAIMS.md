@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 26 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 6 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 7 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 19 known results read through the law, 4 not found in print, 4 unsure. 11 are bounds. Write-ups: 36 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 20 known results read through the law, 4 not found in print, 4 unsure. 12 are bounds. Write-ups: 37 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -92,13 +92,19 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C17 | theorem | ready | reframing | Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to … | C01, C04 |
 | C18 | theorem | ready | reframing | Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = 1 − s². | C01 |
 
+### 6 · [Big open problems](../topics/6__big-problems/)
+
+| Id | Rung | Write-up | Novelty | Claim | Uses |
+|---|---|---|---|---|---|
+| C38 | checked result | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
+
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
 | Id | Rung | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|
 | C33 | theorem | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the law r ∘ₖ s; the … | C01 |
 | C34 | theorem | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
-| C36 | checked result | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's … | C33, C34 |
+| C39 | checked result | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
 
@@ -107,7 +113,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C09 | theorem | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
 | C24 | checked result | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
 
-No rows yet on: 6 Big open problems, 8 Applied fields.
+No rows yet on: 8 Applied fields.
 
 ## How to review a row
 
@@ -170,9 +176,10 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
     C33 [theorem, reframing] On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine …
-        C36 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
+        C39 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
+    C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -416,7 +423,7 @@ An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real ra
 - **Lean:** `JetSolver.stable_iff`, `JetSolver.centred_on_wall`, `JetSolver.heat_top_calm`, `JetSolver.heat_top_wall`, `JetSolver.heat_top_edge`, `JetSolver.heat_top_blowup`
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
 - **Uses:** C01, C33
-- **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis). New here is only the reading: the stability region is centred on the law's wall. Proved for real rates; the complex disc (the oscillator) is checked in checks.py. Split on Dec 1, 2026: the k = 0 divergence is now C36.
+- **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis). New here is only the reading: the stability region is centred on the law's wall. Proved for real rates; the complex disc (the oscillator) is checked in checks.py. Split on Dec 1, 2026: the k = 0 divergence is now C39.
 
 ### C35 · theorem · new · bound
 
@@ -480,7 +487,16 @@ In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung
 - **Uses:** C10
 - **Sources and notes:** Rindler 2006 (acceleration transformation, proper acceleration); Olver 1986 (prolongation to jets). Checked exactly to rung 5; Lean covers only the stretch w and its cocycle in Doppler factors.
 
-### C36 · checked result · reframing · bound
+### C38 · checked result · reframing · bound
+
+On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: Frankl's union-closed sets conjecture is the open k = −1 case, its k = −2 twin holds exactly at 1/2, and the entropy method's (3 − √5)/2 barrier is the k = −1 equation p ∘ p = 1 − p, whose lift is 1/φ.
+
+- **Page:** [6.8-O](../topics/6__big-problems/6_8__medium-problems-and-uses/README.md) Medium open problems and real-world uses: where the law fits, ranked, with four tried (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_8__medium-problems-and-uses/checks.py`](../topics/6__big-problems/6_8__medium-problems-and-uses/checks.py) (CI)
+- **Uses:** C01, C02
+- **Sources and notes:** Frankl 1979 (conjecture); Gilmer 2022, Chase and Lovett 2022, Alweiss, Huang and Sellke 2022, Sawin 2022 (the (3 − √5)/2 bound and its entropy cause); Costa and Sadhu 2026 (best bound 0.38289). The bit settings and the GF(2) fact are elementary; new here is only the reading of the barrier as the law's equation.
+
+### C39 · checked result · reframing · bound
 
 At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's time step needs a finite space step to work, not just to be tidier.
 

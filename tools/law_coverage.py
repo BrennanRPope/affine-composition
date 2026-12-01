@@ -65,7 +65,7 @@ PIECES = [
     ("plane", "the two-dial law (a + b + k·ab)/(1 − d·ab)", "C07 C10"),
     ("levels", "the law on matrices, quaternions, tensors", "C23"),
     ("power", "repeating the law: its power, the first rung up", "C08"),
-    ("jets", "the step-k jet (ε² = k·ε) and the law as a time step", "C33 C34 C36"),
+    ("jets", "the step-k jet (ε² = k·ε) and the law as a time step", "C33 C34 C39"),
     ("write", "the write rule next = last ∘ₖ old", "C27 C28 C29"),
 ]
 PIECE_IDS = [p[0] for p in PIECES]

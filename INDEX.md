@@ -575,6 +575,12 @@ Folder: [topics/6__big-problems/](topics/6__big-problems/).
 |---|---|---|
 | **6.7-S** | Unsolved problems through the circle-operation lens | [folder](topics/6__big-problems/6_7__unsolved-problems-lens/) · [write-up](topics/6__big-problems/6_7__unsolved-problems-lens/README.md) |
 
+### 6.8 Medium problems and real-world uses
+
+| Code | Page | Links |
+|---|---|---|
+| **6.8-O** | Medium open problems and real-world uses, ranked by how well the law fits: a grip on union-closed sets (its known barrier is the law's equation p ∘₋₁ p = 1 − p) and on transparency layers, rounding error and attribution linking; no grip on sum–product or the open Erdős number-theory problems; Köthe's conjecture, stated in the law's words, refuted by others in 2026 | [folder](topics/6__big-problems/6_8__medium-problems-and-uses/) · [write-up](topics/6__big-problems/6_8__medium-problems-and-uses/README.md) |
+
 ## 7 Pure-math branches
 
 Folder: [topics/7__pure-math/](topics/7__pure-math/).
