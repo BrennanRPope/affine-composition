@@ -207,4 +207,5 @@ import FusedAlgebra.Topics.Lean_4_4_29_20__SpaceCurve
 import FusedAlgebra.Topics.Lean_4_4_29_21__SyncStretch
 import FusedAlgebra.Topics.Lean_4_4_29_22__Yarn
 import FusedAlgebra.Topics.Lean_4_4_29_23__WholeJet
+import FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice
 import FusedAlgebra.Lean_9_4_1__Deprecated
