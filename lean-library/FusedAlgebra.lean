@@ -194,4 +194,5 @@ import FusedAlgebra.Topics.Lean_2_2_10__CubeSimplex
 import FusedAlgebra.Topics.Lean_1_2_5__GrowthDial
 import FusedAlgebra.Topics.Lean_4_5_5__SpinNetworks
 import FusedAlgebra.Topics.Lean_4_5_5_1__OneDial
+import FusedAlgebra.Topics.Lean_6_2_9__GranularityDial
 import FusedAlgebra.Lean_9_4_1__Deprecated

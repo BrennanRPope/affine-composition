@@ -45,3 +45,4 @@ topics/5__fields/5_3_2__fluid-lens/checks.py                              fluid 
 topics/7__pure-math/7_2_9__jet-solver/checks.py                            jet solver: one solver for ODEs at every step k, stability as the wall, contest integrals, three simplest PDEs
 topics/7__pure-math/7_2_10__textbook-side-by-side/checks.py               textbook side by side: 39 Stewart worked examples, the law's answer against the textbook's
 topics/6__big-problems/6_8__medium-problems-and-uses/checks.py            medium problems and real-world uses: union-closed bits, transparency, rounding, attribution
+topics/6__big-problems/6_2_9__granularity-dial/checks.py                   granularity dial: graphics fluid as Navier-Stokes at nu + C U h, wall at the pixel, wavelet dial, run it backwards

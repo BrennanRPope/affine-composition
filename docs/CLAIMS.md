@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 13 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 16 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 26 known results read through the law, 4 not found in print, 5 unsure. 16 are bounds. Write-ups: 44 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 10 known, 28 known results read through the law, 4 not found in print, 5 unsure. 17 are bounds. Write-ups: 47 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -104,6 +104,9 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | Id | Rung | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|
 | C38 | checked result | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
+| C48 | checked result | ready | reframing | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
+| C49 | checked result | ready | known, bound | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
+| C50 | checked result | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -160,6 +163,9 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C32 [checked result, known, bound] In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ …
         C15 [checked result, reframing] One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k …
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
+        C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
+            C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
+            C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -583,6 +589,34 @@ A single complex dial is exactly one time and three space directions: of the rea
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py`](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py) (by hand)
 - **Uses:** C01, C23, C45
 - **Sources and notes:** Kugo and Townsend 1983, Sudbery 1984, Baez and Huerta 2010 (division algebras and spacetime dimension); Yaglom 1979 (planar number systems); Koecher 1957 and Vinberg 1963 (one time, convex cones); Tegmark 1997. New here is reading the three as requirements on the law's dial; the lead is why the motions keeping an axis compose by one law.
+
+### C48 · checked result · reframing
+
+Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf at ν + C·U·h to 1.1% (C = 0.17 to 0.33), since a read between grid points adds exactly a(1 − a)h²·c and those spreads add at k = 0; so the grain turns the lens dial k* = −1/(2ν_eff) toward 0, and at ν = 0 the wall sits at 0.34 to 0.46 of a cell.
+
+- **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
+- **Lean:** `GranularityDial.interp_parabola`, `GranularityDial.interp_line`, `GranularityDial.kernel_total`, `GranularityDial.kernel_mean`, `GranularityDial.kernel_spread`, `GranularityDial.retention_compose`
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
+- **Uses:** C03, C04
+- **Sources and notes:** Stam 1999 (stable fluids); Staniforth and Côté 1991 (semi-Lagrangian damping); Hopf 1950 and Cole 1951 (Burgers); Boris et al. 1992 and Grinstein, Margolin and Rider 2007 (implicit large-eddy simulation)
+
+### C49 · checked result · known · bound
+
+The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times better than at the true ν, but the energy budget asks 1.65 to 2.4 times the viscosity the shapes ask, and vorticity confinement gets the energy right while missing the field by 191%; a coarse view needs coefficients that drift with the grain, not a switch.
+
+- **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
+- **Uses:** C48
+- **Sources and notes:** Bell, Colella and Glaz 1989 (shear layer); Fedkiw, Stam and Jensen 2001 (vorticity confinement); Forster, Nelson and Stephen 1977, Yakhot and Orszag 1986, Germano et al. 1991 (scale flow of coefficients)
+
+### C50 · checked result · reframing
+
+Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² to 128² (plain cut 2.7 to 24.5%, graphics 47 to 71%) with 8 to 10% of the coefficients; its self-set threshold is a stable fixed point drifting over 10-fold with the flow, no switch; and the back-to-start error without viscosity is ordered by what each setting drops.
+
+- **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
+- **Uses:** C48
+- **Sources and notes:** Farge, Schneider and Kevlahan 1999; Farge, Pellegrino and Schneider 2001; Farge and Schneider 2001 (coherent vortex simulation); Azzalini, Farge and Schneider 2005 (iterated threshold); Donoho and Johnstone 1994
 
 ## Positions
 
