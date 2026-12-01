@@ -525,6 +525,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **23:30.** Brennan, on the call: the field as the game, the particles as the players, find a price; 22:44–22:45, prices differ between players and each checks only its neighbours ([4.4.29.25](4_4_29_25__budget-price/README.md)). The price of one more unit of energy at a cell is its clock rate, which is the measured redshift; the frame budget is free in empty space and costs the push (ρ + p) in matter; neighbour-only prices agree only as temperature × clock rate (Tolman), news moves one cell per tick, and held loops are what can't settle. Mutual sync is a potential game whose Nash equilibrium is the frame-sync state. Known physics read as economics; nothing added.
 
+**23:55.** Brennan, 23:48, asked whether the exponential clock and rulers go straight into the core results or flagged: "Flag." Added to [AXIOMS.md](../../../../docs/AXIOMS.md) as a patch (C74), counted as borrowed until checked: it costs the horizon (shadow 4.6% wider, neutron stars about 1% redder), and the EHT shadows, LIGO ringdowns and echoes, and Sgr A*'s missing surface glow can test it. [4.4.29.23](4_4_29_23__whole-jet/README.md) now carries the forced-fit flag.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

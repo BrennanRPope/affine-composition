@@ -102,6 +102,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
 | **Space stretches as much as clocks slow (γ = 1)**, from frame sync (core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned; the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars | C69 | 4.4.29.21 |
 | **The price of energy at a place is its clock rate** (core result since Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the borrowed coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter | C70 | 4.4.29.25 |
+| **The exponential clock and rulers, flagged: a patch, borrowed until checked against observation** (added Dec 1, 23:48, on Brennan's answer "Flag." to "flagged, or straight into the core results?"): with rulers composing like clocks, the whole jet is the clock e^(−U) and rulers e^(+U), the exponential metric (Papapetrou 1954, Yilmaz 1958); equal to general relativity wherever the solar system and binary pulsars can see. **Costs:** no horizons (a throat at eM instead), a black hole shadow 4.6% wider, neutron stars about 1% redder at the surface. **Open tests:** the Event Horizon Telescope shadow (M87*, Sgr A*), LIGO–Virgo ringdowns and echo searches, and the missing surface glow from Sgr A* (a body with a surface should shine where a horizon would hide). Not a core result until those come out on its side | C74 | [4.4.29.23](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/README.md) |
 
 ## 4. Borrowed (added by hand), with how each might be derived
 
@@ -124,6 +125,12 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Axiom 4, long threads** (added flagged, Dec 1, 23:18; 3.3.3). *Might come from:* how a thread forms in a local
   trade under axioms 1 to 3: a meeting that trades spin already opens the thread (3.3.3, E7), so what remains is to show
   that frame sync can't run along it once the ends part, and that the half-turn reading follows.
+- **The exponential clock and rulers** (added flagged, Dec 1, 23:48; 4.4.29.23, C74). Past first order the rulers are
+  taken to compose like clocks, which makes rate × length = 1 at every order, 4.4.29.20's patch carried all the way up.
+  It drops the patch from light and Mercury but costs the horizon. *Might come from:* frame sync's own self-coupling
+  past first order (Deser's completion gives general relativity instead, whose budget leaks by U²/4), or the strain
+  rule of 4.4.29.16 holding at every order. *Checked by:* EHT shadows, LIGO ringdowns and echoes, Sgr A*'s missing
+  surface glow.
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 
@@ -142,7 +149,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
   Mercury tests; whether a horizon forms is open. 4.4.29.23: with rulers composing like clocks the whole jet is the
   exponential metric, which parts from GR only where GR's budget (rate × length) leaks by U²/4; no horizon, shadow
-  4.6% wider. Asked whether it joins the core results; not added.
+  4.6% wider. **Decided, flagged** (Dec 1, 23:48, Brennan: "Flag."): listed with the core results as a patch
+  (section 3, C74) and kept in section 4 as borrowed until the strong-field tests come in.
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). Open; not added.

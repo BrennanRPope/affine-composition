@@ -1,6 +1,6 @@
 # The whole jet on the gravity clock
 
-**Tree [4.4.29.23-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 4.2 (gravity)
+**Tree [4.4.29.23-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 4.2 (gravity) · **forced fit**
 
 > Brennan, Dec 1, 2026. 22:35: "not just titration, but again, like the whole jet. I wanna look at the whole the whole enchilada." Earlier on the same call: "this whole time I've been trying to say that I think it is like... strings in the sense that there's this infinite, um, dimensional view, that needs to be accounted for." 22:38: "how would ... the idea of strings map onto this concept we've already found? Like, if you look at the vector space of a string being plucked how does that map onto the phenomenon? Does it fit? Well, already at the lower levels?" 22:40: chain it on, "if the results come back in a favorable way".
 
@@ -102,7 +102,9 @@ Lean: `WholeJet.power_not_assoc`, `tower_grouping`, `jets_agree_first_two`, `jet
 
 ## Forced fit
 
-None tuned. No number here was chosen to match a target: the lift, the rung ladder and the ringing are each tested as they come. The rulers-by-the-lift step is an assumption, not a fit, and 4.4.29.20's patch keeps its forced-fit flag until Brennan decides whether it joins the core results.
+- **Tuned:** no number. One rule is added by hand: past first order the rulers compose like clocks, so rate × length = 1 at every order (4.4.29.20's patch, carried all the way up). On Dec 1, 23:48 Brennan chose to flag it ("Flag."): it is listed with the core results as a patch and kept as borrowed in [AXIOMS.md](../../../../../docs/AXIOMS.md) (C74) until it is checked against observation.
+- **Against:** light bending, Mercury's turn and the binary pulsars, all passed with nothing chosen.
+- **Where it broke:** nowhere yet. Its cost is the horizon: no horizon, a black hole shadow 4.6% wider, neutron stars about 1% redder. The tests that can break it are the Event Horizon Telescope shadows, LIGO–Virgo ringdowns and echo searches, and the missing surface glow from Sgr A*.
 
 ## Known vs new
 

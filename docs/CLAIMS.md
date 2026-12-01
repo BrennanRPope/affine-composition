@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 30 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 33 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 31 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 34 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 37 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 38 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 12 known, 47 known results read through the operation, 6 not found in print, 5 unsure. 28 are bounds. Write-ups: 67 ready, 3 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 47 known results read through the operation, 6 not found in print, 5 unsure. 28 are bounds. Write-ups: 67 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -149,6 +149,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it … | C67 |
 | C69 | checked result | 2 | ready | reframing | With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't charge for … | C02, C47 |
 | C70 | checked result | 2 | ready | reframing | The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at each cell … | C02, C69 |
+| C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -197,6 +198,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C48 | checked result | Tuned: the constant C in the effective viscosity ν + C·U·h, set per run (C = 0.17 to 0.33). Against: exact Cole–Hopf solutions of Burgers' equation. Where it broke: in 2D the grain is not one viscosity; the energy budget asks 1.65 to 2.4 times the viscosity the shapes ask (C49). |
 | C49 | checked result | Tuned: a larger viscosity ν chosen so Navier–Stokes matches the graphics runs of a shear layer. Against: the graphics fluid's own runs. Where it broke: the energy budget and the shapes ask viscosities 1.65 to 2.4 times apart, so no single tuned ν fits both, and vorticity confinement fixes the energy while missing the field by 191%. |
 | C72 | checked result | Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand. |
+| C74 | checked result | Tuned: the rule that rulers compose like clocks past first order (rate × length = 1 at every order, 4.4.29.20's patch carried up), added flagged on Brennan's answer "Flag." (Dec 1, 23:48). Against: light bending, Mercury and the binary pulsars, which it passes without a number chosen. Where it broke: nowhere yet; it costs the horizon, so the EHT shadows, LIGO ringdowns and echoes, and Sgr A*'s missing surface glow can break it. |
 
 ## How to review a row
 
@@ -243,6 +245,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C15 [checked result, reframing] One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k …
         C69 [checked result, reframing] With each point's clock a whole frame (clock plus three rulers) synced at the cheapest …   (also uses C47)
         C70 [checked result, reframing] The price of one more unit of energy at a place is its clock rate: the shadow price of …   (also uses C69)
+        C74 [checked result, known, write-up draft] With rulers composing like clocks at every order, the lift makes gravity's whole jet the …   (also uses C69)
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -1001,6 +1004,18 @@ A long thread that syncs or trades like a short one sends messages faster than n
 - **Importance 2 (unifies):** Base 2 (a sharp edge: it keeps the gravity results safe from far links and empties the middle of the thread-length ladder).
 - **Uses:** C71
 - **Sources and notes:** No-signalling theorem (Ghirardi, Rimini and Weber 1980); Yukawa 1935; Yin et al. 2017 and Weihs et al. 1998 (no fade with length).
+
+### C74 · checked result · known
+
+With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to general relativity wherever the solar system and binary pulsars see but with no horizon, a shadow 4.6% wider and neutron stars about 1% redder; flagged as a patch until those tests come in.
+
+- **Page:** [4.4.29.23-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/README.md) The whole jet on the gravity clock: the operation fixes every order (the lift, e^(-U)); with rulers to match it is the exponential metric, equal to GR to every order the solar system sees, apart from it in strong fields (no horizon, shadow 4.6% wider); every rung above is ruled out by Mercury (Lean); frame sync rings like a plucked string only with momentum, which the pulsars require (write-up draft)
+- **Lean:** `WholeJet.tower_grouping`, `WholeJet.jets_agree_first_two`, `WholeJet.jets_split_from_three`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: the first place the theory parts from general relativity, with strong-field numbers to test). *Hinges on:* Rises if the rulers' composing like clocks past first order is derived from frame sync instead of added; falls to a ruled-out row if the shadows or ringdowns side with horizons.
+- **Forced fit:** Tuned: the rule that rulers compose like clocks past first order (rate × length = 1 at every order, 4.4.29.20's patch carried up), added flagged on Brennan's answer "Flag." (Dec 1, 23:48). Against: light bending, Mercury and the binary pulsars, which it passes without a number chosen. Where it broke: nowhere yet; it costs the horizon, so the EHT shadows, LIGO ringdowns and echoes, and Sgr A*'s missing surface glow can break it.
+- **Uses:** C02, C69
+- **Sources and notes:** Papapetrou 1954 and Yilmaz 1958 (the exponential metric); Boonserm et al. 2018 (its wormhole throat, no horizon); Will 2014 (PPN); Event Horizon Telescope 2019, 2022 (shadows of M87* and Sgr A*); Broderick and Narayan 2006 (no surface glow from Sgr A*). New here is reaching it from the operation's lift with frame sync.
 
 ## Positions
 
