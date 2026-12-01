@@ -285,6 +285,7 @@ Folder: [topics/3__quantum/](topics/3__quantum/).
 |---|---|---|
 | **3.3.1-O** | Does the whole Born rule fall out of the operation? (Nov 30, 2026) | [folder](topics/3__quantum/3_3_1__born-from-law/) |
 | **3.3.2-O** | Is probability entanglement? Time, small loops, the helix and the union rule. Mostly known results; one lead: the AdS₃ cross-ratio read as a clock's tick probability, which explains why ∘₋₁ appears there. A hidden loop or helix still hits Bell's wall. Section 9 (second pass): gluing by ∘₋₁ holds in heated, excited, squeezed and spinning states; the dial moves only when a bath is forgotten. | [folder](topics/3__quantum/3_3_2__probability-entanglement/) |
+| **3.3.3-W** | Entanglement against the axioms. As they stand they stop at Bell's 2 (Lean), and the 2015 experiments pass it. The pair as one cell in two places, read with the axioms' half-turn rule, gives exactly 2√2 and sends nothing; "no trade on any account" is what forces the half turn. Long threads must carry no sync or they signal and change gravity; the thread-length ladder has two rungs. Evolution's tenets mapped to Bell's ways out. Needs one new rule, proposed, not added. | [folder](topics/3__quantum/3_3_3__entanglement/) |
 
 ### 3.4 Path sums and the classical limit
 

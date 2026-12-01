@@ -11,6 +11,41 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**Entanglement: "I don't think entanglement falls out of the law that we have currently", then "Entangled particles
+are the same particle", "the same threads that are between neighbors, but they're just longer", and a ladder of what a
+thread carries by length**
+- *Context:* 22:47–23:05, on a call, after the frame-sync and Mercury results. He opened the subject ("one thing we
+  haven't really looked at that I want to investigate in detail is entanglement") with his first guess that it doesn't
+  follow, "but correct me if I'm wrong". Then, in turn: entanglement as a financial system ("The normal method is to
+  trade with your neighbors, but sometimes, in certain circumstances, you can trade with partners that are far away",
+  22:49); evolution ("there's a pattern that existed from the beginning, and then everything else was a fork of that
+  pattern", 22:52); "I feel like the neighbor might mean something a little different than nearby in space" (22:56);
+  "It is the same space." "Entangled particles are the same particle." (23:00); "these entanglements really are the
+  same threads that are between neighbors, but they're just longer" (23:01). At 23:04, after hearing that force ranges
+  differ and that entanglement has been shown over about 1,200 km with no fading: "certain properties can exist at this
+  length, and then at higher lengths, other properties ... like the laws for numbers going up to the octonions ... it
+  only leaves these bare properties at the very end. Like you can't transfer things, but you can still ... do this one
+  thing at the end." At 23:05: "gravity is because it's a crowding effect ... a network effect ... I don't think gravity
+  is something that would be even on that continuum."
+- *Tried:* [3.3.3](../topics/3__quantum/3_3_3__entanglement/): 15 checks and a Lean file. The axioms as they stand
+  against CHSH; long links on a sync grid; the far account with a family of reading rules; one cell in two and three
+  places, made by meetings, chained, broken by outsiders; each tenet of evolution against Bell; a leftover message on a
+  long thread; leaky sync on a 3D grid; the data on length.
+- *Came out:* **his first guess was right**: the axioms as they stand stop at Bell's 2 (Lean), and experiment passes it.
+  **"The same particle" works**: one cell in two places, read with the axioms' half turn, gives exactly 2√2 and sends
+  nothing; the half turn is forced by "no trade on any account". **"Same threads, just longer" half works**: a long thread
+  that syncs like a short one sends messages and changes gravity by up to 31%, so a long thread can share the cell but
+  not trade. The far partners hunch is the same thing seen as an account. **Evolution:** common descent gives matching
+  traits only; faking the curve needs inheritance with no variation since at least 7.8 Gyr (superdeterminism); selection
+  is the detection loophole (closed); horizontal transfer is the match. **The ladder:** the end is right (correlation with
+  no transfer, no fade over ≥ 5,119 km by the data), but a long thread has only two rungs, since any leftover message is
+  a message; force range fits as a leak on the neighbour channel (Yukawa), and gravity is the no-leak, whole-net case,
+  off the ladder as he said. The number ladder is an analogy: it lines up only in that the last rung's half turn is the
+  quaternion level. Needs one new rule (a long thread carrying no trade): proposed, not added.
+- *Known:* Bell, CHSH, Tsirelson; nonlinear rules signal (Gisin 1990); monogamy (Toner and Verstraete 2006);
+  superdeterminism's cost (Hall 2010); ER = EPR (threads of entanglement as geometry) and Wheeler's one electron are
+  nearby ideas; Yukawa 1935. The one-cell reading with the axioms' half turn is ours.
+
 **"They're all in this dance together", a fixed spacetime budget per cell, and "the thing that's the cheapest": can
 the stretch come free from clock sync?**
 - *Context:* 21:05–21:36, on a call, after 4.4.29.20 found the axioms leave space flat and one added rule (a slow clock's

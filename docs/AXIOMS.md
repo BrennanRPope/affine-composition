@@ -128,6 +128,11 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Frame sync past first order:** does the frames' own self-sync (Deser's completion, which is full general
   relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
   Mercury tests; whether a horizon forms is open.
+- **Entanglement (asked Dec 1, 23:10):** the axioms as they stand stop at Bell's 2 (C70). The pair as one cell in two
+  places gives 2√2 and sends nothing (C71), but needs a rule the axioms lack. Proposed wording, not added: "A neighbour
+  is a thread in the log, not a place. A meeting can leave a thread whose two ends move apart. Such a thread carries no
+  trade or sync, so nothing is sent along it and gravity doesn't see it, but its two ends are one cell: reading either
+  end settles both. A trade with an outsider breaks it." (3.3.3)
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)
@@ -145,6 +150,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Slack and springs as the stretch: moving the net's points never curves space (4.4.29.20; Saint-Venant 1864, Lean).
 - Rate sync as the stretch: only differences between clocks are real, so syncing rates stretches cells by U², not U
   (4.4.29.21, Lean).
+- Entanglement from a shared start (common descent): stays at Bell's 2 (C70, Lean; 3.3.3).
+- Long threads that sync or trade like short ones: they send messages faster than sync and change the field around a
+  mass by up to 31%; any leftover message on a long thread is a message (C72; 3.3.3).
 
 ## How to use this page
 

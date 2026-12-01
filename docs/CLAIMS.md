@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 26 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 31 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 29 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 32 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 34 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 36 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 44 known results read through the operation, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 66 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 12 known, 46 known results read through the operation, 6 not found in print, 5 unsure. 28 are bounds. Write-ups: 66 ready, 3 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -105,7 +105,10 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
+| C70 | theorem | 2 | draft | known, bound | With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's … | – |
 | C15 | checked result | 2 | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
+| C71 | checked result | 2 | draft | reframing | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C70 |
+| C72 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C70 |
 | C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
 
 ### 4 · [Gravity, spacetime, time](../topics/4__gravity/)
@@ -285,6 +288,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C41 [checked result, reframing, bound] The geometric and dynamic views of the growth dial meet at the wall: one more derivative …
         C43 [checked result, reframing, bound] Read as the slope of the e-folding time, the dial k measured on real growth turns: world …
     C44 [checked result, reframing] Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the …   (also uses C02)
+        C71 [checked result, reframing, write-up draft] If a pair is one cell in two places (reading either end settles both) and no account may …   (also uses C70)
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
     C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
     C55 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
@@ -298,6 +302,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
 - **C66** Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's state space (n … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
 - **C67** The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
 - **C68** A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it passes; read this … ([4.4.29.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/README.md))
+- **C70** With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's CHSH sum stays within … ([3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md))
+- **C72** A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync field (gravity) around … ([3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md))
 
 ## Theorems
 
@@ -595,6 +601,16 @@ A writer of the law's log hides its order and cost: an event's seed composed wit
 - **Importance 1 (restates):** Base 1 (restates two known facts, Rideout and Sorkin's covariance and Landauer's erasure cost, as the law's commutativity and its wall). *Hinges on:* Rises to 2 if the same two properties are shown to force each other (a writer that hides its order must also be free except at the wall).
 - **Uses:** C01, C04, C27
 - **Sources and notes:** Birth order as gauge, discrete general covariance (Rideout and Sorkin 1999); erasure costs kT ln 2, reversible writes need not (Landauer 1961; Bennett 1973). Checked: 1 field from 40 birth orders on 150 sprinkled events for the scalar law, 40 for the matrix law; mod 101 every dial's only eraser is its wall.
+
+### C70 · theorem · known · bound
+
+With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's CHSH sum stays within ±2 and Mermin's GHZ sum within ±2, while loophole-free experiments measure past 2: entanglement does not follow from the axioms as they stand.
+
+- **Page:** [3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md) Entanglement: one cell in two places (Dec 1, 2026) (write-up draft)
+- **Lean:** `Entanglement.chshFixed_pm`, `Entanglement.chsh_mix`, `Entanglement.merminFixed_pm`, `Entanglement.mermin_mix`
+- **Checks:** [`topics/3__quantum/3_3_3__entanglement/checks.py`](../topics/3__quantum/3_3_3__entanglement/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: it says exactly where the axioms stop, known Bell bound applied to them).
+- **Sources and notes:** Bell 1964; Clauser, Horne, Shimony and Holt 1969; Mermin 1990; Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015; Rauch et al. 2018.
 
 ## Checked results
 
@@ -949,6 +965,27 @@ With each point's clock a whole frame (clock plus three rulers) synced at the ch
 - **Importance 2 (unifies):** Base 2 (unifies clocks and rulers as one synced frame and gives light bending and Mercury with nothing tuned, built on the known Fierz–Pauli route). *Hinges on:* Rises to base 3 if the fair quadratic sync cost comes from the operation instead of being chosen, or if the frame's 1 + 3 shape is derived from C47's complex dial.
 - **Uses:** C02, C47
 - **Sources and notes:** Fierz and Pauli 1939 (the unique fair quadratic cost of a symmetric tensor field); Feynman, Lectures on Gravitation 1962, and Weinberg 1964 (a spin-2 field bends light fully); Deser 1970 (its self-coupling is full general relativity); Will 2014 (PPN γ, β). New here is reading the field as each point's frame synced with its neighbours, the shift-symmetry reason rate sync fails, and β from the lift.
+
+### C71 · checked result · reframing
+
+If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule is forced to the half turn (1 + cos θ)/2 and the pair reaches exactly 2√2, never more, with monogamy, swapping, GHZ and loss to outside trade as quantum mechanics has them; any sharper or softer rule signals on a lopsided pair.
+
+- **Page:** [3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md) Entanglement: one cell in two places (Dec 1, 2026) (write-up draft)
+- **Lean:** `Entanglement.singlet_one_cell`, `Entanglement.half_turn_trades_nothing`, `Entanglement.sharp_rule_trades`
+- **Checks:** [`topics/3__quantum/3_3_3__entanglement/checks.py`](../topics/3__quantum/3_3_3__entanglement/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies the Born chance C44 with Bell's cap: the same half turn that gives the chance caps the correlation). *Hinges on:* Needs a rule not in the axioms (a long thread that carries no trade), proposed to Brennan Dec 1; rises to 3 if that rule is derived from frame sync instead of added.
+- **Uses:** C44, C70
+- **Sources and notes:** Tsirelson 1980; Gisin 1990, 1991; Simon, Bužek and Gisin 2001 (nonlinear rules signal); Popescu and Rohrlich 1994; Toner and Verstraete 2006; Horodecki 1995. New here is the one-cell reading and the axioms' half turn as the forced rule.
+
+### C72 · checked result · reframing · bound
+
+A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync field (gravity) around a mass, and any leftover message on it, however small, is read after about (3/ε)² pairs; so threads beyond the neighbour cone carry correlation only, and short range comes from sync that leaks at each hop (Yukawa), not from thread length.
+
+- **Page:** [3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md) Entanglement: one cell in two places (Dec 1, 2026) (write-up draft)
+- **Checks:** [`topics/3__quantum/3_3_3__entanglement/checks.py`](../topics/3__quantum/3_3_3__entanglement/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: it keeps the gravity results safe from far links and empties the middle of the thread-length ladder).
+- **Uses:** C70
+- **Sources and notes:** No-signalling theorem (Ghirardi, Rimini and Weber 1980); Yukawa 1935; Yin et al. 2017 and Weihs et al. 1998 (no fade with length).
 
 ## Positions
 

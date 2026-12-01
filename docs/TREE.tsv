@@ -139,6 +139,7 @@ code	status	path	title	also_at	fit
 3.2.21	O	topics/3__quantum/3_2__spin-i-tie/3_2_21__summary-13-17	summary of rounds 13 to 17, where spin and i meet		
 3.3.1	O	topics/3__quantum/3_3_1__born-from-law	Does the whole Born rule fall out of the operation? (Nov 30, 2026)		
 3.3.2	O	topics/3__quantum/3_3_2__probability-entanglement	Is probability entanglement? Time, small loops, the helix, and our union rule		
+3.3.3	W	topics/3__quantum/3_3_3__entanglement	Entanglement: one cell in two places (Dec 1, 2026)		
 3.4.1	O	topics/3__quantum/3_4_1__quantum-to-classical	How quantum paths add up to everyday laws, and path sums as database aggregates		
 3.4.2	O	topics/3__quantum/3_4_2__quantum-action	Quantum action: what action really is, seen through our shapes, dials and swap rule		
 3.4.2.1	O	topics/3__quantum/3_4_2__quantum-action/3_4_2_1__cut-independence	Cut-independence from the swap rule's q weights (Nov 26 2026)		

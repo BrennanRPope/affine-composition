@@ -1843,6 +1843,15 @@ FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.same_dial_no_twist	propext, Classical.ch
 FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.survival_two	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.wedge_antisymm	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.wedge_self	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chshFixed_pm	
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chsh_mix	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_trades_nothing	
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.merminFixed_pm	
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.mermin_mix	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.sharp_rule_trades	
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.singlet_one_cell	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.straight_rule_average	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.two_frames_det	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_4_2_1__CutIndependence	CutIndependence.cassini	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_4_2_1__CutIndependence	CutIndependence.dims_r2	
 FusedAlgebra.Topics.Lean_3_4_2_1__CutIndependence	CutIndependence.dims_r3	
