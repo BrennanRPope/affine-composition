@@ -101,8 +101,8 @@ of "next = last ∘ the one three back" read backward obeys its rule under none 
 **S3, the cell count.** Counting cells in boosted boxes of fixed spacetime area: random cells give the area within 1.5%
 at rapidity 0, 2 and 3, with about 10% scatter (the √N of a Poisson count); a regular grid scatters 0%, 35% and 105%,
 so it shows its frame. Count = volume is causal-set theory's founding bet, and it works only for random cells. This
-repeats in miniature what the length-unit page ([4.4.25](../4_4_25__cell-unit/), on its own branch while this was
-written) found in full.
+repeats in miniature what the length-unit page ([4.4.25](../4_4_25__cell-unit/), claims C52 and C53) found
+in full.
 
 ## Step 4: the traces that are hidden
 

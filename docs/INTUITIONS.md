@@ -1,0 +1,113 @@
+# Intuitions: Brennan's hunches and how they came out
+
+Brennan, Dec 1, 2026: "I wonder if we should be tracking my intuition? Would it be useful to have a record?", then "I'm
+not trying to brag or anything. If anything, it's just part of the story", and "It might be helpful to also keep track of
+the context that led to the intuition as far as you can tell."
+
+This page is part of the story of the work, not a scoreboard. Each entry gives the hunch in his words where we have
+them, what led to it as far as we can tell, what we tried, and how it came out, misses included. "Known" says whether
+the idea was already in print, so that nobody reads a match with the literature as a discovery. Context marked
+*(guess)* is our reconstruction, not something he said. Newest first; add an entry whenever a hunch steers the work.
+
+## Dec 1, 2026
+
+**"Is it reality's writer?"**, about the spinning twisted bubble (the Bartnik–McKinnon soliton), then **"Let's look for a
+writer by its signatures".**
+- *Context:* *(guess)* the append-only log raised the question of what writes it; the bubble came up as a striking
+  self-held object, and he asked whether it could be the writer. It is an object in the log, not its writer.
+- *Tried:* [4.4.26](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/): eight traces a writer would
+  leave (write speed, write order, cell count, a kept record, a preferred frame, a tick, a cost per write, dice that are
+  deterministic underneath), each checked against the law and known physics.
+- *Came out:* **the writer's rules show, its hand hides.** The record shows a speed limit and that nothing is erased
+  except at the wall; an arrow and count = volume need an input; the order of writes, a Planck tick, a heat cost per
+  write and the dice can't be seen from inside (claims C54, C55). The speed-limit part bears on his "processing limit"
+  hunch below, which stays untested as a claim about light.
+- *Known:* birth order as gauge is Rideout–Sorkin's discrete general covariance; heat only on erasure is Landauer and
+  Bennett; a hidden signal that fakes Bell's odds is Toner–Bacon. The reading of the law's two properties (it commutes,
+  it undoes) as what hides the writer is ours.
+
+**"I think the length might be a spacetime quantity. Not just a space quantity."**
+- *Context:* he had asked "Should we have a length unit in the law?"; we agreed the law shouldn't carry one and that a
+  cell of the self-writing log might, and the test of that was running.
+- *Tried:* [4.4.25](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/): boosts, counting cells in causal diamonds.
+- *Came out:* **held.** A boost squashes a cell but keeps its spacetime area; counting cells gives spacetime area in every
+  frame, while a length alone contracts and a duration alone dilates (claim C52).
+- *Known:* yes, it is causal-set theory's starting point (Sorkin: number of events = spacetime volume), and it carries
+  Sorkin's known estimate of the cosmological constant's size.
+
+**Spacetime is discrete at the Planck scale; "looks random but determinism underneath".**
+- *Context:* a call about his early ideas and whether the universe could be a fractal or like the hat tile.
+- *Tried:* [4.4.25](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/), a Planck-sized cell of the log.
+- *Came out:* **mixed.** A cell works as a unit of spacetime, but a regular grid of them picks a frame and a direction,
+  and one free value per cell holds more than a black hole can (claim C53). Randomly placed cells avoid the frame and
+  direction problems, which fits the second half of the hunch only if the placement has a deterministic cause.
+- *Known:* discreteness at the Planck scale is a common working guess in quantum gravity (causal sets, loop gravity);
+  the Lorentz problem of regular grids is known.
+
+**"There's a deterministic cause to the randomness"** (on Rideout–Sorkin growth of causal sets, which he felt may be
+"one step above mine").
+- *Context:* reading about causal sets after the time's-arrow work.
+- *Tried:* 4.4.24, down-sets of the causal order (on a branch, not yet on main).
+- *Came out:* **held, at a price**, per that page: Rideout–Sorkin growth reads as a deterministic log seen from above.
+  Not reviewed on main yet.
+- *Known:* Rideout and Sorkin 1999 (classical sequential growth); the deterministic reading is ours.
+
+**A smooth granularity dial for Navier–Stokes, not a switch ("I really hate the Switch idea").**
+- *Context:* asking whether graphics fluid solvers and real fluid equations are the same thing at different grains.
+- *Tried:* [6.2.9](../topics/6__big-problems/6_2_9__granularity-dial/).
+- *Came out:* **held.** Stam's graphics fluid is Navier–Stokes with the grid acting as a viscosity, and Farge and
+  Schneider's wavelet split, run as a dial, stays within 2–3% at every grain, with a threshold that drifts and never
+  switches (claims C48 to C50).
+- *Known:* the pieces are known (Stam 1999; Farge and Schneider 2001); the dial reading is ours.
+
+**Continuing Penrose's spin networks might re-derive loop quantum gravity ("we'll just see if it matches").**
+- *Context:* he asked to pick up spin networks where Penrose left off.
+- *Tried:* [4.5.5](../topics/4__gravity/4_5_5__spin-networks/).
+- *Came out:* **partly.** Penrose's angles come out exact at every spin with sides j + ½ (C44), but no length unit comes
+  out (C46), so loop gravity's area spectrum is not re-derived.
+- *Known:* the j + ½ lengths are Ponzano and Regge's; the exact formula is likely in print.
+
+## Nov 30, 2026
+
+**"The speed of light is how long it takes to write the log."**
+- *Context:* talking through the append-only universe and time's arrow.
+- *Tried:* [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/), and again in 4.4.25.
+- *Came out:* **held in the toy.** A log that writes itself by the law is the wave equation, and its signals run at
+  exactly the write speed, one cell per tick (C28). Catches: the light cone opens to the past as well as the future, and
+  the grid picks a frame. The write speed fixes c but not the cell's size (C53).
+- *Known:* light speed as a lattice's update speed is an old idea in cellular-automaton physics; the law's version is
+  ours.
+
+**Time's arrow comes from depth or irreducibility ("I'm on that side"), and may be "the key to really cracking this whole
+code"; "I want the law to explain time's arrow ... clean and elegant"; "still deterministic either way and i think that's
+the key."**
+- *Context:* the append-only log and the question of why time has a direction.
+- *Tried:* 4.4.19 to 4.4.23.
+- *Came out:* **not by the law alone.** The law gives no arrow: every step undoes (C27). It does say where an arrow can
+  live, only in the climb, and picking one takes one extra bit (4.4.20). A dial that pushes back, as in general
+  relativity, adds none (C35). Still open as a hypothesis (C25).
+- *Known:* the time-symmetry of the basic laws and the boundary-condition origin of the arrow are known (Past
+  Hypothesis; Penrose's Weyl curvature hypothesis).
+
+**The universe as an append-only log: information is never lost, and entropy is the scattering itself.**
+- *Context:* *(guess)* the many-worlds question, which he rejects, and wanting determinism without erasure.
+- *Tried:* [4.4.19](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/) and 4.4.21.
+- *Came out:* **open.** Every write reads back exactly, so uneven-memory logs erase nothing (C29); the full hypothesis
+  is C25, open.
+- *Known:* information preservation in unitary physics is known; the law's log is ours.
+
+**"A dial that would take us from complete random to order", and a deterministic hidden rotation under probability, with
+Bell at the heart and the cosine derived.**
+- *Context:* a call about randomness and quantum probability.
+- *Tried:* [1.9](../topics/1__dials/1_9__vortex-temperature/).
+- *Came out:* **held, with inputs.** One scaling dial runs from −1 (random) to −2 (order) along Onsager's vortex
+  temperature, and one shared hidden rotation at the dial i gives Bell's cosine −cos(a − b) with ceiling 2√2. The half
+  turn and the Born square are assumed, not derived.
+- *Known:* Onsager 1949 (vortex temperature); Bell 1964 and Tsirelson 1980.
+
+## Not yet tested
+
+- **The helix is tighter when moving slowly** (a picture of time dilation), Dec 1 call.
+- **Numbers as full dimensional structures storing every rung**, Dec 1 call.
+- **Reality as a distributed system with causal consistency, and the speed of light as a processing limit**, Dec 1 call
+  (close to the write-speed entry above).

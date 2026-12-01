@@ -42,7 +42,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 15 at 1 (restates), 15 at 2 (unifies), 14 at 3 (core). 8 of the 14 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 17 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 15 at 1 (restates), 17 at 2 (unifies), 14 at 3 (core). 8 of the 14 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 18 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -61,11 +61,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 18 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 20 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 10 known, 31 known results read through the law, 4 not found in print, 5 unsure. 18 are bounds. Write-ups: 50 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 32 known results read through the law, 4 not found in print, 5 unsure. 19 are bounds. Write-ups: 52 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -130,6 +130,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C46 | checked result | 3 | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
 | C47 | checked result | 3 | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
 | C51 | checked result | 3 | ready | reframing | Run out and back with no viscosity, a coarse view misses its start by its drops added like spreads, B ≈ √(Σ dₙ²) … | C05, C50 |
+| C52 | checked result | 2 | ready | reframing | One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can measure it (every wavelength … | C28, C46 |
+| C53 | checked result | 2 | ready | known, bound | The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its size needs ħ and G; a regular … | C28, C46, C52 |
 | C55 | checked result | 2 | ready | reframing, bound | Of eight traces a writer of the law's log would leave, the record shows its rules (a light cone, nothing erased off … | C27, C28, C29, C54 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -237,6 +239,8 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
         C55 [checked result, reframing, bound] Of eight traces a writer of the law's log would leave, the record shows its rules (a …   (also uses C28, C29, C54)
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
+        C52 [checked result, reframing] One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can …   (also uses C46)
+        C53 [checked result, known, bound] The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its …   (also uses C46, C52)
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
     C33 [theorem, reframing] On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine …
@@ -732,6 +736,28 @@ Run out and back with no viscosity, a coarse view misses its start by its drops 
 - **Importance 3 (core):** Base 2 (joins what a coarse view drops and how far it fails to run backwards into one measured rule, with drops adding as spreads at k = 0) + famous-problem lift (time's arrow). *Hinges on:* Falls to 2 if the factor-of-2 rule fails on a forced or 3D flow, or turns up in print for filtered simulations; rises in base only with a derivation of the squares rule from the law.
 - **Uses:** C05, C50
 - **Sources and notes:** Gibbs 1902 and P. and T. Ehrenfest 1911 (coarse-graining irreversibility); Loschmidt 1876, Peres 1984, Jalabert and Pastawski 2001 (reversal and echoes); Farge, Schneider and Kevlahan 1999 (coherent split)
+
+### C52 · checked result · reframing
+
+One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can measure it (every wavelength moves one cell per tick), a boost keeps its spacetime area while squashing its shape, and counting cells gives spacetime area in every frame, causal sets' number = volume, which gives Sorkin's size for Λ (1.4·10⁻¹²² vs 2.8·10⁻¹²² observed).
+
+- **Page:** [4.4.25-O](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/README.md) Can one cell of the self-writing log be the length unit? (yes, of spacetime, not space; its size still needs ħ and G) (write-up ready)
+- **Lean:** `CellUnit.patch_kept`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_25__cell-unit/checks.py`](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (joins the self-writing log to causal sets' number = volume, and a number comes out, Sorkin's size for Λ, though that number is known). *Hinges on:* Takes the famous-problem step (quantum gravity) if the log's write-and-undo can be run on randomly placed cells and stays exactly undoable.
+- **Uses:** C28, C46
+- **Sources and notes:** Courant, Friedrichs and Lewy 1928 (exact at Courant number 1); Bombelli, Lee, Meyer and Sorkin 1987 and Sorkin's order + number = geometry (events count volume); Sorkin 1997 and Ahmed, Dodelson, Greene and Sorkin 2004 (everpresent Λ). New here is reading the self-writing log's cell as that spacetime unit.
+
+### C53 · checked result · known · bound
+
+The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its size needs ħ and G; a regular grid shows a frame (counts scatter 131% at rapidity 4, random cells 5%) and in 2 or 3 space directions a direction (signals fill a diamond, √2 past light on the axes); and one free value per Planck cell beats a black hole's area/4 past 3/8 of a Planck length.
+
+- **Page:** [4.4.25-O](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/README.md) Can one cell of the self-writing log be the length unit? (yes, of spacetime, not space; its size still needs ħ and G) (write-up ready)
+- **Lean:** `CellUnit.reach_axis`, `CellUnit.reach_diag`, `CellUnit.stop_diag`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_25__cell-unit/checks.py`](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge: the log's cell sets the speed but not the size, a regular grid picks a frame and a direction, and one value per Planck cell breaks the area bound).
+- **Uses:** C28, C46, C52
+- **Sources and notes:** Trefethen 1982 (dispersion of difference schemes); Bombelli, Henson and Sorkin 2009 (random cells keep boosts); 't Hooft 1993, Susskind 1995, Bousso 2002 (area bound); Vasileiou et al. 2013 (burst bounds: a Planck grid's quadratic speed error is far below them).
 
 ### C55 · checked result · reframing · bound
 
