@@ -1,0 +1,47 @@
+{
+ "D1": {
+  "pass": true,
+  "check": "D1 dial-mean",
+  "info": "3000 random pairs (exact fractions): the composite's dial is (k1 w1 + k2 w2)/(w1 + w2) with w1 = m2 a1, w2 = a2, the intercept contributions; equal dials stay put (the plain law). 1481 of the composites fall outside [k1, k2], where a weight is negative: a mean, but not always a convex one"
+ },
+ "D2": {
+  "pass": true,
+  "check": "D2 unit-test",
+  "info": "a -> s a, k -> k/s keeps every lift; the update k -> k o_k a gives different lifts in two units (a miss: it adds a dial to a value), k -> k m keeps them, and the composite dial of D1 scales as 1/s on 200 pairs: only updates of the form k times a function of lifts are allowed"
+ },
+ "D3": {
+  "pass": true,
+  "check": "D3 frozen-dial",
+  "info": "20 records of 40 writes each, every write taken on the record's own dial (exact): the record's dial never changes. A dial the log adopts can't move; it moves only when entries come from different dials"
+ },
+ "D4": {
+  "pass": true,
+  "check": "D4 reads-back",
+  "info": "61 cells, 150 rows mod p: from the last two rows the first two come back exactly; the dial of 61 of 61 cells changed on the last write alone (the geometry moves, nothing is lost)"
+ },
+ "D5": {
+  "pass": true,
+  "check": "D5 climb-runs-alone",
+  "info": "three write rules (sandwich, one-sided, with a mass term), 80 rows mod p: the slopes are exactly the 4.4.20 lift log and identical for two different intercept seeds, while the dials differ. The climb drives the dial; the dial never feeds back"
+ },
+ "D6": {
+  "pass": true,
+  "check": "D6 special-cases",
+  "info": "one dial in, one dial out: every entry stays on dial k and the values are exactly the 4.4.20 log (80 rows mod p); all shifts in: dial 0 everywhere and the values obey the grid wave equation exactly"
+ },
+ "D7": {
+  "pass": true,
+  "check": "D7 cone",
+  "info": "one cell's dial changed: for 24 rows the changed entries lie exactly within the light cone (one cell per write) and reach its edge both ways"
+ },
+ "D8": {
+  "pass": true,
+  "check": "D8 flat-and-pulses",
+  "info": "the climb is exactly f(i - t) g(i + t); a cell is flat (dial 0) exactly when its climb is undone (m = 1), for any intercepts; at row 20 the only curved cells are [11, 12, 48, 49]: two pulses moving apart at one cell per write, flat behind them"
+ },
+ "D9": {
+  "pass": true,
+  "check": "D9 reversal",
+  "info": "30 rows mod p: reversed and undone, the sandwich log obeys its own rule (reversed without undoing, it does not); the one-sided log obeys its rule only after a left-right mirror too. Varying dials tie time reversal to a mirror; they don't pick a direction"
+ }
+}

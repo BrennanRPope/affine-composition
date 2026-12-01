@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 20 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 5 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 6 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 8 known, 14 known results read through the law, 3 not found in print, 4 unsure. 5 are bounds. Write-ups: 29 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 8 known, 15 known results read through the law, 3 not found in print, 4 unsure. 6 are bounds. Write-ups: 30 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -77,6 +77,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C28 | theorem | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
 | C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
+| C30 | checked result | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: every write still undoes, a … | C01, C28 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -155,6 +156,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
+    C30 [checked result, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
 ```
 
 ## Theorems
@@ -397,6 +399,15 @@ Proofs through the law are not shorter: on six known results, the route through 
 - **Checks:** [`topics/9__reviews/9_2_3__proof-complexity/checks.py`](../topics/9__reviews/9_2_3__proof-complexity/checks.py) (by hand)
 - **Uses:** C01
 - **Sources and notes:** A negative result; all 17 proofs compile against Mathlib
+
+### C30 · checked result · reframing · bound
+
+Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: every write still undoes, a composite's dial is the content-weighted mean of the dials, flat means the climb is undone, and one dial in gives back the plain law; but slopes multiply, so the climb runs alone and the dial never feeds back.
+
+- **Page:** [4.4.22-O](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/README.md) Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way) (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py) (by hand)
+- **Uses:** C01, C28
+- **Sources and notes:** Fixed point of a composed affine map (known; 1.5.5); slope is a homomorphism of the affine group (textbook); reversible cellular automata (Toffoli and Margolus 1987); a one-number dial gives at most Nordström's scalar gravity (4.2.2). What is not proved: none of it is in Lean yet (short ring identities, waiting on a Lean install here); two-way coupling would need a connection or the direction dial, untried.
 
 ## Positions
 
