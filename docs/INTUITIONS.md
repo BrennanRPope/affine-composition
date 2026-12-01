@@ -11,6 +11,17 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**The jet keeps what a derivative throws away**
+- *Context:* around 20:36, during a calculus refresher on a call: he hates that taking a derivative throws information
+  away (the + C that integration can't recover), and said "the jet itself might be able to fill in the blanks or there
+  may be some other way to record the information that reality does." *(guess)* It ties to the append-only log, where
+  nothing is erased, and to the jet pages.
+- *Tried:* not yet. Proposed test: does keeping the full jet (the value with every rate, as in 7.2.9's jet solver and
+  4.1.4's derivative rungs) make integration lossless, so the constant comes back from the stored rung?
+- *Came out:* open.
+- *Known:* jets and Taylor data (Ehresmann); an antiderivative is fixed by one stored value (the initial-value problem);
+  reversible and lossless computing (Landauer, Bennett).
+
 **Try fits, and label them**
 - *Context:* 20:22, on a call, after a run where a piece was chosen to make a model match: "we're just trying to see
   how things fit, not trying to fit them... Sometimes you just have to try to fit them and then see where it doesn't
@@ -40,7 +51,11 @@ the idea was already in print, so that nobody reads a match with the literature 
   rope." Then "Okay, so let's try to incorporate that into our model then", and "I mean, only if it checks out, you know."
 - *Tried:* queued: a whirl (a circularly polarised wave on the rope) carrying angular momentum separate from twist,
   so charge stays while spin changes; the rule-it-out test is whether it gives a half-integer spin (a 720° return).
-- *Came out:* pending.
+- *Came out:* half right, and the half that failed taught something (4.4.29.19). The whirl does carry spin with nothing
+  spinning, and it changes the spin while the charge stays: it moves turns from twist into writhe at a fixed linking
+  count, which pins the charge to the linking count. But one whirl quantum is always a whole spin (Lean), so the
+  whirl can't be the electron's half. The half comes from the knot being tied into the net (the belt trick), already
+  in the law's quaternion level.
 - *Known:* circularly polarised waves on a string carry angular momentum; the belt trick and spin ½ (Dirac).
 
 **A network of knots, not only a crowd**

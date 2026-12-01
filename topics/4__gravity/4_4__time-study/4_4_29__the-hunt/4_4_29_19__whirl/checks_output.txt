@@ -1,0 +1,17 @@
+W1  whirl amplitude 0.0 (6 turns round a ring, ribbon set to two turns): Wr = +0.000, Tw = -2.000, Tw + Wr = -2.000, Lk = -2.000
+W1  whirl amplitude 0.1 (6 turns round a ring, ribbon set to two turns): Wr = -0.843, Tw = -1.156, Tw + Wr = -2.000, Lk = -2.000
+W1  whirl amplitude 0.2 (6 turns round a ring, ribbon set to two turns): Wr = -2.155, Tw = +0.155, Tw + Wr = -2.000, Lk = -2.000
+W1  whirl amplitude 0.3 (6 turns round a ring, ribbon set to two turns): Wr = -3.090, Tw = +1.090, Tw + Wr = -2.000, Lk = -2.000
+W1  PASS: the whirl moves -3.09 of a turn from twist into writhe while Lk stays at two turns (the sign is the hand). So the charge can't be the twist; it has to be the linking count (or a count of the field that a whirl can't reach).
+W2  left whirl: L*omega/E = -1.0000 (spread 1.5e-09, energy drift 1.5e-09)
+W2  right whirl: L*omega/E = +1.0000 (spread 1.5e-09, energy drift 1.5e-09)
+W2  flat wave: L*omega/E = +0.0000 (spread 0.0e+00, energy drift 1.5e-09)
+W2  PASS: a whirl carries L = E/omega exactly, so one quantum (E = hbar*omega) carries spin 1, either hand, and a flat wave carries none. The whirl gives whole spins only: spin 1/2 can't come from it (miss, kept). Changing its size changes the spin's amount and leaves the linking count alone (W1).
+W3  a 2-pi turn moves no vector (True) but its lift ends at [-1.0, 0.0, 0.0, 0.0] (= -1); a 4-pi turn's lift ends at [1.0, 0.0, 0.0, -0.0] (= +1).
+W3  PASS: 200 random deformations of the 2-pi loop all still lift to -1 (largest end -1.0000), so it can't be undone; the 4-pi loop shrinks through loops that never pass the centre (smallest size 1.000 before scaling) to within 0.020 of one point. A knot held in the net by strings has exactly this: a full turn tangles the strings for good, two full turns can be untangled (Dirac's belt trick). The law's quaternion level already has the arithmetic: slope i, two steps to -1, four to +1 (0.4.4, Lean).
+W4  electron, quarks, neutrinos | spin 1/2 | knot tied into the net | allowed (W3)
+W4  photon, gluons | spin 1, two hands | whirl on the rope | yes (W2: L = E/omega, two hands)
+W4  W and Z | spin 1, three states | whirl on a rope with its own spring | a third (flat) state appears only with a spring: untested
+W4  Higgs | spin 0 | the width breathing | yes in form: the amplitude (Higgs) mode of a Ginzburg-Landau width
+W4  graviton | spin 2 | the net's stretch | a stretch field's two-handed waves are spin 2: reading only, untested
+W4  PASS (sorting only): every matter particle is a knot and may be spin 1/2; every force carrier tried is a wave on the rope with whole spin. The net allows spin 1/2 but doesn't force it: which knots take the half is a choice the topology permits (Finkelstein and Rubinstein), not one it makes.

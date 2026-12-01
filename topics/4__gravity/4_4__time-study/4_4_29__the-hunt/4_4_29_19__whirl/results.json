@@ -1,0 +1,82 @@
+{
+ "W1": [
+  {
+   "A": 0.0,
+   "Wr": 0.0,
+   "Tw": -1.9999717278483236,
+   "Lk": -2.0000167006130227
+  },
+  {
+   "A": 0.1,
+   "Wr": -0.8432810435281701,
+   "Tw": -1.1564996030772812,
+   "Lk": -1.9998912532237392
+  },
+  {
+   "A": 0.2,
+   "Wr": -2.154857558072936,
+   "Tw": 0.15509669610764462,
+   "Lk": -1.9997232215612513
+  },
+  {
+   "A": 0.3,
+   "Wr": -3.0902542120482894,
+   "Tw": 1.0902677638988119,
+   "Lk": -1.9996079222160021
+  }
+ ],
+ "W2": {
+  "left whirl": {
+   "L_omega_over_E": -0.9999999993932548,
+   "spread": 1.468239085866685e-09,
+   "E_drift": 1.4682394759052194e-09
+  },
+  "right whirl": {
+   "L_omega_over_E": 0.9999999993932548,
+   "spread": 1.468239085866685e-09,
+   "E_drift": 1.4682394759052194e-09
+  },
+  "flat wave": {
+   "L_omega_over_E": 0.0,
+   "spread": 0.0,
+   "E_drift": 1.4682396723244806e-09
+  }
+ },
+ "W3": {
+  "ends_max": -1.0,
+  "min_norm": 0.9999999999999999,
+  "shrink_to": 0.01999700077476633
+ },
+ "W4": [
+  [
+   "electron, quarks, neutrinos",
+   "spin 1/2",
+   "knot tied into the net",
+   "allowed (W3)"
+  ],
+  [
+   "photon, gluons",
+   "spin 1, two hands",
+   "whirl on the rope",
+   "yes (W2: L = E/omega, two hands)"
+  ],
+  [
+   "W and Z",
+   "spin 1, three states",
+   "whirl on a rope with its own spring",
+   "a third (flat) state appears only with a spring: untested"
+  ],
+  [
+   "Higgs",
+   "spin 0",
+   "the width breathing",
+   "yes in form: the amplitude (Higgs) mode of a Ginzburg-Landau width"
+  ],
+  [
+   "graviton",
+   "spin 2",
+   "the net's stretch",
+   "a stretch field's two-handed waves are spin 2: reading only, untested"
+  ]
+ ]
+}

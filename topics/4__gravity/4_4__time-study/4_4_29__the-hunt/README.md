@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 20:25; rewrite each session)
+## Where we are now (Dec 1, 2026, 20:55; rewrite each session)
 
 ![The hunt at a glance: the chain from the law to particles, the open branches, and the board](figures/ob2_hunt_map.png)
 
@@ -26,6 +26,11 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
 - **The law, pictured** ([docs/LAW.md](../../../../docs/LAW.md)): what is in the law, what is derived, what is
   borrowed, open and ruled out. **Folded in (Brennan, 20:08):** each point has its own clock, no shared clock, and a
   sync makes neighbouring clocks tend to agree. Pages that tune a piece to match are now flagged **forced fit**.
+- **The skipping-rope whirl** ([4.4.29.19](4_4_29_19__whirl/README.md)): spin with nothing spinning, as Brennan
+  pictured. A whirl moves turns from twist into writhe while the linking count stays, so the **charge is the linking
+  count**. One whirl quantum is a whole spin (Lean), so whirls are force-carrier spin; the electron's half comes from
+  the knot being tied into the net (a full turn lifts to −1 on the law's quaternions, Lean). Not yet checked: whether
+  the electron's knot takes the half.
 - **Clock sync as gravity** ([4.4.29.18](4_4_29_18__clock-sync/README.md)): neighbour-only sync gives a 1/r² pull,
   like offsets attract in proportion to their product, a crowd adds up, and the next rung is tides (1/r³). A shared clock
   screens it. The law's own ladder gives Mercury's second-order clock term (β = 1). **Miss:** clocks alone leave space
@@ -491,6 +496,11 @@ page that tuned a piece to match a target is now flagged **forced fit**, saying 
 it broke (19 pages, 3 claims). Next: the skipping-rope whirl and spin ½, yarn twist and writhe, the net's continuum
 equations, a light look at the strings' spectrum, and knots from subatomic to atomic.
 
+**20:55.** The whirl ([4.4.29.19](4_4_29_19__whirl/README.md)), on Brennan's "only if it checks out": it does, for
+spin that changes while charge stays, and that pins the charge to the linking count. It fails for spin ½ (a whirl
+quantum is spin 1, kept). The half comes from the knot tied into the net, the belt trick, already in the law at the
+quaternion level. Next: yarn twist and writhe, now tracking the linking count.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -530,6 +540,7 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_16__slack-and-springs/](4_4_29_16__slack-and-springs/README.md): slack and springs (4.4.29.16)
 - [4_4_29_17__literature/](4_4_29_17__literature/README.md): literature check (4.4.29.17)
 - [4_4_29_18__clock-sync/](4_4_29_18__clock-sync/README.md): local clocks that tend to agree (4.4.29.18)
+- [4_4_29_19__whirl/](4_4_29_19__whirl/README.md): the skipping-rope whirl and spin ½ (4.4.29.19)
 - `figures/ob5_gemini_yarn_black_hole.png`, `figures/ob6_gemini_yarn_spiral.png`: Brennan's Gemini pictures (brainstorm)
 - [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)
