@@ -1,0 +1,74 @@
+/-
+  4.4.29.19 The skipping-rope whirl: the exact pieces
+  ===================================================
+
+  Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_19__whirl/README.md and its checks.py.
+  Core Lean only (no mathlib), no `sorry`.
+
+  A whirl is a circular wave on the rope: at one point the rope sits at (x, y) = (A·c, h·A·s) with c² + s² = 1, where
+  h = 1 or −1 is the hand (h = 0 is a flat wave). It moves at (ẋ, ẏ) = (A·ω·s, −h·A·ω·c) and leans at
+  (x', y') = (−A·q·s, h·A·q·c), and the rope's wave law gives T·q² = μ·ω². Proved:
+    1. a whirl's turning L = μ·(x·ẏ − y·ẋ) and its energy E (twice it is μ(ẋ² + ẏ²) + T(x'² + y'²)) obey
+       ω·L = −h·E: so one quantum, E = ħω, carries a whole spin ħ, never a half (`whirl_spin`);
+    2. a flat wave carries no turning (`flat_no_spin`), and the two hands carry opposite turning (`hands_opposite`);
+    3. on the law's quaternion level, the full 2π turn about i lifts to −1, which moves no vector (q v q⁻¹ = v for
+       q = −1) though it is not the identity; the 4π turn lifts to +1 (`two_pi_lift`, `minus_one_moves_nothing`,
+       `four_pi_lift`). That is the arithmetic of Dirac's belt trick.
+-/
+import FusedAlgebra.Topics.Lean_0_4_4__LawNonComm
+
+namespace Whirl
+open Lean.Grind
+
+section Ring
+variable {R : Type} [CommRing R]
+
+/-- The turning density μ·(x·ẏ − y·ẋ) of a whirl of hand h. -/
+def turning (μ A ω c s h : R) : R := μ * ((A * c) * (-(h * A * ω * c)) - (h * A * s) * (A * ω * s))
+
+/-- Twice the energy density: μ(ẋ² + ẏ²) + T(x'² + y'²). -/
+def energy2 (μ T A ω q c s h : R) : R :=
+  μ * ((A * ω * s) * (A * ω * s) + (h * A * ω * c) * (h * A * ω * c))
+    + T * ((A * q * s) * (A * q * s) + (h * A * q * c) * (h * A * q * c))
+
+theorem whirl_spin (μ T A ω q c s h : R) (hc : c * c + s * s = 1) (hh : h * h = 1) (hw : T * (q * q) = μ * (ω * ω)) :
+    2 * (ω * turning μ A ω c s h) = -(h * energy2 μ T A ω q c s h) := by
+  unfold turning energy2
+  have e1 : (A * ω * s) * (A * ω * s) + (h * A * ω * c) * (h * A * ω * c) = A * A * (ω * ω) := by
+    calc (A * ω * s) * (A * ω * s) + (h * A * ω * c) * (h * A * ω * c)
+        = A * A * (ω * ω) * (s * s + (h * h) * (c * c)) := by grind
+      _ = A * A * (ω * ω) := by rw [hh, Semiring.one_mul, Semiring.add_comm (s * s), hc, Semiring.mul_one]
+  have e2 : (A * q * s) * (A * q * s) + (h * A * q * c) * (h * A * q * c) = A * A * (q * q) := by
+    calc (A * q * s) * (A * q * s) + (h * A * q * c) * (h * A * q * c)
+        = A * A * (q * q) * (s * s + (h * h) * (c * c)) := by grind
+      _ = A * A * (q * q) := by rw [hh, Semiring.one_mul, Semiring.add_comm (s * s), hc, Semiring.mul_one]
+  have e3 : (A * c) * (-(h * A * ω * c)) - (h * A * s) * (A * ω * s) = -(h * A * A * ω * (c * c + s * s)) := by grind
+  rw [e1, e2, e3, hc]
+  have e4 : T * (A * A * (q * q)) = A * A * (T * (q * q)) := by grind
+  rw [e4, hw]; grind
+
+theorem flat_no_spin (μ A ω c s : R) : turning μ A ω c s 0 = 0 := by unfold turning; grind
+
+theorem hands_opposite (μ A ω c s h : R) : turning μ A ω c s (-h) = -turning μ A ω c s h := by
+  unfold turning; grind
+
+end Ring
+
+open CircleOp.LawNonComm
+
+def minusOne : Quat := ⟨-1, 0, 0, 0⟩
+def plusOne : Quat := ⟨1, 0, 0, 0⟩
+
+/-- The 2π turn about i lifts to i·i = −1. -/
+theorem two_pi_lift : Quat.mul qi qi = minusOne := by decide
+
+/-- ... and −1 moves no vector: (−1)·v·(−1) = v, though −1 is not the identity. -/
+theorem minus_one_moves_nothing (v : Quat) : Quat.mul (Quat.mul minusOne v) minusOne = v := by
+  cases v; simp only [Quat.mul, minusOne]; congr 1 <;> grind
+
+theorem minus_one_not_identity : minusOne ≠ plusOne := by decide
+
+/-- The 4π turn lifts to +1: two more steps of i come home. -/
+theorem four_pi_lift : Quat.mul (Quat.mul qi qi) (Quat.mul qi qi) = plusOne := by decide
+
+end Whirl

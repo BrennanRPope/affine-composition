@@ -202,4 +202,5 @@ import FusedAlgebra.Topics.Lean_4_4_29_15__RopeFromLaw
 import FusedAlgebra.Topics.Lean_4_4_29_16__Springs
 import FusedAlgebra.Topics.Lean_0_4_4__LawNonComm
 import FusedAlgebra.Topics.Lean_4_4_29_18__ClockSync
+import FusedAlgebra.Topics.Lean_4_4_29_19__Whirl
 import FusedAlgebra.Lean_9_4_1__Deprecated
