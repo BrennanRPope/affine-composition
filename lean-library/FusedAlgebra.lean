@@ -189,4 +189,5 @@ import FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge
 import FusedAlgebra.Topics.Lean_4_4_22__WrittenDial
 import FusedAlgebra.Topics.Lean_4_1_4__DerivativeRungs
 import FusedAlgebra.Topics.Lean_4_4_23__TwoWayDial
+import FusedAlgebra.Topics.Lean_7_2_9__JetSolver
 import FusedAlgebra.Lean_9_4_1__Deprecated

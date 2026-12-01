@@ -1,0 +1,60 @@
+PASS J1a a jet is samples: the product's samples are the samples multiplied point by point
+PASS J1b commutative and associative (a ring), with 1 as identity
+PASS J1c the step's corner: eps*eps = eps(t-k)·... + k*eps, i.e. eps^2 = k*eps at order 1
+PASS J2a power rule is exact at every step: D t(t-k)...(t-(j-1)k) = j * t(t-k)...  (j = 1..5)
+PASS J2b the sum back undoes the rate: D(S(a)) = a
+PASS J2c product rule with the corner: D(ab) = Da·b + a·Db + k·Da·Db
+PASS J2d at k = 0 the second rate follows Pascal's row 1, 2, 1 (Leibniz)
+PASS J3a relative rates combine by the law: r(fg) = r(f) + r(g) + k r(f) r(g)
+PASS J3b the slope of one step is the lift: f(k)/f(0) = 1 + k r(f)
+PASS J3c at k = 0 the law is plain adding: relative rates (log-derivatives) add
+PASS J4a a * (1/a) = 1
+PASS J4b no inverse when a sample is 0 (the wall), even with value 1 and rate 3
+PASS J4c ... but the same coefficients at k = 0 have an inverse (only the value counts)
+PASS J5 samples of e^t taken k = 0.001 apart: rungs -> 1, 1, 1, 1 (Taylor) as k -> 0 [1.0, 1.0, 1.0, 1.0]
+PASS E1a at step k the solver gives (1 + k lam)^i: the lift of i steps of rate lam
+PASS E1b ... which is the law's power: 1 + k (lam o_k lam o_k ... ) (wpow in Lean)
+PASS E1c at k = 0 the same code gives rungs lam^j: the Taylor series of e^(lam t)
+PASS E1d shrinking the step: (1 + lam/N)^N -> e^lam, error ~ 1/N ['4.4e-01', '5.0e-02', '5.0e-03']
+PASS O1 one solver, k = 0: x rungs 1, 0, -4, 0, 16, ... (cos 2t's Taylor series)
+PASS O2a step k (explicit): energy grows by exactly 1 + k^2 om^2 each step
+PASS O2b explicit step at rate i*om has |m|^2 = 1 + k^2 om^2 (each step leaves the circle)
+PASS O2c implicit step: |m|^2 = 1/(1 + k^2 om^2) (spirals in)
+PASS O2d half forward then half back (symmetric): |m| = 1, stays on the circle
+PASS O3 symmetric step, exact rationals: energy stays exactly 1 for 12 steps
+PASS O4a implicit step = explicit step run backwards: backward(lam) * forward(-lam) = 1
+PASS O4b ... because its slope is the lift of the law's inverse: 1 + k law_inv(-lam, k) = 1/(1 - k lam)
+PASS O4c explicit step is not undone by reversing time: forward(lam) forward(-lam) = 1 - k^2 lam^2
+PASS O4d symmetric step is: symmetric(lam) * symmetric(-lam) = 1
+PASS O5 one full turn T = 2pi, 200 steps: explicit drifts to radius 1.48, symmetric stays at 1.000 and lands within 0.004 of the exact point
+PASS N1 y' = y^2, y(0) = 1: rungs j! (series 1 + t + t^2 + ... = 1/(1 - t)), no separation of variables
+PASS N2 the jet sees the blow-up: rung ratios give radius 1 = the time y runs off to infinity
+PASS N3 y' = t + y^2 (no elementary answer): the jet at t = 0.5 matches a fine Runge-Kutta run to 1e-9 (0.1265873088)
+PASS H1 second difference of sin(3x) on a 32-point ring = rate * sin(3x), rate -(4/h^2) sin^2(3h/2)
+PASS H2 symmetric steps solve the heat equation: halving h and k cuts the error at t = 0.5 by ~4 (3.0e-03 -> 7.7e-04)
+PASS H3a explicit step at k = h^2/4 puts the top mode's lift on the wall: m = 0, the step erases it
+PASS H3b at k = h^2/2 the lift is -1 (the mirror); past it |m| > 1 and the run blows up
+PASS H3c the symmetric step never reaches the wall for any decay rate or step (|m| < 1, m != 0 except kλ = -2)
+PASS H4a the toolkit's own inverse finds d^2j/dx^2j (1/(1+x^2)) at 0 = (-1)^j (2j)!
+PASS H4b ... so the time jet's Taylor coefficients (2j)!/j! grow without bound: radius 0 at k = 0 (Kovalevskaya 1874)
+PASS H4c with a space step h > 0 the time rungs are bounded by (4/h^2)^j and the time jet converges
+PASS W1 wave equation, time step = space step / c: after 10 steps the leapfrog run is exactly d'Alembert's two half-bumps 10 cells out (the magic step; 4.4.20's write speed)
+PASS C1 #4  int_1^11 (x^3 - 3x^2 + 3x - 1) dx = 2500: jets, exact
+PASS C2 #11 int_0^pi sin^2 cos^2 = pi/8: jets, to 1e-12 (no double-angle identity needed)
+PASS C3 #5  int_0^2 sqrt(12 - 3x^2) = pi sqrt3: jets crawl (errors 1e-03, 1e-04): the curve stands up at x = 2, where a jet has no rate; the textbook's circle (trig substitution) is exact
+PASS C4 #2  int_-1^3 e^|x| = e^3 + e - 2: exact only after splitting by hand at the kink x = 0
+PASS C5 #9  int_0^1 log x = -1: a jet can't start at x = 0 (log's wall); after the change x = e^(-u) it is exact
+PASS C6 #12 int_0^441 pi sin(pi sqrt x)/sqrt x = 4: stuck at x = 0 until the change x = u^2; then exact
+PASS C7 #14 int_0^256 (x - floor x)^2 = 256/3: exact only after splitting at every jump
+PASS C8 checking a printed answer is one move for every problem: D(answer) = integrand in all 10 rungs (#3, #13, #17, #18, #19)
+PASS C9a int e^(-x^2) dx = sqrt(pi): jets get the number directly, to 1e-12 (but not why it is sqrt(pi))
+PASS C9b the polar move's stretch (Jacobian) read off the rate rungs: dx dy = r dr dtheta
+PASS C9c in polar the radial part is 1/2 and the turn is 2pi, so I^2 = pi: e^-x^2 e^-y^2 = e^-(x^2+y^2) is the law's lift (adding inside, multiplying outside)
+PASS R1 related rates as an equation: h' = Q / (area of the slice); at depth 3 m the rate rung is 8/(9 pi) m/min
+PASS R2 the next rung, the level's slowing, matches the exact h(t) = (24t/pi)^(1/3): -0.05337
+PASS R3 at the empty start the slice has no area, the jet's sample is on the wall (infinite rate); turned round, t as a function of h, the time to fill is 8pi/3 = 8.3776 min
+PASS P1a transport, time step = space step / c: after 20 steps the tent has slid 20 cells, exactly unchanged
+PASS P1b at half that step it slides but smears (peak 2.64 of 5): the step's lift per wiggle has |m| < 1
+PASS P2 heat: a hot spot (kernel at t = 0.5) stepped to t = 1.5 matches the heat kernel to 2e-04, and keeps its heat
+PASS P3 wave: a string plucked a quarter of the way along, stepped 30 times at the write speed, is exactly d'Alembert's two half-shapes reflected off the fixed ends (4.4.20's self-writing log)
+59 pass, 0 fail

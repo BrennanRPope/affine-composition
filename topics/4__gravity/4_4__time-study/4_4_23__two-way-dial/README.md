@@ -15,7 +15,7 @@ point; under a second). Numbers in [`results.json`](results.json). Pictures: [`f
 [`figures/`](figures/) ga1 to ga3. Hashes: [`SHA256SUMS`](SHA256SUMS). Proved in Lean (core Lean, no mathlib) in
 [`Lean_4_4_23__TwoWayDial.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_23__TwoWayDial.lean): the
 duality, every write undoing, the rule being its own time reverse, one dial in giving one dial out, and the dial pushing
-back on the climb (T1, T4 to T7). Claim C33 in [CLAIMS.md](../../../../docs/CLAIMS.md).
+back on the climb (T1, T4 to T7). Claim C35 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The answer first
 
@@ -230,7 +230,7 @@ would need a carry with p ≠ 0 that couples at first order, which is untried.
 | A second-order rule x(t+1)·x(t−1) = F(x(t)) in a commutative group is reversible and time-symmetric | known (Fredkin's reversible second-order construction; Toffoli and Margolus 1987) | T4, T6 |
 | The linear part of an affine map is a homomorphism, so matrix slopes run alone | known (textbook) | T11 |
 | A connection is needed to compare quantities at different places | known (differential geometry) | T2 |
-| The value-dial duality as the second half of a write; the carry family and "only p = 1 keeps the slope"; the two-way rule, its undo, its exact time symmetry, one dial in giving the plain law; no first-order coupling and no clumping from a smooth start; the correction that the whole matrix runs alone | **ours**; T1, T4 to T7 proved in Lean, the rest checked here (claim C33) | T1 to T11 |
+| The value-dial duality as the second half of a write; the carry family and "only p = 1 keeps the slope"; the two-way rule, its undo, its exact time symmetry, one dial in giving the plain law; no first-order coupling and no clumping from a smooth start; the correction that the whole matrix runs alone | **ours**; T1, T4 to T7 proved in Lean, the rest checked here (claim C35) | T1 to T11 |
 
 ## Sources
 
