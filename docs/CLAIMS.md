@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 15 at 1 (restates), 19 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 19 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 16 at 1 (restates), 19 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 20 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 21 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 22 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 33 known results read through the law, 4 not found in print, 5 unsure. 20 are bounds. Write-ups: 53 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 34 known results read through the law, 4 not found in print, 5 unsure. 20 are bounds. Write-ups: 54 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -152,6 +152,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C48 | checked result | 2 | ready | reframing | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
+| C57 | checked result | 1 | ready | reframing | Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve … | C48 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -216,6 +217,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
             C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
+            C57 [checked result, reframing] Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -780,6 +782,16 @@ Of eight traces a writer of the law's log would leave, the record shows its rule
 - **Importance 2 (unifies):** Base 2 (sharp edge: answers what a reader inside the log can find of its writer: the rules show, the hand hides). *Hinges on:* Rises with the open lead: a non-commuting write rule from the law whose order stays gauge for every measurement would be a hidden writer that is also quantum; falls to 1 if the full scorecard is in print.
 - **Uses:** C27, C28, C29, C55
 - **Sources and notes:** Count = volume and random sprinkling (Bombelli, Lee, Meyer and Sorkin 1987; Bombelli, Henson and Sorkin 2009); Bell 1964; CHSH 1969; one bit simulates the singlet (Toner and Bacon 2003); lattice dispersion (Taflove and Hagness 2005); photon-timing bound (Fermi LAT, Abdo et al. 2009); superdeterminism ('t Hooft 2016) not tested.
+
+### C57 · checked result · reframing
+
+Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve with no kink or floor, its rate climbing smoothly to first order (0.84 to 0.98) once the grid passes the smallest swirls; with no viscosity, after roll-up, it closes only like h^0.3 to h^0.5.
+
+- **Page:** [6.2.9.2-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/README.md) How far the graphics fluid refines smoothly toward Navier–Stokes (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py) (CI)
+- **Importance 1 (restates):** Base 1 (restates expected first-order convergence of a semi-Lagrangian scheme, measured to show the granularity dial of C48 reaches Navier–Stokes smoothly with no switch). *Hinges on:* Would rise to 2 if the slow inviscid rate after roll-up gets a reading through the law, or if a 3D or forced run shows a kink or floor.
+- **Uses:** C48
+- **Sources and notes:** Stam 1999; Staniforth and Côté 1991 and Falcone and Ferretti 1998 (semi-Lagrangian convergence); Brown and Minion 1995 (the shear-layer test)
 
 ## Positions
 

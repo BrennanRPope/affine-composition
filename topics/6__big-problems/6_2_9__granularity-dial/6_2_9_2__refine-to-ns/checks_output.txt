@@ -1,0 +1,9 @@
+PASS G1 the gap to Navier-Stokes shrinks at every refinement, at both viscosities and all four times, from 17 to 47% at 32² (t >= 4) to 0.2 to 4% at 768²  [at 768²: 0.002 to 0.041]
+PASS G2 no kink: the convergence rate changes by under 0.2 from one refinement to the next, everywhere  [largest change 0.17]
+PASS G3 no floor: the rate climbs from 0.56 to 0.83 at the coarsest step to 0.84 to 0.98 at the finest, toward first order (each halving of h halves the gap)  [coarsest 0.56 to 0.83; finest 0.84 to 0.98]
+PASS G4 the climb comes later where the smallest swirls are smaller: at t = 8 the thinner fluid (smallest swirl at wavenumber 28, not 16) is still at rate 0.84 on the finest step, the thicker one at 0.93  [rates 0.84 and 0.93; k99 28 and 16]
+PASS G5 the graphics fluid always loses energy, the loss shrinks at every refinement, and at the finest step it falls like h^0.87 to h^0.98: an added viscosity going to zero in proportion to h  [finest-step rates 0.87 to 0.98]
+PASS B1 out and back with no viscosity for t = 1 (before the sheets roll up): the miss shrinks smoothly to 0.3% at 512², its rate climbing to about first order  [0.032 -> 0.0031; rates 0.63 -> 0.96]
+PASS B2 out and back for t = 4 (after roll-up, with no viscosity to set a smallest swirl): still smooth and still shrinking at the last step, but slowly, rate 0.3 to 0.5, so 5% is left at 512²  [0.162 -> 0.051; rates 0.30 to 0.50]
+PASS L1 live: reading the fine reference on a coarser grid is exact for a band-limited field  [6.4e-15]
+8 of 8 pass  (0.00 s)

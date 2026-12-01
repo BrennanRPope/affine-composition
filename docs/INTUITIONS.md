@@ -11,6 +11,18 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**"Is there a smooth difference at the end? Like where you're throwing no information away and it becomes an Navier
+Stokes"**, then **"how far it can go down smoothly"** (on a call, after the 3D run).
+- *Context:* *(guess)* the granularity dial (6.2.9) runs from the graphics fluid to Navier–Stokes, and the 3D run had
+  shown coarse views losing more than they drop; he wanted to know whether the fine end of the dial is reached smoothly
+  or with a jump.
+- *Tried:* [6.2.9.2](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/): Stam's fluid on ten
+  grids from 32² to 768² against fine Navier–Stokes, and out and back with no viscosity.
+- *Came out:* **held.** The gap closes smoothly with no kink or floor, reaching first order once the grid is finer than
+  the smallest swirls (claim C57). Two caveats: Navier–Stokes still keeps viscosity, so its end is not lossless (that
+  sits in the molecules underneath); and with no viscosity the approach after roll-up is smooth but slow.
+- *Known:* first-order convergence of semi-Lagrangian schemes (Staniforth and Côté 1991); the measured curve is ours.
+
 **"Is it reality's writer?"**, about the spinning twisted bubble (the Bartnik–McKinnon soliton), then **"Let's look for a
 writer by its signatures".**
 - *Context:* *(guess)* the append-only log raised the question of what writes it; the bubble came up as a striking
