@@ -10,14 +10,32 @@
 
 ![A five-element causal set and its partial power set: the 9 down-sets among its 32 subsets, the past cones in orange, and one birth order as a path up](figures/ps1_the_partial_power_set.png)
 
-**Status: open.** Dec 1, 2026. Asked by Brennan on a voice call, then sharpened three times while the work ran (below).
-Checks: [`checks.py`](checks.py) (tools in [`causets.py`](causets.py)) → [`checks_output.txt`](checks_output.txt),
-**11 of 11 pass**, about 0.5 seconds, exact fractions and integers. Numbers in [`results.json`](results.json). Pictures:
-[`figures.py`](figures.py) → [`figures/`](figures/) ps1 to ps3. Hashes: [`SHA256SUMS`](SHA256SUMS). Lean (core Lean, no
+**Status: open.** Dec 1, 2026. Asked by Brennan on a voice call, then sharpened three times while the work ran, and
+followed by a second round on short seeds (Step 7). Checks: [`checks.py`](checks.py) (tools in [`causets.py`](causets.py))
+→ [`checks_output.txt`](checks_output.txt), **11 of 11 pass**, about 0.5 seconds, exact fractions and integers; and
+[`checks_seed.py`](checks_seed.py) (tools in [`seedlib.py`](seedlib.py)) → [`checks_seed_output.txt`](checks_seed_output.txt),
+**8 of 8 pass**, about 0.6 seconds. The heavy runs behind Step 7 are [`seed_sweep.py`](seed_sweep.py) →
+[`seed_sweep.json`](seed_sweep.json) and [`iterative_fit.py`](iterative_fit.py) → [`iterative_fit.json`](iterative_fit.json)
+(about 30 and 4 seconds, run by hand). Numbers in [`results.json`](results.json). Pictures:
+[`figures.py`](figures.py) → [`figures/`](figures/) ps1 to ps3; ps4 and ps5 come from the two heavy runs. Hashes: [`SHA256SUMS`](SHA256SUMS). Lean (core Lean, no
 mathlib): [`lean/Lean_4_4_24__DownSetGrowth.lean`](lean/Lean_4_4_24__DownSetGrowth.lean), compiled by CI's topic-file
-build (it could not be compiled here). Claims C36 and C37 in [CLAIMS.md](../../../../docs/CLAIMS.md).
+build (it could not be compiled here). Claims C36, C37 and C40 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The answer first
+
+**Second round (Step 7), first: a short seed is enough to look random, as long as the writer has room.** A law step
+run on whole numbers is the classic seeded random-number generator, so the test was direct. With the seed as a number,
+the writer passes every test we ran once its seed holds at least as many bits as log₂ of the bits it is asked for: of
+8, 16, 32 and 64 bits, **8 and 16 fail and 32 and 64 pass** for a million bits (the threshold is 20 bits there,
+and 16 bits is enough for 65,000). The grown causal sets are weaker tests still: only the 8-bit seed is caught every time. With
+the seed as switches that pick the rule, **the number of switches doesn't matter: zero switches already pass**, if every
+piece multiplies and the state is big enough; any switch that can fire the dial-0 piece (adding without multiplying)
+fails. Brennan's iterative search settled in three passes and its "closest fit" turned out to be luck: on a fresh
+reference it is no closer than any other random-looking stream. So the exact match of Step 5 needs a seed as big as the
+growth, but passing every test needs only a seed big enough not to repeat. That is a weaker kind of agreement, and
+Step 7 says how much weaker.
+
+**First round:**
 
 **Yes, the partial power set is the down-sets, and much of it we had already met in disguise. The one new piece is a
 split: things side by side combine by the law, things one after another combine by maps y = mx + b, where order
@@ -53,10 +71,16 @@ to be chaotic, and inside their own rules the only growth that is deterministic 
 8. **The price (W2, W3).** The seed is spent, never saved: n elements use n(n − 1)/2 digits, the full entropy of the
    growth. Chaotic writers pass for the dice (the digits of √2, the cat map); regular ones fail (a rotation, a rational
    seed). That cost per element is exactly the entropy of [4.4.19](../4_4_19__append-only-log/)'s chaotic streams.
+9. **Second round: a short seed passes the tests (Step 7, Q1 to Q8, claim C40).** The law step on whole numbers mod
+   2^w is a linear congruential generator, and every such generator with an odd increment is a law step (proved in
+   Lean). A 64-bit seed, a 32-bit seed, or law squaring with a 32-bit seed grows causal sets that no test here tells
+   from a strong reference. What it takes is a seed of about log₂(bits read) bits, not one as big as the growth.
 
 **Does it open a lead?** Yes, a modest one, with its edges marked. The deterministic writer under the dice is
-consistent with Rideout and Sorkin and adds no prediction yet. It would start to say something only if a *short* rule,
-with a simple seed and a rule for where each element is born, matched their statistics. Nothing here shows one does.
+consistent with Rideout and Sorkin and adds no prediction yet. Step 7 shows a *short* rule with a short seed does match
+their statistics, as far as any test here can see, which is the half of the question that is cheap: computing has known
+it since the 1950s. The half that would make it physics, a rule for where each element is born taken from the log
+itself, is still open.
 The series/parallel split is small but it is compression: it puts the law's commutativity and the order's direction in
 one picture.
 
@@ -80,6 +104,15 @@ Then, while the work ran, he added three things:
 - Last, before dinner: "I was thinking maybe that their law is one step above mine cuz ... the randomness and all that
   might show up the same, but I think there's a deterministic cause to the randomness ... it might not be a direct
   comparison." (Step 5. This reframing turned out to be the right test.)
+
+After the first round, on another call, he said (recorded): "I think it looks random. but I think it's actually
+determinism underneath." Asked whether nature needs true randomness or randomness good enough to pass every test: "I
+think that's it. Randomness, uh, the latter." He said yes to testing a small-seed writer; to sweeping seed sizes 8, 16,
+32 and 64 bits ("you have to choose how big it is... how many different possibilities you want to have"); to a second
+version where "the seed might not be just a number, but rather a set of switches, like different configurations",
+perhaps "a function at its heart" ("instead of just having one number, it might be ... a few different ones. I don't
+know how many"); and to "an iterative approach and see which ones create the closest fit, and then kind of go from there
+and try again." (Step 7.)
 
 ## The steps, including the misses
 
@@ -270,6 +303,102 @@ Brennan hoped the partial power set would give functions for the toolkit. Two ca
 Both live in [`causets.py`](causets.py) with `downsets`, `linear_extensions`, `weighted_count` and the series/parallel
 summaries.
 
+### Step 7: how big a seed? (Q1 to Q8, seed_sweep.py, iterative_fit.py)
+
+![Left: the share of seeds that pass all six tests, by seed size and by how many bits are read; the edge follows w = log2(bits read). Middle: the grown causal sets catch only the 8-bit seed. Right: with the seed as switches, passing depends on the pieces and the state, not on how many switches](figures/ps4_how_big_a_seed.png)
+
+Step 5's writer matched Rideout and Sorkin exactly, but its seed was as big as everything it grew. Brennan's stance is
+weaker and more practical: randomness only has to be good enough to pass every test. That can be tested directly.
+
+**The law step is a seeded random-number generator (Q1, Q2).** Run the law on whole numbers mod 2^w: x ← a ∘ₖ x =
+(1 + k·a)·x + a. That is a linear congruential generator, the oldest seeded generator in computing (Lehmer 1949; Knuth,
+*The Art of Computer Programming* vol. 2). And every such generator with an odd increment is a law step, on the dial
+k = (m − 1)·a⁻¹ mod 2^w (Lean: `lcg_is_law`); Knuth's own MMIX generator sits on one dial. With k divisible by 4 and a
+odd it visits all 2^w states before repeating (Hull and Dobell 1962). The seed is the starting x: w bits. The writer
+reads the top bit of each entry. A second writer uses the law's own squaring, x ← x ∘₁ x, which is (1 + x) squared:
+Blum, Blum and Shub's generator in the law's coordinate, with a 32-bit seed.
+
+**The tests.** Each writer is set against SHA-256 in counter mode, a strong reference (itself deterministic: nothing
+we can run is truly random). Two kinds of test:
+
+- **On the causal sets.** 300 sets of 30 elements grown by transitive percolation at p = 1/4, and seven statistics per
+  set: number of relations (the ordering fraction), links, interval abundances N₁ to N₃ (pairs with 1, 2, 3 elements
+  between them), longest chain, and the Myrheim–Meyer dimension read off the ordering fraction. Each statistic's spread
+  is compared with the reference's by a two-sample Kolmogorov–Smirnov test, corrected for seven tries.
+- **On the bits themselves.** Six standard tests from the NIST and Knuth batteries: ones and zeros balanced, runs,
+  block frequency, the byte histogram, autocorrelation at lags 1 to 16, and collisions among 24-bit words. A writer
+  passes when no test rejects at 1 in 1,000 after correcting for six tries.
+
+**Seed as a number (Figure 4, left and middle).** Five seeds for each size from 8 to 64 bits, read for 2^14 to 2^22
+bits:
+
+| bits read | fails | passes |
+|---|---|---|
+| 2^14 and 2^16 | 8 to 14 bits | 16 bits and up |
+| 2^18 | 8 to 16 | 18 and up |
+| 2^20 (a million) | 8 to 18 | 20 and up |
+| 2^22 | 8 to 20 | 22 and up |
+
+The edge is the line w = log₂(bits read): a w-bit writer passes until it has come round once and starts repeating.
+(Small seeds fail even before that: 14 bits fails at 2^14. A repeat is the giveaway, so Brennan's 8- and 16-bit seeds
+repeat long before a million bits are read, and the collision and byte tests see it.) The reference passed every run.
+The grown causal sets are much weaker tests: with 261,000 bits read, the seven statistics catch the 8-bit seed every
+time (p below 10⁻³⁷ in Q4). At 10 and 12 bits one seed in three shows a weak signal (p of 0.001 to 0.003), and from 14
+bits up nothing, not even the 16-bit seed that the bit tests already reject. A few hundred small causal sets
+cannot see a repeat. Law squaring with a 32-bit seed passes both kinds of test, but only with a well-chosen modulus: the
+first one tried, 65519 × 65503, falls into short cycles and fails (Q7, kept).
+
+**Seed as switches (Figure 4, right).** Here there is no number seed: the state starts at 0, and s switches spell a
+word of law pieces, the piece fired at step t being given by switch t mod s. So the switches choose the rule, not its
+starting point. Every one of the 2^s configurations was run, for s = 0 to 6:
+
+- **Two multiplying pieces (two law steps of the MMIX kind), 64-bit state:** every configuration passes, for every s,
+  including s = 0. One switch or six makes no difference.
+- **Same pieces, 24-bit state:** all pass except 4 of the 16 four-switch words. **16-bit state:** every one fails.
+- **A multiplying piece and a dial-0 piece (x ← x + a, adding without multiplying), 64-bit state:** only the one word
+  that never fires the dial-0 piece passes, so the share falls as 1/2^s. Adding without multiplying is the rotation of
+  W2, and one such step makes neighbouring bits agree too often.
+
+So the answer to "how few switches" is none. Looking random comes from the rule (every piece multiplies) and from room
+in the state (at least log₂ of what is read). The switches choose *which* random-looking universe, and their number is
+the number of universes, as Brennan put it: how many different possibilities you want.
+
+**Brennan's iterative search (Figure 5).** Score each setting by how far its seven causal-set statistics sit from the
+reference's (a χ² over the seven means; two independent random-looking streams score between 2 and 16.5, typically
+about 7). Pass 1 scored 33 settings: number seeds of 8 to 64 bits and switch words of 1 to 3 switches, including the
+dial-0 pieces and small states. Each later pass scored the neighbours of the four closest (size up or down, the next
+seeds, one switch flipped or added).
+
+![Left: the best fit after each pass against the search reference, and the same setting against a held-out reference; right: all 71 settings scored, closest first, with only the 8-bit seeds and the dial-0 word standing out](figures/ps5_iterative_fit.png)
+
+| pass | settings scored | best fit (search reference) | same setting, fresh reference | best setting |
+|---|---|---|---|---|
+| 1 | 33 | 1.10 | 5.18 | number seed in 24 bits |
+| 2 | 53 | 0.57 | 4.94 | four switches (1110), 64-bit state |
+| 3 | 71 | 0.57 | 4.94 | the same; no new neighbour left, so it stopped |
+
+The search did its job at the bottom of the list at once: the 8-bit seeds (χ² of 740 to 1,080) and the word that fires
+the dial-0 piece (6,300) were thrown out in pass 1. At the top, the "closer" fits are luck. The best setting scores 0.57
+against the reference it was chosen on and 4.94 against a fresh one, inside the band of two random-looking streams;
+everything except the 8-bit seeds, one 12-bit seed and the dial-0 word sits in that band. Once a writer passes, there
+is no closer to get: the next pass only fits the reference's own noise. That is itself the result: among settings that
+pass, the causal-set statistics have nothing left to choose with.
+
+**What this does and doesn't show.**
+
+- It is a weaker match than Step 5's. Step 5's writer gives exactly Rideout and Sorkin's probabilities. A short seed
+  gives growth that no test *here* can tell apart from them. A stronger test, or a longer read, can catch any short
+  seed: a w-bit writer has only 2^w histories, and after 2^w steps it repeats. Cryptographic generators push the
+  catching beyond any feasible computer (Blum, Blum and Shub, under a factoring assumption), but the gap never closes
+  in principle. In Kolmogorov's terms: a universe grown from a short seed is compressible, a truly random one is not.
+- Bell's theorem is still not in the way for this classical growth (Fine 1982). For a quantum growth, a short global
+  seed is a hidden variable shared by everything, so either it is read nonlocally (as in Bohm's theory), or it already
+  correlates with what experimenters will choose to measure, which is superdeterminism, built in from the start
+  ('t Hooft's cellular automaton interpretation, 2016, is the known version). Passing statistical tests does not choose
+  between them.
+- Brennan's "a function at its heart" fits the switches result: the configuration is the rule, and what makes it
+  random-looking is a property of the rule (every piece multiplies) plus room in the state.
+
 ## What this means
 
 The partial power set is a real and old idea: the down-sets of an order, which carry the whole order (Birkhoff) and so
@@ -283,6 +412,13 @@ seed must hold as much information as everything it grows, the writer must be ch
 determinism can't live in the order itself. A deterministic cause becomes a *theory* only if it is short: a small rule,
 a simple seed, and a rule for where each element is born. That is the open target, and this page doesn't reach it.
 
+Step 7 settles the first two parts cheaply. A single law step on whole numbers, read for its top bit, grows causal sets
+that no test here tells from a strong reference, from a seed of about log₂(bits read) bits: 64 bits covers more growth
+than any computer will run. So "random on the surface, deterministic underneath, from a short seed" is consistent with
+everything Rideout and Sorkin's growth shows us. The price moved: the exact match needs a seed as big as the growth; the
+test-passing match needs only room not to repeat, and gives up exactness, since a long enough read always catches a
+short seed. What stays open is the third part, the birth rule.
+
 ## What's open
 
 1. **A short deterministic birth rule.** Find a rule built from the law that decides which down-set each newcomer sits
@@ -292,7 +428,10 @@ a simple seed, and a rule for where each element is born. That is the open targe
    over seeds, not seed by seed. Is there a writer whose output for each seed is independent of the labelling?
 3. **Counting through an N.** The series/parallel formula stops at the N shape. Is there a law-shaped rule (one more
    kind of composition) that covers 2-dimensional orders, the ones 1+1 spacetime makes?
-4. **A quantum growth.** Bell's theorem matters only there. Untried.
+4. **A quantum growth.** Bell's theorem matters only there. Untried. Step 7's short seed would have to be read
+   nonlocally, or be superdeterministic; which, if either, the law favours is open.
+5. **A test that sees the seed.** Which causal-set observable, if any, catches a 16- to 32-bit seed with a modest number
+   of sets? Step 7's seven statistics can't; a repeat detector on the growth itself might.
 
 ## Assumptions
 
@@ -310,6 +449,13 @@ a simple seed, and a rule for where each element is born. That is the open targe
   ratio, doubling from 1/7).
 - The Rideout–Sorkin family used is their generic solution (eq. 12), which assumes t₀ = 1 and, as they note, may miss
   solutions reached only as limits.
+- **Step 7.** `law_step_line` and `lcg_is_law` are proved in any commutative ring. Everything else in Step 7 is checked,
+  not proved: "no test tells them apart" means only these tests, at these sizes (2^14 to 2^22 bits; 300 sets of 30
+  elements; five seeds per size, three for the causal sets), at a rejection level of 1 in 1,000 for the bits and 1 in 100
+  for the causal sets, each corrected for its number of tests. The reference is SHA-256 in counter mode, which is itself
+  deterministic. The chi-square and Kolmogorov–Smirnov p-values use standard approximations (Wilson–Hilferty; the
+  asymptotic Kolmogorov series), conservative for whole-number data. The writer reads only the top bit of each entry;
+  the lower bits of a power-of-two LCG are known to be poor and are never used.
 
 ## Known vs new
 
@@ -327,6 +473,10 @@ a simple seed, and a rule for where each element is born. That is the open targe
 | Every random rule is a deterministic function of a uniform seed; chaotic maps code coin flips | **Known**: inverse transform; Bernoulli shifts (Ornstein 1970); cat map Markov partitions (Adler and Weiss 1967) |
 | That writer, built from lines y = mx + b, writes their percolation exactly; regular law steps fail | **Reframing** (the construction is known; the test against their growth and the law elements is ours) |
 | Normality of √2 | **Known open problem** |
+| The law step on whole numbers mod 2^w is a linear congruential generator, and every LCG with an odd increment is a law step | **Known** generator (Lehmer 1949; Knuth vol. 2; Hull and Dobell 1962); the reading as a law step on a dial is ours (**reframing**) |
+| A seed of about log₂(bits read) bits passes standard batteries; repeats give a short seed away | **Known** (Knuth vol. 2; L'Ecuyer and Simard 2007, TestU01; NIST SP 800-22) |
+| Grown causal sets catch only an 8-bit seed; switch words pass whatever their number unless one fires the dial-0 piece; an iterative fit can't beat noise once a writer passes | **New** numbers, small and expected; not found in print |
+| Short global seeds and Bell: nonlocal or superdeterministic | **Known** (Bell 1964; Fine 1982; 't Hooft 2016) |
 | Down-set truncations of multivariate jets; stencil cones and wavefronts | **Known**: monomial ideals, sparse grids (Gerstner and Griebel 2003; Cohen and DeVore 2015); Courant, Friedrichs and Lewy 1928 |
 
 ## Sources
@@ -347,6 +497,13 @@ a simple seed, and a rule for where each element is born. That is the open targe
 - T. Gerstner and M. Griebel, "Dimension-adaptive tensor-product quadrature", Computing 71 (2003). A. Cohen and R. DeVore,
   "Approximation of high-dimensional parametric PDEs", Acta Numerica 24 (2015).
 - R. Courant, K. Friedrichs and H. Lewy, Math. Ann. 100 (1928).
+- D. E. Knuth, *The Art of Computer Programming*, vol. 2, *Seminumerical Algorithms*, 3rd ed. (1997), ch. 3. T. E. Hull
+  and A. R. Dobell, "Random number generators", SIAM Review 4 (1962). D. H. Lehmer (1949), the linear congruential
+  method.
+- L. Blum, M. Blum and M. Shub, "A simple unpredictable pseudo-random number generator", SIAM J. Comput. 15 (1986).
+- P. L'Ecuyer and R. Simard, "TestU01", ACM Trans. Math. Softw. 33 (2007). A. Rukhin et al., NIST SP 800-22 (2010).
+  D. A. Meyer, "The dimension of causal sets" (1988, Myrheim–Meyer dimension).
+- G. 't Hooft, *The Cellular Automaton Interpretation of Quantum Mechanics* (2016).
 - S. Surya, "The causal set approach to quantum gravity", Living Rev. Relativ. 22 (2019), arXiv:1903.11544 (background).
 
 ## Files
@@ -357,6 +514,11 @@ a simple seed, and a rule for where each element is born. That is the open targe
   G2, W1 to W3, T1, T2.
 - [`figures.py`](figures.py) → [`figures/`](figures/): ps1 the partial power set, ps2 series/parallel and the bound, ps3
   the writer under the dice.
-- [`lean/Lean_4_4_24__DownSetGrowth.lean`](lean/Lean_4_4_24__DownSetGrowth.lean): the series/parallel counts and the
-  writer's intervals.
+- [`seedlib.py`](seedlib.py): the short-seed writers (law LCG, law squaring, switch words), growth, and the tests.
+- [`checks_seed.py`](checks_seed.py) → [`checks_seed_output.txt`](checks_seed_output.txt), [`results_seed.json`](results_seed.json):
+  Q1 to Q8.
+- [`seed_sweep.py`](seed_sweep.py) → [`seed_sweep.json`](seed_sweep.json), figure ps4; [`iterative_fit.py`](iterative_fit.py)
+  → [`iterative_fit.json`](iterative_fit.json), figure ps5 (run by hand).
+- [`lean/Lean_4_4_24__DownSetGrowth.lean`](lean/Lean_4_4_24__DownSetGrowth.lean): the series/parallel counts, the
+  writer's intervals, and the LCG as a law step.
 - [`SHA256SUMS`](SHA256SUMS).

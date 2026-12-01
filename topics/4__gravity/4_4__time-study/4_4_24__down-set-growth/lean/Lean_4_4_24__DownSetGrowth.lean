@@ -34,13 +34,17 @@
        children split its interval exactly at f(p) (`cyl_split`), so the strings of each
        length tile [0, 1). A uniform seed therefore writes each link independently with
        chance p: transitive percolation.
+    4. The short-seed writer (Step 7). One law step is the line y = (1 + k·a)x + a
+       (`law_step_line`), and every linear congruential generator x ↦ m x + a with an
+       invertible increment is a law step, on the dial k = (m − 1)·a⁻¹ (`lcg_is_law`).
 
   What is not proved here, and why:
     - That a seed uniform on [0, 1) makes the bits independent needs measure theory, which
       core Lean doesn't have; the tiling (3) is the whole of the argument, and checks.py W1
       confirms the resulting distribution equals Rideout–Sorkin's eq. (12) exactly.
     - Birkhoff's theorem (B1), the N-shape bound (S3), the determinism bound in
-      Rideout–Sorkin's family (G2) and the sources test (W2) stay checked results.
+      Rideout–Sorkin's family (G2), the sources test (W2) and every statistical test of
+      Step 7 (checks_seed.py) stay checked results.
 -/
 import FusedAlgebra.Lean_0_1__Base
 
@@ -204,5 +208,30 @@ theorem cyl_split (p : R) (bs : List Bool) :
   refine ⟨?_, ?_, ?_, ?_⟩ <;> grind
 
 end Writer
+
+/-! ## The short-seed writer (Step 7): a seeded random-number generator is a law step
+
+The linear congruential generator x ↦ m·x + a, the oldest seeded generator in computing, is the law
+step a ∘ₖ x with m = 1 + k·a. Conversely, whenever the increment a is invertible (odd, mod 2^w), any
+multiplier m is reached on the dial k = (m − 1)·a⁻¹. That every LCG with odd increment is a law step
+is all that is proved; the statistics of its output (Step 7's tests) are checked, not proved. -/
+
+section ShortSeed
+variable {R : Type} [CommRing R]
+
+/-- 4. One law step is the line y = (1 + k·a)·x + a. -/
+theorem law_step_line (k a x : R) : circK k a x = (1 + k * a) * x + a := by
+  unfold circK
+  grind
+
+/-- 4'. Every LCG x ↦ m·x + a with an invertible increment is a law step, on the dial k = (m − 1)·u
+    where u is a's inverse. -/
+theorem lcg_is_law {m a u : R} (hu : a * u = 1) (x : R) : circK ((m - 1) * u) a x = m * x + a := by
+  unfold circK
+  have h : (m - 1) * u * a * x = (m - 1) * x * (a * u) := by grind
+  rw [h, hu]
+  grind
+
+end ShortSeed
 
 end DownSetGrowth

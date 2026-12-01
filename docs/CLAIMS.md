@@ -21,11 +21,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 27 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 8 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 9 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 9 known, 22 known results read through the law, 4 not found in print, 4 unsure. 13 are bounds. Write-ups: 39 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 9 known, 23 known results read through the law, 4 not found in print, 4 unsure. 14 are bounds. Write-ups: 40 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -83,6 +83,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
+| C40 | checked result | ready | reframing, bound | The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd … | C37 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -183,6 +184,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
+            C40 [checked result, reframing, bound] The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator …
     C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
 ```
 
@@ -528,6 +530,16 @@ At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
 - **Uses:** C33, C34
 - **Sources and notes:** Divergence of the heat equation's formal power series (Kovalevskaya 1875). Split from C34 on Dec 1, 2026.
+
+### C40 · checked result · reframing · bound
+
+The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd increment is one), and a seed of about log₂(bits read) bits grows causal sets that no test here tells from a strong reference; 8- and 16-bit seeds fail at a million bits, and as switches only the rule and the state size matter.
+
+- **Page:** [4.4.24-O](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
+- **Lean:** [`law_step_line`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`lcg_is_law`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks_seed.py`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks_seed.py) (by hand)
+- **Uses:** C37
+- **Sources and notes:** Lehmer 1949; Knuth, TAOCP vol. 2; Hull and Dobell 1962; Blum, Blum and Shub 1986; NIST SP 800-22. Lean proves only that an LCG is a law step. The statistics are checked: six bit tests on 2^14 to 2^22 bits and seven causal-set statistics on 300 sets of 30, against SHA-256 (itself deterministic); a long enough read catches any short seed, so this is weaker than the exact writer of C37. Heavy sweeps in seed_sweep.py and iterative_fit.py.
 
 ## Positions
 

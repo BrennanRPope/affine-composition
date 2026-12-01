@@ -1,0 +1,9 @@
+PASS Q1 the law step x <- a o_k x mod 2^w is the LCG x <- (1 + ka)x + a; Knuth's MMIX generator is a law step  checked for w = 8, 16, 32, 64 (300 steps each, against the law computed directly); MMIX's dial k = 4078090745724996372  (0.00 s)
+PASS Q2 the w-bit law writer runs through all 2^w states before repeating  w = 8, 12, 16: periods 256, 4096, 65536  (0.01 s)
+PASS Q3 on 2^20 bits no test in the battery tells the 32- and 64-bit law writers or law squaring from SHA-256; the 8- and 16-bit writers fail (they have come round)  reference: pass, law 64-bit: pass, law 32-bit: pass, law squaring (32-bit seed): pass, law 16-bit: FAIL, law 8-bit: FAIL  (0.23 s)
+PASS Q4 causal sets grown by percolation (n = 30, 300 sets): the seven statistics catch only the 8-bit seed; the 16-bit seed, already caught by the battery, passes here  another reference: p = 1, law 64-bit: p = 0.971, law 16-bit: p = 0.654, law 8-bit: p = 6.72e-38 (Bonferroni over 7 statistics)  (0.21 s)
+PASS Q5 seed as switches (s = 0, 1, 2, no number seed): every configuration of two multiplying law pieces passes on a 64-bit state and fails on a 16-bit state  64-bit: 7 of 7 pass; 16-bit: 0 of 7 pass (2^18 bits each)  (0.10 s)
+PASS Q6 with a dial-0 piece among the switches (a counter, no multiplying), every word that fires it fails; only the all-multiplying word passes  s = 1, 2: [True, False, True, False, False, False]  (0.04 s)
+PASS Q7 law squaring needs a modulus with long cycles: N = 65519 x 65503 fails, N = 64007 x 60647 passes (Q3)  65519 x 65503: FAIL  (0.01 s)
+PASS Q8 each 30-element set is 870 bits read and about 353 bits of entropy, so 300 sets need 106,000 bits for the exact writer, against 64 bits of seed for the law writer that passes every test here  bits read per set 870, entropy per set 353 bits  (0.00 s)
+8 of 8 pass, 0.61 s in checks

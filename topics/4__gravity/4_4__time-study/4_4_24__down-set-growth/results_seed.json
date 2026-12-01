@@ -1,0 +1,36 @@
+{
+ "checks": {
+  "Q1": {
+   "pass": true,
+   "seconds": 0.004
+  },
+  "Q2": {
+   "pass": true,
+   "seconds": 0.009
+  },
+  "Q3": {
+   "pass": true,
+   "seconds": 0.209
+  },
+  "Q4": {
+   "pass": true,
+   "seconds": 0.209
+  },
+  "Q5": {
+   "pass": true,
+   "seconds": 0.099
+  },
+  "Q6": {
+   "pass": true,
+   "seconds": 0.041
+  },
+  "Q7": {
+   "pass": true,
+   "seconds": 0.011
+  },
+  "Q8": {
+   "pass": true,
+   "seconds": 0.0
+  }
+ }
+}
