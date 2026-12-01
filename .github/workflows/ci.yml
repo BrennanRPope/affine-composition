@@ -71,6 +71,9 @@ jobs:
       - name: Core claims table resolves (docs/claims.csv names real Lean theorems, checks and tree pages; CLAIMS.md and headlines.csv current)
         run: python tools/claims.py --check
 
+      - name: Coverage map of the law is current (which pieces the worked examples exercise; docs/COVERAGE.md)
+        run: python tools/law_coverage.py --check
+
       - name: Run the framework checks and compare with the saved output
         # Only the checks that test the framework itself (the cube, the rungs, the dials, the circle
         # operation) run on every push (Brennan, Nov 29), plus a few light unit tests from research pages,

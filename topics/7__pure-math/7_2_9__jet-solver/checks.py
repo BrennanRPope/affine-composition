@@ -214,6 +214,7 @@ cells = [delta(20), half(19, 21)]          # d'Alembert's start: two half-bumps 
 for _ in range(9):
     p, c_ = cells[-2], cells[-1]
     cells.append([c_[(i + 1) % n_] + c_[i - 1] - p[i] for i in range(n_)])   # leapfrog, k = h/c
+# uses: write, flat   (the leapfrog is the self-writing log at k = 0, written inline; tools/law_coverage.py)
 check("W1 wave equation, time step = space step / c: after 10 steps the leapfrog run is exactly "
       "d'Alembert's two half-bumps 10 cells out (the magic step; 4.4.20's write speed)",
       cells[-1] == half(10, 30))
@@ -327,6 +328,7 @@ qm = 2 * np.pi * np.fft.fftfreq(Nh, d=hx)
 lam_q = -(4 / hx ** 2) * np.sin(qm * hx / 2) ** 2                 # each wiggle's rate, from the space jet
 kt, T1 = 0.01, 1.0
 mlift = (1 + kt * lam_q / 2) / (1 - kt * lam_q / 2)               # symmetric step's lift per wiggle
+# uses: lift   (written inline with numpy; tools/law_coverage.py)
 uT = np.real(np.fft.ifft(np.fft.fft(u0) * mlift ** round(T1 / kt)))
 exact_T = np.exp(-x ** 2 / (4 * (s0 + T1))) / np.sqrt(4 * np.pi * (s0 + T1))
 check("P2 heat: a hot spot (kernel at t = 0.5) stepped to t = 1.5 matches the heat kernel to %.0e, and keeps its heat"
@@ -343,6 +345,7 @@ now[0] = now[Ms] = Fr(0)
 for n in range(2, 31):
     nxt = [Fr(0)] + [now[i + 1] + now[i - 1] - prev[i] for i in range(1, Ms)] + [Fr(0)]
     prev, now = now, nxt
+# uses: write, flat   (the self-writing log at k = 0 again, with fixed ends)
 dalem = [(ext(i - 30) + ext(i + 30)) / 2 for i in range(Ms + 1)]
 check("P3 wave: a string plucked a quarter of the way along, stepped 30 times at the write speed, is exactly "
       "d'Alembert's two half-shapes reflected off the fixed ends (4.4.20's self-writing log)", now == dalem)

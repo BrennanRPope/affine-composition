@@ -35,6 +35,7 @@ def entry_1():
     check("fit 1c  plain adding misses by z₁z₂ (about 23 km/s here), the size peculiar-velocity work must keep",
           20 < (z_obs - z_cos - z_pec) * c < 26)
     # relativistic Doppler factors of collinear speeds multiply, so D − 1 composes by k = 1
+    # uses: lift   (1 + z and the Doppler factors multiply, written inline; tools/law_coverage.py)
     D = lambda b: math.sqrt((1 + b) / (1 - b))
     u, v = 0.3, 0.5
     w = (u + v) / (1 + u * v)
