@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 26 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 31 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 27 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 32 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 34 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 35 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 44 known results read through the operation, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 66 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 45 known results read through the operation, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 67 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -145,6 +145,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C67 | checked result | 2 | ready | reframing, bound | The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx … | – |
 | C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it … | C67 |
 | C69 | checked result | 2 | ready | reframing | With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't charge for … | C02, C47 |
+| C70 | checked result | 2 | ready | reframing | The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at each cell … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -237,6 +238,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C32 [checked result, known, bound] In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ …
         C15 [checked result, reframing] One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k …
         C69 [checked result, reframing] With each point's clock a whole frame (clock plus three rulers) synced at the cheapest …   (also uses C47)
+        C70 [checked result, reframing] The price of one more unit of energy at a place is its clock rate: the shadow price of …   (also uses C69)
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -949,6 +951,17 @@ With each point's clock a whole frame (clock plus three rulers) synced at the ch
 - **Importance 2 (unifies):** Base 2 (unifies clocks and rulers as one synced frame and gives light bending and Mercury with nothing tuned, built on the known Fierz–Pauli route). *Hinges on:* Rises to base 3 if the fair quadratic sync cost comes from the operation instead of being chosen, or if the frame's 1 + 3 shape is derived from C47's complex dial.
 - **Uses:** C02, C47
 - **Sources and notes:** Fierz and Pauli 1939 (the unique fair quadratic cost of a symmetric tensor field); Feynman, Lectures on Gravitation 1962, and Weinberg 1964 (a spin-2 field bends light fully); Deser 1970 (its self-coupling is full general relativity); Will 2014 (PPN γ, β). New here is reading the field as each point's frame synced with its neighbours, the shift-symmetry reason rate sync fails, and β from the lift.
+
+### C70 · checked result · reframing
+
+The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at each cell is its clock offset, so with gravity's sign energy is worth 1 + Φ there (e^Φ with the lift), which is the measured gravitational redshift; the frame budget's price is zero in empty space and equals the push on the rulers inside matter.
+
+- **Page:** [4.4.29.25-S](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md) The price of the cell budget: the field as a market, the cells as players. The price of one more unit of energy at a place is its clock rate (gravitational redshift, measured); the frame budget is free in empty space and costs rho + p = Ts + mu n in matter; neighbour-only prices agree only as temperature x clock rate (Tolman); held loops are what can't settle; mutual sync is a potential game whose Nash equilibrium is the frame-sync state (write-up ready)
+- **Lean:** `BudgetPrice.shadow_price_is_potential`, `BudgetPrice.frame_budget_price`, `BudgetPrice.frame_budget_free`, `BudgetPrice.numeraire`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (ties the axioms' clock sync to a measured number, the gravitational redshift, and joins clock rate, energy and price in one move; the identification itself is known from ADM). *Hinges on:* Rises if the coupling of energy to clocks (borrowed: every mass slows its clock the same way) is derived from the operation, so that the price comes with nothing borrowed.
+- **Uses:** C02, C69
+- **Sources and notes:** Arnowitt, Deser and Misner 1959–62 (the lapse, the clock rate, is the Lagrange multiplier of general relativity's energy constraint); Pound and Rebka 1960, Pound and Snider 1965, Vessot et al. 1980 and GPS (the redshift); Tolman 1930 (temperature times clock rate is uniform); Jacobson 1995, 2007. New here is reading the theory's own budgets as a market: clock offset as the price of supply, clock rate as the price of energy, push as the price of the frame budget.
 
 ## Positions
 

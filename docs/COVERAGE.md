@@ -8,7 +8,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
 - **40 columns** in the map: 11 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (66 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 49 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **Claims (67 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 50 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the axioms down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (49):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (50):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -69,6 +69,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C67 (branch 4): The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two …
 - C68 (branch 4): A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the …
 - C69 (branch 4): With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't …
+- C70 (branch 4): The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -210,6 +211,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C67 | beyond the core pieces | (none) |
 | C68 | beyond the core pieces | (none) |
 | C69 | beyond the core pieces | (none) |
+| C70 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 
