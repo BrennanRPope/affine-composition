@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Questions and ideas
+    url: https://github.com/BrennanRPope/affine-composition/discussions
+    about: Ask about the math or the write-ups, or float an idea, in Discussions.
   - name: Setup and running the checks
     url: https://github.com/BrennanRPope/affine-composition/blob/main/docs/SETUP.md
     about: Install the Python packages and Lean, and run the checks the way CI does.

@@ -113,7 +113,7 @@ python3 tools/run_checks.py topics/0__trunk/0_1_2__boolean-lattice/checks.py # r
 bash lean-library/build.sh                                             # needs Lean (docs/SETUP.md); rebuilds and checks every proof
 ```
 
-**Contribute.** Corrections, new checks, Lean proofs and sharper literature searches are all welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how, and the [code of conduct](CODE_OF_CONDUCT.md) applies everywhere in the project. **Found a problem?** [Open an issue](https://github.com/BrennanRPope/affine-composition/issues/new/choose): there are short forms for a mistake, a claim you think fails, a setup problem, a question or an idea ([how to report a problem](CONTRIBUTING.md#reporting-a-mistake)).
+**Contribute.** Corrections, new checks, Lean proofs and sharper literature searches are all welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how, and the [code of conduct](CODE_OF_CONDUCT.md) applies everywhere in the project. **Found a problem?** [Open an issue](https://github.com/BrennanRPope/affine-composition/issues/new/choose): there are short forms for a mistake, a claim you think fails or a setup problem ([how to report a problem](CONTRIBUTING.md#reporting-a-mistake)). **Questions and ideas** go in [Discussions](https://github.com/BrennanRPope/affine-composition/discussions).
 
 ## Design principles
 

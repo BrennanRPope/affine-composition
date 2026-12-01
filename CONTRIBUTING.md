@@ -277,8 +277,9 @@ and pick the form that fits:
 - **[Challenge a claim](.github/ISSUE_TEMPLATE/challenge-claim.yml):** one of the core claims in
   [docs/CLAIMS.md](docs/CLAIMS.md) (C01, C02, …) looks false, overstated, mislabeled or already known.
 - **[Setup problem](.github/ISSUE_TEMPLATE/setup-problem.yml):** a check or the Lean build fails on your machine.
-- **[Question](.github/ISSUE_TEMPLATE/question.yml)** or **[propose a result](.github/ISSUE_TEMPLATE/propose-result.yml):**
-  anything else, from "what does this page mean" to a new idea.
+- **Questions and ideas** go in [Discussions](https://github.com/BrennanRPope/affine-composition/discussions): anything from "what does this page mean" to a new
+  idea. When an idea is ready to be written up, the [propose a result](.github/ISSUE_TEMPLATE/propose-result.yml) form
+  turns it into tracked work.
 
 For a mistake, use the [error report](.github/ISSUE_TEMPLATE/error-report.yml) form. Point to the file and the line or section, say
 what you think is wrong, and, if you can, how to see it: a counterexample, a source, or a check that fails. Reports
@@ -320,5 +321,5 @@ came from (see [docs/DATA.md](docs/DATA.md)).
 
 ## Getting help
 
-Open an issue with the [question](.github/ISSUE_TEMPLATE/question.yml) form. For how to fork or reuse the work, see
+Ask in [Discussions](https://github.com/BrennanRPope/affine-composition/discussions) (the [question](.github/ISSUE_TEMPLATE/question.yml) form still works). For how to fork or reuse the work, see
 [docs/FORKING.md](docs/FORKING.md); for how to cite it, [CITATION.cff](CITATION.cff).
