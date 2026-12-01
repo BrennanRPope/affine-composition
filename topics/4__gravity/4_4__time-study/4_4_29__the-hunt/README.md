@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 19:40; rewrite each session)
+## Where we are now (Dec 1, 2026, 19:50; rewrite each session)
 
 ![The hunt at a glance: the chain from the law to particles, the open branches, and the board](figures/ob2_hunt_map.png)
 
@@ -18,6 +18,11 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
   of the law's coils, one stiff and one stretchy, joined to its neighbours by one shared turn; particles are the places
   where the rope is tangled.** Every run now checks against this one object. Its kill list: no 1/r² pull from heavy
   knots, no three locked colours in 3D, no two-turn (spin ½) tangle, wrong charges, or a stiffness hand-picked per particle.
+- **Why the electron lasts** ([4.4.29.14](4_4_29_14__stability-and-decay/README.md)): not a lock but kept turns. The
+  rope keeps two whole-number counts; the held electron is the cheapest state with its counts, so it has nowhere to go,
+  while heavier tangles with an open channel split. Under a small jiggle a held cluster leaks out with a fixed
+  half-life that grows as e^(edge/jiggle): radioactivity's shape. **Misses:** no single twist flip for beta decay (it
+  would change a count), and the hop is thermal, not tunnelling.
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
   The best fit is the pilot wave: the odds are not knowing where it started, its own steering (our pull) mixes them
   into the Born odds, and the same mixing erases what was known. That is **clue 10**, so probability and information
@@ -432,6 +437,12 @@ Drew the hunt as a page ([visual-map/](visual-map/index.html)): the rope as a fi
 tangles in, one picture per result, a valley to kick, the board and the chain from the law to particles. From now on
 each result comes with a picture.
 
+**19:42–19:50.** Brennan's radioactivity yes and kept-charge idea ([4.4.29.14](4_4_29_14__stability-and-decay/README.md)).
+Six checks pass: the two turn counts survive splits and noise; the held electron (18.23) is the cheapest arrangement
+with its counts (3, 3); a (2,2) left alone splits into two (1,1); pulling half a strand away keeps costing more. In the
+point model a small jiggle gives exponential escape (one half-life) that grows as e^(barrier/jiggle). Kept misses: beta
+decay needs a carrier the rope doesn't have, and the hop is thermal, not tunnelling.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -477,3 +488,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11)
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
+- [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)

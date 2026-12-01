@@ -11,6 +11,26 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**Radioactivity as leaking out of the happy valley; the electron lasts because its charge is kept**
+- *Context:* 19:01, after the happy-valley test, the voice assistant offered radioactivity as an orbit leaking out of
+  its valley, the edge's height setting the half-life; Brennan: "Yes." 19:20, on the idea that the electron is stable
+  not by a lock but because its charge is kept and nothing lighter carries it: "Okay, let's ex- investigate that idea."
+- *Tried:* [4.4.29.14](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_14__stability-and-decay/) (6 checks): turn counts through splits and noise, a price list by counts, the
+  two ways out of the held electron, and escape times of the point model under a small jiggle.
+- *Came out:* **held for both.** The counts are kept, the held electron is the cheapest state with its counts, and
+  heavier tangles with an open channel split. Escape times are exponential (a fixed half-life) and the half-life grows
+  as e^(edge/jiggle). **Missed:** no single twist flip (beta decay needs a carrier), and the hop is thermal, not
+  tunnelling.
+- *Known:* conserved charge plus lightest state is the textbook reason the electron lasts; Arrhenius (1889) and Kramers
+  (1940) for escape over a barrier; real decay is tunnelling (Gamow 1928) or the weak force.
+
+**The neutrino as sand in an hourglass (a hunch, not tested)**
+- *Context:* 19:20, same call: the neutrino is "like the sand in an hourglass ... most of the time it just flows ...
+  very rare for it to hit anything."
+- *Tried:* nothing yet; kept as a picture to test against the rope (a nearly free tangle that barely couples).
+- *Known:* neutrinos interact only through the weak force and gravity, so almost all pass through matter untouched.
+
+
 **A "happy valley": particles sit in a valley a kick can knock them out of**
 - *Context:* 18:59, on a call about using braid words for particle orbits: "with particles ... I feel like they stay in a
   happy valley ... it would predict that ... something could knock it off of its happy valley and it would then fall
