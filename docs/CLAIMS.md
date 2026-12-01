@@ -96,7 +96,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|
-| C36 | checked result | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
+| C38 | checked result | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -177,7 +177,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C33 [theorem, reframing] On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine …
     C34 [checked result, reframing, bound] With the law as the time step, an explicit step of y′ = λy is stable exactly when its …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
-    C36 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
+    C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
 ```
 
 **Not hanging off the law.** These are in the repo, but they don't use the law, so the law doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -483,7 +483,7 @@ With the law as the time step, an explicit step of y′ = λy is stable exactly 
 - **Uses:** C01, C33
 - **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis); divergence of the heat equation's formal series (Kovalevskaya 1875). New here is only the reading: the stability disc is centred on the law's wall.
 
-### C36 · checked result · reframing · bound
+### C38 · checked result · reframing · bound
 
 On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: Frankl's union-closed sets conjecture is the open k = −1 case, its k = −2 twin holds exactly at 1/2, and the entropy method's (3 − √5)/2 barrier is the k = −1 equation p ∘ p = 1 − p, whose lift is 1/φ.
 
