@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 19:50; rewrite each session)
+## Where we are now (Dec 1, 2026, 20:00; rewrite each session)
 
 ![The hunt at a glance: the chain from the law to particles, the open branches, and the board](figures/ob2_hunt_map.png)
 
@@ -23,6 +23,18 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
   while heavier tangles with an open channel split. Under a small jiggle a held cluster leaks out with a fixed
   half-life that grows as e^(edge/jiggle): radioactivity's shape. **Misses:** no single twist flip for beta decay (it
   would change a count), and the hop is thermal, not tunnelling.
+- **What the law gives the rope** ([4.4.29.15](4_4_29_15__rope-from-law/README.md)): two of its three borrowed pieces.
+  The turn on every link comes from letting each point set its own zero of turn, and the second coil, sharing that
+  turn, comes from running the law on quaternions; both are proved in Lean. The two different stiffnesses do not come
+  out: the law gives both coils one stiffness, and then the held electron has no size of its own. Coils on the links
+  alone can't hold a tangle. **Asked, not done:** whether to fold local turns or quaternions into the law.
+- **Brainstorm pictures** (made by Brennan with Gemini; brainstorm images, not results):
+
+  ![A woven rope of coils (Gemini, by Brennan)](figures/ob3_gemini_woven_rope.jpg)
+  ![A woven net with a heavy knot denting it (Gemini, by Brennan)](figures/ob4_gemini_woven_net.jpg)
+
+  The second one starts the next test: a heavy knot that draws in the net's slack, and whether the net tightens as
+  1/r² around it. Brennan's spring framing (19:50): treat the coils as springs and start from Hooke's law.
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
   The best fit is the pilot wave: the odds are not knowing where it started, its own steering (our pull) mixes them
   into the Born odds, and the same mixing erases what was known. That is **clue 10**, so probability and information
@@ -443,6 +455,13 @@ with its counts (3, 3); a (2,2) left alone splits into two (1,1); pulling half a
 point model a small jiggle gives exponential escape (one half-life) that grows as e^(barrier/jiggle). Kept misses: beta
 decay needs a carrier the rope doesn't have, and the hop is thermal, not tunnelling.
 
+**19:50–20:00.** Brennan's "Yes, try it" (coils on links, from his Gemini picture) and "I'd like to try to encompass
+those in the law" ([4.4.29.15](4_4_29_15__rope-from-law/README.md)). Five checks pass. The link turn and the second coil
+come from the law and are proved in Lean (seven theorems), with the 4.4.29.14 turn counts in Lean too (five theorems).
+The stiffness pair stays borrowed: with one stiffness the electron merges, or keeps whatever size it started at. A
+square grid with a direction rule splits the three colour slots one plus two. Two questions went to Brennan: fold local
+turns into the law, and fold quaternions into the law.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -489,3 +508,5 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
 - [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)
+- [4_4_29_15__rope-from-law/](4_4_29_15__rope-from-law/README.md): what the law gives the rope, and the coils-on-links picture (4.4.29.15)
+- [figures/ob3_gemini_woven_rope.jpg](figures/ob3_gemini_woven_rope.jpg), [figures/ob4_gemini_woven_net.jpg](figures/ob4_gemini_woven_net.jpg): Brennan's Gemini brainstorm pictures (not results)

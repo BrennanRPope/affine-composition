@@ -149,6 +149,18 @@ found so far.
 **5. Watch for new dials.** Always be on the lookout for a new dial that fits the model, in the same vein of affine
 composition, and add it to the dial map when one turns up.
 
+**6. Prove it in Lean as soon as it is exact.** Any piece of the model that becomes clear enough to state as a theorem
+goes into Lean right away (Brennan, Dec 1: "the more we can prove um, strongly, the better"). Numerical checks are
+one-time runs with saved output and a picture, kept out of CI so CI stays quick. Every report says which parts went into
+Lean and which stayed numerical.
+
+**7. Write the rule-it-out test first.** Before a run, write down what result would kill the idea, then run it, and keep
+the negatives (Brennan: "It's a lot like test-driven development").
+
+**8. Ask before anything goes into the law.** A proved theorem does not change the law by itself. After each one,
+Brennan is asked whether and how to fold it in, with what that would change; pieces added by hand stay marked
+*borrowed* until they are derived (Brennan, Dec 1: "I do want to be asked if it should be").
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how this applies to changes and pull requests, and [FORKING.md](docs/FORKING.md)
 for forking or reusing this work.
 

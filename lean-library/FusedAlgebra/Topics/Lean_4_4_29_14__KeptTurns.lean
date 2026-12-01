@@ -72,8 +72,3 @@ theorem cheapest_cannot_decay {S : Type} (count : S → Turns) (E : S → Nat) (
   fun ⟨t, hc, hlt⟩ => Nat.lt_irrefl _ (Nat.lt_of_le_of_lt (hmin t hc) hlt)
 
 end KeptTurns
-#print axioms KeptTurns.total_append
-#print axioms KeptTurns.electron_sector
-#print axioms KeptTurns.splits_keep_counts
-#print axioms KeptTurns.twist_flip_changes_count
-#print axioms KeptTurns.cheapest_cannot_decay

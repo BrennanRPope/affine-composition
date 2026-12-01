@@ -100,10 +100,3 @@ theorem swap_keeps_width (z₁ z₂ : C) (hneg : ∀ a, conj (-a) = -conj a) :
 end Quaternion
 
 end RopeFromLaw
-#print axioms RopeFromLaw.link_covariant
-#print axioms RopeFromLaw.no_link_breaks
-#print axioms RopeFromLaw.left_turn_shared
-#print axioms RopeFromLaw.right_turn_opposite
-#print axioms RopeFromLaw.shared_turn_keeps_width
-#print axioms RopeFromLaw.right_j_swaps
-#print axioms RopeFromLaw.swap_keeps_width

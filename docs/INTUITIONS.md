@@ -11,6 +11,65 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**A universe of springs**
+- *Context:* 19:50, on a call, after the slack test was queued: "let's look at springs the math of springs ... I
+  remember learning about that and ... some of the springs had really simple um, simple math ... let's think of our
+  fabric as springs and see how that uh, plays out", the coils being ones "that have spring tension basically". On the
+  same call he said gravity "requires stretchiness", and agreed ("Yeah. I think so.") that the stiff coil might carry
+  twist and charge while the loose coil carries gravity, which could be why gravity is weak.
+- *Tried:* being tested with the slack test (next page in the hunt): Hooke's-law springs as the rope's fabric, whether
+  a helical spring's stretch is its wire's twist in disguise, how springs in series and parallel combine against the
+  law, and whether the pull's strength follows the loose coil's stiffness.
+- *Came out:* pending.
+- *Known:* a helical spring's stiffness comes from its wire's torsion (k = G d⁴ / 8 D³ n); springs in series add as 1/k,
+  in parallel as k; Kelvin's vortex atoms (1867); Sakharov's induced gravity (1967): gravity as the elasticity of the
+  vacuum; Levin–Wen string-nets (2005).
+
+**A black hole as a tangle pulling in the universe's slack**
+- *Context:* 19:45–19:46, on Brennan's second Gemini picture (a heavy knot denting a woven net): "a black hole basically
+  is this big tangle and it just keeps getting spun around and spun around and like pulling in all the slack of the rope
+  toward it, and that really makes sense why it would be able to act over such distances, because it's literally
+  tugging at the strings of the universe." Then "Yeah, let's let's test it."
+- *Tried:* the slack test (queued first): a heavy knot in a net with a fixed total length of rope, how much tighter the
+  net is at each distance, 1/r² in 3D or 1/r in 2D, a second knot's pull, and whether a horizon forms as it winds up.
+  The rule-it-out check is a plain spring network, whose falloff isn't 1/r².
+- *Came out:* pending.
+- *Known:* gravity as an emergent elasticity (Sakharov 1967); analogue horizons in fluids (Unruh 1981).
+
+**An image model as a brainstorm partner**
+- *Context:* 19:25 and 19:45: Brennan made two pictures with Gemini of the woven rope and a net with a heavy knot ("Oh,
+  this is wild. This picture's crazy.") and asked to try what they suggest.
+- *Tried:* the first picture's ideas in [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/) (coils on links, shared arms, a
+  stiff-one-way grid); the second starts the slack test. Both pictures are on the hunt page, credited and marked as
+  brainstorm images, not results.
+- *Came out:* **mixed, as a brainstorm should.** Coils on links alone: miss (the flux spreads). Shared arms: hit (the
+  stretchy coil). The direction rule: it splits the colour slots, which says colour needs three equal directions.
+- *Known:* the method (using pictures to suggest tests) is not a claim; coils on links is how lattice gauge theory
+  (Wilson 1974) and spin networks (Penrose 1971) are built.
+
+**Derive the borrowed pieces, and ask before anything goes into the law**
+- *Context:* 19:35, on the rope's hand-added pieces (second coil, link turns, two stiffnesses): "I'd like to try to
+  encompass those in the law. and see if we can figure out a way to derive those." 19:36: once something is proved in
+  Lean, "How can that be incorporated into the law, or should it be incorporated in the law? And I do want to be asked
+  if it should be."
+- *Tried:* [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/): local re-zeroing of the turn, the law on quaternions, and the
+  electron's size with one stiffness against two.
+- *Came out:* **two of three.** The link turn and the second coil come out (seven Lean theorems); the stiffness pair
+  doesn't. Folding in local turns or quaternions was put to Brennan as a question, not done.
+- *Known:* the gauge principle (Weyl 1929); quaternions as pairs of complex numbers (Hamilton 1843; Cayley–Dickson).
+
+**Lean right away, and tests written first**
+- *Context:* 19:31–19:34, on turning the hunt's kill list into tests: the tests could be "in the solution ... if
+  there's a way to form this idea in lean as a test that could be actually compiled and run"; the numerical ones "will
+  probably have to be just one time run stuff" so CI stays quick; "as soon as we can write anything down in lean as a
+  theorem ... I want to do that ... the more we can prove um, strongly, the better." He likened writing the rule-it-out
+  test first to discovery, not invention: "It's a lot like test-driven development."
+- *Tried:* the 4.4.29.14 turn counts (five theorems) and the 4.4.29.15 derivations (seven) went into Lean the same day;
+  the numerical checks stay one-time runs with saved output, outside CI.
+- *Came out:* a working rule, now in README.md's design principles.
+- *Known:* test-driven development (Beck 2003) is a software practice; writing down what would falsify a hypothesis
+  before testing it is Popper's.
+
 **Radioactivity as leaking out of the happy valley; the electron lasts because its charge is kept**
 - *Context:* 19:01, after the happy-valley test, the voice assistant offered radioactivity as an orbit leaking out of
   its valley, the edge's height setting the half-life; Brennan: "Yes." 19:20, on the idea that the electron is stable
