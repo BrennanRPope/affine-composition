@@ -18,7 +18,7 @@ ax.imshow(M, cmap=ListedColormap(["#f2f3f4", "#d6dbdf", "#5dade2", "#1a5276"]), 
 ax.set_xticks(range(len(CL))); ax.set_xticklabels(names, fontsize=8)
 ax.xaxis.tick_top()
 ax.set_yticks(range(len(top)))
-ax.set_yticklabels([f"{r['noun']}  [fit {r['fit']}]" + ("  ★ Brennan" if r["whose"] == "Brennan" else "") for r in top], fontsize=8)
+ax.set_yticklabels([f"{r['noun']}  [fit {r['fit']}]" + ("  (Brennan)" if r["brought_by"] == "Brennan" else "") for r in top], fontsize=8)
 for i in range(M.shape[0]):
     for j in range(M.shape[1]):
         ax.text(j, i, {0: "", 1: "?", 2: "✓", 3: "✓+"}[M[i, j]], ha="center", va="center", fontsize=8,
