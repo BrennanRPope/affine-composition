@@ -6,6 +6,18 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
+## Where we are now (Dec 1, 2026, 15:52; rewrite each session)
+
+- **Question:** what single object, a noun, gives probability, information and gravity?
+- **Clues:** nine. Tested and holding: an extra axis that pulls odds along sin(phase gap) (clues 2, 3); a tight coil
+  that pulls the path sum onto least action (clue 1, partly). Known physics: erasing costs energy, 1/r² (4, 8). Open:
+  no loop, written once, makes gravity, gravity as a crowd effect (5, 6, 7, 9), plus direction and smallest size.
+- **Suspects:** 100 logged and scored. Best fit: a Bohmian particle; then a Rindler horizon, the tight coil, the time
+  helix, a coiled thread, a braid, a de Broglie clock. No suspect fits every clue: coils fit the probability clues,
+  crowds fit the gravity clues.
+- **Next:** Brennan picks a few suspects; then the one, two, crowd universe test (section 5). Two parked tests on
+  probability and information (fine-grained counting, Landauer cost of a record) wait in the task notes.
+
 ![The riddle: the 30 best-fitting suspects against every clue](figures/ob1_clue_grid.png)
 
 ## 1. The riddle
@@ -186,25 +198,25 @@ its log? As bookkeeping, yes, and Feynman's arrows turned out to be the law at k
 
 **15:29.** Brennan guessed that axis is "the pull of probability". Claude tested it: with one axis the odds never
 move; with two they flow at (link) × |a| × |b| × sin(phase gap), the same formula that moves probability through
-space. Clues 2 and 3.
+space. Clues 2 and 3. Still open: does the law itself supply that axis, or do we add it?
 
 **15:30.** Brennan: probability is "a mod over a very tight coil". Claude added the coil's arrows route by route:
-fast-winding routes spiral away, routes near least action line up and carry the sum. Clue 1.
+fast-winding routes spiral away, routes near least action line up and carry the sum. Clue 1. The mod gives the arrow, not the odds; whether the coil's crossings count bits is open.
 
 **15:31.** Brennan wondered whether probability and information are the same thing, then sharpened it: two faces of
-one physical mechanism. Claude had two tests half-built; Brennan said brainstorm first, a hundred ideas, fit later.
+one physical mechanism. Claude had two tests half-built; Brennan said brainstorm first, a hundred ideas, fit later. The two tests are parked, not dropped.
 
 **15:39.** Claude's first list was all quantities. Brennan: "it needs to be a noun ... what is that elephant at the
-bottom". The list was rebuilt as a hundred objects; the quantities became properties.
+bottom". The list was rebuilt as a hundred objects; the quantities became properties. Why it matters: a property can't be tested by building a universe of it; a thing can.
 
 **15:4x.** Read aloud, the clues became a riddle (Brennan: "it's like a riddle"). Claude added two open clues:
 direction, and smallest size.
 
 **15:42–15:44.** Brennan raised the stakes: the object might *make* gravity (clue 7, Verlinde's idea); its pull should
 fall as 1/r² (clue 8, Claude's suggestion, his yes); and one alone may make none, only a crowd (clue 9, Jacobson's
-spirit). Scored against all nine, the riddle split: coils answer the probability clues, crowds the gravity clues.
+spirit). Scored against all nine, the riddle split: coils answer the probability clues, crowds the gravity clues. Open: one thing seen two ways, or a coil written into a crowd of cells?
 
-**15:45.** Brennan proposed the first experiment: a universe with just one of them, then two, then a crowd.
+**15:45.** Brennan proposed the first experiment: a universe with just one of them, then two, then a crowd. If gravity is a crowd effect, one alone shows no pull. Next: pick the suspects.
 
 **15:47–15:51.** Brennan asked to keep the hunt as a journal of two partners, "I'm a human. And you're an AI. but
 we're still partners", and to keep it short.
