@@ -347,7 +347,9 @@ question 2 with the arrow added: append rows only at the top and see what change
 4. **Depth on the helix.** The climb is the one-carrier entropy (try 7), not logical depth. Whether varying law steps up a
    grown helix give depth that only grows is 4.4.19's open item 7, unchanged.
 5. **Higher dimensions.** The self-writing log here is 1+1. In 3+1 the wave equation's grid form is not exact at any time
-   step, so "light is the writing" may hold only approximately there.
+   step, so "light is the writing" may hold only approximately there
+   **Dec 1, 2026:** [4.4.25](../4_4_25__cell-unit/) measures it: with d space directions the log needs a d-th root of
+   the composed neighbours, long waves move at 1/√d cell per tick, short ones by direction, and a signal fills a diamond.
 6. **The coil count and quantum phase.** Whole coils are what the snapshot drops (try 6); the spin lift keeps one bit of
    them. Whether that bit is the same thing as the half turn of [4.4.17](../4_4_17__four-or-two/) and the time helix's
    winding states is untried.
