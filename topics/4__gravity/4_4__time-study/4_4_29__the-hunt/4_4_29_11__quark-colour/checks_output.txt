@@ -1,0 +1,5 @@
+Q1 miss: an uncharged odd strand splits into half-tangles that drift apart: PASS  {'pieces_at_end': [(1, 0), (1, 0), (1, 0), (0, 1)], 'farthest_piece': np.float64(9.71), 'started_within': 1.8}
+Q2 miss: an odd strand on the stiff coil only breaks the cluster into half-tangles: PASS  {'pieces_at_end': [(-1.5, 2.0, (1, 0)), (-0.5, -2.5, (1, 0)), (2.5, 0.5, (1, 0)), (-0.5, 0.5, (0, 1)), (0.0, -0.5, (0, 1))]}
+Q3 an odd strand on the stretchy coil holds, always in the middle; three starts, one state turned: PASS  {'odd_strand_at': {0: [(0.0, 0.0)], 1: [(0.0, 0.0)], 2: [(0.0, 0.0)]}, 'full_strands': {0: [(-0.5, 2.0), (0.5, -2.0)], 1: [(-1.5, -1.0), (1.5, 1.0)], 2: [(-2.0, 0.5), (1.5, -0.5)]}, 'row_direction_deg': {0: 104.0, 1: 33.7, 2: 164.1}, 'energies': [15.7888, 15.7889, 15.7886]}
+Q4 miss: the held quark carries 5/6 of the electron's charge, not 2/3: PASS  {'quark_flux_turns': 2.5001, 'electron_flux_turns': 3, 'ratio': 0.8334, 'bilson_thompson_up': 0.6667}
+4 of 4 checks pass

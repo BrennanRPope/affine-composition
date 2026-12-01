@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 18:55; rewrite each session)
+## Where we are now (Dec 1, 2026, 19:05; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
@@ -41,9 +41,12 @@
 - **Held electron** ([4.4.29.10](4_4_29_10__held-electron/README.md)): with a **pair** of coils per point, one stiff
   and one stretchy, like tangles attract far off and repel close up, so an electron's three hold at one size and stay
   three. The stiff coil keeps three cores; the stretchy coil makes a shared bag. **Miss:** equal coils merge or scatter.
+- **Quark** ([4.4.29.11](4_4_29_11__quark-colour/README.md)): an odd strand on the stretchy coil holds and always takes
+  the middle of a row of three, but its three places are one state turned, so **no three colours** in a flat crowd.
+  **Misses:** the uncharged odd strand splits into half-tangles; the charge comes out 5/6, not 2/3.
 - **Where the runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull; a pair of
   coils (one stiff, one stretchy) with link turns sizes and binds an electron with its three strands kept. Still
-  missing: a field sourced by energy (gravity), and the same in 3D.
+  missing: a field sourced by energy (gravity), colour as three places (not found in 2D), and the same in 3D.
 - **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
   ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
   turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
@@ -392,6 +395,13 @@ like tangles have a favourite distance (about 3 to 4). Three started close sprea
 both settled at the same size with three cores. The stretchy coil wraps them in one shared dip, like a bag. Known
 physics (type-1.5 superconductors). **Miss, kept:** equal coils fail, and colour itself isn't tested yet.
 
+**18:57–19:05.** Brennan: "Yes, try a quark". Run on [4.4.29.11](4_4_29_11__quark-colour/README.md). We put one odd
+strand among two electron strands, at each of the three places in turn. The faithful one, uncharged, split into half
+tangles that drifted off. One turning only the stretchy coil held, and always ended in the middle of a row of three,
+at the same energy whichever place it started from; only the row's direction differed. So the crowd tells a quark from
+an electron, but "which strand is odd" is a free angle in 2D, not three colours. **Misses, kept:** no colour, the
+uncharged strand won't stay, and the held quark's charge is 5/6 of the electron's, not 2/3. Next: braid-word orbits.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -433,3 +443,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_8__stretchy-rope/](4_4_29_8__stretchy-rope/README.md): a stretchy rope (4.4.29.8)
 - [4_4_29_9__solitons-and-tangles/](4_4_29_9__solitons-and-tangles/README.md): solitons and tangles (4.4.29.9)
 - [4_4_29_10__held-electron/](4_4_29_10__held-electron/README.md): a held electron (4.4.29.10)
+- [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11)
