@@ -127,7 +127,12 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   form past first order (no horizon, a shadow 4.6% wider) stays a forced fit, not in the axioms.
 - **Frame sync past first order:** does the frames' own self-sync (Deser's completion, which is full general
   relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
-  Mercury tests; whether a horizon forms is open.
+  Mercury tests; whether a horizon forms is open. 4.4.29.23: with rulers composing like clocks the whole jet is the
+  exponential metric, which parts from GR only where GR's budget (rate × length) leaks by U²/4; no horizon, shadow
+  4.6% wider. Asked whether it joins the core results; not added.
+- **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
+  gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
+  (4.4.29.23). Open; not added.
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)
