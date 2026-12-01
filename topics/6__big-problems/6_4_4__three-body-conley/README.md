@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 27 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Follows
+**Nov 27 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Follows
 [entropy-topology](../../1__dials/1_8_2__entropy-topology/README.md), which found that the Conley index tells a stable orbit from its
 unstable twin where knot type can't, in the logistic, standard and Hénon maps, and graded "test it on a three-body
 return map" as worth following (high). Asked for by Brennan on Nov 27 ("Yes" to that follow-up).

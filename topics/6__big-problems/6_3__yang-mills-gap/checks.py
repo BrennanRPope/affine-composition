@@ -1,4 +1,4 @@
-"""Yang–Mills mass gap through Affine Composition Theory: Pass 1 checks.
+"""Yang–Mills mass gap through Root Composition Theory: Pass 1 checks.
 
 Run: python3 -I checks.py  ->  checks_output.txt, results.json
 Each check prints PASS/FAIL. A polishing step re-runs the key numbers at higher

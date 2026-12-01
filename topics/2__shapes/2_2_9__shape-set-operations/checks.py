@@ -1,4 +1,4 @@
-"""DRAFT checks for shape-set-operations/README.md (Affine Composition Theory).
+"""DRAFT checks for shape-set-operations/README.md (Root Composition Theory).
 
 Run: python3 checks.py > checks_output.txt
 Needs numpy, scipy, sympy, mpmath. Every check prints PASS or FAIL with the numbers it compared.

@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, trace monoid) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 27 2026.* Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Follows
+*Nov 27 2026.* Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Follows
 [order-dial](../1_6_1__order-dial/README.md) (composition as the frame) and builds on [dynamical-systems](../../7__pure-math/7_2_6__dynamical-systems/README.md).
 Asked for by Brennan: chaos next, "in the same frame", after he chose category theory as the frame for the composition
 work ("Yeah, I want to use category theory as the frame for the composition work").

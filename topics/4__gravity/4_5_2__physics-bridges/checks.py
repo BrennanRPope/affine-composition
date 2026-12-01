@@ -1,4 +1,4 @@
-"""DRAFT physics bridges (Nov 28 2026): where Affine Composition Theory meets SO(10) grand unification, superstrings,
+"""DRAFT physics bridges (Nov 28 2026): where Root Composition Theory meets SO(10) grand unification, superstrings,
 M-theory, Kaluza-Klein, Einstein-Cartan torsion, Regge / loop quantum gravity / spin foams, Page-Wootters and thermal time,
 and Pin+/Pin- topology. Earlier rounds already checked most single pieces (round 36: the law's SO(10); torsion-dial: the
 twist family; action/: Ponzano-Regge and Turaev-Viro; klein-universe/: Pin+/Pin-). These checks only compute what a

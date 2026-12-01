@@ -1,4 +1,4 @@
-# Bridges between Affine Composition Theory and the major physics theories
+# Bridges between Root Composition Theory and the major physics theories
 
 **Tree [4.5.2-O](../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.5 Quantum-gravity bridges
 

@@ -1,9 +1,11 @@
-# Fused Hyperoperation Algebra and Affine Composition Theory
+# Fused Hyperoperation Algebra and Root Composition Theory
 
 ***A map of maps***
 
+*Formerly Affine Composition Theory, in the repo `affine-composition`. Brennan renamed it Root Composition on Dec 1, 2026, and GitHub forwards the old links.*
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24539304.svg)](https://doi.org/10.5281/zenodo.24539304)
-[![CI](https://github.com/BrennanRPope/affine-composition/actions/workflows/ci.yml/badge.svg)](https://github.com/BrennanRPope/affine-composition/actions/workflows/ci.yml)
+[![CI](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml/badge.svg)](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml)
 [![axioms: 3 standard](https://img.shields.io/badge/axioms-3%20standard-blue)](ASSUMPTIONS.md)
 [![sorry: 0](https://img.shields.io/badge/sorry-0-brightgreen)](ASSUMPTIONS.md)
 
@@ -65,9 +67,11 @@ Cite all versions with DOI [10.5281/zenodo.24539304](https://doi.org/10.5281/zen
 Brennan Pope's math theory, with the proofs, checks, figures and write-ups gathered in one place. It has two layers, and the dependency runs one way ([layers](topics/9__reviews/9_4_3__theory-name/LAYERS.md)):
 
 - **Fused Hyperoperation Algebra** (the algebra): the fused operation a ∘ₖ b = a + b + k·ab and the plane law (a + b + k·ab)/(1 − d·ab), their laws, the hyperoperation rungs with the hypernatural logarithm and exponential, and the Lean library. It stands alone.
-- **Affine Composition Theory** (the theory), built on the algebra: the shapes, the dials as settings and their readings, conics and affine spheres, the order dial and the physics bridges. Order isn't required, but a dial (q, or ħ over the star product) turns it on.
+- **Root Composition Theory** (the theory), built on the algebra: the shapes, the dials as settings and their readings, conics and affine spheres, the order dial and the physics bridges. Order isn't required, but a dial (q, or ħ over the star product) turns it on.
 
-Brennan set it up this way on Nov 26 ([why](topics/9__reviews/9_4_3__theory-name/README.md)). The theory was called Hypercube Composition Theory on Nov 25, 2026, and the whole project was Fused Mult-Add Algebra before that. The repository and the citation files keep the algebra's name, and version 1.0 waits for the name question.
+Brennan set it up this way on Nov 26 ([why](topics/9__reviews/9_4_3__theory-name/README.md)). The theory was called Hypercube Composition Theory on Nov 25, 2026, and Affine Composition Theory from Nov 26 until Dec 1, when Brennan renamed it Root Composition; the whole project was Fused Mult-Add Algebra before that. The repository (`root-composition`) and the citation files carry the theory's name.
+
+**Why "root".** A root is what things grow from, and the law has roots in the plain sense too. The half-step of an element a is the c with c ∘ₖ c = a. In slopes that reads (1 + k·c)² = 1 + k·a, so c = (√(1 + k·a) − 1)/k (and c = a/2 at k = 0): the ordinary square root, read through the lift. Done twice, the move for c is the move for a, so c is what the literature calls a functional square root, or iterative root, of that affine map (Kuczma, Choczewski and Ger, *Iterative Functional Equations*, 1990). It exists on the identity's side of the wall (1 + k·a > 0) and fails past it, and one rung up, for the rung step eˣ − 1, no half step stays a real set of chances ([fractional steps, 0.2.4](topics/0__trunk/0_2_4__fractional-steps/README.md)). So the name marks the same edge the law shows everywhere else: where a move can be split and undone, and where it can't.
 
 ## What the lens made easy to see
 
@@ -113,7 +117,7 @@ python3 tools/run_checks.py topics/0__trunk/0_1_2__boolean-lattice/checks.py # r
 bash lean-library/build.sh                                             # needs Lean (docs/SETUP.md); rebuilds and checks every proof
 ```
 
-**Contribute.** Corrections, new checks, Lean proofs and sharper literature searches are all welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how, and the [code of conduct](CODE_OF_CONDUCT.md) applies everywhere in the project.
+**Contribute.** Corrections, new checks, Lean proofs and sharper literature searches are all welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how, and the [code of conduct](CODE_OF_CONDUCT.md) applies everywhere in the project. **Found a problem?** [Open an issue](https://github.com/BrennanRPope/root-composition/issues/new/choose): there are short forms for a mistake, a claim you think fails or a setup problem ([how to report a problem](CONTRIBUTING.md#reporting-a-mistake)). **Questions and ideas** go in [Discussions](https://github.com/BrennanRPope/root-composition/discussions).
 
 ## Design principles
 
@@ -158,9 +162,9 @@ Every result here rests on one of three things, and the repo keeps each one visi
 
 The checks come in three kinds, and only the first runs on every push (Brennan, Nov 29: "I only want the tests that behave as unit tests for the framework we rely on to run on each CI build").
 
-- **Framework checks, on every push.** The [CI build](https://github.com/BrennanRPope/affine-composition/actions/workflows/ci.yml) tests the framework itself: it rebuilds the whole library and its Mathlib version and map, compiles every topic's own Lean file, fails on any `sorry` or non-standard axiom, fails if ASSUMPTIONS.md is out of date, and runs the 18 Python checks of the cube, the rungs, the dials and the circle operation listed in [tools/checks_framework.txt](tools/checks_framework.txt). A red badge at the top means something new broke the framework.
-- **Research checks, started by hand.** Every other quick check tests a result built on the framework (a physics reading, a prime pattern, a new tie). They run in the [research-checks](https://github.com/BrennanRPope/affine-composition/actions/workflows/research-checks.yml) workflow, from the Actions tab (Run workflow).
-- **Slow numeric runs, started by hand.** The long runs listed in [tools/checks_slow.txt](tools/checks_slow.txt), each over about a minute, run in the [slow-checks](https://github.com/BrennanRPope/affine-composition/actions/workflows/slow-checks.yml) workflow.
+- **Framework checks, on every push.** The [CI build](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml) tests the framework itself: it rebuilds the whole library and its Mathlib version and map, compiles every topic's own Lean file, fails on any `sorry` or non-standard axiom, fails if ASSUMPTIONS.md is out of date, and runs the 18 Python checks of the cube, the rungs, the dials and the circle operation listed in [tools/checks_framework.txt](tools/checks_framework.txt). A red badge at the top means something new broke the framework.
+- **Research checks, started by hand.** Every other quick check tests a result built on the framework (a physics reading, a prime pattern, a new tie). They run in the [research-checks](https://github.com/BrennanRPope/root-composition/actions/workflows/research-checks.yml) workflow, from the Actions tab (Run workflow).
+- **Slow numeric runs, started by hand.** The long runs listed in [tools/checks_slow.txt](tools/checks_slow.txt), each over about a minute, run in the [slow-checks](https://github.com/BrennanRPope/root-composition/actions/workflows/slow-checks.yml) workflow.
 
 Every check script is in exactly one of the three, so none is dropped. The scripts stay in their topic folders, next to the write-ups they check; the lists say which kind each one is. `python tools/run_checks.py --framework`, `--research` or `--slow-only` runs one kind locally. See [CI-COVERAGE.md](docs/CI-COVERAGE.md) for the details.
 

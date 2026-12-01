@@ -25,7 +25,7 @@ docs/FORKING.md say so.
 Four more principles guide the work (Brennan, Nov 26, 2026): try every not-in-print fact against quantum gravity and
 the theory of everything first, then the Millennium problems; look at the dial map first for neighbouring work; search
 Mathlib's Lean proofs as well as the literature, as functions to depend on or borrow; and watch for new dials in the
-affine-composition vein. See the README's Design principles.
+Root Composition vein. See the README's Design principles.
 
 ## The checklist
 
@@ -38,7 +38,7 @@ affine-composition vein. See the README's Design principles.
 | 5 | This roadmap, kept current | **In the repo as docs/ROADMAP.md.** Updated after each item. | `docs/ROADMAP.md` |
 | 6 | **Naming collisions, visible to readers (required for 1.0)** | **Done.** docs/NAMING-COLLISIONS.md is at the repo root with the old-to-new table, and the README links it twice. Every topic write-up that uses a colliding name links it near its title (added Nov 28). Two frozen folders, `topics/4__gravity/4_5_1__bridges-study/` and `topics/3__quantum/3_1__why-i/3_1_10__bridge-paper/`, carry no Names line on purpose, because their SHA256SUMS freeze the README byte for byte. | `docs/NAMING-COLLISIONS.md` |
 | 7 | Design principle, contributing guide, PR template, forking guide | **Done.** CONTRIBUTING.md, docs/FORKING.md, NOTICE and ASSUMPTIONS.md are on main. Known vs new is met by the running tally docs/KNOWN-VS-NEW.md (Brennan's pick, Nov 28), so the page-by-page pass is dropped; write-ups may still carry their own section. | `CONTRIBUTING.md`, `docs/FORKING.md`, `NOTICE` |
-| 8 | **The theory's name, fully decided (required for 1.0)** | **Done. Affine Composition Theory, built on Fused Hyperoperation Algebra as its own layer.** Picked Nov 26; Brennan reconsidered on Nov 27 and settled it ("Keep Affine Composition"). The algebra holds the operation, its laws, the rungs and the Lean library; the theory holds the shapes, dials, readings, order dial and physics (`topics/9__reviews/9_4_3__theory-name/LAYERS.md`). The README title already uses both names; the repo, CITATION.cff and .zenodo.json keep the algebra's name, since the repo is named after the algebra layer. Earlier interim name (Nov 25): Hypercube Composition Theory, dropped because the shapes now run from round to pointy. | `topics/9__reviews/9_4_3__theory-name/`, `topics/9__reviews/9_4_1__names-review/THEORY-NAME.md` |
+| 8 | **The theory's name, fully decided (required for 1.0)** | **Done. Root Composition Theory, built on Fused Hyperoperation Algebra as its own layer.** Affine Composition Theory was picked Nov 26 and kept Nov 27 ("Keep Affine Composition"); on Dec 1, 2026 Brennan renamed it Root Composition, and the repo became root-composition, with CITATION.cff and .zenodo.json retitled to match. The algebra holds the operation, its laws, the rungs and the Lean library; the theory holds the shapes, dials, readings, order dial and physics (`topics/9__reviews/9_4_3__theory-name/LAYERS.md`). Earlier interim name (Nov 25): Hypercube Composition Theory, dropped because the shapes now run from round to pointy. | `topics/9__reviews/9_4_3__theory-name/`, `topics/9__reviews/9_4_1__names-review/THEORY-NAME.md` |
 
 ## Left before 1.0
 

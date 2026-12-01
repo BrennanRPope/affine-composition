@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, lift, circle operation, ρ, κ, q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 30, 2026.* Part of Affine Composition Theory (repo: affine-composition). Status: open, a literature review. Every
+*Nov 30, 2026.* Part of Root Composition Theory (repo: root-composition). Status: open, a literature review. Every
 appearance below is someone else's published work; the only things this page adds are the order they are put in, the
 k each one sits at, and one lead (section 6).
 

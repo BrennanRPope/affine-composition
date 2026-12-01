@@ -1,5 +1,5 @@
 /-
-  Affine Composition Theory (built on Fused Hyperoperation Algebra):
+  Root Composition Theory (built on Fused Hyperoperation Algebra):
   the Riemann hypothesis, second look — an elliptic object for zeta (DRAFT, Nov 26 2026).
   Core Lean 4 only (no mathlib), no `sorry`. First compiled in the shared library on Nov 26,
   as FusedAlgebra.Topics.Lean_6_1_1_1__RiemannElliptic.

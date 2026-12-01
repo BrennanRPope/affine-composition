@@ -1,5 +1,5 @@
 /-
-  Affine Composition Theory (built on Fused Hyperoperation Algebra):
+  Root Composition Theory (built on Fused Hyperoperation Algebra):
   the Riemann hypothesis, sixth look: every pair of dials, with face power (DRAFT, Nov 26 2026).
   Core Lean 4 only (no mathlib). Imports FusedAlgebra.Lean_0_1__Base.
   Intended library path: FusedAlgebra/Topics/Lean_6_1_1_5__RiemannRound6.lean

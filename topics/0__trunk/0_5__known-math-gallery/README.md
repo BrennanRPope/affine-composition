@@ -26,7 +26,7 @@ New entries slot in under their field; the numbers run on across sections.
 | Field | Fits as is | Misses (with repairs) |
 |---|---|---|
 | Physics and astronomy | 1 Doppler and redshift stacking | 5 velocity addition |
-| Finance and growth | 2 compound growth, stacked discounts | |
+| Finance and growth | 2 compound growth, stacked discounts; 11 compounding more often, toward e | |
 | Probability | 3 at least one of independent chances | |
 | Information and statistical physics | 4 Tsallis entropy | 8 averaging |
 | Optics and geometry | | 6 three lenses, 7 turns in 3D |
@@ -46,6 +46,8 @@ New entries slot in under their field; the numbers run on across sections.
 *Figure 2. Compound growth, at least one of two chances, and Tsallis entropy, each with the textbook answer and the law at its k.*
 
 **2. Compound growth, k = 1** (finance and growth). +10% then +20% is +32%; 5% a year for three years is 15.7625%; 20% off then 10% off is 28% off. The wall is −100%: once everything is lost, no later gain brings it back. Counted in percentage points the dial is k = 1/100 and 10 ∘ 20 = 32: the same step in other units, since k·(a ∘ₖ b) = (k·a) ∘₁ (k·b) (Lean: `CircleOp.circK_scale`, claim C03). Listed in the crawl map as row C13.
+
+**11. Compounding more often closes on e, k = 1** (finance and growth). 5% a year paid in twelve monthly slices of r/12, composed by the law at k = 1, is exactly the bank's (1 + r/12)¹² − 1. Slice it monthly, daily and a million times and the total falls short of continuous growth e^r − 1 by 1.09e-4, 3.60e-6 and 1.31e-9: a gap of about r²e^r/(2N) that closes as N grows (Bernoulli's question, Euler's e). At any dial k the slices close on (e^(k·r) − 1)/k instead, so e^r − 1 is the k = 1 member of a family; the growth dial ([1.2.5](../../1__dials/1_2_5__growth-dial/README.md), figure 5) draws it and reads k as the shape of growth in time. Asked for in GitHub issue #20.
 
 **3. At least one of independent chances, k = −1** (probability). At least one six from two dice is 1/6 ∘₋₁ 1/6 = 11/36, and from four rolls it is 671/1296, just over a half (the Chevalier de Méré's problem, solved by Pascal and Fermat, 1654). The wall is 1: a certain event absorbs. Lean: `CircleOp.circK_either`, `CircleOp.wpow_neg_one`. Crawl map row C1.
 
@@ -78,7 +80,7 @@ To add an entry: write one `entry_N()` function (pure, under 1 second) and add i
 ## Assumptions
 
 - The tests use the textbook formulas as the reference answer (thin lenses in air, special relativity along one line, independent events and systems). Where a formula is an idealization, so is the test.
-- Fits 1b and 1d use floating point and pass to 1e-15 and 1e-14; every other test is exact.
+- Fits 1b and 1d use floating point and pass to 1e-15 and 1e-14, and fits 11b to 11d use floating point (the gaps to 1e-7, the limit at k = −1/2 to 1e-9); every other test is exact.
 - The redshift example's numbers (0.0231, 1000 km/s) are illustrative, close to a real cluster and a typical galaxy speed, not a measurement.
 - Nothing here is proved in Lean beyond the theorems named in each entry; the misses and repairs are checked numerically and exactly at sample values, not as theorems.
 
@@ -88,6 +90,7 @@ To add an entry: write one `entry_N()` function (pure, under 1 second) and add i
 |---|---|---|
 | Redshifts and Doppler factors multiply, so z stacks by k = 1 | Already known | standard cosmology; Davis and Scrimgeour 2014; Bondi's k-calculus |
 | Compound growth and stacked discounts | Already known | standard finance |
+| (1 + r/N)^N → e^r, gap about r²e^r/(2N); slices at dial k close on (e^(kr) − 1)/k | Already known | Bernoulli 1683, Euler; the k-exponential is Tsallis's q-exponential |
 | At least one of independent events, 1 − (1 − p)(1 − q) | Already known | Pascal and Fermat 1654 |
 | Tsallis entropy composes with k = 1 − q | Already known | Tsallis 1988 |
 | Velocity addition fits after the Doppler change of variable, or with a second dial | Already known | Bondi 1964; the repo's relativity page |

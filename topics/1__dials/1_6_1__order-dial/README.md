@@ -101,7 +101,7 @@ But a closely related route does work:
 
 **Forced or bolted on?** Partly forced. Once you accept that swapping a shift and a multiplication costs a phase, the Stone–von Neumann theorem says there is essentially only one way to represent it: ordinary quantum mechanics. What is *not* forced: the i (why a phase rather than real growth) and the size of ħ. And nothing here yet gives the dynamics (the Schrödinger equation) or any new prediction.
 
-*Known:* Weyl 1927, Groenewold 1946, Moyal 1949, Stone–von Neumann, deformation quantization (Bayen et al. 1978, Kontsevich 1997). *Ours:* that the Weyl phase is the circle-operation corner, and that one wedge prices order in Clifford's work, affine composition and quantum phase space.
+*Known:* Weyl 1927, Groenewold 1946, Moyal 1949, Stone–von Neumann, deformation quantization (Bayen et al. 1978, Kontsevich 1997). *Ours:* that the Weyl phase is the circle-operation corner, and that one wedge prices order in Clifford's work, Root Composition and quantum phase space.
 
 ## 6. Infinities: composing the power set
 

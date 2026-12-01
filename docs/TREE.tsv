@@ -45,6 +45,7 @@ code	status	path	title	also_at
 1.2.2	O	topics/1__dials/1_2_2__where-k-moves	Where k moves: a forgotten hidden state, frozen or running	
 1.2.3	S	topics/1__dials/1_2_3__repetition-dial	The repetition dial (FHA 1.0 checklist, item 1) — Nov 25, 2026	
 1.2.4	S	topics/1__dials/1_2_4__size-dial-residual	Size weighting as a dial, and what the circle operation leaves over (Nov 25, 2026)	
+1.2.5	S	topics/1__dials/1_2_5__growth-dial	The growth dial: exponential growth as one turn of the law's dial	
 1.3.1	O	topics/1__dials/1_3_1__curvature-dial-survey	Curvature-dial survey: which proved laws slide into one another	
 1.3.2	O	topics/1__dials/1_3_2__elliptic-modulus	The elliptic modulus: a pendulum dial between our round side and our relativity side	
 1.3.3	O	topics/1__dials/1_3_3__q-deformation-dial	Is the plane dial's d Hoffman–Ihara's q-deformation? (Nov 27, 2026)	
@@ -242,7 +243,7 @@ code	status	path	title	also_at
 4.5.1.3	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-law	Deriving the Kerr helix from the law (on the d dial)	
 4.5.1.4	S	topics/4__gravity/4_5_1__bridges-study/4_5_1_4__c2-one-body	One spinning body: do the river's rules give the moved mass and the helix?	
 4.5.1.5	S	topics/4__gravity/4_5_1__bridges-study/4_5_1_5__winding-slowdown	Phase winding at E/ħ and gravity's clock slowdown	
-4.5.2	O	topics/4__gravity/4_5_2__physics-bridges	Bridges between Affine Composition Theory and the major physics theories	
+4.5.2	O	topics/4__gravity/4_5_2__physics-bridges	Bridges between Root Composition Theory and the major physics theories	
 4.5.3	S	topics/4__gravity/4_5_3__string-theory	String theory: what it rests on, and what we could borrow (Nov 25, 2026)	
 4.5.4	O	topics/4__gravity/4_5_4__holographic-entropy-cube	Free exploration: spacetime is the entanglement pattern that passes a hypercube test	2.1
 4.6.1	O	topics/4__gravity/4_6_1__warp-bubble	Warp bubbles, wormholes and artificial gravity through the circle operation (Nov 25–26, 2026)	
@@ -265,7 +266,7 @@ code	status	path	title	also_at
 5.5.2	S	topics/5__fields/5_5_2__dial-potential	The dial's potential	
 5.5.3	S	topics/5__fields/5_5_3__dark-sector	Dark sector	
 5.5.4	S	topics/5__fields/5_5_4__data-that-doesnt-fit	Data that doesn't fit	
-6.1.1	O	topics/6__big-problems/6_1_1__riemann	The Riemann hypothesis through Affine Composition Theory	
+6.1.1	O	topics/6__big-problems/6_1_1__riemann	The Riemann hypothesis through Root Composition Theory	
 6.1.1.1	O	topics/6__big-problems/6_1_1__riemann/6_1_1_1__elliptic-object	Is there an elliptic object for zeta? (Riemann, second look)	
 6.1.1.2	X	topics/6__big-problems/6_1_1__riemann/6_1_1_2__round3	The Riemann hypothesis, round 3: the fused rewind, the Kerr turn and the barrier chain	
 6.1.1.3	X	topics/6__big-problems/6_1_1__riemann/6_1_1_3__round4	Riemann, round 4: what has to stay positive along the rewind, and the barrier chain under our dials	
@@ -306,7 +307,7 @@ code	status	path	title	also_at
 6.2.6.1.1	O	topics/6__big-problems/6_2_6__klein-flow/6_2_6_1__periodic-box/6_2_6_1_1__blowup	Hunting for blow-up inside the twisted class	
 6.2.7	O	topics/6__big-problems/6_2_7__vortex-pins	One polar pin per vortex: redoing the crowded polar view	2.3, 5.3, 1.5
 6.2.8	O	topics/6__big-problems/6_2_8__viscous-pins	One polar pin per vortex in viscous Navier–Stokes: charts with a life cycle	2.3, 3, 1.5
-6.3	O	topics/6__big-problems/6_3__yang-mills-gap	The Yang–Mills mass gap through Affine Composition Theory	
+6.3	O	topics/6__big-problems/6_3__yang-mills-gap	The Yang–Mills mass gap through Root Composition Theory	
 6.4.1	O	topics/6__big-problems/6_4_1__three-body	Three bodies on the 3-sphere: which orbits keep it, and finding orbits as minimums	
 6.4.2	O	topics/6__big-problems/6_4_2__three-body-word-formula	From an orbit's word to its start	
 6.4.3	O	topics/6__big-problems/6_4_3__three-body-order	Three bodies, looked at fresh with our own order tools	

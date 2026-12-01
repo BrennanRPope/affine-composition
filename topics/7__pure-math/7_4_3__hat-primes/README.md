@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 27 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Not reviewed.
+**Nov 27 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Not reviewed.
 Asked for by Brennan (Nov 27): "I want to look at the hat tile to see if there is any use for such a shape to help us create a non-repeating surface that can map to prime numbers in some way."
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **18 of 18 pass** in about 3.5 minutes

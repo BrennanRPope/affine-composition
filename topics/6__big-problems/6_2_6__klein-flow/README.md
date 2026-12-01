@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 26 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
+**Nov 26 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra.
 Asked for by Brennan: "It would be interesting to see if a twist yields a result in Navier–Stokes", then
 "Run Klein bottle flow". Follows section 7.4 of [shape dials](../../2__shapes/2_2_4__shape-dials/README.md).
 

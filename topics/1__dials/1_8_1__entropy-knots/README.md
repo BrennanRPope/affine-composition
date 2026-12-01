@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, trace monoid) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 27 2026.* Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Follows
+*Nov 27 2026.* Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Follows
 [chaos-composition](../1_6_4__chaos-composition/README.md) (entropy as a count of compositions, the Cartier–Foata polynomial)
 and [knot-theory](../../7__pure-math/7_3_2__knot-theory/README.md) (tangle sum as the circle operation at the loop value). Asked for by Brennan
 on Nov 27: "Can we look at the tie of entropy to knot theory in finding zeros or stable orbits".

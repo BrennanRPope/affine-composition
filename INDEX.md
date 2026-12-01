@@ -108,6 +108,7 @@ Folder: [topics/1__dials/](topics/1__dials/).
 | **1.2.2-O** | Where k moves (lead R4): a forgotten hidden state with one "on" level keeps the one-dial law; a geometric ladder or linear interference bends it onto the plane dial (Ali–Mikhail–Haq, Kosambi–Felsenstein); Haldane crowding is not a frozen hidden state. | [folder](topics/1__dials/1_2_2__where-k-moves/) |
 | **1.2.3-S** | The repetition dial: copies per element fall out of k (1/k cells); crowding between elements stays outside | [folder](topics/1__dials/1_2_3__repetition-dial/) |
 | **1.2.4-S** | Size weighting as a dial, and what the circle operation leaves over (the 54.5%) | [folder](topics/1__dials/1_2_4__size-dial-residual/) · [page](topics/1__dials/1_2_4__size-dial-residual/index.html) |
+| **1.2.5-S** | The growth dial: the law's weight (1 + k·t)^(1/k) as size in time, a line at k = 1, e^t at k = 0, blow-up for k < 0; zero, one, infinity and time on one dial; geometric and dynamic views meeting at the wall; compounding toward e (issue #20) | [folder](topics/1__dials/1_2_5__growth-dial/) |
 
 ### 1.3 Curvature dial d (plane law)
 
@@ -766,4 +767,4 @@ Folder: [topics/9__reviews/](topics/9__reviews/).
 | [docs/COVERAGE.md](docs/COVERAGE.md) | Coverage map of the law: which pieces of the law the worked examples (gallery 0.5, jet solver 7.2.9, teachers' note) exercise, traced as they run, with a heat map, a CSV and the gaps; made by `tools/law_coverage.py` |
 | [topics/6__big-problems/6_5_2__flt-tracking/lean/](topics/6__big-problems/6_5_2__flt-tracking/lean/) | FLT leads checked in Lean with Mathlib (part of 6.5.2) |
 | [topics/8__applied/8_2__biology/LEAN-HANDOFF.md](topics/8__applied/8_2__biology/LEAN-HANDOFF.md) | Biology Lean handoff notes (history: all 11 files are now in the library) |
-| [topics/9__reviews/9_4_1__names-review/THEORY-NAME.md](topics/9__reviews/9_4_1__names-review/THEORY-NAME.md) | Theory name: Affine Composition Theory, built on Fused Hyperoperation Algebra |
+| [topics/9__reviews/9_4_1__names-review/THEORY-NAME.md](topics/9__reviews/9_4_1__names-review/THEORY-NAME.md) | Theory name: Root Composition Theory, built on Fused Hyperoperation Algebra |

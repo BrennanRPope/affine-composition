@@ -196,7 +196,28 @@ def entry_10():
           old == log[:-2])
     return results
 
-ENTRIES = [entry_1, entry_2, entry_3, entry_4, entry_5, entry_6, entry_7, entry_8, entry_9, entry_10]
+def entry_11():
+    """11. Compounding more often closes on e, k = 1 (field: finance and growth)"""
+    results = []
+    check = lambda name, cond: results.append((name, bool(cond)))
+    r = F(1, 20)                                 # 5% a year
+    monthly = chain([r / 12] * 12, 1)            # twelve slices of r/12, composed by the law at k = 1
+    check("fit 11a  5% in twelve monthly slices, composed by the law at k = 1, is the bank's (1 + r/12)^12 − 1, exactly",
+          monthly == (1 + r / 12) ** 12 - 1)
+    rf = float(r)
+    sliced = lambda N, k=1.0: math.expm1(N * math.log1p(k * rf / N)) / k   # N slices at dial k, closed form
+    gaps = [math.expm1(rf) - sliced(N) for N in (12, 365, 10 ** 6)]
+    check("fit 11b  monthly, daily and a million slices fall short of continuous growth e^r − 1 by a gap that shrinks: "
+          "1.09e-4, 3.60e-6, 1.31e-9", gaps[0] > gaps[1] > gaps[2] > 0 and abs(gaps[0] - 1.0920e-4) < 1e-7)
+    lead = rf * rf * math.exp(rf) / 2
+    check("fit 11c  the gap is about r²e^r/(2N): within 0.3% at monthly, 0.01% at daily, 1e-7 at a million",
+          all(abs(g * N / lead - 1) < t for g, N, t in zip(gaps, (12, 365, 10 ** 6), (3e-3, 1e-4, 1e-7))))
+    check("fit 11d  at any dial k the slices close on (e^(k·r) − 1)/k (here k = −1/2, a million slices, to 1e-9): "
+          "e^r − 1 is the k = 1 member of the growth dial's family (page 1.2.5)",
+          abs(sliced(10 ** 6, -0.5) - math.expm1(-0.5 * rf) / -0.5) < 1e-9)
+    return results
+
+ENTRIES = [entry_1, entry_2, entry_3, entry_4, entry_5, entry_6, entry_7, entry_8, entry_9, entry_10, entry_11]
 
 def timed(fn):
     t = time.perf_counter(); res = fn(); return res, time.perf_counter() - t

@@ -24,7 +24,7 @@ def tab(g):
         if r[2]==g: L.append(f"| {r[0]} | {r[1]} | {r[3]} | `{r[4]}` | {r[5]} |")
     return "\n".join(L)
 tot={g:sum(c[(g,d)] for d in D) for g in G}
-md=f"""# DRAFT · Known vs yours: a running tally for Affine Composition Theory
+md=f"""# DRAFT · Known vs yours: a running tally for Root Composition Theory
 
 *DRAFT, started Nov 28 2026. Brennan's ask (Nov 28): "we'll just have to keep a running tally". Built from the Nov 27
 prior-art audit (`../../prior-art-audit/`, 73 claims, about 110 searches) plus the newer write-ups' own "known vs ours"

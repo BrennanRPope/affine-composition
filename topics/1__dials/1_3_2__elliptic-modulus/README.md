@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (⊕, fused, rung, wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 26 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra (repo: affine-composition).
+**Nov 26 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra (repo: root-composition).
 Asked for by Brennan (timeline, Nov 26, voice): work on the elliptic functions lead reopened in
 [`closed-leads-fresh-look/`](../../9__reviews/9_3_3__closed-leads-fresh-look/) (F3), and "just explore … try out the model and maybe see if anything comes of it that looks promising as a feature … of the model", "that might be useful in other areas".
 So this page plays with the model one parameter off the plane dial and reports what came out, each finding judged on its own.

@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (fused, rung) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 26 2026.** Part of Affine Composition Theory (repo: affine-composition).
+**Nov 26 2026.** Part of Root Composition Theory (repo: root-composition).
 Asked for by Brennan (his "Yes." to mapping Q#'s operation forms onto our shapes). Ideas from the voice call, tested
 here as hypotheses: single-qubit operations live on the 3-sphere S³, Adjoint is the "mirror point", and Controlled
 acts on one Hopf fiber.
@@ -379,4 +379,4 @@ The other checks compare exact identities and already agree to about 1e-15, so p
 - Microsoft, Q# language documentation: functors Adjoint and Controlled, specializations `adjoint invert`, `adjoint self`, `controlled distribute`.
 
 Page: [index.html](index.html) (slug e7fc20f4-1f9e-4a5e-bdfa-fffe89815177, version 1795656952-2106).
-Not yet pushed to the repo (BrennanRPope/affine-composition): the repo thread does that.
+Not yet pushed to the repo (BrennanRPope/root-composition): the repo thread does that.

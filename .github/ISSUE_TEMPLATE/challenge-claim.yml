@@ -1,0 +1,42 @@
+name: Challenge a claim
+description: One of the core claims in docs/CLAIMS.md looks false, overstated, mislabeled or already known.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The theory stands on the rows of [docs/CLAIMS.md](https://github.com/BrennanRPope/root-composition/blob/main/docs/CLAIMS.md), so a challenge to one of them is the most useful report there is. Each row names its Lean theorems and checks; pointing at the one that fails helps most.
+  - type: input
+    id: claim
+    attributes:
+      label: Which claim
+      description: The claim id from docs/CLAIMS.md.
+      placeholder: C21
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What fails
+      options:
+        - The claim is false
+        - The Lean theorem doesn't say what the claim says
+        - The check is too weak to support it
+        - The evidence label is too strong (proven, checked, hypothesis)
+        - It is marked new or reframing but is already known
+        - It depends on a claim that fails
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What the claim says, and what you think is true instead.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A counterexample, a source (author, year, where it appeared), or what you ran and what it printed. Paste output in a code block.

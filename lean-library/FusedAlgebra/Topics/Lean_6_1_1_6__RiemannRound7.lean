@@ -1,5 +1,5 @@
 /-
-  Affine Composition Theory (built on Fused Hyperoperation Algebra):
+  Root Composition Theory (built on Fused Hyperoperation Algebra):
   the Riemann hypothesis, seventh look: the quantum toolkit, and the hypothesis on solved shapes
   (DRAFT, Nov 26 2026).
   Core Lean 4 only (no mathlib). Imports FusedAlgebra.Lean_0_1__Base.

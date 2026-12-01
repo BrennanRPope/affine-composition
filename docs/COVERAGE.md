@@ -7,8 +7,8 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 ## The numbers
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
-- **39 columns** in the map: 10 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (40 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 23 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **40 columns** in the map: 11 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
+- **Claims (42 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 25 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the law down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (23):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (25):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -42,6 +42,8 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C36 (branch 4): Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights …
 - C37 (branch 4): In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made …
 - C38 (branch 6): On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path …
+- C40 (branch 1): Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at …
+- C41 (branch 1): The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = …
 - C42 (branch 4): The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
@@ -50,7 +52,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 
 | Piece | What it is | Claims | Examples using it |
 |---|---|---|---|
-| `law` | the law a ∘ₖ b = a + b + k·ab | C01 | G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, J2, J5, S3 |
+| `law` | the law a ∘ₖ b = a + b + k·ab | C01 | G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, J2, J5, S3 |
 | `identity` | 0 does nothing (the identity) | C01 | G1, G3, J2, J5 |
 | `commute` | order doesn't matter on one dial | C01 | G7, J2 |
 | `assoc` | grouping doesn't matter | C01 | G8, J2, S9 |
@@ -63,7 +65,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | `twodials` | two dials don't commute: gap b₁b₂(k₁ − k₂) | C06 | G9 |
 | `plane` | the two-dial law (a + b + k·ab)/(1 − d·ab) | C07 C10 | G5 |
 | `levels` | the law on matrices, quaternions, tensors | C23 | G7 |
-| `power` | repeating the law: its power, the first rung up | C08 | G2, G3, G10, J5 |
+| `power` | repeating the law: its power, the first rung up | C08 | G2, G3, G10, G11, J5 |
 | `jets` | the step-k jet (ε² = k·ε) and the law as a time step | C33 C34 C39 | J2, J3, J4, J5, J6, J7, J8, J9, J11, J12, S2, S3, S4, S5, S7, S9, S11, T1, T2, T3, T4, T6, T7, T8, T9, T10 |
 | `write` | the write rule next = last ∘ₖ old | C27 C28 C29 | G10, J5, J10*, J13*, T5* |
 
@@ -83,6 +85,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | G8 | 8. Averaging | law, assoc |
 | G9 | 9. Temperature scales as y = mx + b: Celsius to Fahrenheit is the law at k = 1/40 | law, lift, wayback, line, twodials |
 | G10 | 10. Fibonacci, and the sequence 2^F, written by the law | law, flat, power, write |
+| G11 | 11. Compounding more often closes on e, k = 1 | law, power |
 | J2 | Step 2: the number (a jet), and its corner (checks J1a, J1b, J1c, J2c, J2d, J3a, J3b, J3c) | law, identity, commute, assoc, flat, jets |
 | J3 | Step 3: the rate, the sum back, and the power rule made exact (checks J2a, J2b) | jets |
 | J4 | Step 4: dividing, and the wall (checks J4a, J4b, J4c, J5) | flat, wall, wayback, jets |
@@ -156,6 +159,8 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C37 | beyond the core pieces | (none) |
 | C38 | beyond the core pieces | (none) |
 | C39 | worked | jets |
+| C40 | beyond the core pieces | (none) |
+| C41 | beyond the core pieces | (none) |
 | C42 | beyond the core pieces | (none) |
 
 ## How it reads the examples

@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Questions and ideas
+    url: https://github.com/BrennanRPope/root-composition/discussions
+    about: Ask about the math or the write-ups, or float an idea, in Discussions.
   - name: Setup and running the checks
-    url: https://github.com/BrennanRPope/affine-composition/blob/main/docs/SETUP.md
+    url: https://github.com/BrennanRPope/root-composition/blob/main/docs/SETUP.md
     about: Install the Python packages and Lean, and run the checks the way CI does.
   - name: How to contribute
-    url: https://github.com/BrennanRPope/affine-composition/blob/main/CONTRIBUTING.md
-    about: What a change needs, what DRAFT means, and how to add a topic.
+    url: https://github.com/BrennanRPope/root-composition/blob/main/CONTRIBUTING.md
+    about: What a change needs, what the status marks mean, and how to add a topic.
