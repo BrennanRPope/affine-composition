@@ -134,7 +134,7 @@ Background only: DNA supercoiling is the classic biological use of Lk = Tw + Wr 
 
 ## What could still be new for the suspect
 
-Each of these is a claim about the one model (two-component abelian Higgs read as the law's coils). They are
+Each of these is a claim about the one model (two-component abelian Higgs read as the operation's coils). They are
 "could be new", not "is new", and each item is uncertain.
 
 1. **A massless, sign-blind pull from inside the model.** Known physics says the width field is massive (Yukawa),

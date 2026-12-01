@@ -412,7 +412,7 @@ theorem chain3_disc [LinearOrder R] [IsStrictOrderedRing R] (a b : R) (ha0 : 0 â
 
 /-! ### Wick rotation is a change of units by `i` -/
 
-/-- The law at `(k, q)` read in units `i * a` is the law at `(i * k, i ^ 2 * q)`: this is the
+/-- The operation at `(k, q)` read in units `i * a` is the operation at `(i * k, i ^ 2 * q)`: this is the
 numerator, which holds for every `i`. -/
 theorem wick_num (i k a b : R) :
     i * a + i * b + k * (i * a) * (i * b) = i * (a + b + (i * k) * a * b) := by ring

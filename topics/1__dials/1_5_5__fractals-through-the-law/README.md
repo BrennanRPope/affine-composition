@@ -1,4 +1,4 @@
-# Fractals through the law: where they collapse, what they need, and the bridges to chaos and turbulence
+# Fractals through the operation: where they collapse, what they need, and the bridges to chaos and turbulence
 
 **Tree [1.5.5-O](../../../docs/TREE.md)** · open · 1 Dials › 1.5 Size r, zoom and fractal dials · also at 1.6 (chaos), 6.2 (Navier–Stokes), 1.9 (random-to-order)
 
@@ -36,7 +36,7 @@ Four bridges come out of the same picture, all onto known math:
 1. **Chaos:** a chaotic map is the same words read forwards. Its Lyapunov exponent is the average log of the lift, its
    entropy counts distinct walls, and **dimension = entropy ÷ Lyapunov**. Shared walls give entropy 0, which is the
    collapse again.
-2. **Mandelbrot:** not reached by the law's maps (they're straight lines), but reached by the law composed with itself:
+2. **Mandelbrot:** not reached by the operation's maps (they're straight lines), but reached by the operation composed with itself:
    x ↦ (x ∘ₖ x) + shift, **started at the wall**, which is exactly the critical point of self-composition.
 3. **Turbulence:** an energy cascade's multipliers are lifts, so a cascade path is a law chain. The p-model (p = 0.7)
    reproduces the measured turbulence exponents to within 0.02 of She–Leveque, a **dead eddy is the wall** (it absorbs:
@@ -45,15 +45,15 @@ Four bridges come out of the same picture, all onto known math:
    sum of bumps on the walls with **1/temperature growing like (1/slope)^(2n)**. The iteration count is the log of a
    real inverse temperature, but it is a different temperature from the vortex page's Onsager dial.
 
-**Is it a lead?** As new mathematics, no: everything here is classical once said in the law's words. As a bound on the
-law it's useful and sharp: **the law at one k is the set of maps that fix one point**, so fractals, chaos and cascade
+**Is it a lead?** As new mathematics, no: everything here is classical once said in the operation's words. As a bound on the
+law it's useful and sharp: **the operation at one k is the set of maps that fix one point**, so fractals, chaos and cascade
 geometry all need the dial to vary from map to map. That is the main sharpening this page proposes. The turbulence tie is
 a bridge to cascade models, not anything about Navier–Stokes itself.
 
 ## How we got here, in order
 
 1. **Looked first.** The repo already had fractal pages: [fractal dials](../1_5_4__fractal-dials/README.md) (which
-   fractal dials the law has), [zoom dial](../1_5_2__zoom-dial/README.md) (dimension at the wall, Moran's equation),
+   fractal dials the operation has), [zoom dial](../1_5_2__zoom-dial/README.md) (dimension at the wall, Moran's equation),
    [chaos as self-composition](../1_6_4__chaos-composition/README.md) (shared centres kill entropy), and the
    [union fractal](../1_1_5__new-ties/README.md) (law maps in different boxes). This page builds on them.
 2. **The worry: one k collapses.** Checked. It does, at every level we tried.
@@ -61,15 +61,15 @@ a bridge to cascade models, not anything about Navier–Stokes itself.
 4. **The address system and the k dial.** Walls are the addresses; the set moves smoothly with k, its dimension doesn't.
 5. **Escape-time fractals.** Not the maps; self-composition from the wall.
 6. **Chaos.** Same words, read forwards; dimension = entropy ÷ Lyapunov.
-7. **Turbulence.** Cascades compose by the law; the wall is a dead eddy.
+7. **Turbulence.** Cascades compose by the operation; the wall is a dead eddy.
 8. **Brennan's idea: iteration as a random-to-order dial.** Real Gibbs form; not the Onsager dial.
-9. **What it says about the law, and what's open.**
+9. **What it says about the operation, and what's open.**
 
 ## Step 1. Looking before building
 
 Four pages already touch fractals. They count (dimension, weights, entropy) and they used maps with different centres
 without asking why that was needed. Nothing asked the plain question first: what does a fractal look like if you only
-use the law's own maps at one setting of k? That is where this page starts.
+use the operation's own maps at one setting of k? That is where this page starts.
 
 ## Step 2. The worry: one k collapses to the wall
 
@@ -90,7 +90,7 @@ We tried to escape it at each level the levels work opened:
 | complex numbers | rotation plus scale at a complex k | one point, −1/k (A3) |
 | 2×2 matrices, order matters | A ∘_K X = A + X + A·K·X with a matrix dial K | one point, −K⁻¹ (A4), though the maps don't commute (A5) |
 
-**Kept as a bound on the law:** non-commuting values don't rescue it. What matters is not order but that one law has one
+**Kept as a bound on the operation:** non-commuting values don't rescue it. What matters is not order but that one law has one
 wall and every element fixes it. This is the "shared centre" rule from the chaos page, now seen as the reason a single
 law has no fractal.
 
@@ -98,7 +98,7 @@ law has no fractal.
 
 Turn it around. Any straight-line map y = m·x + b with b ≠ 0 is a law element, at exactly one dial k = (m − 1)/b, and
 its wall −1/k is the map's fixed point b/(1 − m) (B1, B2). (A pure shrink about 0 is the limit k → ∞, wall at 0; a pure
-shift is k = 0, wall at infinity.) So **the law at one k is exactly the set of maps that fix the point −1/k**, and the
+shift is k = 0, wall at infinity.) So **the operation at one k is exactly the set of maps that fix the point −1/k**, and the
 whole family of laws is the whole affine group. A fractal needs maps from at least two of these laws.
 
 - **Two walls on the line** (at 1 and 2, so k = −1 and k = −½), slope ⅓: the Cantor set, dimension log 2/log 3 (B3).
@@ -106,7 +106,7 @@ whole family of laws is the whole affine group. A fractal needs maps from at lea
   (dimension log 3/log 2, B4); complex slopes give the Heighway dragon and the Koch curve.
 - **Barnsley's fern** is the miss that teaches. Three of its four slopes are not complex numbers: they shear and
   squash (B5). Each map still has one wall, p = (I − M)⁻¹b (B6), so the fern needs **matrix slopes around point walls**.
-  The law's own matrix level doesn't give that (Step 2: one matrix dial still has one wall), so this is a real extra.
+  The operation's own matrix level doesn't give that (Step 2: one matrix dial still has one wall), so this is a real extra.
 
 ![The zoo: dragon, Koch, fern, with each map's wall](figures/4-the-zoo.png)
 
@@ -115,7 +115,7 @@ whole family of laws is the whole affine group. A fractal needs maps from at lea
 ## Step 4. The address system and the k dial
 
 The voice assistant on the call put it well: "every point on the fractal is a long stack of composed maps, so the
-composition rule is the fractal's address system." The test is what an address *is* in the law's terms.
+composition rule is the fractal's address system." The test is what an address *is* in the operation's terms.
 
 - **A word is one map with one wall.** Composing two maps gives a map whose wall is a weighted average of the two walls,
   with weights (1 − m₁)/(1 − m₁m₂) and m₁(1 − m₂)/(1 − m₁m₂), which add to 1 (C1).
@@ -143,10 +143,10 @@ the fractal.
 
 ## Step 5. Escape-time fractals (Mandelbrot)
 
-The Mandelbrot set comes from z ↦ z² + c, which is not a straight line, so **the law's maps can't reach it.** Said
+The Mandelbrot set comes from z ↦ z² + c, which is not a straight line, so **the operation's maps can't reach it.** Said
 plainly: no set of maps a ∘ₖ x builds it.
 
-The law reaches it another way, through self-composition. In lift units w = 1 + k·x, x ∘ₖ x is w² (the chaos page's
+The operation reaches it another way, through self-composition. In lift units w = 1 + k·x, x ∘ₖ x is w² (the chaos page's
 `quadratic_lift`). And the derivative of x ∘ₖ x is 2(1 + k·x), zero exactly at the wall (D1). So:
 
 > **The Mandelbrot set is: iterate "compose with yourself, then shift", starting at the wall.** The wall is the critical
@@ -159,10 +159,10 @@ the picture by 1/k; at k = 0 self-composition is just 2x and there is no fractal
 
 *Figure 5. Same set at k = 1 and k = 0.4: the dial is a zoom, nothing more.*
 
-**Round 2 ([1.5.5.1](1_5_5_1__mandelbrot/README.md)).** The "then shift" above is a shift by plain addition, the law at
+**Round 2 ([1.5.5.1](1_5_5_1__mandelbrot/README.md)).** The "then shift" above is a shift by plain addition, the operation at
 dial 0, so this already used two dials. Giving the shift its own dial k′ makes the step exactly u ↦ u² + c with
 c = (k − k′)s(1 + k′s): the set comes from the dial difference, and one dial for both moves gives nothing. Centres,
-bulbs and escape all read through the law there; the boundary does not.
+bulbs and escape all read through the operation there; the boundary does not.
 
 ## Step 6. Chaos: the same words, read forwards
 
@@ -179,7 +179,7 @@ repeller).
   So the walls set the top (entropy), the lifts set the bottom (Lyapunov), and a shared wall gives dimension 0: the
   collapse of Step 2, from the other side.
 
-For a curved map like the logistic family, the law reaches it only through its local slope: the slope of
+For a curved map like the logistic family, the operation reaches it only through its local slope: the slope of
 x ↦ (x ∘ₖ x) + shift at x is 2 × lift(x). Averaging log of that gives log 2 at the fully chaotic setting (E5). Where an
 orbit runs through the wall, the slope is 0 and the exponent drops to −∞: those are the superstable orbits (E6).
 
@@ -191,16 +191,16 @@ spikes to −∞ are orbits that pass through the wall.*
 **|slope| crossing 1.** Below 1 a map shrinks: run forwards it settles (no chaos), run backwards it is a fractal map.
 Above 1 the reverse. Slope 1 is the identity (a = 0) and slope −1 is the circle inverse (a = −2/k); slope 0 is the wall.
 
-## Step 7. Turbulence: the cascade composes by the law
+## Step 7. Turbulence: the cascade composes by the operation
 
 Richardson's picture (1922): big eddies break into smaller ones, handing on energy. Models of that make the dissipation
 in a small eddy a **product of random multipliers**, one per step down (Kolmogorov 1962; Meneveau and Sreenivasan
 1987). A multiplier W is a lift: W = 1 + k·a. So **a path down the cascade is a law chain**, and its flux is the lift of
-the law-composed element (F1). Order doesn't matter, as it shouldn't.
+the operation-composed element (F1). Order doesn't matter, as it shouldn't.
 
 - **The p-model.** Each eddy splits its flux 1.4 : 0.6 (p = 0.7). Its exponents ζ_q come within 0.02 of She–Leveque's
   formula for q = 1 to 8, with ζ₃ = 1 exactly (F2), and its intermittency is μ = 0.214, inside the measured 0.2 to 0.25
-  (F3). That match is Meneveau and Sreenivasan's; what the law adds is the reading, not the fit.
+  (F3). That match is Meneveau and Sreenivasan's; what the operation adds is the reading, not the fit.
 - **The wall is a dead eddy.** A multiplier of 0 is a = −1/k, and it absorbs: anything composed with it stays dead (F4).
   That is the β-model (Frisch, Sulem and Nelkin 1978), where only some children of each eddy stay active.
 - **3D.** Put walls at 7 of a cube's 8 corners, slope ½, one scalar law per coordinate. The active set has dimension
@@ -213,7 +213,7 @@ the law-composed element (F1). Order doesn't matter, as it shouldn't.
 p-model. Right: the 3D active set.*
 
 **What this is and isn't.** The weights of a cascade need only one k (they're numbers that multiply). The geometry,
-where the active eddies sit, needs many walls, as in Step 3. So a cascade is the law twice: one k for the weights, many
+where the active eddies sit, needs many walls, as in Step 3. So a cascade is the operation twice: one k for the weights, many
 walls for the shape. **It does not touch the Navier–Stokes equations themselves.** Cascade models are fitted
 descriptions of turbulence, and matching one is a bridge, not a result about NS. It links to the repo's NS pages
 ([two flat flows](../../6__big-problems/6_2_4__ns-two-planes/README.md),
@@ -245,18 +245,18 @@ like the [vortex page](../1_9__vortex-temperature/README.md)'s dial from randomn
 
 *Figure 8. Left: the cloud after 0, 1, 2, 3, 5 and 8 steps. Right: entropy at fixed resolution.*
 
-## Step 9. What it says about the law, and what's open
+## Step 9. What it says about the operation, and what's open
 
-**Candidate sharpenings** (each is a place where the law needed something extra to fit; none is adopted here):
+**Candidate sharpenings** (each is a place where the operation needed something extra to fit; none is adopted here):
 
 1. **A field of walls.** Let k vary from map to map (a wall per map). This is the one extra every fractal, every chaotic
    map and every cascade's geometry needed. It is already implicit in the union fractal and the chaos page; this page
    says it is the minimum.
-2. **Matrix slopes around point walls.** Needed for the fern and any shear. The law's matrix level (one matrix dial)
+2. **Matrix slopes around point walls.** Needed for the fern and any shear. The operation's matrix level (one matrix dial)
    doesn't supply it, because it still has one wall.
 3. **Self-composition as a second move.** Escape-time fractals and the logistic map use x ∘ₖ x, not the maps a ∘ₖ x.
-   The law has both moves; fractals of the second kind use the other one.
-4. **Randomness.** The chaos game and cascades pick maps at random. The law composes whatever is picked; the picking is
+   The operation has both moves; fractals of the second kind use the other one.
+4. **Randomness.** The chaos game and cascades pick maps at random. The operation composes whatever is picked; the picking is
    outside it.
 
 **Misses, kept:** non-commuting values alone don't help (Step 2); the k dial sets no cascade scale (Step 7); no single
@@ -288,12 +288,12 @@ fractional step for a whole fractal (Step 8); iteration isn't the Onsager dial (
 |---|---|
 | A set of shrinking maps has one attractor; fixed points of compositions are dense in it | Known: Hutchinson 1981; Barnsley, *Fractals Everywhere* (1988) |
 | Every law element fixes the wall, so one k gives a one-point attractor (any level tried) | Known algebra (the wall absorbs; in `Base.lean`); the fractal reading is ours |
-| The law at one k = the maps fixing one point; k = (m − 1)/b; all laws = the affine group | Known group theory; the dial reading is ours (it matches the levels and m/b work) |
+| The operation at one k = the maps fixing one point; k = (m − 1)/b; all laws = the affine group | Known group theory; the dial reading is ours (it matches the levels and m/b work) |
 | Composite wall = weighted average of walls | Known (fixed point of a composed affine map) |
 | Shape continuous in k, dimension jumps at k₁ = k₂ | Known (continuity of attractors; similarity dimension) |
 | Mandelbrot = self-composition from the wall; wall = critical point | Known (Douady and Hubbard 1982) in our coordinates; reading ours |
 | Dimension = entropy ÷ Lyapunov | Known: Manning 1981, Young 1982 |
-| Cascade multipliers compose by the law; p-model fits ζ_q | Known: Kolmogorov 1962, Meneveau and Sreenivasan 1987, She and Leveque 1994; reading ours |
+| Cascade multipliers compose by the operation; p-model fits ζ_q | Known: Kolmogorov 1962, Meneveau and Sreenivasan 1987, She and Leveque 1994; reading ours |
 | Dead eddy = wall (β-model) | Known model (Frisch, Sulem and Nelkin 1978); the wall reading is ours |
 | n-step chaos-game cloud is an exact Gibbs sum with β_n = β₀/m^(2n) | Elementary (affine maps keep Gaussians); stating it as a temperature dial is ours |
 

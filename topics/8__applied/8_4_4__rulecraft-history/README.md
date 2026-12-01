@@ -18,7 +18,7 @@ the thermostat. The old closure (`rulecraft/`) said "percent reforms on one quan
 "one-dimensional circle operation is flat" (called mult-add then). Brennan asked for a new kind of pass: play with the model and see what falls out.
 
 **The short version.** On a 0-to-1 slider every rule is exactly two numbers, a **strength** and a **target**. Rules with
-the same target fuse by our law at k = −1. Rules with different targets do not commute, and playing with that gives six
+the same target fuse by our operation at k = −1. Rules with different targets do not commute, and playing with that gives six
 clean results. Four are the ones worth following:
 
 1. **Order never changes how much the rules pull, only who gets the pull** (the split is stick-breaking).
@@ -45,12 +45,12 @@ width. (c) Two rules with the same target combine to strength a + b − ab.
 - A stretch-and-shift map x ↦ Ax + C with 0 < A < 1 that keeps a 0-to-1 slider inside 0 to 1 always has its centre
   inside the slider (H1, H1b). So F2's "stretch and shift" is, on a slider, exactly **x ↦ (1 − λ)x + λt**: strength
   λ = 1 − A, target t = the centre. Nothing is lost by writing every Rulecraft rule this way.
-- **Same target: strengths fuse by a ∘₋₁ b = a + b − ab** (H2). This is our law at k = −1, and x ⊕ c at k = −1 *is* the
-  nudge toward 1 with strength c (H17). The law's own logarithm, −ln(1 − λ), is a "dose" that simply adds.
+- **Same target: strengths fuse by a ∘₋₁ b = a + b − ab** (H2). This is our operation at k = −1, and x ⊕ c at k = −1 *is* the
+  nudge toward 1 with strength c (H17). The operation's own logarithm, −ln(1 − λ), is a "dose" that simply adds.
 - Full strength (λ = 1, "set it to t") is the absorbing element of ∘₋₁: anything fused with it stays at full strength.
   It is the old page's event horizon, seen from the k = −1 side.
 - **Already known vs new here.** Convex combinations and their composition are known. Ours: that every slider rule takes this
-  form, and that the same-target family is our law at k = −1, the dial value of `named-functions/` (stick-breaking),
+  form, and that the same-target family is our operation at k = −1, the dial value of `named-functions/` (stick-breaking),
   `bridge-survey/` and the holographic entropy cone.
 
 ## 2. Order changes the split, never the total

@@ -192,7 +192,7 @@ theorem sphere_hold_leftover : (-2 : ℝ) + 8 / 9 = -10 / 9 := by norm_num
 /-- Strength against the vacuum-energy size: α ∝ s^(−10/3) and s ∝ K^(1/5) give α ∝ K^(−2/3). -/
 theorem sphere_strength_exponent : (-10 / 3 : ℝ) * (1 / 5) = -2 / 3 := by norm_num
 
-/-! ### Part O: does our law pick one winding on the hidden sphere? -/
+/-! ### Part O: does our operation pick one winding on the hidden sphere? -/
 
 /-- The circle wrapped n times on the sphere gives curvature R = (16ρ² − a²n²)/(8ρ⁴). Check: n = 1, ρ = a/2 is the round
 3-sphere, where the numerator 3a² over 8(a/2)⁴ = a⁴/2 gives 6/a². -/
@@ -251,7 +251,7 @@ theorem hold_stable (u : ℝ) (hu : 3 / 4 < u) : 0 < 40 * u - 18 := by linarith
 
 /-! ### Part R: the hidden sphere again, with the new pieces -/
 
-/-- The law's round 3-sphere is our sphere-with-circle at u = 2 (winding 1): sin²θ = (u+1)/(u+4) = 1/2 and
+/-- The operation's round 3-sphere is our sphere-with-circle at u = 2 (winding 1): sin²θ = (u+1)/(u+4) = 1/2 and
 tan²θ = (u+1)/3 = 1, so hypercharge and the weak force are equally strong there. -/
 theorem round_sphere_angle : ((2 : ℚ) + 1) / (2 + 4) = 1 / 2 ∧ ((2 : ℚ) + 1) / 3 = 1 := by norm_num
 

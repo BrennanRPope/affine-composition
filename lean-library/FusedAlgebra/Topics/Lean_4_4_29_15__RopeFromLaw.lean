@@ -1,5 +1,5 @@
 /-
-  4.4.29.15 What the law gives the rope: the exact pieces, proved
+  4.4.29.15 What the operation gives the rope: the exact pieces, proved
   ===============================================================
 
   Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md and its
@@ -8,19 +8,19 @@
   The suspect rope (4.4.29.13) borrowed three pieces: a second coil, a turn on every link, and two stiffness
   values. What is proved here about where the first two come from:
 
-    1. The link turn (the gauge principle, Weyl 1929). The law composes by multiplying 1 + k·a (`circK_lift`,
+    1. The link turn (the gauge principle, Weyl 1929). The operation composes by multiplying 1 + k·a (`circK_lift`,
        Base). Let every point re-zero its own turn, multiplying its coil X by its own g. Comparing two
        neighbours then needs a link element L that re-zeros as g_x · L · g_y⁻¹: the comparison L·Y − X just
        picks up the factor g_x (`link_covariant`). Without a link the comparison Y − X is broken
        (`no_link_breaks`, a half turn at one point only).
-    2. The second coil (the law on quaternions, Hamilton 1843). Write a quaternion as a pair of the law's
+    2. The second coil (the operation on quaternions, Hamilton 1843). Write a quaternion as a pair of the operation's
        coils, q = z₁ + z₂·j (Cayley–Dickson). A turn applied from the left turns both coils by the same
        amount (`left_turn_shared`): two coils with one shared turn and equal charge, which is the rope's
        structure. From the right, the second coil turns the other way (`right_turn_opposite`), the (1, −1)
        labelling. The width |z₁|² + |z₂|² is kept by a shared turn (`shared_turn_keeps_width`) and by the
        swap q ↦ q·j that exchanges the coils (`right_j_swaps`, `swap_keeps_width`): so a width cost made
        from the quaternion gives both coils the same stiffness. The rope's two different stiffness values are
-       therefore not given by the law; they stay borrowed.
+       therefore not given by the operation; they stay borrowed.
 -/
 import FusedAlgebra.Lean_0_1__Base
 

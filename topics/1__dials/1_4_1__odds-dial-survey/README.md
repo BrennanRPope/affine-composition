@@ -26,8 +26,8 @@ With every other dial held still and only the odds turned, the 65 law groups sor
 - **18 groups slide into another proved law.** In every one the carrying formula is exact and checked along the whole
   dial. All 18 run through mathematics that is already in print.
 - **3 groups are the odds dial itself**: the dialled power set, the corner expansion, and the union rule on odds.
-- **44 groups don't slide.** In most, t is only the argument the law composes, so the law holds at every t and nothing
-  moves (the core law, Bliss, barrier odds, Hamacher). The rest live on other dials.
+- **44 groups don't slide.** In most, t is only the argument the operation composes, so the operation holds at every t and nothing
+  moves (the core operation, Bliss, barrier odds, Hamacher). The rest live on other dials.
 - **No group is "plausible", "partly" or a disguise.** The odds dial is simple: every law it touches is either exact
   at every t or a straight line in it.
 
@@ -79,7 +79,7 @@ complement's mirror point), t → ∞ (forced). 1/φ is marked only to show it i
 For each group I read its Lean module and page, asked whether a per-element weight appears in its statements, and if so
 turned it in two ways: **(a) uniformly**, every element at the same t, and **(b) one element alone**, the others held
 fixed. A group **slides** when both ends are proved laws (a Lean theorem or a checked page) and the quantity that carries
-one to the other is exact along the whole dial and checked. When t is only the input the law composes (the law holds the
+one to the other is exact along the whole dial and checked. When t is only the input the operation composes (the operation holds the
 same at every t), the verdict is **no**: nothing is carried anywhere.
 
 | Candidate | Uniform turn | One element alone |
@@ -295,7 +295,7 @@ that hold only strictly between the proved stops 0, 1 and ∞. Three settings ca
 *Figure 12. Log odds against chance. The complement is the mirror log t → −log t (dotted). Five proved laws have their
 special point on the mirror line; the boson wall sits there for another reason.*
 
-- **The law.** The complement t ↔ 1/t has exactly one positive fixed point (`PowersetDials.compl_fixed_dial`; check N1a).
+- **The operation.** The complement t ↔ 1/t has exactly one positive fixed point (`PowersetDials.compl_fixed_dial`; check N1a).
   Every law on the odds dial that respects the complement must have its symmetric point at t = 1: chance ½; a likelihood
   ratio of 1 changes nothing; maximum entropy; a fermion level half full (a level and its hole swap t and 1/t); the RT
   switch X = 1 (the swap x ↔ 1 − x exchanges the two RT surfaces); the real point of the Lee–Yang circle (spin flip;
@@ -314,7 +314,7 @@ special point on the mirror line; the boson wall sits there for another reason.*
 of A with B₁, with B₂, and with the glued B₁B₂. Right: I₃. In the shaded band A shares nothing with B₁ or B₂ alone, yet
 I₃ < 0, because the glued odds X₁ ∘₁ X₂ has passed 1.*
 
-- **The law.** Take X₁, X₂ ≤ 1, so A shares no mutual information with B₁ or with B₂. Then I₃ = −(c/3) log⁺(X₁ ∘₁ X₂),
+- **The operation.** Take X₁, X₂ ≤ 1, so A shares no mutual information with B₁ or with B₂. Then I₃ = −(c/3) log⁺(X₁ ∘₁ X₂),
   which is negative exactly when (1 + X₁)(1 + X₂) > 2, that is when X₂ > (1 − X₁)/(1 + X₁). That curve is the partner
   curve of `fractional-powerset-dials/` (two dials that join to the full power set). For equal neighbours it gives
   X > √2 − 1, the union half (`PowersetDials.half_dial`, `partner_fixed_iff`), the same number as the lens fixed point

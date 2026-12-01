@@ -1,5 +1,5 @@
 /-
-  Fused Hyperoperation Algebra: how the law shapes stand on each other.
+  Fused Hyperoperation Algebra: how the operation shapes stand on each other.
   Core Lean 4.37.0-rc1, no mathlib, no `sorry`. Imports Base only.
   Intended library path: FusedAlgebra/Topics/Lean_2_2_8__ShapeDependencies.lean (after Landscape).
 
@@ -12,11 +12,11 @@
   What is proved:
   1. Every law is addition plus a dialed corner (so addition is the root).
   2. Zooming keeps the sign of the discriminant (so the three shapes are real classes).
-  3. Turning by i (any i with i·i = −1) maps the law at (k, d) to the law at (i·k, −d) and flips
+  3. Turning by i (any i with i·i = −1) maps the operation at (k, d) to the operation at (i·k, −d) and flips
      the sign of the discriminant: no-wall laws are two-wall laws turned by i; the border is fixed.
      Velocity addition turns into slope addition this way.
   4. A two-wall law is the difference of its two lens factors divided by the wall gap: as the walls
-     merge the law becomes the border law (the limit that takes the circle operation's shape to addition's).
+     merge the operation becomes the border law (the limit that takes the circle operation's shape to addition's).
   5. The nodal cubic y² = x³ + x² (the torus pinched once) composes by multiplication of
      φ = (m − 1)/(m + 1), so by the circle operation in a = φ − 1; the cuspidal cubic y² = x³ (pinched twice)
      composes by addition of 1/m. Points are parametrized by the slope m of the line through the
@@ -87,7 +87,7 @@ theorem velocity_turns_to_slope (i a b : R) (hi : i * i = -1) :
 /-! ### 4. Merging two walls gives the border law -/
 
 /-- lens factors (1 − u a)(1 − u b) and (1 − v a)(1 − v b): their difference is the wall gap times
-    the law's numerator, for the law with walls 1/u and 1/v (k = −(u + v)) -/
+    the operation's numerator, for the operation with walls 1/u and 1/v (k = −(u + v)) -/
 theorem two_walls_difference (u v a b : R) :
     (1 - u * a) * (1 - u * b) - (1 - v * a) * (1 - v * b) = (v - u) * circK (-(u + v)) a b := by
   unfold circK; grind
@@ -95,7 +95,7 @@ theorem two_walls_difference (u v a b : R) :
 theorem walls_merge_disc (u v : R) : disc (-(u + v)) (u * v) = (u - v) * (u - v) := by
   unfold disc; grind
 
-/-- at u = v the law is the border law, and the lens x ↦ x/(1 − u x) makes it addition:
+/-- at u = v the operation is the border law, and the lens x ↦ x/(1 − u x) makes it addition:
     cross-multiplied form of N(a ⊕ b) = N(a) + N(b) -/
 theorem merged_is_addition (u a b : R) :
     circK (-(u + u)) a b = a * (1 - u * b) + b * (1 - u * a) := by

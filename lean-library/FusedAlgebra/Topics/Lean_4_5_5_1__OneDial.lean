@@ -16,9 +16,9 @@
        (`split_zero_divisor`).
     2. Complex sizes multiply (`complex_size`): |zw|² = |z|²|w|², written out over any
        commutative ring. Over the reals a complex lift is zero only at one point.
-    3. A quaternion dial breaks the law's grouping (`quat_law_not_grouped`): with k = i,
+    3. A quaternion dial breaks the operation's grouping (`quat_law_not_grouped`): with k = i,
        a = j, b = c = 1 the two bracketings differ (by −2j); quaternions do not commute
-       (`quat_ij_ne_ji`). So the law keeps its grouping on quaternion values only with a dial
+       (`quat_ij_ne_ji`). So the operation keeps its grouping on quaternion values only with a dial
        that commutes with everything, which is a real dial.
 
   What is not proved here: the classification of the motions that keep an axis (checked in
@@ -50,7 +50,7 @@ theorem split_law_v (k a1 a2 b1 b2 : R) :
       = circK k (a1 - a2) (b1 - b2) := by
   unfold circK; grind
 
-/-- (1 + u)(1 − u) = 0 for u² = 1: the split numbers have zero divisors, so the law's wall is a
+/-- (1 + u)(1 − u) = 0 for u² = 1: the split numbers have zero divisors, so the operation's wall is a
     pair of lines, not a point. -/
 theorem split_zero_divisor : (1 : R) * 1 + 1 * (-1) = 0 ∧ (1 : R) * (-1) + 1 * 1 = 0 :=
   ⟨by grind, by grind⟩
@@ -73,7 +73,7 @@ def qadd (p q : Int × Int × Int × Int) : Int × Int × Int × Int :=
   let (a, b, c, d) := p; let (e, f, g, h) := q
   (a + e, b + f, c + g, d + h)
 
-/-- The law with a quaternion dial: a ∘ b = a + b + (k a) b. -/
+/-- The operation with a quaternion dial: a ∘ b = a + b + (k a) b. -/
 def circQ (k a b : Int × Int × Int × Int) : Int × Int × Int × Int :=
   qadd (qadd a b) (qmul (qmul k a) b)
 
@@ -82,7 +82,7 @@ theorem quat_ij_ne_ji : qmul (0, 1, 0, 0) (0, 0, 1, 0) ≠ qmul (0, 0, 1, 0) (0,
   decide
 
 /-- With the dial k = i, a = j and b = c = 1, (a ∘ b) ∘ c = 2 + i + 2k and a ∘ (b ∘ c) = 2 + i + 2j + 2k:
-    the law does not group. -/
+    the operation does not group. -/
 theorem quat_law_not_grouped :
     circQ (0, 1, 0, 0) (circQ (0, 1, 0, 0) (0, 0, 1, 0) (1, 0, 0, 0)) (1, 0, 0, 0) = (2, 1, 0, 2) ∧
     circQ (0, 1, 0, 0) (0, 0, 1, 0) (circQ (0, 1, 0, 0) (1, 0, 0, 0) (1, 0, 0, 0)) = (2, 1, 2, 2) := by

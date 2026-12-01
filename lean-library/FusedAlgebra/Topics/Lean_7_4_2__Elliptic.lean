@@ -50,7 +50,7 @@ theorem nodal_w (a1 a2 z w : Int) (h : w * (1 - a1 * z - a2 * z * z) = z * z * z
 
 /-! ### 2. Smoothing the node: Tate's curve at q = 0 is the circle operation (called mult-add before 1.0) -/
 
-/-- with z = 1 − v (v = 1/u, Tate's parameter inverted), the law z1 + z2 − z1 z2 is v1·v2 -/
+/-- with z = 1 − v (v = 1/u, Tate's parameter inverted), the operation z1 + z2 − z1 z2 is v1·v2 -/
 theorem tate_q0_law (v1 v2 : Int) :
     (1 - v1) + (1 - v2) - (1 - v1) * (1 - v2) = 1 - v1 * v2 := by grind
 
@@ -85,7 +85,7 @@ theorem circ_curve_d :
 /-! ### 3. Connections -/
 
 /-- Ochanine's elliptic genus at ε = δ² (the nodal case): numerator a√R(b) + b√R(a) with
-    √R(x) = 1 − δx² equals (a + b)(1 − δab), so the law is (a + b)/(1 + δab): the signature at δ = 1 -/
+    √R(x) = 1 − δx² equals (a + b)(1 − δab), so the operation is (a + b)/(1 + δab): the signature at δ = 1 -/
 theorem ochanine_nodal_num (δ a b : Int) :
     a * (1 - δ * b * b) + b * (1 - δ * a * a) = (a + b) * (1 - δ * a * b) := by grind
 

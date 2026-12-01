@@ -1,6 +1,6 @@
-# The jet solver: one small algebra for differential equations, with the law as its step
+# The jet solver: one small algebra for differential equations, with the operation as its step
 
-**Tree [7.2.9-S](../../../docs/TREE.md)** · solid · 7 Pure-math branches › 7.2 Analysis and probability · also at 0.1 (the law) · follows [0.1.7](../../0__trunk/0_1_7__jet-fields/) (jets) and [7.2.1](../7_2_1__calculus/) (calculus)
+**Tree [7.2.9-S](../../../docs/TREE.md)** · solid · 7 Pure-math branches › 7.2 Analysis and probability · also at 0.1 (the operation) · follows [0.1.7](../../0__trunk/0_1_7__jet-fields/) (jets) and [7.2.1](../7_2_1__calculus/) (calculus)
 
 > **Names:** a **jet** here is one number that keeps every rung of a curve at a point: value, rate, rate of rate, and so
 > on (the standard meaning, Ehresmann's). A **rung** of a jet is one of those derivatives, not a hyperoperation rung of
@@ -28,13 +28,13 @@ and sums back (S). One rule, y ← y₀ + S(F(t, y)), then solves any equation y
 rung. With k > 0 that rule is the step-by-step answer (Euler's polygon); with k = 0 it is the Taylor series. Same code,
 the dial decides.
 
-**The law is the step.** One step of rate r has slope m = 1 + k·r (the lift), and on one step the relative rates of a
+**The operation is the step.** One step of rate r has slope m = 1 + k·r (the lift), and on one step the relative rates of a
 product combine by r ∘ₖ s = r + s + k·r·s. That is the discrete product rule, with the corner Δf·Δg as the k·r·s term,
 and at k = 0 it is calculus's product rule. Brennan's old div-minus inverse turns out to be the implicit (backward)
-step: its slope is the lift of the law's inverse.
+step: its slope is the lift of the operation's inverse.
 
 **What it explains that it wasn't built for.** (1) Why numerical methods go unstable: an explicit step on a decaying
-mode is stable exactly on a disc centred on the law's wall, and at the wall itself the step erases the mode. (2) Why the
+mode is stable exactly on a disc centred on the operation's wall, and at the wall itself the step erases the mode. (2) Why the
 symmetric step keeps a pendulum's energy: it is the only one of the three steps that running time backwards undoes,
 which ties straight into the time's-arrow pages. (3) Why the wave equation has a "magic" time step: at the write speed
 of [4.4.20](../../4__gravity/4_4__time-study/4_4_20__grown-helix/) the stepped answer is exact. (4) Why heat is harder
@@ -45,7 +45,7 @@ finite space step cures it, so the dial cannot be sent to 0 in every direction a
 fall to the one move with no trick at all, and checking any printed answer is one move for every problem. The ones
 built around a trick (a kink, a jump, a blow-up at an end, the Gaussian's √π) need the human step: a split, or a
 change of view. The jets then finish the job, but they do not find the change of view. For the Gaussian, the polar move
-is a change of perspective of exactly the law's kind (e^(−x²)·e^(−y²) = e^(−r²) is the lift turning adding into
+is a change of perspective of exactly the operation's kind (e^(−x²)·e^(−y²) = e^(−r²) is the lift turning adding into
 multiplying), and the jets can read off its stretch r, but nothing in them suggests making it.
 
 **How many tricks does it fold into one?** Several, honestly counted. The power rule, the product rule (with
@@ -57,10 +57,10 @@ the person. So it lifts calculus from a bag of tricks to one idea for everything
 the global, creative moves where they were.
 
 **Is it new? No.** Every piece is in print: Newton's forward differences and the calculus of finite differences, the
-falling-factorial product rule, time-scale calculus (Hilger 1988, whose p ⊕ q = p + q + μpq is the law with the step
+falling-factorial product rule, time-scale calculus (Hilger 1988, whose p ⊕ q = p + q + μpq is the operation with the step
 as dial, already noted on [7.2.1](../7_2_1__calculus/)), Taylor-mode automatic differentiation (Moore 1966), the
 adjoint and symmetric compositions of numerical integrators (Hairer, Lubich and Wanner), stability regions (Dahlquist),
-the Courant number, and Kovalevskaya's divergent series. What the page adds is one small, working toolkit where the law
+the Courant number, and Kovalevskaya's divergent series. What the page adds is one small, working toolkit where the operation
 is the step and k is the only dial, so these become one picture.
 
 **Is it a lead worth following?** As research, a modest one: the honest next question is whether the same kit, with a
@@ -70,18 +70,18 @@ right now: it is about 250 lines, it solves the equations below, and it shows it
 
 ## How it came up
 
-On a voice call (Dec 1) Brennan told the history behind the law: from high school (around 2002) he saw that finite
+On a voice call (Dec 1) Brennan told the history behind the operation: from high school (around 2002) he saw that finite
 differences of curves give the power rule geometrically, used Pascal's triangle for the nth derivative of a product,
 and had a "mult-add" operator and a "div-minus" inverse. Calculus looked to him like a fractured bag of tricks; he
 wanted one algebra, like a ring, where the operations just work, and a system people could use to solve differential
-equations. This page builds the smallest version of that on the law and tests it.
+equations. This page builds the smallest version of that on the operation and tests it.
 
 ## The steps, including the misses
 
 ### Step 1: what was already in the repo
 
 [0.1.7](../../0__trunk/0_1_7__jet-fields/) has jets as R[ε]/(ε^(n+1)) and notes that weight k means ε² = k·ε, two
-samples k apart. [7.2.1](../7_2_1__calculus/) has the discrete product rule as a corner square and identifies the law
+samples k apart. [7.2.1](../7_2_1__calculus/) has the discrete product rule as a corner square and identifies the operation
 at step h with time-scale calculus. [4.4.13](../../4__gravity/4_4__time-study/4_4_13__quantum/) has Cayley steps
 (exactly unitary), and [4.4.20](../../4__gravity/4_4__time-study/4_4_20__grown-helix/) the exact leapfrog wave at Courant
 number 1. [5.4.2](../../5__fields/5_4_2__common-pdes/) solves the linear PDEs by guessing a twist. Nothing in the repo was
@@ -102,13 +102,13 @@ two basis curves is
 where l counts the steps the two share. At k = 0 only l = 0 survives (the plain Cauchy product); at k > 0 the extra
 terms are the corners, each paid for with one power of k. At order 1 this is ε² = k·ε (J1c, Lean `eps_corner`).
 
-![The product rule's corner is the law](figures/2-product-rule-corner-is-the-law.png)
+![The product rule's corner is the operation](figures/2-product-rule-corner-is-the-law.png)
 
 *Figure 2. A: one step of a rectangle f × g adds two strips and a corner. B: divided by f·g·k, the strips are the two
 relative rates and the corner is k times their product: r_fg = r_f ∘ₖ r_g. As k → 0 the corner fades and the rates
 add, which is calculus.*
 
-That is where the law enters: on one step, relative rates of a product combine by the law with the step as dial
+That is where the operation enters: on one step, relative rates of a product combine by the operation with the step as dial
 (J3a, Lean `rates_by_law`), and the slope of the step, f(k)/f(0), is the lift m = 1 + k·r (J3b). Brennan's Pascal
 triangle is there too: at k = 0 the second rate of a product follows the row 1, 2, 1 (J2d), and at k > 0 the same
 rule carries the corner (J2c).
@@ -130,10 +130,10 @@ points sits on the wall. This turns up again in Step 9, where log x can't be sta
 
 ![Exponential growth: one solver, two settings](figures/3-growth-one-solver-two-settings.png)
 
-*Figure 3. A: solve(y′ = y) at step k multiplies by m = 1 + k each step, the law's power (Euler's polygon); smaller
+*Figure 3. A: solve(y′ = y) at step k multiplies by m = 1 + k each step, the operation's power (Euler's polygon); smaller
 steps hug e^t. B: at k = 0 the same code builds the Taylor jet, one rung per round.*
 
-The solver at step k gives samples (1 + kλ)^i exactly (E1a), which is the law's i-fold power of λ (E1b, the `wpow`
+The solver at step k gives samples (1 + kλ)^i exactly (E1a), which is the operation's i-fold power of λ (E1b, the `wpow`
 of the Lean base). At k = 0 it gives the rungs λ^j (E1c), and shrinking k gives e^λ with error about 1/N (E1d). This is
 the compound-interest picture already on [0.3.4](../../0__trunk/0_3_4__euler-identity/); here it falls out of the
 general solver rather than being built by hand.
@@ -150,8 +150,8 @@ At k = 0 the solver gives cos 2t's rungs 1, 0, −4, 0, 16, ... (O1). The first 
 one: the explicit step adds energy by exactly 1 + k²ω² every step (O2a), because its slope 1 + ikω has modulus above 1
 (O2b). Geometrically, each step walks along the tangent and lands outside the circle.
 
-Two repairs come straight from the law. The implicit step y(t) = y(t + k) − kλ·y(t + k) has slope 1/(1 − kλ), and
-that is the lift of the law's inverse of −λ (O4b, Lean `backward_is_law_inverse`): Brennan's div-minus is backward
+Two repairs come straight from the axioms. The implicit step y(t) = y(t + k) − kλ·y(t + k) has slope 1/(1 − kλ), and
+that is the lift of the operation's inverse of −λ (O4b, Lean `backward_is_law_inverse`): Brennan's div-minus is backward
 Euler. It spirals in instead (O2c). Half a step forward then half a step back keeps |m| = 1 (O2d), and with exact
 rationals the energy stays exactly 1 (O3); after a full turn it lands within 0.004 of the true point while the explicit
 run has drifted to radius 1.48 (O5).
@@ -182,7 +182,7 @@ Symmetric steps solve it at second order: halving h and k cuts the error by abou
 0: it sits on the wall and the step erases it. Past k = h²/2 it drops below −1 and the run blows up. The symmetric step
 never leaves (−1, 1). B: as a function of kλ, the explicit step is stable on a disc centred on the wall kλ = −1.*
 
-This is the explaining-something-it-wasn't-built-for moment. The law has a wall, the slope m = 0 where a move forgets
+This is the explaining-something-it-wasn't-built-for moment. The operation has a wall, the slope m = 0 where a move forgets
 everything. For an explicit step that is kλ = −1, and the textbook stability disc |1 + kλ| ≤ 1 is the disc centred on
 it (H3a, H3b). Stability is staying within one step of the wall's mirror image; at the wall itself information is lost.
 The symmetric step's lift (1 + kλ/2)/(1 − kλ/2) stays strictly inside for every decay rate (H3c), which is why it is
@@ -201,7 +201,7 @@ The time jet of u_t = u_xx is u_t's rungs = the space rungs taken twice as often
 space rungs of 1/(1 + x²): (−1)^j (2j)! (H4a). So the Taylor coefficients in t are (2j)!/j!, and the time jet has
 radius 0 (H4b): Kovalevskaya's 1874 example, the classic case where a power series solution of a PDE fails. With any
 finite space step h every rate is at most 4/h² in size (H4c), and the time jet converges. Kept as a bound on the tool
-and on the law: the k → 0 limit cannot be taken in every direction at once for a parabolic equation.
+and on the operation: the k → 0 limit cannot be taken in every direction at once for a parabolic equation.
 
 ### Step 10: the wave equation at the write speed
 
@@ -240,7 +240,7 @@ round, as numbered there):
 why it is √π. The classic route squares the integral and turns to polar coordinates: e^(−x²)·e^(−y²) = e^(−(x² + y²)),
 then rings of radius r and width dr, area 2πr·dr. The jets can do each part of that: the stretch of the polar map,
 dx dy = r dr dθ, is read off the rate rungs (C9b), and the radial integral ∫ r e^(−r²) dr = 1/2 makes I² = π (C9c).
-The first move, squaring, is the law's own bridge: adding exponents inside is multiplying outside, the lift. The
+The first move, squaring, is the operation's own bridge: adding exponents inside is multiplying outside, the lift. The
 second move, turning to polar, is a change of perspective in exactly the sense of the README's tagline, and the
 law's polar reading ([0.7](../../0__trunk/0_7__slope-intercept/)) is where the repo already draws it. But the honest
 answer to "does the toolkit make the coordinate change natural?" is no: it can verify and finish a change of view, and
@@ -289,33 +289,33 @@ that is the same fact as Step 9's bound: heat spreads at every speed at once, so
 
 Brennan asked for a standard workflow, "when you see this, do this", and said that where one already exists we should
 point to it rather than rebuild it. Most of it does exist. Each row below names what you see, the standard method
-(known, with a source), and where the jets and the law slot in. Nothing in the first two columns is ours.
+(known, with a source), and where the jets and the operation slot in. Nothing in the first two columns is ours.
 
-| You see | Standard move (known) | Where the jets and the law fit |
+| You see | Standard move (known) | Where the jets and the operation fit |
 |---|---|---|
 | y′ = F(t, y) with a starting value | Taylor series, Euler and Runge–Kutta steps (Hairer, Nørsett and Wanner 1993) | `solve`: one call, Taylor at k = 0, Euler at k > 0 |
-| a long run, a stiff or a reversible system | implicit or symmetric steps (Hairer, Lubich and Wanner 2006) | backward step = the law's inverse; symmetric step reversible (C33) |
+| a long run, a stiff or a reversible system | implicit or symmetric steps (Hairer, Lubich and Wanner 2006) | backward step = the operation's inverse; symmetric step reversible (C33) |
 | quantities tied by a shape (related rates) | write the relation, differentiate (Stewart, *Calculus* §3.9) | write it as y′ = F and `solve` (Step 12) |
 | linear, constant coefficients | characteristic equation | each rate's step is its lift m = 1 + kλ (Steps 5, 6) |
 | ∫ of an elementary function | Risch's algorithm decides whether an elementary antiderivative exists (Risch 1969; Bronstein 2005) | jets give the number and check any answer; they don't find closed forms |
 | a kink, a jump or an endpoint singularity | split the interval, substitute | not folded in: the person's move (Step 11) |
-| a symmetry (rotation, scaling, a shift) | Lie's method: find the symmetry on jet space, change to coordinates where it becomes a shift (Olver 1986; Bluman and Kumei 1989) | the law is such a symmetry, and its log coordinate ln(1 + k·a)/k turns ∘ₖ into + (known: the formal group log). The Gaussian's polar move is this with rotation |
+| a symmetry (rotation, scaling, a shift) | Lie's method: find the symmetry on jet space, change to coordinates where it becomes a shift (Olver 1986; Bluman and Kumei 1989) | the operation is such a symmetry, and its log coordinate ln(1 + k·a)/k turns ∘ₖ into + (known: the formal group log). The Gaussian's polar move is this with rotation |
 | a u_xx + 2b u_xy + c u_yy | classify by b² − ac: wave (hyperbolic), heat (parabolic), Laplace (elliptic), then use each canonical form (Strauss 2008, ch. 1) | wave and transport: exact at one cell per step; heat: needs a finite space step (Steps 9, 13). The three-way split by a discriminant is the same kind of split as the repo's Δ = k² − 4d (a parallel only, not a theorem) |
 | u_t + c·u_x = 0, or any first-order PDE | characteristics | Courant 1 rides the characteristic exactly (P1a) |
 | a linear PDE on an interval | separation of variables, Fourier series | each wiggle steps by its own lift (P2) |
 
 The one question Brennan asked that these methods answer best is "which dial or coordinates to use": Lie's symmetry
-method is exactly that, and it already works on jets. So the honest map is: the jets and the law are the stepping
+method is exactly that, and it already works on jets. So the honest map is: the jets and the operation are the stepping
 layer under the standard methods, and Lie symmetries are the published answer to choosing coordinates. A tool that
-reads a symmetry off an equation and hands back the law's dial for it is the piece that would be new; it is not built.
+reads a symmetry off an equation and hands back the operation's dial for it is the piece that would be new; it is not built.
 
 ## What this means
 
 - **One algebra, one solver, one dial.** The pieces Brennan wanted joined are joined: the power rule is exact in
-  Newton's form, the product rule is the law, the inverse is div-minus, and the same code moves from finite steps to
+  Newton's form, the product rule is the operation, the inverse is div-minus, and the same code moves from finite steps to
   calculus as k goes to 0.
-- **The law's wall is the stability boundary.** That is the result here most worth remembering, because it is a
-  reading of a known fact that nobody would build the law to explain.
+- **The operation's wall is the stability boundary.** That is the result here most worth remembering, because it is a
+  reading of a known fact that nobody would build the operation to explain.
 - **Two bounds, kept.** The dial can't be sent to 0 in every direction at once (heat). And the toolkit does not find
   changes of view: kinks, jumps, end singularities and polar coordinates still need the person.
 
@@ -323,9 +323,9 @@ reads a symmetry off an equation and hands back the law's dial for it is the pie
 
 - **Per-direction dials for PDEs.** Give space and time their own step (k_t, k_x) and ask which pairs keep every mode
   off the wall; for heat that is the known k_t ≤ k_x²/2, for waves the Courant number. Is there one rule for choosing
-  them from the law? (Ties to [4.4.22](../../4__gravity/4_4__time-study/4_4_22__evolving-k/), where the dial is written by
+  them from the axioms? (Ties to [4.4.22](../../4__gravity/4_4__time-study/4_4_22__evolving-k/), where the dial is written by
   the log.)
-- **Steps that move.** An adaptive step is a dial that changes as you go. Whether the law's way of changing a dial
+- **Steps that move.** An adaptive step is a dial that changes as you go. Whether the operation's way of changing a dial
   gives a good adaptive rule has not been tried.
 - **Higher orders in Lean.** Only order 1 is proved; the falling-factorial product and the exact power rule are checked
   in Python.
@@ -355,14 +355,14 @@ reads a symmetry off an equation and hands back the law's dial for it is the pie
 | Relative rates at step μ combine by p + q + μpq | known | Hilger 1988; Bohner and Peterson 2001 (already on 7.2.1) |
 | Taylor-series solution of ODEs by recursive jet arithmetic | known | Moore 1966; Corliss and Chang 1982; Griewank and Walther 2008 |
 | Backward Euler is the adjoint of forward Euler; symmetric compositions are time-reversible | known | Hairer, Lubich and Wanner, *Geometric Numerical Integration*, II.3–II.4 |
-| Backward step's slope is the lift of the law's inverse (div-minus) | reframing | the algebra is one line; the reading is ours |
-| Stability disc of the explicit step centred on the law's wall; the wall erases a mode | reframing | von Neumann; Dahlquist 1956; the wall reading is ours |
+| Backward step's slope is the lift of the operation's inverse (div-minus) | reframing | the algebra is one line; the reading is ours |
+| Stability disc of the explicit step centred on the operation's wall; the wall erases a mode | reframing | von Neumann; Dahlquist 1956; the wall reading is ours |
 | Crank–Nicolson is unconditionally stable for heat | known | Crank and Nicolson 1947 |
 | Leapfrog wave exact at Courant number 1 | known | Courant, Friedrichs and Lewy 1928 (already on 4.4.20) |
 | The "see this, do this" map: classification of second-order PDEs, characteristics, separation of variables, Risch, Lie symmetry methods and canonical coordinates | known | Strauss 2008; Risch 1969; Bronstein 2005; Olver 1986; Bluman and Kumei 1989 |
 | Related rates as one ODE solve; upwind transport exact at Courant 1 and diffusive below it | known | Stewart, *Calculus*; Courant, Friedrichs and Lewy 1928 |
 | Heat equation's time series diverges for 1/(1 + x²) | known | Kovalevskaya 1874 |
-| One kit where the law is the step and k the only dial, from Euler's polygon to Taylor series | new as packaging | no new theorem |
+| One kit where the operation is the step and k the only dial, from Euler's polygon to Taylor series | new as packaging | no new theorem |
 
 ## Sources
 
@@ -385,10 +385,10 @@ reads a symmetry off an equation and hands back the law's dial for it is the pie
 ## Files
 
 - [`jets.py`](jets.py): the toolkit. `Jet` (add, multiply, divide, `at`, `samples`, `rungs`), `D`, `S`, `solve`,
-  the elementary functions, `integrate`, and the law's steps `forward`, `backward`, `symmetric`, `law`, `law_inv`.
+  the elementary functions, `integrate`, and the operation's steps `forward`, `backward`, `symmetric`, `law`, `law_inv`.
 - [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt): 59 checks, J (the algebra), E (growth),
   O (oscillator), N (nonlinear), H (heat), W (wave), C (contest integrals and the Gaussian), R (the filling cone),
   P (transport, heat and wave against their known solutions).
 - [`figures.py`](figures.py) → `figures/1` to `figures/9`.
-- [docs/TEACHING-NOTE.md](../../../docs/TEACHING-NOTE.md): a very rough draft of how to teach the law, built on this page.
+- [docs/TEACHING-NOTE.md](../../../docs/TEACHING-NOTE.md): a very rough draft of how to teach the operation, built on this page.
 - Lean: [`lean-library/FusedAlgebra/Topics/Lean_7_2_9__JetSolver.lean`](../../../lean-library/FusedAlgebra/Topics/Lean_7_2_9__JetSolver.lean).

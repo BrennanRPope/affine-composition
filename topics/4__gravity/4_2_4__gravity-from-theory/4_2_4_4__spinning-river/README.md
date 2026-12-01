@@ -473,7 +473,7 @@ ring sits at radius a, from the shift. They agree only when a = J/M, and that is
 
 Newton's potential of the moved source is Re(M/D) = M r/(r² + a² cos²θ) (S2a). Far away it is M/r, the ordinary
 potential of mass M. The jet river's rule says the cell's speed sets the potential, Φ = −v²/2 (jet-river J6b). So
-v² = 2Mr/ρ², exactly the law Part 1 found by testing (S2b). Re(M/D) is an exact flat-space potential: Laplace's
+v² = 2Mr/ρ², exactly the operation Part 1 found by testing (S2b). Re(M/D) is an exact flat-space potential: Laplace's
 equation holds everywhere off the disk, not just far away (S3). That is the empty-space form of the jet river's
 trace law.
 
@@ -1764,7 +1764,7 @@ A slightly eccentric orbit integrated with Hamilton's equations of the exact Ker
   poles L = 0, so x = −aE is all spin, and the same coupling 2Mr·x² would put a²M terms in directly. That may be
   what Part 14 found and the equator lacks. Testing it is the natural next round. (Part 18 tested it: only partly;
   the binding part of x² gives 6 of the 15, and the rest comes from the same term's Schwarzschild half.)
-- **New here, as far as we found:** the rearranged radial form with the stiffnesses M(r ∓ 3x²/r) and their sum 2Mr; the law
+- **New here, as far as we found:** the rearranged radial form with the stiffnesses M(r ∓ 3x²/r) and their sum 2Mr; the operation
   D ∓ 3(v − q)² with k·p = 1/√D on the orbit; the reading of round 20's +28 = 28 as its first case; the jet-energy cut.
   A short search didn't turn these up, but they follow quickly from Carter's equations, so they may be known.
 - **Already known:** Carter's separation (1968); Kerr's circular orbits (Bardeen, Press & Teukolsky 1972); the epicyclic
@@ -2847,7 +2847,7 @@ is special, so every patch faces the same way as far as entropy goes.
 ### 30.5 Why direction matters for gravity
 
 Jacobson's last step (the time study's J8) uses the heat law along every light direction k and concludes a tensor
-equation. If entropy per area depends on k, the law reads R_ab k^a k^b = (2π/η(k)) T_ab k^a k^b, which isn't a tensor
+equation. If entropy per area depends on k, the operation reads R_ab k^a k^b = (2π/η(k)) T_ab k^a k^b, which isn't a tensor
 equation, so it isn't Einstein's, and gravity's strength would depend on direction. A square or cubic grid can't show
 up in a rank-2 law, because a quarter turn forces any such law to be round (Lean `square_symmetric_form`), but it does
 show up at fourth order in direction, which is exactly the η(k) measured here.
@@ -3157,7 +3157,7 @@ any cutoff that counts points only.
   for both, the equatorial spin term, shape term and clock gap, the spin tower in all 32 settings, the push on an
   orbit, and the polar plane's turning; writes `jet_boost.json` (a few minutes).
 - `wobble_law.py`: Part 17, one law for both wobbles: Carter's radial function rearranged, the Mino-time stiffnesses
-  and their sum, the jet energy on the orbit, the law against Kerr's known ratios, the jet-energy cut, and two flights
+  and their sum, the jet energy on the orbit, the operation against Kerr's known ratios, the jet-energy cut, and two flights
   (uses `kerr_split.py`); writes `wobble_law.json` (about 5 seconds, under 200 MB).
 - `polar_coupling.py`: Part 18, Kerr's Mino-time equations against Newton's for the ring-shifted mass, the stiffness law
   for every spherical orbit, polar orbits with each part of the one term and the clock switched on and off (exact

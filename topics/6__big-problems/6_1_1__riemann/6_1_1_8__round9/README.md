@@ -160,7 +160,7 @@ On the first 5500 zeros:
 
 ![Gram's law: the first failure, the shares, and the slow fall with height](figures/fig6-gram-law.png)
 
-*Figure 6. Left: S(t) (blue) and the prime string's S (orange) across Hutchinson's failure. Middle: our 5500 zeros, the GUE limit, and 1.5 billion zeros. Right: the share obeying the law by height.*
+*Figure 6. Left: S(t) (blue) and the prime string's S (orange) across Hutchinson's failure. Middle: our 5500 zeros, the GUE limit, and 1.5 billion zeros. Right: the share obeying the operation by height.*
 
 ## 7. Does anything predict the next zero better than Gram or Rosser?
 

@@ -26,7 +26,7 @@
        bend q = s(s−1)/4, so D = s (rung height = the bend's discriminant through third order),
        and a fourth-order coefficient −s(s−1)/12 that no point of the landscape plane has
        (zero only at rungs 0 and 1). In jet space the rung adds a direction; the weight does not.
-    D. The nome: gluing a ↦ a ◯ (q − 1) commutes with the law for every q and the law descends
+    D. The nome: gluing a ↦ a ◯ (q − 1) commutes with the operation for every q and the operation descends
        to every quotient, so nothing near 0 can see q. Torsion through the 3-division polynomial:
        the cusp (addition) has no 3-step loop, the node (the circle operation (called mult-add before 1.0)) has two plus the start.
     E. Several waves: a pair weight survives every separate rescaling of the waves. Riemann's
@@ -158,7 +158,7 @@ theorem lens_jets_at_minus (s : Rat) :
   constructor <;> grind
 
 /-- Through third order the rung's discriminant is its height: r₁² − 4r₂ = s.
-    So rung s looks, to third order, like the law with one period 2πi/√s
+    So rung s looks, to third order, like the operation with one period 2πi/√s
     (rung 1: 2πi, the circle operation; rung 0: no period; rung −1: real period 2π, a circle). -/
 theorem rung_disc_is_height (s : Rat) : s * s - 4 * (s * (s - 1) / 4) = s := by grind
 
@@ -185,9 +185,9 @@ def det3 (a1 a2 a3 b1 b2 b3 c1 c2 c3 : Int) : Int :=
 theorem jet_rank :
     det3 12 0 0 0 12 0 12 3 (-1) = -144 ∧ det3 12 0 0 12 0 0 0 12 0 = 0 := by decide
 
-/-! ## D. The nome: a gluing the law never sees -/
+/-! ## D. The nome: a gluing the operation never sees -/
 
-/-- Gluing a ↦ a ◯ (q − 1) commutes with the law, for every q. -/
+/-- Gluing a ↦ a ◯ (q − 1) commutes with the operation, for every q. -/
 theorem glue_commutes (q a b : Int) : (a ◯ (q - 1)) ◯ b = (a ◯ b) ◯ (q - 1) := by
   unfold circ; grind
 
@@ -195,7 +195,7 @@ theorem glue_commutes (q a b : Int) : (a ◯ (q - 1)) ◯ b = (a ◯ b) ◯ (q -
 theorem glue_twice (q q' a : Int) : (a ◯ (q - 1)) ◯ (q' - 1) = a ◯ (q * q' - 1) := by
   unfold circ; grind
 
-/-- The law descends to the quotient: glued inputs give a glued output, whatever the gluings.
+/-- The operation descends to the quotient: glued inputs give a glued output, whatever the gluings.
     So the torus ℂ*/q^ℤ carries the circle operation for every nome, and the nome is invisible near 0. -/
 theorem glue_descends (x y a b : Int) : (a ◯ (x - 1)) ◯ (b ◯ (y - 1)) = (a ◯ b) ◯ (x * y - 1) := by
   unfold circ; grind
@@ -254,7 +254,7 @@ theorem pseries_five (k x : Int) :
   rw [show wpow k x 5 = circK k (circK k (circK k (circK k (circK k 0 x) x) x) x) x from rfl]
   unfold circK; grind
 
-/-- p ∣ k: the p-fold power is p times a whole number (the law is additive at p). -/
+/-- p ∣ k: the p-fold power is p times a whole number (the operation is additive at p). -/
 theorem additive_at_two (m x : Int) : wpow (2 * m) x 2 = 2 * (x + m * x * x) := by
   rw [pseries_two]; grind
 theorem additive_at_three (m x : Int) :
@@ -266,7 +266,7 @@ theorem additive_at_five (m x : Int) :
   rw [pseries_five]; grind
 
 /-- p ∤ k: the p-fold power is k^{p−1}x^p plus p times a whole number, and k^{p−1} is 1 more than
-    a multiple of p (shown for p = 3; the law is multiplicative at p, height 1). -/
+    a multiple of p (shown for p = 3; the operation is multiplicative at p, height 1). -/
 theorem mult_at_three (k x : Int) : wpow k x 3 - k * k * x * x * x = 3 * (x + k * x * x) := by
   rw [pseries_three]; grind
 theorem fermat_three_a (m : Int) : (3 * m + 1) * (3 * m + 1) - 1 = 3 * (3 * m * m + 2 * m) := by grind

@@ -30,7 +30,7 @@ number planes' u² = ku − q in `NumberPlane`, where q is the curvature dial d.
 With every other dial held still and only q turned, the 65 law groups sort like this:
 
 - **6 groups slide** into another proved law, with the link checked exactly along the whole dial.
-- **3 are plausible:** the numbers slide, but the law in between is not proved in this repo.
+- **3 are plausible:** the numbers slide, but the operation in between is not proved in this repo.
 - **2 survive only on part of the dial** (Clifford signatures, repetition): they live at q = ±1 and nowhere between.
 - **5 are another dial in disguise.** Three times the q is the homothety dial (k = q − 1); twice it is the face weight
   q = β/α, which is a reading of the curvature dial.
@@ -81,10 +81,10 @@ the reversed word.*
 ## How I tested a slide
 
 For each law group I asked one question: does it hold a product of two things whose order could cost something? If yes,
-I replaced the swap rule yx = xy by yx = q·xy, with every other dial fixed, and followed the law as q moves. I used the
+I replaced the swap rule yx = xy by yx = q·xy, with every other dial fixed, and followed the operation as q moves. I used the
 quantum plane for two moves, the multiparameter version x_j x_i = q·x_i x_j for many, and q = e^{iħ} for phase space.
 A link counts as **slides** when both ends are proved (in Lean or on a checked page) and the quantity that carries one
-into the other is checked exactly along the dial (symbolic in q). **Plausible** means the numbers slide but the law in
+into the other is checked exactly along the dial (symbolic in q). **Plausible** means the numbers slide but the operation in
 between is not proved here. **Disguise** means the q in that law is fixed by another dial (k = q − 1, or q = β/α from
 (k, d)), so turning it with that dial held still is impossible.
 
@@ -100,12 +100,12 @@ the word's lattice path (check E2). So q^(inversions) is q^area, and q = 0, 1, �
 *Figure 1. Left: the order gap of ∘ₖ on (αx, βy) is k(1 − q)·αβ·xy, a straight line in q that is zero only at q = 1.
 Right: on the unit circle q = e^{iħ} its size is 2|sin(ħ/2)|, largest at ħ = π (q = −1).*
 
-- **Both ends.** At q = 1 the core law is order-free (Lean `circK_comm`). At q = −1 two copies of one thing cannot
+- **Both ends.** At q = 1 the core operation is order-free (Lean `circK_comm`). At q = −1 two copies of one thing cannot
   coexist (Lean `anticommute_self_zero`), and Pauli's X and Z anticommute (Lean `pauli`).
 - **Along the dial.** ∘ₖ over the quantum plane is associative for every q and k (A1, symbolic). Its order gap is
   exactly k(1 − q)·ab (A2). At q = −1 the cross terms cancel: (x + y)² = x² + y² (A3, A4).
 - **Already known:** the circle operation of any ring is associative (Jacobson's quasi-regular product); the quantum plane is
-  Manin's (1988). **New here:** the reading that the order dial runs the core law from "order free" to "at most once".
+  Manin's (1988). **New here:** the reading that the order dial runs the core operation from "order free" to "at most once".
 - **Verdict: solid, mostly a reading.** It is the base that every other candidate stands on.
 
 ## C2. Corner expansion → soliton corners — slides
@@ -130,7 +130,7 @@ rank m picks up q^C(m,2), one q for each pair it reversed.*
 *Figure 3. Left: row 8 of the triangle at q = 0 (every coefficient 1), 0.5 and 1 (Pascal). Right: |[n, m]_q| at
 q = e^{2πi/3}. The orange squares are exact zeros, in blocks of 3: the q-Lucas theorem.*
 
-- **The law along the dial.** (x + y)ⁿ = Σ [n, m]_q x^m y^(n−m) when yx = q·xy (C1: exact for n ≤ 10). The commutative
+- **The operation along the dial.** (x + y)ⁿ = Σ [n, m]_q x^m y^(n−m) when yx = q·xy (C1: exact for n ≤ 10). The commutative
   Cauchy form ∏(1 + q^i t) = Σ q^C(m,2) [n, m]_q t^m holds too (C5; Lean `q_binomial_theorem` for n ≤ 6).
 - **Stops.**
   - q = 1: Pascal, for every n (Lean `gauss_at_one`).
@@ -166,7 +166,7 @@ q = e^{2πi/3}. The orange squares are exact zeros, in blocks of 3: the q-Lucas 
 *Figure 5. Left: the word x y y x y x x has 5 out-of-order pairs, and its path has 5 boxes above it. Right: paths in a
 5 × 5 box weighted q^area. As q grows the weight piles up at the maximum area; as q shrinks, at the minimum.*
 
-- **The law.** Σ over partitions in an m × (n − m) box of q^|λ| = [n, m]_q (E1, n ≤ 10), because inversions = area (E2).
+- **The operation.** Σ over partitions in an m × (n − m) box of q^|λ| = [n, m]_q (E1, n ≤ 10), because inversions = area (E2).
 - **Stops.** q = 1 counts the C(n, m) paths (Lean `gauss_at_one`). q → 0 keeps the one path of area 0 and q → ∞ the one
   of area m(n − m) (E3). On the soliton side the theta weight q^C(m,2)·[n, m]_q is the t^m layer of the q-orbit product
   (E4; cube-weights I1), and q = 0 leaves only the cube (Lean `theta2_face`, `orbit_product_q0`).

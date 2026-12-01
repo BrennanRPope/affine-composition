@@ -22,21 +22,21 @@ code	status	path	title	also_at	fit
 0.4.1	S	topics/0__trunk/0_4_1__landscape	Landscape map of fused laws		
 0.4.2	S	topics/0__trunk/0_4_2__simple-laws	The landscape from the simplest laws up		
 0.4.3	O	topics/0__trunk/0_4_3__semiring-audit	Semiring audit: where our proofs already use semirings without naming them		
-0.4.4	O	topics/0__trunk/0_4_4__law-at-levels	The law at more levels: matrices, number systems, tensors (Nov 30, 2026)	3.2, 3.3, 4.1	
-0.4.5	O	topics/0__trunk/0_4_5__law-across-lie-families	The law across the Lie families: what is already known (Nov 30, 2026)	7.1.3	
-0.4.5.1	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3	The law on SU(3), the strong-force symmetry (Nov 30, 2026)		
-0.4.5.2	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic	The law on the symplectic family Sp(2n) (Nov 30, 2026)	7.1.3, 3.4	
-0.4.5.3	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n	The law on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)		
-0.4.6	O	topics/0__trunk/0_4_6__lie-map	The Lie map: where the law has gone, and where it hasn't (Nov 30, 2026)		
-0.4.7	O	topics/0__trunk/0_4_7__law-on-exceptionals	The law on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)	7.1.3	
-0.4.8	O	topics/0__trunk/0_4_8__perspective-maps	Perspective maps and the law: the top of the ladder of view changes (Nov 30, 2026)	1.5.5.1, 6.2.8, 4.1.1	
-0.4.9	O	topics/0__trunk/0_4_9__conjugacy	Conjugacy: changing the view until a curved map is the law (Nov 30, 2026)	1.5.5.1, 6.2.8, 1.6.4	
+0.4.4	O	topics/0__trunk/0_4_4__law-at-levels	The operation at more levels: matrices, number systems, tensors (Nov 30, 2026)	3.2, 3.3, 4.1	
+0.4.5	O	topics/0__trunk/0_4_5__law-across-lie-families	The operation across the Lie families: what is already known (Nov 30, 2026)	7.1.3	
+0.4.5.1	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3	The operation on SU(3), the strong-force symmetry (Nov 30, 2026)		
+0.4.5.2	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic	The operation on the symplectic family Sp(2n) (Nov 30, 2026)	7.1.3, 3.4	
+0.4.5.3	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n	The operation on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)		
+0.4.6	O	topics/0__trunk/0_4_6__lie-map	The Lie map: where the operation has gone, and where it hasn't (Nov 30, 2026)		
+0.4.7	O	topics/0__trunk/0_4_7__law-on-exceptionals	The operation on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)	7.1.3	
+0.4.8	O	topics/0__trunk/0_4_8__perspective-maps	Perspective maps and the operation: the top of the ladder of view changes (Nov 30, 2026)	1.5.5.1, 6.2.8, 4.1.1	
+0.4.9	O	topics/0__trunk/0_4_9__conjugacy	Conjugacy: changing the view until a curved map is the operation (Nov 30, 2026)	1.5.5.1, 6.2.8, 1.6.4	
 0.4.9.1	O	topics/0__trunk/0_4_9__conjugacy/0_4_9_1__survey	The conjugacy survey: every kind of view change, and the space of dials (Nov 30, 2026)	2.2.11, 0.4.8, 1.5.5.1	
-0.5	S	topics/0__trunk/0_5__known-math-gallery	Known math in the law: a gallery, and the repo's end-to-end tests (Nov 30, 2026)		
-0.6	O	topics/0__trunk/0_6__law-history	a history of the law a ∘ₖ b = a + b + k·ab, before this repo		
-0.7	S	topics/0__trunk/0_7__slope-intercept	The law in the letters of y = mx + b, and its polar view		
+0.5	S	topics/0__trunk/0_5__known-math-gallery	Known math in the axioms: a gallery, and the repo's end-to-end tests (Nov 30, 2026)		
+0.6	O	topics/0__trunk/0_6__law-history	a history of the operation a ∘ₖ b = a + b + k·ab, before this repo		
+0.7	S	topics/0__trunk/0_7__slope-intercept	The operation in the letters of y = mx + b, and its polar view		
 1.1.1	S	topics/1__dials/1_1_1__dial-map	The dial map: where the theory sits in the order of maths, and what each dial drives		
-1.1.2	S	topics/1__dials/1_1_2__dial-catalog	Dial catalog: the law groups every dial survey sorts		
+1.1.2	S	topics/1__dials/1_1_2__dial-catalog	Dial catalog: the operation groups every dial survey sorts		
 1.1.3	S	topics/1__dials/1_1_3__dial-audit	Dial audit: which of the seven dials are fundamental, and which are derived		
 1.1.4	S	topics/1__dials/1_1_4__dial-survey	Dial survey: a quick pass on the five dials (Nov 25, 2026)		
 1.1.4.1	S	topics/1__dials/1_1_4__dial-survey/1_1_4_1__wall	The wall at Re s = 0, and the Lee–Yang comparison (Nov 25, 2026)		
@@ -45,7 +45,7 @@ code	status	path	title	also_at	fit
 1.2.2	O	topics/1__dials/1_2_2__where-k-moves	Where k moves: a forgotten hidden state, frozen or running		
 1.2.3	S	topics/1__dials/1_2_3__repetition-dial	The repetition dial (FHA 1.0 checklist, item 1) — Nov 25, 2026		
 1.2.4	S	topics/1__dials/1_2_4__size-dial-residual	Size weighting as a dial, and what the circle operation leaves over (Nov 25, 2026)		
-1.2.5	S	topics/1__dials/1_2_5__growth-dial	The growth dial: exponential growth as one turn of the law's dial		
+1.2.5	S	topics/1__dials/1_2_5__growth-dial	The growth dial: exponential growth as one turn of the operation's dial		
 1.2.6	S	topics/1__dials/1_2_6__real-growth-curves	Real growth curves on the growth dial: where they ride it, where they leave, and whether k turning explains it	6.8	F
 1.3.1	O	topics/1__dials/1_3_1__curvature-dial-survey	Curvature-dial survey: which proved laws slide into one another		
 1.3.2	O	topics/1__dials/1_3_2__elliptic-modulus	The elliptic modulus: a pendulum dial between our round side and our relativity side		
@@ -62,8 +62,8 @@ code	status	path	title	also_at	fit
 1.5.2	S	topics/1__dials/1_5_2__zoom-dial	The zoom dial (FHA 1.0 checklist, item 2) — Nov 25, 2026		
 1.5.3	S	topics/1__dials/1_5_3__fractal-boxes	Fractal boxes: does a box of fractional dimension give a fractional power set? (Nov 25, 2026)		
 1.5.4	S	topics/1__dials/1_5_4__fractal-dials	Hidden dials of a half box		
-1.5.5	O	topics/1__dials/1_5_5__fractals-through-the-law	Fractals through the law: where they collapse, what they need, and the bridges to chaos and turbulence	1.6, 6.2, 1.9	
-1.5.5.1	O	topics/1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot	The Mandelbrot set through the law: two dials per step (Nov 30, 2026)	1.6	
+1.5.5	O	topics/1__dials/1_5_5__fractals-through-the-law	Fractals through the operation: where they collapse, what they need, and the bridges to chaos and turbulence	1.6, 6.2, 1.9	
+1.5.5.1	O	topics/1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot	The Mandelbrot set through the operation: two dials per step (Nov 30, 2026)	1.6	
 1.6.1	S	topics/1__dials/1_6_1__order-dial	Composition, order and the collection laws (Nov 25, 2026)		
 1.6.2	S	topics/1__dials/1_6_2__order-dial-survey	Order-dial survey: which proved laws slide into one another		
 1.6.3	X	topics/1__dials/1_6_3__torsion-dial	Torsion: a new dial, or derived?		
@@ -73,7 +73,7 @@ code	status	path	title	also_at	fit
 1.7.2	O	topics/1__dials/1_7_2__height-running-coupling	the height flow read as a running coupling		
 1.8.1	S	topics/1__dials/1_8_1__entropy-knots	Entropy and knots: do they find zeros or stable orbits?		
 1.8.2	O	topics/1__dials/1_8_2__entropy-topology	Entropy plus topology: do they find zeros or stable orbits?	6.4	
-1.9	O	topics/1__dials/1_9__vortex-temperature	Vortex temperature: the law mapped onto a vortex crowd, with Bell's theorem at the heart	5.3, 3.3 (Bell)	
+1.9	O	topics/1__dials/1_9__vortex-temperature	Vortex temperature: the operation mapped onto a vortex crowd, with Bell's theorem at the heart	5.3, 3.3 (Bell)	
 2.1.1	S	topics/2__shapes/2_1_1__tesseract	Tesseract coordinates		
 2.1.2	O	topics/2__shapes/2_1_2__simplex	The simplex as its own shape		
 2.1.3	O	topics/2__shapes/2_1_3__hypersphere	Starting from the hypersphere: which laws come out, and are polar coordinates simplest there?		
@@ -82,8 +82,8 @@ code	status	path	title	also_at	fit
 2.1.5	O	topics/2__shapes/2_1_5__beyond-the-cube	Shapes beyond the hypercube: which ones close our gaps?		
 2.1.6	O	topics/2__shapes/2_1_6__exceptional-shapes	The missing shapes: the 24-cell, the 600-cell and E8		
 2.2.1	O	topics/2__shapes/2_2_1__shape-knobs	One system of knobs for the useful shapes		
-2.2.2	O	topics/2__shapes/2_2_2__law-forces-knobs	The law forces all four knobs		
-2.2.3	O	topics/2__shapes/2_2_3__law-reaches-shapes	The law reaches the shapes the knobs missed		
+2.2.2	O	topics/2__shapes/2_2_2__law-forces-knobs	The operation forces all four knobs		
+2.2.3	O	topics/2__shapes/2_2_3__law-reaches-shapes	The operation reaches the shapes the knobs missed		
 2.2.4	S	topics/2__shapes/2_2_4__shape-dials	Shape dials: every angular shape as a first-class citizen, reached by dials		
 2.2.5	O	topics/2__shapes/2_2_5__shape-dial-survey	Shape-dial survey: which proved laws slide into one another		
 2.2.6	O	topics/2__shapes/2_2_6__sphere-to-torus-dial	A dial from the sphere to the doughnut		
@@ -91,7 +91,7 @@ code	status	path	title	also_at	fit
 2.2.8	S	topics/2__shapes/2_2_8__shape-dependencies	Do shapes depend on shapes?		
 2.2.9	S	topics/2__shapes/2_2_9__shape-set-operations	Set operations on shapes, as a core technique		
 2.2.10	O	topics/2__shapes/2_2_10__cube-simplex-sphere	Cube, simplex and sphere on one dial: what each step gives up		
-2.2.11	O	topics/2__shapes/2_2_11__shape-space	The shape space: dimension, the law's k and roundness p		
+2.2.11	O	topics/2__shapes/2_2_11__shape-space	The shape space: dimension, the operation's k and roundness p		
 2.3.1	O	topics/2__shapes/2_3_1__polar-coordinates	Polar coordinates for many dimensions: switching shapes		
 2.3.2	O	topics/2__shapes/2_3_2__polar-recast	Everything we have proved, read in the polar coordinates		
 2.4.1	O	topics/2__shapes/2_4_1__conics	Where every conic section lives in our framework		
@@ -116,28 +116,28 @@ code	status	path	title	also_at	fit
 3.1.11	O	topics/3__quantum/3_1__why-i/3_1_11__unimodular	Unimodular gravity and why quantum needs i (Nov 28, 2026)		
 3.1.12	O	topics/3__quantum/3_1__why-i/3_1_12__rotation-test	Does quantum need rotation, or i? A concrete test (Nov 29, 2026)		
 3.2	O	topics/3__quantum/3_2__spin-i-tie	"Is there a tie between ""can the twist bubble spin?"" and ""why does quantum mechanics need i?"" (Nov 27, 2"		
-3.2.1	O	topics/3__quantum/3_2__spin-i-tie/3_2_1__chain-rule	Does the law force Shannon's chain rule?		
+3.2.1	O	topics/3__quantum/3_2__spin-i-tie/3_2_1__chain-rule	Does the operation force Shannon's chain rule?		
 3.2.2	O	topics/3__quantum/3_2__spin-i-tie/3_2_2__clock-test	One clock for everything: does the i survive, can the clock make the odds, and what does twisted time		
 3.2.3	O	topics/3__quantum/3_2__spin-i-tie/3_2_3__forces-circle	"Does the law's union rule plus ""information adds"" force the 2√2 circle?"		
-3.2.4	O	topics/3__quantum/3_2__spin-i-tie/3_2_4__info-causality	Why the quantum ceiling is 2√2: information causality, read through the law		
+3.2.4	O	topics/3__quantum/3_2__spin-i-tie/3_2_4__info-causality	Why the quantum ceiling is 2√2: information causality, read through the operation		
 3.2.5	O	topics/3__quantum/3_2__spin-i-tie/3_2_5__born-needs	Round 20: what does the Born square need? (Nov 29, 2026)	3.3	
-3.2.6	O	topics/3__quantum/3_2__spin-i-tie/3_2_6__step-power	Round 21: does the law's own step pick the odds power? (Nov 29, 2026)		
-3.2.7	O	topics/3__quantum/3_2__spin-i-tie/3_2_7__crack-chain	can the law give Shannon's chain rule instead of assuming it?		
+3.2.6	O	topics/3__quantum/3_2__spin-i-tie/3_2_6__step-power	Round 21: does the operation's own step pick the odds power? (Nov 29, 2026)		
+3.2.7	O	topics/3__quantum/3_2__spin-i-tie/3_2_7__crack-chain	can the operation give Shannon's chain rule instead of assuming it?		
 3.2.8	S	topics/3__quantum/3_2__spin-i-tie/3_2_8__ic-from-coin	Does information causality follow from the coin rule plus no-signalling?		
-3.2.9	O	topics/3__quantum/3_2__spin-i-tie/3_2_9__interference-law	is the interference rule the law in disguise, and what does averaging do?		
+3.2.9	O	topics/3__quantum/3_2__spin-i-tie/3_2_9__interference-law	is the interference rule the operation in disguise, and what does averaging do?		
 3.2.10	S	topics/3__quantum/3_2__spin-i-tie/3_2_10__lean-proof	Round 15: the coin-rule chain as a Lean file		
 3.2.11	O	topics/3__quantum/3_2__spin-i-tie/3_2_11__linear-mixing	does linear mixing pin the information dial to k = 0?		
-3.2.12	O	topics/3__quantum/3_2__spin-i-tie/3_2_12__mm-map	Round 13: the law against Masanes and Müller's five rules		
+3.2.12	O	topics/3__quantum/3_2__spin-i-tie/3_2_12__mm-map	Round 13: the operation against Masanes and Müller's five rules		
 3.2.13	S	topics/3__quantum/3_2__spin-i-tie/3_2_13__polygon-entropy	"Does ""one entropy for mixing and measuring"" round a polygon into a disk?"		
 3.2.14	S	topics/3__quantum/3_2__spin-i-tie/3_2_14__renyi-bound	Has anyone proved information causality with a Rényi or Tsallis entropy?		
-3.2.15	O	topics/3__quantum/3_2__spin-i-tie/3_2_15__smooth-turns	Round 14: can the law's flip be built from smooth turns?		
-3.2.16	O	topics/3__quantum/3_2__spin-i-tie/3_2_16__spin-3d	Round 16: do two of the law's flips glue into full 3D spin?		
-3.2.17	S	topics/3__quantum/3_2__spin-i-tie/3_2_17__three-slit-cap	A three-slit cap on the law's k		
+3.2.15	O	topics/3__quantum/3_2__spin-i-tie/3_2_15__smooth-turns	Round 14: can the operation's flip be built from smooth turns?		
+3.2.16	O	topics/3__quantum/3_2__spin-i-tie/3_2_16__spin-3d	Round 16: do two of the operation's flips glue into full 3D spin?		
+3.2.17	S	topics/3__quantum/3_2__spin-i-tie/3_2_17__three-slit-cap	A three-slit cap on the operation's k		
 3.2.18	S	topics/3__quantum/3_2__spin-i-tie/3_2_18__uncertainty-sign	Round 17: does the uncertainty rule for 50/50 readings bring out the flips' sign?		
 3.2.19	O	topics/3__quantum/3_2__spin-i-tie/3_2_19__helix-two-axes	Round 19: the time helix chain run on two axes		
-3.2.20	O	topics/3__quantum/3_2__spin-i-tie/3_2_20__matrix-law	Round 18: the law with spin-matrix values and the anticommuting sign		
+3.2.20	O	topics/3__quantum/3_2__spin-i-tie/3_2_20__matrix-law	Round 18: the operation with spin-matrix values and the anticommuting sign		
 3.2.21	O	topics/3__quantum/3_2__spin-i-tie/3_2_21__summary-13-17	summary of rounds 13 to 17, where spin and i meet		
-3.3.1	O	topics/3__quantum/3_3_1__born-from-law	Does the whole Born rule fall out of the law? (Nov 30, 2026)		
+3.3.1	O	topics/3__quantum/3_3_1__born-from-law	Does the whole Born rule fall out of the operation? (Nov 30, 2026)		
 3.3.2	O	topics/3__quantum/3_3_2__probability-entanglement	Is probability entanglement? Time, small loops, the helix, and our union rule		
 3.4.1	O	topics/3__quantum/3_4_1__quantum-to-classical	How quantum paths add up to everyday laws, and path sums as database aggregates		
 3.4.2	O	topics/3__quantum/3_4_2__quantum-action	Quantum action: what action really is, seen through our shapes, dials and swap rule		
@@ -164,30 +164,30 @@ code	status	path	title	also_at	fit
 4.2.5.2	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_2__round6	Round 6: the field equations from loops		
 4.2.5.3	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_3__round7	Round 7: can twisting the hidden space make left-handed matter?		
 4.2.5.4	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_4__round8	Round 8: all of Einstein's equations, and Maxwell's, from varying the loop action		
-4.2.5.5	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_5__round9	Round 9: the law's own twist acts as flux through a hidden sphere		
-4.2.5.6	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_6__round10	Round 10: the law's own bookkeeping gives matter charge ½ under the twist		
+4.2.5.5	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_5__round9	Round 9: the operation's own twist acts as flux through a hidden sphere		
+4.2.5.6	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_6__round10	Round 10: the operation's own bookkeeping gives matter charge ½ under the twist		
 4.2.5.7	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_7__round11	Round 11: spacetime glued from flat pieces (Regge's method)		
-4.2.5.8	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_8__round12	Round 12: pieces sized by the law, curvature read back by Regge		
-4.2.5.9	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_9__round13	Round 13: the law grows the corners too		
+4.2.5.8	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_8__round12	Round 12: pieces sized by the operation, curvature read back by Regge		
+4.2.5.9	S	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_9__round13	Round 13: the operation grows the corners too		
 4.2.5.10	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_10__round14	Round 14: real 4D spacetime, with time inside the glued pieces		
 4.2.5.11	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_11__round15	Round 15: boost loops on the glued slabs, and time as the fused shift		
-4.2.5.12	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_12__round16	Round 16: does the law's dial q set the fused shift's k?		
-4.2.5.13	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_13__round17	Round 17: electromagnetism as loops on the law's own 3-sphere		
-4.2.5.14	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_14__round18	Round 18: are the law's two 3-spheres one?		
-4.2.5.15	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_15__round19	Round 19: is the law at q = −1 the boosts of special relativity?		
-4.2.5.16	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_16__round20	Round 20: de Sitter spacetime from the law, with space and time in one law		
+4.2.5.12	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_12__round16	Round 16: does the operation's dial q set the fused shift's k?		
+4.2.5.13	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_13__round17	Round 17: electromagnetism as loops on the operation's own 3-sphere		
+4.2.5.14	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_14__round18	Round 18: are the operation's two 3-spheres one?		
+4.2.5.15	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_15__round19	Round 19: is the operation at q = −1 the boosts of special relativity?		
+4.2.5.16	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_16__round20	Round 20: de Sitter spacetime from the axioms, with space and time in one law		
 4.2.5.17	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_17__round21	Round 21: why Lorentzian?		
-4.2.5.18	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_18__round22	Round 22: light, then matter, in the law's de Sitter spacetime		
-4.2.5.19	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_19__round23	Round 23: a lump of matter in the law's de Sitter spacetime		
-4.2.5.20	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_20__round24	Round 24: charge as a source of light on the law's mesh		
+4.2.5.18	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_18__round22	Round 22: light, then matter, in the operation's de Sitter spacetime		
+4.2.5.19	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_19__round23	Round 23: a lump of matter in the operation's de Sitter spacetime		
+4.2.5.20	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_20__round24	Round 24: charge as a source of light on the operation's mesh		
 4.2.5.21	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_21__round25	Round 25: the weak force's twist and gravity's tidal pull, together		
-4.2.5.22	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_22__round26	Round 26: the moving half of the tide, and gravitational waves on the law's 3-sphere		
-4.2.5.23	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_23__round27	Round 27: hunting for a gravity prediction from the law		
-4.2.5.24	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_24__round28	Round 28: does the law force space to be closed, or fix a spin–twist coupling?		
-4.2.5.25	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_25__round29	Round 29: does the law fix the slope of the dial as rolling dark energy?		
-4.2.5.26	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_26__round30	Round 30: a lump's own tidal pull, built from the law		
-4.2.5.27	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_27__round31	Round 31: does the hidden 2-sphere, and its flux, come out of the law's hidden 3-sphere?		
-4.2.5.28	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_28__round32	Round 32: is there a reason inside the law to keep one hand of matter?		
+4.2.5.22	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_22__round26	Round 26: the moving half of the tide, and gravitational waves on the operation's 3-sphere		
+4.2.5.23	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_23__round27	Round 27: hunting for a gravity prediction from the axioms		
+4.2.5.24	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_24__round28	Round 28: does the operation force space to be closed, or fix a spin–twist coupling?		
+4.2.5.25	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_25__round29	Round 29: does the operation fix the slope of the dial as rolling dark energy?		
+4.2.5.26	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_26__round30	Round 30: a lump's own tidal pull, built from the axioms		
+4.2.5.27	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_27__round31	Round 31: does the hidden 2-sphere, and its flux, come out of the operation's hidden 3-sphere?		
+4.2.5.28	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_28__round32	Round 32: is there a reason inside the axioms to keep one hand of matter?		
 4.2.5.29	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_29__round33	Round 33: taking the hidden 2-sphere as a premise, does the weak force's left-handed pattern follow?		
 4.2.5.30	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_30__round34	Round 34: gravitational waves on spacetime glued from flat pieces		
 4.2.5.31	O	topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_31__round35	Round 35: the energy gravitational waves carry, and how it bends spacetime		
@@ -199,8 +199,8 @@ code	status	path	title	also_at	fit
 4.4.1.2	O	topics/4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet	The last door: if the forces meet, can gravity pin the 0.019? (Nov 28, 2026)		
 4.4.1.3	O	topics/4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_3__dimension	Can spacetime's dimension near Planck fix the strong coupling?		
 4.4.2	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation	One equation for the four jobs of the −1/k point (Nov 28, 2026)		
-4.4.2.1	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_1__adding	Does the law force amplitudes to add? (Nov 28, 2026)		
-4.4.2.2	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_2__born	Does the law force the Born square, odds = |amplitude|²? (Nov 28, 2026)		
+4.4.2.1	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_1__adding	Does the operation force amplitudes to add? (Nov 28, 2026)		
+4.4.2.2	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_2__born	Does the operation force the Born square, odds = |amplitude|²? (Nov 28, 2026)		
 4.4.2.3	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_3__decohere	When do histories stop adding? (Nov 28, 2026)		
 4.4.2.4	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_4__plug-ins	Which plug-in values could be derived? (Nov 28, 2026)		
 4.4.2.5	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_5__quantum	More quantum in the one equation: levels, interference, and Hawking heat as entanglement (Nov 28, 2026		
@@ -208,65 +208,65 @@ code	status	path	title	also_at	fit
 4.4.2.7	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_7__sharpen	Sharpening the black-hole line test (Nov 28, 2026)		
 4.4.2.8	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_8__sign	Are the sign of k and the sign of E the same fact? (Nov 28, 2026)		
 4.4.2.9	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_9__summary	The one equation, all seven rounds on one page (Nov 28, 2026)		
-4.4.2.10	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_10__cmb-test	The CMB test of the law-based dark-energy rolls		
-4.4.2.11	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_11__rolling-dial	Letting the dial roll, from the law itself		
+4.4.2.10	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_10__cmb-test	The CMB test of the operation-based dark-energy rolls		
+4.4.2.11	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_11__rolling-dial	Letting the dial roll, from the axioms itself		
 4.4.2.12	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_12__clumpiness	Could clumping matter drive the rolling dial?		
 4.4.2.13	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_13__coupled-dial	A dial that trades energy with dark matter		
 4.4.2.14	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_14__helix-entropy	Does entropy on the time helix set the dial's slope?		
 4.4.2.15	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_15__curvature-miss	chasing the curvature miss		
-4.4.2.16	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_16__curvature-start	curvature, round 2. Which start does the law pick?		
-4.4.2.17	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_17__k-curvature	Is the law's dial k a curvature?		
+4.4.2.16	O	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_16__curvature-start	curvature, round 2. Which start does the operation pick?		
+4.4.2.17	S	topics/4__gravity/4_4__time-study/4_4_2__one-equation/4_4_2_17__k-curvature	Is the operation's dial k a curvature?		
 4.4.3	O	topics/4__gravity/4_4__time-study/4_4_3__shape	Can the chain give the four-leaf shape? (Nov 28, 2026)		
-4.4.4	O	topics/4__gravity/4_4__time-study/4_4_4__tilt	Can the law tilt the time axis? Time as a composition chain, and where its arrow comes from (Nov 28, 2		
+4.4.4	O	topics/4__gravity/4_4__time-study/4_4_4__tilt	Can the operation tilt the time axis? Time as a composition chain, and where its arrow comes from (Nov 28, 2		
 4.4.5	O	topics/4__gravity/4_4__time-study/4_4_5__twist	Does the chain make the wave's tilt by itself? (Nov 28, 2026)		
 4.4.6	O	topics/4__gravity/4_4__time-study/4_4_6__lit-check	Lit check of the time study (Nov 28, 2026)		
 4.4.7	S	topics/4__gravity/4_4__time-study/4_4_7__einstein	Does the chain's entropy supply Jacobson's inputs to Einstein's equation? (Nov 28, 2026)		
 4.4.8	X	topics/4__gravity/4_4__time-study/4_4_8__fix-count	Does anything in the theory force the number of states per step? (Nov 28, 2026)		
-4.4.9	X	topics/4__gravity/4_4__time-study/4_4_9__g-dial	Can the law's dials fix the entropy per area, and so G? (Nov 28, 2026)		F
+4.4.9	X	topics/4__gravity/4_4__time-study/4_4_9__g-dial	Can the operation's dials fix the entropy per area, and so G? (Nov 28, 2026)		F
 4.4.10	S	topics/4__gravity/4_4__time-study/4_4_10__kerr-lines	Where the state-count lines fall for spinning black holes (Nov 28, 2026)		
 4.4.11	O	topics/4__gravity/4_4__time-study/4_4_11__ligo-check	The chain's line ladders against real LIGO–Virgo ringdowns (Nov 28, 2026)		
 4.4.12	X	topics/4__gravity/4_4__time-study/4_4_12__probability	"Does keeping probability at 1 supply ""balanced for every observer""? (Nov 28, 2026)"	3.3	
 4.4.13	S	topics/4__gravity/4_4__time-study/4_4_13__quantum	Does the same chain give quantum phase? (Nov 28, 2026)	3.1	
-4.4.14	X	topics/4__gravity/4_4__time-study/4_4_14__states	Does the law fix how many states each step holds? (Nov 28, 2026)		
+4.4.14	X	topics/4__gravity/4_4__time-study/4_4_14__states	Does the operation fix how many states each step holds? (Nov 28, 2026)		
 4.4.15	O	topics/4__gravity/4_4__time-study/4_4_15__edge-pieces	Do the gauge edge pieces at a horizon change the count of 2?		
-4.4.16	S	topics/4__gravity/4_4__time-study/4_4_16__forced-two	Does the law force 2 states per step?		
+4.4.16	S	topics/4__gravity/4_4__time-study/4_4_16__forced-two	Does the operation force 2 states per step?		
 4.4.17	S	topics/4__gravity/4_4__time-study/4_4_17__four-or-two	Four or two?		
 4.4.18	S	topics/4__gravity/4_4__time-study/4_4_18__winding-twist	Does the helix's winding force horizon steps to twist?		
 4.4.19	O	topics/4__gravity/4_4__time-study/4_4_19__append-only-log	Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading	1.8, 7.5	
 4.4.20	O	topics/4__gravity/4_4__time-study/4_4_20__grown-helix	Does the time helix have to grow one way? And is the speed of light how long it takes to write the log?	0.4.4, 0.7	
-4.4.21	O	topics/4__gravity/4_4__time-study/4_4_21__written-edge	Can the law give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers)	0.4.4	
+4.4.21	O	topics/4__gravity/4_4__time-study/4_4_21__written-edge	Can the operation give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers)	0.4.4	
 4.4.22	O	topics/4__gravity/4_4__time-study/4_4_22__written-dial	Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way)	0.7	
-4.4.23	O	topics/4__gravity/4_4__time-study/4_4_23__two-way-dial	Does a dial that pushes back give time a direction? (no, as in general relativity; and the law's two-way rule does not clump)	0.7	
+4.4.23	O	topics/4__gravity/4_4__time-study/4_4_23__two-way-dial	Does a dial that pushes back give time a direction? (no, as in general relativity; and the operation's two-way rule does not clump)	0.7	
 4.4.25	O	topics/4__gravity/4_4__time-study/4_4_25__cell-unit	Can one cell of the self-writing log be the length unit? (yes, of spacetime, not space; its size still needs ħ and G)	4.5.5	
 4.4.26	O	topics/4__gravity/4_4__time-study/4_4_26__writer-signatures	Looking for the log's writer by its signatures (its rules show, its hand hides: order, tick, cost and dice can't be seen from inside)	3.3	
 4.4.26.1	O	topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell	Can a hidden writer beat Bell's bound with its order unseen? (no: it shows its speed or must write the future, which the log doesn't); the edges of no-signalling (the future's lean is readable only in hindsight)	3.3	
 4.4.27	O	topics/4__gravity/4_4__time-study/4_4_27__random-cells	Can the self-writing log run on randomly placed cells? (yes, by a one-to-one pairing that picks no frame, but values enter at births and waves are lost)	4.4.25	
-4.4.28	O	topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write	Is collapse the law writing a new log entry, with energy balanced? (as bookkeeping yes: collapse is the path sum restricted to what is written, and Feynman's weight is the law at k = i; energy balances only with a payer; which outcome and when stay outside)	3.3	
+4.4.28	O	topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write	Is collapse the operation writing a new log entry, with energy balanced? (as bookkeeping yes: collapse is the path sum restricted to what is written, and Feynman's weight is the operation at k = i; energy balances only with a payer; which outcome and when stay outside)	3.3	
 4.4.28.1	O	topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix	Penrose's clock against the log's cell, the helix's second axis, the tight coil (the clock fits as a rewriting, but a Planck-cell mass smear is out by 10^74; the second axis is the link of the probability current; a tight coil pulls the sum onto least action)	3.3	
 4.4.29	W	topics/4__gravity/4_4__time-study/4_4_29__the-hunt	The hunt: what single object gives probability, information and gravity? (a riddle with clues and 106 suspects; brainstorm paused; first suspect followed: the triple helix)	3.3	
-4.4.29.1	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix	The triple helix: three space strands turning together around time (rigid = the time helix; its shapes = a qubit; the pull of probability = the triangle's area; the law braids only as its turn; no 1/r² from shapes)	3.3	
-4.4.29.2	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_2__where-odds-come-from	Where quantum probability comes from (six accounts; pilot wave fits best: odds = not knowing the start, its steering mixes them into |ψ|² and erases information; the law's two dials at k = i build the Bloch helix)	3.3	
-4.4.29.3	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons	Bilson-Thompson's braided ribbons read through the law (a half twist is the law's half turn; charge is the coil's turn count, which the lift forgets and the helix keeps; one dial sees braids only as lattice steps; strands that read each other braid fully, full twist −1)	3.3	
-4.4.29.4	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils	A crowd of coils (the law's misfit between neighbouring coils): lined up = empty space; a tangle (vortex) is stuck, carries a whole turn count and a core sized by the width dial; tangles pull or push as 1/d by sign, charge-like, not gravity-like	3.3	F
+4.4.29.1	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix	The triple helix: three space strands turning together around time (rigid = the time helix; its shapes = a qubit; the pull of probability = the triangle's area; the operation braids only as its turn; no 1/r² from shapes)	3.3	
+4.4.29.2	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_2__where-odds-come-from	Where quantum probability comes from (six accounts; pilot wave fits best: odds = not knowing the start, its steering mixes them into |ψ|² and erases information; the operation's two dials at k = i build the Bloch helix)	3.3	
+4.4.29.3	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons	Bilson-Thompson's braided ribbons read through the operation (a half twist is the operation's half turn; charge is the coil's turn count, which the lift forgets and the helix keeps; one dial sees braids only as lattice steps; strands that read each other braid fully, full twist −1)	3.3	
+4.4.29.4	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils	A crowd of coils (the operation's misfit between neighbouring coils): lined up = empty space; a tangle (vortex) is stuck, carries a whole turn count and a core sized by the width dial; tangles pull or push as 1/d by sign, charge-like, not gravity-like	3.3	F
 4.4.29.5	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_5__gravity-from-energy	Gravity from a tangle's energy: every tangle thins the coils round it (xi^2/r^2, either sign) and is cheaper where coils are thin, so tangles draw each other in regardless of sign; but the pull is short-ranged and a neutral pair's thinning cancels, so mass sources no field	3.3	F
 4.4.29.6	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_6__tangles-in-3d	Tangles in 3D: one law coil can't hold a knot (tangle lines shrink; linked rings meet at a zero-width spot and swap strands), but a pair of coils (the qubit's two) holds a whole-number Hopf knot count that smooth changes can't undo; miss: no size of its own (Derrick)	3.3	F
-4.4.29.7	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_7__particle-list	The particle list from the law's tangles: with opposite tangles annihilating, the survivors are Bilson-Thompson's 15 states (charges in thirds, colours), explaining the no-mixing rule; three colour turns = the electron's twist, read as -1 by the moving dial (C68); miss: like tangles fly apart, nothing binds a particle	3.3	F
+4.4.29.7	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_7__particle-list	The particle list from the operation's tangles: with opposite tangles annihilating, the survivors are Bilson-Thompson's 15 states (charges in thirds, colours), explaining the no-mixing rule; three colour turns = the electron's twist, read as -1 by the moving dial (C68); miss: like tangles fly apart, nothing binds a particle	3.3	F
 4.4.29.8	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_8__stretchy-rope	A stretchy rope: the width's stiffness sets a tangle's size (core ~ 1/sqrt(lam)); the rope alone never binds like tangles, but with a law turn on every link, stretchy (lam < 1) makes like tangles attract and an electron's three merge into one sized triple tangle, stiff makes them repel, lam = 1 no force (type I/II; abelian Higgs)	3.3	F
 4.4.29.9	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_9__solitons-and-tangles	Solitons and tangles: the same law-coil rope carries dark solitons whose width is set by the stretchiness; the still one is a half turn through zero width, the profile of any line through a tangle; in 2D a black stripe breaks into tangle pairs; shallow ones obey KdV and their two-soliton is 5.4.1's cube (pair weight -> KdV's); a real link, partly generic (KdV is universal)	5.4	F
 4.4.29.10	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_10__held-electron	A held electron: with a pair of law coils per point, one stiff and one stretchy, sharing link turns, like tangles attract far off and repel close up (type 1.5), so an electron's three settle at one size from either side and stay three; the stiff coil keeps three cores, the stretchy one a shared bag; miss: equal coils merge or scatter	3.3	F
 4.4.29.11	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour	A quark among held tangles: an odd strand on the stretchy coil holds and always takes the middle of a row of three, but from each of three places it is one state turned, so colour as three distinct states does not come out; misses: the uncharged odd strand splits into half-tangles, the held quark carries 5/6 of the electron's charge, not 2/3	3.3	F
 4.4.29.12	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_12__braid-words-and-kicks	Braid-word orbits of three held tangles, and kicks: the figure-eight dies before the tangles' pull is a tenth on, the orbits that close never change order (empty word) and are unstable; the held electron sits in a happy valley whose edge is energy (no kick under 0.288 breaks it, just above it leaks out after a delay), not topology	6.4	F
-4.4.29.13	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_13__the-suspect	The suspect, defined: a woven rope, two of the law's coils per point (one stiff, one stretchy) joined by a shared turn on every link, particles as its tangles; what it already shows, its gaps with the test for each, and what would rule it out	3.3	F
+4.4.29.13	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_13__the-suspect	The suspect, defined: a woven rope, two of the operation's coils per point (one stiff, one stretchy) joined by a shared turn on every link, particles as its tangles; what it already shows, its gaps with the test for each, and what would rule it out	3.3	F
 4.4.29.14	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_14__stability-and-decay	Why the held electron lasts and what a decay looks like: the rope keeps two turn counts through splits and noise, the held electron is the cheapest arrangement with its counts (no lock needed, as for the real electron), heavier tangles with an open channel split, half a strand is held in by a rising cost; in the point model a small jiggle gives exponential escape with an Arrhenius half-life. Misses: no beta-decay twist flip, thermal hopping not tunnelling		F
-4.4.29.15	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law	What the law gives the rope: the link turn is forced once each point sets its own zero of turn (gauge principle, Lean), the second coil with a shared turn comes from the law on quaternions (Lean), but the quaternion's one width gives equal stiffness, and the electron then has no size of its own, so the stiffness pair stays borrowed; coils on links alone can't hold a tangle; shared arms are the stretchy coil; a one-way grid splits colour 1+2		
+4.4.29.15	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law	What the operation gives the rope: the link turn is forced once each point sets its own zero of turn (gauge principle, Lean), the second coil with a shared turn comes from the axioms on quaternions (Lean), but the quaternion's one width gives equal stiffness, and the electron then has no size of its own, so the stiffness pair stays borrowed; coils on links alone can't hold a tangle; shared arms are the stretchy coil; a one-way grid splits colour 1+2		
 4.4.29.16	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs	Slack and springs: a plain spring net with knots that draw in slack does not pull (Eshelby); the loose coil as a spring mattress gives a universal 1/r^2 pull only if it has no spring of its own (with one it is Yukawa); a fully drawn region grows linearly with slack, like a horizon; a twisted knot drags a 3D spring net in the Lense-Thirring pattern, and joins page 4.2.4		F
 4.4.29.17	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_17__literature	Literature check for the suspect: slack gravity, scalar pulls, twist as charge, colour as the odd strand, semilocal strings and spin one half are all in print, with the reasons they fell short; what could still be new is narrow		
-4.4.29.18	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync	Local clocks that tend to agree: the sync pull is 1/r^2, attracts like offsets in proportion to the product, its next rung is tidal 1/r^3; a shared clock screens it; rate sync gives time dilation, phase sync does not; the law ladder gives beta = 1 but a clock field alone leaves space flat (light bending and perihelion fail); two-knot network view equals the field view		F
-4.4.29.19	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_19__whirl	The skipping-rope whirl: a whirl moves turns from twist into writhe while the linking count stays, so charge is the linking count; one whirl quantum carries a whole spin (Lean), never a half; a knot tied into the net can be spin 1/2 (720-degree return, the law's quaternion level)	3	
+4.4.29.18	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync	Local clocks that tend to agree: the sync pull is 1/r^2, attracts like offsets in proportion to the product, its next rung is tidal 1/r^3; a shared clock screens it; rate sync gives time dilation, phase sync does not; the operation ladder gives beta = 1 but a clock field alone leaves space flat (light bending and perihelion fail); two-knot network view equals the field view		F
+4.4.29.19	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_19__whirl	The skipping-rope whirl: a whirl moves turns from twist into writhe while the linking count stays, so charge is the linking count; one whirl quantum carries a whole spin (Lean), never a half; a knot tied into the net can be spin 1/2 (720-degree return, the operation's quaternion level)	3	
 4.5.1	O	topics/4__gravity/4_5_1__bridges-study	All the quantum–gravity bridges as one study, ours included (Nov 28, 2026)		
 4.5.1.1	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_1__c2-two-body	C2 follow-up: does the river's two-body rule rebuild Kerr? (Nov 28, 2026)		
 4.5.1.2	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_2__candidates	Bridges study, candidates C1 to C3 (Nov 28, 2026)		
-4.5.1.3	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-law	Deriving the Kerr helix from the law (on the d dial)		
+4.5.1.3	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-law	Deriving the Kerr helix from the axioms (on the d dial)		
 4.5.1.4	S	topics/4__gravity/4_5_1__bridges-study/4_5_1_4__c2-one-body	One spinning body: do the river's rules give the moved mass and the helix?		
 4.5.1.5	S	topics/4__gravity/4_5_1__bridges-study/4_5_1_5__winding-slowdown	Phase winding at E/ħ and gravity's clock slowdown		
 4.5.2	O	topics/4__gravity/4_5_2__physics-bridges	Bridges between Root Composition Theory and the major physics theories		
@@ -286,7 +286,7 @@ code	status	path	title	also_at	fit
 5.2.4	S	topics/5__fields/5_2_4__dial-point-processes	Point processes on the dial (Nov 25, 2026)		
 5.2.5	S	topics/5__fields/5_2_5__diamond-lattice	The diamond hierarchical lattice on the landscape (Nov 25, 2026)		
 5.2.6	S	topics/5__fields/5_2_6__ssh-chain	SSH chain checks		
-5.3.1	S	topics/5__fields/5_3_1__fluid-substrate	Spacetime as a turbulent fluid the law works on (Nov 29, 2026)		
+5.3.1	S	topics/5__fields/5_3_1__fluid-substrate	Spacetime as a turbulent fluid the operation works on (Nov 29, 2026)		
 5.3.2	S	topics/5__fields/5_3_2__fluid-lens	Fluid lens: a tool for the framework (Nov 29–30, 2026)	9 (a tool)	
 5.4.1	S	topics/5__fields/5_4_1__solitons-rungs	Solitons on the rungs		
 5.4.2	S	topics/5__fields/5_4_2__common-pdes	Common PDEs in Fused Mult-Add Algebra		
@@ -350,7 +350,7 @@ code	status	path	title	also_at	fit
 6.5.3	S	topics/6__big-problems/6_5_3__fermat-counterexample-map	Fermat counterexample map		
 6.6	S	topics/6__big-problems/6_6__p-vs-np	P vs NP: what can't work, and where the circle operation touches it		
 6.7	S	topics/6__big-problems/6_7__unsolved-problems-lens	Unsolved problems through the mult-add lens		
-6.8	O	topics/6__big-problems/6_8__medium-problems-and-uses	Medium open problems and real-world uses: where the law fits, ranked, with four tried	7.5.1, 7.2.5, 8.4	
+6.8	O	topics/6__big-problems/6_8__medium-problems-and-uses	Medium open problems and real-world uses: where the operation fits, ranked, with four tried	7.5.1, 7.2.5, 8.4	
 7.1.1	S	topics/7__pure-math/7_1_1__abstract-algebra	Algebra atlas		
 7.1.2	S	topics/7__pure-math/7_1_2__linear-algebra	Linear algebra		
 7.1.3	S	topics/7__pure-math/7_1_3__groups-lie	Group theory and Lie groups through the circle operation (Nov 25, 2026)		
@@ -365,8 +365,8 @@ code	status	path	title	also_at	fit
 7.2.6	S	topics/7__pure-math/7_2_6__dynamical-systems	Dynamical systems through the circle operation (Nov 25, 2026)		
 7.2.7	S	topics/7__pure-math/7_2_7__measure-probability	Measure theory and probability through circle-operation		
 7.2.8	S	topics/7__pure-math/7_2_8__statistics	Statistics from the circle operation		
-7.2.9	S	topics/7__pure-math/7_2_9__jet-solver	The jet solver: the smallest toolkit on the law for differential equations	0.1	
-7.2.10	W	topics/7__pure-math/7_2_10__textbook-side-by-side	The textbook side by side: Stewart's worked examples, the textbook's way and the law's	0.5	
+7.2.9	S	topics/7__pure-math/7_2_9__jet-solver	The jet solver: the smallest toolkit on the operation for differential equations	0.1	
+7.2.10	W	topics/7__pure-math/7_2_10__textbook-side-by-side	The textbook side by side: Stewart's worked examples, the textbook's way and the operation's	0.5	
 7.3.1	S	topics/7__pure-math/7_3_1__topology	Topology (K-theory, Adams operations, Hopf invariant one)		
 7.3.2	S	topics/7__pure-math/7_3_2__knot-theory	Knot theory through the circle operation (Nov 25, 2026)		
 7.3.3	S	topics/7__pure-math/7_3_3__toric	Toric geometry and the primes		

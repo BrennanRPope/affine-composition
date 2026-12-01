@@ -15,7 +15,7 @@
       U 0 = 0,  U 1 = 1,  U (n+2) = P·U (n+1) − Q·U n,
       a^(⊕(n+1)) = a·U(n+1) / (U(n+1) − Q·U n)                      (iter_lucas)
 
-  Fibonacci is the Lucas sequence with P = 1, Q = −1, and that is exactly the law at
+  Fibonacci is the Lucas sequence with P = 1, Q = −1, and that is exactly the operation at
   (k, q) = (−1, −1) adding 1 to itself: 1, 1/2, 2/3, 3/5, 5/8, … (golden_law_fib).
 
   The standard facts used are Lucas's (1878): the addition rule, Cassini's identity, and the
@@ -36,19 +36,19 @@ set_option linter.unusedSectionVars false
 section Ring
 variable {R : Type} [Lean.Grind.CommRing R]
 
-/-- Adding a in the law (k, q), acting on the pair (x, y) that stands for x/y. -/
+/-- Adding a in the axioms (k, q), acting on the pair (x, y) that stands for x/y. -/
 def step (k q a : R) (v : R × R) : R × R :=
   ((1 + k * a) * v.1 + a * v.2, (-(q * a)) * v.1 + v.2)
 
-/-- The step's top entry is the law's numerator: x + a·y + k·x·a (for y = 1, circK k x a). -/
+/-- The step's top entry is the operation's numerator: x + a·y + k·x·a (for y = 1, circK k x a). -/
 theorem step_num (k q a x y : R) : (step k q a (x, y)).1 = x + a * y + k * x * a := by
   unfold step; grind
 
-/-- The step's bottom entry is the law's denominator: y − q·x·a (for y = 1, 1 − q·x·a). -/
+/-- The step's bottom entry is the operation's denominator: y − q·x·a (for y = 1, 1 − q·x·a). -/
 theorem step_den (k q a x y : R) : (step k q a (x, y)).2 = y - q * x * a := by
   unfold step; grind
 
-/-- With y = 1 the step is exactly the law: numerator circK k x a, denominator 1 − q·x·a. -/
+/-- With y = 1 the step is exactly the operation: numerator circK k x a, denominator 1 − q·x·a. -/
 theorem step_is_law (k q a x : R) :
     step k q a (x, 1) = (circK k x a, 1 - q * x * a) := by
   unfold step circK; grind
@@ -91,7 +91,7 @@ theorem iter_lucas (k q a : R) (n : Nat) :
 /-- The trace of the step is P = 2 + k·a. -/
 theorem step_trace (k a : R) : (1 + k * a) + 1 = 2 + k * a := by grind
 
-/-- The determinant of the step is Q = 1 + k·a + q·a²: the law's wall polynomial. -/
+/-- The determinant of the step is Q = 1 + k·a + q·a²: the operation's wall polynomial. -/
 theorem step_det (k q a : R) : (1 + k * a) * 1 - a * (-(q * a)) = 1 + k * a + q * a * a := by
   grind
 
@@ -105,7 +105,7 @@ theorem wall_absorbs (k q w x y : R) (hw : 1 + k * w + q * w * w = 0) :
   rw [hw] at h
   grind
 
-/-- Associativity of the law, read on the counting sequence, is Lucas's addition rule:
+/-- Associativity of the operation, read on the counting sequence, is Lucas's addition rule:
     U(m+n+1) = U(m+1)·U(n+1) − Q·U m·U n. Proved for the pair (n, n+1) together. -/
 theorem lucas_add_pair (P Q : R) (m n : Nat) :
     lucas P Q (m + n + 1) = lucas P Q (m + 1) * lucas P Q (n + 1) - Q * lucas P Q m * lucas P Q n ∧
@@ -183,7 +183,7 @@ theorem golden_step (x y : R) : step (-1) (-1) 1 (x, y) = (y, x + y) := by
 theorem ladder_is_step (p : Int × Int) : SimpleLaws.ladderStep p = step 1 (-1) 1 p := by
   simp only [SimpleLaws.ladderStep, step, Prod.mk.injEq]; constructor <;> grind
 
-/-- Mirror: flipping the sign of every value takes the law at (k, q) to the law at (−k, q). -/
+/-- Mirror: flipping the sign of every value takes the operation at (k, q) to the operation at (−k, q). -/
 theorem mirror_num (k a b : R) : -(circK k (-a) (-b)) = circK (-k) a b := by
   unfold circK; grind
 
@@ -213,7 +213,7 @@ theorem lucas_fib_pair (n : Nat) :
 
 theorem lucas_fib (n : Nat) : lucas (1 : Int) (-1) n = SimpleLaws.fib n := (lucas_fib_pair n).1
 
-/-- In the law a ⊕ b = (a + b − ab)/(1 + ab), adding 1 to itself n + 1 times gives
+/-- In the axioms a ⊕ b = (a + b − ab)/(1 + ab), adding 1 to itself n + 1 times gives
     F(n+1)/F(n+2): 1, 1/2, 2/3, 3/5, 5/8, …, marching into the golden wall 1/φ. -/
 theorem golden_law_fib (n : Nat) :
     iter (-1 : Int) (-1) 1 (n + 1) = (SimpleLaws.fib (n + 1), SimpleLaws.fib (n + 2)) := by

@@ -11,14 +11,14 @@
   curve that blows up in finite time for k < 0. What is proved here, over any commutative ring
   (the wall statement over a field):
 
-    1. Geometry, one step (`stretch_about_wall`): every step of the law is a stretch about the wall
+    1. Geometry, one step (`stretch_about_wall`): every step of the operation is a stretch about the wall
        w = −1/k (k·w = −1) by the factor 1 + k·a. At k = 0 the factor is 1 and the step is a
        translation (`translate_at_zero`): the centre has run off to infinity.
     2. Dynamics, many steps (`wpow_from_wall`): n steps of the same a stretch the distance from the
        wall by (1 + k·a)^n, which is compounding. At k = 0, n steps add n·a (`wpow_at_zero`): linear.
     3. The curve's own clock (`clock_pow`, `periods_pow`): for k = 1/m, Z = (1 + k·t)^m, and
        Z(s ∘ₖ t) = Z(s)·Z(t); n periods of a give Z(a)^n. Each curve is exponential in a clock
-       whose ticks combine by the law; only k = 0 is exponential in a clock whose ticks add.
+       whose ticks combine by the operation; only k = 0 is exponential in a clock whose ticks add.
     4. The wall is where size reaches zero (`size_zero_at_wall`), or, on the blow-up side where
        Z = 1/(1 + |k|t)^m, where size has no finite value (`no_size_at_wall`).
     5. The rungs at t = 0 (`rung`): the n-th derivative of Z_k at 0 is ∏_{j<n} (1 − j·k). Every
@@ -43,7 +43,7 @@ set_option linter.unusedSectionVars false
 section Ring
 variable {R : Type} [CommRing R]
 
-/-- One step of the law is a stretch about the wall w (k·w = −1) by the factor 1 + k·a. -/
+/-- One step of the operation is a stretch about the wall w (k·w = −1) by the factor 1 + k·a. -/
 theorem stretch_about_wall (k a x w : R) (hw : k * w = -1) :
     circK k a x - w = (1 + k * a) * (x - w) := by
   unfold circK

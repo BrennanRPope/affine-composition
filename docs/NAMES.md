@@ -22,7 +22,7 @@ turned up when we searched. It is not a claim that nobody has it.
 
 ## 1. The affine line: the circle operation and its moves
 
-The core law a ∘ₖ b = a + b + k·ab is composition of the affine maps T_a(x) = (1 + ka)x + a, which all scale about one
+The core operation a ∘ₖ b = a + b + k·ab is composition of the affine maps T_a(x) = (1 + ka)x + a, which all scale about one
 centre, the wall −1/k. In school letters, T_a is the line y = m·x + b with slope m = 1 + k·a and intercept b = a
 ([0.7](../topics/0__trunk/0_7__slope-intercept/README.md)). Every name in this section is a name for one of those maps or
 for how they combine.
@@ -45,7 +45,7 @@ for how they combine.
 
 ## 2. The projective line: the second dial and the slides
 
-The curvature dial d takes the law one step past affine geometry, to maps of the projective line that fix 0. These are
+The curvature dial d takes the operation one step past affine geometry, to maps of the projective line that fix 0. These are
 standard too, but they are projective, not affine, so they are listed here and not in section 1.
 
 | Project term | Symbol | Standard name | First source | Ours? |

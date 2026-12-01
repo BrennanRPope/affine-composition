@@ -6,7 +6,7 @@
   1. Tunnelling: the key step of the phase average, A² − B² = (1 + t₁ + t₂)², with
      A = 1 + t₁ ∘₂ t₂ and B² = 4 t₁ t₂ (1 + t₁)(1 + t₂).
   2. Tunnelling: 1 + 2(t₁ ∘₂ t₂) = (1 + 2t₁)(1 + 2t₂): the mean resistance law is ∘₂.
-  3. Elliptic, Edwards parameter 0: the conic's norm a x² + y² is multiplicative under the law
+  3. Elliptic, Edwards parameter 0: the conic's norm a x² + y² is multiplicative under the operation
      (x₁y₂ + y₁x₂, y₁y₂ − a x₁x₂): our k = 0 law is the norm-one group.
   4. Acids: equal off-diagonals give pair-product corner weights only at c = 0, 1 or −2.
   (The order gap a₁c₂ − a₂c₁ for reforms is already `OrderDial.order_gap`.)

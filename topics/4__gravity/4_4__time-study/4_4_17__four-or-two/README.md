@@ -4,7 +4,7 @@
 
 ![Four or two](figures/ft1_four_or_two.png)
 
-**Question (Brennan):** using everything new in the time helix, is there a reason in the law to prefer i's orbit (4 states per step) or the d-flip's (2)?
+**Question (Brennan):** using everything new in the time helix, is there a reason in the axioms to prefer i's orbit (4 states per step) or the d-flip's (2)?
 
 **Answer:** yes, 2, once you count states rather than phases.
 

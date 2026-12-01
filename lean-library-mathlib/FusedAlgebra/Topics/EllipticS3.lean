@@ -63,7 +63,7 @@ theorem gen_mul_self (k q : R) : gen k q * gen k q = k • gen k q - q • 1 := 
   fin_cases i <;> fin_cases j <;> simp [gen, Matrix.mul_apply, Fin.sum_univ_two] <;> ring
 
 /-- The matrix lift: `(1 + a • G) * (1 + b • G) = (1 - q * a * b) • 1 + N • G` with
-`N = wAdd k a b = a + b + k * a * b`. Dividing by `D = 1 - q * a * b` gives the law
+`N = wAdd k a b = a + b + k * a * b`. Dividing by `D = 1 - q * a * b` gives the operation
 `F = N / D` of the landscape point `(k, q)`. -/
 theorem one_add_smul_gen_mul (k q a b : R) :
     (1 + a • gen k q) * (1 + b • gen k q) = (1 - q * a * b) • 1 + wAdd k a b • gen k q := by

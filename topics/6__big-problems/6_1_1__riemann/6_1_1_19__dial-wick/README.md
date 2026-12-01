@@ -16,7 +16,7 @@ The other two turns (the d value in the metric only, and the viscosity phase) ei
 
 ## 1. The turn: d → −d is x → i x
 
-Our plane law is x ↦ (x + a)/(1 − d·a·x) at k = 0. Put i x and i a in: the law at d becomes i × (the law at −d) (W15). At d = +1 that is tan addition (rotations; the plane number squares to −1, so ζ's own complex plane is d = +1). At d = −1 it is tanh addition (boosts, light). So **the Wick turn of the d dial is x → i x**. Nothing else is needed.
+Our plane law is x ↦ (x + a)/(1 − d·a·x) at k = 0. Put i x and i a in: the operation at d becomes i × (the operation at −d) (W15). At d = +1 that is tan addition (rotations; the plane number squares to −1, so ζ's own complex plane is d = +1). At d = −1 it is tanh addition (boosts, light). So **the Wick turn of the d dial is x → i x**. Nothing else is needed.
 
 Applied to the heat-flow function H_t(z) = ∫ e^{tu²} Φ(u) cos(zu) du, which runs dH/dt = −H_zz (backward heat):
 
@@ -55,7 +55,7 @@ The Hill-radius threshold d* = √(2/S) carries over unchanged, because the turn
 
 ![Figure C](figures/figC_other_turns.png)
 
-**C1–C2. Half turn, metric only.** ζ's law is the gradient of 2 log(distance) in the metric dx² + d·dy² with d = −1. Real charges are the same with d = +1. For any d the law splits exactly as v = (1 − d)/2 · (ζ's holomorphic law) + (1 + d)/2 · (its mirror image) (W11). Only d = −1 is the zero flow of a function.
+**C1–C2. Half turn, metric only.** ζ's law is the gradient of 2 log(distance) in the metric dx² + d·dy² with d = −1. Real charges are the same with d = +1. For any d the operation splits exactly as v = (1 − d)/2 · (ζ's holomorphic law) + (1 + d)/2 · (its mirror image) (W11). Only d = −1 is the zero flow of a function.
 
 - A vertical ripple on a crystal grows at d × 2(πq − q²/2) (W12): the line attracts for d < 0 and repels for d > 0.
 - An off-line pair is captured for d < 0 (time ∝ 1/|d|: 0.036 at d = −1, 0.072 at d = −0.5), frozen at d = 0, and escapes for d > 0 (W13).
@@ -71,7 +71,7 @@ So the question can be settled at d = +1 (nothing is ever captured), but the ans
 So the viscosity dial is derived (zoom plus clock), and its one physical point is the d-dial quarter turn.
 
 **Other dials.**
-- **s (height):** picks which zeros you look at; it does not change the law.
+- **s (height):** picks which zeros you look at; it does not change the operation.
 - **p (ℓp exponent):** turning y → iy flips the sign of the y term only at p = 2, which is the metric case above.
 - **t (odds), q, r:** none acts on viscosity, on the metric sign, or on the threshold. q and r are derived (the dial audit).
 

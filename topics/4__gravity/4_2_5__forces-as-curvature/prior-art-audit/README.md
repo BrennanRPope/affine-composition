@@ -17,7 +17,7 @@ source: `raw/`. Colour key: **blue = new as far as this search shows, orange = p
      the loop's associator as the holonomy of a triangle.
    - The 3D law the forces rounds use is, letter for letter, the "κ-addition" of the constant-curvature machine-learning
      papers (Bachmann, Bécigneul and Ganea 2020), with κ = q (check K1).
-   - Ungar's gyrovector spaces already have the q < 0 side: Einstein addition, and the Thomas–Wigner turn as the law's
+   - Ungar's gyrovector spaces already have the q < 0 side: Einstein addition, and the Thomas–Wigner turn as the operation's
      twist.
 2. **The physics rounds rebuild known physics, and two of their "ours" items are published.**
    - Round 25's tide, 3/2(q̄ − q_loc), is Sussman's 2013 formula (the tide is the gap between mean and local density)
@@ -29,8 +29,8 @@ source: `raw/`. Colour key: **blue = new as far as this search shows, orange = p
 3. **The new pieces are mathematics.** Of 73 claims checked, 13 are new as far as the search shows, 39 partly known and
    21 already in print (Figures 1 and 2). Eight of the 13 are pure mathematics. Most are small. Four look like real
    leads on their own merits (section 6).
-4. **No prediction yet is both forced by the law alone and testable.** The one gravity number the law forces, read
-   literally, is ruled out. The live question (is space closed?) needs a choice the law doesn't make, as round 28 confirms (section 7).
+4. **No prediction yet is both forced by the operation alone and testable.** The one gravity number the operation forces, read
+   literally, is ruled out. The live question (is space closed?) needs a choice the operation doesn't make, as round 28 confirms (section 7).
 
 **So, honestly: is it novel, and more than straight math?** The rule is classical, and so is the program of building
 geometry and spacetime from one composition law. What the project adds to physics so far is a careful, checked
@@ -39,14 +39,14 @@ content is mathematical, and some of it is good. It is "straight math" in the se
 question.
 
 **Does this open a lead?** Yes, but not the one hoped for. The four math leads in section 6 are worth following on
-their own. The physics program is not a lead toward new physics unless it finds a number the law forces that physics
+their own. The physics program is not a lead toward new physics unless it finds a number the operation forces that physics
 leaves free, and the search so far has none.
 
 ![Figure 1](figures/fig1-claim-map.png)
 
 *Figure 1. Every claim the repo marks as ours, one tile each, sorted within each area from new (blue) to in print
 (grey). A coloured border marks a prediction candidate: red is ruled out, dash-dot grey is worked with no lead (C2, round 28), dashed black is a
-yes/no a calculation settles, and dotted purple is fixed by the law but out of reach. "(?)" means low confidence: a thin
+yes/no a calculation settles, and dotted purple is fixed by the operation but out of reach. "(?)" means low confidence: a thin
 search, or sources seen only as abstracts.*
 
 ![Figure 2](figures/fig2-by-area.png)
@@ -85,15 +85,15 @@ too, but on momentum space, and it is the only neighbour that makes testable pre
 | A1 | One law with a curvature dial makes S³, flat space, boosts and de Sitter, then gauge fields as loops | **Partly known.** The core is in print | high | Nesterov & Sabinin, Comment. Math. Univ. Carolinae 41 (2000), hep-th/0003238; Phys. Rev. D 62, 081501(R) (2000), hep-th/0010159; hep-th/0406229 (FRW, 2004) |
 | A7 | The 3D law u⊕v = [(1 − 2q u·v − q\|v\|²)u + (1 + q\|u\|²)v]/(1 − 2q u·v + q²\|u\|²\|v\|²) | **In print** | high | Bachmann, Bécigneul, Ganea, ICML 2020, arXiv:1911.05076, Eq. 2 (κ = q); Skopek et al., ICLR 2020, arXiv:1911.08411. Check K1 |
 | A2a | At q < 0 the symmetric product √x·y·√x on positive matrices is Einstein addition | **In print** | high | S. Kim, J. Lie Theory 30 (2020) 445, Thms 3.3–3.4 |
-| A2b | At q > 0 the law is √x·y·√x on unit quaternions | **Partly known.** Expected from symmetric-space (Bruck) loops; not found stated for S³ | med | Kinyon math/9910111; Lawson & Lim 2004 |
+| A2b | At q > 0 the operation is √x·y·√x on unit quaternions | **Partly known.** Expected from symmetric-space (Bruck) loops; not found stated for S³ | med | Kinyon math/9910111; Lawson & Lim 2004 |
 | A3 | The twist is the Thomas–Wigner turn; on the sphere its angle is the spherical excess | **In print** | high | Ungar, arXiv:1302.5678, Eq. 74; Nesterov & Sabinin 2000 |
-| A4 | The law with a Lorentzian dot is a de Sitter symmetry; Λ = 3q | **In print** | high | Nesterov & Sabinin, PRD 62 (2000). Round 20 says "I haven't found it written in this form"; it should cite this |
+| A4 | The operation with a Lorentzian dot is a de Sitter symmetry; Λ = 3q | **In print** | high | Nesterov & Sabinin, PRD 62 (2000). Round 20 says "I haven't found it written in this form"; it should cite this |
 | A5 | Time as the fused shift: de Sitter's cosh t as a forward run plus an inverse run | **Partly known.** A restatement of cosh = (eᵗ + e⁻ᵗ)/2, as round 15 says | high | de Sitter 1917 |
 | A6 | Exactly one time direction | **In print** | high | Tegmark, CQG 14 (1997) L69; Dorling, Am. J. Phys. 38 (1970) 539 |
-| A8 | Regge slabs on corners the law grows obey Einstein's equations with curvature q | **Partly known.** Regge universes on the 600-cell are published; sizing them by the law is added | med | Tsuda & Fujiwara, arXiv:2011.04120 |
+| A8 | Regge slabs on corners the operation grows obey Einstein's equations with curvature q | **Partly known.** Regge universes on the 600-cell are published; sizing them by the operation is added | med | Tsuda & Fujiwara, arXiv:2011.04120 |
 
 **What appears in no neighbour:** the tie between the 3D law and the scalar law a + b + k·ab with its fused shift; Regge
-slabs on corners the law grows; and the q = +1 twist read as the Hopf connection, the lowest photon. All three rebuild
+slabs on corners the operation grows; and the q = +1 twist read as the Hopf connection, the lowest photon. All three rebuild
 known physics.
 
 **One caution on conventions.** Nesterov and Sabinin write their loop with biquaternions and a K/4 scaling. Their form
@@ -104,20 +104,20 @@ against their PDF before anyone quotes them.
 
 | # | Claim | Verdict | Conf. | Source |
 |---|---|---|---|---|
-| B1 | The law's twist is the f = 1 meron; the family ∇_X Y = f[X, Y]/2 with its vacua | **In print** | high | Cork, Kutluk, Lechtenfeld, Popov, arXiv:2104.02075, §6; Gibbons & Steif, hep-th/9311098; Ivanova, Lechtenfeld, Popov, PRL 119, 061601 (2017) |
+| B1 | The operation's twist is the f = 1 meron; the family ∇_X Y = f[X, Y]/2 with its vacua | **In print** | high | Cork, Kutluk, Lechtenfeld, Popov, arXiv:2104.02075, §6; Gibbons & Steif, hep-th/9311098; Ivanova, Lechtenfeld, Popov, PRL 119, 061601 (2017) |
 | B2 | Tide = 3/2(q̄ − q_loc) | **In print.** Same formula, renamed | high | Sussman, CQG 2013, arXiv:1209.1962, Eqs. 40a/42a. Check K2 |
 | B3 | Twist → q → tide | **In print.** Hamiltonian constraint plus B2 | high | Einstein–Yang–Mills initial data (Bartnik–McKinnon 1988; Sudarsky–Wald 1992) |
 | B4 | Twist as the Hopf photon; charge ½ as a coupling; zero total charge on closed space | **In print** | high | Rañada 1989; Kumar & Lechtenfeld, arXiv:2002.01005; Berry 1984 |
 | B5a | The n = 3 wave on de Sitter swings once, then freezes | **In print.** Exact for every n | high | Abbassi, Khodagholizadeh, Abbassi, EPJC 73:2592 (2013), arXiv:1207.0876. Check K4 |
-| B5b | Couplings (3, −6) of the wave to the law's field | **New as far as found.** The mechanism is known from SU(2) inflation models | low | Maleknejad & Komatsu, arXiv:1808.09076 |
-| B6 | Dust ball inside, Schwarzschild–de Sitter outside; the law gives Ricci, not Weyl | **In print** | high | Markovic & Shapiro, PRD 61, 084029 (2000) |
+| B5b | Couplings (3, −6) of the wave to the operation's field | **New as far as found.** The mechanism is known from SU(2) inflation models | low | Maleknejad & Komatsu, arXiv:1808.09076 |
+| B6 | Dust ball inside, Schwarzschild–de Sitter outside; the operation gives Ricci, not Weyl | **In print** | high | Markovic & Shapiro, PRD 61, 084029 (2000) |
 | B7 | Λ = 3q; only q > 0 closes space, so Λ > 0; ~202 halvings to today's Λ | **In print.** 202 ≈ log₂ 10⁶¹ restates Λ in Planck units | high | Time-symmetric constraint ³R = 2Λ (any GR text) |
 | B8 | Loop identity a∘b∘ā∘b̄ = k[a, b](1 + kā)(1 + kb̄); frame dragging as twist | **In print** | med–high | Circle (adjoint) group commutator; Pereira, Vargas, Zhang, CQG 18, 833 (2001) |
 | B9a | 1 − 6M/r = (1 − 2M/r)(1 − (2v)²); general rule T = (N − 4v²)/B | **Partly known.** ISCO at c/2 and the epicyclic formula are standard; the factorization is a rewrite. Check K3 | med | arXiv:2110.05764; Abramowicz & Kluźniak, gr-qc/0206063 |
 | B9b | Sommerfeld's advance per lap equals the Thomas turn, both 2π(γ − 1) | **Partly known.** Implied by Biedenharn 1983; not found as an equality | med | Biedenharn, Found. Phys. 13, 13 (1983) |
 | B12 | Gluon colour factor C_A = 3 from the hidden space's curvature | **In print** (the page's own verdict) | high | QCD; ALEPH, OPAL |
 | B14 | Ricci vs Weyl as why the 2D count couldn't see the mass | **Partly known.** A diagnosis of the project's own result using textbook facts | med | page's own verdict |
-| C2 | Space is closed if matter's rest slices are the law's 3-spheres | **Partly known.** A live cosmology question; the slicing is chosen | high | round 27 G3; round 28 S1–S3 (the law doesn't force the sign) |
+| C2 | Space is closed if matter's rest slices are the operation's 3-spheres | **Partly known.** A live cosmology question; the slicing is chosen | high | round 27 G3; round 28 S1–S3 (the operation doesn't force the sign) |
 
 **Check K3 found one loose statement.** The bridge survey (N2) says the 1 − 6M/r split holds "for any static round
 spacetime". It doesn't: in Schwarzschild–de Sitter the innermost stable orbit's local speed is 0.4943, not ½. The
@@ -178,18 +178,18 @@ None of these is physics. All of them would stand without the rest of the theory
 
 ## 7. Predictions
 
-Short version: **no candidate yet is both forced by the law alone and testable.**
+Short version: **no candidate yet is both forced by the operation alone and testable.**
 - **Gravity** is worked in forces round 27 (`../4_2_5_23__round27/README.md`, "Verdict first", and the G6
-  ledger in its `results.json`). Ten candidates: the law's one forced gravity number, read literally (Ω_k = −Ω_Λ), is
-  ruled out. Closed slices, which data could decide, are chosen, not forced, and round 28 found no lead there for the law.
+  ledger in its `results.json`). Ten candidates: the operation's one forced gravity number, read literally (Ω_k = −Ω_Λ), is
+  ruled out. Closed slices, which data could decide, are chosen, not forced, and round 28 found no lead there for the operation.
 - **Across the rest of the theory**, `PREDICTION-CANDIDATES.md` lists 22 candidates with file and line. The two
   flagged physics items are worked in forces round 28 (`../4_2_5_24__round28/README.md`, "Verdict first"),
-  with no lead: the law doesn't force the closed sign (C2, S1–S3), and its twist is curvature, not torsion, so it has
+  with no lead: the operation doesn't force the closed sign (C2, S1–S3), and its twist is curvature, not torsion, so it has
   no spin–twist coupling to compare with Einstein–Cartan's (C4, S4). C6, the dial as rolling dark energy, is round 29.
 
 ## 8. Corrections the repo should make
 
-- Round 20: cite Nesterov & Sabinin, PRD 62, 081501(R) (2000) for the law with a Lorentzian norm giving de Sitter.
+- Round 20: cite Nesterov & Sabinin, PRD 62, 081501(R) (2000) for the operation with a Lorentzian norm giving de Sitter.
 - Rounds 12 and 18: note that the closed form is κ-addition (Bachmann et al. 2020).
 - Round 25: the tide formula is Sussman's (CQG 2013); move it from "ours" to "textbook".
 - Round 26: the n = 3 wave is solved for every n by Abbassi et al. (2013).

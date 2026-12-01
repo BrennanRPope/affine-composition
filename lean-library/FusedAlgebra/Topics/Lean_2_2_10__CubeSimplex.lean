@@ -1,15 +1,15 @@
 /-
-  2.2.10 Cube, simplex and sphere: the law's dial runs from cube to simplex
+  2.2.10 Cube, simplex and sphere: the operation's dial runs from cube to simplex
   =========================================================================
 
   Companion: topics/2__shapes/2_2_10__cube-simplex-sphere/README.md and checks.py (claim C21).
   Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. Proved over the rationals.
 
   In the corner [0, 1]ⁿ, look at the region x₁ ∘ₖ x₂ ∘ₖ … ∘ₖ xₙ ≤ 1.
-    - At k = −1 the law is "at least one of independent chances", 1 − (1 − a)(1 − b), and it never
+    - At k = −1 the operation is "at least one of independent chances", 1 − (1 − a)(1 − b), and it never
       leaves [0, 1] (`either_unit`), so the fold of any point of the cube is at most 1: the region is
       the whole cube (`fold_cube`).
-    - At k = 0 the law is plain adding (`fold_simplex`), so the region is x₁ + … + xₙ ≤ 1: the simplex.
+    - At k = 0 the operation is plain adding (`fold_simplex`), so the region is x₁ + … + xₙ ≤ 1: the simplex.
   The checks in that folder measure the regions in between numerically; only the two ends are proved here.
 -/
 import FusedAlgebra.Lean_0_1__Base

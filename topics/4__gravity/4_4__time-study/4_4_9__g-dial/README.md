@@ -1,4 +1,4 @@
-# Can the law's dials fix the entropy per area, and so G? (Nov 28, 2026)
+# Can the operation's dials fix the entropy per area, and so G? (Nov 28, 2026)
 
 **Tree [4.4.9-X](../../../../docs/TREE.md)** · **forced fit** · dead end, kept · 4 Gravity, spacetime, time › 4.4 The time study
 
@@ -14,7 +14,7 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 
 **No dial fixes η, because η is a number per unit area and every one of the seven dials is a pure number with no length in
 it. A new dial would have to be a length, the chain's step size. That step fixes G only by being set to match G, so it doesn't
-earn its place yet as a dial; it's a unit the law needs, the way c sets speed.** The k dial does do one real thing: counting
+earn its place yet as a dial; it's a unit the operation needs, the way c sets speed.** The k dial does do one real thing: counting
 fields makes entropy = area/4G come out automatically, whatever the step is.
 
 1. **Units (F1).** With ħ = c = 1 every quantity is a power of one length. η goes as 1/length². The dials act on the chain's
@@ -39,10 +39,10 @@ fields makes entropy = area/4G come out automatically, whatever the step is.
 
 ## Does it open a lead?
 
-Not a strong one. A step length is needed (the law has c and the phase's i, but no length), and it would sit at the species
+Not a strong one. A step length is needed (the operation has c and the phase's i, but no length), and it would sit at the species
 scale. But a dial earns its place by predicting something it wasn't set to, and the only clean new prediction, light delay,
 is 18 orders of magnitude below what can be measured. The one bold prediction, empty-space energy, fails unless Λ is left free.
-What would change this: a reason inside the law for the number of states per step (for example a fixed count per cell), which
+What would change this: a reason inside the axioms for the number of states per step (for example a fixed count per cell), which
 would turn η·ℓ² into a predicted pure number. That's the open question, and it's honest to say nothing here answers it.
 
 ## Pictures

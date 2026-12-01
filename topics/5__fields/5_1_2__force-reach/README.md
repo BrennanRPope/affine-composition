@@ -23,12 +23,12 @@ The two meet in one known model: a mass that screens the field sideways, acting 
 
 ## Pass 1: with our own tools (fundamental to derived)
 
-### 1. The law's own linear form is the equation for a force's reach
+### 1. The operation's own linear form is the equation for a force's reach
 
 ![The dial plane](figures/f2_dial_plane.png)
 *f2. The (k, d) dial plane. Black: the border Δ = k² − 4d = 0, where the reach is unlimited (massless). Red, below: the line class, where a carrier of mass m = √Δ/2 is screened; lighter red = longer reach 2/√Δ. Blue, above: the circle class, where a closed direction makes a ladder of masses n√(−Δ) with rung 0 massless.*
 
-- The law's generator v(x) = 1 + kx + dx² is a Riccati flow. Writing x = −u′/(d·u) turns it into the linear equation u″ − k u′ + d u = 0 (A1). Taking out the drift (u = e^{kL/2} w) leaves **w″ = (Δ/4) w** (A2).
+- The operation's generator v(x) = 1 + kx + dx² is a Riccati flow. Writing x = −u′/(d·u) turns it into the linear equation u″ − k u′ + d u = 0 (A1). Taking out the drift (u = e^{kL/2} w) leaves **w″ = (Δ/4) w** (A2).
 - That is exactly the equation for the field of a massive carrier along a line, with **m² = Δ/4**, which is minus our curvature reading −Δ/4 (B6: the Green's function of −w″ + (Δ/4)w falls at rate √Δ/2 for four settings). The reach is the reading **2/√Δ**, built from the base dials k and d, as the design rule asks: reach is an output.
 - The three classes give the three behaviours (A3 to A5):
   - **Δ > 0:** the flow reaches its wall exponentially, rate √Δ (polished to 30 digits, P2): a reach scale.
@@ -40,8 +40,8 @@ The two meet in one known model: a mass that screens the field sideways, acting 
 ![Three spreads](figures/f3_spreads.png)
 *f3. A: the spread R(r) of field lines leaving a point obeys R″ = −K R (the Jacobi equation). Flat space gives r, negative curvature sinh, positive curvature sin. B: the pull 1/(4πR²). In negatively curved space the pull falls like e^{−2r}: a reach with no carrier mass at all. (On the sphere the naive pull is drawn; a closed space also needs an opposite charge somewhere.)*
 
-- The rate at which field lines spread, θ = R′/R, obeys θ′ = −K − θ², the Raychaudhuri equation. With x = −θ/K this is **our law x′ = 1 + K x²** with k = 0, d = K, and its curvature reading is exactly K (A6, A6b, Lean `raychaudhuri_is_law`).
-- So the law's curvature reading is literally the curvature that bends field lines. On hyperbolic space of curvature −s², a massless field is s(coth(sr) − 1)/(4π): Coulomb near the source (B7b), **e^{−2sr} far away** (B7c). Negative curvature screens on its own, with mass (D − 1)√|K| in D space dimensions.
+- The rate at which field lines spread, θ = R′/R, obeys θ′ = −K − θ², the Raychaudhuri equation. With x = −θ/K this is **our operation x′ = 1 + K x²** with k = 0, d = K, and its curvature reading is exactly K (A6, A6b, Lean `raychaudhuri_is_law`).
+- So the operation's curvature reading is literally the curvature that bends field lines. On hyperbolic space of curvature −s², a massless field is s(coth(sr) − 1)/(4π): Coulomb near the source (B7b), **e^{−2sr} far away** (B7c). Negative curvature screens on its own, with mass (D − 1)√|K| in D space dimensions.
 
 ### 3. A massive carrier's field is two dials multiplied
 
@@ -113,7 +113,7 @@ One nuance worth keeping: with real light quarks the tube breaks (a quark–anti
 | Higgs region and confinement region connected, no boundary (fundamental matter) | Fradkin–Shenker 1979 (a 2015 preprint by Grady disputes it; I did not check whether that challenge holds) | No |
 | String breaking at about 1.1–1.25 fm | Bali et al. (SESAM) 2005 | No |
 | **Carrier mass² = Δ/4 = minus our curvature reading; massless forces on the border Δ = 0** | | **Placement, ours** |
-| **Raychaudhuri's equation is our law with k = 0, d = K** | (the Riccati form is known) | **Placement, ours** |
+| **Raychaudhuri's equation is our operation with k = 0, d = K** | (the Riccati form is known) | **Placement, ours** |
 | **Same reading Δ: gap on the circle side (Yang–Mills page), screening on the line side (here)** | | **New here (framing)** |
 | **One reading D_eff for all three behaviours; two dials plus a keep/end switch** | the pieces are known | **New here (framing)** |
 

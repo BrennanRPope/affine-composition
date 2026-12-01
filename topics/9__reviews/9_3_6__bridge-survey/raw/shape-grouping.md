@@ -121,7 +121,7 @@ Every item below is **unnamed, needs checking**. Each one gives the concrete ide
    - boolean-lattice calls its formula "ours, probably folklore". Hückel/Chebyshev (chemistry 4, 12) would be its literature anchor.
    - The levels 2cos(jπ/(N+1)) are:
      - patterns' Beraha points, where the (x, 1) step has period N+1;
-     - simple-laws' tilted-axes rotation (2cosθ, 1) on the law-of-cosines line.
+     - simple-laws' tilted-axes rotation (2cosθ, 1) on the operation-of-cosines line.
    - Rings with all-integer levels exist only for N ∈ {1, 2, 3, 4, 6}, the crystallographic restriction.
    - Frost-circle ring levels are roots of unity, which moves Hückel rings into the torus-of-angles family rather than the log axis.
 

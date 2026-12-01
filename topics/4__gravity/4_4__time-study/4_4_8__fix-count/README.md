@@ -37,7 +37,7 @@ gravity hit exactly this ambiguity (spin ½ giving 2 states versus Dreyer's spin
 
 ## Does it open a lead?
 
-Not yet. It narrows the question to one sharp item: find a principle in the law that makes i's orbit, or the d-flip's, the count
+Not yet. It narrows the question to one sharp item: find a principle in the axioms that makes i's orbit, or the d-flip's, the count
 of states per step. Until then the black-hole lines stay the known Bekenstein–Mukhanov form rather than Brennan's own prediction.
 
 ![Structures](figures/fc1_structures.png)

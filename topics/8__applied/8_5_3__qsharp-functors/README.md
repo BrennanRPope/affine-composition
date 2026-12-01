@@ -118,7 +118,7 @@ that part is **no**.
 
 **The mirror reverses order.** conj(x ∘ₖ y) = ȳ ∘ₖ x̄, and the same order misses (A4). So the Adjoint of a
 five-step body is the five Adjoints run backwards (A5): this is Q#'s `adjoint invert` (the default), derived from
-the core law.
+the core operation.
 
 **Which gates are their own Adjoint?** Up to phase, exactly the points with Re x = 0: the sphere of i's from the
 hypersphere page, the π-turns. There the mirror and the antipode agree. X, Y, Z and H are on it; S and T are not
@@ -211,7 +211,7 @@ Rx(a) Ry(b) Rx(−a) Ry(−b) leaves a turn about Z of size a·b (W1: ratio 0.99
 "turn = dial × area" on the Bloch sphere. **Already known** (the Lie bracket; it is the trick inside the Solovay–Kitaev
 algorithm). **Status: proved.**
 
-**In our law the order cost is exact:** x ∘ₖ y − y ∘ₖ x = k[x, y] (W2). And splitting a Hamiltonian A + B into a
+**In our operation the order cost is exact:** x ∘ₖ y − y ∘ₖ x = k[x, y] (W2). And splitting a Hamiltonian A + B into a
 step of A then a step of B, each of size k, misses the true gate by (k²/2)·|[A, B]| (W3: ratio 1.0000). Read on the
 gate sphere, the step size k is the dial, k² is the sphere's curvature d, and the miss is d times the swap-rule
 commutator. **Already known:** first-order Trotter error. **New here:** that it is the swap rule with d = k². **Status: proved.**
@@ -226,7 +226,7 @@ or our corner terms. **Corner terms.**
 *Figure 10. A: the 3-cube cut by the planes x+y+z = 1 and 2 into three slabs. B: the six orderings of three gates
 and their weights. C: positive and negative weights cancel at every level.*
 
-**The set-up in our law.** Compose N gates: 1 + k(x₁ ∘ₖ … ∘ₖ xₙ) = (1 + kx₁)⋯(1 + kxₙ), one term per corner of the
+**The set-up in our operation.** Compose N gates: 1 + k(x₁ ∘ₖ … ∘ₖ xₙ) = (1 + kx₁)⋯(1 + kxₙ), one term per corner of the
 N-cube. The generator of the result (its radius, one log) is where the error lives. Expanding that log exactly, the
 top-level part is a sum over **all N! orderings** of the gates, each with weight
 

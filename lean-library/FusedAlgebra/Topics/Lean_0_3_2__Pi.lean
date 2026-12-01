@@ -14,7 +14,7 @@
   law into the circle operation, and it puts every real slope on the circle |1 + a| = 1:
   the circle of radius 1 around the wall −1. That circle meets the real line at
   exactly two points: 0 (the identity) and −2 (the parity point, slope = ∞).
-  pi is how far the turning flow runs from 0 to −2, measured in the law's own
+  pi is how far the turning flow runs from 0 to −2, measured in the operation's own
   units (half of the circle operation's period 2πi).
 
   Proved here (all exact, no analysis):

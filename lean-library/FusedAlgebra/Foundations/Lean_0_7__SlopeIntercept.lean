@@ -1,14 +1,14 @@
 /-
-  FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept: the law in the letters of y = m·x + b (tree 0.7)
+  FusedAlgebra.Foundations.Lean_0_7__SlopeIntercept: the operation in the letters of y = m·x + b (tree 0.7)
   ====================================================================================================
 
   An affine map of the line is y = m·x + b: slope m, intercept b. Doing (m₂, b₂) first and then (m₁, b₁)
   gives slope m₁·m₂ and intercept m₁·b₂ + b₁ (the "ax + b group" of the literature; we write m because
-  a already names an element of the law).
+  a already names an element of the operation).
 
-  The law's element a is the map with slope m = 1 + k·a (the lift) and intercept b = a:
+  The operation's element a is the map with slope m = 1 + k·a (the lift) and intercept b = a:
       T_a(x) = (1 + k·a)·x + a,   and   T_a ∘ T_b = T_(a ∘ₖ b).
-  Every such map satisfies m = k·b + 1, so the law is one line through the identity (b, m) = (0, 1)
+  Every such map satisfies m = k·b + 1, so the operation is one line through the identity (b, m) = (0, 1)
   in the (b, m) plane. That line meets m = 0 at b = −1/k: the wall. Every map on it fixes −1/k.
   Two maps commute exactly when they lie on the same line: the order gap is b₁·b₂·(k₁ − k₂).
 
@@ -60,7 +60,7 @@ theorem Aff.id_comp (f : Aff R) : Aff.comp Aff.id f = f := by
 theorem Aff.comp_id (f : Aff R) : Aff.comp f Aff.id = f := by
   unfold Aff.comp Aff.id; apply Aff.ext' <;> simp only <;> grind
 
-/-- The law's element a as a map: slope m = 1 + k·a (the lift), intercept b = a. -/
+/-- The operation's element a as a map: slope m = 1 + k·a (the lift), intercept b = a. -/
 def lawMap (k a : R) : Aff R := ⟨1 + k * a, a⟩
 
 /-- An element is its own intercept. -/
@@ -73,7 +73,7 @@ theorem lawMap_m (k a : R) : (lawMap k a).m = 1 + k * a := rfl
 theorem lawMap_on_dial_line (k a : R) : (lawMap k a).m = k * (lawMap k a).b + 1 := by
   unfold lawMap; simp only; grind
 
-/-- The law is composition: T_a ∘ T_b = T_(a + b + k·a·b). -/
+/-- The operation is composition: T_a ∘ T_b = T_(a + b + k·a·b). -/
 theorem lawMap_comp (k a b : R) :
     Aff.comp (lawMap k a) (lawMap k b) = lawMap k (a + b + k * a * b) := by
   unfold Aff.comp lawMap; apply Aff.ext' <;> simp only <;> grind
@@ -88,12 +88,12 @@ theorem slope_mul (k a b : R) :
     (lawMap k (a + b + k * a * b)).m = (lawMap k a).m * (lawMap k b).m := by
   unfold lawMap; simp only; grind
 
-/-- Intercepts combine by the law itself. -/
+/-- Intercepts combine by the operation itself. -/
 theorem intercept_law (k a b : R) :
     (Aff.comp (lawMap k a) (lawMap k b)).b = a + b + k * a * b := by
   unfold Aff.comp lawMap; simp only; grind
 
-/-- Dial 0 is the translations y = x + b, and the law is plain addition. -/
+/-- Dial 0 is the translations y = x + b, and the operation is plain addition. -/
 theorem dial_zero (a : R) : lawMap 0 a = ⟨1, a⟩ := by
   unfold lawMap; apply Aff.ext' <;> simp only <;> grind
 

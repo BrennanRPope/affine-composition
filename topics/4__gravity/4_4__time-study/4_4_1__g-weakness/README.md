@@ -41,7 +41,7 @@ QCD), and the Planck length as the unit. So G's weakness is traded for one coupl
 ## Does it open a lead?
 
 **Yes, a narrow one, and it's worth stating exactly.** The routes turn "why is G so small?" into "why is the strong coupling 0.019 at
-the Planck scale?", one pure number. A pure number is the kind of thing the law's dials could fix, which G itself never was
+the Planck scale?", one pure number. A pure number is the kind of thing the operation's dials could fix, which G itself never was
 (`../4_4_9__g-dial/`). Nothing here fixes it yet. The helix route alone does not open a lead: it rewrites G in quantum units, which is
 known (Planck units, Bekenstein–Hawking), though the picture of two helix clocks is a clean way to see it.
 
@@ -62,7 +62,7 @@ of the hole's helix phase is 2ħG/c³ for six holes with and without spin and ch
 
 ![gw3](figures/gw3_scorecard.png)
 
-*gw3. What the law supplies (blue), what is known physics (green), his readings (magenta), and what still comes from outside (orange).*
+*gw3. What the operation supplies (blue), what is known physics (green), his readings (magenta), and what still comes from outside (orange).*
 
 ## Checks
 
@@ -86,10 +86,10 @@ of the hole's helix phase is 2ħG/c³ for six holes with and without spin and ch
 | G sets the unit; only α_G is a real number to derive | known | Planck 1899; Dirac's large numbers |
 | Proton mass from where the strong coupling turns strong | known | Gross–Wilczek–Politzer 1973; Wilczek 1999–2001 |
 | One-loop running composes as the circle op | already in the repo | `../../4_3__newton-g/` |
-| The strong-force wall read as the law's −1/k | **his reading, checked here** | this page, W2 |
+| The strong-force wall read as the operation's −1/k | **his reading, checked here** | this page, W2 |
 | βM = 2S, Smarr's formula | known | Gibbons–Hawking 1977; Smarr 1973 |
 | α_G as the proton helix's turn per Planck tick | **his helix, a restatement** | this page, H1 |
 | G as area per quantum step | **reading of his winding-twist result** | `../4_4_18__winding-twist/`, H4 |
-| Fixing α_s at Planck from the law | **open, the lead** | — |
+| Fixing α_s at Planck from the axioms | **open, the lead** | — |
 
 Not a unification.

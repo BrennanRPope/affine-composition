@@ -16,7 +16,7 @@
        so K_proj = (4q − p²)/4 and K_conf = 4q − p² are well defined. The circle operation gives −1/4 and −1,
        the dial gives −k²/4 and −k², velocity addition gives −1/c² in the Klein chart.
     4. The walls are the absolute: the cross-ratio of (0, x) with the walls is the lens
-       (1 − vx)/(1 − ux), and it multiplies under the law.
+       (1 − vx)/(1 − ux), and it multiplies under the operation.
     5. The circle operation in the upper half plane: height y = 1 + x, translations are dilations of the
        half plane (isometries of (dx² + dy²)/y²), and the wall x = −1 is the horizon y = 0.
     6. Einstein and Möbius additions agree on a line: both are (a + b)/(1 + ab).
@@ -81,7 +81,7 @@ theorem hyperbola_closed (c1 s1 c2 s2 : Int) (h1 : c1 * c1 - s1 * s1 = 1) (h2 : 
 def dN (a : Int) : Int := 2 * a
 def dD (q a : Int) : Int := 1 - q * a * a
 
-/-- Doubling is the law applied to (a, a). -/
+/-- Doubling is the operation applied to (a, a). -/
 theorem dbl_is_self (q a : Int) : dN a = a + a ∧ dD q a = 1 - q * a * a := ⟨by simp only [dN]; grind, rfl⟩
 
 /-- The doubled numerators combine to the doubled sum: 2a(1 − qb²) + 2b(1 − qa²) = 2(a + b)(1 − qab). -/
@@ -94,7 +94,7 @@ theorem dbl_den (q a b : Int) :
     dD q a * dD q b - q * dN a * dN b = (1 - q * a * b) * (1 - q * a * b) - q * (a + b) * (a + b) := by
   simp only [dN, dD]; grind
 
-/-- Together, dbl_num and dbl_den say doubling respects the law: dbl(F(a,b)) has numerator
+/-- Together, dbl_num and dbl_den say doubling respects the operation: dbl(F(a,b)) has numerator
     2(a + b)(1 − qab) and denominator (1 − qab)² − q(a + b)², the same as F(dbl a, dbl b) after
     clearing (1 − qa²)(1 − qb²). Here is the doubled sum itself, cleared by (1 − qab)². -/
 theorem dbl_of_sum (q a b : Int) :
@@ -175,7 +175,7 @@ theorem cr_den (P Q u x : Int) (hu : u * P = 1) : Q * (x - P) = -(P * Q) * (1 - 
       _ = Q * x := by rw [hu]; grind
   grind
 
-/-- The lens multiplies under the law (numerator form): with p = −(u+v), q = uv,
+/-- The lens multiplies under the operation (numerator form): with p = −(u+v), q = uv,
     1 − qab − v(a + b + pab) = (1 − va)(1 − vb). -/
 theorem lens_factor (u v a b : Int) :
     1 - (u * v) * a * b - v * (a + b + (-(u + v)) * a * b) = (1 - v * a) * (1 - v * b) := by grind

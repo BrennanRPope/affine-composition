@@ -197,10 +197,10 @@ theorem Mob.ext' {x y : Mob R} (h1 : x.α = y.α) (h2 : x.β = y.β) (h3 : x.γ 
 def Mob.comp (x y : Mob R) : Mob R :=
   ⟨x.α * y.α + x.β * y.γ, x.α * y.β + x.β * y.δ, x.γ * y.α + x.δ * y.γ, x.γ * y.β + x.δ * y.δ⟩
 
-/-- Translation by the point N/D of the law (p, q): b ↦ F(N/D, b). -/
+/-- Translation by the point N/D of the operation (p, q): b ↦ F(N/D, b). -/
 def trans (p q N D : R) : Mob R := ⟨D + p * N, N, -(q * N), D⟩
 
-/-- Translations compose by the law itself: T(a)∘T(b) = T(a + b + p·ab over 1 − q·ab). -/
+/-- Translations compose by the operation itself: T(a)∘T(b) = T(a + b + p·ab over 1 − q·ab). -/
 theorem trans_compose (p q a b : R) :
     Mob.comp (trans p q a 1) (trans p q b 1) = trans p q (a + b + p * a * b) (1 - q * a * b) := by
   apply Mob.ext' <;> simp only [Mob.comp, trans] <;> grind
@@ -219,7 +219,7 @@ theorem trans_type (p q N D : R) :
   simp only [trans]; grind
 
 /-- Two walls (reciprocals r₁, r₂, so p = −(r₁ + r₂), q = r₁r₂): ζ(x) = (1 − r₁x)/(1 − r₂x)
-    turns the law into multiplication. Cross-multiplied, with F = N/D. -/
+    turns the operation into multiplication. Cross-multiplied, with F = N/D. -/
 theorem two_walls_lift (r1 r2 a b : R) :
     let N := a + b + (-(r1 + r2)) * a * b
     let D := 1 - r1 * r2 * a * b
@@ -239,7 +239,7 @@ theorem cayley_tan (i a b : R) (hi : i * i = -1) :
     (D + i * N) * ((1 - i * a) * (1 - i * b)) = ((1 + i * a) * (1 + i * b)) * (D - i * N) := by
   intro N D; simp only [N, D]; grind
 
-/-- One double wall (p = 2c, q = c²): ψ(x) = x/(1 + cx) turns the law into addition. -/
+/-- One double wall (p = 2c, q = c²): ψ(x) = x/(1 + cx) turns the operation into addition. -/
 theorem double_wall_adds (c a b : R) :
     let N := a + b + 2 * c * a * b
     let D := 1 - c * c * a * b

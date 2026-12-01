@@ -4,7 +4,7 @@
   (the old name MultAdd.multAdd updated to CircleOp.circ).
   Polynomial identities behind ../checks.py, with denominators cleared (Int).
   Notation: m = Jacobi's modulus (parameter), κ = 1 − 2m the curvature reading of the slope chart,
-  ε = the t⁴ coefficient under the square root of the law's logarithm, s = height.
+  ε = the t⁴ coefficient under the square root of the operation's logarithm, s = height.
 -/
 import FusedAlgebra.Lean_0_1__Base
 

@@ -1,6 +1,6 @@
 # Mult-add as an axiom: what follows
 
-**Tree [0.1.1-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.1-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 Nov 25, 2026 · Brennan Pope
 

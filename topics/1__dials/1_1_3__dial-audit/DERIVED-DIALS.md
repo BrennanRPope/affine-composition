@@ -25,7 +25,7 @@ A colour wheel works because each secondary colour mixes two *neighbouring* prim
 | cubic form | C | k + d | zero on every (k, d) law (their unit curves are conics) | fixed at 0 by k and d (Brennan, Nov 26); nonzero only as a reading of shapes p reaches | dial-map note; affine-names §4 |
 | Tsallis q | q_T | k | 1 − k (Tsallis 1988; Borges 2004) | a relabelling of k | dial-survey finding 2 |
 | Rényi index | n | k | n = 1 − k; Dong’s brane tension (n − 1)/(4nG) vanishes at k = 0 (Dong 2016) | a relabelling of k (the same index as Tsallis q) | bridges-study (Nov 28) |
-| torsion | T | k | the law's order gap a ⊕ b − b ⊕ a at second order: k × the bracket on chains, zero on the 3-sphere sum √x·y·√x and on every commuting law | fixed by the law's own rules (grouping, −(a⊕b) = (−a)⊕(−b)); in-between values are the order-dial mutation λ = 1 − f/2 and break grouping | torsion-dial T1–T8 (Nov 27) |
+| torsion | T | k | the operation's order gap a ⊕ b − b ⊕ a at second order: k × the bracket on chains, zero on the 3-sphere sum √x·y·√x and on every commuting law | fixed by the operation's own rules (grouping, −(a⊕b) = (−a)⊕(−b)); in-between values are the order-dial mutation λ = 1 − f/2 and break grouping | torsion-dial T1–T8 (Nov 27) |
 | copies allowed | m | k + t | k = −1/m is m one-copy slots, each at odds t/m | k read through the odds | dial-audit D4; dial-survey finding 4 |
 | rung reading | s·k | k + s | the homothety reading of rung s of ∘ₖ | the first generator coefficient of a rung law | dial-audit B1 |
 | face power | p on faces | p | p applied to a polytope's face normals (the family is a discrete choice) | the ℓp sum taken over face normals | shape-dials (settled Nov 26) |
@@ -46,7 +46,7 @@ The ℓp sum is left out on purpose: it is a *relation* between two primaries (r
 
 **In one line:** three more derived dials found, none fundamental, so the count stays at five fundamental dials plus r and q partly derived.
 
-- **Torsion is derived (Nov 27).** The law's order gap is k × the bracket on chains and zero on the 3-sphere sum, so it is fixed by k. The Cartan–Schouten family's free parameter f is a real extra number, but every value other than the law's own breaks grouping, so it is not a dial of the law ([torsion-dial](../1_6_3__torsion-dial/README.md)).
+- **Torsion is derived (Nov 27).** The operation's order gap is k × the bracket on chains and zero on the 3-sphere sum, so it is fixed by k. The Cartan–Schouten family's free parameter f is a real extra number, but every value other than the operation's own breaks grouping, so it is not a dial of the operation ([torsion-dial](../1_6_3__torsion-dial/README.md)).
 - **Twin bases (Nov 27).** The generator factors as (1 + αx)(1 + βx) with k = α + β and d = αβ, which is the (p,q)-number pair of Chakrabarti and Jagannathan (1991). New coordinates on the (k, d) plane, no new freedom. Hoffman and Ihara's q-deformed product (2017) is the counting q again, q = 1 + k ([q-deformation-dial](../1_3_3__q-deformation-dial/README.md)).
 - **Rényi index (Nov 28).** Rényi's n is 1 − k, the same index as Tsallis q. Dong's brane tension (n − 1)/(4nG) vanishes at k = 0 (Dong 2016) ([bridges-study](../../4__gravity/4_5_1__bridges-study/README.md)).
 - **Checked, and no new dial:**

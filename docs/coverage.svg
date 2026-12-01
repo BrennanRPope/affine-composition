@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="568" viewBox="0 0 1160 568" font-family="Helvetica, Arial, sans-serif" font-size="11">
 <rect width="1160" height="568" fill="#ffffff"/>
-<text x="12" y="22" font-size="15" font-weight="bold" fill="#1f2328">Which pieces of the law the worked examples exercise</text>
+<text x="12" y="22" font-size="15" font-weight="bold" fill="#1f2328">Which pieces of the axioms the worked examples exercise</text>
 <text x="12" y="40" fill="#57606a">dark: seen by the tracer as the example ran; light: declared in the example; blank: not used</text>
 <line x1="330" y1="496" x2="526" y2="496" stroke="#8c959f"/>
 <text x="428.0" y="511" text-anchor="middle" fill="#1f2328" font-weight="bold">gallery (0.5)</text>
@@ -50,7 +50,7 @@
 <text transform="translate(1039.0,194) rotate(-60)" fill="#1f2328">§4.4/x³</text>
 <text transform="translate(1057.0,194) rotate(-60)" fill="#1f2328">§3.9 sliding ladder</text>
 <text transform="translate(1075.0,194) rotate(-60)" fill="#1f2328">§7.4 partial fractions</text>
-<text x="322" y="213" text-anchor="end" fill="#1f2328">the law a ∘ₖ b = a + b + k·ab</text>
+<text x="322" y="213" text-anchor="end" fill="#1f2328">the operation a ∘ₖ b = a + b + k·ab</text>
 <rect x="330" y="200" width="16" height="16" fill="#0969da" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="348" y="200" width="16" height="16" fill="#0969da" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="366" y="200" width="16" height="16" fill="#0969da" stroke="#d0d7de" stroke-width="0.5"/>

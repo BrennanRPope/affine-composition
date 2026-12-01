@@ -110,8 +110,8 @@ different centres (where order turns on). Rulecraft's history result lives in pa
 
 ![The plane with its parabola and placed laws](figures/fig4-kd-plane.png)
 
-*Figure 4. Every law (a + b + k·ab)/(1 − d·ab) is one point. Above the parabola k² = 4d the law turns (no real wall);
-below it the law saturates (two walls). Hirzebruch's χ_y genera lie on one line, from the Todd genus at the circle
+*Figure 4. Every law (a + b + k·ab)/(1 − d·ab) is one point. Above the parabola k² = 4d the operation turns (no real wall);
+below it the operation saturates (two walls). Hirzebruch's χ_y genera lie on one line, from the Todd genus at the circle
 operation to the Euler characteristic on the parabola. Placements from [`landscape/`](../../0__trunk/0_4_1__landscape/).*
 
 ## 6. Real benefits, each with what backs it
@@ -120,7 +120,7 @@ Only benefits that point to a proved or checked result are listed. Anything unpr
 
 | Benefit | What backs it | Status |
 |---|---|---|
-| **Prove once, get every dial.** A theorem about ordinary multiplication carries to every k ≠ 0 through x ↦ 1 + kx, and at k = 1 the law is Mathlib's circle operation, which about 1,550 Mathlib theorems already build on. | [`mathlib-map/`](../../9__reviews/9_1_4__mathlib-map/): one monoid for every dial; walls = quasispectrum; Jacobson radical | Proved in Lean (19 theorems) |
+| **Prove once, get every dial.** A theorem about ordinary multiplication carries to every k ≠ 0 through x ↦ 1 + kx, and at k = 1 the operation is Mathlib's circle operation, which about 1,550 Mathlib theorems already build on. | [`mathlib-map/`](../../9__reviews/9_1_4__mathlib-map/): one monoid for every dial; walls = quasispectrum; Jacobson radical | Proved in Lean (19 theorems) |
 | **A machine-checked base to build on.** | [`lean-library/`](../../../lean-library/): 3,529 theorems, no `sorry`, only Lean's three standard axioms, rebuilt by CI on every push | Proved in Lean |
 | **Read a law at a glance.** From (k, d) you get its walls, its kind and the coordinate that turns it into plain addition. | [`landscape/`](../../0__trunk/0_4_1__landscape/): 44+ laws placed | 27 Lean theorems, 65 checks. The classification is known |
 | **Carry results across fields along the maps.** Three transfers done: the α-determinantal existence rule is Sugeno's wall rule; a society passing rules one at a time runs the same recursion as stochastic gradient descent, so its memory regimes split at 1/2 and 1; a chain of random-phase tunnelling barriers is zeta's Euler product. | [`dial-point-processes/`](../../5__fields/5_2_4__dial-point-processes/), [`rulecraft-history/`](../../8__applied/8_4_4__rulecraft-history/) §6 and §8, [`riemann/round3/`](../../6__big-problems/6_1_1__riemann/6_1_1_2__round3/) | 40 Lean theorems and 101 checks; 24 checks; 23 checks |

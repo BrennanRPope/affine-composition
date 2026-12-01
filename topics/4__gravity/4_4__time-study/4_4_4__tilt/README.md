@@ -1,4 +1,4 @@
-# Can the law tilt the time axis? Time as a composition chain, and where its arrow comes from (Nov 28, 2026)
+# Can the operation tilt the time axis? Time as a composition chain, and where its arrow comes from (Nov 28, 2026)
 
 **Tree [4.4.4-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study
 
@@ -12,7 +12,7 @@ Colour key: **green = known GR or derived, blue = numeric check, orange = open, 
 
 ## The result first
 
-**The law as one number per place can't tilt the time axis, ever (A1). Your chain hunch is exactly what fixes it: when each
+**The operation as one number per place can't tilt the time axis, ever (A1). Your chain hunch is exactly what fixes it: when each
 point's function carries a direction, composing them in order leaves a turn, and that turn is the tilt's twist (A5, A6).**
 
 1. **Why one number fails.** A winding rate that varies any way in place and time gives zero magnetic curvature (A1). A passing
@@ -21,7 +21,7 @@ point's function carries a direction, composing them in order leaves a turn, and
    **times i** (A8). So the tilt isn't new information: given the rate pattern and the wave's direction, the twist follows.
 3. **The chain makes it.** Steps with one number commute, so every loop closes and only a rate comes out (A4). Steps with a
    direction don't commute: tilt along x, then y, then undo both, and you come back turned by about v² (A5, the Thomas–Wigner
-   rotation). The law's chain form A∘B = A + B + k·AB is associative and its order gap k[A,B] for two tilts is a pure rotation
+   rotation). The operation's chain form A∘B = A + B + k·AB is associative and its order gap k[A,B] for two tilts is a pure rotation
    (A6). That chain form is already in `../../../1__dials/1_6_3__torsion-dial/`, so **no new dial**.
 4. **Grouping.** Rung 1 gives one answer for all 14 ways to group a 5-step chain; rung 3 doesn't (A7). So a time chain has to be
    built on rung 1 (or anything associative) to have a single "next state".
@@ -32,13 +32,13 @@ point's function carries a direction, composing them in order leaves a turn, and
 
 6. **The speed limit.** A chain where each place feeds only its neighbours spreads a nudge exactly one place per step, a
    light cone (S1). The chain fixes that there is a top speed, not its value: it is c only if a place and a step are measured that
-   way. And c is the law's absorbing point in other coordinates: velocity addition is the law under a(v) = −2v/(k(1 + v)), and
+   way. And c is the operation's absorbing point in other coordinates: velocity addition is the operation under a(v) = −2v/(k(1 + v)), and
    light speed lands exactly on −1/k (S2). Composed slower speeds crowd up to c and never reach it; one light-like step lands on it
    and erases what came before (S3). **So the speed limit and the arrow are the same point: approaching it is the limit, landing on
    it is the one-way step.** c is already the d dial (Coleman–McGuinness), so no new dial.
 
-What isn't shown: that the law produces the wave's specific tilt pattern by itself. The twist = i × winding relation comes from
-Einstein's equations for a vacuum wave, not from the law. Testing whether the chain, fed the rate pattern and a direction,
+What isn't shown: that the operation produces the wave's specific tilt pattern by itself. The twist = i × winding relation comes from
+Einstein's equations for a vacuum wave, not from the axioms. Testing whether the chain, fed the rate pattern and a direction,
 reproduces it is the next step.
 
 ![tl1](figures/tl1_rate_vs_tilt.png)
@@ -58,7 +58,7 @@ undoes it. B: rung 1 gives one answer however you group the chain; rung 3 spread
 
 ![tl4](figures/tl4_speed_limit.png)
 
-*tl4. A: a nudge at the centre spreading through a neighbour-only chain; it fills a cone, one place per step. B: speeds of 0.5c composed again and again approach c (magenta), the law's absorbing point, and never reach it.*
+*tl4. A: a nudge at the centre spreading through a neighbour-only chain; it fills a cone, one place per step. B: speeds of 0.5c composed again and again approach c (magenta), the operation's absorbing point, and never reach it.*
 
 ## Already known vs new here
 
@@ -71,4 +71,4 @@ undoes it. B: rung 1 gives one answer however you group the chain; rung 3 spread
 | Arrow from information loss | known | Landauer 1961 |
 | Top speed in neighbour-only chains | known | light cones in cellular automata; Lieb–Robinson 1972 |
 | c ⊕ v = c; velocity addition as multiplication of Doppler factors | known | Einstein 1905; the two-dial law (Coleman–McGuinness 1991) |
-| Time as a chain of the law's steps, rung 1 forced by grouping, arrow at −1/k, c as the same point | **new here** (a reading; not lit-checked) | Brennan's hunch, tested here |
+| Time as a chain of the operation's steps, rung 1 forced by grouping, arrow at −1/k, c as the same point | **new here** (a reading; not lit-checked) | Brennan's hunch, tested here |

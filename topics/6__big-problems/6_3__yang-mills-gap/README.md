@@ -21,13 +21,13 @@ Our tools show where a gap comes from and the four ways one can close, and Brenn
 
 ## Pass 1: fresh, using only our own ideas (fundamental to derived)
 
-### 1. The law itself: only the circle class has rungs, and its gap is −Δ
+### 1. The operation itself: only the circle class has rungs, and its gap is −Δ
 
 ![Which laws close up](figures/f1_which_laws_close_up.png)
-*f1. A: the generator v(x) = 1 + kx + dx² of the law (a + b + kab)/(1 − dab); walls are its zeros. B: in ruler units the law is plain addition; only Δ = k² − 4d < 0 closes into a circle, of length 2π/√(−Δ). C: on the circle the levels are a ladder n²(−Δ); on the line class they form an unbroken band.*
+*f1. A: the generator v(x) = 1 + kx + dx² of the operation (a + b + kab)/(1 − dab); walls are its zeros. B: in ruler units the operation is plain addition; only Δ = k² − 4d < 0 closes into a circle, of length 2π/√(−Δ). C: on the circle the levels are a ladder n²(−Δ); on the line class they form an unbroken band.*
 
-- The ruler L(x) = ∫ dx / v(x) turns the law into addition (A2: 1000 random pairs, error 2e-16).
-- **Circle class (Δ < 0, no wall):** the ruler closes up with circumference 2π/√(−Δ) (A1, five settings to 1e-9). The waves that fit round it are e^{2πinL/P} with **whole** n only, and the law's own Laplacian gives them levels n²(−Δ) (A3, to 1e-16). So the lowest nonzero level is **−Δ = 4 × the curvature reading −Δ/4**.
+- The ruler L(x) = ∫ dx / v(x) turns the operation into addition (A2: 1000 random pairs, error 2e-16).
+- **Circle class (Δ < 0, no wall):** the ruler closes up with circumference 2π/√(−Δ) (A1, five settings to 1e-9). The waves that fit round it are e^{2πinL/P} with **whole** n only, and the operation's own Laplacian gives them levels n²(−Δ) (A3, to 1e-16). So the lowest nonzero level is **−Δ = 4 × the curvature reading −Δ/4**.
 - **Line class and border (Δ ≥ 0):** the ruler runs off to infinity at a wall (A4). Any frequency fits, the levels fill a band from 0, and there is no gap.
 - **Fractional rungs are exactly what closing up forbids** (A5): going once round sends a half rung to minus itself. This is the same word "rung" as in our height work only by analogy: there the height is continuous because nothing closes up. A gap needs the closing up.
 - Yang–Mills uses compact groups (U(1), SU(2), SU(3)), which in this language are the circle class, in matrix form.

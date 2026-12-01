@@ -1,6 +1,6 @@
-# Can the law give the log's written edge a direction, with every write undoable and nothing erased?
+# Can the operation give the log's written edge a direction, with every write undoable and nothing erased?
 
-**Tree [4.4.21-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · also at 0.4.4 (the law at levels) · follows [4.4.20](../4_4_20__grown-helix/) and [4.4.19](../4_4_19__append-only-log/)
+**Tree [4.4.21-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · also at 0.4.4 (the operation at levels) · follows [4.4.20](../4_4_20__grown-helix/) and [4.4.19](../4_4_19__append-only-log/)
 
 > **Names:** "log" is the append-only record of [4.4.19](../4_4_19__append-only-log/), not a logarithm (a logarithm is
 > written ln). "Written edge" is this page's word for the newest entry of a log that is still being written. "Memory"
@@ -73,12 +73,12 @@ picture. This page takes those in order.
 holds for the steps that can be undone. Put the wall itself back in and the picture changes. The wall a = −1/k is the
 law's absorbing element (w ∘ b = w for every b, exact on three dials); infinity is not an element at all. The swap of
 lifts u ↦ 1/u (with 0 ↦ 0) still respects multiplication, so algebra alone could trade the two ends, but it jumps at the
-wall (10⁻³⁰ ↦ 10³⁰ while 0 ↦ 0). So continuity, the law's geometry, does pick a side: "away from the wall". And all maps on
+wall (10⁻³⁰ ↦ 10³⁰ while 0 ↦ 0). So continuity, the operation's geometry, does pick a side: "away from the wall". And all maps on
 one dial share the wall as a fixed point, so every history traced toward it meets at one point, a common past for free.
 
 It works, and it is kept as a bound, because of how it works: through the one element that throws everything away
 (Brennan's objection), and only at infinite distance, where no finite log ever is. A [correction note on
-4.4.20](../4_4_20__grown-helix/#try-5-misses-kept-does-the-law-already-have-that-bit-h5-h8) now says this.
+4.4.20](../4_4_20__grown-helix/#try-5-misses-kept-does-the-operation-already-have-that-bit-h5-h8) now says this.
 
 ### Try 2: hasn't been written yet (W1, W2)
 
@@ -128,7 +128,7 @@ same rule with 1/r (no direction, or the direction is just r > 1 put in by hand)
 k(t+1) = k(t) ∘ k(t−2) carries try 4's direction. So admitting dynamical dials is allowed and stays deterministic, but it
 adds nothing that uneven memory in the log doesn't already give. Cleaner without.
 
-### Try 7: what causal set theory already says, and what it could take from the law (W10)
+### Try 7: what causal set theory already says, and what it could take from the axioms (W10)
 
 Brennan's growing-block picture is close to causal set theory (CST), so this round reads its main results.
 
@@ -154,25 +154,25 @@ Brennan's growing-block picture is close to causal set theory (CST), so this rou
   accepted quantum dynamics yet; the quantum measure (Sorkin 1994) is a framework, not a theory. A good review is Surya
   2019.
 
-What the law could add, honestly sized:
+What the operation could add, honestly sized:
 
-- **A deterministic rule.** CST's growth is stochastic; Brennan wants determinism. The law gives each new element a value,
+- **A deterministic rule.** CST's growth is stochastic; Brennan wants determinism. The operation gives each new element a value,
   the composition of what lies just below it, so the record is deterministic once the order is given. Which elements are
-  born where is still CST's question; the law doesn't answer it.
+  born where is still CST's question; the operation doesn't answer it.
 - **Label invariance for free, but only for the scalar law (W10).** On a random 12-element causal set, 32 different birth
   orders, composing each element's links in birth order: the scalar law field is identical in every birth order, exactly,
   because it commutes; the 2×2 matrix law field is not. So a law field on a causal set respects "no universal now"
-  automatically if the law commutes, and a non-commuting law would need a rule for ordering spacelike pasts, which is a
-  hidden universal now. This is the exact check that ties the law to CST's central principle. It is about the values
+  automatically if the operation commutes, and a non-commuting law would need a rule for ordering spacelike pasts, which is a
+  hidden universal now. This is the exact check that ties the operation to CST's central principle. It is about the values
   written on a given causal set, not about CST's growth probabilities, which are a different thing.
 - **Uneven memory without birth order.** Try 4's rule uses positions (t and t−2), which a causal set does not have. Try 8
   writes it by links instead; it stays label invariant, and on a branching causal set any memory shows its direction.
 - **The climb as depth.** In CST the longest chain between two elements measures proper time (Brightwell and Gregory
-  1991). Along a chain the law's climbs add. Whether the climb is that length is untried.
+  1991). Along a chain the operation's climbs add. Whether the climb is that length is untried.
 
 **Does this open a lead?** Yes, a modest one: a deterministic law field on a causal set, which respects label invariance
-exactly when the law commutes (W10, W11) and shows the direction of growth in its record (try 8). It is
-worth following because it puts the law inside the one quantum-gravity programme that already has growth, an arrow and a
+exactly when the operation commutes (W10, W11) and shows the direction of growth in its record (try 8). It is
+worth following because it puts the operation inside the one quantum-gravity programme that already has growth, an arrow and a
 prediction, and asks a testable question there. It does not address CST's stuck points (the three-layer orders, quantum
 dynamics), and nothing here is new physics yet.
 
@@ -194,11 +194,11 @@ value = parents ∘ great-grandparents** (skipping the grandparents); even memor
   its rule only in the direction it was grown. On a branching set each element gathers many ancestors, and no element
   is fixed by its descendants the same way, so the direction of growth is marked in the record whatever the memory.
 
-So the even/uneven distinction of tries 3 to 5 is a chain effect. On a causal set the law needs no special memory: the
+So the even/uneven distinction of tries 3 to 5 is a chain effect. On a causal set the operation needs no special memory: the
 branching growth itself, which in causal set theory is the arrow, is readable in the field. Nothing is erased (the
 record keeps every value, as an append-only log does), though the newest elements alone cannot read the whole past back
 when there are more ancestors than descendants; reading back needs the record, as in [4.4.19](../4_4_19__append-only-log/).
-The arrow here is still the growth's, which causal set theory puts in by construction; what the law adds is that it is
+The arrow here is still the growth's, which causal set theory puts in by construction; what the operation adds is that it is
 deterministic and visible in the record.
 
 ![Uneven memory written by links on a sprinkled causal set; read backward only even memory on a chain has a mirror](figures/wr4_memory_on_a_causal_set.png)
@@ -231,10 +231,10 @@ uneven.
 
 ## What this means
 
-The law can give the written edge a direction without the wall, without erasing, and without leaving determinism: write
+The operation can give the written edge a direction without the wall, without erasing, and without leaving determinism: write
 each entry as a law composition of earlier ones with uneven memory, and the record carries its own direction (try 4).
 That turns 4.4.20's "one missing bit" into a property of the write rule rather than a choice laid on top, and makes it the
-generic case (try 5). On a causal set (try 8) even that is not needed: branching growth, written by the law from
+generic case (try 5). On a causal set (try 8) even that is not needed: branching growth, written by the operation from
 below, marks its direction in the record whatever the memory, with birth order still gauge. Three honest limits:
 
 1. **Why uneven?** Nothing here says nature's write rule must be uneven; only that uneven rules are the usual kind.
@@ -248,8 +248,8 @@ below, marks its direction in the record whatever the memory, with birth order s
 
 1. **Causal memory, next step.** Done in try 8: memory by links is label invariant and every branching record shows its
    direction. Open: whether growth that is itself deterministic (where the next element is born, not only its value)
-   can come from the law, and whether it keeps label invariance.
-2. **The climb as chain length.** Compare the law's summed climb along chains with the longest-chain proper time.
+   can come from the axioms, and whether it keeps label invariance.
+2. **The climb as chain length.** Compare the operation's summed climb along chains with the longest-chain proper time.
 3. **Where does unevenness come from?** Whether a symmetric law at many places (many dials, many centres) produces uneven
    effective memory, the way coarse-graining does.
 4. **Link to weak-interaction T violation.** Whether a small unevenness can sit under an almost symmetric effective law.
@@ -258,9 +258,9 @@ below, marks its direction in the record whatever the memory, with birth order s
 
 ## Assumptions
 
-- **The law's steps.** An element a on dial k acts as y = (1 + k·a)x + a with lift m = 1 + k·a, used away from the wall
+- **The operation's steps.** An element a on dial k acts as y = (1 + k·a)x + a with lift m = 1 + k·a, used away from the wall
   where it has an undo; mod p checks use integers mod 1,000,003 as stand-ins for nonzero lifts.
-- **Write rules.** "Memory" rules are second- and third-order recursions built from the law; their climbs are linear
+- **Write rules.** "Memory" rules are second- and third-order recursions built from the axioms; their climbs are linear
   recursions with integer coefficients. "Its own mirror" means some linear relabelling (including undoing every other
   entry) carries the rule run backward onto itself; W3 tests the characteristic polynomial, which is necessary for that.
 - **Numeric parts.** W4's roots and growth rates are floating point (10⁻¹²). W5's criterion is exact ratios compared with ρ
@@ -269,7 +269,7 @@ below, marks its direction in the record whatever the memory, with birth order s
 - **Causal sets.** W10 uses one random causal set from transitive percolation (12 elements, link probability 0.3, fixed
   seed) and 40 random birth orders; W11 and W13 use points sprinkled uniformly in a 1+1 causal diamond (24 and 40
   elements). Memory sets are taken along links and may overlap (an element can be a grandparent by one path and a
-  great-grandparent by another); W13's climbs are integers (the law on dial 0, equivalently ln of lifts). They check
+  great-grandparent by another); W13's climbs are integers (the operation on dial 0, equivalently ln of lifts). They check
   values written on a given set, not CST's growth probabilities, and W13's backward test allows only sign patterns by
   height parity as the possible mirror.
 - **What is checked how.** W1 to W10 are exact on chosen examples except as above. Round 3 proves W1 (any commutative ring, an
@@ -284,11 +284,11 @@ below, marks its direction in the record whatever the memory, with birth order s
 | A linear recurrence runs backward with the reciprocal polynomial; it is conjugate to its reverse only if the spectrum is closed under inversion; invertible is not the same as reversible | known | Lamb and Roberts 1998 (time-reversal symmetry in dynamical systems); Devaney 1976 |
 | Narayana's cows c(t+1) = c(t) + c(t−2), growth the supergolden ratio, a Pisot number | known | OEIS A000930; Narayana Pandita (1356) |
 | Number of expanding directions is a topological conjugacy invariant of hyperbolic linear maps | known | standard (e.g. Katok and Hasselblatt 1995) |
-| The law's absorbing wall picks a side by continuity; the end-swap is algebraic but discontinuous | new as a statement about the law, one line of known math | — |
+| The operation's absorbing wall picks a side by continuity; the end-swap is algebraic but discontinuous | new as a statement about the operation, one line of known math | — |
 | Every law write reads back; a three-entry rule with g = ±1 passes the mirror test exactly when palindromic (all integers); every two-entry rule passes | elementary; the palindrome rule and count are ours, **proved in Lean** (claim C29) | Lean_4_4_21__WrittenEdge.lean |
-| An uneven law write rule is undoable yet leaves a readable direction in its record; 144 of 162 three-entry rules do | **new reading** in the law (the math is known) | tally row U31 |
+| An uneven law write rule is undoable yet leaves a readable direction in its record; 144 of 162 three-entry rules do | **new reading** in the axioms (the math is known) | tally row U31 |
 | Causal sets: order + number = geometry, sequential growth, label invariance and Bell causality, Λ ~ 1/√V, Lorentz invariance from sprinkling, nonlocal d'Alembertian, Kleitman–Rothschild dominance, no quantum dynamics yet | known | Bombelli et al. 1987; Rideout and Sorkin 2000; Sorkin 1991, 2007; Ahmed et al. 2004; Dowker, Henson and Sorkin 2004; Benincasa and Dowker 2010; Kleitman and Rothschild 1975; Loomis and Carlip 2018; Surya 2019 |
-| A commutative law field on a causal set is independent of birth order; a non-commuting one is not | known math (commutativity), **new** as the link between the law and CST's label invariance | tally row U31 |
+| A commutative law field on a causal set is independent of birth order; a non-commuting one is not | known math (commutativity), **new** as the link between the operation and CST's label invariance | tally row U31 |
 | On a branching causal set a memory field written from below shows its direction whatever the memory; the even/uneven difference is a chain effect | **new reading**, checked on 40 records (W13); not proved in general | tally row U31 |
 | Fundamental physics is T-symmetric except weak CP/T violation | known | Christenson et al. 1964; BaBar 2012 |
 

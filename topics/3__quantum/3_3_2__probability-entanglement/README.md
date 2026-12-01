@@ -298,7 +298,7 @@ exponent adds over slices, so "no transmission" behaves like "at least one tick"
 
 ![fig13](figures/fig13_gluing_never_breaks.png)
 
-The law that never breaks: define x = 1 − exp(−3I(A:C|B)/c) from the true entropies. Then
+The operation that never breaks: define x = 1 − exp(−3I(A:C|B)/c) from the true entropies. Then
 x(A:C₁C₂|B) = x(A:C₁|B) ∘₋₁ x(A:C₂|BC₁) in every state, because that is the chain rule of conditional mutual
 information, and strong subadditivity keeps x in [0, 1) (G1, G2). Across nine environments, including past the
 plateau, every triple of regions gives k = −1 to rounding error (D1).

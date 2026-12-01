@@ -5,12 +5,12 @@ public import FusedAlgebra.Basic
 /-!
 # The landscape map
 
-A point `(p, q)` of the landscape plane is the law
+A point `(p, q)` of the landscape plane is the operation
 
 `F_{p,q}(a, b) = (a + b + p * a * b) / (1 - q * a * b)`,
 
 where `p` is the weight of the corner cell `a * b` (the dial `k` of `MultAdd.wAdd`) and `q` is
-the weight of the next layer (the bend). The law is kept as a numerator `num p a b` and a
+the weight of the next layer (the bend). The operation is kept as a numerator `num p a b` and a
 denominator `den q a b`, and every statement is a denominator-free polynomial identity, so it
 holds in any commutative ring (the core-Lean original worked over `ℤ`).
 
@@ -19,7 +19,7 @@ holds in any commutative ring (the core-Lean original worked over `ℤ`).
 * `assoc_num`, `assoc_den`: every point of the plane is associative (projective form).
 * `riccati_rate`: the growth law behind the point `(p, q)` is `y' = 1 + p * y + q * y ^ 2`.
 * `lens_factor_u`, `lens_factor_v`, `lens_lift`: with `p = -(u + v)` and `q = u * v` the lens
-  `x ↦ (1 - u * x) / (1 - v * x)` turns the law into multiplication; the walls are `1 / u`, `1 / v`.
+  `x ↦ (1 - u * x) / (1 - v * x)` turns the operation into multiplication; the walls are `1 / u`, `1 / v`.
 * `multAdd_point`, `velocity_point`: mult-add and relativistic velocity addition as points.
 * `units_num`, `units_den`, `dial_is_multAdd`: a change of units moves `(p, q)` to
   `(l * p, l ^ 2 * q)`; every `k ≠ 0` on the straight line `q = 0` is mult-add in other units.
@@ -123,7 +123,7 @@ theorem velocity_point (a b : R) :
 /-- The discriminant of the walls is `(u - v) ^ 2`. -/
 theorem discriminant (u v : R) : (-(u + v)) ^ 2 - 4 * (u * v) = (u - v) ^ 2 := by ring
 
-/-- On the parabola (a double wall, `u = v`) the lens `N x = x / (1 - u * x)` turns the law into
+/-- On the parabola (a double wall, `u = v`) the lens `N x = x / (1 - u * x)` turns the operation into
 addition: the numerator is `a * (1 - u * b) + b * (1 - u * a)`. -/
 theorem parabola_additive (u a b : R) :
     num (-(u + u)) a b = a * (1 - u * b) + b * (1 - u * a) := by

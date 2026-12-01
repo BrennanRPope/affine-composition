@@ -59,7 +59,7 @@ Every proved neighbour puts its local factors on the same ruler, inside |k̂| �
 **What we computed** on y² = x³ + x + 1:
 - a_p² < 4p for all **300 good primes below 2000** (W1). Every Frobenius dial point is inside the parabola (picture b).
 - Point counts over F_{p²}, counted directly, equal p² + 1 − (a_p² − 2p), read off the dial point, for p = 7, 11, 19, 23, 43, 47 (W2).
-- **The proof ingredient is our law's norm form.** Weil's degree form deg(m − nF) = m² − a_p·mn + p·n² is exactly our norm a² + k·ab + d·b² at (k, d) = (−a_p, p). Completing the square, 4(m² + kmn + dn²) = (2m + kn)² + (4d − k²)n², so the norm is positive definite **exactly on the elliptic side** (W3, W4; Lean: `four_normForm`). Hasse's proof is: the degree form is positive (degrees of maps are never negative), so the dial point is elliptic, so |a_p| ≤ 2√p.
+- **The proof ingredient is our operation's norm form.** Weil's degree form deg(m − nF) = m² − a_p·mn + p·n² is exactly our norm a² + k·ab + d·b² at (k, d) = (−a_p, p). Completing the square, 4(m² + kmn + dn²) = (2m + kn)² + (4d − k²)n², so the norm is positive definite **exactly on the elliptic side** (W3, W4; Lean: `four_normForm`). Hasse's proof is: the degree form is positive (degrees of maps are never negative), so the dial point is elliptic, so |a_p| ≤ 2√p.
 
 **Key proof ingredient.** Positivity of degrees: Hasse 1933 for elliptic curves; Weil 1948 for all curves via the Castelnuovo–Severi inequality (Hodge index on C × C); Deligne 1974 for all smooth projective varieties.
 
@@ -83,7 +83,7 @@ Every proved neighbour puts its local factors on the same ruler, inside |k̂| �
 
 **What we computed.**
 - Nine spins with ferromagnetic couplings: every zero of the partition function is on |z| = 1, to 1e-15. Antiferromagnetic: zeros leave the circle, some far off (L1, L1b).
-- **Two spins are our law.** 1 + a(z₁ + z₂) + z₁z₂ = 1 + a·(z₁ ◯ₖ z₂) with k = 1/a (L2; Lean: `leeYang_two`). In a uniform field this is z² + 2az + 1, the dial point (2a, 1), elliptic exactly when |a| ≤ 1. So Lee–Yang's two-spin condition is our elliptic side.
+- **Two spins are our operation.** 1 + a(z₁ + z₂) + z₁z₂ = 1 + a·(z₁ ◯ₖ z₂) with k = 1/a (L2; Lean: `leeYang_two`). In a uniform field this is z² + 2az + 1, the dial point (2a, 1), elliptic exactly when |a| ≤ 1. So Lee–Yang's two-spin condition is our elliptic side.
 - **Three or more spins are k on each edge.** The weights a^(|S|(n−|S|)) are not one fold over the cube: not a product form for n = 3 unless a² = 1 (L3), and for n = 4 to 8 the Hankel determinants are nonzero, so no single (k, d) recurrence produces them (L3b). But they are exactly our k dial placed on each pair, k_ij = a_ij^(−2), after rescaling each z (L6, exact). That is the "dial gas" already in [../../5__fields/5_2_3__lee-yang](../../5__fields/5_2_3__lee-yang/README.md) (Nov 25). So the coupling is not a new dial; it is a different *placement* of k: one k per edge instead of one k folded over the whole cube.
 - **A coupled prime cube.** Put the primes 2 to 19 on an 8-direction cube with z_p = p^(1/2 − s) and ferromagnetic couplings: **all 76 zeros found sit on Re s = 1/2** (worst deviation 6e-17, one refined at 40 digits, L4, L5). With p^(−s) instead they sit on Re s = 0 (L4c), and with antiferromagnetic couplings they leave the line (L4b).
 
@@ -156,7 +156,7 @@ The cheapest real formalisation target is the **Hasse bound** for elliptic curve
 
 Brennan asked to watch for new dials in the same vein as Root Composition. Three candidates came up; each was checked against the existing dials, and **all three turned out to be existing dials in disguise.**
 
-1. **Lee–Yang pair coupling a: the k dial on each edge.** For two directions it *is* our law (k = 1/a). For three or more it is not one fold over the cube (picture a: Hankel determinants nonzero for n = 4 to 8), which at first looked like a new dial. It is not: the cut weights equal the dial-gas weights with k_ij = a_ij^(−2) on each pair, after rescaling each variable (check L6, exact rational arithmetic, random couplings). The repo already has this as the dial gas in [../../5__fields/5_2_3__lee-yang](../../5__fields/5_2_3__lee-yang/README.md). What the check does add is a distinction worth keeping on the map: a dial can be *folded* over the whole cube (ζ's Euler product) or *placed* on each edge (Lee–Yang). Only the edge placement has a theorem putting zeros on a circle.
+1. **Lee–Yang pair coupling a: the k dial on each edge.** For two directions it *is* our operation (k = 1/a). For three or more it is not one fold over the cube (picture a: Hankel determinants nonzero for n = 4 to 8), which at first looked like a new dial. It is not: the cut weights equal the dial-gas weights with k_ij = a_ij^(−2) on each pair, after rescaling each variable (check L6, exact rational arithmetic, random couplings). The repo already has this as the dial gas in [../../5__fields/5_2_3__lee-yang](../../5__fields/5_2_3__lee-yang/README.md). What the check does add is a distinction worth keeping on the map: a dial can be *folded* over the whole cube (ζ's Euler product) or *placed* on each edge (Lee–Yang). Only the edge placement has a theorem putting zeros on a circle.
 2. **Bartholdi's bump weight t: an existing dial in disguise.** Bartholdi's generalised Ihara zeta counts backtracks with weight t. Per eigenvalue it only changes d: d_eff = (1 − t)(q + t) (B1, B2, picture b; Lean: `bartholdi_d_eff`). At t = 1 the circle collapses. So t is the d dial, not a new one.
 3. **Bost–Connes ax + b: the existing q dial.** Nothing new.
 
@@ -183,7 +183,7 @@ The rule for who counts as a neighbour: same layer and same shape of statement (
 
 - **Not a lead toward RH.** The gap is the known one: an operator for ζ. Nothing here closes or narrows it. No entry for the Promising leads list.
 - **Useful for the map.** The one-ruler picture (picture 1) is a clean way to say what the proved neighbours share, in our own terms, and it shows where ζ sits relative to them.
-- **Small observations, probably folklore.** That Lee–Yang's two-spin condition is our elliptic side, and that Weil's degree form is our law's norm, are each a line of algebra. They are almost certainly known in substance; we have not found them stated in these words, and we do not claim they are new.
+- **Small observations, probably folklore.** That Lee–Yang's two-spin condition is our elliptic side, and that Weil's degree form is our operation's norm, are each a line of algebra. They are almost certainly known in substance; we have not found them stated in these words, and we do not claim they are new.
 - **No new dial.** The Lee–Yang coupling looked like one but is k placed on each edge, already our dial gas; Bartholdi's weight is d; Bost–Connes is q.
 - **One distinction for the map:** folding a dial over the cube (ζ) versus placing it on each edge (Lee–Yang). The proved circle theorem belongs to the second.
 - **No new fact here that is not in print**, so nothing to carry to the quantum-gravity questions.

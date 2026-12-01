@@ -14,7 +14,7 @@ Findings
 - Turning the conic t² + Kx² = 1 and reading the central chart r = x/t gives (r1 + r2)/(1 - K r1 r2): the landscape
   law with d = K. Circle = tan addition (sphere), hyperbola = velocity addition (hyperbolic plane), K = 0 flat.
   Classical Cayley–Klein / Yaglom.
-- The law's ruler is distance: ds = dr/(1 + K r²) on the straight-line (gnomonic / Beltrami–Klein) chart, whose
+- The operation's ruler is distance: ds = dr/(1 + K r²) on the straight-line (gnomonic / Beltrami–Klein) chart, whose
   2-D metric has curvature K (sympy, Brioschi). Walls are the absolute; ruler = log cross-ratio / √(p² - 4d)
   (Cayley 1859, Klein 1871). Circle-type lines close after π/√K (elliptic plane).
 - Every landscape point has a curvature: K_proj = d - p²/4 (straight charts), K_conf = 4d - p² (angle-true charts),

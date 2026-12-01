@@ -145,18 +145,18 @@ to one of our conic laws.
   - Take the twisted Edwards curve a x² + y² = 1 + (Edwards parameter)·x²y² with its known addition law. With the
     parameter at 0 it is the conic a x² + y² = 1, and in the slope x/y its law is exactly ours at k = 0, d = a (F3.1).
     Our other k follow by the slide σ, as in `named-functions/`.
-  - With the parameter on, the law stays on its curve and stays associative (F3.2): a genuine elliptic curve.
-  - At a = 1 the Edwards parameter is Jacobi's modulus m, and the law is Jacobi's addition theorem for sn
-    (F3.5; at 30 digits in the polish). At m = 0 it is sin, the round side of our plane; at m = 1 it is tanh and the law
+  - With the parameter on, the operation stays on its curve and stays associative (F3.2): a genuine elliptic curve.
+  - At a = 1 the Edwards parameter is Jacobi's modulus m, and the operation is Jacobi's addition theorem for sn
+    (F3.5; at 30 digits in the polish). At m = 0 it is sin, the round side of our plane; at m = 1 it is tanh and the operation
     is velocity addition, our k = 0, d = −1 (F3.6, F3.7).
   - The j-invariant blows up at both ends, like 16a over the parameter near 0 (F3.3, F3.4): our conic laws are the
     degenerate (nodal) limits of elliptic curves.
-  - Our tools carry over. The law's own logarithm, height 1 of its hypernatural logarithm, is Legendre's elliptic
+  - Our tools carry over. The operation's own logarithm, height 1 of its hypernatural logarithm, is Legendre's elliptic
     integral F(arcsin x | m) (F3.8). sn touches the identity at 0, so by the named-functions rule it has fractional
     iterates: an elliptic rung ladder exists (F3.9). On the real line, Jacobi's denominator never vanishes for
     0 ≤ m < 1, so this chart has no wall (F3.10).
   - The Clifford torus: the circle operation on complex numbers, taken modulo one multiplicative period q, is Tate's elliptic
-    curve, and as q → 0 it opens back into our law. That is the "two commuting dials plus a lattice" the Clifford page
+    curve, and as q → 0 it opens back into our operation. That is the "two commuting dials plus a lattice" the Clifford page
     asked for. (Known; not checked here beyond the j → ∞ pattern above.)
 - **Already known vs new here.** Jacobi's and Legendre's functions, Edwards curves (Edwards 2007; Bernstein and Lange's twisted
   form), the j-invariant and Tate's curve are all known. Ours: that our whole conic family is the parameter-0 slice,

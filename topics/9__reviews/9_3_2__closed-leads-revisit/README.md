@@ -279,7 +279,7 @@ Grouped by reason. "Lens" means: does the fuller theory touch what failed? In ev
 | Natural constants up the rungs | fused-constants | Slope and cut-finer tests don't climb |
 | New transcendental B½(1,1) | pi | No PSLQ relation at 110 digits |
 | e at height ½ | fractional-rungs | Failed a 120-digit integer-relation search |
-| Rung sheet helix | rung-shape | 2% off; unit curve doesn't pin the law |
+| Rung sheet helix | rung-shape | 2% off; unit curve doesn't pin the operation |
 | Proof-shape and whole-law order | shape-dependencies | 27% vs 44% null; 13 up, 12 down |
 | Tunnelling glued by ∘₋₁ | probability-entanglement | Only approximate (edge term 13% → 2%) |
 | Potts q = 3 fuzzy monogamy | exploration | I₃ = +3.3·10⁻⁵ breaks it |

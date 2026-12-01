@@ -6,7 +6,7 @@
 
 *Nov 27 2026. Not versioned, not proved in Lean. Brennan asked for this round ("We also definitely need to figure out gravitational waves") after round 33 (`../4_2_5_29__round33/`). It takes up the piece round 30 left free (`../4_2_5_26__round30/`) and runs round 11's glued-pieces method (`../4_2_5_7__round11/`) in 4 dimensions for the first time. Checks: `checks.py` → `checks_output.txt` (**4 / 4 pass**, about 4 s: G1, G3 and G4 numbers, G2 numbers plus an exact sympy comparison), results in `results.json`. Picture: `figures.py` → `figures/f41`. Colour key: **blue = the glued pieces' own result, orange = the second polarization, purple = the light cone, red = the measured bound, grey = reference and the directions that are always flat**.*
 
-Round 11 showed that on spacetime glued from flat pieces, all curvature sits on the joints, and it is exactly the law's loop twist: the angle a loop comes back turned by. Regge's action, joint size times that angle, tends to Einstein's. Round 30 then found that the law leaves 2 functions per point free on a slice of space, and that these are gravitational-wave data.
+Round 11 showed that on spacetime glued from flat pieces, all curvature sits on the joints, and it is exactly the operation's loop twist: the angle a loop comes back turned by. Regge's action, joint size times that angle, tends to Einstein's. Round 30 then found that the operation leaves 2 functions per point free on a slice of space, and that these are gravitational-wave data.
 
 This round asks what the glued pieces do with those 2 functions. It builds 4D spacetime from flat pieces on a lattice (the Freudenthal triangulation: 24 flat 4-simplices per hypercube cell, 15 edges per corner, 50 kinds of joint), ripples the edge lengths, and reads off the second-order action. The questions: do the ripples move, how fast, with how many polarizations, and what does the size of the pieces change?
 
@@ -28,7 +28,7 @@ This round asks what the glued pieces do with those 2 functions. It builds 4D sp
    - So the waves move at light speed at long wavelengths and lag slightly at short ones: by (ka)²/12 along an axis and (ka)²/18 along a body diagonal, where a is the size of a piece.
    - **Is that visible?** GW170817 pinned the speed of gravitational waves to light's within 3 × 10⁻¹⁵. That only requires pieces smaller than about 9 cm. At the Planck length the lag is about 10⁻⁸³. So nothing measurable follows.
 
-**Does this open a lead? No new physics.** The law's loop twist, used as the curvature on glued pieces, fixes *how* the free data of round 30 move: at light speed, with 2 polarizations, as in general relativity. It doesn't fix the data themselves; the 2 functions per point stay free, set by whatever made the waves. The one fact here that may be new (the exact match to the plain lattice wave equation at every wavelength) is a property of this lattice, and its effects are far too small to see. It isn't worth chasing for physics, though it would be worth a literature check before anyone calls it new.
+**Does this open a lead? No new physics.** The operation's loop twist, used as the curvature on glued pieces, fixes *how* the free data of round 30 move: at light speed, with 2 polarizations, as in general relativity. It doesn't fix the data themselves; the 2 functions per point stay free, set by whatever made the waves. The one fact here that may be new (the exact match to the plain lattice wave equation at every wavelength) is a property of this lattice, and its effects are far too small to see. It isn't worth chasing for physics, though it would be worth a literature check before anyone calls it new.
 
 ![f41](figures/f41_waves_on_pieces.png)
 
@@ -47,17 +47,17 @@ This round asks what the glued pieces do with those 2 functions. It builds 4D sp
 
 - **Textbook:** Regge calculus (Regge 1961); its linearized form on a hypercubic lattice tends to linearized general relativity (Roček and Williams 1981); the Fierz–Pauli action; 2 polarizations at light speed; the plain lattice wave equation's dispersion; the GW170817 speed bound (Abbott et al. 2017, −3 × 10⁻¹⁵ ≤ Δv/c ≤ 7 × 10⁻¹⁶).
 - **New here, or at least not found by us in the literature:** the extra flex direction on the Freudenthal gluing, and the exact match of the graviton's cone to the plain lattice wave equation at every wavelength, not only at long ones. Both may well be known; we haven't searched thoroughly.
-- **New here in the build:** reading the curvature on the joints as the law's loop twist (round 11), and so tying round 30's free data to waves that the gluing makes move at light speed.
+- **New here in the build:** reading the curvature on the joints as the operation's loop twist (round 11), and so tying round 30's free data to waves that the gluing makes move at light speed.
 
 ## Limits
 
 - **Euclidean, continued.** The lattice is Euclidean and real time enters by k₄ → iω. A truly Lorentzian gluing (with timelike edges) is textbook but not run here.
 - **Linear only.** The waves are small ripples. Their energy, their back-reaction and the merging of black holes need the full nonlinear action.
-- **Lattice units.** The size of a piece, a, is not set by anything in the law. G4 only says how small it would have to be.
+- **Lattice units.** The size of a piece, a, is not set by anything in the axioms. G4 only says how small it would have to be.
 - **Finite differences.** Angle derivatives use a step of 1e-6, which leaves a noise floor near 1e-10 in the singular values. Every pass margin sits well above it.
 
 ## Where this leaves the build
 
-- Gravity now has its waves: built from the law's loop twist on glued flat pieces, they carry round 30's 2 free functions at light speed with 2 polarizations.
+- Gravity now has its waves: built from the operation's loop twist on glued flat pieces, they carry round 30's 2 free functions at light speed with 2 polarizations.
 - The pieces don't predict anything beyond general relativity at any scale we could measure.
 - The remaining step on the task is the Lean proofs, which are on hold (no toolchain here).

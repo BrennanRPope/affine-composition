@@ -1,5 +1,5 @@
 /-
-  4.4.26 Looking for the log's writer by its signatures: the law-level pieces, proved
+  4.4.26 Looking for the log's writer by its signatures: the operation-level pieces, proved
   ===================================================================================
 
   Companion: topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/README.md and its
@@ -8,13 +8,13 @@
   What is proved here (the page's S labels in brackets):
 
     1. The writer's order is hidden where the writes commute [S5]. The value written at a new
-       event is its seed composed, by the law on any dial k, with the values of the events just
+       event is its seed composed, by the operation on any dial k, with the values of the events just
        below it. Whatever order those are composed in (any reshuffle of the list), the value is
        the same. So on a causal set every birth order writes the same field for the scalar law:
-       the order is gauge (Rideout and Sorkin's discrete general covariance, in the law's terms).
+       the order is gauge (Rideout and Sorkin's discrete general covariance, in the operation's terms).
     2. Where the writes don't commute, the order shows [S5]: for the matrix law
        A ∘ B = A + B + A·B on 2×2 integer matrices, there are A and B with A ∘ B ≠ B ∘ A.
-    3. The law's only eraser is the wall [S4, S6]. If 1 + k·w = 0, composing with w sends every
+    3. The operation's only eraser is the wall [S4, S6]. If 1 + k·w = 0, composing with w sends every
        input to w (all records merge). If 1 + k·w has an inverse, composing with w is one-to-one
        (every record reads back). In a field these are the only two cases, so Landauer heat
        (Landauer 1961; Bennett 1973) can only be paid at the wall.
@@ -41,7 +41,7 @@ set_option linter.unusedSectionVars false
 section Order
 variable {R : Type} [CommSemiring R]
 
-/-- Compose a list of values by the law on dial `k`, starting from `s` (the seed). -/
+/-- Compose a list of values by the operation on dial `k`, starting from `s` (the seed). -/
 def writeAt (k s : R) : List R → R
   | [] => s
   | a :: l => circK k a (writeAt k s l)

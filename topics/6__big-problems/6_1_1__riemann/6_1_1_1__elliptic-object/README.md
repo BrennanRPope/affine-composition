@@ -207,7 +207,7 @@ All of it is elementary, and none of it moves the hypothesis.
 ## Is it a lead?
 
 **No.** The elliptic object would have to be built without using the zeros, the way Weil had a curve and its
-Frobenius. Our law gives zeta only commuting, independent, degree-1 prime factors. Those can't pair into elliptic
+Frobenius. Our operation gives zeta only commuting, independent, degree-1 prime factors. Those can't pair into elliptic
 factors, can't produce a holonomy, and carry no positive coupling. The one positivity that does reach the zeros
 (Weil's, through Li's λₙ) is known and equivalent to the hypothesis. Our reading adds a picture, not a handle.
 

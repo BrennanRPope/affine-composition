@@ -49,7 +49,7 @@ open Lean.Grind
 
 set_option linter.unusedSectionVars false
 
-/-! ## The law records -/
+/-! ## The operation records -/
 
 /-- Commutative-semiring laws for an "or" `add` and an "and" `mul`, one `one`,
     and no zero required (Nat has no zero for `sadd`). -/

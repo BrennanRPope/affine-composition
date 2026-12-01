@@ -4,7 +4,7 @@
 
 ![he1](figures/he1_helix_entropy.png)
 
-**Result.** Two rules pick the same slope with nothing fitted. The law's helix rescaling (k read as the metric's conformal factor) allows slopes n·√(2/3). An entropy-style horizon rule, trans-Planckian censorship, forbids slopes below 2/√6 = √(2/3). The only slope both allow that still speeds the expansion up is √(2/3) = 0.816. Without the CMB, that is exactly the data's best slope (0.82). With the CMB, it is 2.1 worse than the best slope of 0.55 (about 1.5σ) and 0.85 worse than a plain constant: allowed, but not favoured.
+**Result.** Two rules pick the same slope with nothing fitted. The operation's helix rescaling (k read as the metric's conformal factor) allows slopes n·√(2/3). An entropy-style horizon rule, trans-Planckian censorship, forbids slopes below 2/√6 = √(2/3). The only slope both allow that still speeds the expansion up is √(2/3) = 0.816. Without the CMB, that is exactly the data's best slope (0.82). With the CMB, it is 2.1 worse than the best slope of 0.55 (about 1.5σ) and 0.85 worse than a plain constant: allowed, but not favoured.
 
 ## Does it open a lead?
 
@@ -19,7 +19,7 @@ Wick-rotating time near the universe's horizon closes it into a circle of length
 
 ## Known and his
 
-Known: Gibbons–Hawking temperature and entropy; trans-Planckian censorship (Bedroya and Vafa 2019, arXiv:1909.11063); entropy-based swampland floors (Ooguri, Palti, Shiu and Vafa 2018) give the same kind of floor without a number. His: the law's conformal slopes n·√(2/3), whose first rung lands exactly on the censorship floor.
+Known: Gibbons–Hawking temperature and entropy; trans-Planckian censorship (Bedroya and Vafa 2019, arXiv:1909.11063); entropy-based swampland floors (Ooguri, Palti, Shiu and Vafa 2018) give the same kind of floor without a number. His: the operation's conformal slopes n·√(2/3), whose first rung lands exactly on the censorship floor.
 
 ## Checks (7/7)
 

@@ -1,6 +1,6 @@
-# Conjugacy: changing the view until a curved map is the law (Nov 30, 2026)
+# Conjugacy: changing the view until a curved map is the operation (Nov 30, 2026)
 
-**Tree [0.4.9-O](../../../docs/TREE.md)** · open · 0 Trunk: the law › 0.4 The landscape of fused laws · follows [0.4.8, perspective maps](../0_4_8__perspective-maps/README.md) · also at [1.5.5.1](../../1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) (Mandelbrot), [6.2.8](../../6__big-problems/6_2_8__viscous-pins/README.md) (vortex ovals), [1.6.4](../../1__dials/1_6_4__chaos-composition/README.md) (chaos) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.9-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.8, perspective maps](../0_4_8__perspective-maps/README.md) · also at [1.5.5.1](../../1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) (Mandelbrot), [6.2.8](../../6__big-problems/6_2_8__viscous-pins/README.md) (vortex ovals), [1.6.4](../../1__dials/1_6_4__chaos-composition/README.md) (chaos) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, on a call, after hearing that the ladder of view changes stops at perspective (0.4.8): "Wow. I uh,
 definitely want to study this bridge between curved maps and affine maps." Then: "I want to do a full study of all the
@@ -10,37 +10,37 @@ know how", and, on conjugacy as finding the right view: "It is. Yeah, that's abs
 
 ## Result first
 
-**Conjugacy is exactly "find the right view": a map f is the law's move g seen through a view h, f = h⁻¹ ∘ g ∘ h.
-Near any fixed point, a curved map is the law seen through a curved view, and the kind of fixed point picks which part
-of the law:**
+**Conjugacy is exactly "find the right view": a map f is the operation's move g seen through a view h, f = h⁻¹ ∘ g ∘ h.
+Near any fixed point, a curved map is the operation seen through a curved view, and the kind of fixed point picks which part
+of the operation:**
 
-| at the fixed point | the map becomes | the law's part | the view |
+| at the fixed point | the map becomes | the operation's part | the view |
 |---|---|---|---|
-| not fixed (a flow moving along) | plain addition | dial k = 0 | the law's log, for the law's own flow |
-| slope m with \|m\| ≠ 0, 1 | scaling by m about the point | the law's element, wall at the point | Koenigs |
+| not fixed (a flow moving along) | plain addition | dial k = 0 | the operation's log, for the operation's own flow |
+| slope m with \|m\| ≠ 0, 1 | scaling by m about the point | the operation's element, wall at the point | Koenigs |
 | slope 1 (parabolic) | plain addition | k = 0 | Fatou coordinates |
-| slope on the unit circle, irrational | a turn | the law at imaginary dial | Siegel, only if the angle is far enough from fractions |
-| slope 0 (superattracting) | squaring u ↦ u² | the law's own x ∘ x | Böttcher |
+| slope on the unit circle, irrational | a turn | the operation at imaginary dial | Siegel, only if the angle is far enough from fractions |
+| slope 0 (superattracting) | squaring u ↦ u² | the operation's own x ∘ x | Böttcher |
 
 So the bridge Brennan asked for exists, and it is the classical theory of linearisation. The view itself is not a law
 element (for a curved map it is curved), but it is built from them: Koenigs' view is the limit of "do f n times, then
 undo n law scalings", φ = lim m⁻ⁿ·fⁿ.
 
-**Where every view stops is a bound on the law, and the stops line up:** the straight view of a flow stops where the
+**Where every view stops is a bound on the operation, and the stops line up:** the straight view of a flow stops where the
 flow stops (the wall); Koenigs' view reaches exactly to the critical point, where the map folds (measured: radius
 0.09046 against |φ(critical point)| = 0.09046); Böttcher's view of z² + c covers the outside of the Mandelbrot and Julia
 sets and stops at their edge; a smooth view is blocked by resonances (4 = 2²), and a turn needs a number-theory
 condition (Siegel, Brjuno). For the vortex ovals, a field of ovals that changes ring by ring does have a view that makes
 every oval round (Ahlfors and Bers), one-to-one, but curved: no affine view does it (best affine miss 0.15).
 
-**In graphics-engine terms:** the law's views are the model and view matrices, re-expressing a motion in another frame
+**In graphics-engine terms:** the operation's views are the model and view matrices, re-expressing a motion in another frame
 (P·M·P⁻¹); perspective views are the projection matrix; linearising views are a local frame per object that works out to
 a fold; quasiconformal views are free-form deformation. One bound carries over directly: blending two bone turns as
 matrices (linear blend skinning) is not a turn, while blending their generators is (G1), the same rule 6.2.8 found for
 merging vortex charts.
 
 **Does it open a lead?** A narrow one. The table above is known mathematics (Koenigs 1884, Böttcher 1904, Fatou 1919,
-Siegel 1942), but laid against the law it says something about scope: the law is not only the view changes that close
+Siegel 1942), but laid against the operation it says something about scope: the operation is not only the view changes that close
 up (0.4.8); it is also the *local normal form* of every map near a fixed point. That suggests a definite next test,
 already open on 1.5.5.1: the Mandelbrot step is "the law's squaring, then a shift at another dial", and Böttcher's view
 says the squaring part is exact near infinity; the open question is whether the dial difference k − k′ has a meaning in
@@ -57,7 +57,7 @@ Brennan, on the call: "I'm also not understanding this difference between curved
 we've got a lot of curved things." The answer is in Figure 1. Repeat one law element, a turn and a shrink about a point,
 and a single point traces a spiral: a curved *path*. But every step is affine, and a straight grid stays straight after
 any number of steps. A curved *map* is different: one step of z ↦ z² − 0.2 bends the grid itself. Spirals, circles,
-helices and hyperbolas in the repo are curved paths of affine steps (orbits of the law). Mandelbrot's squaring and the
+helices and hyperbolas in the repo are curved paths of affine steps (orbits of the operation). Mandelbrot's squaring and the
 vortex shapes past one oval are curved maps. Conjugacy is the bridge: a curved map, seen through the right (curved)
 view, becomes an affine step, at least near a fixed point.
 
@@ -68,14 +68,14 @@ orbit is a spiral. Right: z² − 0.2 applied once bends every grid line.*
 
 ## How we got here
 
-1. Started from the cheapest views, the law's own and perspective's, and asked what a view change keeps (V1, V2).
+1. Started from the cheapest views, the operation's own and perspective's, and asked what a view change keeps (V1, V2).
 2. Flows first, because they are the simplest curved motion: away from a stop, every flow straightens to plain addition
    (S1 to S3).
 3. Then maps at a fixed point, one case per kind of slope (K1 to K3, B1 to B3).
 4. Then where smooth views fail (N1) and the ovals (N2, N3).
 5. Last, the graphics-engine analogues, keeping only the one that gave a checkable bound (G1).
 
-## Step 1. Views by the law and by perspective: what a view keeps
+## Step 1. Views by the operation and by perspective: what a view keeps
 
 Seen from a shifted or rescaled frame, a law element is still a law element with the same slope m = 1 + k·a; its wall
 moves with the frame, so its dial k changes (V1). This is README's remark that one dial's maps and another's are
@@ -85,15 +85,15 @@ motion in its parent's frame (P·M·P⁻¹) moves where it pivots, never how muc
 
 ## Step 2. Away from the wall: every flow is plain addition
 
-Any flow moving through a point can be viewed so that it moves at constant speed: du/dt = 1, which is the law at k = 0.
-For the law's own flow dx/dt = 1 + kx the view is u = log(1 + kx)/k, the law's log (S1); for the turning flow
+Any flow moving through a point can be viewed so that it moves at constant speed: du/dt = 1, which is the operation at k = 0.
+For the operation's own flow dx/dt = 1 + kx the view is u = log(1 + kx)/k, the operation's log (S1); for the turning flow
 dx/dt = 1 + x² it is arctan (S2). The view breaks exactly at the wall x = −1/k, where the flow stops and u runs to
 −∞ (S3). This is the flow-box theorem (straightening), and its engine analogue is reparametrising a curve by arc length.
 
-## Step 3. At the wall: the law's scaling (Koenigs)
+## Step 3. At the wall: the operation's scaling (Koenigs)
 
 At a fixed point where the map has slope m (0 < |m| < 1 or |m| > 1), Koenigs (1884) showed there is a view φ in which
-the map is exactly z ↦ m·z: the law's element with its wall at the fixed point. For z² − 0.2, φ = lim fⁿ/mⁿ satisfies
+the map is exactly z ↦ m·z: the operation's element with its wall at the fixed point. For z² − 0.2, φ = lim fⁿ/mⁿ satisfies
 φ(f(z)) = m·φ(z) to 3.5e-18 (K1).
 
 How far does the straight view reach? Its inverse ψ is a power series, and its radius of convergence is set by the
@@ -112,15 +112,15 @@ perspective map: z/(1 + z) seen through w = 1/z is w ↦ w + 1 (K3). At a slope 
 turn, and whether a view exists depends on how well the turning angle can be approximated by fractions (Siegel 1942;
 Brjuno 1971; Yoccoz proved the condition sharp for quadratics in 1988). Not checked here, cited.
 
-## Step 4. At a superattracting point: the law's own squaring (Böttcher)
+## Step 4. At a superattracting point: the operation's own squaring (Böttcher)
 
 When the slope at the fixed point is 0, the map is not like a scaling; it is like squaring, and Böttcher (1904) gave
-the view: z² + c near infinity is u ↦ u², the law's self-composition x ∘ x in lift units. Two exact cases: z² − 2
+the view: z² + c near infinity is u ↦ u², the operation's self-composition x ∘ x in lift units. Two exact cases: z² − 2
 seen through z = w + 1/w is w ↦ w² (B1), and the logistic map 4x(1 − x) seen through x = sin²θ is doubling (B2).
 
 Douady and Hubbard (1982) used Böttcher's view of each z² + c at its own critical value to build Φ(c), a one-to-one view
 of the outside of the Mandelbrot set onto the outside of a disc: winding number 1, Φ(c)/c → 1, log|Φ| = the escape
-rate (B3). So outside the set, every z² + c is the law's squaring in a curved view. The view stops at the set's edge:
+rate (B3). So outside the set, every z² + c is the operation's squaring in a curved view. The view stops at the set's edge:
 the fine boundary that 1.5.5.1 kept as a bound is exactly where Böttcher's view gives out.
 
 ![Böttcher's view outside the Mandelbrot set](figures/3-bottcher-view.png)
@@ -156,10 +156,10 @@ meet here, in one theorem.
 
 ## Step 6. The graphics-engine reading
 
-| kind of view | engine analogue | the law's part |
+| kind of view | engine analogue | the operation's part |
 |---|---|---|
-| the law (affine) | model and view matrices; a scene graph's P·M·P⁻¹ | the law itself |
-| perspective | the projection matrix; divide by w; normals by the inverse transpose | the law with walls anywhere (0.4.8) |
+| the operation (affine) | model and view matrices; a scene graph's P·M·P⁻¹ | the operation itself |
+| perspective | the projection matrix; divide by w; normals by the inverse transpose | the operation with walls anywhere (0.4.8) |
 | straightening a flow | constant-speed parametrisation | k = 0 |
 | linearising (Koenigs, Fatou, Böttcher) | a local frame per object, valid up to a fold | scaling, addition, squaring |
 | smooth vs topological | a smooth warp vs one with creases | the linear part, or only its shape |
@@ -196,7 +196,7 @@ themselves do not average.
 |---|---|
 | a law element in a moved frame keeps its slope; the dial is not kept | known (conjugate subgroups of the affine group) |
 | tr²/det classifies perspective maps up to perspective views | known (Möbius classification) |
-| flow-box theorem; the law's flow is straightened by the law's log | known; the log reading is the repo's own (0.3) |
+| flow-box theorem; the operation's flow is straightened by the operation's log | known; the log reading is the repo's own (0.3) |
 | Koenigs linearisation; its inverse reaches to the critical point | known (Koenigs 1884; Milnor 2006, §8) |
 | Fatou coordinates at slope 1 | known (Fatou 1919–20) |
 | Siegel discs, Brjuno condition, sharp for quadratics | known (Siegel 1942; Brjuno 1971; Yoccoz 1988) |

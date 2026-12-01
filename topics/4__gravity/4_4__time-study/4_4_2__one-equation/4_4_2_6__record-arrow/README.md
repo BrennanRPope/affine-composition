@@ -4,7 +4,7 @@
 
 **Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28: "Yes" to testing whether records can only form in the
 arrow's direction, which would tie decoherence's arrow to time's arrow; then "That would be a truly impressive find".
-Builds on `../4_4_2_3__decohere/` (records compose by the law at k = −1; full decoherence is −1/k) and `../4_4_2_8__sign/` (stable matter).
+Builds on `../4_4_2_3__decohere/` (records compose by the operation at k = −1; full decoherence is −1/k) and `../4_4_2_8__sign/` (stable matter).
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **6 of 6 pass** (seconds; numpy). Numbers in
 [`results.json`](results.json). Picture: [`figures.py`](figures.py) → [`figures/ra1_record_arrow.png`](figures/ra1_record_arrow.png).
@@ -12,12 +12,12 @@ Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 ## The result first
 
-**No, not from the law and stable matter alone. Records point away from a blank moment, the moment when nothing has been recorded
+**No, not from the axioms and stable matter alone. Records point away from a blank moment, the moment when nothing has been recorded
 yet, and they do that in both directions of time. Stable matter supplies the blank tape and big surroundings make records stick,
 but which side of now the blank moment sits on is one more input. What the test does show is that the record arrow and the entropy
 arrow are the same arrow, fed by that same single input.**
 
-1. **A record is not one-way in the law's steps (R1).** 40 spins record a qubit; after time 3 the overlap is 0.000 (at −1/k).
+1. **A record is not one-way in the operation's steps (R1).** 40 spins record a qubit; after time 3 the overlap is 0.000 (at −1/k).
    Running every spin exactly backward brings it to 1.
 2. **From a blank start, records form toward the future and the past (R2).** g(−t) = g(t) exactly. The direction points away
    from the blank moment, whichever way that is.
@@ -32,7 +32,7 @@ arrow are the same arrow, fed by that same single input.**
    blank tape that stays blank until written, but records still form on both sides of the blank moment.
 
 **What comes from outside:** that the blank moment is in the past, a low-record, low-entropy start (in physics, the past
-hypothesis, a fact about the early universe). The law also still doesn't say how strongly records form, nor give G.
+hypothesis, a fact about the early universe). The operation also still doesn't say how strongly records form, nor give G.
 
 ![ra1](figures/ra1_record_arrow.png)
 
@@ -40,10 +40,10 @@ hypothesis, a fact about the early universe). The law also still doesn't say how
 holding the record, it stays at −1/k nearly all the time (green) and a slightly wrong reversal can't undo it (orange). C: an excited
 atom next to a field in its lowest state; the photon record forms the same way on both sides of t = 0.*
 
-## In the law's terms
+## In the operation's terms
 
-The blank moment is A = 0, lift 1, the law's identity. Every record composes away from it by the law at k = −1 toward −1/k, and big
-surroundings keep it there. So the arrow of records runs from the identity to −1/k. The law fixes both ends and makes the trip
+The blank moment is A = 0, lift 1, the operation's identity. Every record composes away from it by the operation at k = −1 toward −1/k, and big
+surroundings keep it there. So the arrow of records runs from the identity to −1/k. The operation fixes both ends and makes the trip
 one-way in practice; it does not say which end of history is the identity.
 
 ## Already known vs new here
@@ -53,11 +53,11 @@ one-way in practice; it does not say which end of history is the identity.
 | Microscopic laws are reversible; reversal undoes records (Loschmidt's objection; spin echo) | known | Loschmidt 1876; Hahn 1950 |
 | Decay into a field in its lowest state; Fermi's rule | known | Wigner & Weisskopf 1930; Fermi |
 | Records and entropy share one arrow; it needs a low-entropy past | known | Zeh, *The Physical Basis of the Direction of Time*; Albert 2000 (past hypothesis) |
-| Record arrow as the law's trip from its identity to −1/k, stuck there by big surroundings | **new here** (a reading; not lit-checked) | tested here |
+| Record arrow as the operation's trip from its identity to −1/k, stuck there by big surroundings | **new here** (a reading; not lit-checked) | tested here |
 
 ## Does it open a lead?
 
-**It closes this road, honestly.** The law plus stable matter can't by themselves make records form only forward. It does narrow
+**It closes this road, honestly.** The operation plus stable matter can't by themselves make records form only forward. It does narrow
 time's arrow to one input: a blank past. The arrow of time, the arrow of records and the arrow of entropy then all follow from that
 single start, with −1/k as the common end. Deriving the blank past itself would be cosmology, outside this work.
 

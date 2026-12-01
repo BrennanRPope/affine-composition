@@ -46,7 +46,7 @@ one.**
 3. **The number of charts changes, so the charts need rules for four events.** Birth (a shear layer rolls up: 2 → 4
    charts), death (a weak vortex stripped), merge (the crowd: 6 → 3), split (merge backwards). Counted as peaks of the
    spin field, every birth or death comes with a saddle (maxima + minima − saddles = 0 on every frame).
-4. **The law gives the merge rule, exactly, for where and how much, but not for the shape.** Turn generators add: two
+4. **The operation gives the merge rule, exactly, for where and how much, but not for the shape.** Turn generators add: two
    turns about c₁, c₂ at rates G₁, G₂ are one turn about the spin-weighted mean pin, and equal and opposite turns are a
    pure shift (k = 0). Navier–Stokes puts the merged vortex exactly there (the centre of vorticity is conserved), and
    the spins add plainly (1 + 1 = 2). The merged vortex's shape is lossy: nearly half of its spread (angular impulse) goes into
@@ -66,7 +66,7 @@ other's charts say, widen at 4ν, and fuse at the spin-weighted mean with spins 
 this page's runs. The φ = ψ^i reading is a clean way to say how far "reverse Wick" goes, and where it stops.
 
 Is it new? The fluid mechanics, the merge criterion, the topology and every bridge are known (sources below). What is
-ours is the reading in the law's letters, the generator form of the merge rule, the φ = ψ^i phrasing of
+ours is the reading in the operation's letters, the generator form of the merge rule, the φ = ψ^i phrasing of
 Madelung-versus-Cole–Hopf as a quarter turn of each chart, and the measured error budget of the per-pin picture on these
 runs.
 
@@ -75,11 +75,11 @@ runs.
 **One oval per vortex cuts the error about 3× while vortices are apart, and does nothing at merger. Merging vortices
 squash unevenly (round core, oval skirt), so they need a stack of shapes, one per ring, plus a shift. Each vortex's
 oval can be read off its neighbour's flow, and the moment no steady oval is left, the vortex is about to merge or be
-stripped. The law composes only the turn part. Past affine, nothing composes in a finite way.**
+stripped. The operation composes only the turn part. Past affine, nothing composes in a finite way.**
 
 1. **One affine chart per vortex (an oval).** Error while apart falls from 2.4–4.8% to 0.9–1.5% (3.2–3.6× on every
    encounter). At the merger peak it stays at 19.5%, against 22% for round charts (figure 7).
-2. **Where affine stops (a bound on the law).** Near merger the core of each vortex stays nearly round while its skirt
+2. **Where affine stops (a bound on the operation).** Near merger the core of each vortex stays nearly round while its skirt
    goes strongly oval toward the other: the shape changes with distance from the pin, which no single affine map can
    do. An oval per ring brings the merger peak to 11%; adding the shift mode (m = 1, the cores going lopsided) brings
    it to 2.3%, and triangles, squares and pinches (m = 3, 4) add little. After the merge the error is the radial
@@ -94,7 +94,7 @@ stripped. The law composes only the turn part. Past affine, nothing composes in 
    strain is weak. When the neighbour's strain leaves no near-round steady oval, the vortex merges or is stripped later
    (equal pair: lost at t = 16, merged at t = 31; weak vortex at 2 : 1: lost at t = 6, gone at t = 25); the far pair
    and the dipoles never lose it and never merge. This is the known merger criterion, seen per chart.
-5. **What composes.** The law is y = m·x + b, turns and scales. An oval needs one more slope: y = m·x + n·x̄ + b, with
+5. **What composes.** The operation is y = m·x + b, turns and scales. An oval needs one more slope: y = m·x + n·x̄ + b, with
    the conjugate slope n giving the stretch. Affine generators add exactly in a merge, about a matrix-weighted pin (the
    round-1 rule is its n = 0 case). But the merged vortex keeps none of the ovals: it winds them into arms and goes
    round within about five time units. Beyond affine, two shape fields bracket into a higher one (degree 2 gives
@@ -108,7 +108,7 @@ stripped. The law composes only the turn part. Past affine, nothing composes in 
 
 **Does this open a lead?** A narrow one. The per-chart reading of the merger criterion (lose the steady oval, merge
 soon after) is a cheap, local test that a "field of walls" rule would have to pass, and it is now measured on six
-encounters. On the law itself it is a bound: the law's own letters hold the turn of each chart and where merged charts
+encounters. On the operation itself it is a bound: the operation's own letters hold the turn of each chart and where merged charts
 go, and one conjugate slope n holds the oval while apart, but the uneven squash of a real merger is outside any finite
 family of maps. Nothing here bears on the 3D Navier–Stokes problem.
 
@@ -141,11 +141,11 @@ G/(2πs²). (c) In the pin's polar chart every flow line is flat: a pure turn.*
 
 - The solver's Lamb–Oseen vortex spreads exactly as s² = s0² + 4νt (A1, error 4·10⁻⁵), and its pin does not move (A2).
 - In its own chart the flow has no radial part at all (A3): exactly what 6.2.7 found for point vortices.
-- **Viscosity takes the blow-up off the wall** (A4). In the law's letters the pin is the wall −1/k. A point vortex turns
+- **Viscosity takes the blow-up off the wall** (A4). In the operation's letters the pin is the wall −1/k. A point vortex turns
   infinitely fast there; a viscous one turns rigidly near the pin at the finite rate G/(2πs²). Near the pin the whole
   disc moves as one law element y = m·x + b.
 - **Spreading composes by adding s²** (A5): two time units then three is the same as five. That is the heat flow's
-  semigroup, the law at k = 0 acting on s².
+  semigroup, the operation at k = 0 acting on s².
 
 ## 3. The Burgers vortex: a stretched pin
 
@@ -162,7 +162,7 @@ The Burgers vortex is the one exact 3D Navier–Stokes vortex with stretching th
   step tried, error falling as dt²). The wall is still the pin; stretching moves the slope off the unit circle. Its
   size is the squeeze, its angle the turn.
 - **In the log chart the inflow is a single shift:** log r falls by γt/2 for every circle alike (B3). Taking logs turns
-  the law into adding (the lift), and here it turns the whole inflow into one constant.
+  the operation into adding (the lift), and here it turns the whole inflow into one constant.
 - **A dial from turn to sink** (B4): log m = (−γ/2 + iW)dt points at 97° from the inflow axis at the core and at 180°
   far out. At the core, tan of that angle is exactly G/(4πν), the vortex's Reynolds number. That number comes back in
   section 9.
@@ -185,7 +185,7 @@ drifts by under 3·10⁻⁴.*
 - **The merged pin lands on the circulation-weighted mean of the two pins** (C4 within a grid step; E1 to 10⁻³ in the
   larger run) **and the spins add, 8 + 8 = 16** (C5).
 - **An opposite-spin pair has no pin** (E3): it walks straight at 91% of the point-vortex speed G/(2πd) (the box and
-  the finite cores take the rest), slowing as its cores overlap and cancel. In the law's letters that is k = 0 again.
+  the finite cores take the rest), slowing as its cores overlap and cancel. In the operation's letters that is k = 0 again.
 
 ## 5. The crowd of 6.2.7, viscous
 
@@ -208,7 +208,7 @@ This is the point Brennan made on the call: one environment, a varying number of
 ![Chart life cycle](figures/5-chart-life-cycle.png)
 
 *Figure 5. Top: a double shear layer rolls up; each ridge gives birth to a second chart (2 → 4). Bottom: (a) along the
-pin axis, the dip between two peaks (a saddle) fills in until one peak is left; (b) the four events; (c) the law's
+pin axis, the dip between two peaks (a saddle) fills in until one peak is left; (b) the four events; (c) the operation's
 generators add: two turns are one turn about the weighted pin (+); (d) chart counts over time in the three runs.*
 
 What counts as a chart. A chart is a peak of the spin field (either sign) that stands clear of its surroundings: its
@@ -225,12 +225,12 @@ the spin field, a standard tool in topological data analysis. The four events th
 - **The count always balances** (D1): on every crowd frame, maxima + minima − saddles = 0, the Euler characteristic of
   the box (a torus). That is Morse theory, in Banchoff's form for a triangulated grid. So charts are never born or
   killed alone; each birth or death comes with a saddle, a seam between charts.
-- **The law gives the merge rule.** A turn about c at rate G is the vector field ż = iG(z − c). These add exactly
+- **The operation gives the merge rule.** A turn about c at rate G is the vector field ż = iG(z − c). These add exactly
   (D5): iG₁(z − c₁) + iG₂(z − c₂) = i(G₁ + G₂)(z − c̄) with c̄ = (G₁c₁ + G₂c₂)/(G₁ + G₂). When G₁ + G₂ = 0 the sum is a
-  pure shift (k = 0, the dipole). Finite turns composed by the law land near c̄, missing in proportion to the angle
+  pure shift (k = 0, the dipole). Finite turns composed by the operation land near c̄, missing in proportion to the angle
   (D6; this is 6.2.7's D4). Navier–Stokes then promotes the generator rule to an exact one for the merged vortex,
   because it conserves the centre of vorticity (E1).
-- **What the law doesn't give: the shape.** The merged pair's spread grows exactly as angular impulse says,
+- **What the operation doesn't give: the shape.** The merged pair's spread grows exactly as angular impulse says,
   I₀ + 4νGt (E2, to 1%). If all of it sat in one round core, that core would be 0.60 wide. The round core it actually
   has is 0.44, which holds only about 55% of the spread. The rest is in spiral arms (figure 3, t = 28 to 40). So a merge keeps where and how much, and it loses
   shape into filaments that slowly diffuse.
@@ -328,8 +328,8 @@ Then five coarse 3D runs of two tubes meeting at angles.
 
 An oval chart is an elliptical Gaussian: pin, spin and a 2 × 2 spread Σ. Its shape comes from the second moments of the
 vortex's own cell above a fifth of its peak, and its size from the peak. As an affine map of the plane that is
-y = m·x + n·x̄ + b in complex numbers: the law's slope m does the turn and scale, the conjugate slope n stretches a
-circle into an ellipse with axis ratio (|m| + |n|)/(|m| − |n|) (Beltrami coefficient μ = n/m̄). The law's elements are
+y = m·x + n·x̄ + b in complex numbers: the operation's slope m does the turn and scale, the conjugate slope n stretches a
+circle into an ellipse with axis ratio (|m| + |n|)/(|m| − |n|) (Beltrami coefficient μ = n/m̄). The operation's elements are
 exactly the slice n = 0 (G1, G2).
 
 ![Figure 7: the deformation ladder on the merging pair](figures/7-deformation-ladder.png)
@@ -400,7 +400,7 @@ Meunier et al. 2002), read as a property of each chart and its neighbour.
 ![Figure 10: what composes](figures/10-what-composes.png)
 
 **Inside affine, generators add.** Two affine charts' flows L₁(z − c₁) + L₂(z − c₂) are one flow (L₁ + L₂)(z − c) about
-c = (L₁ + L₂)⁻¹(L₁c₁ + L₂c₂), exactly (G3). For pure turns that is round 1's spin-weighted mean pin. So the law's merge
+c = (L₁ + L₂)⁻¹(L₁c₁ + L₂c₂), exactly (G3). For pure turns that is round 1's spin-weighted mean pin. So the operation's merge
 rule extends to ovals as a rule for adding generators.
 
 **But the merged vortex doesn't keep the ovals.** Its axis ratio relaxes from 1.12 to 1.04 (equal pair) and from 1.40
@@ -410,7 +410,7 @@ merge adds generators; it is not a product of two charts, and nothing about the 
 **Past affine there is no finite family.** Affine vector fields close under the bracket; quadratic ones bracket into
 cubic ones (G4), and so on up. The maps that keep area form one infinite-dimensional group (Arnold 1966, the group whose
 geodesics are the 2D Euler flows). So Brennan's pinches are real, but they do not compose in a finite way: each step up
-the ladder brings the next. That is a bound on how far the law's letters reach in fluid charts: turn and scale (m), plus
+the ladder brings the next. That is a bound on how far the operation's letters reach in fluid charts: turn and scale (m), plus
 one conjugate slope (n) for a stretch, and no further in closed form.
 
 ![Figure 11: tubes in 3D](figures/11-tubes-in-3d.png)
@@ -474,7 +474,7 @@ how a tube's oval varies along it, and sweeping the angle finely. The 3D numbers
 | Partial bridges: CGL, damped GP, quantum turbulence, Schrödinger's smoke, hydrodynamic Schrödinger | known | Aranson and Kramer, RMP 74 (2002); Choi, Morgan, Burnett, PRA 57 (1998); Nore, Abid, Brachet, PRL 78 (1997); Chern et al., ACM TOG 35 (2016); Meng and Yang, Phys. Rev. Research 5 (2023) |
 | Viscous core = the wall without its blow-up; spreading = the k = 0 law on s² | ours (a reading) | A4, A5 |
 | Burgers step = spiral law element with |m| < 1, wall on the pin; core angle tan = G/(4πν) | ours (a reading; the number is the known vortex Reynolds number) | B2, B4 |
-| Merge rule as the law's generators adding (weighted pin, k = 0 for a dipole), made exact by impulse conservation | ours (a reading of known conservation) | D5, D6, E1 |
+| Merge rule as the operation's generators adding (weighted pin, k = 0 for a dipole), made exact by impulse conservation | ours (a reading of known conservation) | D5, D6, E1 |
 | φ = ψ^i: Cole–Hopf and Madelung as a quarter turn of each chart's log, swapping vortex and sink | ours (a phrasing of the known imaginary-time link) | F1, F2 |
 | Error budget of round per-pin charts: 2–8% apart, 23–26% at merger, 6–8% after | ours (measured on these runs) | figures 3, 4; C1, E4 |
 | Elliptical patch in strain: steady shape, axis ratio 1 + e/(ω/4 − Ω) in weak strain; no steady shape past a strain limit | known | Moore and Saffman 1971; Kida, J. Phys. Soc. Jpn. 50 (1981); Lamb 1932 art. 159 (Kirchhoff) |
@@ -484,7 +484,7 @@ how a tube's oval varies along it, and sweeping the angle finely. The 3D numbers
 | Affine maps of the plane as y = m·x + n·x̄ + b; Beltrami coefficient n/m̄ and axis ratio | known | Ahlfors, Lectures on Quasiconformal Mappings (1966) |
 | Area-preserving maps form an infinite-dimensional group whose geodesics are ideal 2D flows | known | Arnold, Ann. Inst. Fourier 16 (1966) |
 | Antiparallel tubes reconnect; crest-plane circulation as the measure | known | Kida and Takaoka, Annu. Rev. Fluid Mech. 26 (1994); Boratav, Pelz and Zabusky, Phys. Fluids A 4 (1992) |
-| The law's elements are the n = 0 slice of affine charts; an oval needs the conjugate slope n | ours (a reading) | G1, G2 |
+| The operation's elements are the n = 0 slice of affine charts; an oval needs the conjugate slope n | ours (a reading) | G1, G2 |
 | Merge rule for oval charts: affine generators add about a matrix-weighted pin (round 1's rule is n = 0) | ours (a reading of a linear identity) | G3 |
 | Error budget of the deformation ladder on six encounters: one oval 3.2–3.6× better apart, no help at merger; per-ring ovals + m = 1 under 2.3% | ours (measured on these runs) | figures 7, 8; H1–H5 |
 | Merging vortices squash unevenly in radius (round core, oval skirt), so one affine chart can't hold them | ours (measured; consistent with known filamentation of the skirt) | figure 7c |

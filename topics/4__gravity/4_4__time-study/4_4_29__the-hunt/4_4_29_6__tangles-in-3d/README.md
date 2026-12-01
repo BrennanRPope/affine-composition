@@ -12,12 +12,12 @@
 - **One coil can't hold a knot.** In 3D a tangle of one coil is a line, and a closed line has tension and shrinks.
   Two linked rings can't shrink away without crossing. They meet at a spot where the width is zero, swap strands,
   and the link is gone. **That zero-width spot is where strands swap,** and in one coil nothing stops it.
-- **Two coils together can hold a knot.** Pair two of the law's coils, the same pair that built the qubit's Bloch
+- **Two coils together can hold a knot.** Pair two of the operation's coils, the same pair that built the qubit's Bloch
   helix on [4.4.29.2](../4_4_29_2__where-odds-come-from/README.md). The pair's width is never zero, so there is no
   spot where strands can swap. Its knot count (the Hopf count) is a whole number that survives smooth changes.
   Inside it, each coil's own zero line links the other's once.
-- **Miss: the knot has no size of its own.** With only the law's misfit, a knot's energy grows with its size, so it
-  shrinks. Faddeev and Niemi hold it open with an extra term the law doesn't give.
+- **Miss: the knot has no size of its own.** With only the operation's misfit, a knot's energy grows with its size, so it
+  shrinks. Faddeev and Niemi hold it open with an extra term the operation doesn't give.
 
 So "matter is tangles" needs at least two coils per point, and something that sets a tangle's size.
 
@@ -25,7 +25,7 @@ So "matter is tangles" needs at least two coils per point, and something that se
 
 ## The steps (checks.py, 5 of 5, about 4 s)
 
-The crowd is 4.4.29.4's, now in 3D: the law's coils u = width × e^(iθ) on a 48³ grid, neighbours paying the law's
+The crowd is 4.4.29.4's, now in 3D: the operation's coils u = width × e^(iθ) on a 48³ grid, neighbours paying the operation's
 misfit, widths away from 1 paying the Ginzburg–Landau cost (healing length 1), relaxed by steepest descent with the
 edge held.
 
@@ -53,7 +53,7 @@ linked once: the knot is the link between the two coils' tangles.
 **T5. Miss: no size of its own.** Without anything else, the pair's misfit energy grows in proportion to the knot's
 size: 74.2 at size 1.5 against 131.3 at size 3 (ratio 1.77, against 2 for exact scaling; the box clips the larger
 knot). So the knot shrinks to a point. This is Derrick's theorem. Faddeev and Niemi add a term with four derivatives
-that sets a size, and the law doesn't supply one.
+that sets a size, and the operation doesn't supply one.
 
 ![Two coils hold a knot](figures/td2_two_coils_hold_a_knot.png)
 
@@ -80,7 +80,7 @@ that sets a size, and the law doesn't supply one.
 
 - **Tuned:** The width cost, put in by hand, and a second coil so the pair can hold a knot in 3D.
 - **Against:** A knot that holds in three dimensions.
-- **Where it broke:** The knot has no size of its own and shrinks to a point (T5, Derrick's theorem); a size needs a four-derivative term the law doesn't supply.
+- **Where it broke:** The knot has no size of its own and shrinks to a point (T5, Derrick's theorem); a size needs a four-derivative term the operation doesn't supply.
 
 ## Assumptions
 

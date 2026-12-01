@@ -346,7 +346,7 @@ theorem stokes_wall (b : Rat) (h : 1 - b ≠ 0) : stokes 1 b = 1 := by
 theorem stokes_num (a b : Rat) : a * (1 - b) + b * (1 - a) = a + b - 2 * a * b := by grind
 theorem stokes_den (a b : Rat) : (1 - a * b) - (a + b - 2 * a * b) = (1 - a) * (1 - b) := by grind
 
-/-- …so N turns the law into plain addition (addition in disguise). -/
+/-- …so N turns the operation into plain addition (addition in disguise). -/
 theorem stokes_additive (a b : Rat) (ha : 1 - a ≠ 0) (hb : 1 - b ≠ 0) (hab : 1 - a * b ≠ 0) :
     stokes a b / (1 - stokes a b) = a / (1 - a) + b / (1 - b) := by
   unfold stokes
@@ -417,7 +417,7 @@ theorem chain3_disc (a b : Rat) (ha0 : 0 ≤ a) (ha1 : a ≤ 1) (hb0 : 0 ≤ b) 
 
 /-! ## 9. Wick rotation is a change of units by i -/
 
-/-- With i·i = −1, the law at (k, q) read in units i·a is the law at (i·k, −q):
+/-- With i·i = −1, the operation at (k, q) read in units i·a is the operation at (i·k, −q):
     numerator… -/
 theorem wick_num (i k a b : Rat) (hi : i * i = -1) :
     i * a + i * b + k * (i * a) * (i * b) = i * (a + b + (i * k) * a * b) := by grind

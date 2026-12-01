@@ -1,6 +1,6 @@
 # Fractional steps of the height flow: continuous, rational, or whole only?
 
-**Tree [0.2.4-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.2 The rungs (hyperoperation ladder)
+**Tree [0.2.4-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.2 The rungs (hyperoperation ladder)
 
 > **Names:** some words or symbols on this page (rung) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 

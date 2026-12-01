@@ -25,7 +25,7 @@ theorem halfway_root (h : Int) :
     r + q multiply to 1. -/
 theorem cap_partner (r q : Int) (h : r * r - q * q = 1) : (r - q) * (r + q) = 1 := by grind
 
-/-- The cap is a root of the law's quartic 1 + 2κt² + t⁴ with κ = 1 − 2m = 1 − 2r²: where G′ = 0. -/
+/-- The cap is a root of the operation's quartic 1 + 2κt² + t⁴ with κ = 1 − 2m = 1 − 2r²: where G′ = 0. -/
 theorem cap_is_root (r q : Int) (h : r * r - q * q = 1) :
     1 + 2 * (1 - 2 * (r * r)) * ((r - q) * (r - q)) + (r - q) * (r - q) * (r - q) * (r - q) = 0 := by grind
 

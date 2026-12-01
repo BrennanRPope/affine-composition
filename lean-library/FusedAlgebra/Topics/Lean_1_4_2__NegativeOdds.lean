@@ -41,7 +41,7 @@ def rewind (t : K) : K := -t / (1 + t)
 /-- Intersection of independent events, through the complement mirror. -/
 def inter (t s : K) : K := 1 / circ (1 / t) (1 / s)
 
-/-! ## 1. The law and the wall -/
+/-! ## 1. The operation and the wall -/
 
 /-- Union of independent events: odds compose by mult-add. -/
 theorem odds_union (p q : K) (hp : 1 - p ≠ 0) (hq : 1 - q ≠ 0) :

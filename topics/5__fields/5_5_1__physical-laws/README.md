@@ -22,7 +22,7 @@ Guess a twist e^(bt), step it so every derivative lands in a corner as a factor,
 
 **The rule.** For x″ = −ω²x, the twist e^(bt) gives b² = −ω², so b = ±iω: every step points sideways.
 
-**The picture.** Put position and speed into one number, z = x + i·v/ω. The law becomes z′ = −iω·z (checked), so z(t) = z(0)·e^(−iωt): a circle in the position-speed plane, and a helix once time is drawn as a third axis. The energy ½(v² + ω²x²) = ½ω²|z|² is the circle's radius, so energy conservation is staying on the circle.
+**The picture.** Put position and speed into one number, z = x + i·v/ω. The operation becomes z′ = −iω·z (checked), so z(t) = z(0)·e^(−iωt): a circle in the position-speed plane, and a helix once time is drawn as a third axis. The energy ½(v² + ω²x²) = ½ω²|z|² is the circle's radius, so energy conservation is staying on the circle.
 
 **The walk, and a famous numerical fact.** One time step is z → z + (−iωΔt)·z, the lift of a mult-add of −iωΔt, and the Euler doc's theorem says the walk lands on the circle. Its step 2 overshoot is why the simplest integrator (forward Euler) gains energy. After one period in n steps the radius is (1 + (2π/n)²)^(n/2):
 

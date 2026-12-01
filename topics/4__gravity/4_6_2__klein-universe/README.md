@@ -14,7 +14,7 @@ ku1 to ku5. Colour key: **orange = the Klein glide (flips left and right); blue 
 green = allowed; red = ruled out; grey = reference; purple = Einstein–Cartan torsion.**
 
 Follows [`klein-flow/`](../../6__big-problems/6_2_6__klein-flow/README.md) (a twist in a fluid's space), [`torsion-dial/`](../../1__dials/1_6_3__torsion-dial/README.md)
-(torsion is derived), round 32 (the law is its own mirror) and round 33 (the weak force's one-handed pattern). None of those asked
+(torsion is derived), round 32 (the operation is its own mirror) and round 33 (the weak force's one-handed pattern). None of those asked
 whether the space we live in has a twisted shape.
 
 ## Verdict first
@@ -42,12 +42,12 @@ whether the space we live in has a twisted shape.
    Hantzsche–Wendt space are all twisted, flat and orientable (ku1 B). They face no weak-force problem, and the same circle limits
    apply. COMPACT Part I found that their shortest loop can be 2 to at least 6 times shorter than the last-scattering diameter when
    it misses us. **If space is twisted, these are the shapes to bet on.**
-5. **The law neither prefers nor forbids a mirror twist (round 32).** The law's sum reads the same backwards, so gluing space with a
-   mirror is a symmetry of the law. What forbids the Klein bottle is the matter, not the law.
+5. **The operation neither prefers nor forbids a mirror twist (round 32).** The operation's sum reads the same backwards, so gluing space with a
+   mirror is a symmetry of the operation. What forbids the Klein bottle is the matter, not the operation.
 6. **A twist of the shape is not torsion (U1, U6).** A twisted shape has zero curvature and zero torsion at every point. Its twist
    shows only in what happens to things carried all the way round the universe. Einstein–Cartan torsion is a separate, local field
    tied to spin. It is zero in empty space and matters only near 3 × 10⁵⁸ kg/m³, about 10⁴⁰ times a neutron star's core. The
-   repo's torsion is derived (`torsion-dial/`), and neither the law nor the shape adds torsion to empty space.
+   repo's torsion is derived (`torsion-dial/`), and neither the operation nor the shape adds torsion to empty space.
 7. **For the one clock: a twist gives spinors a phase, but it doesn't touch time (U7).**
    - On Klein space, spinors come in two kinds, Pin+ and Pin−, each in 8 versions.
    - Going once round the twist multiplies a Pin+ spinor by ±1 and a Pin− spinor by ±i, a quarter turn of phase. Going twice round
@@ -65,7 +65,7 @@ whether the space we live in has a twisted shape.
   odd–even preference. COMPACT (Part IIIa) showed a shape can make parity-odd sky patterns without parity-breaking physics. That is
   real and testable, but it is COMPACT's programme, it doesn't need this theory, and this round doesn't compute those spectra.
 - **What is ours:** the worked size window for the simplest Klein space, with the factor-of-two off-mirror loophole drawn out (U3,
-  ku3). Also the toy sky that shows the glide's circles matching the same way round (U2, ku2), and the one-page tie between the law's
+  ku3). Also the toy sky that shows the glide's circles matching the same way round (U2, ku2), and the one-page tie between the operation's
   mirror symmetry, the weak force's hand and the shape. None of it is a new theorem.
 - **For the clock thread:** Pin− gives ±i per trip round a Klein twist and a forced −1 per two trips. The half-turn screw gives the same
   ±i and −1. That is a phase structure on space, not a clock: cosmic time is untouched.

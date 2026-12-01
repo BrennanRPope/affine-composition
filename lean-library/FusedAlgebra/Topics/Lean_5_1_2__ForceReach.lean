@@ -2,7 +2,7 @@
 DRAFT (Nov 26, 2026). Force reach: the algebra behind topics/5__fields/5_1_2__force-reach/README.md, compiled in the
 shared library on Nov 26 as FusedAlgebra.Topics.Lean_5_1_2__ForceReach.
 
-The law a ∘ b = (a + b + k·a·b)/(1 − d·a·b) has generator v(x) = 1 + k x + d x², a Riccati flow.
+The operation a ∘ b = (a + b + k·a·b)/(1 − d·a·b) has generator v(x) = 1 + k x + d x², a Riccati flow.
 Its linear form u'' − k u' + d u = 0 has exponents with λ² − kλ + d = 0; Δ = k² − 4d.
 
 The session that wrote this stated it against Mathlib over ℝ (topics/5__fields/5_1_2__force-reach/lean/ForceReach.lean,
@@ -22,11 +22,11 @@ set_option linter.unusedSectionVars false
 section Ring
 variable {R : Type} [CommRing R]
 
-/-- Δ is the squared spread of the two exponents of the law's linear form. -/
+/-- Δ is the squared spread of the two exponents of the operation's linear form. -/
 theorem disc_is_spread_sq (r₁ r₂ : R) :
     (r₁ - r₂) ^ 2 = (r₁ + r₂) ^ 2 - 4 * (r₁ * r₂) := by grind
 
-/-- Raychaudhuri as the law: if x' = 1 + K x², then θ = −K x has θ' = −K − θ². -/
+/-- Raychaudhuri as the operation: if x' = 1 + K x², then θ = −K x has θ' = −K − θ². -/
 theorem raychaudhuri_is_law (K x : R) :
     -K * (1 + K * x ^ 2) = -K - (-K * x) ^ 2 := by grind
 
@@ -49,7 +49,7 @@ theorem double_root_iff_border (k d : K) :
   · intro h
     exact ⟨k / 2, by grind, by grind⟩
 
-/-- Curvature reading of the law with k = 0, d = K is K itself. -/
+/-- Curvature reading of the operation with k = 0, d = K is K itself. -/
 theorem curvature_reading_k0 (c : K) : -((0 : K) ^ 2 - 4 * c) / 4 = c := by grind
 
 /-- Yukawa's effective dimension: 1 − r·(d ln F/dr) = 3 + m²r²/(1 + m r),

@@ -32,12 +32,12 @@ then every amount of matter works with its own gravity strength. Two knobs for o
 ## Does it open a lead?
 
 **Not a lead toward deriving G.** The chain itself is real and complete: gravity's fixed point → unified coupling → the three forces
-→ the strong force's wall at −1/k → the proton → gravity's weakness (fm2). But each orange link is a choice, and nothing in the law
+→ the strong force's wall at −1/k → the proton → gravity's weakness (fm2). But each orange link is a choice, and nothing in the axioms
 picks the matter content or gravity's strength. What would turn it into a lead: a reason for one specific amount of matter (a fixed
 b), or a computed value of f. Then the chain would predict α_s and gravity's weakness with nothing fitted. Neither exists here.
 
 What stands from the three G rounds together: G's weakness is set by one pure number, gravity can pin couplings only on one side
-of a sign, and the law gives that pinning its one-equation form. That is a clean picture of where G's size comes from in known
+of a sign, and the operation gives that pinning its one-equation form. That is a clean picture of where G's size comes from in known
 physics. It doesn't derive it.
 
 ## Pictures
@@ -72,6 +72,6 @@ law's check from `../`, magenta his helix reading.*
 | Minimal SUSY SU(5) is asymptotically free (b = 3) | known | standard group theory |
 | Gravity pins couplings that screen, not ones that antiscreen | known | Eichhorn–Held and others (`../4_4_1_1__fix-coupling/`) |
 | The full chain ending at the strong force's wall read as −1/k | **his reading, from `../`** | E6, fm2 |
-| Fixing b or f from the law | **open, not found** | — |
+| Fixing b or f from the axioms | **open, not found** | — |
 
 Not a unification.

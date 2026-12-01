@@ -45,7 +45,7 @@ The rope is 4.4.29.13's suspect on the 61 x 61 grid of 4.4.29.10/11: two coils p
 ## Known vs new
 
 - **Known:** stability from a conserved charge plus being the lightest state that carries it (the electron); topological winding numbers kept by vortices (Nielsen and Olesen 1973; the abelian Higgs model); exponential escape over a barrier with an Arrhenius rate (Arrhenius 1889; Kramers 1940); confinement of fractional pieces (flux tubes in QCD). Real radioactive decay is quantum tunnelling (Gamow 1928) or a weak-force change, not thermal hopping.
-- **New (here):** that the suspect rope, built from the law's coils, shows all four of these at once in one small model. That is a check on the suspect, not new physics.
+- **New (here):** that the suspect rope, built from the operation's coils, shows all four of these at once in one small model. That is a check on the suspect, not new physics.
 
 ## Files
 

@@ -7,7 +7,7 @@
   the "positivity half" of a proved Riemann-type statement, said in our (k, d) plane. None of
   them touches the zeros of zeta.
 
-  1. The norm form of the law.  4(m² + k·m·n + d·n²) = (2m + k·n)² + (4d − k²)·n².
+  1. The norm form of the operation.  4(m² + k·m·n + d·n²) = (2m + k·n)² + (4d − k²)·n².
      So the norm a² + k·ab + d·b² is positive definite exactly on the elliptic side k² < 4d.
      For a curve over F_p with dial point (k, d) = (−a_p, p) this norm is Weil's degree form
      deg(m − n·F), and its value at (1, 1) is the point count p + 1 − a_p (Hasse's proof).
@@ -31,7 +31,7 @@ variable {R : Type} [Lean.Grind.CommRing R]
 
 /-! ## 1. The norm form: positive definite exactly on the elliptic side -/
 
-/-- The norm of the law at dial point (k, d). -/
+/-- The norm of the operation at dial point (k, d). -/
 def normForm (k d m n : R) : R := m * m + k * m * n + d * n * n
 
 /-- Completing the square: 4·N = (2m + kn)² + (4d − k²)·n². -/

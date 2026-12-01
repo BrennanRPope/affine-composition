@@ -3,14 +3,14 @@
   Six of the eight statements are compiled in core Lean in lean-library/FusedAlgebra/Topics/ForceReach.lean;
   rung_mass (√, π) and yukawa_reduced (HasDerivAt) need Mathlib.
   Every statement is checked true numerically/symbolically by check_statements.py.
-  The law a ∘ b = (a + b + k·a·b)/(1 − d·a·b) has generator v(x) = 1 + k x + d x², a Riccati flow.
+  The operation a ∘ b = (a + b + k·a·b)/(1 − d·a·b) has generator v(x) = 1 + k x + d x², a Riccati flow.
   Its linear form u'' − k u' + d u = 0 has exponents with λ² − kλ + d = 0; Δ = k² − 4d.
 -/
 import Mathlib
 
 namespace FusedAlgebra.Topics.ForceReach
 
-/-- Δ is the squared spread of the two exponents of the law's linear form. -/
+/-- Δ is the squared spread of the two exponents of the operation's linear form. -/
 theorem disc_is_spread_sq (r₁ r₂ : ℝ) :
     (r₁ - r₂) ^ 2 = (r₁ + r₂) ^ 2 - 4 * (r₁ * r₂) := by ring
 
@@ -28,11 +28,11 @@ theorem double_root_iff_border (k d : ℝ) :
   · intro h
     exact ⟨k / 2, by linear_combination (-1 / 4 : ℝ) * h, by ring⟩
 
-/-- Raychaudhuri as the law: if x' = 1 + K x², then θ = −K x has θ' = −K − θ². -/
+/-- Raychaudhuri as the operation: if x' = 1 + K x², then θ = −K x has θ' = −K − θ². -/
 theorem raychaudhuri_is_law (K x : ℝ) :
     -K * (1 + K * x ^ 2) = -K - (-K * x) ^ 2 := by ring
 
-/-- Curvature reading of the law with k = 0, d = K is K itself. -/
+/-- Curvature reading of the operation with k = 0, d = K is K itself. -/
 theorem curvature_reading_k0 (K : ℝ) : -((0 : ℝ) ^ 2 - 4 * K) / 4 = K := by ring
 
 /-- Yukawa's effective dimension: 1 − r·(d ln F/dr) = 3 + m²r²/(1 + m r),

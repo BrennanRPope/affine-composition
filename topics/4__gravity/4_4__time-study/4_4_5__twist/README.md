@@ -28,7 +28,7 @@ exactly i × the rate pattern. Einstein's field equations are not used.**
 
 What is still put in by hand: that the rate pattern is a four-leaf across the direction of travel (transverse and traceless).
 In GR that shape also comes from the field equations. Deriving the four-leaf shape itself from the chain would close that last
-gap. No new dial: nothing here is a parameter of the law.
+gap. No new dial: nothing here is a parameter of the operation.
 
 ![tw1](figures/tw1_inputs_outputs.png)
 

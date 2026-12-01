@@ -146,7 +146,7 @@ structure that produces it. It does not settle the dial audit.
 ## Verdict
 
 - **Math: not a lead.** Every structure here is classical: the wall is the absorbing element, the six maps are the
-  cross-ratio group, the clock is the logarithm of the law, and the k-flip is Tsallis's duality.
+  cross-ratio group, the clock is the logarithm of the operation, and the k-flip is Tsallis's duality.
 - **Arrow of time: a tidy, exact dictionary, not a lead toward new physics.** Negative odds between −1 and 0 are
   backward clock time; the thermodynamic arrow is the complement; both are mirrors of one triangle. Worth one picture in
   the dial map. It predicts nothing new.

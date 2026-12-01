@@ -13,7 +13,7 @@ Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) 
 
 ## The result first
 
-**One equation does tie all four jobs. It is the law's own lift written as an exponential:**
+**One equation does tie all four jobs. It is the operation's own lift written as an exponential:**
 
 > **1 + k·A = exp(−k·E·t / ħ),   with k = e^{iθ}**
 
@@ -98,7 +98,7 @@ Quick literature check, Nov 28 (web search; see links).
 | Periodic imaginary time = thermal state | known | KMS condition (Kubo 1957; Martin–Schwinger 1959); Bisognano–Wichmann 1975 |
 | βM = 2S for a black hole | known | Gibbons–Hawking 1977 (Euclidean action) |
 | A mass carries an internal clock at rate mc²/h | known | de Broglie 1924 |
-| Reading all four jobs as the one zero of the law's lift; the helix's axis as −1/k; the Boltzmann factor as one horizon loop of a mode's helix | **new here** (a reading in the law's language) | search found no source that ties these four to one point of one law |
+| Reading all four jobs as the one zero of the operation's lift; the helix's axis as −1/k; the Boltzmann factor as one horizon loop of a mode's helix | **new here** (a reading in the operation's language) | search found no source that ties these four to one point of one law |
 
 Plainly: every equation on this page is known. What is his is the organisation: the four jobs, the helix and its axis, and where
 mass and energy sit, all read off one equation built from his law, with −1/k as the single point they share.
@@ -106,12 +106,12 @@ mass and energy sit, all read off one equation built from his law, with −1/k a
 ## Does it open a lead?
 
 **Yes, a modest one, and it is about structure, not new numbers.** The equation gives no new prediction by itself; it re-derives
-known results. What it does is say exactly what the law supplies (the shapes: the helix, the axis, the zero, the loop) and what it
+known results. What it does is say exactly what the operation supplies (the shapes: the helix, the axis, the zero, the loop) and what it
 doesn't (the sizes ħ, c, m, the constant G, and the sign of E). That makes the open questions sharp. The two worth testing next:
 
-1. **The sign of E.** The arrow's direction comes from E ≥ 0, not from the law. The horizon-inside study put the arrow in the
+1. **The sign of E.** The arrow's direction comes from E ≥ 0, not from the axioms. The horizon-inside study put the arrow in the
    sign of k. Checking whether those are the same fact (does k > 0 force E ≥ 0 in the chain, or the other way round?) would tie
-   the arrow fully into the law.
+   the arrow fully into the axioms.
 2. **G.** κ is the one place an outside constant enters the horizon job. This is the same open item as `../4_4_9__g-dial/` and
    `newton-g/`.
 
@@ -121,5 +121,5 @@ Not unification. G comes in from outside, and nothing here goes beyond known sem
 
 - One dimension of space at a time; no field theory and no curved-space quantum fields beyond the near-horizon form.
 - O6's cone-ratio number is a restatement of the smoothness condition, not an independent test; the symbolic parts of O6 carry it.
-- The c job and the Hawking job use the law's lift in their own coordinates (Doppler factor, light-ray coordinate). That each is
+- The c job and the Hawking job use the operation's lift in their own coordinates (Doppler factor, light-ray coordinate). That each is
   the same lift is checked (O4, O6), but choosing those coordinates is a reading.

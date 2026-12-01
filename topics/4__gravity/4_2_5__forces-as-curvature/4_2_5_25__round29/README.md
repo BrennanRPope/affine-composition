@@ -1,20 +1,20 @@
-# Round 29: does the law fix the slope of the dial as rolling dark energy?
+# Round 29: does the operation fix the slope of the dial as rolling dark energy?
 
 **Tree [4.2.5.25-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.2 Curved space and general relativity
 
 > **Names:** some words or symbols on this page (mult-add) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 27 2026. Not versioned, not proved in Lean. Follows round 28 (`../4_2_5_24__round28/`), on the stream Brennan merged with the prior-art audit ("Please merge this work as well"). This tests the audit's candidate C6. Checks: `checks.py` → `checks_output.txt` (**5 / 5 pass**: D1–D3 exact in sympy, D4–D5 numbers against data), results in `results.json`. Picture: `figures.py` → `figures/f36`. Colour key: **red = slopes a reading of the law forces, green = a slope that is only chosen, grey = data and the cosmological constant, blue and orange = the two parts of the hidden sphere's potential**.*
+*Nov 27 2026. Not versioned, not proved in Lean. Follows round 28 (`../4_2_5_24__round28/`), on the stream Brennan merged with the prior-art audit ("Please merge this work as well"). This tests the audit's candidate C6. Checks: `checks.py` → `checks_output.txt` (**5 / 5 pass**: D1–D3 exact in sympy, D4–D5 numbers against data), results in `results.json`. Picture: `figures.py` → `figures/f36`. Colour key: **red = slopes a reading of the operation forces, green = a slope that is only chosen, grey = data and the cosmological constant, blue and orange = the two parts of the hidden sphere's potential**.*
 
 The dial-potential search (`../../../5__fields/5_5_2__dial-potential/`) found one live lead. If the mult-add dial k rolls slowly today, rescaling forces its potential to be an exponential, V ∝ exp(−λφ/M_Pl). With the slope fitted, it beats a cosmological constant by Δχ² ≈ 4.85 on Pantheon+ supernovae and DESI DR2 BAO, but the slope λ = 0.82 was fitted, not predicted. A slope only becomes a number once the dial is a piece of geometry, because geometry fixes how its kinetic energy is normalized. Our gravity rounds give the dial three such readings. This round works out the slope each one forces and tests it against the same data with the same fitter.
 
 ## Verdict first
 
-1. **The dial as the size of the law's hidden 3-sphere forces λ = √(10/3) ≈ 1.83, with the wrong sign (D1, exact).**
+1. **The dial as the size of the operation's hidden 3-sphere forces λ = √(10/3) ≈ 1.83, with the wrong sign (D1, exact).**
    - Shrinking 7 = 4 + 3 dimensional gravity down to 4D on the hidden 3-sphere that carries the weak force in round 1 and round 7 gives ordinary 4D gravity plus one field, the sphere's size. Its potential is V = −3e^(−5ψ)/r₀², which is an exponential with λ = 5/√(15/2) = √(10/3).
    - V is **negative**, because the sphere's own curvature enters with a minus sign. A field with V ≤ 0 always slows the expansion, since ρ + 3p = 2φ̇² − 2V ≥ 0, so this can't be dark energy.
-2. **Adding the law's own field on the hidden sphere holds the sphere still, but at negative energy (D2, exact).**
-   - The meron (the law's f = 1 field, round 27) on the hidden sphere adds positive energy ∝ e^(−7ψ), slope 7/√(15/2) ≈ 2.56.
+2. **Adding the operation's own field on the hidden sphere holds the sphere still, but at negative energy (D2, exact).**
+   - The meron (the operation's f = 1 field, round 27) on the hidden sphere adds positive energy ∝ e^(−7ψ), slope 7/√(15/2) ≈ 2.56.
    - Together with the curvature term, the potential has a minimum. The sphere stops rolling, but the vacuum energy there is **negative**, 2/7 of the curvature term: anti-de Sitter, the wrong sign for our universe. (This is the standard Freund–Rubin outcome.)
 3. **The dial as the slice's own curvature, q = k/a² (round 28), forces λ = √2, and that is just space's curvature (D3, exact).**
    - It dilutes as a⁻², so w = −1/3. That is exactly the field-dominated solution of an exponential with λ = √2, and it never accelerates.
@@ -23,17 +23,17 @@ The dial-potential search (`../../../5__fields/5_5_2__dial-potential/`) found on
    - √(10/3), even with its sign flipped by hand, is worse by +128.8.
    - 2.56 can't reach today's dark-energy fraction at all.
    - All three are at or above √2, where the field's own late-time solution stops accelerating.
-   - The only simple value inside the data's band (0.61 to 0.97) is **√(2/3) ≈ 0.816**, the conformal value. It sits almost on the best fit (0.818), but nothing in the law picks it. As the dial-potential search showed, 14 of 43 simple values √(p/q) also fall in the band, so the match means nothing yet.
+   - The only simple value inside the data's band (0.61 to 0.97) is **√(2/3) ≈ 0.816**, the conformal value. It sits almost on the best fit (0.818), but nothing in the axioms picks it. As the dial-potential search showed, 14 of 43 simple values √(p/q) also fall in the band, so the match means nothing yet.
 5. **What decides the rest (D5).** The fitted dial thaws a little: w₀ = −0.90 and w_a = −0.15, in the same direction as DESI's 2025 hint. DESI DR3 and Euclid will test whether w₀–w_a stays away from (−1, 0). If a cosmological constant comes back inside 3σ, the rolling dial isn't needed. If it's excluded, the dial survives, but as a fit.
 
 **Does this open a lead?**
 - **No.** Each reading of the dial that our rounds make geometric fixes the slope, and every fixed slope is either the wrong sign or ruled out by today's data. The slope that fits is chosen, not forced.
-- **C6 stays what it was:** a fitted thawing field that matches DESI's hint. It's worth watching because data will decide it, but a positive result would confirm rolling dark energy in general, not our law.
+- **C6 stays what it was:** a fitted thawing field that matches DESI's hint. It's worth watching because data will decide it, but a positive result would confirm rolling dark energy in general, not our operation.
 - **Almost all of it is textbook.** Sphere reductions and their breathing modes, Freund–Rubin's negative vacuum, and exponential quintessence are standard. What is ours is the bookkeeping: which geometric readings our rounds allow for the dial, the slope each forces, and the test of each against the same data.
 
 ![f36](figures/f36_dial_slope.png)
 
-*f36. A: how well each slope fits Pantheon+ and DESI DR2 BAO, compared with a cosmological constant (black; below zero is better). Grey band: the data's 1σ range. Dashed red: the slopes forced by the three geometric readings of the dial. Dashed green: √(2/3), inside the band but only chosen. B: the dial's equation of state with redshift for the best fit and for λ = √2. Above the orange line, nothing accelerates. C: the hidden sphere's potential. Its own curvature (blue) pulls it down. The law's meron on it (orange) pushes back. Together (black) they hold the sphere at a fixed size, but below zero, which is anti-de Sitter. D: the ledger. Red rows are forced by a reading of the law, green is chosen, grey is fitted or measured.*
+*f36. A: how well each slope fits Pantheon+ and DESI DR2 BAO, compared with a cosmological constant (black; below zero is better). Grey band: the data's 1σ range. Dashed red: the slopes forced by the three geometric readings of the dial. Dashed green: √(2/3), inside the band but only chosen. B: the dial's equation of state with redshift for the best fit and for λ = √2. Above the orange line, nothing accelerates. C: the hidden sphere's potential. Its own curvature (blue) pulls it down. The operation's meron on it (orange) pushes back. Together (black) they hold the sphere at a fixed size, but below zero, which is anti-de Sitter. D: the ledger. Red rows are forced by a reading of the operation, green is chosen, grey is fitted or measured.*
 
 ## What the checks show
 
@@ -69,7 +69,7 @@ The dial-potential search (`../../../5__fields/5_5_2__dial-potential/`) found on
 
 ## Next steps
 
-1. **The audit's other candidates.** C2, C4 and C6 are now settled with no lead. What remains either needs a choice the law doesn't make (C5, C9) or tests standard physics rather than the law (C10, C12). None is a prediction of the law as it stands.
+1. **The audit's other candidates.** C2, C4 and C6 are now settled with no lead. What remains either needs a choice the operation doesn't make (C5, C9) or tests standard physics rather than the operation (C10, C12). None is a prediction of the operation as it stands.
 2. **Lean.** Deferred, as before.
 
 ## References

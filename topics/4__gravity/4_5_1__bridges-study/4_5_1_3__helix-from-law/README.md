@@ -1,22 +1,22 @@
-# Deriving the Kerr helix from the law (on the d dial)
+# Deriving the Kerr helix from the axioms (on the d dial)
 
 **Tree [4.5.1.3-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.5 Quantum-gravity bridges
 
 Status: open, not checked by anyone outside this project.
 
-**Correction (Nov 28):** the dial below is not new. It is the repo's d dial, from the two-dial law of Coleman and McGuinness 1991 (see ../../../0__trunk/0_1_2__boolean-lattice/, ../../../action/, ../../../2__shapes/2_1_4__affine-sphere/); at k = 0 it is the landscape q of ../../4_1_2__twisted-boosts It is called d below. The missing 1/γ² is now derived in ../4_5_1_5__winding-slowdown Follows ../4_5_1_4__c2-one-body/, where the helix came from the horizon, not from the law.
+**Correction (Nov 28):** the dial below is not new. It is the repo's d dial, from the two-dial law of Coleman and McGuinness 1991 (see ../../../0__trunk/0_1_2__boolean-lattice/, ../../../action/, ../../../2__shapes/2_1_4__affine-sphere/); at k = 0 it is the landscape q of ../../4_1_2__twisted-boosts It is called d below. The missing 1/γ² is now derived in ../4_5_1_5__winding-slowdown Follows ../4_5_1_4__c2-one-body/, where the helix came from the horizon, not from the axioms.
 
 ## Result
 
-The helix comes out of the law on the law's existing d dial. One piece is still taken from Kerr, not derived.
+The helix comes out of the operation on the operation's existing d dial. One piece is still taken from Kerr, not derived.
 
-1. **The two-dial law.** a∘b = (a + b + k·ab)/(1 − d·ab). It's still associative and commutative, 0 is still the identity, and d = 0 gives back the law exactly (K1, K2). It's the law conjugated by f(x) = (1+px)/(1+qx), with k = p+q and d = pq. This is the Coleman–McGuinness two-dial law, already in the repo. Reading the helix on it is ours.
-2. **What the d dial does.** With k = 0, d = −1 is relativistic velocity addition (boosts) and d = +1 is tangent addition (rotations) (K3). Multiplying by i flips the sign of d, which is the project's "two legs meet at i" shape showing up inside the law.
+1. **The two-dial law.** a∘b = (a + b + k·ab)/(1 − d·ab). It's still associative and commutative, 0 is still the identity, and d = 0 gives back the operation exactly (K1, K2). It's the operation conjugated by f(x) = (1+px)/(1+qx), with k = p+q and d = pq. This is the Coleman–McGuinness two-dial law, already in the repo. Reading the helix on it is ours.
+2. **What the d dial does.** With k = 0, d = −1 is relativistic velocity addition (boosts) and d = +1 is tangent addition (rotations) (K3). Multiplying by i flips the sign of d, which is the project's "two legs meet at i" shape showing up inside the axioms.
 3. **A Kerr horizon is a spun Schwarzschild horizon.** Its equatorial radius is 2M, the same as Schwarzschild. Its rim moves at v = a/r₊ (K4). Its surface gravity is Schwarzschild's 1/4M times the rim's 1/γ², so κ = (1 − v²)/4M (K5).
 4. **The helix is the rim composed with itself.**
    - Real time: Ω_H/κ = v∘v at k = 0, d = +1, which is tan χ (K6).
    - Imaginary time (a = iα): the turn per loop is tanh u = t∘t at k = 0, d = −1, with t = α/r₊ = tanh(u/2) (K7).
-5. **The law's multiplier sits at the horizon pole.**
+5. **The operation's multiplier sits at the horizon pole.**
    - Real time: (r₊ − M + ia)/M = e^{iχ}, on the unit circle.
    - Imaginary time: (r₊ + α − M)/M = e^u, on the real line. This is the distance from the moved mass to the horizon pole.
    - The helix is tan χ or tanh u of that multiplier (K8).
@@ -24,12 +24,12 @@ The helix comes out of the law on the law's existing d dial. One piece is still 
 
 ## What's derived and what isn't
 
-- From the law (two-dial form): the helix has the form of a self-composition, the dial settings are d = ±1, and i swaps them.
+- From the axioms (two-dial form): the helix has the form of a self-composition, the dial settings are d = ±1, and i swaps them.
 - Taken from Kerr: the rim's 1/γ² factor in κ. Part 8's "clock rates multiply" gives one factor of the rim's clock rate (1/γ). Why κ takes it squared is the open step.
 
 ## Does it open a lead?
 
-Yes, a modest one. The d dial is where signature lives (rotation versus boost), and i flips it. That's a concrete place for the shared shape inside the law itself. The 1/γ² slowdown is now derived from the shifted source in ../4_5_1_5__winding-slowdown
+Yes, a modest one. The d dial is where signature lives (rotation versus boost), and i flips it. That's a concrete place for the shared shape inside the axioms itself. The 1/γ² slowdown is now derived from the shifted source in ../4_5_1_5__winding-slowdown
 
 ## Checks (checks.py, 8/8)
 

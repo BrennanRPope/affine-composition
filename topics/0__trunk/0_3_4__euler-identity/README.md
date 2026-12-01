@@ -1,6 +1,6 @@
 # Euler's identity through mult-add
 
-**Tree [0.3.4-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.3 Constants out of the law
+**Tree [0.3.4-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.3 Constants out of the operation
 
 Nov 24, 2026 · Brennan Pope
 

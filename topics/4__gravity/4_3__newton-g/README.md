@@ -138,7 +138,7 @@ Brennan asked to look again "and use the new tools that we have added since this
 
 ### 7.6 The Mathlib map, polar coordinates and hyperspheres
 
-- **Mathlib:** our law at k = 1 is Mathlib's circle operation, and walls are the quasispectrum flipped. For a plain number the quasispectrum is just the number itself, so this adds nothing to G. A name clash to avoid: the *Jacobson radical* in the Mathlib map is Nathan Jacobson's, not Ted Jacobson of section 5.
+- **Mathlib:** our operation at k = 1 is Mathlib's circle operation, and walls are the quasispectrum flipped. For a plain number the quasispectrum is just the number itself, so this adds nothing to G. A name clash to avoid: the *Jacobson radical* in the Mathlib map is Nathan Jacobson's, not Ted Jacobson of section 5.
 - **Polar coordinates:** the polar recast already listed this lead as unchanged, and nothing here changes that.
 - **Hyperspheres:** that page lists Newton's G among what does not come out of the sphere. Section 7.2 adds the reason in ρ terms: round spheres sit on the ellipse side, where ρ < 0, the wrong sign for gravity.
 

@@ -18,12 +18,12 @@ its wave along the probability current, which is our "pull of probability". Ther
 It is deterministic underneath, as Brennan wants. Its costs are kept below: it is nonlocal, it needs a preferred way of
 slicing time, and it still assumes a smooth start.
 
-And Brennan's hunch that "we're starting to sound like the dials in our law" holds. At k = i the law has two dials:
+And Brennan's hunch that "we're starting to sound like the dials in our law" holds. At k = i the operation has two dials:
 
 - **the width:** it sets the odds (width²) and the information (−2 × log of the width);
 - **the angle:** it only matters when two arrows are added (interference).
 
-The Bloch helix of a qubit can be built from the law alone.
+The Bloch helix of a qubit can be built from the axioms alone.
 
 ![Odds from not knowing where it started](figures/wo1_odds_from_the_start.png)
 
@@ -54,7 +54,7 @@ right measure is the gap from |ψ|², which is what Valentini uses.
 **P3. The steering is our pull.** For two readings, the flow of odds is W|a||b| sin(phase gap), the same formula as
 4.4.28.1 (error 4e-12).
 
-**P4–P5. The law's two dials** ([wo2](figures/wo2_law_dials.png)). Under u = 1 + k·a the law is multiplication; at
+**P4–P5. The operation's two dials** ([wo2](figures/wo2_law_dials.png)). Under u = 1 + k·a the operation is multiplication; at
 k = i the lift is an arrow.
 
 - **Along one path,** widths multiply and angles add (error 1e-15). The odds are width². The information
@@ -73,7 +73,7 @@ the Bloch helix of the whole qubit it is not:
 Angles matter only when two arrows are added. The interference term is 2|a||b| cos(gap) (error 0), and there
 information doesn't simply add.
 
-![The law's two dials](figures/wo2_law_dials.png)
+![The operation's two dials](figures/wo2_law_dials.png)
 
 ## The clue this adds
 
@@ -100,7 +100,7 @@ open, and the suspects haven't been scored against it yet.
 ## Known vs new
 
 All six accounts and their roots are known (sources in the table). Relaxation and equivariance are known (Valentini
-1991; Valentini, Westman 2005; Dürr, Goldstein, Zanghì 1992). The law's dials at k = i are ours: the lift as an arrow
+1991; Valentini, Westman 2005; Dürr, Goldstein, Zanghì 1992). The operation's dials at k = i are ours: the lift as an arrow
 was on 4.4.28; building the Bloch helix from it, and information as −2 log(width), are reframings of known facts. The
 fit ranking is our judgment.
 

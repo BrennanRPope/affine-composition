@@ -39,9 +39,9 @@ the sphere, plain addition on the flat plane, ∘₂ in the hyperbolic plane.
   |u| = tanh(D/2) is a half-velocity, and the odds t = R/T are its flip, |u|²/(1 − |u|²).
 - **The mean law, every curvature (4.1–4.4).** Averaging the law of cosines over the angle makes the cos φ term
   vanish, and what is left is ∘ₖ with k = −2K, exactly, for every K tested (−2, −1, −0.3, 0, 0.5, 1).
-  - K = −1: t is the barrier's odds R/T and the law is ∘₂, the mean-resistance rule.
-  - K = 0: t = D²/4 and the law is plain addition, the rule that variances of independent steps add.
-  - K = +1: t is a mixer's switch probability s and the law is ∘₋₂. In bias form, 1 − 2s multiplies. That is the
+  - K = −1: t is the barrier's odds R/T and the operation is ∘₂, the mean-resistance rule.
+  - K = 0: t = D²/4 and the operation is plain addition, the rule that variances of independent steps add.
+  - K = +1: t is a mixer's switch probability s and the operation is ∘₋₂. In bias form, 1 − 2s multiplies. That is the
     rule for independent bit flips, and the piling-up lemma of cryptanalysis. It is also the freely rotating chain
     of polymer physics, where bond correlations multiply.
 - **Only the sign is physics (4.5).** Rescaling lengths changes K and k together, so at d = 0 only the sign of k
@@ -101,7 +101,7 @@ barrier triangle (red).
 - **One honest wrinkle for the design rule.** The edge laws read the curvature through d (K = d). The averaged laws
   sit at d = 0 and read it through k (K = −k/2). The reading −Δ/4 of an averaged law is −k²/4, which is −1 for both
   ∘₂ and ∘₋₂. So for the averaged laws the reading has the right size but loses the sign; the sign lives in k. This
-  is not a contradiction (the reading belongs to the law's own conic, not to the geometry it averages over), but it
+  is not a contradiction (the reading belongs to the operation's own conic, not to the geometry it averages over), but it
   is worth a sentence wherever the curvature reading is defined.
 
 ## 4. The Legendre ladder, and Legendre's K

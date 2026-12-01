@@ -8,14 +8,14 @@
 
 ## Where we are now (Dec 1, 2026, 20:55; rewrite each session)
 
-![The hunt at a glance: the chain from the law to particles, the open branches, and the board](figures/ob2_hunt_map.png)
+![The hunt at a glance: the chain from the axioms to particles, the open branches, and the board](figures/ob2_hunt_map.png)
 
 *Pictured (Brennan asked, 19:20, for help seeing it): a live version, with a rope you can tie tangles in and a valley
 you can kick, is [visual-map/index.html](visual-map/index.html).*
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **The suspect, defined** ([4.4.29.13](4_4_29_13__the-suspect/README.md)): **a woven rope, where every point holds two
-  of the law's coils, one stiff and one stretchy, joined to its neighbours by one shared turn; particles are the places
+  of the operation's coils, one stiff and one stretchy, joined to its neighbours by one shared turn; particles are the places
   where the rope is tangled.** Every run now checks against this one object. Its kill list: no 1/r² pull from heavy
   knots, no three locked colours in 3D, no two-turn (spin ½) tangle, wrong charges, or a stiffness hand-picked per particle.
 - **Why the electron lasts** ([4.4.29.14](4_4_29_14__stability-and-decay/README.md)): not a lock but kept turns. The
@@ -23,28 +23,28 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
   while heavier tangles with an open channel split. Under a small jiggle a held cluster leaks out with a fixed
   half-life that grows as e^(edge/jiggle): radioactivity's shape. **Misses:** no single twist flip for beta decay (it
   would change a count), and the hop is thermal, not tunnelling.
-- **The law, pictured** ([docs/LAW.md](../../../../docs/LAW.md)): what is in the law, what is derived, what is
+- **The operation, pictured** ([docs/AXIOMS.md](../../../../docs/AXIOMS.md)): what is in the axioms, what is derived, what is
   borrowed, open and ruled out. **Folded in (Brennan, 20:08):** each point has its own clock, no shared clock, and a
   sync makes neighbouring clocks tend to agree. Pages that tune a piece to match are now flagged **forced fit**.
 - **The skipping-rope whirl** ([4.4.29.19](4_4_29_19__whirl/README.md)): spin with nothing spinning, as Brennan
   pictured. A whirl moves turns from twist into writhe while the linking count stays, so the **charge is the linking
   count**. One whirl quantum is a whole spin (Lean), so whirls are force-carrier spin; the electron's half comes from
-  the knot being tied into the net (a full turn lifts to −1 on the law's quaternions, Lean). Not yet checked: whether
+  the knot being tied into the net (a full turn lifts to −1 on the operation's quaternions, Lean). Not yet checked: whether
   the electron's knot takes the half.
 - **Clock sync as gravity** ([4.4.29.18](4_4_29_18__clock-sync/README.md)): neighbour-only sync gives a 1/r² pull,
   like offsets attract in proportion to their product, a crowd adds up, and the next rung is tides (1/r³). A shared clock
-  screens it. The law's own ladder gives Mercury's second-order clock term (β = 1). **Miss:** clocks alone leave space
+  screens it. The operation's own ladder gives Mercury's second-order clock term (β = 1). **Miss:** clocks alone leave space
   flat, so light bends half as much as measured (γ = 0). Two knots each with its own pull: equal and opposite, no
   three-body term, so the network view and the field view agree here.
 - **Slack and springs** ([4.4.29.16](4_4_29_16__slack-and-springs/README.md)): a plain spring net doesn't pull; the
   loose coil pulls as 1/r² only with no spring of its own (borrowed). A horizon grows with the slack drawn in, and a
   spinning knot drags the net in the Lense–Thirring pattern, joining the frame-dragging page 4.2.4. Literature for all
   of this: [4.4.29.17](4_4_29_17__literature/README.md).
-- **What the law gives the rope** ([4.4.29.15](4_4_29_15__rope-from-law/README.md)): two of its three borrowed pieces.
+- **What the operation gives the rope** ([4.4.29.15](4_4_29_15__rope-from-law/README.md)): two of its three borrowed pieces.
   The turn on every link comes from letting each point set its own zero of turn, and the second coil, sharing that
-  turn, comes from running the law on quaternions; both are proved in Lean. The two different stiffnesses do not come
-  out: the law gives both coils one stiffness, and then the held electron has no size of its own. Coils on the links
-  alone can't hold a tangle. Local turns: **folded in** (20:08, as local clocks). Quaternions are already a level of the law (0.4.4), so the second coil needs no fold.
+  turn, comes from running the operation on quaternions; both are proved in Lean. The two different stiffnesses do not come
+  out: the operation gives both coils one stiffness, and then the held electron has no size of its own. Coils on the links
+  alone can't hold a tangle. Local turns: **folded in** (20:08, as local clocks). Quaternions are already a level of the operation (0.4.4), so the second coil needs no fold.
 - **Brainstorm pictures** (made by Brennan with Gemini; brainstorm images, not results):
 
   ![A woven rope of coils (Gemini, by Brennan)](figures/ob3_gemini_woven_rope.jpg)
@@ -57,7 +57,7 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
   The best fit is the pilot wave: the odds are not knowing where it started, its own steering (our pull) mixes them
   into the Born odds, and the same mixing erases what was known. That is **clue 10**, so probability and information
-  share one root. The law's two dials at k = i build the qubit's Bloch helix: width carries odds and information,
+  share one root. The operation's two dials at k = i build the qubit's Bloch helix: width carries odds and information,
   angle carries interference.
 - **Following:** Brennan's **triple helix** ([4.4.29.1](4_4_29_1__triple-helix/README.md)). It carries the time helix,
   a qubit, the pull and the Born rule, but no gravity, because shapes give no 1/r².
@@ -92,13 +92,13 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
 - **Braid words and the happy valley** ([4.4.29.12](4_4_29_12__braid-words-and-kicks/README.md)): the held electron
   sits in a valley whose edge is energy: no kick below it breaks it, just above it leaks out after a delay. **Misses:**
   the figure-eight dies in the tangles' pull, closing orbits have empty words, and no topology locks the electron.
-- **Where the runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull; a pair of
+- **Where the runs leave it:** the operation's coils give charge, colour, the state list and a sign-blind pull; a pair of
   coils (one stiff, one stretchy) with link turns sizes and binds an electron with its three strands kept. Still
   missing: a field sourced by energy (gravity), colour as three places (not found in 2D), and the same in 3D.
 - **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
-  ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
+  ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the operation's half
   turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
-  turn of a third. When each crossing reads the strand it passes, the law braids fully and a full twist gives −1.
+  turn of a third. When each crossing reads the strand it passes, the operation braids fully and a full twist gives −1.
   Open: does that moving dial give charge or spin?
 - **Suspects:** 106 logged. The brainstorm is **paused, not ended**; if it resumes, it comes in rounds of about ten.
 
@@ -156,7 +156,7 @@ fit and clue marks below only sort the list and give the later tests a starting 
 **Properties, not suspects.** Our first list held abstract quantities. They are properties the elephant would have,
 so they moved under nouns: counting the ways the log could be written → **the log**; distinguishability (Wootters
 1981) → **a Hopf fibration**, **a qubit**; area in Planck cells → **a horizon pixel**; write orders → **the log's
-writer**, **a braid**; the law at k = −1 (chances compose, information is its flat coordinate −ln(1 − a)) → **a record
+writer**, **a braid**; the operation at k = −1 (chances compose, information is its flat coordinate −ln(1 − a)) → **a record
 cell**; envariance (Zurek 2005), Gleason, the density matrix, typical sequences, maximum entropy, fluctuation theorems
 → **an entangled pair**, **a Brownian particle**, **a gas molecule in a box**.
 
@@ -179,7 +179,7 @@ cell**; envariance (Zurek 2005), Gleason, the density matrix, typical sequences,
 | 8 | **An atom of spacetime (a log cell)** (N051) | Claude | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ✓ | 4 of 9 | ✓ | smallest | Each cell writes with chance (ℓ_P|∇Δm|)²/8π per tick (Penrose's clock) | One write = one bit | Exact identity with Diósi–Penrose; mass must spread over ~10²⁴ cells (D5) |
 | 9 | **A causal-set element** (N052) | Claude | 4 | · | · | · | ? | ✓ | ✓ | ✓ | ? | ✓ | 4 of 9 | ✓ | smallest | Random sprinkling: Poisson odds | Count of elements = volume, so bits = volume | One random process gives both |
 | 10 | **A growing causal set** (N053) | Claude | 4 | · | · | ? | ? | ✓ | ✓ | ✓ | ? | ✓ | 4 of 9 | ✓ | smallest | Each birth has odds (Rideout–Sorkin) | Each birth is one entry | Feels like 'one step above' the log |
-| 11 | **A record cell** (N097) | Claude | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ✓ | 4 of 9 | ✓ | smallest | Chances of two independent writes compose by the law at k = −1: a + b − ab = 1 − (1−a)(1−b) | The same law's flat coordinate −ln(1 − a) is the bits of 'not yet written' | One law gives the chance rule and the information as its flat coordinate; the rule is known math, the reading is new; Born square not yet |
+| 11 | **A record cell** (N097) | Claude | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ✓ | 4 of 9 | ✓ | smallest | Chances of two independent writes compose by the operation at k = −1: a + b − ab = 1 − (1−a)(1−b) | The same law's flat coordinate −ln(1 − a) is the bits of 'not yet written' | One law gives the chance rule and the information as its flat coordinate; the rule is known math, the reading is new; Born square not yet |
 | 12 | **The log** (N003) | Brennan | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ? | 3 of 9 | ✓ | smallest | Odds as the share of logs consistent with what is written so far | Each entry is information; entropy is how scattered the entries are | Collapse = conditioning on the log (4.4.28); needs a rule for which entry |
 | 13 | **A ribbon** (N012) | Claude | 4 | ✓ | ✓ | ? | ✓ | ? | ? | · | · | · | 3 of 9 | · | ? | Twist as the phase on a tight coil, read mod one turn | The linking number is a record that changes only by cutting the ribbon | Twist is the tight coil (clue 1), writhe the coil's shape; open step: why twist would set the Born odds |
 | 14 | **A walking droplet** (N021) | Claude | 4 | · | · | ✓ | ✓ | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Its long-run statistics follow wave-like odds (orbits, double slit claims) | Its wave field stores its past path (memory) | A real object giving wave-like odds from determinism; exact Born match disputed |
@@ -200,7 +200,7 @@ cell**; envariance (Zurek 2005), Gleason, the density matrix, typical sequences,
 | 29 | **A rewriting hypergraph** (N068) | Claude | 3 | · | ✓ | ? | ? | ✓ | ✓ | ✓ | ? | ✓ | 5 of 9 | ✓ | smallest | Odds from counting branches of updates | Each update is one entry | Branch counting gives both; not peer reviewed physics |
 | 30 | **A world line** (N071) | Claude | 3 | ✓ | ✓ | ✓ | ? | ✓ | ✓ | · | ? | ? | 5 of 9 | ✓ | ? | Path-sum weight e^(iS/ħ) along it | Proper time along it | The coil lies along it |
 | 31 | **A scattered photon** (N089) | Claude | 3 | ✓ | ✓ | · | ? | ✓ | ✓ | · | ✓ | · | 5 of 9 | ✓ | ? | Weights survive as branch weights | Each copy is a record | Copies are the log's entries |
-| 32 | **An instanton** (N028) | Claude | 3 | ✓ | ✓ | ✓ | ? | ✓ | · | · | · | · | 4 of 9 | · | ? | Tunnelling odds e^(−S/ħ) | Its topological charge | Odds as the law's real-dial weight; bits topological |
+| 32 | **An instanton** (N028) | Claude | 3 | ✓ | ✓ | ✓ | ? | ✓ | · | · | · | · | 4 of 9 | · | ? | Tunnelling odds e^(−S/ħ) | Its topological charge | Odds as the operation's real-dial weight; bits topological |
 | 33 | **A spin foam** (N055) | Claude | 3 | ✓ | ✓ | ? | ? | ? | · | ✓ | ? | ✓ | 4 of 9 | · | smallest | Amplitudes for each history | Faces count area | Gives amplitudes; odds via the square |
 | 34 | **The universe's wavefunction** (N074) | Claude | 3 | · | ✓ | ✓ | ? | ? | · | ✓ | ✓+ | · | 4 of 9 | ? | ? | Odds of whole histories | Its entropy as the arrow's start | Has both; at the scale of everything |
 | 35 | **A Galton board** (N077) | Claude | 3 | · | · | ✓ | ✓ | ✓ | ✓ | · | · | · | 4 of 9 | ✓ | ? | Binomial odds from deterministic bounces | The left/right path is the bits | Odds and bits from one path |
@@ -283,15 +283,15 @@ cell**; envariance (Zurek 2005), Gleason, the density matrix, typical sequences,
 
 ## 4. Expedition log
 
-**Dec 1, early afternoon.** Claude and Brennan set out from collapse: is a measurement the law writing a new entry in
-its log? As bookkeeping, yes, and Feynman's arrows turned out to be the law at k = i
+**Dec 1, early afternoon.** Claude and Brennan set out from collapse: is a measurement the operation writing a new entry in
+its log? As bookkeeping, yes, and Feynman's arrows turned out to be the operation at k = i
 ([4.4.28](../4_4_28__collapse-as-write/README.md)). Next stop, Penrose's gravity clock.
 
 **15:28.** Brennan remembered the time helix: superposition only showed up once we gave it a second axis. Why?
 
 **15:29.** Brennan guessed that axis is "the pull of probability". Claude tested it: with one axis the odds never
 move; with two they flow at (link) × |a| × |b| × sin(phase gap), the same formula that moves probability through
-space. Clues 2 and 3. Still open: does the law itself supply that axis, or do we add it?
+space. Clues 2 and 3. Still open: does the operation itself supply that axis, or do we add it?
 
 **15:30.** Brennan: probability is "a mod over a very tight coil". Claude added the coil's arrows route by route:
 fast-winding routes spiral away, routes near least action line up and carry the sum. Clue 1. The mod gives the arrow, not the odds; whether the coil's crossings count bits is open.
@@ -351,17 +351,17 @@ Bilson-Thompson's braided preons (2005) would suggest.
 
 **16:02–16:10.** Claude followed the triple helix ([4.4.29.1](4_4_29_1__triple-helix/README.md)):
 
-- **Turning together, it is the time helix.** It carries one phase, and the law makes the turn.
+- **Turning together, it is the time helix.** It carries one phase, and the operation makes the turn.
 - **Changing shape, its triangles fill a sphere.** That is the same sphere as a qubit's states.
 - **The pull of probability from the earlier page is the triangle's signed area.** It is strongest when equilateral
   and zero when flat.
 - **The Born overlap is how well two shapes sit on each other.**
-- **Brennan's reason test:** the law braids three strands only as the helix's own turn of a third, so nothing forced
+- **Brennan's reason test:** the operation braids three strands only as the helix's own turn of a third, so nothing forced
   the braid.
 - **One, two, a crowd:** one strand gives a phase; two add a size; three are the first with a shape; a crowd carries a
   bigger quantum system. None gives a pull: shapes have no length, so 1/r² can't come from them.
 
-Open: does the law or the log drive the shape, and can a crowd's size give gravity?
+Open: does the operation or the log drive the shape, and can a crowd's size give gravity?
 
 **16:13–16:19.** Brennan felt lost ("I'm wanting to have an aha moment") and asked the root question: how does
 probability work at its core, physically, and would information come from the same place? We parked the triple
@@ -372,7 +372,7 @@ it is nonlocal and needs a preferred way of slicing time. Miss, kept: plain entr
 measure is the gap from the Born odds.
 
 **16:18–16:19.** Brennan: "we're starting to sound like the dials we have in our law", and "I'm wondering if we could
-model this shape in our law." We could. At k = i the law's lift is an arrow: widths multiply and angles add. One step
+model this shape in our law." We could. At k = i the operation's lift is an arrow: widths multiply and angles add. One step
 composed with itself traces a reading's coil, and two readings make the qubit's Bloch helix. One correction to what
 Brennan heard on the call: for the Bloch helix, the height carries the odds and the width carries the size of the pull.
 "Width sets the odds" is right only for one reading's arrow, where information is −2 × log(width).
@@ -382,14 +382,14 @@ together might describe the material"; "empty space might be just all the coils 
 and, with cords tangling behind a desk in mind, "I'm wondering if matter is tangles." That is the crowd test, next.
 
 **16:24–16:40.** Brennan moved the knots-and-tangles idea to the front pocket and asked to read Bilson-Thompson's
-paper in full and see how the law fits ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)). Both papers were read in
+paper in full and see how the operation fits ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)). Both papers were read in
 full (figures not visible). What came out:
 
-- **A twist is the law's turn.** A half twist is the law's half turn.
+- **A twist is the operation's turn.** A half twist is the operation's half turn.
 - **Charge is the coil's turn count.** The lift reads turns mod one, so it can't see a ribbon's 2π charge; the
   helix's height counts the turns and keeps it.
 - **Colour is the triple helix's turn of a third.**
-- **Miss, kept:** on one dial the law sees a braid only as a turn and a step on a triangular lattice, so some braids
+- **Miss, kept:** on one dial the operation sees a braid only as a turn and a step on a triangular lattice, so some braids
   look alike.
 - **Fix:** when each crossing reads the strand it passes, the crossing is a law step on a dial set by that strand.
   Then the braids are all told apart and a full twist of three strands gives −1 (C68).
@@ -418,7 +418,7 @@ point and something that sets size.
 **18:30–18:45.** Third, the particle list ([4.4.29.7](4_4_29_7__particle-list/README.md)). Read as tangles, the
 helons' charges come out in thirds; opposite tangles annihilate in the crowd, so mixed triplets decay, and exactly
 the ribbon model's 15 states survive. That explains the paper's assumed "no mixing" rule (our reading, loose). Three
-colour turns are one turn of the triplet, the electron's whole twist, which the law's moving dial reads as −1.
+colour turns are one turn of the triplet, the electron's whole twist, which the operation's moving dial reads as −1.
 **Miss, kept:** an electron's three like tangles flew apart; nothing in the crowd binds them.
 
 **18:16–18:26.** Brennan, 18:16: "is it possible to look at the stretchiness of the the rope that makes up the
@@ -433,7 +433,7 @@ strands, so colour has nothing to hold on to.
 it's just that solitons are a pretty basic idea." Run on [4.4.29.9](4_4_29_9__solitons-and-tangles/README.md). Both.
 The rope that makes the tangles also carries dark solitons, sized by the same stretchiness. The deepest is a half turn
 through zero width, the profile of any line through a tangle; in a flat crowd a straight one breaks into ± tangle
-pairs. The shallow ones obey KdV, and two of them form the law's cube of 5.4.1. Generic part, kept: KdV is the
+pairs. The shallow ones obey KdV, and two of them form the operation's cube of 5.4.1. Generic part, kept: KdV is the
 shallow limit of nearly every wave medium.
 
 **18:42–18:55.** Brennan said "Yes, try it" to keeping an electron's three tangles close without merging. Run on
@@ -465,7 +465,7 @@ gravity (empty space and a woven background), the quark in 3D, and the read/writ
 
 **19:30–19:40.** Brennan: "it's a little difficult for me to visualize ... help me visualize what we're running into."
 Drew the hunt as a page ([visual-map/](visual-map/index.html)): the rope as a field of paired arrows you can tie
-tangles in, one picture per result, a valley to kick, the board and the chain from the law to particles. From now on
+tangles in, one picture per result, a valley to kick, the board and the chain from the axioms to particles. From now on
 each result comes with a picture.
 
 **19:42–19:50.** Brennan's radioactivity yes and kept-charge idea ([4.4.29.14](4_4_29_14__stability-and-decay/README.md)).
@@ -476,18 +476,18 @@ decay needs a carrier the rope doesn't have, and the hop is thermal, not tunnell
 
 **19:50–20:00.** Brennan's "Yes, try it" (coils on links, from his Gemini picture) and "I'd like to try to encompass
 those in the law" ([4.4.29.15](4_4_29_15__rope-from-law/README.md)). Five checks pass. The link turn and the second coil
-come from the law and are proved in Lean (seven theorems), with the 4.4.29.14 turn counts in Lean too (five theorems).
+come from the axioms and are proved in Lean (seven theorems), with the 4.4.29.14 turn counts in Lean too (five theorems).
 The stiffness pair stays borrowed: with one stiffness the electron merges, or keeps whatever size it started at. A
 square grid with a direction rule splits the three colour slots one plus two. Asked Brennan whether to fold local turns
-into the law; quaternions turned out to be in the law already (0.4.4, his catch).
+into the axioms; quaternions turned out to be in the axioms already (0.4.4, his catch).
 
 **20:00–20:05.** Springs and slack ([4.4.29.16](4_4_29_16__slack-and-springs/README.md)): a plain spring net doesn't
 pull (Eshelby); the loose coil pulls as 1/r² only with no spring of its own. A horizon grows with the slack drawn in,
 and a spinning knot drags the net like Lense–Thirring. The literature check ([4.4.29.17](4_4_29_17__literature/README.md)).
-Brennan asked for a picture of the law every thread can refer to: [docs/LAW.md](../../../../docs/LAW.md).
+Brennan asked for a picture of the operation every thread can refer to: [docs/AXIOMS.md](../../../../docs/AXIOMS.md).
 
 **20:08–20:13.** Brennan: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process
-that... tends for them to be the same, not shared." Folded into the law. His hunch that the sync might be gravity, with
+that... tends for them to be the same, not shared." Folded into the axioms. His hunch that the sync might be gravity, with
 rates "all the way up the chain" and two knots seen as a network: [4.4.29.18](4_4_29_18__clock-sync/README.md). Nine
 checks pass: 1/r², tides at the next rung, nothing new above; a shared clock screens; clocks alone fail light bending.
 
@@ -498,7 +498,7 @@ equations, a light look at the strings' spectrum, and knots from subatomic to at
 
 **20:55.** The whirl ([4.4.29.19](4_4_29_19__whirl/README.md)), on Brennan's "only if it checks out": it does, for
 spin that changes while charge stays, and that pins the charge to the linking count. It fails for spin ½ (a whirl
-quantum is spin 1, kept). The half comes from the knot tied into the net, the belt trick, already in the law at the
+quantum is spin 1, kept). The half comes from the knot tied into the net, the belt trick, already in the axioms at the
 quaternion level. Next: yarn twist and writhe, now tracking the linking count.
 
 ## 5. Tests to run
@@ -524,7 +524,7 @@ truth.
 ## Known vs new
 
 Almost every suspect is a known object from the literature, credited in its row. The clue list, the riddle framing
-and the reading of the law at k = −1 as "chances compose, information is the flat coordinate" are new (the rule
+and the reading of the operation at k = −1 as "chances compose, information is the flat coordinate" are new (the rule
 1 − (1 − a)(1 − b) itself is standard probability).
 
 ## Files
@@ -535,7 +535,7 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [visual-map/](visual-map/index.html): the hunt pictured (live page, and `map_figure.py` for the static map above)
 - [4_4_29_1__triple-helix/](4_4_29_1__triple-helix/README.md): the first suspect followed (4.4.29.1)
 - [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
-- [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the law (4.4.29.3)
+- [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the operation (4.4.29.3)
 - [4_4_29_4__crowd-of-coils/](4_4_29_4__crowd-of-coils/README.md): the crowd test (4.4.29.4)
 - [4_4_29_16__slack-and-springs/](4_4_29_16__slack-and-springs/README.md): slack and springs (4.4.29.16)
 - [4_4_29_17__literature/](4_4_29_17__literature/README.md): literature check (4.4.29.17)
@@ -552,5 +552,5 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
 - [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)
-- [4_4_29_15__rope-from-law/](4_4_29_15__rope-from-law/README.md): what the law gives the rope, and the coils-on-links picture (4.4.29.15)
+- [4_4_29_15__rope-from-law/](4_4_29_15__rope-from-law/README.md): what the operation gives the rope, and the coils-on-links picture (4.4.29.15)
 - [figures/ob3_gemini_woven_rope.jpg](figures/ob3_gemini_woven_rope.jpg), [figures/ob4_gemini_woven_net.jpg](figures/ob4_gemini_woven_net.jpg): Brennan's Gemini brainstorm pictures (not results)

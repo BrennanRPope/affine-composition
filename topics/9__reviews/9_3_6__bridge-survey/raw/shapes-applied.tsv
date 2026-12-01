@@ -1,6 +1,6 @@
 id	our_side	their_side	field	verdict	source_cited	folders	note
 S01	Stick-breaking: running total of pieces = fold of the k = -1 law; stick fractions v = cos^2 of sphere angles	Stick-breaking construction of the Dirichlet process; hyperspherical coordinates	probability / geometry	FRAMING	Sethuraman 1994	simplex	Cube, simplex and sphere angles as three charts of one thing; write-up: real bridge, not a new theorem
-S02	k = +1 on the simplex: odds-minus-1 compose by the core law; log-ratio is our ruler	Bayes' rule as Aitchison perturbation; geometry of compositional data	statistics	FRAMING	Aitchison 1982-86; Bayes odds form	simplex	Ours: build / add / move reading of k = -1, 0, +1 on one shape
+S02	k = +1 on the simplex: odds-minus-1 compose by the core operation; log-ratio is our ruler	Bayes' rule as Aitchison perturbation; geometry of compositional data	statistics	FRAMING	Aitchison 1982-86; Bayes odds form	simplex	Ours: build / add / move reading of k = -1, 0, +1 on one shape
 S03	Simplex with square roots is an orthant of a radius-2 sphere	Fisher-Rao / Bhattacharyya distance; statistical distance = angle between states	information geometry	KNOWN	Fisher; Rao; Bhattacharyya; Wootters 1981	simplex	Bridge used to compare simplex with hypersphere
 S04	Random complex amplitudes squared land evenly on the simplex	Archimedes' hat-box theorem (general form); Born rule; moment map of CP^n	quantum / geometry	KNOWN	Archimedes; moment map of complex projective space	simplex; hypersphere; shape-dial-survey	Simplex = sphere with phases forgotten (shape-dial D1)
 S05	Real amplitudes crowd the simplex edges; random-walk lead time uniform in simplex angle	Arcsine law (Levy)	probability	KNOWN	Levy 1939	simplex	
@@ -15,7 +15,7 @@ S13	Relativity (ball) and Bayes (simplex) as one Hilbert rule on two shapes: one
 S14	Replicator equation on the simplex = Fisher-metric uphill flow of mean fitness	Shahshahani metric	biology / evolution	KNOWN	Shahshahani 1979	simplex; shape-dial-survey (E1, E2)	shape-dial E1/E2 (check labels only): replicator as sqrt(p) = imaginary-time evolution; Fisher's theorem = energy-drop rule
 S15	Temperature dial: free-energy body slides round ball -> simplex; canonical curvature fades smoothly -1 -> 0	Vinberg characteristic function / canonical projective metric	convex geometry	POSSIBLY-NEW	Vinberg metric (in script docstring)	simplex (shape_dial_checks_output.txt)	No write-up verdict: test of simplex lead 1, 26/26 pass; only the triangle is flat among regular polygons and l^p balls
 S16	Zero set of the box polynomial in log-radius coordinates = coordinate hyperplanes; each shape's grid = its normal fan	Amoebas; tropical hypersurfaces; normal fans	algebraic / tropical geometry	FRAMING	Gelfand, Kapranov & Zelevinsky 1994	polar-coordinates	Ours: the cube as Newton polytope of the box coordinate
-S17	Ruler log(1+kx)/k turns the core law into addition	Logarithm of the multiplicative formal group law	algebra	KNOWN	textbook	polar-coordinates; polar-recast	
+S17	Ruler log(1+kx)/k turns the core operation into addition	Logarithm of the multiplicative formal group law	algebra	KNOWN	textbook	polar-coordinates; polar-recast	
 S18	Plane law = multiplying x + y*eps with eps^2 = k*eps - d; norm x^2+kxy+dy^2 multiplies; sign of k^2-4d: angle or radius	Elliptic / parabolic / hyperbolic plane numbers; rational formal group laws	algebra / geometry	KNOWN	Yaglom 1968; Coleman & McGuinness 1991	polar-coordinates; simple-laws; landscape	Ours: 'd picks angle or radius per axis'
 S19	Many-dimensional polar: squared Hopf radii fill a simplex, angles a torus	Hopf coordinates; action-angle coordinates	geometry	KNOWN	standard	polar-coordinates; hypersphere	
 S20	Moment map sends the log-radius grid into each shape; the square's 4 charts = ToricCharts.lean corners	Moment maps; Delzant polytopes	symplectic / toric geometry	FRAMING	Atiyah 1982; Guillemin & Sternberg 1982; Delzant 1988	polar-coordinates; tesseract	Ours: match with tesseract corners
@@ -165,7 +165,7 @@ A14	Aromatic 4n+2 and Mobius 4n rules from ring turns	Huckel rule; Frost circle;
 A15	One-dial bond-order ladder	Bond order vs bond length	chemistry	NEGATIVE		chemistry	fails outside carbon
 A16	Step losses compose at k = -1; yield set by tree depth	Overall yield of multistep synthesis	chemistry	FRAMING		chemistry	chapter 5
 A17	Isotope patterns as polynomial powers	Isotope distribution polynomials	mass spectrometry	KNOWN		chemistry	chapter 5
-A18	van der Waals 1/Z - 1 = alpha * (-beta) under the law	van der Waals compressibility	physical chemistry	FRAMING		chemistry	chapter 6
+A18	van der Waals 1/Z - 1 = alpha * (-beta) under the operation	van der Waals compressibility	physical chemistry	FRAMING		chemistry	chapter 6
 A19	Mayer clusters are cube corners	Mayer cluster expansion	statistical mechanics	FRAMING		chemistry	chapter 6
 A20	Cubic equation-of-state discriminants 0, 1, 8	Cubic EOS (vdW, RK, PR) critical structure	physical chemistry	FRAMING		chemistry	chapter 6
 A21	Equilibrium constant K - 1 composes by mult-add	Coupled equilibria	physical chemistry	FRAMING		chemistry	chapter 7
@@ -202,12 +202,12 @@ A51	Liebig minimum	Liebig's law of the minimum	ecology	NEGATIVE		biology	off the
 A52	Combination index = v1 *_alpha v2; HSA at alpha = -1 is the wall	Chou-Talalay combination index	pharmacology	KNOWN	Chou-Talalay 1984	biology	
 A53	Bliss independence = law on effect odds	Bliss independence	pharmacology	KNOWN	Bliss 1939	biology	
 A54	Real mixtures at alpha = -0.32, -0.94, -0.98	Measured mixture interactions	ecotoxicology	FRAMING	Cedergreen; Sorensen 2007	biology	see grouping (iii) item 15
-A55	Linear-quadratic split dose	LQ model of fractionated radiation	radiobiology	NEGATIVE		biology	does not fit the law
+A55	Linear-quadratic split dose	LQ model of fractionated radiation	radiobiology	NEGATIVE		biology	does not fit the operation
 A56	Recombination r1 *_-2 r2; wall at r = 1/2	Haldane map function	genetics	KNOWN	Haldane 1919	biology	
 A57	Map-function line 2k+q = -4; Haldane (-2,0), Kosambi (0,-4)	Map-function families	genetics	KNOWN	Felsenstein 1979	biology	see grouping (iii) item 2
 A58	Gene-environment RERI = k e1 e2	Relative excess risk due to interaction	epidemiology	KNOWN		biology	
 A59	Richards growth 1 + mpow(x, -1/nu); logistic = inverse	Richards growth curve	growth biology	FRAMING	Richards 1959	biology	
-A60	Hill muscle law as a level set of the law	Hill force-velocity hyperbola	physiology	FRAMING	Hill 1938	biology	
+A60	Hill muscle law as a level set of the operation	Hill force-velocity hyperbola	physiology	FRAMING	Hill 1938	biology	
 A61	Antagonists combine with Paton-Rang omega	Paton-Rang antagonist model	pharmacology	KNOWN	Paton-Rang 1965	biology	
 A62	Organ extraction in series	Hepatic/organ extraction ratios	pharmacokinetics	KNOWN		biology	
 A63	Exact lens law for two synapses	Synaptic summation	neuroscience	POSSIBLY-NEW	Hao 2009	biology	packaging claim; Hao 2009 may already have it

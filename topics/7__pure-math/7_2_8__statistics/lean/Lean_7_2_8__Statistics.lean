@@ -807,7 +807,7 @@ theorem amh_union_is_lens (θ p q : Rat) (h : 1 - θ * p * q ≠ 0) :
 theorem amh_walls (θ x : Rat) : 1 + (-(1 + θ)) * x + θ * (x * x) = (1 - x) * (1 - θ * x) := by
   grind
 
-/-- The lens M(x) = (1 − x)/(1 − θx) turns the law into multiplication, so it is
+/-- The lens M(x) = (1 − x)/(1 − θx) turns the operation into multiplication, so it is
     associative: two independent-looking "survivals" multiply in this coordinate. -/
 theorem amh_lens_multiplies (θ a b : Rat) (h : 1 - θ * a * b ≠ 0) :
     (1 - lens (-(1 + θ)) θ a b) * ((1 - θ * a) * (1 - θ * b)) =

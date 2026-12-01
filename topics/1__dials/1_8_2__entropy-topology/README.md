@@ -83,11 +83,11 @@ v₁v₂ − d u₁u₂) (`dialtop.compose_h`). Facts, all checked symbolically:
   superattracting).
 - **A6.** On the wall Δ = 0 a zero meets a pole and x ∘ x drops to the Möbius map 2x/(1 − kx/2).
 
-Why it holds: the law is a one-parameter group, conjugate to multiplication by the same Möbius map that sends the roots
+Why it holds: the operation is a one-parameter group, conjugate to multiplication by the same Möbius map that sends the roots
 of q to 0 and ∞. Newton's method on a quadratic is conjugate to z ↦ z² by that map (Cayley 1879, Schröder 1870).
 So the identity is two known conjugacies meeting, and probably folklore. We did not find it stated for group laws.
 
-**The jet, not velocity addition (B6–B7).** At k = 0, d = −1/c² the law is relativistic velocity addition, and
+**The jet, not velocity addition (B6–B7).** At k = 0, d = −1/c² the operation is relativistic velocity addition, and
 composing a speed with itself is Newton's method finding ±c. The jet of x ∘ x at c has slope 0, so the error squares
 each step: e_{n+1}/e_n² → 1/(2c) (checked at c = 3: 0.1667). At k = 0, d = 1 (the tangent law) the jet along a typical
 orbit grows like 2ⁿ, Lyapunov exponent log 2.

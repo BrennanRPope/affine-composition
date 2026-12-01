@@ -1,6 +1,6 @@
 # The theory's shape: the Boolean lattice (the n-cube)
 
-**Tree [0.1.2-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.2-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 > **Names:** some words or symbols on this page (mult-add, rung) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -51,7 +51,7 @@ the Lucas sequence U₀ = 0, U₁ = 1, U_m = k·U_(m−1) − d·U_(m−2).
 - **(k, d) = (1, −1):** the weights are the Fibonacci numbers.
 - **d = 0:** the weights are k^(m − 1), the single-dial case above.
 
-Why it works: with k = α + β and d = αβ, the map x ↦ (1 + αx)/(1 + βx) turns the law into multiplication (Lean:
+Why it works: with k = α + β and d = αβ, the map x ↦ (1 + αx)/(1 + βx) turns the operation into multiplication (Lean:
 `plane_lift`). That linearisation is standard for rational formal group laws. **The Lucas-weighted corner formula for
 the whole plane is ours as stated.** I found it for the two tangent cases but not in general; it is probably folklore.
 It is checked exactly for chains of up to 5 at six (k, d) points, and proved in Lean for chains of 3

@@ -22,7 +22,7 @@
 - **In a flat crowd, a soliton breaks into tangles.** A straight black stripe ripples and breaks into tangles in ± pairs
   (the snake instability). So the untangled object decays into the tangled ones.
 - **The shallow end is the old page's solitons.** Shallow dark solitons obey the KdV laws of 5.4.1. Two of them
-  passing through each other have an exact formula that is **the law's cube from 5.4.1**, and its pair weight becomes
+  passing through each other have an exact formula that is **the operation's cube from 5.4.1**, and its pair weight becomes
   KdV's pair weight in the shallow limit.
 
 **What is generic.** KdV appears as the shallow limit of almost every wave medium (water, plasma, sound in crystals),
@@ -36,7 +36,7 @@ those deep dips break into tangles.
 ## The steps (checks.py, 5 of 5, about 6 s)
 
 **The setup.** The rope is the crowd of law coils from 4.4.29.4 and 4.4.29.8, with stiffness μ (stretchy = small μ).
-To let it move we use the Gross–Pitaevskii equation, iψ_t = −½ψ_xx + μ(|ψ|² − 1)ψ, put in by hand: the law gives the
+To let it move we use the Gross–Pitaevskii equation, iψ_t = −½ψ_xx + μ(|ψ|² − 1)ψ, put in by hand: the operation gives the
 rope's cost, not its motion.
 
 **D1. The rope carries dark solitons, sized by its stretchiness.** ψ = iv/c + s·tanh(√μ·s(x − vt)), with sound speed
@@ -51,7 +51,7 @@ digits), which is the black soliton's shape. Near the core the two match (panel 
 soliton heals exponentially, but the tangle only as ξ²/r² (1.04 of that at r = 24), over 300 times slower there. That
 slow tail is the tangle's whole turn reaching out, which is also why lone tangles cost π ln R (4.4.29.4).
 
-**D3. Two dark solitons are the law's cube.** Hirota's exact two-soliton is ψ = G/F with
+**D3. Two dark solitons are the operation's cube.** Hirota's exact two-soliton is ψ = G/F with
 
 - F = 1 + w₁ + w₂ + A·w₁w₂, the cube of 5.4.1 with w = e^η;
 - G = 1 + Z₁w₁ + Z₂w₂ + A·Z₁Z₂·w₁w₂, the same cube with each corner turned by Z = e^(−2iφ);
@@ -86,21 +86,21 @@ Two known facts explain it.
 - **Solitons are not protected.** A dark soliton carries no whole turn, so in 2D it decays into tangles (D5). Only the
   tangles last.
 - **The tails differ.** A tangle's cross-section matches a soliton only near the core (D2).
-- **The motion is put in by hand.** The law fixes the rope's cost; Gross–Pitaevskii is the standard choice of motion,
+- **The motion is put in by hand.** The operation fixes the rope's cost; Gross–Pitaevskii is the standard choice of motion,
   not derived here.
 - **Part of the link is generic.** KdV and the cube formula show up in many media, so seeing them again is weak
-  evidence for anything special about the law.
+  evidence for anything special about the operation.
 - **The counter's early miscount** in D5.
 
 ## Forced fit
 
-- **Tuned:** The motion, the Gross–Pitaevskii equation with μ, put in by hand; the law fixes the rope's cost, not how it moves.
+- **Tuned:** The motion, the Gross–Pitaevskii equation with μ, put in by hand; the operation fixes the rope's cost, not how it moves.
 - **Against:** Tangles that move and break up like known solitons.
 - **Where it broke:** The tangle counter isn't exact while the stripes break (5 against 8 at t = 20), kept as a miss.
 
 ## Assumptions
 
-- The rope is the law's coils with the width cost (μ/4)(|ψ|² − 1)², as on 4.4.29.8; the motion is the
+- The rope is the operation's coils with the width cost (μ/4)(|ψ|² − 1)², as on 4.4.29.8; the motion is the
   Gross–Pitaevskii equation.
 - D1, D3, D4 use exact formulas checked by finite differences (step 1e-3); D1's run and D5 use split-step Fourier in a
   periodic box (D1 smooths the box's phase seam far from the soliton).

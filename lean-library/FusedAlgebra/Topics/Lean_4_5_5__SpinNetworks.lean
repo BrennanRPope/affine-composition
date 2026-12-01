@@ -7,13 +7,13 @@
 
   Brennan (Dec 1, 2026): "all right let's pick up where he left off", after a call about how
   Penrose got three-dimensional angles out of nothing but combining quantum spins. The page
-  rebuilds Penrose's experiment and asks whether the law takes it further. What is proved here,
+  rebuilds Penrose's experiment and asks whether the operation takes it further. What is proved here,
   over any commutative ring, are the exact identities the page leans on (spins are ring elements;
   read j as a spin, 2j + 1 as the number of states):
 
-    1. Dimensions multiply by the law at k = 2 (`dim_lift`): (1 + 2a)(1 + 2b) = 1 + 2(a ∘₂ b),
+    1. Dimensions multiply by the operation at k = 2 (`dim_lift`): (1 + 2a)(1 + 2b) = 1 + 2(a ∘₂ b),
        so the lift of spin j at k = 2 is its number of states 2j + 1.
-    2. The Casimir is the law's self-composition (`casimir_self`): a ∘₂ a = 2·a(a + 1), and the
+    2. The Casimir is the operation's self-composition (`casimir_self`): a ∘₂ a = 2·a(a + 1), and the
        length L = j + 1/2 (half the lift) has L² = j(j + 1) + 1/4 (`length_sq`, written times 4).
     3. Penrose's two chances add to one (`transfer_sum`): (b + c − a + 1)(a + c − b) +
        (a + b − c)(a + b + c + 1) = 2a(2b + 1).
@@ -40,7 +40,7 @@ variable {R : Type} [CommRing R]
 theorem dim_lift (a b : R) : (1 + 2 * a) * (1 + 2 * b) = 1 + 2 * circK 2 a b := by
   unfold circK; grind
 
-/-- The Casimir j(j + 1) is half the law's self-composition at dial 2. -/
+/-- The Casimir j(j + 1) is half the operation's self-composition at dial 2. -/
 theorem casimir_self (j : R) : circK 2 j j = 2 * (j * (j + 1)) := by
   unfold circK; grind
 

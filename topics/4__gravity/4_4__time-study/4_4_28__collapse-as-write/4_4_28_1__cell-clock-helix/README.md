@@ -25,7 +25,7 @@
    pull's *link*, and the phase gap is its *steering*. It isn't the phase itself: the phase winds round the first axis.
    The odds are the height on the helix's axis.
 4. **Your tight coil works as a pull toward the likely path.** Each route's weight is the action's coil read mod one
-   turn (the law at k = i). Tighten the coil (smaller ħ) and the arrows of fast-changing routes wind round and cancel,
+   turn (the operation at k = i). Tighten the coil (smaller ħ) and the arrows of fast-changing routes wind round and cancel,
    while the routes near least action line up and carry the sum. The band that counts narrows like √ħ (D10). The mod
    gives the arrow; the odds are the square of the summed arrows.
 5. **A tighter helix doesn't change Penrose's time the way D-P says.** D-P closes the helix (its cross term shrinks
@@ -51,9 +51,9 @@ energy of the difference between the branches' gravity. For two smeared lumps a 
 Gm²[U(0) − U(r)], with U(r) = erf(r/2R₀)/r for Gaussian lumps of width R₀. A 3D grid solve matches the closed form to
 0.5% (the grid's own error).
 
-## Step 2: the law's reading: one write per 8π (D2)
+## Step 2: the operation's reading: one write per 8π (D2)
 
-A clock in the potential Φ runs at slope m = 1 + Φ/c², the law's lift at k = 1/c² (0.4.4). The branches' fields differ
+A clock in the potential Φ runs at slope m = 1 + Φ/c², the operation's lift at k = 1/c² (0.4.4). The branches' fields differ
 by c²∇(Δm), where Δm is the gap between the two branches' clock slopes. Since c⁴/(Għ) = c/ℓ_P², E_G/ħ is a sum over
 Planck cells of (ℓ_P|∇Δm|)²/8π per Planck tick. For a 0.5 μm silica sphere moved by its diameter (τ = 0.85 s), the
 count over τ comes out at exactly 1. The cell needs only ħ and G, as 4.4.25 found.
@@ -108,12 +108,12 @@ of least action gives 95% of the whole, and the width shrinks exactly as √ħ; 
 
 - The log's cell can carry Penrose's clock without a new constant, but only as a rewriting of D-P, and the mass
   smear D-P needs is about 10²⁴ cells wide. So a "cell" that sets the clock would be a cell of the smear, not of
-  spacetime itself, unless the cells are weighted in a way the law doesn't yet supply.
+  spacetime itself, unless the cells are weighted in a way the operation doesn't yet supply.
 - The extra axis is the link the pull runs along. Brennan's "pull of probability" is a real, measurable thing:
   probability current, steered by the sine of the phase gap. Its weight grows with the link strength, not with the
   phase alone.
 - The tight coil gives the classical path in the tight limit and quantum spread in the loose limit, from the same
-  arrows. That's Feynman's stationary phase, seen through the law at k = i.
+  arrows. That's Feynman's stationary phase, seen through the operation at k = i.
 - Penrose's clock and the tighter helix are different clocks. If a future test sees settling that depends on
   temperature and g, that's time dilation; if it sees E_G/ħ with neither, that's D-P.
 
@@ -129,8 +129,8 @@ of least action gives 95% of the whole, and the width shrinks exactly as √ħ; 
 
 ## What's open
 
-- A weighting of the log's cells by the slope mismatch, from the law itself rather than borrowed from E_G.
-- What sets the smear width R₀ ≳ 0.5 Å: no candidate in the law yet.
+- A weighting of the log's cells by the slope mismatch, from the axioms itself rather than borrowed from E_G.
+- What sets the smear width R₀ ≳ 0.5 Å: no candidate in the axioms yet.
 - Whether the tight coil's crossings count bits (left for Brennan's pick on 4.4.29).
 
 ## Assumptions
@@ -147,8 +147,8 @@ of least action gives 95% of the whole, and the width shrinks exactly as √ħ; 
 - **Known:** E_G and the D-P clock (Diósi 1987, 1989; Penrose 1996); the Gran Sasso bound (Donadi et al. 2021);
   probability current; stationary phase and the Cornu spiral (Fresnel; Feynman 1948); the COW phase (Colella,
   Overhauser and Werner 1975); time-dilation decoherence (Pikovski, Zych, Costa and Brukner 2015).
-- **Reframing (ours):** E_G/ħ as Planck-cell slope mismatch per 8π in the law's lift; the time helix's second axis as
-  the link of the probability current; the coil read mod one turn as the law at k = i.
+- **Reframing (ours):** E_G/ħ as Planck-cell slope mismatch per 8π in the operation's lift; the time helix's second axis as
+  the link of the probability current; the coil read mod one turn as the operation at k = i.
 - **Bound (ours, from known numbers):** a Planck-cell smear is out by 10⁷⁴; a plain cell count is blind to mass.
 
 ## Sources

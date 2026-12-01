@@ -11,7 +11,7 @@
     1. a whirl's turning L = μ·(x·ẏ − y·ẋ) and its energy E (twice it is μ(ẋ² + ẏ²) + T(x'² + y'²)) obey
        ω·L = −h·E: so one quantum, E = ħω, carries a whole spin ħ, never a half (`whirl_spin`);
     2. a flat wave carries no turning (`flat_no_spin`), and the two hands carry opposite turning (`hands_opposite`);
-    3. on the law's quaternion level, the full 2π turn about i lifts to −1, which moves no vector (q v q⁻¹ = v for
+    3. on the operation's quaternion level, the full 2π turn about i lifts to −1, which moves no vector (q v q⁻¹ = v for
        q = −1) though it is not the identity; the 4π turn lifts to +1 (`two_pi_lift`, `minus_one_moves_nothing`,
        `four_pi_lift`). That is the arithmetic of Dirac's belt trick.
 -/

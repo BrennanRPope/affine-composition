@@ -1,6 +1,6 @@
 # The dials, named from affine geometry and their own fields
 
-**Tree [0.1.4-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.4-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 > **Names:** some words or symbols on this page (⊕, fused, wall, twist, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -101,7 +101,7 @@ dial's name, and the observation that the wall is the centre.
 ## 2. d is the curvature dial; the curvature is −Δ/4
 
 - **Each setting is a conic (from `conics/`).** The setting (k, d) is the conic x² + kxy + dy² = y, and its chord rule
-  is our law.
+  is our operation.
 - **Its curvature is −Δ/4 (C3).** In equi-affine geometry (areas kept, lengths not), the conics are exactly the curves
   of constant curvature. For our conic it is 2^(4/3)·(−Δ/4), with Δ = k² − 4d, checked at six settings including both
   sides of zero. The 2^(4/3) is a fixed unit; only Δ moves.
@@ -114,7 +114,7 @@ dial's name, and the observation that the wall is the centre.
   Those are curvatures; this pass says which one.
 
 **Why this name.** The plane dial's job on every page is elliptic / parabolic / hyperbolic, which is the sign of a
-curvature, and affine curvature is the one that matches our law exactly. Section 5 gives an even cleaner reading:
+curvature, and affine curvature is the one that matches our operation exactly. Section 5 gives an even cleaner reading:
 the centro-affine curvature of the unit circle \|z\| = 1 is −Δ/4 itself. **Already known:** conics have constant affine
 curvature (Blaschke 1923; Nomizu and Sasaki 1994). **New here:** that it equals −Δ/4 for our form.
 
@@ -189,7 +189,7 @@ multiplication as rotation, shear and squeeze, every step keeping area; the chor
 disk, so the line at infinity is the dashed circle; conjugation as a slanted mirror.*
 
 - **Where the centre is.** In the plane-number picture the centre is 0 and the identity is 1. On the line, the moves
-  T_a(x) = (1 + ka)x + a fix the wall −1/k, not 0 (CA4), and in u = 1 + kx the law is plain multiplication. So the law
+  T_a(x) = (1 + ka)x + a fix the wall −1/k, not 0 (CA4), and in u = 1 + kx the operation is plain multiplication. So the operation
   is centro-affine about the wall; 0 is its identity, not its centre.
 - **The centro-affine normal adds nothing.** In centro-affine geometry the normal is the line to the centre, so it
   carries no information about the dial. The curvature is what matters.

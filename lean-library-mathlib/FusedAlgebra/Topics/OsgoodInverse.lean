@@ -66,7 +66,7 @@ theorem ric_step_multAdd (t h : K) (h1 : 1 - t ≠ 0) (h2 : 1 - (t + h) ≠ 0) :
     ric (t + h) - ric t = h * (1 + (ric t ✳ ric (t + h))) := by
   rw [ric_step t h h1 h2, one_add_multAdd, mul_assoc]
 
-/-- Read in the clock coordinate, the climb is uniform: one step of the law lowers `(1 + y)⁻¹` by
+/-- Read in the clock coordinate, the climb is uniform: one step of the operation lowers `(1 + y)⁻¹` by
 exactly `h`. -/
 theorem riccati_clock_step (a b h : K) (ha : 1 + a ≠ 0) (hb : 1 + b ≠ 0)
     (hs : b - a = h * (1 + a) * (1 + b)) : (1 + b)⁻¹ = (1 + a)⁻¹ - h := by

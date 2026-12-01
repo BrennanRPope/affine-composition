@@ -1,6 +1,6 @@
 # The tree: decimal codes and status marks
 
-Every page in the repo has a code that says where it hangs on a tree. The law is the trunk; pages are leaves on
+Every page in the repo has a code that says where it hangs on a tree. The operation is the trunk; pages are leaves on
 branches. Brennan asked for this on Nov 30, 2026: "I almost kind of want to use something like a Dewey Decimal System
 ... so that it's simple to see where you're at with a simple string of letters, numbers, and decimals", with pages as
 "leaves on a tree ... here's the branch it's coming off of ... and then here's how far we've explored down this way".
@@ -17,7 +17,7 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 │   │   │   └ status mark (moves as the work moves)
 │   │   └──── page, numbered in the order the pages were written
 │   └──────── branch line
-└──────────── main branch (0 is the trunk: the law itself)
+└──────────── main branch (0 is the trunk: the operation itself)
 ```
 
 - **The number is the address and never changes.** The letter is the state.
@@ -36,14 +36,14 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | **W** working | someone is on it now | 0 |
 | **O** open | saved with a named gap; anyone may pick it up | 193 |
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
-| **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
+| **X** dead end, kept | the road stops here; the page stays because it marks a bound of the operation | 16 |
 
 ### The forced-fit flag (F)
 
 Brennan, Dec 1, 2026: "we're just trying to see how things fit, not trying to fit them... Sometimes you just have to
 try to fit them and then see where it doesn't fit." So a forced fit is allowed, and it is labelled so it is never
 mistaken for a result. A page is a **forced fit** when a parameter, a piece or a form on it was chosen to match a target
-(tuned, fitted to data, set to match, or put in by hand to make the model work) instead of derived from the law. The
+(tuned, fitted to data, set to match, or put in by hand to make the model work) instead of derived from the axioms. The
 flag sits beside the status mark, not in place of it: a page can be O and a forced fit. A flagged page
 
 - is marked F in the `fit` column of [TREE.tsv](TREE.tsv);
@@ -53,7 +53,7 @@ flag sits beside the status mark, not in place of it: a page can be O and a forc
 
 `python3 tools/tree.py` checks all three. Textbook inputs that known physics also puts in by hand, written up as
 background, are not our forced fits. The claims table has the same flag in its `forced-fit` column
-([CLAIMS.md](CLAIMS.md)), and the borrowed pieces of the law itself are listed in [LAW.md](LAW.md).
+([CLAIMS.md](CLAIMS.md)), and the borrowed pieces of the operation itself are listed in [AXIOMS.md](AXIOMS.md).
 
 The work runs W → O, S or X, and an S or X can go back to O when a lead reopens. Whether a result is known math or new
 is a separate question, answered in each page's "Known vs new" section: a page can be S and wholly known (the gallery,
@@ -96,14 +96,14 @@ can be written `1.9 : 5.3` where a short form helps.
 
 | Code | Branch or branch line | Folder or pages |
 |---|---|---|
-| **0** | **Trunk: the law** | [topics/0__trunk/](../topics/0__trunk/) |
+| **0** | **Trunk: the operation** | [topics/0__trunk/](../topics/0__trunk/) |
 | **0.1** | Statement and axioms | 7 pages |
 | **0.2** | The rungs (hyperoperation ladder) | 7 pages |
-| **0.3** | Constants out of the law | 6 pages |
+| **0.3** | Constants out of the operation | 6 pages |
 | **0.4** | The landscape of fused laws | 4 pages |
-| **0.5** | Known math through the law (gallery, E2E tests) | 1 page |
-| **0.6** | Where the law appeared before (history) | 1 page |
-| **0.7** | The law as y = mx + b (notation) | 1 page |
+| **0.5** | Known math through the operation (gallery, E2E tests) | 1 page |
+| **0.6** | Where the operation appeared before (history) | 1 page |
+| **0.7** | The operation as y = mx + b (notation) | 1 page |
 | **1** | **Dials** | [topics/1__dials/](../topics/1__dials/) |
 | **1.1** | Dial map, catalog, audit | 6 pages |
 | **1.2** | Homothety dial k | 4 pages |

@@ -6,11 +6,11 @@
 
 ![The idea in one picture: reality writes a log of law steps, the entries scatter, and a view acts as the index that reads one slice back](figures/al1_log_scatter_view.png)
 
-**Status: an open hypothesis, not a result.** Nov 30, 2026. The law (a ∘ₖ b = a + b + k·ab, every step undoable away from
+**Status: an open hypothesis, not a result.** Nov 30, 2026. The operation (a ∘ₖ b = a + b + k·ab, every step undoable away from
 the wall) can check a few pieces of the idea, and those checks pass. The idea as a whole, that time's arrow *is* the gap
-between cheap writing and hard reading, is a reading of known physics. It is not derived from the law, and the law alone
+between cheap writing and hard reading, is a reading of known physics. It is not derived from the axioms, and the operation alone
 gives no arrow (step 6). A second round the same day (below) adds Brennan's picture of many event streams and his candidate
-source for the arrow, logical depth, and checks what the law can say about it. **Dec 1, 2026:** "the law alone gives
+source for the arrow, logical depth, and checks what the operation can say about it. **Dec 1, 2026:** "the law alone gives
 no arrow" is now proved in Lean as claim C27, and the logs of 4.4.20 and 4.4.21 as C28 and C29
 ([CLAIMS.md](../../../../docs/CLAIMS.md)); the hypothesis itself is about nature and stays open (C25).
 
@@ -20,7 +20,7 @@ al1 to al4. Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 ## The result first
 
-**The law's steps lose nothing: any chain of them written forward can be undone exactly, so a world built from them is a
+**The operation's steps lose nothing: any chain of them written forward can be undone exactly, so a world built from them is a
 log that is never erased. What fades is our ability to read it: once the record is spread over many carriers, a coarse
 view sees disorder, and that spreading is what entropy measures, while the exact record underneath stays whole.**
 
@@ -29,7 +29,7 @@ view sees disorder, and that spreading is what entropy measures, while the exact
 2. **A snapshot keeps the state but drops the path (L2, L3).** Folding the log into one element gives the same state
    wherever the fold is made. But different logs fold to the same element, so a snapshot is an array that overwrites:
    it says where you are, not how you got there.
-3. **One carrier never scatters (L4), a bound on the law.** A law step is a straight line, y = mx + b, so it keeps every
+3. **One carrier never scatters (L4), a bound on the operation.** A law step is a straight line, y = mx + b, so it keeps every
    blob a blob and only stretches it. Scattering needs many carriers, each with its own step.
 4. **Many carriers scatter, and entropy is the scattering (L5).** 400 carriers start in one bin of a 20-bin view; the
    coarse entropy climbs from 0 to 2.97 of a possible 3.00 while all 400 stay exact and distinct.
@@ -75,7 +75,7 @@ any of it can be tested.
 
 **The idea.** On the call the assistant offered a hunch, and Brennan said he loved it: reality keeps the log, but the log
 scatters so widely that it acts like an overwrite. It is a perfect record that nobody can read back. Writing forward is
-easy and reading back is hard, and that gap may be time's arrow. A good view, the law's change of view, acts like an index
+easy and reading back is hard, and that gap may be time's arrow. A good view, the operation's change of view, acts like an index
 or snapshot that makes part of the log readable again.
 
 **Brennan's addition.** A minute later he put entropy in the same picture: "I'd like to also, um, think of entropy as the
@@ -88,26 +88,26 @@ water, and here it is the second half of the hypothesis.
 
 Each step is one check in [`checks.py`](checks.py). Everything is done in exact fractions, so "nothing is lost" means
 exact equality, not equality to rounding. An element a on dial k is the map y = mx + b with slope m = 1 + k·a and
-intercept b = a ([0.7](../../../0__trunk/0_7__slope-intercept/)); composing the maps composes the elements by the law, and
+intercept b = a ([0.7](../../../0__trunk/0_7__slope-intercept/)); composing the maps composes the elements by the operation, and
 the undo element is a⁻¹ = −a/(1 + k·a).
 
 ### Step 1: a log of law steps loses nothing (L1)
 
 Write 300 random law steps, then apply their undo elements in reverse order. On all four dials tried the start comes back
-exactly. This is the group property of the law away from the wall a = −1/k, so it is known math; associativity for every
+exactly. This is the group property of the operation away from the wall a = −1/k, so it is known math; associativity for every
 k and the k = 1 inverse are proved in the Lean library (`circK_assoc`, `circInv_circ`, `circ_circInv`,
 `no_circInv_at_wall`). For an append-only reading it means: if reality's steps are law steps, writing them never destroys
 the means to go back.
 
 ### Step 2: a snapshot is an array (L2, L3)
 
-Event-sourced software keeps snapshots so that reads don't replay the whole log. The law has snapshots built in: by
+Event-sourced software keeps snapshots so that reads don't replay the whole log. The operation has snapshots built in: by
 associativity the whole log folds into one element, and the fold can be made at any point (L2). Replaying the log and
 applying the snapshot give the same state.
 
 But the snapshot forgets which log made it (L3). The logs [1/3, 2/5] and [−1/4, 6/5] fold to the same element 4/5 on
 dial k = 1/2, and since the one-number law is commutative, so does [2/5, 1/3]: a snapshot on one dial drops even the
-order. So the law separates Brennan's two questions exactly:
+order. So the operation separates Brennan's two questions exactly:
 
 - **The state** (where the carrier is) is never lost: the snapshot is undoable.
 - **The path** (which steps happened) is kept only if something keeps the log. The snapshot alone throws it away, as the
@@ -124,7 +124,7 @@ scatter. A law step is a straight line, so the blob stays one blob with every po
 and its width changes by exactly |M|, the product of the slopes (L4). Its entropy changes by log|M| and nothing else, and
 that change is undone with the steps.
 
-This is a bound on the law, kept on purpose: **the law's own step cannot turn order into disorder for a single carrier.**
+This is a bound on the operation, kept on purpose: **the operation's own step cannot turn order into disorder for a single carrier.**
 It also answers an item left open on the [time study page](../), which asked whether k > 0 composition makes
 coarse-grained entropy grow: for one carrier, only by the stretch log|M|, with no mixing. Scattering has to come from
 many carriers, each with its own step.
@@ -181,7 +181,7 @@ their entropy goes back to 0 while the other 300 stay at 2.97.
 
 Add 50 carriers that share one step v to the scattered crowd. In the view y = x − v·t, which is itself a law element (the
 shift −v·t on dial 0), those 50 sit still and read as one clump, entropy 0, while the crowd as a whole sits at 2.90 (L10).
-In physics this is a co-moving frame, Galilean and well known. In this project's language it is the law's change of view:
+In physics this is a co-moving frame, Galilean and well known. In this project's language it is the operation's change of view:
 the right view makes a slice of the log readable, which is the "index" of the hypothesis.
 
 ## Round 2: many event streams, and depth as the arrow
@@ -203,11 +203,11 @@ irreducibility** (no shortcut beats running the steps), and said: "I'm on that s
 is depth piling up step by step. Bennett's slow-growth law says depth can only build up gradually, so a deep state is
 evidence of a long history.
 
-### What the law can check
+### What the operation can check
 
 ![Two families of streams on the torus. The shear keeps a clump as one thin band; the cat map scatters it within eight steps. Right: digits of the start needed to replay the stream, one per doubling for the shear, about 1.39 per step for the cat map, the same backward](figures/al4_regular_and_chaotic_streams.png)
 
-**Both kinds of stream are law steps (L11).** One level up from numbers, the law acts on matrices: the element A on dial k
+**Both kinds of stream are law steps (L11).** One level up from numbers, the operation acts on matrices: the element A on dial k
 is the move v ↦ (I + kA)v, and composing elements by A ∘ B = A + B + k·AB is exactly multiplying the matrices. On the
 torus (a square with its edges glued) two elements at k = 1 make the two kinds of stream Brennan described:
 
@@ -237,7 +237,7 @@ has entries of 1389 bits, 1.39 bits per step folded. The cost of rerunning has n
 digits. In Brennan's terms, a snapshot job for a regular stream is cheap and one view summarises many streams; for a
 chaotic stream the snapshot is as expensive as the replay it saves.
 
-This is also a **bound on the law kept on purpose**: the law's composition is the opposite of irreducible. A run of
+This is also a **bound on the operation kept on purpose**: the operation's composition is the opposite of irreducible. A run of
 identical law steps can always be shortcut by folding. Any depth in a log of law steps has to come from what is written
 in it (which step comes next, like which digit of pi comes next), or from the cost of the digits, not from composing.
 
@@ -270,35 +270,35 @@ Brennan asked this directly. Honest answers, each with what it would show:
   hypothesis in its strongest setting, and it is known physics, not ours.
 - **Does overwriting cost?** Landauer's bound says erasure has a minimum heat price, and reversible computing (Bennett
   1973) can in principle avoid it. An array universe would pay that price on every overwrite; a log universe need not.
-- **A test from the law itself?** None yet. The nearest candidate is open item 3 below: if "the best view" can be scored
+- **A test from the axioms itself?** None yet. The nearest candidate is open item 3 below: if "the best view" can be scored
   by how much entropy it removes, that is a number one could compute and compare.
 
 ## What's open
 
 1. **Derive the arrow.** The clumped start is an input here, as in [4.4.2.6](../4_4_2__one-equation/4_4_2_6__record-arrow/).
-   Nothing in the law yet says the log had to start clumped. [4.4.20](../4_4_20__grown-helix/) narrows this: an arrow can
+   Nothing in the axioms yet says the log had to start clumped. [4.4.20](../4_4_20__grown-helix/) narrows this: an arrow can
    sit only on the climb ln|m| of a law step, and the missing input is one bit, which half of the climb is the future.
 2. **Where do many different steps come from?** One carrier can't scatter (step 3). Scattering here comes from giving each
-   carrier its own step and a closed box, both put in by hand. Whether the law at many places (many dials, many centres,
+   carrier its own step and a closed box, both put in by hand. Whether the operation at many places (many dials, many centres,
    as in the vortex pages) supplies that on its own is open.
 3. **Which view reads the most back?** A view that removes the most coarse entropy from a scattered state is a precise
    form of "finding the best view". Scoring views that way, and searching over law elements and the plane law's
    non-commuting steps, is untried.
-4. **State or path?** The law keeps the state of every carrier. Whether reality also keeps the path, the log rather than
+4. **State or path?** The operation keeps the state of every carrier. Whether reality also keeps the path, the log rather than
    the snapshot, is Brennan's tree-in-the-forest question, and step 2 only sharpens it.
 5. **The plane law could mix.** On the plane, law steps don't commute, so a single carrier might fold and scatter where the
    one-number law can't. That is the natural next check.
 6. **Depth needs a simple start, and still points both ways (L15).** Which is the better extra input, a clumped start or a
-   short description, is open; neither comes from the law yet.
-7. **Varying steps.** The law's own composition can always be folded (L14), so irreducibility must come from a log whose
+   short description, is open; neither comes from the axioms yet.
+7. **Varying steps.** The operation's own composition can always be folded (L14), so irreducibility must come from a log whose
    steps vary. Whether a log of varying law steps can be shown to have no shortcut is untried.
 8. **Penrose.** If gravity collapses states, information is erased and the hypothesis needs an exception at that scale.
 
 ## Assumptions
 
-- **The law's steps.** An element a on dial k acts as y = (1 + k·a)x + a, used only away from the wall a = −1/k, where it
+- **The operation's steps.** An element a on dial k acts as y = (1 + k·a)x + a, used only away from the wall a = −1/k, where it
   has an undo element. Steps are rational numbers so every check is exact.
-- **Modeling choices in the scattering demo, not from the law:** the carriers live on a loop of length 1 (the wrap is a
+- **Modeling choices in the scattering demo, not from the axioms:** the carriers live on a loop of length 1 (the wrap is a
   closed box put in by hand); each carrier has its own step on dial k = 0 (a shift); the 400 carriers start clumped in
   one bin (the clumped start is an input); velocities come in ± pairs from shared starts so that time symmetry is exact;
   steps have a large prime denominator to keep recurrences out of the window.
@@ -331,14 +331,14 @@ Brennan asked this directly. Honest answers, each with what it would show:
 | Reversible laws give an arrow only with a low-entropy start | known | Albert 2000 (past hypothesis); Zeh |
 | Scattered which-path records can be erased or read back | known | Scully–Drühl 1982; Kim et al. 2000 |
 | Gravity-induced collapse would erase information; simplest Diósi–Penrose ruled out | known | Penrose 1996; Diósi 1989; Donadi et al. 2020–21 (Gran Sasso) |
-| One carrier under the law never scatters; entropy changes only by log\|M\| (L4) | known math (an affine map is monotone), stated here as a bound on the law | — |
+| One carrier under the operation never scatters; entropy changes only by log\|M\| (L4) | known math (an affine map is monotone), stated here as a bound on the operation | — |
 | A snapshot of law steps keeps the state and drops the path; on one dial it drops the order too (L3) | known math (commutative group), new framing as array vs log | — |
 | Reading back with d-digit steps lasts about 10ᵈ times longer per digit for free carriers (L8) | known physics in a toy, linear because nothing is chaotic | — |
 | Chaotic maps cost their Kolmogorov–Sinai entropy per step to predict; KS entropy = sum of positive Lyapunov exponents; it is also the information growth rate of a trajectory | known | Kolmogorov 1958; Sinai 1959; Pesin 1977; Brudno 1983 |
 | Arnold's cat map is a chaotic, invertible automorphism of the torus with entropy ln φ² | known | Arnold and Avez 1968 |
 | Logical depth grows slowly; some processes have no shortcut | known definitions and claims, debated | Bennett 1988; Wolfram 2002 |
-| The shear and the cat map are law elements at k = 1 on matrices; replay cost per step = KS entropy (L11 to L13) | known math, new framing as the law's regular and chaotic event streams | — |
-| A snapshot (fold) always exists by associativity, but for a chaotic stream it is as big as the replay it saves (L14) | known math, stated here as a bound: the law's composition is never irreducible | — |
+| The shear and the cat map are law elements at k = 1 on matrices; replay cost per step = KS entropy (L11 to L13) | known math, new framing as the operation's regular and chaotic event streams | — |
+| A snapshot (fold) always exists by associativity, but for a chaotic stream it is as big as the replay it saves (L14) | known math, stated here as a bound: the operation's composition is never irreducible | — |
 | Depth as the arrow swaps a clumped start for a simple start, and still grows both ways (L15) | **open**; Brennan's position (Bennett, Wolfram), the two-way bound checked here | tally row U29 |
 | Time's arrow is the gap between cheap writing and hard reading of a kept log; entropy is the scattering | **open hypothesis**, a reading of known pieces; Brennan's question and framing, Nov 30 | tally row U29 |
 

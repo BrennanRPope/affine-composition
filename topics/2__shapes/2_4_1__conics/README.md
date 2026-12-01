@@ -16,7 +16,7 @@ Pictures: `figures.py` → `figures/`. No Lean in this pass (no Lean on this mac
 
 **Yes, the conics are the curvature dial (the plane dial) itself.** Each setting (k, d) of the plane law is one conic,
 x² + kxy + dy² = y: ellipses fill the inside of the parabola d = k²/4, parabolas sit on it, hyperbolas fill the
-outside, and the old "chord rule" on that conic is exactly our law, with the walls where the conic runs off to infinity.
+outside, and the old "chord rule" on that conic is exactly our operation, with the walls where the conic runs off to infinity.
 The degenerate conics (point, double line, crossing lines) are where a number's size is 0, and the Cayley–Klein picture
 matches literally for one line's measure but not as "one conic per geometry", because ellipse, parabola and hyperbola
 are a single conic seen from different places.
@@ -37,7 +37,7 @@ is right in the i² = d convention and flips in ours. Nothing else changes.
 
 ---
 
-## 1. Every dial setting is one conic, and the chord rule on it is our law
+## 1. Every dial setting is one conic, and the chord rule on it is our operation
 
 ![Chord rule](figures/fig2-chord-rule-is-the-law.png)
 
@@ -48,7 +48,7 @@ it. Where that line meets the conic again is P∘Q. Measured by the slope a of t
 Take the conic **x² + kxy + dy² = y**. It passes through the origin O, which plays the identity. The line y = a·x meets
 it once more, at P(a) = (a, a²)/(1 + ka + da²), so the slope a labels every point (A1).
 
-- **The chord rule is our law, exactly** (A2, sympy): the chord from P(a) to P(b) has slope
+- **The chord rule is our operation, exactly** (A2, sympy): the chord from P(a) to P(b) has slope
   (a + b + kab)/(1 − dab). So the line through O parallel to it lands on P(a ∘ b).
 - **The conic is never degenerate** (A3): its 3×3 matrix has determinant −1/4 for every (k, d).
 - **Its type is the dial's region** (A4): ellipse when k² − 4d < 0, parabola when k² − 4d = 0, hyperbola when
@@ -63,7 +63,7 @@ it once more, at P(a) = (a, a²)/(1 + ka + da²), so the slope a labels every po
 
 **Already known:** the group law on a conic by chords (classical; a modern account is Lemmermeyer, "Conics, a poor man's
 elliptic curves", 2003), and the plane law with its discriminant (Coleman and McGuinness 1991). **New here:** the one
-conic per dial setting, x² + kxy + dy² = y, whose chord rule is our law with the walls at infinity. It is the kind of
+conic per dial setting, x² + kxy + dy² = y, whose chord rule is our operation with the walls at infinity. It is the kind of
 fact that may be folklore, so treat it as a clean statement, not a discovery. **Verdict: a real bridge.** It answers
 the question directly: the dial plane is a map of the conics.
 
@@ -74,7 +74,7 @@ the question directly: the dial plane is a map of the conics.
 *Figure 3. Every plane number has a size N = x² + kxy + dy² that multiplies. After completing the square it reads
 X² + (d − k²/4)Y². Its levels 1, 0 and −1 give every conic centred at the origin, the degenerate ones included.*
 
-- **Size multiplies, and multiplying composes directions by our law** (B1, B2). So the plane law is the law of the
+- **Size multiplies, and multiplying composes directions by our operation** (B1, B2). So the plane law is the law of the
   "unit circle" N = 1, read by direction a = y/x.
 - **Completing the square is the Cayley map** (B3). X = x + ky/2 turns N into X² + (d − k²/4)Y², in the base dials, and the
   slope change it causes, a = T/(1 − (k/2)T), is exactly the Cayley map the Cayley–Klein page used. A two-line
@@ -96,12 +96,12 @@ a fixed home.**
 
 ![Ruler](figures/fig4-ruler-is-cayley-distance.png)
 
-*Figure 4. The law's ruler (its logarithm, the "hidden coordinate") is Cayley's projective distance with the two walls
+*Figure 4. The operation's ruler (its logarithm, the "hidden coordinate") is Cayley's projective distance with the two walls
 as the absolute points. It runs to infinity exactly at the walls.*
 
 **Literal match.** Cayley (1859) and Klein (1871) measure distance along a line by where the line meets a fixed
 conic, the **absolute**: two real points give hyperbolic measure (log of a cross-ratio), one double point gives
-parabolic measure, two imaginary points give elliptic measure (an angle). Our law's ruler ∫ da/(1 + ka + da²) is
+parabolic measure, two imaginary points give elliptic measure (an angle). Our operation's ruler ∫ da/(1 + ka + da²) is
 exactly this with the walls as the absolute points (C1): (1/√disc)·log of the cross-ratio of (a, 0) with the walls;
 log(1 + ka)/k for ∘ₖ; arctan with no real walls; a/(1 + ka/2) with a double wall. So **the dial is literally
 Cayley's choice of measure on a line.** This sharpens the Cayley–Klein page's "the hidden coordinate is the arc
@@ -129,7 +129,7 @@ So the curvature dial picks **one** Cayley–Klein measure, the one on a line. T
 choices (distance and angle), which the Cayley–Klein page already showed a single scalar law can't carry.
 
 **Already known:** Cayley 1859, Klein 1871, Beltrami 1868, Hilbert 1895; absolutes of the nine geometries (Yaglom 1979;
-Struve and Struve 2004). **New here:** walls = absolute points, ruler = Cayley's distance, stated for our law.
+Struve and Struve 2004). **New here:** walls = absolute points, ruler = Cayley's distance, stated for our operation.
 **Verdict: a precise version of the hunch, with one correction.**
 
 ## 4. Is the dial the eccentricity? No. It is the affine curvature.
@@ -191,7 +191,7 @@ statements of known mathematics in our dial language.
 | Check | What | Result |
 |---|---|---|
 | A1–A6 | chord conic: on the conic, chord rule = law (sympy exact), never degenerate, type = discriminant, walls at infinity, origin = addition | pass |
-| B1–B6 | unit conic: size multiplies, directions compose by the law, completing the square = Cayley map, levels 0 and 1, flat case is parallel lines | pass |
+| B1–B6 | unit conic: size multiplies, directions compose by the operation, completing the square = Cayley map, levels 0 and 1, flat case is parallel lines | pass |
 | C1–C4 | ruler = Cayley distance in all three cases; Hilbert inside circle = Klein; parabola = same plane; one hyperbola branch ≠ | pass |
 | D1–D4 | affine curvature = 2^(4/3)·(−Δ/4); eccentricity not invariant; sign(e² − 1) = sign(k² − 4d); Kepler e² − 1 = 2EL²/μ² | pass |
 | E1–E2 | temperature gives a circle only hot; ℓᵖ is a conic only at p = 2 | pass |

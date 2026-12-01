@@ -5,7 +5,7 @@
   Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md and its
   checks.py. Core Lean only (no mathlib), no `sorry`. Imports Base and 4.4.29.15 (RopeFromLaw).
 
-  Brennan, Dec 1, 2026, 20:08 (folded into the law): "let's move it to local turns. And no shared clocks. But a
+  Brennan, Dec 1, 2026, 20:08 (folded into the axioms): "let's move it to local turns. And no shared clocks. But a
   synchronization process that tends for them to be shared", then "it tends for them to be the same, not shared."
 
   The local-turn assumption is made explicit here as a structure, `LocalClocks`: every point carries its own
@@ -21,7 +21,7 @@
     4. the slope of the slope of a 1/r field is tidal: its three diagonal parts 3x² − r², 3y² − r², 3z² − r²
        sum to zero (`tidal_trace`), and on the line through the source they are 2r², −r², −r²
        (`tidal_axis_along`, `tidal_axis_across`): stretch two, squeeze one;
-    5. the law's ladder at second order: if rates multiply (the lift), the rate is exp(−U); the exact
+    5. the operation's ladder at second order: if rates multiply (the lift), the rate is exp(−U); the exact
        Schwarzschild rate in isotropic coordinates squared, ((1 − U/2)/(1 + U/2))², is 1 − 2U + 2U² − (3/2)U³ + …
        (`schwarzschild_g00`), against 1 − 2U + 2U² − (4/3)U³ + … for exp(−2U): both have PPN β = 1, and they first
        differ at U³.

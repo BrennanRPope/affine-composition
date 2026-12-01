@@ -36,14 +36,14 @@ Rounds 1–5 read each force's *field* off a chain of short links round a small 
 
 One fix along the way, so nobody repeats it: the force on a link is read in the colour frame of the link's start, which turns it slightly, an error ∝ a. As in round 1, two loop sizes (Richardson) remove that and leave a².
 
-## What is textbook and what our law adds
+## What is textbook and what our operation adds
 
 | Piece | Status | Who |
 |---|---|---|
 | Loop (plaquette) action → Yang–Mills action; link variation → Yang–Mills equation | **Textbook** | Wilson, Phys. Rev. D 10, 2445 (1974) |
 | Einstein's action ∫√−g (R − 2Λ); reduced to a uniform universe it gives Friedmann's equations | **Textbook** | Hilbert 1915; Friedmann 1922; any cosmology text |
 | Einstein's equations from loop deficits on a triangulated spacetime | **Textbook** (not reproduced here) | Regge, Nuovo Cim. 19, 558 (1961) |
-| Each link built as a chain of short pieces joined by the law, so the action and the field equations come from one operation | **New here** (a reading) | |
+| Each link built as a chain of short pieces joined by the operation, so the action and the field equations come from one operation | **New here** (a reading) | |
 | The self-push of a pure-commutator field read as the k·ab term acting on itself | **New here as a reading**; the term is textbook | |
 
 Every match here is a match because the textbook theories (Yang–Mills, GR) match. Nothing tests physics beyond them.
@@ -55,7 +55,7 @@ The loop action is also where quantum theory starts: lattice QCD sums e^(−S) o
 ## Next rounds
 
 1. **Twist and handedness, numerically:** the Dirac operator on the 3-sphere with and without its parallelizing twist; count massless solutions and check they come in left–right pairs (round 5's index argument).
-2. **Full Einstein equations from loops:** Regge's method on a small triangulated patch, with each deficit read by our law.
+2. **Full Einstein equations from loops:** Regge's method on a small triangulated patch, with each deficit read by our operation.
 3. **Lean:** the loop identity a∘b∘ā∘b̄ = k[a, b](1 + kā)(1 + kb̄) in any ring.
 
 ## Sources

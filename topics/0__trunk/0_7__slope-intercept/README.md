@@ -1,6 +1,6 @@
-# The law in the letters of y = mx + b, and its polar view
+# The operation in the letters of y = mx + b, and its polar view
 
-**Tree [0.7-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.7 The law as y = mx + b (notation)
+**Tree [0.7-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.7 The operation as y = mx + b (notation)
 
 > **Names:** some words or symbols on this page (wall, lift, slope, m, b) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -21,14 +21,14 @@ Lean: [`Lean_0_7__SlopeIntercept.lean`](../../../lean-library/FusedAlgebra/Found
 
 ## The result first
 
-**Every element of the law is a high-school line y = m·x + b, with slope m = 1 + k·a (the lift) and intercept b = a. Stacking two
-lines gives slope m₁m₂ and intercept m₁b₂ + b₁, and for the law's lines that intercept is exactly a ∘ₖ b.** (The intercept b is how far the line is shifted: where it crosses x = 0.) So the letters fit,
+**Every element of the operation is a high-school line y = m·x + b, with slope m = 1 + k·a (the lift) and intercept b = a. Stacking two
+lines gives slope m₁m₂ and intercept m₁b₂ + b₁, and for the operation's lines that intercept is exactly a ∘ₖ b.** (The intercept b is how far the line is shifted: where it crosses x = 0.) So the letters fit,
 and they fit with a picture:
 
-- **One dial is one line of lines.** Plot every line y = m·x + b as a point (b, m). The law's elements at dial k all sit on one
+- **One dial is one line of lines.** Plot every line y = m·x + b as a point (b, m). The operation's elements at dial k all sit on one
   line through the identity (0, 1), and that line is itself m = k·b + 1. The dial k is its slope.
 - **The wall is where that line crosses m = 0,** at b = −1/k: the one line with slope 0, which squashes everything onto a single
-  point. It is also the centre every one of the law's lines keeps: all their graphs cross at (−1/k, −1/k).
+  point. It is also the centre every one of the operation's lines keeps: all their graphs cross at (−1/k, −1/k).
 - **Order matters exactly when the dials differ.** Stacking two lines in the two orders changes the intercept by b₁·b₂·(k₁ − k₂).
   One dial's law always commutes; the full y = m·x + b family does not.
 - **The polar view:** write the slope m as a radius and an angle. Stacking multiplies the radii and adds the angles, and the
@@ -41,15 +41,15 @@ a line in the (b, m) plane, and an honest list of where the letters fit and wher
 
 ![fig1](figures/1-mx-plus-b.png)
 
-*Figure 1. A: two lines, double and add 1, stacked in both orders; the results differ. B: the law's elements at k = 1, all
+*Figure 1. A: two lines, double and add 1, stacked in both orders; the results differ. B: the operation's elements at k = 1, all
 through (−1, −1); the flat one, slope 0, is the wall. C: every line as a point (b, m); each dial is a line through the identity
 (the star), crossing m = 0 at its wall. D: the slope as a radius and an angle; stacking multiplies radii and adds angles.*
 
 ## Where we started
 
-The repo already said, on its names page, that the law is "composition of the affine maps T_a(x) = (1 + ka)x + a". That
+The repo already said, on its names page, that the operation is "composition of the affine maps T_a(x) = (1 + ka)x + a". That
 sentence was right but easy to miss, and every page wrote the lift 1 + k·a, the order gap and the matrix law in its own letters.
-Brennan's point on the call was that y = m·x + b is the one form of this everybody meets in school, and that if the law ties
+Brennan's point on the call was that y = m·x + b is the one form of this everybody meets in school, and that if the operation ties
 into it at the bottom, the same letters should run all the way up.
 
 ## Step 1: stack two lines
@@ -59,12 +59,12 @@ y = 1·x + 0 does nothing (A3), and a line with m ≠ 0 has a way back, y = x/m 
 order matters: doubling then adding 1 is y = 2x + 1, adding 1 then doubling is y = 2x + 2 (A5). The slopes always agree; the
 difference sits in the intercept, (m₁ − 1)·b₂ − (m₂ − 1)·b₁ (A6).
 
-## Step 2: find the law inside
+## Step 2: find the operation inside
 
 Give each element a its line: slope m = 1 + k·a, intercept b = a. Then stacking a's line on b's line gives slope (1 + ka)(1 + kb)
 and intercept (1 + ka)·b + a = a + b + k·ab, which is the line of a ∘ₖ b (B1, B2). So:
 
-| The law | In m and b |
+| The operation | In m and b |
 |---|---|
 | element a | the line y = (1 + k·a)·x + a: intercept b = a, slope m = 1 + k·a |
 | the lift 1 + k·a | the slope m |
@@ -72,12 +72,12 @@ and intercept (1 + ka)·b + a = a + b + k·ab, which is the line of a ∘ₖ b (
 | the weighted lift 1 + k(a ∘ₖ b) = (1 + ka)(1 + kb) | slopes multiply |
 | identity 0 | y = 1·x + 0 |
 | way back −a/(1 + k·a) | the way back y = x/m − b/m (B7) |
-| the wall −1/k | the line with slope 0, and the point all the law's lines keep (B5, B6) |
+| the wall −1/k | the line with slope 0, and the point all the operation's lines keep (B5, B6) |
 | dial k | (m − 1)/b, the same for every line of one law (B3) |
-| k = 0 | the shifts y = x + b (slope 1); the law is plain adding (B8) |
-| large k, with k·a held | the scalings y = m·x about 0; the law is multiplying (B9) |
+| k = 0 | the shifts y = x + b (slope 1); the operation is plain adding (B8) |
+| large k, with k·a held | the scalings y = m·x about 0; the operation is multiplying (B9) |
 
-An element is its own intercept. When the law and its lines appear together, write the second element's line with a subscript,
+An element is its own intercept. When the operation and its lines appear together, write the second element's line with a subscript,
 (m_b, b_b) = (1 + k·b, b), so that b the element and b the intercept are not mixed up.
 
 **A miss on the way.** The first picture drawn for this page put the line in the (m, b) plane, slope on the horizontal axis.
@@ -86,7 +86,7 @@ across and slope up, gives m = k·b + 1, a line whose own slope is k and whose o
 
 ## Step 3: the dial as a line in the (b, m) plane
 
-Every line y = m·x + b is a point (b, m), with m ≠ 0. The law's lines all satisfy m = k·b + 1 (B3), so one law is one straight
+Every line y = m·x + b is a point (b, m), with m ≠ 0. The operation's lines all satisfy m = k·b + 1 (B3), so one law is one straight
 line through the identity (0, 1) in that plane (C3), and every such line through the identity is one law. Turning the dial
 turns the line about the identity: flat at k = 0 (the shifts), steeper as k grows, upright as k → ∞ (pure scalings about 0),
 and leaning the other way for k < 0. The line crosses m = 0 at b = −1/k (B4): the wall is the dial line's b-intercept. This is
@@ -95,9 +95,9 @@ fixed point, drawn as lines.
 
 ## Step 4: when does order matter?
 
-Two of the law's lines with dials k₁ and k₂ give an order gap of a·b·(k₁ − k₂) (C1). So two lines that move anything commute
+Two of the operation's lines with dials k₁ and k₂ give an order gap of a·b·(k₁ − k₂) (C1). So two lines that move anything commute
 exactly when they have the same dial, (m₁ − 1)/b₁ = (m₂ − 1)/b₂ (C2), which is the same as keeping the same point fixed. The
-gallery's new entry 9 shows it with real units: °F = 9/5 °C + 32 is the law's element 32 at k = 1/40, its wall is −40, the one
+gallery's new entry 9 shows it with real units: °F = 9/5 °C + 32 is the operation's element 32 at k = 1/40, its wall is −40, the one
 temperature where the two scales agree, and Kelvin then Fahrenheit differs from Fahrenheit then Kelvin by exactly
 32 × 273.15 × (1/40 − 0).
 
@@ -105,7 +105,7 @@ temperature where the two scales agree, and Kelvin then Fahrenheit differs from 
 
 Brennan's coordinate question asked for the other root picture: an angle away from an origin. Write the slope m as a radius
 and an angle, m = r·e^(iθ) when a is complex, or a radius and a sign (θ = 0 or π) on the real line. Stacking multiplies the
-radii (E1) and adds the angles (E2). Taking logs turns the law into plain adding, L(a) = ln(1 + k·a)/k, which goes to a as
+radii (E1) and adds the angles (E2). Taking logs turns the operation into plain adding, L(a) = ln(1 + k·a)/k, which goes to a as
 k → 0 (E3, E4); on the real line that works on the identity's side of the wall, where the log is real. The wall is the polar
 origin, r = 0, the one point with no angle and no log (E5). On the real line, a slope past the wall has angle π, and two such
 slopes stack back to angle 2π = 0, on the identity's side (E6).
@@ -145,9 +145,9 @@ size 0) is a point, a line and a light cone.*
 
 | Where | Fit? | What happens |
 |---|---|---|
-| Numbers, one dial k | fits | m = 1 + k·a, b = a; the law is the slice of the full y = m·x + b group through the identity on one line |
+| Numbers, one dial k | fits | m = 1 + k·a, b = a; the operation is the slice of the full y = m·x + b group through the identity on one line |
 | The dial k | fits | k = (m − 1)/b, the slope of the dial line; k keeps its name |
-| b, the intercept, and b, the law's second element | strains | same letter; an element is its own intercept, so use subscripts (m_b, b_b) when both appear |
+| b, the intercept, and b, the operation's second element | strains | same letter; an element is its own intercept, so use subscripts (m_b, b_b) when both appear |
 | m, the slope, and m elsewhere | strains | m is also mass on physics pages and an index in sums like Σ k^(m−1) e_m; those pages keep their m, and a slope there is written m with a word ("the slope m") |
 | "Order matters" | strains | true for the full y = m·x + b family, never inside one dial's law, which always commutes; order enters only across dials, or with matrix values |
 | The second dial d (plane law) | fits with a third letter | (a + b + k·ab)/(1 − d·ab) is x ↦ (m·x + b)/(c·x + 1) with c = −d·a: a bottom row, projective not affine (D1, D2) |
@@ -169,7 +169,7 @@ map view beside them and Base's header points to it.
 
 ## Assumptions
 
-- Values are numbers (or matrices, quaternions) in a commutative ring for the law; the general y = m·x + b group needs m ≠ 0
+- Values are numbers (or matrices, quaternions) in a commutative ring for the operation; the general y = m·x + b group needs m ≠ 0
   to have a way back.
 - The wall statements need k ≠ 0 (at k = 0 the wall has gone to infinity).
 - The log view needs 1 + k·a > 0; the polar view needs m ≠ 0.
@@ -182,10 +182,10 @@ map view beside them and Base's header points to it.
 | Claim | Status | Source |
 |---|---|---|
 | Lines y = m·x + b stack to (m₁m₂, m₁b₂ + b₁) and form a group, the "ax + b group" | already known | standard |
-| The law is composition of T_a(x) = (1 + ka)x + a | already known | Jacobson 1945 (adjoint group); this repo's names page |
+| The operation is composition of T_a(x) = (1 + ka)x + a | already known | Jacobson 1945 (adjoint group); this repo's names page |
 | One-parameter subgroups of the affine line are shifts and scalings about a fixed point | already known | standard |
 | The three kinds of plane numbers and angles | already known | Clifford 1873; Yaglom 1968 |
 | The plane law as one-parameter Möbius maps | already known | Coleman and McGuinness 1991 (rational formal group laws) |
 | The dial k as the slope of the line m = k·b + 1, with the wall as its b-intercept | new here (a reading) | B3, B4 |
 | The order gap of two dials written as b₁b₂(k₁ − k₂) | new here (a phrasing of a known commutator) | C1 |
-| °F = 9/5 °C + 32 read as the law at k = 1/40 with wall −40 | new here (a reading) | gallery entry 9 |
+| °F = 9/5 °C + 32 read as the operation at k = 1/40 with wall −40 | new here (a reading) | gallery entry 9 |

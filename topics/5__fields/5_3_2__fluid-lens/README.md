@@ -4,11 +4,11 @@
 
 *Names on this page that also mean something else (wall, lift, fluid lens) are listed on
 [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md). Built on the settled fluid page,
-[Spacetime as a turbulent fluid the law works on](../5_3_1__fluid-substrate/README.md).*
+[Spacetime as a turbulent fluid the operation works on](../5_3_1__fluid-substrate/README.md).*
 
 **Result first.** All four layers of the lens work as a tool, each with a stated place where it stops.
 
-1. **Things that compose by the law:** averaged through a churning setting from two numbers (example A).
+1. **Things that compose by the operation:** averaged through a churning setting from two numbers (example A).
 2. **Swirl-free flows:** a forming shock is solved by plain heat flow, matching a direct solver to 7×10⁻⁸ (example B).
 3. **Swirl:** carried by a crowd of 2π vortices. The match to a smooth Lamb–Oseen vortex is 3.8% with 100 vortices,
    1.9% with 400 and 0.8% with 1,600, and the same holds for a sharp-edged Rankine vortex and a shear layer. The
@@ -32,7 +32,7 @@ Every layer has the same three steps: **into** the fluid picture, **run** ordina
 
 | Layer | What it carries | into | run (ordinary math) | out_of | Status |
 |---|---|---|---|---|---|
-| 1. Things that compose by the law | redshifts, Doppler and growth factors | `into(a, k)` = ln(1 + k·a)/k | sums, means, spreads (`compose`, `average`) | `out_of(φ, k)` = (e^{kφ} − 1)/k | built |
+| 1. Things that compose by the operation | redshifts, Doppler and growth factors | `into(a, k)` = ln(1 + k·a)/k | sums, means, spreads (`compose`, `average`) | `out_of(φ, k)` = (e^{kφ} − 1)/k | built |
 | 2. Swirl-free fields | 1D flows; any flow with no swirl | `FieldLens(viscosity, nonlinearity).into(u)` = e^{k*ψ}, with u = ∇ψ and k* = −nonlinearity/(2 × viscosity) | heat flow, potential stirring as a growth rate (`.run`) | `.out_of(θ)` = ∇ln θ / k* | built |
 | 3. Swirl | flows with vorticity | `into_vortices(ω, x, y)`: a crowd of 2π point vortices whose density follows the vorticity; between them the lift is a pure phase (the dial turned to i), `crowd_phase` | move the vortices with their own flow (`run_vortices`) | `crowd_velocity(…, blur)`: the crowd's velocity blurred over about 1.5 vortex spacings; `circulation` | built (example 2) |
 | 4. Churning dial | k varying from place to place | `churn(…)`: k as a field (short-range, or structure at every scale) | average over growing patches (`settling`) | `effective_dial(k, flow)`: the one smooth dial with the same travel time, or None if `local_walls` are open | built (example 3) |
@@ -44,10 +44,10 @@ the share of the flow's energy that is swirl and points to layer 3). Layer 4 ref
 
 ![Example A](figures/exA-churning-setting.png)
 
-400 steps, each an element of the law (k = 1), driven by a random setting correlated over about 30 steps, 20,000
+400 steps, each an element of the operation (k = 1), driven by a random setting correlated over about 30 steps, 20,000
 paths. `average(paths, k)` uses two numbers (the mean and spread of the summed φ). At 400 steps it is off by 4.7%,
 within about two of the truth's own sampling noise (±2.6%). Averaging the setting first and composing after is off by
-82%, because it drops the law's cross term k·Cov(a, b). This repeats Test 3 of the settled fluid page, now as a
+82%, because it drops the operation's cross term k·Cov(a, b). This repeats Test 3 of the settled fluid page, now as a
 function call.
 
 ## Worked example B: a shock, and the swirl check
@@ -108,7 +108,7 @@ lengths; the sound speed churns by about 20%.
   fine grain, 25% over patches 16 wide, 8% over patches 64 wide.
 - **The smooth dial is the lift's average, not the dial's.** With no flow it is the plain mean of k (−1.020). With
   flow it is set by the average of 1/(1 + k v): −1.031 at flow 0.2 and −1.046 at 0.35, against −1.020 for the plain
-  mean. This is the law's own correction, the same one that made "average first, compose after" fail in example A.
+  mean. This is the operation's own correction, the same one that made "average first, compose after" fail in example A.
 - **Churn at every scale settles slower (panel e).** With a power spectrum ∝ q^−b, the spread falls like
   L^−0.50, L^−0.26 and L^−0.15 for b = 0, 0.5 and 0.8 (expected −0.50, −0.25, −0.10), and only L^−0.06 for b = 1.2,
   where the biggest eddies never average out within the box.
@@ -143,7 +143,7 @@ flow smooth space holds only up to some length.
 
 | Piece | Status | Source |
 |---|---|---|
-| ln(1 + k·a)/k turns the law into a sum | known | Jacobson 1945 (adjoint group); the repo's lift ℓₖ |
+| ln(1 + k·a)/k turns the operation into a sum | known | Jacobson 1945 (adjoint group); the repo's lift ℓₖ |
 | Averaging products of random factors from cumulants | known | R. Kubo, J. Phys. Soc. Japan 17, 1100 (1962) |
 | The log move linearises Burgers (any dimension, no swirl) | known | E. Hopf 1950; J. D. Cole 1951 |
 | Helmholtz split into swirl-free and swirl parts | known | Helmholtz 1858 |

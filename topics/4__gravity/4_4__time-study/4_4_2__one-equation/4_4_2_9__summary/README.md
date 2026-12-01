@@ -9,7 +9,7 @@ the seven rounds (counts read from each round's `checks_output.txt` by [`figures
 
 ## In plain sentences
 
-There is one equation, the law's own lift written as an exponential: **1 + k·A = exp(−k·E·t/ħ), with k = e^{iθ}**. The point −1/k
+There is one equation, the operation's own lift written as an exponential: **1 + k·A = exp(−k·E·t/ħ), with k = e^{iθ}**. The point −1/k
 is where the left side is zero, the one value an exponential never takes. That single point does five jobs: it is the arrow of
 time, the speed of light, the Wick switch, the Hawking temperature, and full decoherence. The same equation gives the quantum
 helix, quantised levels, superposition as a sum over histories, the Born square and horizon entanglement. What it can't give is
@@ -23,31 +23,31 @@ $$1 + k\,A \;=\; \exp\!\left(-\,\frac{k\,E\,t}{\hbar}\right),\qquad k = e^{i\the
 
 ### What A is
 
-$A$ is the running total of everything that has happened up to time $t$, combined by the law. It starts at $A = 0$ and each tick
+$A$ is the running total of everything that has happened up to time $t$, combined by the operation. It starts at $A = 0$ and each tick
 of time $\Delta t$ composes in one more step:
 
 $$A = a_1 \circ_k a_2 \circ_k \cdots \circ_k a_n,\qquad a \circ_k b = a + b + k\,a\,b,\qquad a = \frac{1}{k}\left(e^{-kE\,\Delta t/\hbar} - 1\right),\qquad t = n\,\Delta t .$$
 
-The law adds steps inside $A$; the lift $1 + kA$ on the left just multiplies, $(1 + ka)(1 + kb) = 1 + k\,(a \circ_k b)$.
+The operation adds steps inside $A$; the lift $1 + kA$ on the left just multiplies, $(1 + ka)(1 + kb) = 1 + k\,(a \circ_k b)$.
 
 **A in standard physics.** At $k = i$ the left side is the familiar way of writing a scattering matrix, $S = 1 + iT$, so $A$ is
 the T-matrix, the "something happened" part. The circle $|A + 1/k| = 1/|k|$ that the time helix winds round is the known
 unitarity (Argand) circle; amplitudes that lose some of what comes in sit inside it, and total absorption ($S = 0$) sits exactly
 at its centre, $A = -1/k$. Known: $S = 1 + iT$ and the Argand circle are textbook scattering theory. His: taking the way $A$
-combines as the law itself and tying every job to the point $-1/k$. Checked by the asserts in
+combines as the operation itself and tying every job to the point $-1/k$. Checked by the asserts in
 [`eq_figure.py`](eq_figure.py) (200 random partial waves).
 
 ![sm1](figures/sm1_one_equation_summary.png)
 
 *sm1. Centre: the equation and its point −1/k. Top: the five jobs (green, each known physics; tying them to one point is his).
-Bottom left: what the law gives for quantum mechanics (blue, checked). Bottom right: what still comes from outside (orange).
+Bottom left: what the operation gives for quantum mechanics (blue, checked). Bottom right: what still comes from outside (orange).
 Far right: checks by round.*
 
-## The time helix, drawn as the law's own chain
+## The time helix, drawn as the operation's own chain
 
 ![th1](figures/th1_time_helix_chain.png)
 
-*th1. A: start at the identity 0 and compose one fixed step a again and again by the law, x → x ∘ a = x + a + k·x·a, with
+*th1. A: start at the identity 0 and compose one fixed step a again and again by the operation, x → x ∘ a = x + a + k·x·a, with
 k = i (24 steps per turn, 3 turns shown). Laid out along time, the dots wind round a straight line, and that line is the point −1/k
 carried along in time: every dot stays exactly 1/|k| from it (largest error 4 × 10⁻¹⁶). After one turn, h/E (h/mc² for a mass at
 rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k·A where −1/k sits at 0. At θ = 90° the chain circles
@@ -62,7 +62,7 @@ rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k
 | [`../4_4_2_8__sign/`](../4_4_2_8__sign/README.md) | Are the signs of k and E one fact? | Yes; only k·E counts, and the arrow needs energy to stop on one side | 6/6 | sg1 |
 | [`../4_4_2_5__quantum/`](../4_4_2_5__quantum/README.md) | More quantum? | Levels (the helix closes), interference, Hawking heat as entanglement | 7/7 | qt1 |
 | [`../4_4_2_1__adding/`](../4_4_2_1__adding/README.md) | Does the two-axis helix force adding? | Yes; the lift 1 + k·a already is a sum over histories; order adds cancelling | 5/5 | ad1 |
-| [`../4_4_2_2__born/`](../4_4_2_2__born/README.md) | Does the law force the Born square? | Yes, once a step mixes the readings (the law's single k = −2 step is enough): only q = 2 keeps total odds at 1 | 5/5 | bn1 |
+| [`../4_4_2_2__born/`](../4_4_2_2__born/README.md) | Does the operation force the Born square? | Yes, once a step mixes the readings (the operation's single k = −2 step is enough): only q = 2 keeps total odds at 1 | 5/5 | bn1 |
 | [`../4_4_2_3__decohere/`](../4_4_2_3__decohere/README.md) | When do histories stop adding? | When they leave records; overlaps compose at k = −1; overlap 0 is −1/k | 5/5 | dc1 |
 | [`../4_4_2_6__record-arrow/`](../4_4_2_6__record-arrow/README.md) | Do records form only along the arrow? | No; they point away from a blank moment both ways; the arrow needs a blank past | 6/6 | ra1 |
 
@@ -82,7 +82,7 @@ rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k
 *bn1. Only the square keeps the odds right on the two-axis helix, at the horizon and in the three-slit test.*
 
 ![dc1](../4_4_2_3__decohere/figures/dc1_records.png)
-*dc1. Records compose by the law toward −1/k; the two orders cancel only while the order is unrecorded.*
+*dc1. Records compose by the operation toward −1/k; the two orders cancel only while the order is unrecorded.*
 
 ![ra1](../4_4_2_6__record-arrow/figures/ra1_record_arrow.png)
 *ra1. Records form away from a blank moment in both directions; big surroundings make them stick.*
@@ -91,19 +91,19 @@ rest), the chain is back at 0. B: looking down the axis, in the lift plane 1 + k
 
 **The time helix.** The bare shape is known: a quantum phase e^{−iEt/ħ} drawn against time traces a helix, one turn every
 h/E (de Broglie's internal clock, 1924, at h/(mc²); Feynman's turning arrow in *QED*, 1985). What is his is the time helix as the
-law's own chain at k = i, wound round the law's point −1/k as its axis, and that one helix carrying the arrow, c, the Wick switch,
+law's own chain at k = i, wound round the operation's point −1/k as its axis, and that one helix carrying the arrow, c, the Wick switch,
 Hawking's temperature and decoherence. No source found ties the helix to one point of one law like that.
 
 Each job and each quantum piece on its own is known physics: the Doppler factor, Wick rotation, Hawking 1975 and Gibbons–Hawking,
 the Dyson series, Born's rule via Gleason 1957 and Aaronson 2004, Sorkin's pairs-only interference, decoherence (Zeh, Zurek,
-Gell-Mann and Hartle) and the past hypothesis (Albert). **His** is the reading that ties them to one point, −1/k of the law
+Gell-Mann and Hartle) and the past hypothesis (Albert). **His** is the reading that ties them to one point, −1/k of the operation
 a ∘ₖ b = a + b + k·ab: the helix's axis as that point, the lift as a sum over histories, records composing at k = −1, and the
-arrow as the trip from the law's identity to −1/k. These readings are tested here but not checked against the literature beyond
+arrow as the trip from the operation's identity to −1/k. These readings are tested here but not checked against the literature beyond
 the pieces named.
 
 ## What it opens, and what it doesn't
 
-It opens a clear lead: one algebraic point organises five separate pieces of physics, and the law carries most of quantum
+It opens a clear lead: one algebraic point organises five separate pieces of physics, and the operation carries most of quantum
 mechanics' structure with it. It doesn't derive any of the sizes (ħ, c, m, G), stable matter, decoherence rates, or the blank
 past, so it predicts no new number yet. The G question is its own task.
 
@@ -124,8 +124,8 @@ strong coupling at the Planck scale (≈ 0.019) put in by hand.
 
 | Needed | What it means | Where it stands here |
 |---|---|---|
-| Gravity as an output | Einstein's equation derived in full from the law, with gravity's weakness next to matter (α_G ≈ 5.9 × 10⁻³⁹) coming out | partly: three of four Jacobson inputs; the 0.019 is still an input (the G task) |
+| Gravity as an output | Einstein's equation derived in full from the axioms, with gravity's weakness next to matter (α_G ≈ 5.9 × 10⁻³⁹) coming out | partly: three of four Jacobson inputs; the 0.019 is still an input (the G task) |
 | Quantum spacetime | gravity that stays finite and sensible at the Planck scale, where its quantum effects are strong | not started |
 | A new prediction | one result where quantum physics and gravity both matter, that standard physics doesn't give and an experiment could check | none yet |
 
-The nearest open gap is the 0.019: if the law fixed that number, gravity's weakness would follow from it.
+The nearest open gap is the 0.019: if the operation fixed that number, gravity's weakness would follow from it.

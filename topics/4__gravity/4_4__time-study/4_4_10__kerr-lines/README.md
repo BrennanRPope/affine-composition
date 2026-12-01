@@ -36,8 +36,8 @@ lands on them for a particular count, except Hod's ln 3, which holds only for no
 
 **Yes, a modest one, worth following because the count becomes a measurable number.** One D fixes a whole ladder of lines for
 every black hole, at every mass and spin, so a single fit could be checked against many events. The honest limits: this is the
-known Bekenstein–Mukhanov picture with the law's count put in, LIGO–Virgo ringdowns have already been used to look for such
-lines without a sign so far (Laghi et al. 2021; not re-read here), and the law still doesn't pick D. What would move it
+known Bekenstein–Mukhanov picture with the operation's count put in, LIGO–Virgo ringdowns have already been used to look for such
+lines without a sign so far (Laghi et al. 2021; not re-read here), and the operation still doesn't pick D. What would move it
 forward: comparing the D = 2 and D = 3 ladders against published ringdown fits for several events, which needs those numbers.
 
 ## Pictures

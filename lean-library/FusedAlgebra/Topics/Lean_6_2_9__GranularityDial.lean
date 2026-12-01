@@ -16,10 +16,10 @@
     2. `interp_line`: on a straight line the read is exact (the grain adds nothing to y = mx + b).
     3. `kernel_mean`, `kernel_spread`: two reads in a row (fractions a, then b) spread a point into the
        kernel ((1 − a)(1 − b), a(1 − b) + (1 − a)b, ab) at offsets 0, 1, 2: its mean is a + b and its spread
-       (variance) is a(1 − a) + b(1 − b). Spreads add plainly, the law at k = 0, so the grain's diffusion
+       (variance) is a(1 − a) + b(1 − b). Spreads add plainly, the operation at k = 0, so the grain's diffusion
        piles up step after step like a viscosity.
     4. `retention_compose`: what one step keeps of a wave is a fraction 1 − d; two steps keep the product,
-       and the lost parts compose by the law at k = −1: (1 − d₁)(1 − d₂) = 1 − (d₁ ∘₋₁ d₂).
+       and the lost parts compose by the operation at k = −1: (1 − d₁)(1 − d₂) = 1 − (d₁ ∘₋₁ d₂).
 
   What is not proved here: that Stam's whole solver is Navier–Stokes at a larger viscosity ν + C·h (checked
   numerically in checks.py on Burgers' equation, against the exact Cole–Hopf solution), the 2D runs, the chart
@@ -62,7 +62,7 @@ theorem kernel_spread (a b : R) :
     (a * (1 - b) + (1 - a) * b) * 1 + a * b * 4 - (a + b) * (a + b) = a * (1 - a) + b * (1 - b) := by
   grind
 
-/-- What survives multiplies; what is lost composes by the law at k = −1. -/
+/-- What survives multiplies; what is lost composes by the operation at k = −1. -/
 theorem retention_compose (d₁ d₂ : R) : (1 - d₁) * (1 - d₂) = 1 - circK (-1) d₁ d₂ := by
   unfold circK; grind
 

@@ -86,5 +86,5 @@ Not a unification. No new dial: d and k are two of the seven (k, d, p, t, r, q, 
 
 The chain would have to fix η, the entropy per unit area, without a cutoff put in by hand. One known idea is that η is set by
 counting the chain's states per unit of area (as in loop quantum gravity's area spectrum, or induced gravity, Sakharov 1967).
-A next round could test whether the law's own dial values pin a number for η. That is a lead worth testing because it is
+A next round could test whether the operation's own dial values pin a number for η. That is a lead worth testing because it is
 exactly the one red item that matters for G; it isn't a promise that it works.

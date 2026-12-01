@@ -1,6 +1,6 @@
 # Fields of jets in the circle operation (Nov 25, 2026)
 
-**Tree [0.1.7-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.7-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 > **Names:** some words or symbols on this page (rung) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 

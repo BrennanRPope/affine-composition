@@ -24,7 +24,7 @@ error but is not:
    Anyone from statistical physics will read q the other way. Keep k, and when citing Tsallis write "q_T = 1 − k".
 4. **Rename the plane's second dial from q to d.** The landscape law (a + b + k·ab)/(1 − q·ab) is exactly the
    Coleman–McGuinness family (x + y + cxy)/(1 − dxy) (Pacific J. Math. 147, 1991). They proved these are *all* the
-   rational formal group laws, and that the law is equivalent to plain addition when c² − 4d = 0 and to mult-add
+   rational formal group laws, and that the operation is equivalent to plain addition when c² − 4d = 0 and to mult-add
    otherwise (over the field with √(c² − 4d)). Calling the second dial d matches their paper and frees q. Catch: the zoom dial uses d for dimension
    (x(d) = 1), so adopting d means writing the dimension another way there (s or δ are common).
 

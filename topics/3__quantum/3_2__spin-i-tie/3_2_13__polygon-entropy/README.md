@@ -35,7 +35,7 @@ already made it (continuous reversibility picks the ball), so it isn't a new lea
 ## Lead?
 No new lead. It closes the loop in this thread: the information side (rounds 5 to 10) and the rotation
 side (the first rounds) both rest on continuous rotations. If we push further, the cleanest question is
-whether the law itself, with its turn at k = −1 and k = −2, can supply continuous rotations of the state
+whether the operation itself, with its turn at k = −1 and k = −2, can supply continuous rotations of the state
 space, not just of the phase.
 
 Files: checks.py, checks_output.txt, results.json, figures.py, pe1_polygons.png. No papers stored.

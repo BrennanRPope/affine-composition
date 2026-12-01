@@ -1,4 +1,4 @@
-# The growth dial: exponential growth as one turn of the law's dial
+# The growth dial: exponential growth as one turn of the operation's dial
 
 **Tree [1.2.5-S](../../../docs/TREE.md)** · solid · 1 Dials › 1.2 Homothety dial k
 
@@ -11,7 +11,7 @@ and time as a very simple example of such a dial (he'd rather not keep its old n
 "if we leave out dynamics and only keep geometry, I feel like we're missing half or more of math", so this page shows
 both views side by side. Checks: `checks.py` → `checks_output.txt` (**15/15 pass**, numpy, scipy and sympy, about 1 s).
 Lean: [`Lean_1_2_5__GrowthDial.lean`](../../../lean-library/FusedAlgebra/Topics/Lean_1_2_5__GrowthDial.lean) (12
-theorems, core Lean, no `sorry`). Pictures: `figures.py` → `figures/1` to `figures/6`. Notation: the law is
+theorems, core Lean, no `sorry`). Pictures: `figures.py` → `figures/1` to `figures/6`. Notation: the operation is
 a ∘ₖ b = a + b + k·ab; as a map in x it is y = mx + b with m = 1 + k·a, b = a, and its wall is at −1/k.
 
 ## The answer first
@@ -22,23 +22,23 @@ a ∘ₖ b = a + b + k·ab; as a map in x it is y = mx + b with m = 1 + k·a, b 
 k > 0 the curve starts from zero at the wall t = −1/k (dots); for k < 0 it blows up at the wall (dotted lines). At k = 0,
 e^t, zero and infinity have both run off to t = ±∞.*
 
-- **Yes, the law already has a dial that shows different functions, and it is k itself.** Read the law's own weight
+- **Yes, the operation already has a dial that shows different functions, and it is k itself.** Read the operation's own weight
   (1 + k·t)^(1/k) as size against time t and turning k sweeps the familiar growth curves in order: a **line** at k = 1, a
   **parabola** at k = 1/2, a **cubic** at k = 1/3 (degree m at k = 1/m), **exponential growth e^t** at k = 0, and curves
   that **blow up in finite time** for k < 0 (1/(1 − t) at k = −1). The same function was already in the repo as the
   repetition dial's weight (1.2.3, "1/k cells"); what is new here is reading it as growth in time.
-- **Zero, one, infinity and time sit on this one dial (Figure 2).** One is the start: every curve is 1 at t = 0, the law's
+- **Zero, one, infinity and time sit on this one dial (Figure 2).** One is the start: every curve is 1 at t = 0, the operation's
   identity 0 lifted by m = 1 + k·0. The wall −1/k is a moment in time. For k > 0 it lies in the past and is where the size
   was zero; for k < 0 it lies in the future and is where the size becomes infinite. As k → 0 both walls run off, to −∞
   and +∞, and that is exactly what makes e^t special: it is the one curve with neither a beginning nor an end.
-- **Geometric and dynamic, side by side (Figure 3).** Geometrically, one step of the law is a stretch about the wall by
+- **Geometric and dynamic, side by side (Figure 3).** Geometrically, one step of the operation is a stretch about the wall by
   m = 1 + k·a, and at k = 0 the centre is at infinity so the stretch becomes a slide; at a point, the curve's rungs
   (height, slope, bend, ...) are ∏(1 − j·k). Dynamically, many steps compound (the distance from the wall multiplies by
   m each step), and the curve is the flow dy/dt = y^(1 − k): speed is size to the power 1 − k.
 - **Where they meet (Figure 4).** Differentiating the flow once more brings down the factor 1 − n·k, which is exactly how
   the geometric rungs are built. And the Taylor series written from the rungs at t = 0 reaches exactly as far as the flow
   runs: its radius is the distance to the wall, 1/|k|. The geometry at one point knows when the dynamics will break.
-- **Exponential growth is the k = 0 member of the law's exponentials.** Each curve is exponential in its own clock,
+- **Exponential growth is the k = 0 member of the operation's exponentials.** Each curve is exponential in its own clock,
   Z(s ∘ₖ t) = Z(s)·Z(t) (proved for k = 1/m), but only k = 0 is exponential in a clock whose ticks simply add. Compounding
   more often closes on that member: r in N slices gives (1 + r/N)^N − 1 → e^r − 1, with a gap of about r²e^r/(2N)
   (Figure 5; this answers GitHub issue #20).
@@ -64,7 +64,7 @@ Nothing below is redone; this page builds on it.
   that speeds up as it grows: the sign of k means the same thing in both places.
 - **Compound growth in the gallery** ([0.5](../../0__trunk/0_5__known-math-gallery/), entry 2) at k = 1, and now entry 11,
   compounding more often (issue #20).
-- **The jet solver** ([7.2.9](../../7__pure-math/7_2_9__jet-solver/)): solving y′ = λy at step k gives the law's power
+- **The jet solver** ([7.2.9](../../7__pure-math/7_2_9__jet-solver/)): solving y′ = λy at step k gives the operation's power
   (1 + kλ)^i, and stability is the wall. Figure 3C here is the same staircase.
 - **Reaction rates** ([8.1.9](../../8__applied/8_1__chemistry/8_1_9__09-rates/)): order n is Tsallis's q-exponential
   with q = n, and orders below 1 empty in finite time. Here that is the dial at k = 1 − n, with the run-out time read as
@@ -87,7 +87,7 @@ Write the wall as w = −1/k, so k·w = −1. Then for every a and x,
 
   a ∘ₖ x − w = (1 + k·a)(x − w)        (Lean: `GrowthDial.stretch_about_wall`)
 
-so one step of the law is a stretch about the wall by the factor m = 1 + k·a, the slope of y = mx + b. At k = 0 the
+so one step of the operation is a stretch about the wall by the factor m = 1 + k·a, the slope of y = mx + b. At k = 0 the
 factor is 1 and every point moves by the same amount a (`translate_at_zero`): the stretch has become a slide, because
 its centre −1/k has run off to infinity. This is the old projective fact that a slide is a stretch about a point at
 infinity, and it is the whole difference between adding and compounding.
@@ -109,7 +109,7 @@ does its work in how the clock reads, which is Step 4.
 ### Step 3. The growth curve and its flow
 
 Spend a total time t in N equal slices and let N grow (the build of e on 0.3.1). At dial k the slices add up to
-(e^(k·t) − 1)/k (check D4), and at k = 1 that is e^t − 1 (Figure 5, issue #20). Now read the law's own weight as size:
+(e^(k·t) − 1)/k (check D4), and at k = 1 that is e^t − 1 (Figure 5, issue #20). Now read the operation's own weight as size:
 
   Z_k(t) = (1 + k·t)^(1/k),  so  dZ/dt = Z^(1 − k),  Z(0) = 1        (check D1, symbolic k)
 
@@ -131,16 +131,16 @@ helps. At k = 0 the wall is at ∓∞ and e^t is never zero and never infinite.
 
 ### Step 4. Each curve is exponential in its own clock
 
-Lift the law by the curve:
+Lift the operation by the curve:
 
   Z_k(s ∘ₖ t) = Z_k(s)·Z_k(t)        (Lean: `clock_pow`, for k = 1/m; check D5 for real k)
 
-Each curve turns the law into multiplication, exactly as e^t turns adding into multiplication. So every curve on the dial
-is "exponential", in a clock whose ticks combine by the law at its k. Only at k = 0 is that clock the ordinary one, where
+Each curve turns the operation into multiplication, exactly as e^t turns adding into multiplication. So every curve on the dial
+is "exponential", in a clock whose ticks combine by the operation at its k. Only at k = 0 is that clock the ordinary one, where
 ticks just add, and only there does Z(s + t) = Z(s)·Z(t) hold (check D5 measures the miss for the others). That is the
-precise sense in which exponential growth is special: **it is the member of the law's family that is exponential in
+precise sense in which exponential growth is special: **it is the member of the operation's family that is exponential in
 plain time.** This is known as the q-algebra of Tsallis's q-exponential (Nivanen, Le Méhauté and Wang 2003; Borges
-2004), whose q-sum is our law.
+2004), whose q-sum is our operation.
 
 ### Step 5. Geometric again: the rungs at a point
 
@@ -170,7 +170,7 @@ There are three places where the geometric picture and the dynamic picture are v
    distance to the wall (check M2), and past the wall it diverges (check M3). So the local, geometric data tell you how
    long the dynamics can run before it hits zero or infinity. At k = 0 there is no wall and the series converges
    everywhere; at k = 1/m the series stops after m + 1 terms.
-3. **Steps close on the flow.** Euler steps of dy/dt = y with step h multiply by 1 + h each time, which is the law's power
+3. **Steps close on the flow.** Euler steps of dy/dt = y with step h multiply by 1 + h each time, which is the operation's power
    at dial h, and close on e (check M4; the jet solver's Step 5 on 7.2.9). Compounding more often is the same move
    (Figure 5): the discrete, stepping view of the dynamics turns into the continuous flow as the step goes to 0.
 
@@ -218,9 +218,9 @@ What we tried and what came of it, in order.
 
 | Step | Tried | Result |
 |---|---|---|
-| 1 | One step of the law as geometry | a stretch about the wall; a slide at k = 0 (proved) |
+| 1 | One step of the operation as geometry | a stretch about the wall; a slide at k = 0 (proved) |
 | 2 | Does the dial change the kind of growth along n steps? | no: n periods are exponential at every k (proved); a miss we keep |
-| 3 | Read the law's weight as size in time | the growth curve, the flow dy/dt = y^(1 − k), the walls as zero and infinity (proved and checked) |
+| 3 | Read the operation's weight as size in time | the growth curve, the flow dy/dt = y^(1 − k), the walls as zero and infinity (proved and checked) |
 | 4 | Which curve is exponential in plain time? | only k = 0; each curve is exponential in its own clock (proved for k = 1/m) |
 | 5 | The rungs at a point | ∏(1 − j·k); stops at k = 1/m, n! at k = −1 (proved) |
 | 6 | Do the two views meet? | yes: the flow builds the rungs, and the series reaches exactly to the wall (checked) |
@@ -246,8 +246,8 @@ What we tried and what came of it, in order.
 | Claim | Status | Sources |
 |---|---|---|
 | (1 + kt)^(1/k) solves dy/dt = y^(1 − k); line, polynomial, exponential, finite-time blow-up | known | Tsallis 1988 (q-exponential, q = 1 − k); Box & Cox 1964; the equation y′ = yᵖ is textbook |
-| Each curve turns the law into multiplication, Z(s ∘ₖ t) = Z(s)Z(t) | known | Nivanen, Le Méhauté & Wang 2003; Borges 2004 (the q-sum and q-product) |
-| A step of the law is a stretch about −1/k; a slide when the centre is at infinity | known | homotheties of the line (the ax + b group); already used on 1.6.4 (chaos and composition) |
+| Each curve turns the operation into multiplication, Z(s ∘ₖ t) = Z(s)Z(t) | known | Nivanen, Le Méhauté & Wang 2003; Borges 2004 (the q-sum and q-product) |
+| A step of the operation is a stretch about −1/k; a slide when the centre is at infinity | known | homotheties of the line (the ax + b group); already used on 1.6.4 (chaos and composition) |
 | Rungs ∏(1 − jk) at t = 0; radius of the series 1/|k| | known | the binomial series (Newton); radius from the nearest singularity |
 | (1 + r/N)^N → e^r; gap ≈ r²e^r/(2N) | known | Bernoulli, Euler |
 | Reaction order n as the dial at k = 1 − n, run-out at the wall | known (the reading of the run-out time as the wall is ours) | integrated rate laws; repo page 8.1.9 |
@@ -255,7 +255,7 @@ What we tried and what came of it, in order.
 | Zero, one, infinity and time as one wall that moves with k (the zero-one-infinity map) | reframing | this page; Brennan's high-school idea |
 | The geometric view and the dynamic view on one table, meeting at the wall | reframing | this page |
 
-Nothing here is new mathematics. What the page adds is one picture that ties these known facts to the law, and the Lean
+Nothing here is new mathematics. What the page adds is one picture that ties these known facts to the operation, and the Lean
 proofs of the ring-level pieces.
 
 ## Open
@@ -267,7 +267,7 @@ proofs of the ring-level pieces.
 
 ## Files
 
-- `README.md` (this page), `growth.py` (shared helpers: the law, the curve, the rungs, the fits, the population data),
+- `README.md` (this page), `growth.py` (shared helpers: the operation, the curve, the rungs, the fits, the population data),
   `checks.py` → `checks_output.txt`, `figures.py` → `figures/`.
 - Lean: `lean-library/FusedAlgebra/Topics/Lean_1_2_5__GrowthDial.lean`.
 - Claims C40 (theorem) and C41 (checked result) in [docs/claims.csv](../../../docs/claims.csv).

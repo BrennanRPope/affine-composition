@@ -1,10 +1,10 @@
-# The CMB test of the law-based dark-energy rolls
+# The CMB test of the operation-based dark-energy rolls
 
 **Tree [4.4.2.10-S](../../../../../docs/TREE.md)** · solid · 4 Gravity, spacetime, time › 4.4 The time study
 
 ![cm1](figures/cm1_cmb_test.png)
 
-**Result.** Once Planck's CMB data are added to supernovae and DESI BAO, the horizon-sized dial fails: with the law's c = 1 it fits worse than a cosmological constant by 112 in chi-squared, and letting c float (best 0.69) still leaves it worse by 35. The rolling dial survives. Its edge over a cosmological constant shrinks from 4.8 to 1.3, which is not significant, and its best slope falls from 0.818 to 0.55.
+**Result.** Once Planck's CMB data are added to supernovae and DESI BAO, the horizon-sized dial fails: with the operation's c = 1 it fits worse than a cosmological constant by 112 in chi-squared, and letting c float (best 0.69) still leaves it worse by 35. The rolling dial survives. Its edge over a cosmological constant shrinks from 4.8 to 1.3, which is not significant, and its best slope falls from 0.818 to 0.55.
 
 ## Does it open a lead?
 

@@ -1,4 +1,4 @@
-# Bilson-Thompson's braided ribbons, read through the law
+# Bilson-Thompson's braided ribbons, read through the operation
 
 **Tree [4.4.29.3-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
@@ -11,12 +11,12 @@
 
 ## The result first
 
-The ribbon model fits the law in two places and misses it in one.
+The ribbon model fits the operation in two places and misses it in one.
 
-- **It fits: a half twist is the law's half turn.** A ribbon's charge is the number of turns the law's coil makes,
+- **It fits: a half twist is the operation's half turn.** A ribbon's charge is the number of turns the operation's coil makes,
   counted on the helix. The plain lift reads the coil mod one turn, so it forgets the charge.
 - **It fits: colour is the triple helix's own turn of a third.**
-- **It misses on one dial.** There the law sees a braid only as a step on a triangular lattice, so it loses detail.
+- **It misses on one dial.** There the operation sees a braid only as a step on a triangular lattice, so it loses detail.
 
 The loss goes away when each crossing reads the strand it passes. Each crossing is then a law step on a dial set by
 that strand, the braids are told apart completely, and a full twist of the three strands gives −1. That is the sign
@@ -44,26 +44,26 @@ the triple-helix page lost.
 ribbon, charge +2/3, in three colours. The 15 states are what's left when + and − are not mixed. Check B3 counts them
 and their charges in thirds.
 
-## How the law fits
+## How the operation fits
 
-**1. A tweedle is the law's half turn (B1).** At k = i a turn by θ is a = (e^(iθ) − 1)/k. A half turn is a = −2/k,
-with lift −1, on every dial. Composed with itself it gives the law's identity, 0. So UU (+2π), EE (−2π) and UE (0)
+**1. A tweedle is the operation's half turn (B1).** At k = i a turn by θ is a = (e^(iθ) − 1)/k. A half turn is a = −2/k,
+with lift −1, on every dial. Composed with itself it gives the operation's identity, 0. So UU (+2π), EE (−2π) and UE (0)
 all have lift 1. **The lift can't see a helon's charge,** because the charge is a full turn and the lift only reads
 turns mod one.
 
 **2. The charge is the coil's turn count (B2).** Count each step's angle, the way the time helix's height counts
-turns. Composing by the law adds the angles, so the total twist is the sum and charge = turns ÷ 3. It adds when
+turns. Composing by the operation adds the angles, so the total twist is the sum and charge = turns ÷ 3. It adds when
 particles combine and it is conserved for free. The pinned ends, joined at top and bottom, close the coil (lift = 1).
 That forces whole turns, which is the paper's pairing rule, and makes charge come in whole thirds. This is known
-ribbon topology; reading it as the law's coil is ours.
+ribbon topology; reading it as the operation's coil is ours.
 
 ![The lift forgets the charge; the helix keeps it](figures/bt2_lift_vs_helix.png)
 
 **3. Colour is the helix's turn of a third (B4).** The braid s₁s₂ moves the three places round in a cycle, so it
-carries the odd ribbon through all three colours. In the law's one-dial picture (C67), s₁s₂ is the triple helix's own
+carries the odd ribbon through all three colours. In the operation's one-dial picture (C67), s₁s₂ is the triple helix's own
 120° turn. So the three colours of a quark are one triplet turned by a third.
 
-**4. One dial sees the plait, but not everything (B5, B6).** On the one slope where the law braids, e^(iπ/3) (C67),
+**4. One dial sees the plait, but not everything (B5, B6).** On the one slope where the operation braids, e^(iπ/3) (C67),
 the simplest plait s₁s₂⁻¹ has no net turn and becomes one step on a triangular lattice.
 
 - The fermion, its antiparticle, its mirror image and both mirrors together land on four different steps.
@@ -73,7 +73,7 @@ the simplest plait s₁s₂⁻¹ has no net turn and becomes one step on a trian
 **Miss, kept:** one dial keeps only a turn and a step. Two braids that differ by a commutator look the same, and so do
 the full twist and nothing. The braid group (Burau, faithful on three strands) tells them apart.
 
-**5. What makes the law braid fully: strands read each other (B7, C68).** Burau's crossing moves strand i to
+**5. What makes the operation braid fully: strands read each other (B7, C68).** Burau's crossing moves strand i to
 (1 − t)x_i + t·x_{i+1}. As a map of x_i that is y = mx + b with m = 1 − t and b = t·x_{i+1}, which is one law step
 on the dial **k = −1/x_{i+1}, set by the strand it passes**.
 
@@ -84,13 +84,13 @@ on the dial **k = −1/x_{i+1}, set by the strand it passes**.
 
 So C67's "the law can't braid" holds only for crossings on fixed dials.
 
-![The law's picture of the braids](figures/bt3_the_law_and_the_braid.png)
+![The operation's picture of the braids](figures/bt3_the_law_and_the_braid.png)
 
-## What the law adds to the model, and what it doesn't
+## What the operation adds to the model, and what it doesn't
 
 - **Adds a reason for whole-turn charge:** the coil must close at the pinned ends. The papers assume the pairing.
 - **Adds a rule for what a crossing does to the strands:** a law step on the passed strand's dial.
-- **Doesn't add dynamics.** Like the 2006 paper's own moves, the law here says what a crossing does, not when one
+- **Doesn't add dynamics.** Like the 2006 paper's own moves, the operation here says what a crossing does, not when one
   happens. The 2006 paper says its evolution "cannot tell us anything about the Standard Model dynamics".
 - **Doesn't add spin.** The −1 of point 5 belongs to a full twist of the three strands. Whether it is a particle's
   spin is open; the 2005 paper says the origin of spin is open.
@@ -121,7 +121,7 @@ So C67's "the law can't braid" holds only for crossings on fixed dials.
 | Helons, triplets, charge from twist, colour, the 15 states, conservation | known: Bilson-Thompson 2005; Bilson-Thompson, Markopoulou, Smolin 2006 |
 | Pinned ribbons have whole-turn twist; braid plus framing | known ribbon topology (framed braids) |
 | Burau's representation, faithful on three strands, full twist t³ | known: Burau 1936; Magnus and Peluso 1969 |
-| Half twist = the law's half turn; charge = the coil's turn count the lift forgets | reframing (ours) |
+| Half twist = the operation's half turn; charge = the coil's turn count the lift forgets | reframing (ours) |
 | Colour = the triple helix's turn of a third | reframing (ours) |
 | A crossing as a law step on the dial set by the passed strand (C68) | reframing of Burau (ours) |
 | Kelvin's vortex atoms; Skyrme's solitons; Faddeev and Niemi's knotted solitons | known, the background for "matter is tangles" (not tested here) |

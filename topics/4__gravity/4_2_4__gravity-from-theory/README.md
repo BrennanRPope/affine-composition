@@ -239,9 +239,9 @@ bodies (Maxwell 1875, Poincaré 1908); no shielding is seen. Not followed.
 
 ## Forced fit
 
-- **Tuned:** Newton's static pull U = GM/r, put in by hand and then boosted by the dial; the law itself gives no static pull (docs/LAW.md lists it as borrowed).
+- **Tuned:** Newton's static pull U = GM/r, put in by hand and then boosted by the dial; the operation itself gives no static pull (docs/AXIOMS.md lists it as borrowed).
 - **Against:** Newton's gravity, so that the boosted pull can be compared with frame dragging.
-- **Where it broke:** No break recorded on this page; the frame-dragging numbers are outputs once U is given. Attempts to supply U from the law since then need borrowed pieces of their own: a loose coil with no spring (4.4.29.16) or masses that all slow their clocks alike, which leaves light bending at half the measured value (4.4.29.18).
+- **Where it broke:** No break recorded on this page; the frame-dragging numbers are outputs once U is given. Attempts to supply U from the axioms since then need borrowed pieces of their own: a loose coil with no spring (4.4.29.16) or masses that all slow their clocks alike, which leaves light bending at half the measured value (4.4.29.18).
 
 ## What's still put in by hand
 

@@ -9,14 +9,14 @@
   The two-way rule writes each cell's value a and dial k in two halves:
     values:  a(t+1) = a_left ∘ undo(a(t−1)) ∘ a_right, composed on the dial k(t)
     dials:   k(t+1) = k_left ∘ undo(k(t−1)) ∘ k_right, composed on the value a(t) as the dial
-  Both halves are one shape: the law ∘_c on one dial c. Undo needs an inverse of the lift
+  Both halves are one shape: the operation ∘_c on one dial c. Undo needs an inverse of the lift
   1 + c·x; it is passed in explicitly (xi with (1 + c·x)·xi = 1), so everything holds in any
   commutative ring.
 
   What is proved here (the page's T labels in brackets):
 
     1. Value and dial are the same kind of thing [T1]: 1 + k·a = 1 + a·k, and dials compose
-       by the law with a value as the dial: 1 + a·(k ∘_a j) = (1 + a·k)(1 + a·j).
+       by the operation with a value as the dial: 1 + a·(k ∘_a j) = (1 + a·k)(1 + a·j).
     2. One half of a write satisfies new ∘ old = left ∘ right on its dial [T4]: the write
        n = l ∘ undo(o) ∘ r gives n ∘_c o = l ∘_c r.
     3. It reads back [T4]: from n ∘_c o = l ∘_c r and an inverse of n's lift, the old entry is
@@ -53,7 +53,7 @@ variable {R : Type} [CommRing R]
 def undoK (x xi : R) : R := -(x * xi)
 
 /-- 1. Value and dial are the same kind of thing: the lift reads the same either way, and
-    dials compose under the law with a value as the dial. -/
+    dials compose under the operation with a value as the dial. -/
 theorem duality (a k j : R) :
     (1 + k * a = 1 + a * k) ∧ (1 + a * circK a k j = (1 + a * k) * (1 + a * j)) := by
   constructor

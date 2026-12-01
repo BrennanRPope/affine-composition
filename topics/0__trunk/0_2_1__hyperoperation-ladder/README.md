@@ -1,6 +1,6 @@
 # The hyperoperation ladder, made complete
 
-**Tree [0.2.1-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.2 The rungs (hyperoperation ladder)
+**Tree [0.2.1-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.2 The rungs (hyperoperation ladder)
 
 *Nov 26, 2026. Brennan asked to make the word "hyperoperation" rigorous and complete. Lean: [`lean-library/FusedAlgebra/Topics/Lean_0_2_1__HyperLadder.lean`](../../../lean-library/FusedAlgebra/Topics/Lean_0_2_1__HyperLadder.lean), **80 theorems, core Lean only, no sorry, standard axioms only**. Checks: [`checks.py`](checks.py), **26 of 26 pass** ([`checks_output.txt`](checks_output.txt)). Pictures: [`figures.py`](figures.py).*
 
@@ -16,7 +16,7 @@
 
 ## Every law, every rung
 
-![The law board](figures/f2_law_board.png)
+![The operation board](figures/f2_law_board.png)
 
 *Figure 2. Each cell is a theorem that covers the whole row, not a sample. The last row is a single theorem for all rungs from 6 up.*
 

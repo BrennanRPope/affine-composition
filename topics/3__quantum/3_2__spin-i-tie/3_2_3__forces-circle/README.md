@@ -1,18 +1,18 @@
-# Does the law's union rule plus "information adds" force the 2√2 circle?
+# Does the operation's union rule plus "information adds" force the 2√2 circle?
 
 **Tree [3.2.3-O](../../../../docs/TREE.md)** · open · 3 Quantum › 3.2 Spin and i
 
 *Nov 28 2026. Not versioned, not proved in Lean, not pushed to the repo. Round 4 of `spin-i-tie/`, a lean
 follow-up to `info-causality/`. Brennan: "Test if it forces it".* Checks: `checks.py` → `checks_output.txt` (**3 / 3
-pass**), `results.json`. Picture: `figures.py` → `figures/fc1_exponent.png`. Colour key: blue = the law's own reading;
+pass**), `results.json`. Picture: `figures.py` → `figures/fc1_exponent.png`. Colour key: blue = the operation's own reading;
 orange = textbook; grey = reference.
 
 ## The result in plain words
 
 **Partly. The union rule alone does not force the circle. Adding the chain rule, the strong sense of "information
-adds", does: it picks Shannon's information, which is smooth, and a smooth measure that respects the law's bit flip
-gives exactly the circle and the 2√2 ceiling. The chain rule comes from Shannon, not from the law, so the ceiling is
-not yet the law's own.**
+adds", does: it picks Shannon's information, which is smooth, and a smooth measure that respects the operation's bit flip
+gives exactly the circle and the 2√2 ceiling. The chain rule comes from Shannon, not from the axioms, so the ceiling is
+not yet the operation's own.**
 
 ![fc1](figures/fc1_exponent.png)
 
@@ -23,11 +23,11 @@ ceiling 2. Smooth ones that respect the bit flip (Shannon, Rényi-2, χ²) sit a
 
 ## What each check shows
 
-- **F1 (ours as a framing).** Pawłowski's tree multiplies biases along each branch (the law at k = −2). If information
+- **F1 (ours as a framing).** Pawłowski's tree multiplies biases along each branch (the operation at k = −2). If information
   grows like |E|^a, the branches sum to (|E1|^a + |E2|^a)^n exactly, so one sent bit covers every level only inside
   |E1|^a + |E2|^a ≤ 1. The ceiling is 2^(2 − 1/a): a = 1 gives 2, a = 2 gives 2√2, a = 4 gives 3.36, and large a heads
   to 4. **The whole ceiling comes down to one number: how fast information grows with the bias.**
-- **F2 (the law's part).** Flipping a bit is composing it with the certain bit, p ∘₋₂ 1 = 1 − p, which turns the bias
+- **F2 (the operation's part).** Flipping a bit is composing it with the certain bit, p ∘₋₂ 1 = 1 − p, which turns the bias
   E into −E. A measure that respects the flip and is smooth at the fair coin must start at E², so a = 2. Shannon,
   Rényi-2 and χ² measure a = 2.000; the guessing measure and total variation have a corner there and measure a = 1.
 - **F3 (textbook).** For independent parts, which is what the union rule describes, every Rényi entropy adds (error
@@ -35,9 +35,9 @@ ceiling 2. Smooth ones that respect the bit flip (Shannon, Rényi-2, χ²) sit a
   H(Y | X) for correlated parts (Rényi-2 is off by 0.27, the guessing measure by 0.76). The chain rule picks Shannon
   (Faddeev 1956), and Shannon is smooth.
 
-**So the circle follows from:** the law at k = −2 (biases multiply), the law's bit flip (E → −E), the union rule
+**So the circle follows from:** the operation at k = −2 (biases multiply), the operation's bit flip (E → −E), the union rule
 (independent bits add), **plus the chain rule** and the information-causality inequality itself (one sent bit can't
-give more than one bit). The last two are where Pawłowski's proof does its work, and the law doesn't supply them yet.
+give more than one bit). The last two are where Pawłowski's proof does its work, and the operation doesn't supply them yet.
 
 ## What's known and what's ours
 
@@ -51,10 +51,10 @@ give more than one bit). The last two are where Pawłowski's proof does its work
 
 ## Does it open a lead?
 
-**A small, sharp one.** The question has narrowed from "why 2√2?" to "does the law have a chain rule?" The law's union
-rule covers independent parts; a chain rule is the same statement for parts that depend on each other. If the law's
+**A small, sharp one.** The question has narrowed from "why 2√2?" to "does the law have a chain rule?" The operation's union
+rule covers independent parts; a chain rule is the same statement for parts that depend on each other. If the operation's
 composition with conditional probabilities (the union rule applied step by step) forces Shannon's chain rule, the
-ceiling becomes the law's. If it allows other measures, it doesn't. That is one computation, worth doing next if wanted.
+ceiling becomes the operation's. If it allows other measures, it doesn't. That is one computation, worth doing next if wanted.
 
 ## Sources
 

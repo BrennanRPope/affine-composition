@@ -14,7 +14,7 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 ## The result first
 
 **No: in its known form the lead closes. Gravity fixes hypercharge at the Planck scale but leaves the strong coupling free, because
-of a sign. Two things from the law are worth keeping: gravity turns every coupling's lift into the one-equation exponential, and
+of a sign. Two things from the axioms are worth keeping: gravity turns every coupling's lift into the one-equation exponential, and
 which coupling gets fixed follows the same one-sign rule as the sign test.**
 
 1. **Gravity gives the couplings the one-equation form (A1).** With gravity's term, the coupling's steps still compose by a ∘₁ b,
@@ -29,14 +29,14 @@ which coupling gets fixed follows the same one-sign rule as the sign test.**
    moves with which Planck mass you pick, so it's numerology, not evidence.
 5. **What's left (A5, A6).** The only remaining door is a tie between the forces: if the three couplings met at one scale,
    hypercharge's gravity-fixed value would pass to the strong force and fix 0.019. In the Standard Model the three lines never meet
-   (closest gap 3.6 in 1/α near 10¹⁴ GeV). Extra matter, such as supersymmetry, makes them meet; that is known and outside the law.
+   (closest gap 3.6 in 1/α near 10¹⁴ GeV). Extra matter, such as supersymmetry, makes them meet; that is known and outside the operation.
 
 ## Does it open a lead?
 
 **Not on its own merits.** The question "can a dial fix 0.019?" gets a clear no from the one mechanism known to fix couplings at
 Planck, and the reason (a sign) is solid, not a truncation detail. What the round adds is a cleaner picture, not a new number:
-gravity is what turns a coupling's straight-line lift into the law's exponential, and the sign rule that picks the arrow also picks
-which force gravity can pin. The tie-between-forces door is open but rests on new particles, not on the law.
+gravity is what turns a coupling's straight-line lift into the operation's exponential, and the sign rule that picks the arrow also picks
+which force gravity can pin. The tie-between-forces door is open but rests on new particles, not on the operation.
 
 ## Pictures
 

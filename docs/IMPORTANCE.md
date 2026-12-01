@@ -6,14 +6,14 @@ The claims table ([CLAIMS.md](CLAIMS.md), source [claims.csv](claims.csv)) alrea
 
 Two steps: a base score from the README's guiding principle, then one step up for a lead on a famous problem.
 
-**Step 1, base score.** The guiding principle is an idea, not a catalog: a theory is a compression, so what counts is explaining something the law wasn't built for.
+**Step 1, base score.** The guiding principle is an idea, not a catalog: a theory is a compression, so what counts is explaining something the operation wasn't built for.
 
-| Base | Name | A result | A bound (where the law stops) |
+| Base | Name | A result | A bound (where the operation stops) |
 |---|---|---|---|
-| **0** | foundation | The law's own algebra: its definition, identity, lift, units, wall, the line picture. Everything rests on it; it explains nothing beyond itself. 0 means "the base", not "unimportant to keep". | – |
-| **1** | restates | One known fact written in the law's notation, or a self-contained fact that reaches nothing outside its page. | A limit of one tool or one example. |
-| **2** | unifies | Joins two or more facts known apart into one move of the law, or ties the law to another area so that a number or a limit comes out, even when the tie is known or is one step of the lift. | A sharp edge of the law's reach: an answer to a question a reader would ask of the law. |
-| **3** | core | Says something the law wasn't built for that isn't one step of the lift (1 + k·a, which turns the law into multiplication): derives a number, forces a structure, or answers a big question. | Not available: a bound reaches 3 only through step 2. |
+| **0** | foundation | The operation's own algebra: its definition, identity, lift, units, wall, the line picture. Everything rests on it; it explains nothing beyond itself. 0 means "the base", not "unimportant to keep". | – |
+| **1** | restates | One known fact written in the operation's notation, or a self-contained fact that reaches nothing outside its page. | A limit of one tool or one example. |
+| **2** | unifies | Joins two or more facts known apart into one move of the operation, or ties the operation to another area so that a number or a limit comes out, even when the tie is known or is one step of the lift. | A sharp edge of the operation's reach: an answer to a question a reader would ask of the operation. |
+| **3** | core | Says something the operation wasn't built for that isn't one step of the lift (1 + k·a, which turns the operation into multiplication): derives a number, forces a structure, or answers a big question. | Not available: a bound reaches 3 only through step 2. |
 
 The test against one step of the lift matters because every nonzero dial is plain multiplication in other units (claim C03). A reading that only says "this is multiplication by 1 + k·a" is real but small.
 
@@ -33,9 +33,9 @@ The test against one step of the lift matters because every nonzero dial is plai
 
 Three things stood out, and they are worth saying plainly:
 
-1. **No proven or checked row reaches 3 on its own.** The only rows at base 3 are the two open ones, C25 (time's arrow from an append-only log) and C26 (why the Newman–Janis shift works). Every proven or checked row at 3 got there through the famous-problem step. So the law has not yet been shown to explain something it wasn't built for; that is the next thing to aim at, and C25 and C26 are where.
-2. **Most of the core is edges.** 8 of the 13 are bounds: the law alone gives no arrow of time (C27), picks no signature (C23, C45), needs a metric added for gravity (C13) and adds no length unit (C46). That is how the theory is learning its shape, and it is why bounds are kept.
-3. **Some guesses held and some didn't.** The call named time's arrow (C27 to C29), evolving k (C30), the union-closed 0.382 stall and Penrose's spin + ½ as likely core. C27, C28, C30, C38 and C44 are at 3, all through the famous-problem step. C29 is at 2. C44 hinges on a literature check, since the law's part there is one step of the lift (2j + 1 = 1 + 2·j). The headline C12 (Schwarzschild's deficits as inverses) scores 1: it is the one known fact g_tt·g_rr = −1.
+1. **No proven or checked row reaches 3 on its own.** The only rows at base 3 are the two open ones, C25 (time's arrow from an append-only log) and C26 (why the Newman–Janis shift works). Every proven or checked row at 3 got there through the famous-problem step. So the operation has not yet been shown to explain something it wasn't built for; that is the next thing to aim at, and C25 and C26 are where.
+2. **Most of the core is edges.** 8 of the 13 are bounds: the operation alone gives no arrow of time (C27), picks no signature (C23, C45), needs a metric added for gravity (C13) and adds no length unit (C46). That is how the theory is learning its shape, and it is why bounds are kept.
+3. **Some guesses held and some didn't.** The call named time's arrow (C27 to C29), evolving k (C30), the union-closed 0.382 stall and Penrose's spin + ½ as likely core. C27, C28, C30, C38 and C44 are at 3, all through the famous-problem step. C29 is at 2. C44 hinges on a literature check, since the operation's part there is one step of the lift (2j + 1 = 1 + 2·j). The headline C12 (Schwarzschild's deficits as inverses) scores 1: it is the one known fact g_tt·g_rr = −1.
 
 ## Assumptions
 

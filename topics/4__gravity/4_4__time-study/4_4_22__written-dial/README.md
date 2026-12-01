@@ -18,7 +18,7 @@ is the product of slopes, so the climb runs alone) and D9 (the symmetric write i
 
 ## The result first
 
-**Yes, the dial can be written by the log, and the law already says how: write the log on whole maps y = mx + b, and
+**Yes, the dial can be written by the log, and the operation already says how: write the log on whole maps y = mx + b, and
 read each entry's dial off it as k = (m − 1)/b. No new rule is needed. Every write still undoes exactly, nothing is
 erased, the geometry moves (every cell's dial changes on every write), changes in it travel inside the light cone, and a
 cell is flat (k = 0) exactly when its climb is undone. When everything starts on one dial, the dial never moves and the
@@ -27,7 +27,7 @@ equation directly.**
 
 **The catch is that the coupling runs one way. The climbs (the slopes) run by themselves as the 4.4.20 wave log, and the
 dial is dragged along by them; the dial never pushes back. That is forced: slopes multiply under any composition, so in
-any rule built from the law's own compositions and undos the climb is a closed sub-log. So geometry and dynamics do come
+any rule built from the operation's own compositions and undos the climb is a closed sub-log. So geometry and dynamics do come
 from one rule, but not as general relativity's two-way coupling, where matter curves space and curved space moves matter.
 And no arrow of time appears: with dials varying, reversing time comes paired with a left-right mirror, but some
 reversal always works.**
@@ -36,7 +36,7 @@ reversal always works.**
    is (k1·w1 + k2·w2)/(w1 + w2), with w1 = m2·a1 and w2 = a2, the parts of the composite's intercept each value put in.
    The dials average, weighted by content. Equal dials give the same dial back. (The same fact about walls is on
    [1.5.5](../../../1__dials/1_5_5__fractals-through-the-law/); it is the fixed point of a composed affine map, known.)
-2. **What a dial rule may look like (D2).** Changing the unit of value is a symmetry of the law, so a dial update can only
+2. **What a dial rule may look like (D2).** Changing the unit of value is a symmetry of the operation, so a dial update can only
    be k times a function of lifts. The first guess, "compose k with the entry under the law", fails this test.
 3. **A miss: the record's own dial freezes (D3).** Taking each new entry on the dial of what is written so far leaves the
    dial fixed for ever: maps on one dial commute.
@@ -54,9 +54,9 @@ reversal always works.**
 
 ## How it came up
 
-On a voice call the assistant had told Brennan that the law itself never changes and that dynamics sit on top of it as
+On a voice call the assistant had told Brennan that the operation itself never changes and that dynamics sit on top of it as
 write rules ([4.4.19](../4_4_19__append-only-log/) to [4.4.21](../4_4_21__written-edge/)). The self-writing log of
-[4.4.20](../4_4_20__grown-helix/) uses the law as its update rule and gives the wave equation, and the
+[4.4.20](../4_4_20__grown-helix/) uses the operation as its update rule and gives the wave equation, and the
 [fluid lens](../../../5__fields/5_3_2__fluid-lens/) let k vary from place to place, but k never changed *because of* the log. Brennan:
 "I'm saying the difference between geometry and dynamics. I was wanting to encompass both." Asked whether to try
 letting k itself change as the log is written, so the geometry evolves along with the dynamics: "That's what I'm wanting
@@ -73,13 +73,13 @@ and curved behaviour emerge; (4) does it give back the plain law and the wave re
 ## The steps, including the misses
 
 An element a on dial k is the map y = mx + b with slope m = 1 + k·a and intercept b = a
-([0.7](../../../0__trunk/0_7__slope-intercept/)). Composing the maps composes the elements by the law
+([0.7](../../../0__trunk/0_7__slope-intercept/)). Composing the maps composes the elements by the operation
 a ∘ₖ b = a + b + k·ab. Read the other way, every map with b ≠ 0 sits on exactly one dial, k = (m − 1)/b, and the shifts
 (m = 1) sit on dial 0. That reading is what this page leans on.
 
-### Try 1: what does the law say happens when dials meet? (D1)
+### Try 1: what does the operation say happens when dials meet? (D1)
 
-On one dial the law closes: compose two elements of dial k and you get an element of dial k. So the first question is
+On one dial the operation closes: compose two elements of dial k and you get an element of dial k. So the first question is
 what happens when two maps from *different* dials are composed. Do f, then g:
 
   composite slope m1·m2,  composite intercept m2·a1 + a2,  composite dial (m1·m2 − 1)/(m2·a1 + a2).
@@ -95,7 +95,7 @@ mean, but not always a convex one.
 
 ![Left: two maps on dials 0.5 and 0.25, their walls at x = −1/k, and the composite with its own wall. Right: 1500 random pairs all lie on the diagonal, so the composite's dial is exactly the content-weighted mean of the two dials](figures/gd1_the_dial_is_a_mean.png)
 
-This is the law's own answer to "how does the geometry change when the content changes": content written from one dial
+This is the operation's own answer to "how does the geometry change when the content changes": content written from one dial
 into another pulls the dial toward its own, in proportion to how much it puts in. Nothing was added to get it.
 
 ### Try 2: what may a dial rule look like at all? (D2)
@@ -141,7 +141,7 @@ Then the disappointment, which is also the clearest thing on this page. The slop
 slopes, always, whatever the dials. So the slope field of this log obeys the 4.4.20 lift log by itself, without ever
 looking at an intercept or a dial. Checked: same slopes, two different intercept seeds, and the slopes agree at every
 one of 80 rows while the dials differ (figure gd2, C). It holds for the one-sided rule and for a rule with a mass term
-too, and for any rule made only of the law's compositions and undos, because "slope of a composite = product of slopes"
+too, and for any rule made only of the operation's compositions and undos, because "slope of a composite = product of slopes"
 is true of all of them.
 
 ![Left: the climb runs alone and drags the dial; the dial never feeds back. Right: the reversal test for the two write rules](figures/gd3_one_way_and_the_mirror.png)
@@ -152,8 +152,8 @@ So the picture is one-way:
 - **the values (intercepts)** ride on it: their update is linear, with coefficients set by the slopes;
 - **the dial** k = (m − 1)/b is their ratio, so it is driven by both and drives neither.
 
-In general relativity the geometry pushes back on the matter. Here it doesn't. **This is a bound on the law:** a dial
-written by the law's own compositions can follow the dynamics but can never steer them. To get the push back, a rule has
+In general relativity the geometry pushes back on the matter. Here it doesn't. **This is a bound on the operation:** a dial
+written by the operation's own compositions can follow the dynamics but can never steer them. To get the push back, a rule has
 to use something that is not a composition, for instance read a dial off one cell and use it as a number in another.
 That is a new ingredient, a way of comparing dials at different places, which is what a connection is in geometry. We did
 not add one this round.
@@ -204,14 +204,14 @@ uneven memory ([4.4.21](../4_4_21__written-edge/)).
 
 ## What this means
 
-Brennan wanted one rule that holds both the geometry and the dynamics. **The law gives it, without anything added:**
+Brennan wanted one rule that holds both the geometry and the dynamics. **The operation gives it, without anything added:**
 write the log on whole maps and the dial is part of what is written. It is undoable, local, deterministic, flat where the
 climb is undone, curved where it isn't, and it reduces to the plain law and the wave log when the content brings in no
 other dial. That explains something it wasn't built for: why the plain law has a fixed dial at all (try 1: content
 from one dial can only pull toward that dial, so a log that starts on one dial stays there).
 
 **But the dynamics drive the geometry and not the reverse.** That is a bound, not a failure of this toy: no rule made of
-the law's compositions can let a one-number dial steer the climb. Getting general relativity's two-way coupling needs
+the operation's compositions can let a one-number dial steer the climb. Getting general relativity's two-way coupling needs
 either a way to compare dials across places (a connection) or a dial per pair of directions (a metric), and the second
 is where the gravity pages already point.
 
@@ -228,7 +228,7 @@ shows exactly which piece (the determinant) would still be one-way.
    to run alone; does the rest give two-way coupling between geometry and content, and does anything like Einstein's
    equation's structure show up? Untried.
 2. **A connection.** *(Tried on [4.4.23](../4_4_23__two-way-dial/): carrying values between dials gives push-back, and no arrow.)* A rule that reads a neighbour's dial and uses it as a number (comparing dials across places) can push
-   back on the climb. Which such rule, if any, the law singles out is open; any choice is new input.
+   back on the climb. Which such rule, if any, the operation singles out is open; any choice is new input.
 3. **Lean, the rest.** D1, D3, D5 and D9 are proved (Dec 1). Still open in Lean: the climb running alone for *every*
    rule made of compositions and undos (proved for the page's write; the induction over all words is not written out),
    and the one-sided rule's need for a mirror (one counterexample, checked as D9).
@@ -255,11 +255,11 @@ shows exactly which piece (the determinant) would still be one-way.
 | Claim | Status | Where |
 |---|---|---|
 | Every map y = mx + b with b ≠ 0 lies on one dial k = (m − 1)/b; a composite's fixed point is a weighted mean of the fixed points | known (affine maps of the line; 0.7, 1.5.5) | D1 |
-| The dial form: composite dial = content-weighted mean of dials, w1 = m2·a1, w2 = a2 | known math, written in the law's terms here | D1 |
+| The dial form: composite dial = content-weighted mean of dials, w1 = m2·a1, w2 = a2 | known math, written in the operation's terms here | D1 |
 | Slope is a homomorphism of the affine group, so any word log has an autonomous slope log | known (textbook group theory) | D5 |
 | Reversible second-order cellular automata | known (Fredkin; Toffoli and Margolus 1987) | D4 |
 | A one-number dial gives at most scalar (Nordström) gravity | known, shown on 4.2.2 | try 5 |
-| The written dial as "geometry written by the log"; the one-way bound on the law; flat exactly where the climb is undone; time reversal paired with a mirror once dials vary | **ours**; D1, D3, D5, D9 proved in Lean, the rest checked here (claim C30) | D3 to D9 |
+| The written dial as "geometry written by the log"; the one-way bound on the operation; flat exactly where the climb is undone; time reversal paired with a mirror once dials vary | **ours**; D1, D3, D5, D9 proved in Lean, the rest checked here (claim C30) | D3 to D9 |
 
 ## Sources
 

@@ -1,21 +1,21 @@
-# The Mandelbrot set through the law: two dials per step (Nov 30, 2026)
+# The Mandelbrot set through the operation: two dials per step (Nov 30, 2026)
 
-**Tree [1.5.5.1-O](../../../../docs/TREE.md)** · open · 1 Dials › 1.5 Size r, zoom and fractal dials › 1.5.5 Fractals through the law · round 2 of [1.5.5](../README.md) · also at 1.6 (chaos) · names: [collisions](../../../../docs/NAMING-COLLISIONS.md)
+**Tree [1.5.5.1-O](../../../../docs/TREE.md)** · open · 1 Dials › 1.5 Size r, zoom and fractal dials › 1.5.5 Fractals through the operation · round 2 of [1.5.5](../README.md) · also at 1.6 (chaos) · names: [collisions](../../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, after round 1: "Back on Mandelbrot, I think the law should expand its scope to be able to explain
-Mandelbrot." Round 1 (Step 5 of [1.5.5](../README.md#step-5-escape-time-fractals-mandelbrot)) found that the law's
+Mandelbrot." Round 1 (Step 5 of [1.5.5](../README.md#step-5-escape-time-fractals-mandelbrot)) found that the operation's
 straight-line maps can't build the set, and that "compose with yourself, then shift, starting at the wall" does. This
-round makes that a proper move of the law and asks how much of the set it then explains, and where it stops.
+round makes that a proper move of the operation and asks how much of the set it then explains, and where it stops.
 
 ## Result first
 
-**The law explains the Mandelbrot set once a step may use two dials: self-compose at dial k, then shift at dial k′.**
+**The operation explains the Mandelbrot set once a step may use two dials: self-compose at dial k, then shift at dial k′.**
 In the chart u = (1 + k′s)(1 + k·x) that step is exactly u ↦ u² + c, with
 
 > **c = (k − k′) · s · (1 + k′s).**
 
 With one dial for both moves (k′ = k), c = 0 for every shift and there is no fractal. So the fractal is made by the
-*difference* of two dials. Read through the law, the set's parts become:
+*difference* of two dials. Read through the operation, the set's parts become:
 
 - **the wall is the critical point**, and the orbit that starts there decides everything;
 - **a bulb's centre** is a shift where the wall's orbit comes back to the wall after p steps (1, 1, 3, 6, 15, 27 centres
@@ -25,10 +25,10 @@ With one dial for both moves (k′ = k), c = 0 for every shift and there is no f
   does.
 
 What stays outside: the fine structure of the boundary (dimension 2, Shishikura; whether it is locally connected is
-the open MLC conjecture). The law reads the boundary but makes it no simpler. Every fact about the set here is known
+the open MLC conjecture). The operation reads the boundary but makes it no simpler. Every fact about the set here is known
 mathematics (Douady and Hubbard); what is ours is the two-dial step, the formula for c, and the readings.
 
-![The Mandelbrot set with its bulbs and centres read through the law](figures/1-bulbs-and-centres.png)
+![The Mandelbrot set with its bulbs and centres read through the operation](figures/1-bulbs-and-centres.png)
 
 *Figure 1. The set in the c-plane. Blue: the main cardioid, where |2·lift| = 1 at the fixed point. Orange: the
 period-2 disk, where the composed slope 4(c + 1) has size 1. Dots: shifts where the wall comes back to itself after
@@ -36,7 +36,7 @@ p = 1 to 6 steps.*
 
 ## How we got here
 
-1. Round 1's step "then shift" was a shift by plain addition. Plain addition is the law at dial 0, so round 1 already
+1. Round 1's step "then shift" was a shift by plain addition. Plain addition is the operation at dial 0, so round 1 already
    used two dials (k and 0) without saying so.
 2. So we let the shift have its own dial k′ and worked the step out symbolically (M1).
 3. One dial for both moves gives nothing (M2), plain addition gives round 1 back (M3).
@@ -71,7 +71,7 @@ the k-wall is starting it at u = 0, which is exactly the standard Mandelbrot orb
 s = −1/(2k′) (white ×), so the picture is two copies of the Mandelbrot set joined there; s = 0 and the k′-wall s = −1/k′
 (stars) both land on the main cardioid's centre. Right: k′ = k. Every shift stays bounded and nothing is drawn.*
 
-Check M6 runs the law's own step and the standard u² + c side by side on 3,000 random shifts; in the saved run they agree on
+Check M6 runs the operation's own step and the standard u² + c side by side on 3,000 random shifts; in the saved run they agree on
 every one (the check allows 0.2% disagreement, for shifts so near the boundary that 60 steps can't decide).
 
 ## Step 3. Centres: the wall comes back to the wall
@@ -103,13 +103,13 @@ Mandelbrot set reads as **the shifts for which the orbit from the k-wall never r
 
 The boundary has Hausdorff dimension 2 (Shishikura 1998), and whether it is locally connected (MLC) is open. The
 two-dial reading turns every question about the set into the same question about u² + c, so it gives no new grip on
-the boundary. We kept this as a bound: the law explains the set's skeleton (centres, bulbs, escape), not its edge.
+the boundary. We kept this as a bound: the operation explains the set's skeleton (centres, bulbs, escape), not its edge.
 
-## Sharpening the law (proposed)
+## Sharpening the operation (proposed)
 
-Round 1 said the law's moves are compositions at one dial. This round says: **let each move in a step carry its own
+Round 1 said the operation's moves are compositions at one dial. This round says: **let each move in a step carry its own
 dial.** That is enough for the Mandelbrot set, and one dial per step is provably not (M2). The parameter that makes the
-fractal is the dial difference k − k′. It is a small widening (the law itself is unchanged; only a step may mix dials),
+fractal is the dial difference k − k′. It is a small widening (the operation itself is unchanged; only a step may mix dials),
 and it matches round 1's other finding that a different dial per map gives the straight-line fractals.
 
 ## Open

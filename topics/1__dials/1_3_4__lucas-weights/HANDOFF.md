@@ -16,8 +16,8 @@ A rank-m cube corner gets weight Uₘ on top and −d·U_(m−1) on the bottom.
 
 ## Why it's true (the whole proof)
 
-1. Adding a in the law is the Möbius map with matrix I + a·N, where N = [[k, 1], [−d, 0]] (trace k, det d). All these matrices commute.
-2. Equivalently, the law is the circle operation (called mult-add before 1.0) in the number system ε² = kε − d: (1 + aε)(1 + bε) = (1 − d·ab)·(1 + F(a, b)·ε).
+1. Adding a in the axioms is the Möbius map with matrix I + a·N, where N = [[k, 1], [−d, 0]] (trace k, det d). All these matrices commute.
+2. Equivalently, the operation is the circle operation (called mult-add before 1.0) in the number system ε² = kε − d: (1 + aε)(1 + bε) = (1 − d·ab)·(1 + F(a, b)·ε).
 3. So a chain is ∏(I + aᵢN) = Σ eₘ Nᵐ (Vieta: one term per cube corner).
 4. Cayley–Hamilton: Nᵐ = Uₘ·N − d·U_(m−1)·I (classical; e.g. Greene, "Lucas sequences and traces of matrix products").
 5. Reading off the slope (apply the matrix to 0) gives the formula.
@@ -40,7 +40,7 @@ With equal entries this reduces to the library's existing `Patterns.iter_lucas` 
 
 Three regions, split by the parabola k² = 4d:
 - **Inside (d > k²/4), elliptic:** weights oscillate like Chebyshev U (rotations). Layer n goes silent (Uₙ = 0) when d = 1, k = 2cos(πj/n): (0,1) n=2, (1,1) n=3, (√2,1) n=4, (golden φ,1) n=5 (matches `Patterns.lucas_five_golden`).
-- **On the parabola, parabolic:** Uₘ = m·(k/2)^(m−1), like a derivative; the law is conjugate to plain addition.
+- **On the parabola, parabolic:** Uₘ = m·(k/2)^(m−1), like a derivative; the operation is conjugate to plain addition.
 - **Outside, hyperbolic:** weights grow like (larger root)^m; law conjugate to multiplication. All d < 0 is hyperbolic.
 - **d = 0 line:** Uₘ = k^(m−1), the single-dial circle operation.
 
@@ -62,7 +62,7 @@ Named points, U₁..U₈ (checked, `checks_output.txt`):
 
 ## Checks
 
-`checks.py` (sympy): 16 symbolic checks pass. Corner formula for chains of 1–5 fully symbolic in k, d, xᵢ; the pair recursion equals the law; Nᵐ = UₘN − dU_(m−1)I for m = 1..10; the named-point table.
+`checks.py` (sympy): 16 symbolic checks pass. Corner formula for chains of 1–5 fully symbolic in k, d, xᵢ; the pair recursion equals the operation; Nᵐ = UₘN − dU_(m−1)I for m = 1..10; the named-point table.
 
 ## Lean: planned, not written
 

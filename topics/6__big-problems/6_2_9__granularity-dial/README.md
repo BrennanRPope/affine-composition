@@ -14,7 +14,7 @@ minute later he tied it to the vortex charts of [6.2.8](../6_2_8__viscous-pins/R
 larger systems ... there's an event that will be tracked that then tells the system to see that there's a new
 coordinate system in play." Later on the same call he changed direction: "I really hate the Switch idea", he liked a
 renormalization-style flow better, wanted it to be "math, a rule, not a computer program", and agreed to build the
-dial on Marie Farge and Kai Schneider's wavelet split, crediting them, while still reworking the problem in the law's
+dial on Marie Farge and Kai Schneider's wavelet split, crediting them, while still reworking the problem in the operation's
 own terms to look for "other little neat finds".
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **30 of 30 pass** in about half a second
@@ -32,13 +32,13 @@ Plain names, as on 6.2.8: a law element acts as y = m·x + b with **slope m = 1 
 ## Result first
 
 **The graphics fluid is Navier–Stokes with the grain turned up, and the grain is a viscosity: the graphics run is the
-real equations at ν + C·U·h, with C between 0.17 and 0.33. In the law's letters the grain turns the lens dial
-k* = −1/(2(ν + C·U·h)) toward 0, and with no viscosity at all the law's wall sits at about four tenths of a pixel.**
+real equations at ν + C·U·h, with C between 0.17 and 0.33. In the operation's letters the grain turns the lens dial
+k* = −1/(2(ν + C·U·h)) toward 0, and with no viscosity at all the operation's wall sits at about four tenths of a pixel.**
 
 1. **The bridge, step by step (figure 1).** Stam's four steps (add force, trace back and read between grid points, an
    implicit diffusion solve, project out the divergence) are the four terms of Navier–Stokes. Only the read between
    grid points adds anything: on a parabola it overshoots by exactly a(1 − a)h²·c (Lean), which is one small step of
-   heat flow. Those steps pile up by plain adding (the law at k = 0; Lean), so the grain acts as a viscosity.
+   heat flow. Those steps pile up by plain adding (the operation at k = 0; Lean), so the grain acts as a viscosity.
 2. **Exact on Burgers.** Every coarse graphics run of Burgers (32 to 512 cells, ν = 0, 0.02 and 0.05) is the exact
    Cole–Hopf solution at some larger ν_eff to within 1.1% (figure 2), and ν_eff − ν grows like h^p with p = 0.91 to 1.11.
 3. **Close in 2D, but one number is not enough.** On a rolling-up shear layer, each graphics run matches Navier–Stokes
@@ -57,7 +57,7 @@ k* = −1/(2(ν + C·U·h)) toward 0, and with no viscosity at all the law's wal
    graphics runs come back only to within 26 to 40% (figure 6). Each setting of the dial is exactly as irreversible as
    what it throws away.
 
-**Does this open a lead?** A modest one, for the law rather than for the Navier–Stokes problem. The finds that are ours
+**Does this open a lead?** A modest one, for the operation rather than for the Navier–Stokes problem. The finds that are ours
 are small and checked: the grain read as a turn of the lens dial with the wall at the pixel, the split of the graphics
 error into "what the grid can hold" and "what the grain piles up in time" (3 to 17 times larger), and a clean
 measured link between what each setting of the dial discards and how far it fails to run backwards, which is the
@@ -95,12 +95,12 @@ foot of the characteristic exactly (iterating x_d = x − Δt·u(x_d), which Bur
 straight) brings it closer at large time steps but not all the way. So the grain's viscosity is "interpolation plus the
 one-step trace", and neither piece alone accounts for it. We kept the measured C and did not chase the rest.
 
-**The law's reading (figure 4).** Through the lens the graphics run is exact Burgers at k* = −1/(2ν_eff), so turning the
+**The operation's reading (figure 4).** Through the lens the graphics run is exact Burgers at k* = −1/(2ν_eff), so turning the
 grain coarser turns the lens dial toward 0: from the true equations' setting −1/(2ν) at fine grain toward k* = 0, where
-the law is plain adding and the lens is pure heat flow. With ν = 0 there is no true setting left, and the wall
-−1/k* = 2ν_eff sits at 0.34 to 0.46 of a cell: **in the graphics fluid, the law's wall is the pixel.**
+the operation is plain adding and the lens is pure heat flow. With ν = 0 there is no true setting left, and the wall
+−1/k* = 2ν_eff sits at 0.34 to 0.46 of a cell: **in the graphics fluid, the operation's wall is the pixel.**
 
-![The law's dial](figures/4-the-law-dial.png)
+![The operation's dial](figures/4-the-law-dial.png)
 
 ## 3. Second pass: in 2D the grain is a viscosity plus more
 
@@ -134,7 +134,7 @@ restores the budget and loses the shape, which is one more reason to drop switch
 
 ## 4. The trigger idea, and why it was set aside
 
-The first plan followed Brennan's chart remark: find an event the law can see that opens a new chart. There is a clean
+The first plan followed Brennan's chart remark: find an event the operation can see that opens a new chart. There is a clean
 one. At every point the flow's one-step map is affine, y = m·x + b with m = I + Δt·∇u. When det ∇u > 0 its slopes are
 complex, a turn about a pin of its own (a chart, as on 6.2.8); when det ∇u < 0 they are real, a saddle with no pin. The
 sign of det ∇u is the Okubo–Weiss criterion (Okubo 1970, Weiss 1991), so "a chart is born" would be "a patch where the
@@ -191,12 +191,12 @@ back. So whatever a dial setting fails to bring back is what that setting lost.
 
 The order is the order of what each setting throws away. This is the reading the repo already holds as a hypothesis
 ([C25](../../../docs/CLAIMS.md), [4.4.19](../../4__gravity/4_4__time-study/4_4_19__append-only-log/)): nothing is lost
-by the law itself, and time's arrow is how hard the scattered record is to read back. Here the scattered record is
+by the operation itself, and time's arrow is how hard the scattered record is to read back. Here the scattered record is
 exactly what the grain drops. It is a measured illustration, not a proof of C25.
 
-## 7. What the law adds, and what it doesn't
+## 7. What the operation adds, and what it doesn't
 
-Brennan asked for the problem reworked in the law's terms, to see what small finds it turns up. What it adds:
+Brennan asked for the problem reworked in the operation's terms, to see what small finds it turns up. What it adds:
 
 - **The grain is a turn of the dial.** On Burgers, exactly: k* = −1/(2(ν + C·U·h)), and the wall is the pixel at ν = 0.
 - **Spreads compose at k = 0, losses at k = −1** (Lean): each read between grid points adds a spread a(1 − a)h² (two

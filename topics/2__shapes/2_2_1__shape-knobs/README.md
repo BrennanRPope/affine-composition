@@ -2,11 +2,11 @@
 
 **Tree [2.2.1-O](../../../docs/TREE.md)** · open · 2 Shapes › 2.2 Shape knobs and shape dials
 
-*Nov 29 2026. Not versioned, not proved in Lean. Asked for by Brennan on a call: "I do want one system that reaches all of these shapes... All the useful shapes we can think of. Not all of the shapes we can think of", and "cube hypercube was useful... all the conic sections, that we tried to bake in... all the angular shapes." He framed the shapes the framework already uses as a design principle, not as a test, so this page is a map of where the knobs reach, not a score. Checks: `checks.py` → `checks_output.txt` (**9 / 9 pass**, under a second), numbers in `results.json`, K3's grid in `k3_form.npy`. Pictures: `figures.py` → `figures/f6`, `f7`. Follows on from [the sphere-to-doughnut dial](../2_2_6__sphere-to-torus-dial/README.md). Followed by [the law reaches the shapes the knobs missed](../2_2_3__law-reaches-shapes/README.md), which reaches Q⁵, K3 and the exotic 7-spheres and folds these five knobs into four.*
+*Nov 29 2026. Not versioned, not proved in Lean. Asked for by Brennan on a call: "I do want one system that reaches all of these shapes... All the useful shapes we can think of. Not all of the shapes we can think of", and "cube hypercube was useful... all the conic sections, that we tried to bake in... all the angular shapes." He framed the shapes the framework already uses as a design principle, not as a test, so this page is a map of where the knobs reach, not a score. Checks: `checks.py` → `checks_output.txt` (**9 / 9 pass**, under a second), numbers in `results.json`, K3's grid in `k3_form.npy`. Pictures: `figures.py` → `figures/f6`, `f7`. Follows on from [the sphere-to-doughnut dial](../2_2_6__sphere-to-torus-dial/README.md). Followed by [the operation reaches the shapes the knobs missed](../2_2_3__law-reaches-shapes/README.md), which reaches Q⁵, K3 and the exotic 7-spheres and folds these five knobs into four.*
 
 ## The answer first
 
-**Three knobs (two rungs plus the pinch) aren't enough, but one system does cover the useful shapes: five topological knobs, combined by the law a + b + k·ab, plus the geometry dials the repo already has.** It runs out only where what makes a shape itself is a whole list or grid of numbers (the quadric Q⁵, the K3 surface) or smoothness data (exotic spheres), and no finite set of knobs can ever cover every 4D shape.
+**Three knobs (two rungs plus the pinch) aren't enough, but one system does cover the useful shapes: five topological knobs, combined by the operation a + b + k·ab, plus the geometry dials the repo already has.** It runs out only where what makes a shape itself is a whole list or grid of numbers (the quadric Q⁵, the K3 surface) or smoothness data (exotic spheres), and no finite set of knobs can ever cover every 4D shape.
 
 The five knobs, and what each one does:
 
@@ -16,13 +16,13 @@ The five knobs, and what each one does:
 4. **Gluing twist e.** How many times each circle winds as you go once round the base when you glue. On circles over a sphere it gives S¹×S² (e = 0), S³ (e = 1), real projective 3-space (e = 2) and the lens spaces, all with Euler number 0 (f7 B, S5). Gluing a ball on with twist 1 gives CP², and stacking five such steps gives CP⁵; with quaternions it gives HP². The dodecahedron glued with a screw angle (shape-dials §8.2) is the same knob as an angle: 36° gives Poincaré's space, 180° gives real projective 3-space.
 5. **Cone angles, one per point.** Gives the football and the teardrop (orbifolds). The pinch of knob 2 is the same thing as two equal cone angles (S9).
 
-**The law is the combining rule, not a knob.** Two shapes multiplied have reduced Euler numbers that combine as a + b + ab (S2). The cube family is segments multiplied this way: (2 + x)ⁿ gives the n-cube's corners, edges and faces (S3).
+**The operation is the combining rule, not a knob.** Two shapes multiplied have reduced Euler numbers that combine as a + b + ab (S2). The cube family is segments multiplied this way: (2 + x)ⁿ gives the n-cube's corners, edges and faces (S3).
 
 **The geometry dials the repo already has stay as they are.** The plane dial (k, d) gives the exact conics; the corner dial p and the family pick give the simplex, cube, cross-polytope, dodecahedron and the 4D polytopes. Topology can't see those differences (every solid polytope is one ball; every conic, with its points at infinity, is one circle), so the geometry dials are needed on top, not replaced.
 
-**How the shapes you named come out.** Of the 43 useful shapes listed, 39 are built by the knobs. One (the quadric Q⁵, from the forces work) gets the right cells and Euler number, but its gluing needs a list of twists, one per step, where CP⁵ needs only a single repeated 1. Three sit outside: K3, the exotic 7-spheres, and "every closed 4D shape". The cubes, hypercubes, conics and angular shapes all fall inside, with the rungs, the law and the existing geometry dials doing the work (f6).
+**How the shapes you named come out.** Of the 43 useful shapes listed, 39 are built by the knobs. One (the quadric Q⁵, from the forces work) gets the right cells and Euler number, but its gluing needs a list of twists, one per step, where CP⁵ needs only a single repeated 1. Three sit outside: K3, the exotic 7-spheres, and "every closed 4D shape". The cubes, hypercubes, conics and angular shapes all fall inside, with the rungs, the operation and the existing geometry dials doing the work (f6).
 
-**Does this open a lead? A modest one.** It is a useful organising picture: the shapes the framework already uses need only five topological settings on top of what the repo has, and the law sits naturally as the rule that combines them. Every knob is known mathematics (products, genus, non-orientable surfaces, Hopf and lens gluings, orbifolds), so the new part is the choice of which knobs and the check that they cover this list. Two pieces would make it stronger: building the holes knob between whole values, and seeing whether the gluing twist can be a list without losing the "one dial" feel.
+**Does this open a lead? A modest one.** It is a useful organising picture: the shapes the framework already uses need only five topological settings on top of what the repo has, and the operation sits naturally as the rule that combines them. Every knob is known mathematics (products, genus, non-orientable surfaces, Hopf and lens gluings, orbifolds), so the new part is the choice of which knobs and the check that they cover this list. Two pieces would make it stronger: building the holes knob between whole values, and seeing whether the gluing twist can be a list without losing the "one dial" feel.
 
 ![f6](figures/f6_shape_map.png)
 
@@ -37,7 +37,7 @@ The five knobs, and what each one does:
 | | What it checks | Result |
 |---|---|---|
 | S1 | The engine's Euler number equals the textbook value for every listed shape | 43 shapes, 0 mismatches |
-| S2 | Products obey the law; a = χ − 1 at k = +1 is the repo's 1 − χ at k = −1 (Lean `one_sub_chi_mul`) with mirror signs | pass |
+| S2 | Products obey the operation; a = χ − 1 at k = +1 is the repo's 1 − χ at k = −1 (Lean `one_sub_chi_mul`) with mirror signs | pass |
 | S3 | (2 + x)ⁿ gives the n-cube's face counts | n = 3, 4, 5 |
 | S4 | Holes knob: whole w gives the w-hole surface; 0 to 1 is the pinch | χ = 2 − 2w |
 | S5 | Gluing twist e changes the shape at fixed χ = 0 | loop group Z/e |
@@ -49,7 +49,7 @@ The five knobs, and what each one does:
 ## Already known vs new here
 
 - **Already known:** the Künneth formula (products), genus and non-orientable surfaces, the Hopf fibration and lens spaces, Macdonald's formula for symmetric products (CP^m = Sym^m S²), Gauss–Bonnet with cone points and orbifold Euler numbers, the K3 intersection form −E8 ⊕ −E8 ⊕ 3H, Kervaire–Milnor's exotic spheres, Markov 1958 (4D shapes can't be told apart by any algorithm).
-- **New here:** picking these five knobs as one system, reading the law as the rule that combines them, tying the pinch knob to cone angles, and checking the list of shapes the framework uses against it.
+- **New here:** picking these five knobs as one system, reading the operation as the rule that combines them, tying the pinch knob to cone angles, and checking the list of shapes the framework uses against it.
 
 ## Limits
 

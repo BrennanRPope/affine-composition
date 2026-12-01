@@ -548,7 +548,7 @@ Times are in thousandths. Luo and Hou: 3.5056.
   unit (C45).
 - **The contrast with the box.** On Taylor–Green in the box, the same fits gave powers of 20 to 40, which can't be told
   apart from a steady shrink, and the step ratio was 0.98–1.14. Here the power is 2.5 and the grids close in.
-- **Why we read 2% early:** our grids give out at t ≈ 0.0031, before the last stage that Luo and Hou followed. The law
+- **Why we read 2% early:** our grids give out at t ≈ 0.0031, before the last stage that Luo and Hou followed. The operation
   may steepen in that last stretch, so our blow-up time is an estimate from earlier on.
 
 **The dial with a wall (ours, [`wall_dial.py`](wall_dial.py); figure 18).**

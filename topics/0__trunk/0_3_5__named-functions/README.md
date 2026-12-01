@@ -1,6 +1,6 @@
 # Named functions: the hypernatural pair, what each shape carries, and the names that already exist
 
-**Tree [0.3.5-O](../../../docs/TREE.md)** · open · 0 Trunk: the law › 0.3 Constants out of the law
+**Tree [0.3.5-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.3 Constants out of the operation
 
 > **Names:** some words or symbols on this page (fused, rung, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -12,7 +12,7 @@ Page: "Hypernatural functions", [page/index.html](page/index.html) (artifact 916
 
 ## The answers
 
-**1. Does the hypernatural logarithm exist on other shapes? Yes, on every conic of the plane dial except one point, and not as a new function on the ℓp shapes.** The cube was where we found it, but nothing in it needs the cube. It needs one thing: a composition law with a generator that touches the identity at the law's zero. Every such law has its own rung ladder and its own hypernatural logarithm.
+**1. Does the hypernatural logarithm exist on other shapes? Yes, on every conic of the plane dial except one point, and not as a new function on the ℓp shapes.** The cube was where we found it, but nothing in it needs the cube. It needs one thing: a composition law with a generator that touches the identity at the operation's zero. Every such law has its own rung ladder and its own hypernatural logarithm.
 
 - **Cube (k = 1):** the original.
 - **Simplex shares (k = −1, stick-breaking):** the same function, its other half (X < 1). The two halves meet at X = 1 with slope 1 and bend −s.
@@ -37,10 +37,10 @@ Page: "Hypernatural functions", [page/index.html](page/index.html) (artifact 916
 
 A law a ⋆ b with a generator G (Aczél 1948): a ⋆ b = G(G⁻¹a + G⁻¹b), with G(0) = 0. If G also touches the identity there (G(x) = x + c·x^m + …, m ≥ 2), then G can be iterated a real number of times by regular iteration at that parabolic point (Szekeres 1958, Écalle), and
 
-- rung s of the law is (Gˢ)₊(+): rung 0 is +, rung 1 is the law itself, rung 2 is the next climb;
-- the law's hypernatural logarithm at height s is G⁻ˢ (read through the lift for the cube: ln⁽ˢ⁾(X) = E⁻ˢ(X − 1)).
+- rung s of the operation is (Gˢ)₊(+): rung 0 is +, rung 1 is the operation itself, rung 2 is the next climb;
+- the operation's hypernatural logarithm at height s is G⁻ˢ (read through the lift for the cube: ln⁽ˢ⁾(X) = E⁻ˢ(X − 1)).
 
-At height 1 it is always the law's own logarithm. So the cube's ln⁽ˢ⁾ is one instance: G = E = eˣ − 1, the exponential of ∘₁.
+At height 1 it is always the operation's own logarithm. So the cube's ln⁽ˢ⁾ is one instance: G = E = eˣ − 1, the exponential of ∘₁.
 
 ![Shapes](figures/fig2-shapes.png)
 

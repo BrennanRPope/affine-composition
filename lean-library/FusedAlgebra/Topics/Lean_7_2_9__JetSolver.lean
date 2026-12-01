@@ -16,11 +16,11 @@
        multiplication, so the jet ring is two copies of the number line side by side.
     3. The discrete product rule (`product_rule_step`): one step of f·g grows by
        f·Δg + g·Δf + Δf·Δg, the rectangle and its corner.
-    4. The law (`rates_by_law`): stepping by relative rates r and s multiplies the values, and
+    4. The operation (`rates_by_law`): stepping by relative rates r and s multiplies the values, and
        the product steps by the relative rate r ∘ₖ s = r + s + k·r·s.
     5. The steps of an equation y' = λy (over a field):
-       - the implicit step's slope is the lift of the law's inverse (`backward_is_law_inverse`),
-         and the law's inverse undoes the law (`law_inv_cancel`) away from the wall;
+       - the implicit step's slope is the lift of the operation's inverse (`backward_is_law_inverse`),
+         and the operation's inverse undoes the operation (`law_inv_cancel`) away from the wall;
        - the explicit step is not undone by running time backwards (`forward_reversed`), the
          symmetric step is (`symmetric_reversed`).
 
@@ -57,7 +57,7 @@ theorem product_rule_step (f0 f1 g0 g1 : R) :
     f1 * g1 - f0 * g0 = f0 * (g1 - g0) + g0 * (f1 - f0) + (f1 - f0) * (g1 - g0) := by
   grind
 
-/-- Relative rates on one step combine by the law: if f steps by rate r and g by rate s, then
+/-- Relative rates on one step combine by the operation: if f steps by rate r and g by rate s, then
     f·g steps by rate r ∘ₖ s. -/
 theorem rates_by_law (k f g r s : R) :
     (f + k * (r * f)) * (g + k * (s * g)) = f * g + k * (circK k r s * (f * g)) := by
@@ -73,16 +73,16 @@ end Ring
 section Field
 variable {K : Type} [Field K]
 
-/-- The law's inverse with dial k (Brennan's div-minus): −a/(1 + k·a). -/
+/-- The operation's inverse with dial k (Brennan's div-minus): −a/(1 + k·a). -/
 def lawInv (k a : K) : K := -a / (1 + k * a)
 
-/-- The law's inverse undoes the law, everywhere off the wall 1 + k·a = 0. -/
+/-- The operation's inverse undoes the operation, everywhere off the wall 1 + k·a = 0. -/
 theorem law_inv_cancel (k a : K) (h : 1 + k * a ≠ 0) : circK k a (lawInv k a) = 0 := by
   unfold circK lawInv
   grind
 
 /-- The implicit (backward) step y(t) = y(t + k) − k·λ·y(t + k) has slope 1/(1 − kλ); that slope
-    is the lift of the law's inverse of −λ. -/
+    is the lift of the operation's inverse of −λ. -/
 theorem backward_is_law_inverse (k l : K) (h : 1 - k * l ≠ 0) :
     (1 + k * lawInv k (-l)) * (1 - k * l) = 1 := by
   unfold lawInv

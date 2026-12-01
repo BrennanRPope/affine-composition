@@ -8,7 +8,7 @@ Status: not checked by anyone outside this project. Brennan's picture: each cloc
 
 Gravity's clock slowdown comes out as slower winding. The same composition also gives the helix.
 
-- Take the law as it is (k = 1) and give it an imaginary argument, x = i·v. Then 1 + x∘x = (1 + iv)².
+- Take the operation as it is (k = 1) and give it an imaginary argument, x = i·v. Then 1 + x∘x = (1 + iv)².
   - Its real part, 1 − v², is the clock slowdown squared.
   - Its imaginary part over its real part, 2v/(1 − v²), is the helix's turns per loop.
 - Real time uses x = i·v. Imaginary time turns this into velocity addition and tanh u.
@@ -24,7 +24,7 @@ This also closes the gap left in ../4_5_1_3__helix-from-law/: the squared 1/γ²
 
 ## Correction to ../4_5_1_3__helix-from-law/
 
-The "added dial c" there is not new. It is the repo's d dial, from the two-dial law (x + y + kxy)/(1 − d·xy) of Coleman and McGuinness 1991 (see ../../../0__trunk/0_1_2__boolean-lattice/, ../../../action/, ../../../2__shapes/2_1_4__affine-sphere/). At k = 0 it is the landscape q of ../../4_1_2__twisted-boosts/ (d = −1 relativity, 0 Galilean, +1 rotations, on half-velocities). The write-up now calls it d. The rim speed t = tanh(u/2) found there is that project's half-velocity, and helix = t⊕t is its "half a kick, doubled". Seen this way, no extension of the law was needed: an imaginary argument does the same job.
+The "added dial c" there is not new. It is the repo's d dial, from the two-dial law (x + y + kxy)/(1 − d·xy) of Coleman and McGuinness 1991 (see ../../../0__trunk/0_1_2__boolean-lattice/, ../../../action/, ../../../2__shapes/2_1_4__affine-sphere/). At k = 0 it is the landscape q of ../../4_1_2__twisted-boosts/ (d = −1 relativity, 0 Galilean, +1 rotations, on half-velocities). The write-up now calls it d. The rim speed t = tanh(u/2) found there is that project's half-velocity, and helix = t⊕t is its "half a kick, doubled". Seen this way, no extension of the operation was needed: an imaginary argument does the same job.
 
 ## Checks (checks.py, 7/7)
 

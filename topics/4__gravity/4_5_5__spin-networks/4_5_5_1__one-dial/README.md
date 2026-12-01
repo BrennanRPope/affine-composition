@@ -19,13 +19,13 @@ core Lean, no `sorry`.
 ## The result first
 
 **A single complex dial means exactly one time direction and three space directions. Three requirements produce it.
-We already hold each of them on another page, but none follows from the law alone.**
+We already hold each of them on another page, but none follows from the axioms alone.**
 
 1. **One law per axis (the cap: three space directions or fewer).** The motions that keep one direction fixed should
-   compose by one commuting law, the way the law's values do. They are a boost along the axis and the turns about it.
+   compose by one commuting law, the way the operation's values do. They are a boost along the axis and the turns about it.
    The turns about an axis in d space directions form SO(d − 1), which commutes only when d ≤ 3. Quaternions (5 + 1)
    and octonions (9 + 1) fail.
-2. **One wall (exactly one time direction).** The law's lift 1 + k·a should fail to have an inverse at one point only,
+2. **One wall (exactly one time direction).** The operation's lift 1 + k·a should fail to have an inverse at one point only,
    as it does on the real line. A split-complex dial has a whole light cone of walls, and it is really two
    independent laws (Lean). Two or more time directions also fail the arrow of time: a timelike circle turns future
    into past. This is the same condition 0.4.4 reached through convexity and round 21 through "no time loops".
@@ -36,12 +36,12 @@ We already hold each of them on another page, but none follows from the law alon
 Only the complex numbers pass all three, and they give 3 + 1 (figure 5).
 
 **Does it open a lead?** Yes, a modest one. The question "why one dial?" turns into one sharp question: why should the
-motions that keep a direction compose by one law? That requirement is the closest of the three to the law itself. It is
-the law's own commuting, applied to geometry. It is also the only one of the three that caps space at three
+motions that keep a direction compose by one law? That requirement is the closest of the three to the operation itself. It is
+the operation's own commuting, applied to geometry. It is also the only one of the three that caps space at three
 directions, and it caps it without any appeal to quantum readouts. The 0.4.4 route needed "two systems are read from
 their parts" (local tomography) to get three; this route gets the cap from the shape of the motions around an axis.
 Requirement 2 is not new. It is the third time the repo has found "one time direction", now tied to the arrow of time
-and to the law's single wall. Requirement 3 is a lower bound that Penrose's spin networks bring with them. The honest
+and to the operation's single wall. Requirement 3 is a lower bound that Penrose's spin networks bring with them. The honest
 summary: "single" is not derived, but it is now three plain requirements, each with a geometric picture, instead of one
 unexplained fact.
 
@@ -64,8 +64,8 @@ sky by y = (αx + β)/(γx + δ)). Then look at one axis.
 Fix one direction and its opposite: the points 0 and ∞ of the sky. The motions that keep both fixed are
 z ↦ p·z·q⁻¹. Over the complex numbers that is z ↦ m·z, multiplication by one number m = e^(η + iθ). Its size
 |m| = e^η is the boost along the axis, and its angle θ is the turn about it. Composing two such motions multiplies
-the m's, and multiplying lifts *is* the law: (1 + k·a)(1 + k·b) = 1 + k·(a ∘ₖ b) (check A2). So on the complex sky,
-the symmetries of one axis are exactly the law at one complex dial, which is what 4.5.5 saw from the other side.
+the m's, and multiplying lifts *is* the operation: (1 + k·a)(1 + k·b) = 1 + k·(a ∘ₖ b) (check A2). So on the complex sky,
+the symmetries of one axis are exactly the operation at one complex dial, which is what 4.5.5 saw from the other side.
 
 ![The motions that keep one axis, on each number system](figures/1-axis-motions.png)
 
@@ -89,20 +89,20 @@ t² − z² − |w|² of a 2×2 Hermitian value:
 
 Only one row is "one dial, and it turns": complex.
 
-## Step 2. First try: does the law's grouping decide it? Only half
+## Step 2. First try: does the operation's grouping decide it? Only half
 
-The law groups: (a ∘ b) ∘ c = a ∘ (b ∘ c). With quaternion values and a quaternion dial, it doesn't. The difference
+The operation groups: (a ∘ b) ∘ c = a ∘ (b ∘ c). With quaternion values and a quaternion dial, it doesn't. The difference
 is exactly k(ka − ak)bc (check R1b, 200 random quaternions, to 5·10⁻¹⁴). It vanishes only when the dial commutes with
 everything, and the only quaternions that do are the real ones. Lean has a concrete witness: k = i, a = j and
 b = c = 1 give two answers that differ by −2j (`quat_law_not_grouped`).
 
 That looked like the answer, but it is only half of one. Grouping rules out a *quaternion dial*, but quaternion
-*values* with a real dial group perfectly well, and their spacetime is still 5 + 1. A miss, kept: the law's grouping
+*values* with a real dial group perfectly well, and their spacetime is still 5 + 1. A miss, kept: the operation's grouping
 does not cap the dimension. What caps it is the next step.
 
 ## Step 3. Requirement 1: one law per axis
 
-The law is commutative: a ∘ b = b ∘ a. If the motions that keep an axis are to compose by one law, they have to
+The operation is commutative: a ∘ b = b ∘ a. If the motions that keep an axis are to compose by one law, they have to
 commute. Those motions are a boost along the axis times the turns about it, and the turns about one axis in d space
 directions are the rotations of the d − 1 directions across it, SO(d − 1). Rotations of a plane (d − 1 = 2) commute:
 angles add. Rotations of anything bigger don't (check R1a: the largest |AB − BA| is about 10⁻¹⁶ for SO(2), 1.8 for
@@ -116,12 +116,12 @@ them give the same result in either order, so one dial covers them. Middle and r
 directions, the turns about an axis include the turns of a three-dimensional space across it, and a quarter turn A then
 B differs from B then A.*
 
-So "each axis is one law" allows at most three space directions. It rules out 5 + 1 and 9 + 1, which the law's
+So "each axis is one law" allows at most three space directions. It rules out 5 + 1 and 9 + 1, which the operation's
 grouping (step 2) did not.
 
 ## Step 4. Requirement 2: one wall, so time has an arrow
 
-On the real line the law's lift 1 + k·a loses its inverse at one point, the wall −1/k. Carry that over: the dial's
+On the real line the operation's lift 1 + k·a loses its inverse at one point, the wall −1/k. Carry that over: the dial's
 number system should have no other place where multiplying can't be undone (no zero divisors). The complex numbers and
 quaternions pass. The split-complex numbers fail: (1 + u)(1 − u) = 0, so the wall is a pair of crossing lines (check
 R2b). A split dial is then not one dial at all. In the coordinates u = x + y and v = x − y it is two plain laws running
@@ -149,7 +149,7 @@ cone, all in one piece, and the red circle stays timelike while it turns "future
 This is not new in the repo. [0.4.4 round 4](../../../0__trunk/0_4_4__law-at-levels/README.md) reached it as
 convexity ("mixing two values on the identity's side never lands on the wall") and
 [round 21](../../4_2_5__forces-as-curvature/4_2_5_17__round21/README.md) as "no closed time loops". All three are the
-same theorem about cones (Koecher, Vinberg). What this page adds is the law-side picture: the split dial is literally
+same theorem about cones (Koecher, Vinberg). What this page adds is the operation-side picture: the split dial is literally
 two laws, and its wall is a cone instead of a point.
 
 Euclidean 4 + 0, the other two-dial world from 4.5.5, fails here too. It has no time direction at all: no boost along
@@ -170,7 +170,7 @@ the turn in the dial. So requirement 3 is the lower bound that spin and quantum 
 
 *Figure 5. Each number system against the three requirements. Only the complex numbers pass all three, and their
 spacetime is 3 + 1. The footnote says where each requirement comes from and that each is a requirement we hold, not
-a theorem of the law.*
+a theorem of the operation.*
 
 Check S1 runs the sieve from the computed properties: only complex survives. Check S2 reruns 0.4.4's other route,
 "two systems are read from their parts" (9, 16, 36 parameters from the parts against 10, 16, 28 for the whole), and it
@@ -178,9 +178,9 @@ also picks complex. Two different routes land on the same number system.
 
 ## What didn't force it (kept as bounds)
 
-- **The law by itself.** Every number system above runs the law, and the law allows every signature (C23). The law
+- **The operation by itself.** Every number system above runs the operation, and the operation allows every signature (C23). The operation
   doesn't choose. The three requirements do.
-- **The law's grouping.** It rules out a quaternion dial but not quaternion values with a real dial (step 2). It
+- **The operation's grouping.** It rules out a quaternion dial but not quaternion values with a real dial (step 2). It
   doesn't cap the dimension.
 - **The k = 2 lift and the half step.** The lift 2j + 1 and the half-integer spins exist wherever SU(2) acts, in three
   space directions or more. They give requirement 3's lower bound and nothing above it.
@@ -210,18 +210,18 @@ also picks complex. Two different routes land on the same number system.
 | The motions fixing two points of the sky over C are z ↦ m·z, m ∈ C×: boost times turn (a Cartan subgroup of SL(2, C)) | Known (standard Lie theory; the little group of a null direction pair) |
 | 2×2 Hermitian values over R, C, H, O give 2 + 1, 3 + 1, 5 + 1, 9 + 1; over split-complex numbers 2 + 2 | Known: Kugo and Townsend 1983, Sudbery 1984, Baez and Huerta 2010; split case in Yaglom 1979 |
 | SO(m) is commutative only for m ≤ 2 | Known (elementary) |
-| The split-complex numbers are R ⊕ R, so a split dial is two independent laws; their zero divisors make a light-cone wall | Known as algebra (Clifford 1873, Yaglom); the law reading is in 0.4.4; the Lean identities are new here as a statement about the law |
-| The law with a quaternion dial groups only if the dial is real: (a∘b)∘c − a∘(b∘c) = k(ka − ak)bc | The identity is a one-line computation; stated for the law, new here |
+| The split-complex numbers are R ⊕ R, so a split dial is two independent laws; their zero divisors make a light-cone wall | Known as algebra (Clifford 1873, Yaglom); the operation reading is in 0.4.4; the Lean identities are new here as a statement about the operation |
+| The operation with a quaternion dial groups only if the dial is real: (a∘b)∘c − a∘(b∘c) = k(ka − ak)bc | The identity is a one-line computation; stated for the operation, new here |
 | Only one time direction lets past and future be kept apart (time orientation; convex positive cone) | Known: Koecher 1957, Vinberg 1963; Tegmark 1997 argues for one time from predictability; already in 0.4.4 and round 21 |
-| "Single complex dial" = one law per axis + one wall + a turn, and only C passes all three | New here (a reading). Each part is known math; tying them to the law's dial and to the repo's time and spin pages is ours |
+| "Single complex dial" = one law per axis + one wall + a turn, and only C passes all three | New here (a reading). Each part is known math; tying them to the operation's dial and to the repo's time and spin pages is ours |
 | Requirement 1 caps space at three directions without quantum readouts | New here as a route; it rests on a requirement we hold, not on a theorem |
 
 ## Open
 
-- **Why one law per axis?** This is the lead. If the law is how motions compose, the motions that keep a direction
-  fixed should be one law. Can that be said from inside the law, for example from the self-writing log on a line
+- **Why one law per axis?** This is the lead. If the operation is how motions compose, the motions that keep a direction
+  fixed should be one law. Can that be said from inside the axioms, for example from the self-writing log on a line
   (C28, C30), where one direction's log is the one-dimensional law? A test: write the log on a grid with more than
-  one space direction and see whether the motions that keep a row's direction act on it by the law only in three.
+  one space direction and see whether the motions that keep a row's direction act on it by the operation only in three.
 - **One wall from the log.** The append-only log (C25, a hypothesis) has one before and one after for every write.
   Does that, stated carefully, rule out a split dial directly, without going through spacetime cones?
 - **The turn from the log.** Requirement 3 comes from spin and quantum. Is there a reason in the time pages that an

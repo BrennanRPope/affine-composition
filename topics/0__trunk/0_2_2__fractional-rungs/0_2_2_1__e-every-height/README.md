@@ -1,6 +1,6 @@
 # e and the hypernatural logarithm at every rung height
 
-**Tree [0.2.2.1-S](../../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.2 The rungs (hyperoperation ladder)
+**Tree [0.2.2.1-S](../../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.2 The rungs (hyperoperation ladder)
 
 > **Names:** some words or symbols on this page (fused, rung, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 

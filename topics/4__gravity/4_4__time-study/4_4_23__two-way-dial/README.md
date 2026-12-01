@@ -1,4 +1,4 @@
-# Does a dial that pushes back give time a direction? (what general relativity says, and the law's answer)
+# Does a dial that pushes back give time a direction? (what general relativity says, and the operation's answer)
 
 **Tree [4.4.23-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · also at 0.7 (the slope-intercept view) · follows [4.4.22](../4_4_22__written-dial/), [4.4.21](../4_4_21__written-edge/) and [4.4.20](../4_4_20__grown-helix/)
 
@@ -25,15 +25,15 @@ back on the climb (T1, T4 to T7). Claim C35 in [CLAIMS.md](../../../../docs/CLAI
    matter curves space and space moves matter in both directions alike. Its arrow comes from outside the equations, from
    the universe *starting* smooth (the Past Hypothesis; Penrose's Weyl curvature hypothesis), after which gravity's
    clumping makes structure grow.
-2. **The law can have the two-way coupling.** The simplest version needs nothing new but a choice of how a value is
-   carried between dials: carry the value, not the slope. Then the rule is the law twice, with value and dial trading
+2. **The operation can have the two-way coupling.** The simplest version needs nothing new but a choice of how a value is
+   carried between dials: carry the value, not the slope. Then the rule is the operation twice, with value and dial trading
    places: the content is composed on the geometry's dial, and the geometry is composed on the content's value as the
    dial. The dial now steers the climb (proved), every write undoes (proved), and one dial in gives back the plain law
    and the wave log of 4.4.20 (proved).
 3. **It has no arrow, more plainly than 4.4.22.** The rule is its own time reverse: the record read backward obeys the
    same rule with nothing undone and nothing mirrored (proved). Two-way coupling doesn't add a direction; it removes the
    mirror that 4.4.22 needed.
-4. **The law doesn't copy general relativity's way out either.** Started smooth, the two-way log does not clump: at first
+4. **The operation doesn't copy general relativity's way out either.** Started smooth, the two-way log does not clump: at first
    order the content and the dial are two free waves that ignore each other, and in runs the dial's ripples grow by the
    same amount with or without content (checked). So even the "start smooth" route gives no arrow from this rule.
 
@@ -47,11 +47,11 @@ On a call, after [4.4.22](../4_4_22__written-dial/) showed that a dial written b
 the dial, the dial never pushes back, and no arrow appears), Brennan asked whether the evolving dial gives time a
 direction, then: "can we look at general relativity for that answer?" General relativity is the obvious place to look:
 its geometry is not a fixed stage, it is moved by matter and moves matter in turn ("matter tells space how to curve,
-space tells matter how to move", in Wheeler's line). If anything in the law should produce an arrow from coupling, a
+space tells matter how to move", in Wheeler's line). If anything in the axioms should produce an arrow from coupling, a
 two-way dial should.
 
 The test, set before starting: (1) how does general relativity get its arrow; (2) give the dial a push back on the climb
-in the simplest way the law allows; (3) does a direction appear, is everything still undoable, and do the old results
+in the simplest way the operation allows; (3) does a direction appear, is everything still undoable, and do the old results
 return when the dial is fixed? Report a no plainly.
 
 ## Step 1: where general relativity's arrow comes from
@@ -75,14 +75,14 @@ This is known physics; the page only points to it.
   J. Barbour, T. Koslowski and F. Mercati, "Identification of a gravitational arrow of time", PRL 113, 181101, 2014, the
   Janus point, already on this repo's call notes).
 
-So general relativity's lesson for the law is two-fold: two-way coupling alone gives no arrow; an arrow needs a smooth
-start *plus* dynamics that clump. The rest of the page tests both halves on the law.
+So general relativity's lesson for the operation is two-fold: two-way coupling alone gives no arrow; an arrow needs a smooth
+start *plus* dynamics that clump. The rest of the page tests both halves on the operation.
 
 ## Step 2: how a dial can push back
 
 ### A wall to get round first: one composition can't do both (T3)
 
-[4.4.22](../4_4_22__written-dial/) found that slopes multiply under any composition, so in any rule made of the law's
+[4.4.22](../4_4_22__written-dial/) found that slopes multiply under any composition, so in any rule made of the operation's
 compositions the climb runs by itself. The mirror fact is just as simple: compose things that all sit on one dial and
 the result sits on that dial, so the dial can't move ([`same_dial`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_22__WrittenDial.lean)).
 So in a single composition the dial either moves (whole maps on their own dials, climb alone) or steers (everything on
@@ -92,20 +92,20 @@ content and one that lets the content act on the geometry.
 ### Which way to carry a value between dials (T2)
 
 To compose a neighbour's value on my dial, it has to be carried from its dial to mine. Changing units (a → s·a, every
-k → k/s) is a symmetry of the law, and every carry of the form a → a·(k_from/k_to)^p respects it. Only p = 1 keeps the
+k → k/s) is a symmetry of the operation, and every carry of the form a → a·(k_from/k_to)^p respects it. Only p = 1 keeps the
 slope 1 + k·a, and keeping the slope is exactly 4.4.22's rule. **Every other carry lets the dial reach the climb.** The
 simplest is p = 0: carry the value as it is.
 
 ![A: with every entry's slope held fixed, the next slope ignores the cell's dial in the one-way rule and follows it in the two-way rule. B: the carry a → a·(k_from/k_to)^p for two pairs of dials; only p = 1 keeps the slope](figures/ga1_the_dial_pushes_back.png)
 
 This is what geometers call a connection: a rule for comparing things at different places. 4.4.22 said push-back would
-need one. The law doesn't pick it (any p passes the unit test), so p = 0 is a choice, and it is the one input this page
+need one. The operation doesn't pick it (any p passes the unit test), so p = 0 is a choice, and it is the one input this page
 adds.
 
-### The rule: the law twice, value and dial trading places (T1)
+### The rule: the operation twice, value and dial trading places (T1)
 
 The slope 1 + k·a is symmetric in k and a: the element a on dial k and the element k on dial a are the same map's slope,
-and dials compose by the law with a value as the dial, (1 + a·k)(1 + a·j) = 1 + a·(k ∘_a j). That gives the second move
+and dials compose by the operation with a value as the dial, (1 + a·k)(1 + a·j) = 1 + a·(k ∘_a j). That gives the second move
 for free. Each cell holds a value a and a dial k, and each write is:
 
   **values:** a_i(t+1) = a_{i−1}(t) ∘ undo(a_i(t−1)) ∘ a_{i+1}(t), composed on the cell's dial k_i(t);
@@ -121,7 +121,7 @@ changes: in 4.4.22 the next slopes can't change, here they change every time (20
 every cell on every write. Proved in Lean on a two-line example (`climb_feels_dial`: same slopes everywhere, dial 1 or
 2, next lift 4 or 9).
 
-**Every write undoes (T4).** Each half is the law on a single dial, which is a commutative group, so the old entry is the
+**Every write undoes (T4).** Each half is the operation on a single dial, which is a commutative group, so the old entry is the
 new one undone against its neighbours: o = (l ∘ r) ∘ undo(n). Running the rule from the last two rows of a 150-write
 record gives the first two back exactly (`write_relation`, `reads_back`).
 
@@ -179,16 +179,16 @@ matrix fields agree at every write). A dial per pair of directions still needs a
 ## What this means
 
 **The answer to Brennan's question is no, and the reason is the same as in general relativity.** A rule in which geometry
-and content move each other, built from the law and undoable at every step, is its own time reverse; so are Einstein's
+and content move each other, built from the axioms and undoable at every step, is its own time reverse; so are Einstein's
 equations. The direction we see is not in the coupling.
 
 **What the addition explains that it wasn't built for:** the two-way rule was built only to let the dial push back, but
 it shows *why* the earlier rules needed a mirror for time reversal (4.4.22: maps from different dials don't commute) and
-this one doesn't (each half lives on one dial, which commutes). And the a ↔ k duality, which the law had all along,
+this one doesn't (each half lives on one dial, which commutes). And the a ↔ k duality, which the operation had all along,
 turns out to be the whole of Wheeler's two-clause slogan: the same rule, letters swapped.
 
 **What it bounds:** two-way coupling is not where the arrow is. General relativity's other ingredient, clumping from a
-smooth start, is absent here at first order. So the arrow, if the law has one, has to come from where 4.4.21 found it
+smooth start, is absent here at first order. So the arrow, if the operation has one, has to come from where 4.4.21 found it
 (uneven memory) or from a start condition, and the question "what makes the law decide where each new entry is written"
 is still the open one.
 
@@ -211,7 +211,7 @@ would need a carry with p ≠ 0 that couples at first order, which is untried.
 
 - **Maps and dials.** An element a on dial k is the map y = (1 + k·a)x + a. Each cell carries a value and a dial as two
   numbers; reading the dial as geometry (flat at k = 0) follows the trunk pages and is a reading.
-- **The carry.** Values are carried between dials unchanged (p = 0). The law does not choose this; it is the one input
+- **The carry.** Values are carried between dials unchanged (p = 0). The operation does not choose this; it is the one input
   added. The unit symmetry (T2) allows any p.
 - **The write rule.** Both halves are the 4.4.20 symmetric write on a ring of cells. Exact checks use integers mod the prime
   1,000,003 and exact fractions; undos need 1 + k·a ≠ 0 (away from walls), asserted in the checks and passed in as an

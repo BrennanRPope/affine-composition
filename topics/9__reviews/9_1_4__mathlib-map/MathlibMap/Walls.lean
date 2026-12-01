@@ -5,7 +5,7 @@ import FusedAlgebra.Lean_0_1__Base
 /-!
 # Where an element hits the wall, across the whole dial, is its quasispectrum
 
-Our law needs no commutativity to make sense: in any non-unital algebra `A` over a field `𝕜`,
+Our operation needs no commutativity to make sense: in any non-unital algebra `A` over a field `𝕜`,
 `a ∘ₖ b = a + b + k • (a * b)` (`dialAdd`). In a commutative ring it is the core library's
 `CircleOp.circK` (`dialAdd_self`).
 
@@ -27,7 +27,7 @@ variable {𝕜 A : Type*} [Field 𝕜] [NonUnitalRing A] [Module 𝕜 A] [IsScal
 
 set_option linter.unusedSectionVars false
 
-/-- Our law at dial `k` in any non-unital `𝕜`-algebra: `a ∘ₖ b = a + b + k • (a * b)`. -/
+/-- Our operation at dial `k` in any non-unital `𝕜`-algebra: `a ∘ₖ b = a + b + k • (a * b)`. -/
 def dialAdd (k : 𝕜) (a b : A) : A := a + b + k • (a * b)
 
 /-- `a` has a two-sided way back at dial `k`. -/
@@ -42,7 +42,7 @@ theorem dialAdd_self {K : Type} [Field K] (k a b : K) : dialAdd k a b = CircleOp
 theorem hasWayBack_zero (a : A) : HasWayBack (0 : 𝕜) a :=
   ⟨-a, by simp [dialAdd], by simp [dialAdd]⟩
 
-/-- Scaling by `k` turns our law into Mathlib's circle operation (the `PreQuasiregular` law). -/
+/-- Scaling by `k` turns our operation into Mathlib's circle operation (the `PreQuasiregular` law). -/
 theorem smul_dialAdd (k : 𝕜) (a b : A) :
     k • dialAdd k a b = k • b + k • a + (k • a) * (k • b) := by
   rw [dialAdd, smul_add, smul_add, smul_mul_smul_comm, add_comm (k • a) (k • b), mul_smul]

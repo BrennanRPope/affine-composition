@@ -19,7 +19,7 @@ polynomials and a family of 2×2 matrices.
 * `dialU k q = !![0, -q; 1, k]`, a matrix on the dial: `dial_product`, `dial_det`, `dial_lens`
   lift the lens law `(a + b + k * a * b) / (1 - q * a * b)`; `unitU κ` gives rotations
   (`κ = -1`), shears (`κ = 0`) and boosts (`κ = 1`).
-* `kmadd K x y = x + y + x * K * y`, a matrix weight inside the law, with its lift
+* `kmadd K x y = x + y + x * K * y`, a matrix weight inside the axioms, with its lift
   `one_add_kmadd_mul`.
 * `det_one_add_vecMulVec`, `det_one_add_mul_vecMulVec`: a rank-one weight leaves no corner
   terms (the matrix determinant lemma).
@@ -49,7 +49,7 @@ theorem smul_wmadd (k : R) (x y : A) : k • wmadd k x y = (k • x) ✳ (k • 
 
 end Algebra
 
-/-! ### A matrix weight inside the law -/
+/-! ### A matrix weight inside the axioms -/
 
 section Semiring
 
@@ -176,7 +176,7 @@ theorem boost_walls (a : R) : det (1 + a • unitU 1) = (1 - a) * (1 + a) := by
 theorem rotation_no_wall (a : R) : det (1 + a • unitU (-1)) = 1 + a ^ 2 := by
   simp [unitU, det_fin_two]; ring
 
-/-- `κ = 0` (shears): the law is plain addition. -/
+/-- `κ = 0` (shears): the operation is plain addition. -/
 theorem shear_is_add (a b : R) :
     (1 + a • unitU 0) * (1 + b • unitU 0) = 1 + (a + b) • unitU (0 : R) := by
   rw [unit_product]; simp

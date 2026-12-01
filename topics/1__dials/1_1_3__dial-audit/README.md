@@ -23,15 +23,15 @@ two places.**
 
 | Dial | Verdict | Exactly why |
 |---|---|---|
-| **k** homothety | **Fundamental** in a fixed ruler; its size is a choice of unit | First coefficient of the law's generator. Changing the unit sends k → λk, so only its sign (and k = 0) is unit-free. Known (repo's `units_change_weight`). |
+| **k** homothety | **Fundamental** in a fixed ruler; its size is a choice of unit | First coefficient of the operation's generator. Changing the unit sends k → λk, so only its sign (and k = 0) is unit-free. Known (repo's `units_change_weight`). |
 | **d** curvature dial | **Fundamental** | Second coefficient of the generator; rank 2 with k. Up to units, k and d share **one** number, d/k² (equivalently Δ/k²). Curvature −Δ/4 stays a reading. |
 | **s** height | **Fundamental** | Rung s of a law reaches laws with a cubic term, which no (k, d) law has. Rank 3 with k and d. Unit-free. |
 | **p** roundness | **Fundamental**, but **the same operation as s** | p = 2ˢ: rung s of the Pythagorean sum is the ℓp sum (already proved in [`named-functions/`](../../0__trunk/0_3_5__named-functions/)). s works along one axis, p across axes; a shape can set both (rank 2). |
-| **t** odds | **Fundamental, as an input** (one number per element), not a dial of the law | Odds join by the k = 1 law and nothing else gives per-element strengths. With odds on every element, k's size is just a common odds scale. |
+| **t** odds | **Fundamental, as an input** (one number per element), not a dial of the operation | Odds join by the k = 1 law and nothing else gives per-element strengths. With odds on every element, k's size is just a common odds scale. |
 | **r** similarity ratio | **Partly derived** | n ratios are exactly (the dimension D, plus n − 1 relative odds between pieces). Only one number, the overall zoom (equivalently D), is r's own. |
 | **q** order | **Partly derived** | For moves built from the (k, d) geometry, the order cost is d × area (Gauss–Bonnet). In counting, q enters only as k = q − 1. It is a new number only when put in by hand (Weyl, Moyal, the quantum plane). |
 
-**Update, Nov 29: the verdict stands.** Work since Nov 26 found three more derived dials and no new primary: torsion is fixed by k (its one extra number breaks grouping), Rényi's n is 1 − k, and the twin bases α, β with k = α + β and d = αβ are new coordinates on the (k, d) plane. The time study, the rolling dial and negative odds all change inputs, not the law. Haldane's g (crowding between elements) is still open and untested here. Details: [DERIVED-DIALS.md, Since Nov 26](DERIVED-DIALS.md#since-nov-26).
+**Update, Nov 29: the verdict stands.** Work since Nov 26 found three more derived dials and no new primary: torsion is fixed by k (its one extra number breaks grouping), Rényi's n is 1 − k, and the twin bases α, β with k = α + β and d = αβ are new coordinates on the (k, d) plane. The time study, the rolling dial and negative odds all change inputs, not the operation. Haldane's g (crowding between elements) is still open and untested here. Details: [DERIVED-DIALS.md, Since Nov 26](DERIVED-DIALS.md#since-nov-26).
 
 The other open dial question, Wythoff depth, was checked in [`shape-dials/`](../../2__shapes/2_2_4__shape-dials/) §6 the same day and is
 also derived (odds on a family's corner shapes, joined by a Minkowski sum). This audit does not repeat it.
@@ -55,18 +55,18 @@ Every dial was put through the same three tests.
    dials misses? Is the Jacobian from the dials to the thing they make full rank? This is the test curvature failed:
    it is a function of k and d, so it adds no reach.
 2. **Units.** Does the dial move when you change the ruler's unit (x → λx)? A dial that only moves with the unit is a
-   choice of unit, not a number the law carries.
+   choice of unit, not a number the operation carries.
 3. **Known reductions.** Is there an exact identity that writes the dial through the others?
 
 The coordinates that make test 1 sharp are old. Every one-dimensional composition law with identity 0 is the flow of
 a vector field, its **generator** P(x) = ∂F/∂b (x, 0) (Lie; Aczél 1948 for the generator form). Write
-P(x) = 1 + c₁x + c₂x² + c₃x³ + …. The law is rebuilt from P by L′ = 1/P and F(a, b) = L⁻¹(L(a) + L(b)), so the
+P(x) = 1 + c₁x + c₂x² + c₃x³ + …. The operation is rebuilt from P by L′ = 1/P and F(a, b) = L⁻¹(L(a) + L(b)), so the
 coefficients c₁, c₂, c₃, … are coordinates on the space of all such laws, one law per point.
 
 ## 2. k and d: the first two coordinates, and one unit-free number between them
 
 The plane law (a + b + k·ab)/(1 − d·ab) has generator exactly **1 + kx + dx²** (A1), and it solves
-∂F/∂b = P(F)/P(b) (A2), so the law fixes (k, d) and (k, d) fix the law. The Jacobian of (c₁, c₂) in (k, d) is the
+∂F/∂b = P(F)/P(b) (A2), so the operation fixes (k, d) and (k, d) fix the operation. The Jacobian of (c₁, c₂) in (k, d) is the
 identity (A3). So in a fixed ruler, **neither k nor d is built from the other**, and none of the other dials can
 produce a quadratic generator coefficient without a cubic one except through d. These are Lie's projective vector
 fields 1, x, x² (the plane law is the Möbius family, as [`order-dial/`](../1_6_1__order-dial/) §1 already notes), and
@@ -93,7 +93,7 @@ signs. This is the precise version of "k and d together", and it is a units fact
 
 ## 3. s, the height: a third direction the plane can't reach
 
-Rung s of a law with generator G is G^s pushed onto addition (rung 0 is +, rung 1 the law itself;
+Rung s of a law with generator G is G^s pushed onto addition (rung 0 is +, rung 1 the operation itself;
 [`named-functions/`](../../0__trunk/0_3_5__named-functions/) §1, regular iteration after Szekeres 1958 and Écalle). For the fused law ∘ₖ,
 its generator comes out as (B1, B2, computed exactly to order x⁵):
 
@@ -127,7 +127,7 @@ axes, where s is the same operation applied along one axis.
 Pythagorean sum is the ℓp ball with p = 2ˢ.*
 
 - **Reach.** Every (k, d) law has a quadratic norm a² + k·ab + d·b², so its unit curve is a conic (C3). The ℓp unit
-  curve lies on a conic only at p = 2 (C2). So p ≠ 2 reaches shapes the law dials can't.
+  curve lies on a conic only at p = 2 (C2). So p ≠ 2 reaches shapes the operation dials can't.
 - **Rank test.** A shape with height s along each axis and roundness p across them has rank 2 in (s, p) (C5): both
   numbers are needed.
 - **Units.** The ℓp norm is homogeneous, so no unit change moves p (C4).
@@ -137,7 +137,7 @@ Pythagorean sum is the ℓp ball with p = 2ˢ.*
 ## 5. t, the odds: an input, one per element
 
 - "In A or in B" for independent elements has odds t₁ ∘₁ t₂, and the complement is 1/t (D5; repo's `odds_union`). So
-  odds are the argument of the k = 1 law: data the law acts on, not a setting of the law.
+  odds are the argument of the k = 1 law: data the operation acts on, not a setting of the operation.
 - Nothing else supplies them. n elements need n odds, and the other dials are a fixed handful of numbers.
 - **k is absorbed into t when every element has odds.** Three odds fused at dial k are, over k, the k = 1 fusion of
   the odds k·t (D1; Lean `odds_absorb_k`, `odds_absorb_k_lift`). Rank test on four elements: the corner weights
@@ -180,7 +180,7 @@ q shows up in three places, and only the third is a new number.
 *Figure 7. (a) Two small moves of the (k, d) geometry fail to commute by a turn equal to d × the area they span, at
 five settings of d. (b) The three places q appears.*
 
-1. **Moves built from the law** (boosts, rotations, translations on the surface of curvature d). Their generators obey
+1. **Moves built from the axioms** (boosts, rotations, translations on the surface of curvature d). Their generators obey
    [K_x, K_y] = d·J_z, so two small moves fail to commute by a turn d × area (F3), and a finite loop turns by exactly
    curvature × area (F4, Gauss–Bonnet). This matches [`twisted-boosts/`](../../4__gravity/4_1_2__twisted-boosts/) (ω = d × area). Here q is
    a reading of d.

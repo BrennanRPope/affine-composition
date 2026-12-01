@@ -99,7 +99,7 @@ theorem nodal_w (a₁ a₂ z w : R) (h : w * (1 - a₁ * z - a₂ * z ^ 2) = z ^
 
 /-! ### Smoothing the node: Tate's curve at `q = 0` is mult-add -/
 
-/-- With `z = 1 - v` (`v = 1 / u`, Tate's parameter inverted), the law `z₁ + z₂ - z₁z₂` is
+/-- With `z = 1 - v` (`v = 1 / u`, Tate's parameter inverted), the operation `z₁ + z₂ - z₁z₂` is
 multiplication `v₁v₂`. -/
 theorem tate_q0_law (v₁ v₂ : R) : (1 - v₁) + (1 - v₂) - (1 - v₁) * (1 - v₂) = 1 - v₁ * v₂ := by
   ring
@@ -145,7 +145,7 @@ theorem multAdd_curve_d :
 /-! ### Connections -/
 
 /-- Ochanine's elliptic genus at `ε = δ²` (the nodal case): the numerator
-`a√R(b) + b√R(a)` with `√R(x) = 1 - δx²` is `(a + b)(1 - δab)`, so the law is
+`a√R(b) + b√R(a)` with `√R(x) = 1 - δx²` is `(a + b)(1 - δab)`, so the operation is
 `(a + b) / (1 + δab)`, the signature at `δ = 1`. -/
 theorem ochanine_nodal_num (δ a b : R) :
     a * (1 - δ * b ^ 2) + b * (1 - δ * a ^ 2) = (a + b) * (1 - δ * a * b) := by

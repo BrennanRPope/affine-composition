@@ -2,8 +2,8 @@
 DRAFT. Round 15: the coin rule forces the dial to k = 0, written for Lean 4 with Mathlib.
 COMPILED: the repo's CI (run 145) compiled this file against the pinned Mathlib with no errors.
 The same steps are also checked symbolically in checks.py.
-What it proves: the law's lift, that the law is commutative and associative, that Tsallis
-entropy composes independent parts by the law with k = 1 - q, and that the coin rule
+What it proves: the operation's lift, that the operation is commutative and associative, that Tsallis
+entropy composes independent parts by the operation with k = 1 - q, and that the coin rule
 (an independent part leaves the leftover unchanged) fails for every q ≠ 1.
 What it does not prove: Faddeev's theorem (honest-weight grouping gives Shannon), which is cited.
 -/
@@ -11,10 +11,10 @@ import Mathlib
 
 open Finset
 
-/-- The law: a ∘ₖ b = a + b + k a b. -/
+/-- The operation: a ∘ₖ b = a + b + k a b. -/
 def law (k a b : ℝ) : ℝ := a + b + k * a * b
 
-/-- The lift 1 + k a turns the law into multiplication. -/
+/-- The lift 1 + k a turns the operation into multiplication. -/
 theorem law_lift (k a b : ℝ) : 1 + k * law k a b = (1 + k * a) * (1 + k * b) := by
   unfold law; ring
 
@@ -28,7 +28,7 @@ theorem law_assoc (k a b c : ℝ) : law k (law k a b) c = law k a (law k b c) :=
 noncomputable def tsallis {ι : Type*} (s : Finset ι) (q : ℝ) (p : ι → ℝ) : ℝ :=
   (1 - ∑ i ∈ s, p i ^ q) / (q - 1)
 
-/-- Independent parts compose by the law, with dial k = 1 - q. -/
+/-- Independent parts compose by the operation, with dial k = 1 - q. -/
 theorem tsallis_indep {ι κ : Type*} (s : Finset ι) (t : Finset κ) (q : ℝ) (hq : q ≠ 1)
     (p : ι → ℝ) (r : κ → ℝ) (hp : ∀ i, 0 ≤ p i) (hr : ∀ j, 0 ≤ r j) :
     tsallis (s ×ˢ t) q (fun x => p x.1 * r x.2) = law (1 - q) (tsallis s q p) (tsallis t q r) := by

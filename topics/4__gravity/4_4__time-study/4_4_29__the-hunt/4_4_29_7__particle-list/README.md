@@ -1,4 +1,4 @@
-# The particle list: do the law's tangles give Bilson-Thompson's particles?
+# The particle list: do the operation's tangles give Bilson-Thompson's particles?
 
 **Tree [4.4.29.7-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
@@ -11,17 +11,17 @@
 
 **The charges and the rule come out; the binding doesn't.**
 
-- **The list comes out, with its rule explained.** Read each helon's twist as a tangle of the law's coils (one turn,
+- **The list comes out, with its rule explained.** Read each helon's twist as a tangle of the operation's coils (one turn,
   charge 1/3). Opposite tangles attract and annihilate in the crowd. So a triplet that mixes + and − turns decays,
   keeping its charge, and what survives is exactly Bilson-Thompson's 15 states: the first generation, charges in
   thirds, quarks in three colours. The 2005 paper had to assume that "no mixing" rule; here the crowd's own pull
   gives it.
 - **Colour and the electron's twist are one turn of the triplet.** Turning the joined ends by a third is the colour
-  turn, and three colour turns add one turn to every strand: the electron's whole charge. The law's moving dial
+  turn, and three colour turns add one turn to every strand: the electron's whole charge. The operation's moving dial
   (C68) reads that as −1.
 - **Miss: nothing holds a particle together.** An electron's three helons turn the same way, and like tangles push
-  apart. In the ribbon model the triplet is held by its joined ends, and the law's crowd has nothing that joins them.
-  This is the size problem of 4.4.29.6 again: the law gives charge and colour, but not what binds or sizes a
+  apart. In the ribbon model the triplet is held by its joined ends, and the operation's crowd has nothing that joins them.
+  This is the size problem of 4.4.29.6 again: the operation gives charge and colour, but not what binds or sizes a
   particle.
 
 ![The particle list](figures/pl1_the_particle_list.png)
@@ -43,21 +43,21 @@ kept, mixing gone (panel b).
 **L4. Miss: an electron's tangles fly apart.** Three −1 tangles started 3 apart spread out steadily, from a spread of
 2.9 to 32.8, until the held edge stopped them (panel c). Nothing in the crowd binds like tangles.
 
-**L5. Colour and the electron's twist, through the law's moving dial.** On Burau's dial, where each crossing is a law
+**L5. Colour and the electron's twist, through the operation's moving dial.** On Burau's dial, where each crossing is a law
 step on the passed strand's dial (C68), take t = e^(iπ/3). The colour turn s₁s₂ acts as e^(−iπ/3) on one mode and −1
 on the other. Three colour turns, the full twist, give exactly −1 on both. Turning the joined ends once is the full
 twist plus one turn on every strand, a known fact about framed braids. So the electron's whole twist (charge ±1) is
-the triplet turned once, and the law reads it as the sign −1.
+the triplet turned once, and the operation reads it as the sign −1.
 
 ## What this says to Brennan's question
 
-**Do the law's tangles give the particles?** The labels, yes:
+**Do the operation's tangles give the particles?** The labels, yes:
 
 - **charge** is the tangles' turn count, in thirds;
 - **colour** is a third of a turn of the triplet;
 - **the 15 states** are what survives once opposites annihilate.
 
-The objects, no. The law's tangles don't hold three strands together, and (4.4.29.6) a tangle of one coil can't keep
+The objects, no. The operation's tangles don't hold three strands together, and (4.4.29.6) a tangle of one coil can't keep
 a braid or a knot. A particle would need at least the pair of coils from 4.4.29.6, plus something that joins and
 sizes it.
 
@@ -79,7 +79,7 @@ from opposite tangles annihilating." It rests on the reading in the first assump
 
 ## Assumptions
 
-- A helon's twist is read as a tangle of the law's coils: one whole turn per 2π twist (charge 1/3). In the ribbon
+- A helon's twist is read as a tangle of the operation's coils: one whole turn per 2π twist (charge 1/3). In the ribbon
   model a twist of 0 is still a ribbon. Here a cancelled twist leaves no tangle at all. This reading is ours and loose.
 - Annihilation is shown in the flat crowd (81 × 81, Ginzburg–Landau width cost put in by hand, edge held), not in a
   joined triplet.
@@ -96,7 +96,7 @@ from opposite tangles annihilating." It rests on the reading in the first assump
 | Full twist Δ² = (s₁s₂)³, and turning the end disc adds framing | known: braid and framed-braid groups |
 | Burau's full twist t³ | known: Burau 1936 |
 | The no-mixing rule as opposite tangles annihilating | reframing (ours), loose, see Assumptions |
-| The electron's whole twist as one turn of the triplet, read as −1 on the law's moving dial | reframing (ours), with C68 |
+| The electron's whole twist as one turn of the triplet, read as −1 on the operation's moving dial | reframing (ours), with C68 |
 
 ## Files
 

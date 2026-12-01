@@ -42,7 +42,7 @@ One point of the simplex can be written three ways:
 | Coordinates | What they are | Where they come from |
 |---|---|---|
 | **Barycentric** p₁ … pₙ (sum 1) | the shares themselves | the simplex itself |
-| **Stick fractions** v₁ … vₙ₋₁ in [0,1] | "take v of what's left" at each cut | the **cube**, via our law at k = −1 |
+| **Stick fractions** v₁ … vₙ₋₁ in [0,1] | "take v of what's left" at each cut | the **cube**, via our operation at k = −1 |
 | **Angles** θ₁ … θₙ₋₁ in [0, π/2] | hyperspherical angles of √p | the **sphere**, via squaring |
 
 and they are tied together by **v = cos²θ** (check S3). So stick-breaking *is* the polar coordinate system of the
@@ -55,7 +55,7 @@ onto the open simplex (S2), and the even spread on the simplex comes from indepe
 
 ![Stick-breaking](figures/fig2-stick-breaking-is-the-core-law.png)
 
-*Figure 2. Breaking a stick four times. The running total after each cut is the core law at k = −1 applied to the
+*Figure 2. Breaking a stick four times. The running total after each cut is the core operation at k = −1 applied to the
 fractions taken.*
 
 **Verdict: a real bridge, not a new theorem.** It says the cube and the simplex are two coordinate charts of one thing,
@@ -193,7 +193,7 @@ independent events (need the cube), number theory (torus of angles), Navier–St
 ## 7. The cubic-form dial (the shape dial): a second dial, separate from the curvature dial
 
 Asked for by Brennan after the first pass: hold the curvature dial fixed, slide the shape from round to triangle, and see
-whether the law still changes; and test whether the leftover turn fades smoothly as temperature drops. Checks:
+whether the operation still changes; and test whether the leftover turn fades smoothly as temperature drops. Checks:
 `shape_dial.py` (method) and `shape_dial_checks.py` → `shape_dial_checks_output.txt`, **26 of 26 pass**. Pictures:
 `figures_shape_dial.py` → `figures/fig10` … `fig13`.
 

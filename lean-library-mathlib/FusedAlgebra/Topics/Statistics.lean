@@ -764,7 +764,7 @@ theorem amh_union_is_lens (θ p q : K) (h : 1 - θ * p * q ≠ 0) :
 theorem amh_walls (θ x : R) : 1 + (-(1 + θ)) * x + θ * (x * x) = (1 - x) * (1 - θ * x) := by
   ring
 
-/-- The lens `x ↦ (1 - x) / (1 - θ * x)` turns the law into multiplication, so it is
+/-- The lens `x ↦ (1 - x) / (1 - θ * x)` turns the operation into multiplication, so it is
 associative: two "survivals" multiply in this coordinate. -/
 theorem amh_lens_multiplies (θ a b : K) (h : 1 - θ * a * b ≠ 0) :
     (1 - lens (-(1 + θ)) θ a b) * ((1 - θ * a) * (1 - θ * b)) =

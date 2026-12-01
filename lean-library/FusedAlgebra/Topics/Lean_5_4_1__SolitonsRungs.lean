@@ -31,7 +31,7 @@ theorem tau2_free (a b : Int) : tau2 1 a b = (1 + a) * (1 + b) := by
 theorem tau2_merge (a b : Int) : tau2 0 a b = 1 + (a + b) := by
   unfold tau2; grind
 
-/-- for two solitons the law is rung 1 in a rescaled coordinate: A·(τ − 1) = (A a) ◯ (A b) -/
+/-- for two solitons the operation is rung 1 in a rescaled coordinate: A·(τ − 1) = (A a) ◯ (A b) -/
 theorem tau2_scaled (A a b : Int) : A * (tau2 A a b - 1) = circ (A * a) (A * b) := by
   unfold tau2 circ; grind
 

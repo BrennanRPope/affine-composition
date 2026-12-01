@@ -7,7 +7,7 @@
 ## The result first
 
 1. **Three strands turning together are the time helix.** If the three strands keep their triangle and only turn, the
-   only thing that changes is one phase, the time helix's coil. The law makes the turn: a turn is the law's lift
+   only thing that changes is one phase, the time helix's coil. The operation makes the turn: a turn is the operation's lift
    m = 1 + k·a with a complex slope on the unit circle, and the strands sit a third of a turn apart (k·a = e^(2πi/3) − 1).
 2. **Let the triangle change shape and a qubit appears.** Leave out turning and resizing, and the shapes three strands
    can make form a sphere. It is the same sphere as the states of a two-state quantum system. With n strands the
@@ -18,7 +18,7 @@
    The pull is strongest when the triangle is equilateral (the rigid triple helix) and zero when it goes flat.
 4. **The Born rule is the best overlay.** The chance of finding one shape as another is one minus the leftover misfit
    after you turn and resize one shape to sit best on the other.
-5. **The law doesn't ask for a braid.** On one dial the law commutes, so it can't braid at all. With all dials together,
+5. **The operation doesn't ask for a braid.** On one dial the operation commutes, so it can't braid at all. With all dials together,
    the braid rule holds only at the slope e^(±iπ/3), and there the braid collapses into the triple helix's own turn of
    a third and a full turn does nothing. So Brennan's choice of the helix over the braid needs no braid added.
 6. **Gravity isn't here yet.** Shapes leave out size, and a pull that falls as 1/r² needs a length. If the crowd makes
@@ -38,9 +38,9 @@ allowed back in only if a result forces it.
 
 ## The steps
 
-**Step 1: the law makes the turn (T1).** Looking down the time axis, each strand is a point in a plane, a complex number.
-Turning by angle θ about the axis is y = e^(iθ)x, the law's lift m = 1 + k·a with b = 0 about the centre and a complex
-slope on the unit circle. Two turns compose by the law, and the angles add (error 2e-16). The strands are a third of a
+**Step 1: the operation makes the turn (T1).** Looking down the time axis, each strand is a point in a plane, a complex number.
+Turning by angle θ about the axis is y = e^(iθ)x, the operation's lift m = 1 + k·a with b = 0 about the centre and a complex
+slope on the unit circle. Two turns compose by the operation, and the angles add (error 2e-16). The strands are a third of a
 turn apart, m = e^(2πi/3).
 
 **Step 2: rigid turning is the time helix (T2).** For three points the useful coordinates are Jacobi's two legs,
@@ -82,7 +82,7 @@ leftover misfit = 1 − |⟨z, w⟩|², which is one minus the Born overlap (err
 finds shape A as shape B is how well the two overlay. In Kendall's terms this is his Procrustes distance between
 shapes, and it equals the Fubini–Study distance between quantum states.
 
-**Step 6: does the law ask for a braid? (T6)** A crossing of two strands is a map y = m x + b. On one dial the law
+**Step 6: does the operation ask for a braid? (T6)** A crossing of two strands is a map y = m x + b. On one dial the operation
 commutes, so two crossings with the same slope are the same crossing and no braid can form. Across all dials, the
 braid rule σ₁σ₂σ₁ = σ₂σ₁σ₂ for two crossings of the same slope leaves exactly (m² − m + 1)(b₁ − b₂) (checked on 200
 random cases to 7e-15). So two different crossings braid only at m = e^(±iπ/3), where k·a is a cube root of unity. At
@@ -92,17 +92,17 @@ that slope:
 - two crossings make a 120° turn, the triple helix's step of a third;
 - three of those, a full turn, do nothing.
 
-The law's only braid is the helix's own turn ([th4](figures/th4_law_and_braid.png)). m² − m + 1 is the Alexander
+The operation's only braid is the helix's own turn ([th4](figures/th4_law_and_braid.png)). m² − m + 1 is the Alexander
 polynomial of the trefoil knot, whose group is the three-strand braid group, so this is a known fact seen through the
-law. **Miss, kept:** at that slope the full turn is trivial, so the law loses the spinor's sign flip that the full
+law. **Miss, kept:** at that slope the full turn is trivial, so the operation loses the spinor's sign flip that the full
 braid group carries (there a full turn of three strands gives −1).
 
-![Does the law ask for a braid?](figures/th4_law_and_braid.png)
+![Does the operation ask for a braid?](figures/th4_law_and_braid.png)
 
 **Step 7: time is the axis, with its own sign (T7).** A strand at radius r turning at rate ω moves at rω, which can't
 reach c. With the de Broglie clock ω = mc²/ħ (the time helix's tick), the widest a strand's coil can be is ħ/(mc):
 3.86 × 10⁻¹³ m for an electron and 2.10 × 10⁻¹⁶ m for a proton. That is the reduced Compton wavelength, the radius of
-Schrödinger's zitterbewegung loop. So the speed limit, not the law, sets how wide the coil can be.
+Schrödinger's zitterbewegung loop. So the speed limit, not the operation, sets how wide the coil can be.
 
 **Step 8: one, two, a crowd (T8).** We ran Brennan's test with the helix as the object:
 
@@ -122,15 +122,15 @@ taken out and one preferred way of slicing time left in.
 
 Brennan's triple helix compresses well. Turning together, it is the time helix. Changing shape, it is a qubit, or a
 bigger quantum system for more strands. Its area is the pull of probability, its best overlay is the Born rule, and
-the law doesn't make it braid. The geometry is all known, which is why it can be trusted. What's new is reading the
+the operation doesn't make it braid. The geometry is all known, which is why it can be trusted. What's new is reading the
 three strands as space and finding the earlier pieces (the coil, the second axis, the pull, the Born square) on one
 object. Gravity is the part it doesn't reach: shapes can't give 1/r². **Lead worth following:** the crowd's gravity
 would have to come from the size the shapes drop, and shape dynamics says that's where general relativity can be put.
 
 ## Journey
 
-- The first plan was a braid of three strands. Brennan turned it into a helix. The law check (step 6) then showed the
-  braid would have added little: the law braids only as the helix's own turn.
+- The first plan was a braid of three strands. Brennan turned it into a helix. The operation check (step 6) then showed the
+  braid would have added little: the operation braids only as the helix's own turn.
 - We expected the rigid triple helix might carry more than the time helix. It didn't (step 2). Everything new comes
   from the shape changing, which the rigid picture rules out. So "never swapping" still allows the shape to change;
   only crossings through a touching point are ruled out.
@@ -144,7 +144,7 @@ would have to come from the size the shapes drop, and shape dynamics says that's
   could be particles. A known version is Bilson-Thompson's braided preons (2005): three twisted ribbons braided
   together, where the twists give charge. One known limit: world lines in three space dimensions can't stay braided.
   The braid group needs a two-dimensional cross-section, or ribbons with twist. Untested.
-- **What does the shape's motion obey?** Here we put the mixing in by hand (as on 4.4.28.1). Whether the law or the
+- **What does the shape's motion obey?** Here we put the mixing in by hand (as on 4.4.28.1). Whether the operation or the
   log drives it is open.
 - **Where does size come from, and can a crowd's size give 1/r²?** This is the gravity half of the hunt.
 - **Three strands as three space directions.** In real space the three directions are at right angles, not 120°
@@ -165,12 +165,12 @@ would have to come from the size the shapes drop, and shape dynamics says that's
 
 | Piece | Status |
 |---|---|
-| Turning as the law at a complex slope | ours (follows from the lift, as on 4.4.28) |
+| Turning as the operation at a complex slope | ours (follows from the lift, as on 4.4.28) |
 | Shape sphere of three points, Hopf map, height = signed area | known: Lemaître (1950s); Iwai 1987; Montgomery 2002, the shape sphere |
 | Shapes of n points form CP^(n−2); Procrustes distance = Fubini–Study | known: Kendall 1984 |
 | Shape sphere read as a qubit, its area as the pull of probability, the overlay as the Born rule | reframing (likely noticed before in parts; unsure) |
 | Non-abelian affine pictures of a knot group exist only at roots of its Alexander polynomial; B₃ is the trefoil group, t² − t + 1 | known: de Rham; Burde 1967 |
-| The law braids only as the triple helix's turn of a third | reframing of the above (C67) |
+| The operation braids only as the triple helix's turn of a third | reframing of the above (C67) |
 | r < ħ/(mc) for a coil at the de Broglie rate | known: zitterbewegung, Schrödinger 1930; Hestenes 1990 |
 | GR as shape dynamics with size removed | known: Barbour; Gomes, Gryb, Koslowski 2011 |
 | Braided preons | known: Bilson-Thompson 2005 |

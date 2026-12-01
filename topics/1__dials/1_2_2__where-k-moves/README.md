@@ -3,7 +3,7 @@
 **Tree [1.2.2-O](../../../docs/TREE.md)** · open · 1 Dials › 1.2 Homothety dial k
 
 **Result in one sentence:** a drifting k does not by itself mean leaving our family. Forgetting a hidden state can
-keep the law exact, bend it onto the plane dial, or push it off, and which one happens follows a sharp rule.
+keep the operation exact, bend it onto the plane dial, or push it off, and which one happens follows a sharp rule.
 Haldane crowding is not a frozen hidden state, and neither is chi-square interference.
 
 Status: open, not reviewed, not published. Follows lead R4 in `../../9__reviews/9_3_2__closed-leads-revisit/README.md`. Builds on the

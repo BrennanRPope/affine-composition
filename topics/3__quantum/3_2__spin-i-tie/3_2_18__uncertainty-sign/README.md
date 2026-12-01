@@ -2,7 +2,7 @@
 
 **Tree [3.2.18-S](../../../../docs/TREE.md)** · solid · 3 Quantum › 3.2 Spin and i
 
-**Result:** yes, but it doesn't bring out i. Two flips give the most total uncertainty (a full 1 bit, so any reading of one leaves the other at 50/50) exactly when they anticommute, the sign round 16 needed. This holds for the law's dial too: with Tsallis at k = −1 the peak is in the same place. But real numbers already allow two such flips, X and Z. i only becomes necessary for a **third** fully 50/50 question on the same bit, which is the third axis of 3D spin.
+**Result:** yes, but it doesn't bring out i. Two flips give the most total uncertainty (a full 1 bit, so any reading of one leaves the other at 50/50) exactly when they anticommute, the sign round 16 needed. This holds for the operation's dial too: with Tsallis at k = −1 the peak is in the same place. But real numbers already allow two such flips, X and Z. i only becomes necessary for a **third** fully 50/50 question on the same bit, which is the third axis of 3D spin.
 
 ![sign](us1_sign.png)
 
@@ -20,7 +20,7 @@
 
 ## Ours vs known
 - Known: the Maassen–Uffink bound (PRL 60, 1103, 1988); its looseness for qubits (Ghirardi, Marinatto & Romano 2003); that anticommuting qubit flips are mutually unbiased; real versus complex counts of such questions (Wootters & Fields 1989 for the complex count).
-- Ours: checking that the law's dial doesn't move the peak, and putting rounds 16 and 17 together. The sign comes from maximal uncertainty, and the i comes from wanting a third such question.
+- Ours: checking that the operation's dial doesn't move the peak, and putting rounds 16 and 17 together. The sign comes from maximal uncertainty, and the i comes from wanting a third such question.
 
 ## Lead?
 Not a new lead on its own. It closes a loop: "why the sign" becomes "the two questions are as incompatible as possible", and "why i" becomes "a bit has three such questions", which is the same as asking for full 3D spin.

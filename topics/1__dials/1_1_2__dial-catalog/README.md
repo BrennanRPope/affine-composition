@@ -1,4 +1,4 @@
-# Dial catalog: the law groups every dial survey sorts
+# Dial catalog: the operation groups every dial survey sorts
 
 **Tree [1.1.2-S](../../../docs/TREE.md)** · solid · 1 Dials › 1.1 Dial map, catalog, audit
 

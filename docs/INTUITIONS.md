@@ -55,7 +55,7 @@ the idea was already in print, so that nobody reads a match with the literature 
   spinning, and it changes the spin while the charge stays: it moves turns from twist into writhe at a fixed linking
   count, which pins the charge to the linking count. But one whirl quantum is always a whole spin (Lean), so the
   whirl can't be the electron's half. The half comes from the knot being tied into the net (the belt trick), already
-  in the law's quaternion level.
+  in the operation's quaternion level.
 - *Known:* circularly polarised waves on a string carry angular momentum; the belt trick and spin ½ (Dirac).
 
 **A network of knots, not only a crowd**
@@ -76,18 +76,18 @@ the idea was already in print, so that nobody reads a match with the literature 
   with all of this different derivatives all the way up the chain um, makes us get a closer view of reality."
 - *Tried:* 4.4.29.18 Z2–Z4: the sync field's rungs (the pull, then its slope, then higher).
 - *Came out:* **rung 1 is Newton (1/r²), rung 2 is tides (1/r³, stretch 2, squeeze 1, proved in Lean), rungs 3 and 4
-  add nothing new.** The law's own ladder (rate = exp(−U), from the lift) gives the second-order clock term that
+  add nothing new.** The operation's own ladder (rate = exp(−U), from the lift) gives the second-order clock term that
   Mercury's perihelion needs (β = 1).
 - *Known:* tidal tensors; the post-Newtonian expansion (Eddington; Will).
 
 **Distributed clocks that tend to agree, and gravity as their sync**
-- *Context:* 20:05–20:08, after the law picture: "I remember feeling strongly that there is a shared clock or a shared
+- *Context:* 20:05–20:08, after the operation picture: "I remember feeling strongly that there is a shared clock or a shared
   seed at least"; "I've been thinking of this sort of like a distributed system, and those all have their own clocks";
   "I wonder if there's a mechanism that tries to sync clocks together"; "even that sync process might be gravity at
   work." He asked whether "the force of gravity is literally how different those clocks are", then: "no, that's not
   right." Decided 20:08: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process
   that that tends for them to be shared", "it tends for them to be the same, not shared." The shared seed stays an
-  intuition, not part of the law.
+  intuition, not part of the operation.
 - *Tried:* [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/): local clocks synced only to neighbours, against a shared clock;
   rate sync against phase sync; the pull, tides, two knots, and the solar-system numbers.
 - *Came out:* **Newton and tides come out; light bending doesn't.** Neighbour-only sync reaches far (1/r²); a shared
@@ -105,9 +105,9 @@ the idea was already in print, so that nobody reads a match with the literature 
   same call he said gravity "requires stretchiness", and agreed ("Yeah. I think so.") that the stiff coil might carry
   twist and charge while the loose coil carries gravity, which could be why gravity is weak.
 - *Tried:* [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/): Hooke's-law springs as the rope's fabric, a helical
-  spring's stretch from its wire's twist, springs in series against the law, and whether the pull follows the loose
+  spring's stretch from its wire's twist, springs in series against the operation, and whether the pull follows the loose
   coil's stiffness.
-- *Came out:* **half yes.** Stretch ratios compose by the law (proved in Lean), and a helix spring's stiffness is its
+- *Came out:* **half yes.** Stretch ratios compose by the operation (proved in Lean), and a helix spring's stiffness is its
   wire's twist (Lean). A plain spring net doesn't pull at all (Eshelby). The loose coil gives a 1/r² pull only if it has
   no spring of its own, which is borrowed; the held electron's loose coil has one, so its pull is screened.
 - *Known:* a helical spring's stiffness comes from its wire's torsion (k = G d⁴ / 8 D³ n); springs in series add as 1/k,
@@ -138,16 +138,16 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Known:* the method (using pictures to suggest tests) is not a claim; coils on links is how lattice gauge theory
   (Wilson 1974) and spin networks (Penrose 1971) are built.
 
-**Derive the borrowed pieces, and ask before anything goes into the law**
+**Derive the borrowed pieces, and ask before anything goes into the axioms**
 - *Context:* 19:35, on the rope's hand-added pieces (second coil, link turns, two stiffnesses): "I'd like to try to
   encompass those in the law. and see if we can figure out a way to derive those." 19:36: once something is proved in
   Lean, "How can that be incorporated into the law, or should it be incorporated in the law? And I do want to be asked
   if it should be."
-- *Tried:* [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/): local re-zeroing of the turn, the law on quaternions, and the
+- *Tried:* [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/): local re-zeroing of the turn, the operation on quaternions, and the
   electron's size with one stiffness against two.
 - *Came out:* **two of three.** The link turn and the second coil come out (seven Lean theorems); the stiffness pair
   doesn't. Folding in local turns was put to Brennan as a question; he decided at 20:08 to fold it in as local clocks
-  that tend to agree (entry above); quaternions, he pointed out, were already a level of the law (0.4.4).
+  that tend to agree (entry above); quaternions, he pointed out, were already a level of the operation (0.4.4).
 - *Known:* the gauge principle (Weyl 1929); quaternions as pairs of complex numbers (Hamilton 1843; Cayley–Dickson).
 
 **Lean right away, and tests written first**
@@ -209,7 +209,7 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Context:* 18:18, hearing that the stretchy rope's tangles are close kin of solitons: "solitons were something that we
   had found pretty early on in our work as something that this law points to. So I'm curious if that's just a
   coincidence that we're running into solitons again here, or if it's just that solitons are a pretty basic idea."
-  The early find is 5.4.1, where KdV's two-soliton formula is the law's cube.
+  The early find is 5.4.1, where KdV's two-soliton formula is the operation's cube.
 - *Tried:* [4.4.29.9](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_9__solitons-and-tangles/)
   (5 checks).
 - *Came out:* **both, and the link is real.** The same rope carries dark solitons sized by its stretchiness. The
@@ -232,7 +232,7 @@ the idea was already in print, so that nobody reads a match with the literature 
   stretchiness; a stiff rope makes them fly apart; at the balance point they feel no force. Miss: merging loses the
   three strands, and stretchiness doesn't size the pair-of-coils knot.
 - *Known:* Ginzburg–Landau (1950); Abrikosov (1957); Bogomolny (1976); Jacobs and Rebbi (1979): the type I and II
-  divide of superconductors. The law's coils and link turns as the rope would be ours.
+  divide of superconductors. The operation's coils and link turns as the rope would be ours.
 
 **Particles as knots and tangles, kept "in our front pocket"**
 - *Context:* 16:23–16:24 on a call. Thinking of cords behind a desk that "get all clumped and twisted together ... I'm
@@ -240,8 +240,8 @@ the idea was already in print, so that nobody reads a match with the literature 
   and different tangles". He was told of Kelvin's knotted-vortex atoms, skyrmions and knotted solitons, and of
   Bilson-Thompson's three braided ribbons, which give the first generation of particles with twists as charge. When
   that was called a back-pocket idea he said: "Let's keep it in our front pocket", then asked to read the whole paper
-  and see how the law fits. It carries on his 16:02 hunch that several helices might braid "for certain things".
-- *Tried:* both papers read in full and checked against the law,
+  and see how the operation fits. It carries on his 16:02 hunch that several helices might braid "for certain things".
+- *Tried:* both papers read in full and checked against the operation,
   [4.4.29.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/) (7 checks). In a flat
   crowd ([4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/)) a tangle is
   stuck, carries the charge's turn count, has a core and pulls by sign. In 3D
@@ -253,39 +253,39 @@ the idea was already in print, so that nobody reads a match with the literature 
   tangles fly apart, so nothing binds a particle. A pair of coils, one stiff and one stretchy
   ([4.4.29.10](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_10__held-electron/), 4 checks), holds an
   electron's three tangles at a fixed size with the strands kept.
-- *Came out:* **fits in part.** A half twist is the law's half turn. The charge (a 2π twist = e/3) is the coil's turn
+- *Came out:* **fits in part.** A half twist is the operation's half turn. The charge (a 2π twist = e/3) is the coil's turn
   count, which the lift forgets and the helix keeps. Colour is the triple helix's turn of a third. Miss: on one dial
-  the law sees braids only as lattice steps. When each crossing reads the strand it passes, the law braids fully and
+  the operation sees braids only as lattice steps. When each crossing reads the strand it passes, the operation braids fully and
   a full twist of three strands gives −1 (C68). Spin, dynamics and the generations stay open, as in the papers.
 - *Known:* Kelvin's vortex atoms (1867); Skyrme (1961); Faddeev and Niemi's knotted solitons (1997); Bilson-Thompson
-  (2005). The law's coils as the strands would be ours.
+  (2005). The operation's coils as the strands would be ours.
 
 **Crowded coils: a pressure, "the way the coils fit together might describe the material", and "empty space might be
 just all the coils lining up in the same direction"**
-- *Context:* 16:20–16:21 on a call, straight after hearing the law can build the qubit's helix. He asked whether the
+- *Context:* 16:20–16:21 on a call, straight after hearing the operation can build the qubit's helix. He asked whether the
   helices crowding together make a pressure, like his sticky pinballs (15:56) that push out yet clump when close.
 - *Tried:* [4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/) (6 checks): a
-  flat crowd of the law's coils, neighbours paying the law's misfit.
+  flat crowd of the operation's coils, neighbours paying the operation's misfit.
 - *Came out:* **empty space held; pressure untested.** Lined-up coils cost nothing and carry gapless ripples. A
   misaligned spot with no net turn smooths away, but a tangle (coils turning once round a point) is stuck, with a
   whole turn count and a core sized by the width dial. Two tangles pull or push as 1/d by sign. Miss: that is
-  charge-like, not gravity-like. The outward pressure needs a width cost the law doesn't fix. Follow-up (17:55, his
+  charge-like, not gravity-like. The outward pressure needs a width cost the operation doesn't fix. Follow-up (17:55, his
   "try all three"; [4.4.29.5](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_5__gravity-from-energy/),
   5 checks): every tangle thins the coils round it and is cheaper where coils are thin, so tangles draw each other in
   regardless of sign, but only at short range, and a neutral crowd's field cancels.
 - *Known:* Volovik's superfluid vacuum (empty space as an ordered medium, particles as its excitations); Kleinert's
-  defects as curvature and torsion; Verlinde's and Jacobson's gravity from crowds. The law's coils as the medium would
+  defects as curvature and torsion; Verlinde's and Jacobson's gravity from crowds. The operation's coils as the medium would
   be ours.
 
 **"We're starting to sound like the dials we have in our law", and "I'm wondering if we could model this shape in our law"**
 - *Context:* 16:18–16:19 on a call, hearing the qubit's Bloch helix described: a coil whose width and angle carry the
   odds and the interference.
 - *Tried:* [4.4.29.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_2__where-odds-come-from/) P4–P5.
-- *Came out:* **held.** At k = i the law's lift is an arrow: widths multiply, angles add. One step composed with
+- *Came out:* **held.** At k = i the operation's lift is an arrow: widths multiply, angles add. One step composed with
   itself traces a reading's coil; two readings make the Bloch helix, with fixed height and a turn at the energy gap.
   Correction kept: for one reading's arrow the width gives the odds (width²) and the information (−2 × log width), but
   for the Bloch helix the height gives the odds and the width gives the size of the pull.
-- *Known:* the Bloch sphere and its precession are textbook; building it from the law is a reframing.
+- *Known:* the Bloch sphere and its precession are textbook; building it from the axioms is a reframing.
 
 **The triple helix over the braid: "I don't know why we would add the braid unless there was a reason"**
 - *Context:* 15:58–16:02 on a call, right after the double helix pulled at him. He first tried a quadruple helix, "the
@@ -297,7 +297,7 @@ just all the coils lining up in the same direction"**
   several space helices "might braid together. For certain things, perhaps."
 - *Tried:* [4.4.29.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/), 8 checks.
 - *Came out:*
-  - **The helix choice held.** The law braids three strands only as the helix's own turn of a third (C67), so nothing
+  - **The helix choice held.** The operation braids three strands only as the helix's own turn of a third (C67), so nothing
     forced a braid.
   - **The rigid triple helix is the time helix.** It carries one phase.
   - **Letting the triangle change shape gives a qubit.** Its shapes form the sphere of a two-state system.
@@ -342,7 +342,7 @@ just all the coils lining up in the same direction"**
   clues, 100 suspects scored against each, a journal, and his one-two-crowd test planned for when he picks.
 - *Came out:* **open.** A first read: no suspect fits every clue; the coil family fits the probability clues and the
   crowd family fits the gravity clues.
-  First runs of his test with the law's coils: a flat crowd's pull is charge-like
+  First runs of his test with the operation's coils: a flat crowd's pull is charge-like
   ([4.4.29.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_4__crowd-of-coils/)); the tangles' energy
   gives a pull that ignores sign but fades fast and cancels in a neutral crowd: mass without a field
   ([4.4.29.5](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_5__gravity-from-energy/)). Still open.
@@ -369,7 +369,7 @@ just all the coils lining up in the same direction"**
 **Probability is "a mod over a very tight coil", with "some sort of physical pull"**
 - *Context:* 15:30 on a call, a minute after the extra-axis hunch below, while hearing about Feynman's arrows.
 - *Tried:* [4.4.28.1](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/) D10:
-  each route's weight is its action read mod one turn (the law at k = i); add the arrows route by route at smaller and
+  each route's weight is its action read mod one turn (the operation at k = i); add the arrows route by route at smaller and
   smaller ħ.
 - *Came out:* **held, in a precise form.** A tight coil pulls the sum onto the least-action path: the arrows of
   fast-changing routes wind round and cancel, the routes near least action line up, and the band that counts narrows
@@ -394,26 +394,26 @@ just all the coils lining up in the same direction"**
 **"I liked these path integrals of Feynman seem promising ... we could look at it like, uh this is the path it it will
 probably take. Based on the path integrals, previous writings."**
 - *Context:* said on a call a minute after the collapse hunch below, while asking how the log's next entry is chosen.
-  *(guess)* The law's lifts had already been shown to write out a sum over histories (4.4.2.1), and the hindsight lean
+  *(guess)* The operation's lifts had already been shown to write out a sum over histories (4.4.2.1), and the hindsight lean
   of 4.4.26.1 had made "what the log has already written" feel like it should steer what comes next. (Spoken; may be
   misheard.)
 - *Tried:* [4.4.28](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/) C1 to C3: Feynman's weight against
-  the law's lift at k = i; a lattice path sum as a product of lifts; the path sum restricted to the log's written
+  the operation's lift at k = i; a lattice path sum as a product of lifts; the path sum restricted to the log's written
   record, against collapse-then-evolve.
-- *Came out:* **held.** Feynman's e^{iS/ħ} is exactly the law's lift at k = i, with the action as the law's flat
+- *Came out:* **held.** Feynman's e^{iS/ħ} is exactly the operation's lift at k = i, with the action as the operation's flat
   coordinate (C61). Summing only the paths through what the log has written gives the next write's odds exactly as
   collapse would (to 6×10⁻¹⁷), and those odds peak on the classical path. So "the path it will probably take, based on
-  previous writings" is the law's path sum filtered by the record. The square (odds = |amplitude|²) still needs 3.3.1's
+  previous writings" is the operation's path sum filtered by the record. The square (odds = |amplitude|²) still needs 3.3.1's
   extra assumption.
 - *Known:* path integrals from short-time steps (Feynman 1948); conditioning histories on records (consistent
-  histories, Sorkin's quantum measure). The reading through the law's lift and flat coordinate is ours.
+  histories, Sorkin's quantum measure). The reading through the operation's lift and flat coordinate is ours.
 
 **"Overall, the conservation of energy and mass is, um respected. But at the lower levels, it just kind of pops in and
 out ... And where it finally ends up, and I don't know if that's the collapse of the wave function. It feels like it
 probably is."**
 - *Context:* on a call, after hearing about quantum mechanics "popping things into existence and out of existence",
   and with the log pages' open question in view: where is each new entry born? He said yes to testing whether
-  collapse is the law writing a new entry while energy balances overall. (Spoken; may be misheard.)
+  collapse is the operation writing a new entry while energy balances overall. (Spoken; may be misheard.)
 - *Tried:* [4.4.28](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/) C0 and C4 to C8: a virtual level
   in a three-level model; a write as an append; energy at a write; the Wigner–Araki–Yanase cost; GRW heating against a
   write with a payer; Diósi–Penrose's clock; the ABL rule.
@@ -446,11 +446,11 @@ reality will be"; "maybe there's a real way that the fabric is leaning".**
   the future "but that's only because it's being written in that future time". (Spoken; may be misheard.)
 - *Tried:* [4.4.26.1](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/)
   H5 to H7: no-signalling against random operations, sharp and weak; weak readings sorted by a later outcome; how far a
-  reader of the law's log can see ahead.
+  reader of the operation's log can see ahead.
 - *Came out:* **half held.** No signal gets back: no-signalling is a theorem and showed no edge (largest change
   6×10⁻¹⁶). But the future does leave a lean in the earlier record: sorted by a later outcome, weak readings lean
   toward it, even past the values the system can take. It is readable only in hindsight, as his own "only because it's
-  being written in that future time" says. In the law's log the fabric leans forward by simulation, exactly h writes
+  being written in that future time" says. In the operation's log the fabric leans forward by simulation, exactly h writes
   for a reader 2h+1 cells wide, then nothing (claim C59).
 - *Known:* no-signalling (Ghirardi, Rimini and Weber 1980); weak values and the two-state vector picture (Aharonov,
   Albert and Vaidman 1988); retrocausal readings (Price, Wharton). The log's horizon is ours.
@@ -461,13 +461,13 @@ wrong."**
   One known way out is a hidden state that already knows the detector settings chosen later (superdeterminism). He
   said this while asking for the lead to be chased. (Spoken; may be misheard.)
 - *Tried:* [4.4.26.1](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/)
-  H3 and H4: how much a source must know of later settings to reach quantum odds, and how much the law's own log
+  H3 and H4: how much a source must know of later settings to reach quantum odds, and how much the operation's own log
   supplies.
-- *Came out:* **held for the law.** Quantum odds need 0.046 bits of the later settings in the source; the law's log
+- *Came out:* **held for the operation.** Quantum odds need 0.046 bits of the later settings in the source; the operation's log
   from a typical start gives exactly 0, in all 1576 placements tried, even where the past cones overlap. A
   superdeterministic writer would have to rig the start by hand (claim C58). This doesn't refute superdeterminism in
   general.
-- *Known:* superdeterminism ('t Hooft) and its price (Hall 2010, 2011) are known; the zero-bit result for the law's log
+- *Known:* superdeterminism ('t Hooft) and its price (Hall 2010, 2011) are known; the zero-bit result for the operation's log
   is ours.
 
 **"Is it reality's writer?"**, about the spinning twisted bubble (the Bartnik–McKinnon soliton), then **"Let's look for a
@@ -476,17 +476,17 @@ writer by its signatures".**
   self-held object, and he asked whether it could be the writer. It is an object in the log, not its writer.
 - *Tried:* [4.4.26](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/): eight traces a writer would
   leave (write speed, write order, cell count, a kept record, a preferred frame, a tick, a cost per write, dice that are
-  deterministic underneath), each checked against the law and known physics.
+  deterministic underneath), each checked against the operation and known physics.
 - *Came out:* **the writer's rules show, its hand hides.** The record shows a speed limit and that nothing is erased
   except at the wall; an arrow and count = volume need an input; the order of writes, a Planck tick, a heat cost per
   write and the dice can't be seen from inside (claims C55, C56). The speed-limit part bears on his "processing limit"
   hunch below, which stays untested as a claim about light.
 - *Known:* birth order as gauge is Rideout–Sorkin's discrete general covariance; heat only on erasure is Landauer and
-  Bennett; a hidden signal that fakes Bell's odds is Toner–Bacon. The reading of the law's two properties (it commutes,
+  Bennett; a hidden signal that fakes Bell's odds is Toner–Bacon. The reading of the operation's two properties (it commutes,
   it undoes) as what hides the writer is ours.
 
 **"I think the length might be a spacetime quantity. Not just a space quantity."**
-- *Context:* he had asked "Should we have a length unit in the law?"; we agreed the law shouldn't carry one and that a
+- *Context:* he had asked "Should we have a length unit in the law?"; we agreed the operation shouldn't carry one and that a
   cell of the self-writing log might, and the test of that was running.
 - *Tried:* [4.4.25](../topics/4__gravity/4_4__time-study/4_4_25__cell-unit/): boosts, counting cells in causal diamonds.
 - *Came out:* **held.** A boost squashes a cell but keeps its spacetime area; counting cells gives spacetime area in every
@@ -500,7 +500,7 @@ writer by its signatures".**
 - *Came out:* **mixed.** A cell works as a unit of spacetime, but a regular grid of them picks a frame and a direction,
   and one free value per cell holds more than a black hole can (claim C53). Randomly placed cells avoid the frame and
   direction problems, which fits the second half of the hunch only if the placement has a deterministic cause. On
-  [4.4.27](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/) random cells keep the law's exact undo with no
+  [4.4.27](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/) random cells keep the operation's exact undo with no
   frame, but the log loses its waves there (C62, C63).
 - *Known:* discreteness at the Planck scale is a common working guess in quantum gravity (causal sets, loop gravity);
   the Lorentz problem of regular grids is known.
@@ -536,10 +536,10 @@ writer by its signatures".**
 **"The speed of light is how long it takes to write the log."**
 - *Context:* talking through the append-only universe and time's arrow.
 - *Tried:* [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/), and again in 4.4.25.
-- *Came out:* **held in the toy.** A log that writes itself by the law is the wave equation, and its signals run at
+- *Came out:* **held in the toy.** A log that writes itself by the operation is the wave equation, and its signals run at
   exactly the write speed, one cell per tick (C28). Catches: the light cone opens to the past as well as the future, and
   the grid picks a frame. The write speed fixes c but not the cell's size (C53).
-- *Known:* light speed as a lattice's update speed is an old idea in cellular-automaton physics; the law's version is
+- *Known:* light speed as a lattice's update speed is an old idea in cellular-automaton physics; the operation's version is
   ours.
 
 **Time's arrow comes from depth or irreducibility ("I'm on that side"), and may be "the key to really cracking this whole
@@ -547,7 +547,7 @@ code"; "I want the law to explain time's arrow ... clean and elegant"; "still de
 the key."**
 - *Context:* the append-only log and the question of why time has a direction.
 - *Tried:* 4.4.19 to 4.4.23.
-- *Came out:* **not by the law alone.** The law gives no arrow: every step undoes (C27). It does say where an arrow can
+- *Came out:* **not by the operation alone.** The operation gives no arrow: every step undoes (C27). It does say where an arrow can
   live, only in the climb, and picking one takes one extra bit (4.4.20). A dial that pushes back, as in general
   relativity, adds none (C35). Still open as a hypothesis (C25).
 - *Known:* the time-symmetry of the basic laws and the boundary-condition origin of the arrow are known (Past
@@ -558,7 +558,7 @@ the key."**
 - *Tried:* [4.4.19](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/) and 4.4.21.
 - *Came out:* **open.** Every write reads back exactly, so uneven-memory logs erase nothing (C29); the full hypothesis
   is C25, open.
-- *Known:* information preservation in unitary physics is known; the law's log is ours.
+- *Known:* information preservation in unitary physics is known; the operation's log is ours.
 
 **"A dial that would take us from complete random to order", and a deterministic hidden rotation under probability, with
 Bell at the heart and the cosine derived.**

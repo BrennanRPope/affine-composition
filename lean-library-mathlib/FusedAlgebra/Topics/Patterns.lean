@@ -24,7 +24,7 @@ determinant is `Q = 1 + k * a + q * a ^ 2`, so the `n`-fold sum is governed by t
 * `wall_absorbs`: a wall is where the determinant vanishes.
 * `iter_multAdd`: at mult-add's point `(1, 0)` the counting pair is `(mpow a n, 1)`.
 * `lucas_fib`, `golden_law_fib`, `golden_cassini`: Fibonacci is the Lucas sequence with `P = 1`,
-  `Q = -1`, the law at `(k, q) = (-1, -1)` adding `1` to itself.
+  `Q = -1`, the operation at `(k, q) = (-1, -1)` adding `1` to itself.
 * `disc_square_or_ge_five`, `no_integer_five_cycle`: the golden ratio appears only through `5`.
 * `one_add_mfib`: the mult-add Fibonacci sequence has Fibonacci exponents.
 
@@ -44,7 +44,7 @@ section CommRing
 
 variable {R : Type*} [CommRing R]
 
-/-- Adding `a` in the law `(k, q)`, acting on the pair `(x, y)` that stands for `x / y`. -/
+/-- Adding `a` in the axioms `(k, q)`, acting on the pair `(x, y)` that stands for `x / y`. -/
 def step (k q a : R) (v : R × R) : R × R :=
   ((1 + k * a) * v.1 + a * v.2, -(q * a) * v.1 + v.2)
 
@@ -57,15 +57,15 @@ theorem stepMatrix_mulVec (k q a x y : R) :
   ext i
   fin_cases i <;> simp [stepMatrix, step, mulVec, dotProduct, Fin.sum_univ_two]
 
-/-- The step's top entry is the law's numerator: `x + a * y + k * x * a`. -/
+/-- The step's top entry is the operation's numerator: `x + a * y + k * x * a`. -/
 theorem step_num (k q a x y : R) : (step k q a (x, y)).1 = x + a * y + k * x * a := by
   simp only [step]; ring
 
-/-- The step's bottom entry is the law's denominator: `y - q * x * a`. -/
+/-- The step's bottom entry is the operation's denominator: `y - q * x * a`. -/
 theorem step_den (k q a x y : R) : (step k q a (x, y)).2 = y - q * x * a := by
   simp only [step]; ring
 
-/-- With `y = 1` the step is exactly the law: numerator `wAdd k x a`, denominator
+/-- With `y = 1` the step is exactly the operation: numerator `wAdd k x a`, denominator
 `1 - q * x * a`. -/
 theorem step_is_law (k q a x : R) : step k q a (x, 1) = (wAdd k x a, 1 - q * x * a) :=
   Prod.ext (by simp only [step, wAdd_def]; ring) (by simp only [step]; ring)
@@ -111,7 +111,7 @@ theorem iter_lucas (k q a : R) (n : ℕ) :
 theorem step_trace (k q a : R) : (stepMatrix k q a).trace = 2 + k * a := by
   simp [stepMatrix, trace_fin_two]; ring
 
-/-- The determinant of the step is `Q = 1 + k * a + q * a ^ 2`: the law's wall polynomial. -/
+/-- The determinant of the step is `Q = 1 + k * a + q * a ^ 2`: the operation's wall polynomial. -/
 theorem step_det (k q a : R) : (stepMatrix k q a).det = 1 + k * a + q * a ^ 2 := by
   simp [stepMatrix, det_fin_two]; ring
 
@@ -121,7 +121,7 @@ theorem wall_absorbs (k q w x y : R) (hw : 1 + k * w + q * w ^ 2 = 0) :
     (step k q w (x, y)).1 = w * (step k q w (x, y)).2 := by
   simp only [step]; linear_combination x * hw
 
-/-- Associativity of the law, read on the counting sequence, is Lucas's addition rule:
+/-- Associativity of the operation, read on the counting sequence, is Lucas's addition rule:
 `U (m + n + 1) = U (m + 1) * U (n + 1) - Q * U m * U n`. -/
 theorem lucas_add (P Q : R) (m n : ℕ) :
     lucas P Q (m + n + 1) =
@@ -193,7 +193,7 @@ theorem golden_step (x y : R) : step (-1) (-1) 1 (x, y) = (y, x + y) := by
 theorem ladder_is_step (p : ℤ × ℤ) : SimpleLaws.ladderStep p = step 1 (-1) 1 p := by
   simp [SimpleLaws.ladderStep, step, one_add_one_eq_two]
 
-/-- Mirror: flipping the sign of every value takes the law at `(k, q)` to the law at `(-k, q)`.
+/-- Mirror: flipping the sign of every value takes the operation at `(k, q)` to the operation at `(-k, q)`.
 This is `MultAdd.wAdd_neg_neg`. -/
 theorem mirror_num (k a b : R) : -wAdd k (-a) (-b) = wAdd (-k) a b := by
   rw [wAdd_neg_neg, neg_neg]
@@ -214,7 +214,7 @@ theorem lucas_fib (n : ℕ) : lucas (1 : R) (-1) n = Nat.fib n := by
   | one => simp
   | more n ih₁ ih₂ => rw [lucas_succ_succ, ih₁, ih₂, Nat.fib_add_two]; push_cast; ring
 
-/-- In the law `a ⊕ b = (a + b - a * b) / (1 + a * b)`, adding `1` to itself `n + 1` times gives
+/-- In the axioms `a ⊕ b = (a + b - a * b) / (1 + a * b)`, adding `1` to itself `n + 1` times gives
 `F (n + 1) / F (n + 2)`: `1, 1/2, 2/3, 3/5, 5/8, …`, marching into the golden wall `1 / φ`. -/
 theorem golden_law_fib (n : ℕ) :
     iter (-1 : R) (-1) 1 (n + 1) = ((Nat.fib (n + 1) : R), (Nat.fib (n + 2) : R)) := by

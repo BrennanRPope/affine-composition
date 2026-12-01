@@ -1,6 +1,6 @@
 # What is the k^(m−1) cube weighting already called? (Nov 27, 2026)
 
-**Tree [0.1.5-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.5-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 **Result in two sentences.** The k^(m−1) corner weighting is not ours: it already has a name in at least six fields,
 including Sugeno's λ-measures, the multiplicative formal group law, the single-box Grothendieck polynomial of K-theory,

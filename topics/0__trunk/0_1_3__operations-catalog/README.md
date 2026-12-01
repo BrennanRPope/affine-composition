@@ -1,6 +1,6 @@
 # Operations catalog: the moves we keep using, and what to call them
 
-**Tree [0.1.3-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.3-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 *Nov 25, 2026. Brennan asked (timeline, voice): "If there are any other basic operations like this one that we're using that don't have coined names of their own, I'd like to know. They're basically combinations of functions. I'd like to start using the shorthand versions of them." And: "the shifting and bending and the different ways of using the dials. What could be operations?"*
 

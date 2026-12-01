@@ -5,7 +5,7 @@
   Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md and its
   checks.py. Core Lean only (no mathlib), no `sorry`. Imports Base only.
 
-    1. Stretches compose by the law. Stretch a spring by the ratio 1 + k·a, then stretch the result by 1 + k·b: the
+    1. Stretches compose by the operation. Stretch a spring by the ratio 1 + k·a, then stretch the result by 1 + k·b: the
        total ratio is 1 + k·(a ∘ b) (`stretches_compose`, which is Base's `circK_lift` read for springs). So the
        law at k = 1 is how engineering strains combine; its flat coordinate is Hencky's log strain (known, 1928).
     2. A coil spring's stiffness is its wire's twist stiffness: k·R²·L = G·J with L = 2πRn, 32J = πd⁴ and D = 2R

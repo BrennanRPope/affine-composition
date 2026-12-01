@@ -4,7 +4,7 @@
   workspace where this was written. Style follows the project's compiled files (core `Int`, `grind`).
   Every identity below was also checked symbolically with sympy (../algebra_checks.py).
 
-  The map's plane: a point (p, q) is the law
+  The map's plane: a point (p, q) is the operation
       F_{p,q}(a, b) = (a + b + p·a·b) / (1 − q·a·b)
   p = weight of the corner cell ab (the dial k), q = weight of the next-layer cells a²b, ab² (the bend).
   To stay inside core Lean the laws are written as numerator/denominator pairs over `Int`,
@@ -48,7 +48,7 @@ theorem riccati_rate (p q a : Int) : (1 + p * a) * 1 - a * (-(q * a)) = 1 + p * 
 
 /-! ### 3. The lens: walls
     Write p = −(u + v), q = u·v, so 1 + p a + q a² = (1 − u a)(1 − v a): the walls sit at a = 1/u, 1/v.
-    The lens M(x) = (1 − u x)/(1 − v x) turns the law into multiplication: M(a ⊕ b) = M(a)·M(b). -/
+    The lens M(x) = (1 − u x)/(1 − v x) turns the operation into multiplication: M(a ⊕ b) = M(a)·M(b). -/
 theorem rate_factors (u v a : Int) : 1 + (-(u + v)) * a + (u * v) * a * a = (1 - u * a) * (1 - v * a) := by grind
 
 /-- the lift, cross-multiplied: (D − u N)(1 − v a)(1 − v b) = (D − v N)(1 − u a)(1 − u b) -/
@@ -77,7 +77,7 @@ theorem velocity_point (a b : Int) : num (-(1 + (-1))) a b = a + b ∧ den (1 * 
 /-- the parabola: the discriminant of the walls is (u − v)² -/
 theorem discriminant (u v : Int) : (-(u + v)) * (-(u + v)) - 4 * (u * v) = (u - v) * (u - v) := by grind
 
-/-- the parabola itself (a double wall, u = v): the lens N(x) = x/(1 − u x) turns the law into addition.
+/-- the parabola itself (a double wall, u = v): the lens N(x) = x/(1 − u x) turns the operation into addition.
     Cross-multiplied: N·(1 − u a)(1 − u b) = (a(1 − u b) + b(1 − u a))·(D − u N), with D − u N = (1 − u a)(1 − u b). -/
 theorem parabola_additive (u a b : Int) :
     num (-(u + u)) a b = a * (1 - u * b) + b * (1 - u * a) := by

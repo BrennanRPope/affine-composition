@@ -1,19 +1,20 @@
-"""Draws docs/law/law_map.png: the law at the centre, what is proved from it in Lean, what is derived but only
+"""Draws docs/axioms/axioms_map.png: the operation at the centre, what is proved from it in Lean, what is derived but only
 checked numerically, and, outside, what is borrowed (added by hand), open, or ruled out. Rerun after any change
-to docs/LAW.md's lists."""
+to docs/AXIOMS.md's lists."""
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt, numpy as np
 from matplotlib.patches import Circle, Wedge
 rings=[  # (inner radius, outer radius, colour, label, items)
- (1.6,4.0,'#2a9d6f','proved in Lean',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
- (4.0,6.0,'#3d7cc9','derived, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','graphics fluid = NS (C48)']),
+ (1.6,4.0,'#2a9d6f','core theorems (Lean)',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
+ (4.0,6.0,'#3d7cc9','core results, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','graphics fluid = NS (C48)']),
 ]
 outer=[('#e08a1e','borrowed',['two stiffnesses (8, 1/4)','width cost (w² − 1)²','loose coil with\nno own spring','three space\ndimensions','the sizes ħ and G (C53)','masses slow\nclocks alike']),
        ('#8a5cc2','open, asked',['space stretches\nwith clocks (γ = 1)?','sync form:\nrates or phases?','append-only log (C25)','Kerr from a shift (C26)']),
-       ('#c94a4a','ruled out',['the law braids (C67)','coils on links alone','plain spring net pulls','halving by iteration (C20)','a shared clock\n(screens)','clocks alone\nas gravity (γ = 0)'])]
+       ('#c94a4a','ruled out',['the operation braids (C67)','coils on links alone','plain spring net pulls','halving by iteration (C20)','a shared clock\n(screens)','clocks alone\nas gravity (γ = 0)'])]
 fig,ax=plt.subplots(figsize=(14,14)); ax.set_aspect('equal'); ax.axis('off'); ax.set_xlim(-9.6,9.6); ax.set_ylim(-9.9,10.0)
 ax.add_patch(Circle((0,0),1.6,color='#1f2a36'))
-ax.text(0,0.55,'a ∘ₖ b =\na + b + k·ab',ha='center',va='center',color='white',fontsize=12.5,weight='bold')
+ax.text(0,1.0,'AXIOMS',ha='center',va='center',color='#9fe0c4',fontsize=9,weight='bold')
+ax.text(0,0.5,'a ∘ₖ b =\na + b + k·ab',ha='center',va='center',color='white',fontsize=12.5,weight='bold')
 ax.text(0,-0.25,'1 + k(a∘b) =\n(1+ka)(1+kb)',ha='center',va='center',color='#cfd8e3',fontsize=9.5)
 ax.text(0,-0.95,'own clock at each point,\nclocks tend to agree',ha='center',va='center',color='#9fe0c4',fontsize=8)
 for r0,r1,col,lab,items in rings:
@@ -36,6 +37,6 @@ for col,lab,items in outer:
     am=np.radians((a0+a1)/2); ax.text(9.2*np.cos(am),9.2*np.sin(am),lab,ha='center',va='center',fontsize=12,color=col,weight='bold')
 for r0,r1,col,lab,items in rings:
     pass
-ax.text(0,-9.75,'Green: proved in Lean from the law.   Blue: derived, checked numerically.   Orange: added by hand (borrowed).   Purple: open, waiting.   Red: tried and ruled out.',ha='center',fontsize=9.5,color='#44505c')
-ax.text(0,9.75,'What is in the law, and what is not (Dec 1, 2026)',ha='center',fontsize=15,weight='bold',color='#1f2a36')
-plt.savefig('law_map.png',dpi=110,bbox_inches='tight',facecolor='white')
+ax.text(0,-9.75,'Green: core theorems, proved in Lean from the axioms.   Blue: core results, checked numerically.   Orange: added by hand (borrowed).   Purple: open, waiting.   Red: tried and ruled out.',ha='center',fontsize=9.5,color='#44505c')
+ax.text(0,9.75,'What is in the axioms, and what is not (Dec 1, 2026)',ha='center',fontsize=15,weight='bold',color='#1f2a36')
+plt.savefig('axioms_map.png',dpi=110,bbox_inches='tight',facecolor='white')

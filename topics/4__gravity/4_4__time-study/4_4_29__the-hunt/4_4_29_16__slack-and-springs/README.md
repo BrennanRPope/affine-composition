@@ -28,7 +28,7 @@ Page 4.2.4 boosted Newton's static pull U with the dial's boost and got a drag t
 
 - **Plain springs are ruled out as gravity.** The rule-it-out test held: a spring net with knots that draw in slack has no long-range pull.
 - **The pull lives in a field with no spring of its own.** The loose coil's width gives 1/r² only when nothing ties it to a fixed rest width. The same split shows up for clocks (4.4.29.18): a shared clock screens, neighbour-only sync reaches far. Gravity's weakness reads as G ∝ 1/(the net's stiffness), as in Sakharov's induced gravity.
-- **The electron's loose coil isn't that field.** At λ = 1/4 its pull is screened. A separate, massless mode of the rope would be needed. That is borrowed for now (docs/LAW.md, section 4).
+- **The electron's loose coil isn't that field.** At λ = 1/4 its pull is screened. A separate, massless mode of the rope would be needed. That is borrowed for now (docs/AXIOMS.md, section 4).
 - **A horizon-like edge.** A knot that keeps winding draws a region to zero whose radius is linear in what it holds, as the Schwarzschild radius is linear in mass. Only the shape is tested, not any number.
 - **A scalar field is not enough.** As the literature check (4.4.29.17) and 4.4.29.18 found, a scalar pull bends no light. Space has to stretch with it.
 
@@ -49,7 +49,7 @@ Page 4.2.4 boosted Newton's static pull U with the dial's boost and got a drag t
 
 ## Lean
 
-`lean-library/FusedAlgebra/Topics/Lean_4_4_29_16__Springs.lean` (core Lean, no `sorry`): strains compose by the law (stretch ratios multiply, `stretches_compose`); the coil-spring stiffness formula k = G d⁴/(8 D³ n) from wire twist (`helix_stiffness`); when a cubic net is isotropic (`cubic_net_isotropic`); the dragging pattern's axis and equator values 2 and −1 (`drag_axis`, `drag_equator`).
+`lean-library/FusedAlgebra/Topics/Lean_4_4_29_16__Springs.lean` (core Lean, no `sorry`): strains compose by the operation (stretch ratios multiply, `stretches_compose`); the coil-spring stiffness formula k = G d⁴/(8 D³ n) from wire twist (`helix_stiffness`); when a cubic net is isotropic (`cubic_net_isotropic`); the dragging pattern's axis and equator values 2 and −1 (`drag_axis`, `drag_equator`).
 
 ## Known vs new
 

@@ -34,7 +34,7 @@ Neither is a route to new physics.
 - Give each short segment the weight e^{iS/ħ}. With the dial k = i/ħ and a = (weight − 1)/k, chaining segments by ∘ₖ gives
   exactly e^{i·(total action)/ħ} (check A1). This is the lift 1 + k·a (the slope m of y = mx + b, [0.7](../../0__trunk/0_7__slope-intercept/README.md)) at work: it turns ∘ₖ into multiplication.
 - In the action coordinate, a = E(k·s)/k with E(x) = eˣ − 1, the height-flow map, and ∘ₖ becomes plain + on actions (A1b).
-- **Correction to the brief.** Real k > 0 is *not* the circle or tan-law side: for real k the law is always in the line
+- **Correction to the brief.** Real k > 0 is *not* the circle or tan-law side: for real k the operation is always in the line
   class (discriminant k² > 0, A3). The tan law (t₁ + t₂)/(1 − t₁t₂/4) for t = 2 tan(θ/2) is ∘ₖ at *imaginary* k seen
   through the slide x ↦ x/(1 + (k/2)x), which is the Cayley map (A2, A2b).
 - *Known:* phases add (de Moivre); the circle class and the Cayley chart (Coleman–McGuinness 1991, already cited on the

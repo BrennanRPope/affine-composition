@@ -7,7 +7,7 @@ public import FusedAlgebra.Basic
 
 A small kit of mult-add lemmas proves a family of known information-theory laws. The weighted
 mult-add `wAdd k a b = a + b + k * a * b` says how the corner cell `a * b` of the mult-add square
-is counted, and the weight is read off the law:
+is counted, and the weight is read off the operation:
 
 * `k = -1`: failure chances of independent parts (`union_rule`, `series_system`), Gini–Simpson
   entropy (`gini_simpson`), Kraft slack (`kraft_slack`), erasure channels (`bec_capacity`);

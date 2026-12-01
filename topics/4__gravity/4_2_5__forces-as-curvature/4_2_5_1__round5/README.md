@@ -8,7 +8,7 @@
 
 ## Verdict first
 
-1. **Done:** one 12 × 12 chain of our law (4 spacetime directions plus the 8 directions of SU(3)'s own group space) carries the strong force's field as curvature, exactly as rounds 3 and 4 did for light and the weak force.
+1. **Done:** one 12 × 12 chain of our operation (4 spacetime directions plus the 8 directions of SU(3)'s own group space) carries the strong force's field as curvature, exactly as rounds 3 and 4 did for light and the weak force.
 2. **The gluon self-interaction is the twist of the hidden space.** A field made only of the k·ab (commutator) term shows up as 12D curvature when the hidden space's symmetries don't commute, and vanishes on a flat 8-torus whose symmetries do.
 3. **The colour factor C_A = 3 is the hidden space's own curvature.** Measured from loops with no field: curvature × ρ² ÷ 8 = 3.000000. LEP's four-jet events measure 2.93 ± 0.60 (ALEPH) and 3.02 ± 0.55 (OPAL). This is QCD's number seen as geometry, not a new prediction: C_A is fixed once the group is SU(3).
 4. **The hard limit is unchanged, and twist does not remove it.** Witten (1981) showed that fitting all three forces this way needs 11 dimensions and gives no left-handed matter. The index argument below says a twist (torsion) can't fix that on its own.
@@ -34,7 +34,7 @@
 
 Why the group space and not CP²: Witten's minimal choice for SU(3) is the 4D space CP², which has SU(3) as its symmetry but whose symmetry fields change length from place to place, so the Kaluza–Klein formula only holds after averaging over the hidden space. On the group space every symmetry field has the same length everywhere (J2), so the formula holds at each point and a single set of loops tests it. The cost is 8 hidden directions instead of 4. CP² also cannot carry ordinary spinors (it has no spin structure), which is part of Witten's trouble with matter.
 
-## What is textbook and what our law adds
+## What is textbook and what our operation adds
 
 | Piece | Status | Who |
 |---|---|---|
@@ -43,7 +43,7 @@ Why the group space and not CP²: Witten's minimal choice for SU(3) is the 4D sp
 | C_A = 3 measured in four-jet events | **Measured** | ALEPH, OPAL (Stenzel, hep-ex/0410064) |
 | 11 dimensions minimum for all three forces; no left-handed matter in plain Kaluza–Klein | **Textbook** | Witten, Nucl. Phys. B 186, 412 (1981) |
 | Net handedness of massless matter fixed by an index that the hidden space's symmetries force to zero | **Textbook** | Witten, in *Shelter Island II* (1983); Atiyah and Hirzebruch (1970) |
-| One chain of our law carrying gravity, light, SU(2) and SU(3) as loops on one ring | **New here** (a reading) | |
+| One chain of our operation carrying gravity, light, SU(2) and SU(3) as loops on one ring | **New here** (a reading) | |
 | The k·ab term read as the twist of the hidden space, and C_A read as its curvature | **New here as a reading**; the formulas are textbook | |
 
 Nothing here goes beyond GR plus the Standard Model's forces. Every match is a match because the textbook theory matches.
@@ -52,7 +52,7 @@ Nothing here goes beyond GR plus the Standard Model's forces. Every match is a m
 
 The weak force acts only on left-handed matter, and plain Kaluza–Klein produces left- and right-handed massless particles in equal numbers. The count that matters is the net number, left minus right, of massless solutions of the Dirac equation on the hidden space. That number is an index, and it does not change when the equation is changed by a term without derivatives. Adding a twist (torsion) to the hidden space changes the Dirac equation by exactly such a term. So twist can create or remove massless particles, but only in left–right pairs; it cannot make the net handedness nonzero. On a group space like SU(3) the index is zero for a further reason: its directions can be framed everywhere (it is parallelizable), which forces the relevant topological number to vanish.
 
-The known ways out add something besides geometry: extra fields with flux through the hidden space (Randjbar-Daemi, Salam and Strathdee 1983), or hidden spaces with edges and singular points, which is where string theory went. If our law is to say something new here, it would have to supply such a flux or edge from the twisted-boost structure itself. That is an open question, not a result.
+The known ways out add something besides geometry: extra fields with flux through the hidden space (Randjbar-Daemi, Salam and Strathdee 1983), or hidden spaces with edges and singular points, which is where string theory went. If our operation is to say something new here, it would have to supply such a flux or edge from the twisted-boost structure itself. That is an open question, not a result.
 
 ## A second limit worth stating
 

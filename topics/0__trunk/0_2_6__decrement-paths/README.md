@@ -1,6 +1,6 @@
 # Decrement paths: a timing assumption is a path through the cube
 
-**Tree [0.2.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the law › 0.2 The rungs (hyperoperation ladder)
+**Tree [0.2.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.2 The rungs (hyperoperation ladder)
 
 **Result in one sentence:** yes, the picture holds for any number of causes. Uniform timing hands each corner of
 the cube to its members in equal shares, which is the Shapley value, and constant force is the same straight-line
@@ -56,7 +56,7 @@ and see what the fuller theory (the plane dial) says about it.
   (checks D3, for k = −1, −0.4, 0.7 and 2). At k = −1 this is constant force: share ∝ log(1 − qⱼ), the textbook formula
   (checks C1 to C3).
 - So the two textbook assumptions are not two separate ideas. They are one diagonal rule (Aumann–Shapley) applied
-  in two coordinate systems. At k = 0 the law is a plain sum and the two rules agree.
+  in two coordinate systems. At k = 0 the operation is a plain sum and the two rules agree.
 
 ## Fig 4. Dependent causes: the total is a plane law, and the Shapley reading breaks
 

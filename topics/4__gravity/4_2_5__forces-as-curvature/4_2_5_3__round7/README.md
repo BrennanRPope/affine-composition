@@ -11,7 +11,7 @@
 1. **Twist moves matter's masses, and at special strengths makes some of it massless.** On the round hidden 3-sphere no matter particle is massless (the lightest has mass 3/(2r)). Twisting the sphere all the way flat (its parallelizing twist) makes exactly 2 massless modes, the constant spinors.
 2. **But twist makes them in left–right pairs.** With an even number of hidden directions (here the 3-sphere times a circle), every twist that makes massless matter makes as many left-handed as right-handed. The net handedness stays zero, so twist alone cannot give the weak force's left-handed matter. This shows round 5's index argument on explicit spectra.
 3. **Magnetic flux through a hidden 2-sphere does give one hand only.** Flux n gives n massless modes, all of one handedness. This is the textbook way out (Randjbar-Daemi, Salam and Strathdee 1983) and the reason string theory and its relatives carry fluxes.
-4. **What that means for our law:** if the twisted-boost structure is to explain left-handed matter, it has to produce something that acts like flux through the hidden space, not only twist. That is the sharp open question this round leaves.
+4. **What that means for our operation:** if the twisted-boost structure is to explain left-handed matter, it has to produce something that acts like flux through the hidden space, not only twist. That is the sharp open question this round leaves.
 
 ![f14](figures/f14_twist_and_handedness.png)
 
@@ -30,7 +30,7 @@
 
 How the operators are built: functions on SU(2) split into copies of each spin-j representation (Peter–Weyl), so the Dirac operator becomes a matrix made from spin-j angular-momentum matrices and is diagonalised numerically; no eigenvalue formula is put in. The twist strength t scales the twist part of the spin connection: t = 0 is the ordinary (Levi-Civita) one, t = ±1 are the two flat Cartan–Schouten connections whose twist cancels the sphere's curvature. Other conventions for how spinors feel twist (for example the "one-third" Dirac operator) move the crossing points but not the left–right pairing.
 
-## What is textbook and what our law adds
+## What is textbook and what our operation adds
 
 | Piece | Status | Who |
 |---|---|---|
@@ -44,8 +44,8 @@ These are illustrations of textbook theorems on explicit spectra, not independen
 
 ## Next rounds
 
-1. **Full Einstein equations from loops:** Regge's method on a small triangulated patch, with each deficit read by our law.
-2. **Flux from the law:** look for a configuration of the twisted boosts that acts like magnetic flux through a hidden 2-sphere, and count the massless modes it gives.
+1. **Full Einstein equations from loops:** Regge's method on a small triangulated patch, with each deficit read by our operation.
+2. **Flux from the axioms:** look for a configuration of the twisted boosts that acts like magnetic flux through a hidden 2-sphere, and count the massless modes it gives.
 3. **Lean:** the loop identity a∘b∘ā∘b̄ = k[a, b](1 + kā)(1 + kb̄) in any ring.
 
 ## Sources

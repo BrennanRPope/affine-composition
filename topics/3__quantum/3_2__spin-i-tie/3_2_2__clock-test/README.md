@@ -11,7 +11,7 @@ the torsion / Klein bottle idea, "if this one clock is time, it's literally time
 already has one, and time "twisted like a helix" with "all the rest of space bent into time".*
 
 Checks: `checks.py` → `checks_output.txt` (**22 / 22 pass**; numpy, scipy, sympy; Monte Carlo where marked), results in
-`results.json`. Pictures: `figures.py` → `figures/` k1 to k7. Colour key: **blue = the law's own reading; orange =
+`results.json`. Pictures: `figures.py` → `figures/` k1 to k7. Colour key: **blue = the operation's own reading; orange =
 textbook physics; grey = reference lines.** Everything not marked "ours" reproduces known results.
 
 This page builds on, and does not redo, `probability-entanglement/` (Bell's wall for loops and helices; the whole-path
@@ -26,7 +26,7 @@ between them (at least 0.41 bits per pair), and twisting time into a helix never
 
 The version of Brennan's idea that survives every test here is already in the literature: a deterministic world with
 one global clock, nonlocal like Bohm's, where the Born rule is what you see when you can only read the clock coarsely
-(Valentini 1991). It has a known, testable prediction, but it is not specific to our law.
+(Valentini 1991). It has a known, testable prediction, but it is not specific to our operation.
 
 ## The idea, in one sentence, and a name
 
@@ -88,18 +88,18 @@ system = whole turns": a mirror world running backwards (K3).*
   Along the other direction it follows e^(+iHτ). The real wave function holds both. **Which sign the i has is which way
   gravity's clock winds.**
 
-## Part B · is the law's fused shift the clock?
+## Part B · is the operation's fused shift the clock?
 
 ![k3](figures/k3_gravity_clock_and_slice.png)
 
 *k3. A: the gravity-clock error falls like 1/M (K4). B: the real de Sitter state for q = ¼, 1, 4. It does not
-oscillate below a = 1/√q, the law's slice size, so there is no clock there; above it, it oscillates, and a clock and a
+oscillate below a = 1/√q, the operation's slice size, so there is no clock there; above it, it oscillates, and a clock and a
 phase appear (K5: 0 crossings below; 159, 40, 10 above, matching the WKB count to within one).*
 
-- **K5 (Hartle–Hawking textbook; the identification with the law's slice is ours).** The switch from "no time" to
-  "time" sits exactly at the law's slice size 1/√q (round 16).
+- **K5 (Hartle–Hawking textbook; the identification with the operation's slice is ours).** The switch from "no time" to
+  "time" sits exactly at the operation's slice size 1/√q (round 16).
 - **K6 (ours).** The clock read off the oscillation, τ = arccosh(√q·a)/√q, gives a = cosh(√q τ)/√q, the closed de
-  Sitter growth. The law's fused shift with real k = √q produces that growth; with imaginary k it turns matter by
+  Sitter growth. The operation's fused shift with real k = √q produces that growth; with imaginary k it turns matter by
   e^(−iHτ). **One fused shift plays both clocks: real k is the geometry's clock, imaginary k is matter's phase.**
 
 ## Part C · can a small clock nobody can read make the odds?
@@ -134,7 +134,7 @@ couples the two particles, and stays at 2 when it turns each separately.*
 - **D3 (Pironio 2003).** The minimum is √2 − 1 = 0.414 bits per pair on average; a mix of the one-bit strategy and the
   best local rule reaches 2√2 at exactly that cost.
 - **D4 (textbook, our framing).** A shared *quantum* clock reaches 2√2, but only when the turn it drives couples the
-  particles, and the odds read off it are the Born rule, assumed. It is ordinary quantum mechanics. The law's fused shift
+  particles, and the odds read off it are the Born rule, assumed. It is ordinary quantum mechanics. The operation's fused shift
   acting on the joint state behaves the same way.
 
 **What it costs, in known terms:** a shared clock buys 2√2 with a signal (at least 0.41 bits per pair), with
@@ -152,7 +152,7 @@ information causality (Pawłowski et al. 2009), as the earlier page found.
   timelike curves (Gödel-type), which is why the closed case is usually treated in imaginary time.
 - **Open (Brennan's helix):** space turns steadily as time runs, never closing. Locally that is a rotating frame; for
   the whole cosmos it is a rotating universe (Gödel 1949 is the famous exact one). The helix is the circle's universal
-  cover, as `probability-entanglement/` §7 already notes for the law's lift log(1 + x).
+  cover, as `probability-entanglement/` §7 already notes for the operation's lift log(1 + x).
 - **Concentrated on a line:** a spinning cosmic string, where going round it shifts time by a fixed amount (Deser,
   Jackiw and 't Hooft 1984; Mazur 1986). Read as geometry, it is a timelike screw dislocation, with torsion on the line
   (Tod 1994; Letelier 1995). Mazur's result is the closest known version of "helical time plus wrapping": asking the
@@ -175,13 +175,13 @@ needs two full turns.*
 - **T3 (textbook).** Closed helical time shifts energies; it doesn't create the phase.
 - **T4.** Twisting each particle by its own amount, at 25 pitches over two turns, leaves the singlet's best CHSH at
   2.828427; turning both together leaves the singlet unchanged. **No pitch moves the Born odds or 2√2.**
-- **T7 (ours, using `torsion-dial/`).** Torsion read as the law's order gap k[A, B]: a step in time and a turn of space
+- **T7 (ours, using `torsion-dial/`).** Torsion read as the operation's order gap k[A, B]: a step in time and a turn of space
   commute, so steady helical time carries no torsion (gap 0), matching `klein-universe/`'s finding for shape twists.
   Torsion needs the twist concentrated on a line (the spinning string) or spin density (Einstein–Cartan).
 
 ![k6](figures/k6_law_helix_and_pitch.png)
 
-*k6. A: the law's fused shift e^(kτ). Real k grows (de Sitter), imaginary k turns (the quantum phase), complex k would
+*k6. A: the operation's fused shift e^(kτ). Real k grows (de Sitter), imaginary k turns (the quantum phase), complex k would
 spiral, a helix in scale and phase, but round 16's sign table bars it (T5). B: how fast a helix can turn. The CMB allows
 the cosmos to turn at most about 10⁻²⁸ rad/s; one radian per Hubble time is 2 × 10⁻¹⁸; the internal Compton clocks turn at
 8 × 10²⁰ (electron) and 1 × 10²⁴ (proton) rad/s.*
@@ -212,13 +212,13 @@ the clock.
 | Page–Wootters; relational time; energy zero as a convention with a clock | Textbook (Page and Wootters 1983; Höhn, Smith and Lock 2021) |
 | Real numbers without a shared turn give a mirror sector (K3) | Ours as a check; the shared-J requirement is Stueckelberg 1960 |
 | The i's sign = the gravitational phase direction (K4) | Textbook (Banks 1985; Kiefer and Singh 1991) |
-| HH state turns on time at 1/√q, the law's slice (K5, K6) | HH textbook; the slice identification is ours |
+| HH state turns on time at 1/√q, the operation's slice (K5, K6) | HH textbook; the slice identification is ours |
 | Global phase does nothing; relative phase averaging; envariance (P1–P3) | Textbook (Zurek 2005) |
 | Local clock ≤ 2; one bit gives 2√2; 0.414 bits minimum (P4, D1–D3) | Textbook (Bell 1964; Toner and Bacon 2003; Pironio 2003) |
 | Shared quantum clock: coupling, not sharing, crosses Bell's line (D4) | Textbook content, our framing |
 | Twist phases, spinor sign, mapping-torus levels (T1, T3) | Textbook |
 | A twist can't be the i (spin-dependent, axis-bound) (T2) | Ours, from textbook facts |
-| Steady helical time has no torsion as the law's order gap (T7) | Ours (uses `torsion-dial/`) |
+| Steady helical time has no torsion as the operation's order gap (T7) | Ours (uses `torsion-dial/`) |
 | One dial can't be a helix under the sign table (T5) | Ours, conditional on round 16 |
 
 ## How far toward quantum gravity, and any prediction
@@ -226,12 +226,12 @@ the clock.
 - **Toward quantum gravity:** this round lands somewhere real. In the frozen universe of quantum gravity (H Ψ = 0) the
   i survives as the turn the clock and everything else share, and its sign is the direction gravity's clock winds. The
   law's slice 1/√q is where that clock switches on. All of that is textbook quantum cosmology with a law-shaped reading.
-- **Prediction candidate:** none specific to the law. The family that keeps "deterministic at the root" alive (Bohm with
+- **Prediction candidate:** none specific to the operation. The family that keeps "deterministic at the root" alive (Bohm with
   Valentini) has one: **quantum non-equilibrium**, relic departures from the Born rule from the early universe, sought
   as a loss of power on the largest scales of the CMB (Valentini's programme). That belongs to Valentini, not to us.
   For forces round 27: nothing new to add.
-- **What would make it ours:** a reason, inside the law, why a shared clock's signal stops at 2√2 rather than 4. The
-  natural next step is to translate information causality into the law's composition rule.
+- **What would make it ours:** a reason, inside the axioms, why a shared clock's signal stops at 2√2 rather than 4. The
+  natural next step is to translate information causality into the operation's composition rule.
 
 ## Sources
 

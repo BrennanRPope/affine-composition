@@ -8,19 +8,19 @@
 > of the log that holds a block of cells and computes from them. "Weak value" is Aharonov, Albert and Vaidman's
 > term. See [NAMING-COLLISIONS.md](../../../../../docs/NAMING-COLLISIONS.md).
 
-![The ways out of Bell's bound, and where each one ends for the law's writer](figures/hb1_ways_out.png)
+![The ways out of Bell's bound, and where each one ends for the operation's writer](figures/hb1_ways_out.png)
 
 **Status: open.** Dec 1, 2026. Asked by Brennan in the math channel on a call. Checks: [`checks.py`](checks.py) →
 [`checks_output.txt`](checks_output.txt), **7 of 7 pass** (H4 and H7 exact, by ranks over prime fields with a direct
-run of the law as a cross-check; H1, H2, H5 and H6 floating point; H3 a convex optimisation; about nine seconds).
+run of the operation as a cross-check; H1, H2, H5 and H6 floating point; H3 a convex optimisation; about nine seconds).
 Numbers in [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) hb1 to hb5.
 Hashes: [`SHA256SUMS`](SHA256SUMS). Claims C58 and C59 in [CLAIMS.md](../../../../../docs/CLAIMS.md). No new Lean:
-the Lean behind this page is 4.4.26's (the law's order is gauge, the matrix law's isn't, and a local writer stays
+the Lean behind this page is 4.4.26's (the operation's order is gauge, the matrix law's isn't, and a local writer stays
 within Bell's bound).
 
 ## The result first
 
-**A hidden writer of the law's log can't reach quantum odds and stay unseen, and nothing earlier can read the
+**A hidden writer of the operation's log can't reach quantum odds and stay unseen, and nothing earlier can read the
 probability cloud before it settles.**
 
 - **A finite-speed hidden signal shows itself (H1).** If the writer sends one bit from one detector to the other at
@@ -28,13 +28,13 @@ probability cloud before it settles.**
   2√2 to Bell's 2. Experiments see no fall (the influence would have to be faster than about 10⁴ c in the frames
   tested), and Bancal and colleagues proved in 2012 that any finite speed lets four parties signal, so the order
   would show.
-- **An infinite-speed hidden signal is not the law's writer.** It needs a preferred frame kept out of sight (Bohm's
-  way); the law's writes stop at the light cone (C28).
-- **Writing the future costs 0.046 bits, and the law doesn't pay it (H3, H4).** A local writer whose hidden state
-  already knows the later settings reaches 2√2 with 0.046 bits of that knowledge. The law's own log, started
+- **An infinite-speed hidden signal is not the operation's writer.** It needs a preferred frame kept out of sight (Bohm's
+  way); the operation's writes stop at the light cone (C28).
+- **Writing the future costs 0.046 bits, and the operation doesn't pay it (H3, H4).** A local writer whose hidden state
+  already knows the later settings reaches 2√2 with 0.046 bits of that knowledge. The operation's own log, started
   typically, gives a source's hidden state exactly 0 bits about two far detectors' settings, in all 1576 placements
   tried, even though their past light cones overlap. Brennan's hunch that the writer isn't secretly writing the
-  future holds for the law.
+  future holds for the operation.
 - **The quantum way needs no hidden writer (H2).** Readings at two sites commute, so their order is gauge; readings
   at one site don't, so order shows there. That is microcausality, and it gives 2√2 with nothing hidden.
 - **No-signalling has no edge to leak through (H5).** It is a theorem: whatever one side does, sharp, weak or any
@@ -42,7 +42,7 @@ probability cloud before it settles.**
 - **The future does leave a lean in the past, but only in hindsight (H6).** Sort earlier weak readings by a later
   outcome and they lean toward that outcome, even outside the values the system can take (the weak value). Before
   the later choice, the earlier record is the same whatever comes.
-- **The law's log can be read ahead only by simulation, and only so far (H7).** A reader holding 2h+1 cells knows
+- **The operation's log can be read ahead only by simulation, and only so far (H7).** A reader holding 2h+1 cells knows
   the cell in front of it exactly for h writes, then shares exactly 0 bits with it. That is the "fabric leaning":
   real, readable forward, with a sharp horizon, never a leak from later.
 
@@ -87,25 +87,25 @@ cited.
 
 ## Step 3: writing the future (H3, H4)
 
-![The bits a hidden state must know of the later settings, and what the law's log gives](figures/hb3_future_cost.png)
+![The bits a hidden state must know of the later settings, and what the operation's log gives](figures/hb3_future_cost.png)
 
 **H3, the price.** Let a local writer's hidden state depend on the settings. Up to |CHSH| = 2 it costs nothing; past 2,
 the least mutual information between hidden state and settings rises (a rate-distortion problem, solved exactly by
 Blahut–Arimoto). Tsirelson's 2√2 needs **0.046 bits**; the algebraic maximum 4 needs 0.415. Small, but it has to be
 there. Hall worked out this kind of minimum in 2010 and 2011; ours is the CHSH version on these four settings.
 
-**H4, does the law pay it?** On slopes, the log's write is m_i(t+1) = m_{i−1}(t) · m_i(t−1)⁻¹ · m_{i+1}(t), in the group
+**H4, does the operation pay it?** On slopes, the log's write is m_i(t+1) = m_{i−1}(t) · m_i(t−1)⁻¹ · m_{i+1}(t), in the group
 of nonzero numbers mod p. Taking exponents, every cell is a fixed combination of the two starting rows, so the exact
 shared information between any two sets of cells follows from ranks. With a typical start (every off-wall start
 equally likely), the source's whole local state (a block up to 5 cells wide, two rows deep) shares **exactly 0 bits**
 with two detector cells chosen later and outside its cone, over 1576 placements and four primes. Their past cones
 overlap, and still nothing passes: a group law spreads uniform noise so evenly that the shared past carries no shared
-value. A direct run of the law mod 7 agrees (0.0012 bits, against a sampling floor of 0.0011). Inside the source's own
+value. A direct run of the operation mod 7 agrees (0.0012 bits, against a sampling floor of 0.0011). Inside the source's own
 reach the same block fixes the cell (log₂ 6 bits), which is ordinary causation.
 
-So writing the future is not something the law's log does. A superdeterministic writer would have to put those 0.046
+So writing the future is not something the operation's log does. A superdeterministic writer would have to put those 0.046
 bits into the start by hand, correlated with choices made later and far away. This doesn't refute superdeterminism; it
-says the law gives it no help.
+says the operation gives it no help.
 
 ## Step 4: the quantum way (H2)
 
@@ -113,7 +113,7 @@ Quantum mechanics has no hidden writer. Its readings at two sites act on differe
 commute: the joint odds are the same whichever is read first (difference 0). Readings at one site don't commute:
 P(a0 = +1) is 1.00 when a0 is read first and 0.50 when it is read after a1. The singlet reaches 2√2 exactly. This is
 the answer to 4.4.26's lead in its own terms: the order that has to show is the order within a site, inside the cone,
-and the order across the cone stays gauge. The law's matrix form already does the first (4.4.26 `matrix_order_shows`);
+and the order across the cone stays gauge. The operation's matrix form already does the first (4.4.26 `matrix_order_shows`);
 whether it can be built to do both is the open item.
 
 ## Step 5: the edges of no-signalling
@@ -142,7 +142,7 @@ change the outcome, and it knows nothing. That is prediction, not a message from
 
 ## What this means
 
-The law's writer is a Bell-local writer: it hides its order because the scalar law commutes, and that same property
+The operation's writer is a Bell-local writer: it hides its order because the scalar law commutes, and that same property
 holds it to Bell's bound. Its only ways past are a signal that would show its speed or frame, or a start rigged to
 know later choices, and the log on its own rigs nothing. Quantum odds come from the other direction: no hidden writer,
 and non-commuting readings at a site. For the edges of no-signalling, the answer is a clean negative with one real
@@ -159,13 +159,13 @@ simulation with a sharp horizon.
   the source's block and the far cells are independent.
 - **H6's first sweep of later choices was too coarse** to catch the lean far outside ±1, which sits near the later
   choice that almost never happens. The picture uses a fine sweep; the check uses seven choices and still sees 1.6×.
-- **Not run:** Bancal's four-party argument (cited), Bohmian mechanics (not the law's writer), retrocausal models built
+- **Not run:** Bancal's four-party argument (cited), Bohmian mechanics (not the operation's writer), retrocausal models built
   in full (Price, Wharton, the two-state vector formalism). H6 is the two-state vector formalism's central effect, in its
   simplest form.
 
 ## What's open
 
-1. Can the law's matrix form be the quantum way: elements at different sites commuting, elements at one site not, with
+1. Can the operation's matrix form be the quantum way: elements at different sites commuting, elements at one site not, with
    the singlet's odds? That would turn this page's negative into the lead's positive.
 2. H4 is for a typical (uniform) start. Which non-uniform starts give the 0.046 bits, and is any of them natural (a
    low-entropy start, say), or must they all know the later settings?
@@ -181,7 +181,7 @@ simulation with a sharp horizon.
 - **H3:** local deterministic strategies on CHSH's four settings, settings uniform; the minimum is over all
   setting-dependent mixtures (convex, solved by Blahut–Arimoto); floating point. Other measures of measurement
   dependence (Hall's distance) give other numbers.
-- **H4 and H7:** the law off the wall mod p, where the slopes form a cyclic group; a typical start (uniform over
+- **H4 and H7:** the operation off the wall mod p, where the slopes form a cyclic group; a typical start (uniform over
   off-wall values); p − 1 squarefree (p = 3, 7, 11, 23), so exact ranks over prime fields give the shared information
   exactly. A ring large enough that no cone wraps. The direct run uses 120,000 samples.
 - **H5 and H6:** standard quantum operations (Kraus operators summing to the identity); a Gaussian pointer for the weak
@@ -196,10 +196,10 @@ simulation with a sharp horizon.
 | One bit fakes the singlet (H1's model) | known (Toner and Bacon 2003) |
 | Finite-speed hidden influences signal | known (Bancal et al. 2012); experiments: Salart et al. 2008, Yin et al. 2013 |
 | The price of measurement dependence | known in kind (Hall 2010, 2011); the CHSH number by Blahut–Arimoto is ours, standard method |
-| The law's log shares 0 bits between a source and far settings from a typical start | new as a statement about the law; the independence of linear functionals of uniform variables is standard |
+| The operation's log shares 0 bits between a source and far settings from a typical start | new as a statement about the operation; the independence of linear functionals of uniform variables is standard |
 | No-signalling for any local operation | known (a theorem; e.g. Ghirardi, Rimini and Weber 1980) |
 | Weak values lean toward the post-selection, visible only after sorting | known (Aharonov, Albert and Vaidman 1988; two-state vector formalism) |
-| A local reader of the log sees exactly h writes ahead | new as a statement about the law; domains of dependence are standard |
+| A local reader of the log sees exactly h writes ahead | new as a statement about the operation; domains of dependence are standard |
 | Microcausality gives quantum odds with order hidden across sites | known (standard quantum field theory) |
 
 ## Sources

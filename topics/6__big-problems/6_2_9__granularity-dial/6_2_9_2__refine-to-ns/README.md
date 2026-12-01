@@ -41,7 +41,7 @@ spacing halves the gap.**
 
 ![The graphics fluid closes on Navier–Stokes smoothly](figures/1-closes-smoothly.png)
 
-In the law's letters: 6.2.9 read the grain as a dial, k* = −1/(2ν_eff(h)) with ν_eff = ν + C·U·h. This page measures
+In the operation's letters: 6.2.9 read the grain as a dial, k* = −1/(2ν_eff(h)) with ν_eff = ν + C·U·h. This page measures
 that dial all the way to its end. The added viscosity C·U·h, and with it the gap, slides smoothly to zero as h → 0,
 with no step where it jumps. The dial's end is Navier–Stokes itself.
 

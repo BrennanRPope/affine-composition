@@ -19,7 +19,7 @@ No Lean in this pass.
    Euler characteristic, where an open line counts −1 (Fig 1).
 2. Every Boolean operation on slabs lands on the family or on the product: union is ∘ at −1/M, symmetric difference is ∘
    at −2/M, intersection is the product, complement turns ∘ into the product (De Morgan) (Fig 2).
-3. **Correlated shapes get a pair dial** k(A, B) = −size(A ∩ B) / (size A · size B). Two shapes always fit the law with
+3. **Correlated shapes get a pair dial** k(A, B) = −size(A ∩ B) / (size A · size B). Two shapes always fit the operation with
    their own dial; a shape joined with itself sits exactly on the wall. Three shapes fit one dial only if their triple
    overlap is k²abc, and the mismatch is the centre of Yeung's information diagram (Figs 3, 4).
 4. **The e result is an intersection, and both dials move it.** Along the ℓp exponent p, cube ∩ (corner of the
@@ -316,7 +316,7 @@ is −1/(size of A).*
 **Correlated sets restore the distributive law (K5).** On numbers, a ∩ (b ∘ₖ c) and (a ∩ b) ∘ₖ (a ∩ c) differ by
 −k²abc(1 + ka), which is zero only when a is crisp (0 or the whole space). That is the known failure of the product
 t-norm to distribute over the probabilistic sum in fuzzy logic. The two pieces A ∩ B and A ∩ C share A, so they are
-correlated; inside A they are independent, and with the dial of their shared ambient, k′ = −1/a, the law holds exactly:
+correlated; inside A they are independent, and with the dial of their shared ambient, k′ = −1/a, the operation holds exactly:
 **a ∩ (b ∘ₖ c) = (a ∩ b) ∘₋₁/ₐ (a ∩ c)** (K5b, and Monte Carlo K5c). This is section 2's rule again, k = −1/(size of the
 ambient), now saying that **restricting to a set turns the dial**. In probability it is conditioning on A.
 

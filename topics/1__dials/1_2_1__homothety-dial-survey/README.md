@@ -36,12 +36,12 @@ With d = 0, the 65 law groups of `dial-catalog/` sort into:
 - **20 slide** into another proved law, with the carrying formula exact along the whole dial.
 - **5 survive on part of the dial** (Lee–Yang on graphs, holographic corner sums, Boolean logic, the prime gas, the
   logic/algebra group).
-- **2 are the dial itself** (the core law; the proof that k is units). **2 are the odds dial t in disguise.**
+- **2 are the dial itself** (the core operation; the proof that k is units). **2 are the odds dial t in disguise.**
 - **0 plausible.** **36 don't slide**: they live on d, p, q or t, or k is only a unit there.
 
 The leads, judged each on its own merits, in order:
 
-1. **One-mode counts are the Katz–Panjer (a, b, 0) class (C2).** The law with coefficients ∏_{j<e}(1 + jk)/e! is binomial
+1. **One-mode counts are the Katz–Panjer (a, b, 0) class (C2).** The operation with coefficients ∏_{j<e}(1 + jk)/e! is binomial
    at k = −1/m, Poisson at 0, negative binomial (r = 1/k) for k > 0. That list is exactly the (a, b, 0) class (Katz 1965;
    Panjer 1981; Sundt and Jewell 1981 proved there is nothing else), with a = kz. The rule "k < 0 only at −1/m" is their
    termination rule, and it is the same arithmetic as Shirai–Takahashi's α = −1/m. **Confirmed; known pieces.** The
@@ -57,7 +57,7 @@ The leads, judged each on its own merits, in order:
    **Known pieces; the reading is ours.** Useful as a map, not a theorem.
 4. **Tunnelling is a k slide, not a d reading (C7).** Averaged over the angle, the law of cosines composes by ∘ₖ with
    k = −2K: piling-up lemma (sphere), variances add (flat), mean resistance (hyperbolic). The background curvature enters
-   through k; the law's own reading −Δ/4 = −k²/4 loses the sign. **Known pieces, ours as one formula (from `tunnelling/`).**
+   through k; the operation's own reading −Δ/4 = −k²/4 loses the sign. **Known pieces, ours as one formula (from `tunnelling/`).**
 5. **Lee–Yang survives only for k ≥ 1 on graphs (C8).** Here k is an edge weight and is not a unit. **Already known (Lee and Yang 1952).**
 6. **The prime gas keeps its continuation only at k = ±1 (C6).** **Already known (Dahlquist 1952), as `dial-survey/wall/` found.**
 7. Tsallis–Rényi–Shannon (C3), Sugeno's belief and plausibility sides (C4), the counting stops (C9) and the corner
@@ -122,7 +122,7 @@ addition at 0, compounding at 1.*
 *Figure 2. Left: the chance of 0 to 6 copies in one mode at the same mean. Right: which k give real counts: every k ≥ 0,
 but only −1, −1/2, −1/3, … below 0.*
 
-- **The law.** One mode with weight z has generating factor (1 − kz)^(−1/k), so P(e copies) ∝ zᵉ ∏_{j<e}(1 + jk)/e!.
+- **The operation.** One mode with weight z has generating factor (1 − kz)^(−1/k), so P(e copies) ∝ zᵉ ∏_{j<e}(1 + jk)/e!.
   (Probability convention of `dial-survey/` and `DialSurvey.lean`; `repetition-dial/` uses the weight convention with
   the opposite sign, `Conventions.weight_prob_flip`.)
 - **It is the (a, b, 0) class.** p_e/p_{e−1} = a + b/e with **a = kz, b = z(1 − k)** (C1). Binomial at k = −1/m (C2),
@@ -217,8 +217,8 @@ flat and hyperbolic space have none.*
 - Average the law of cosines over the angle: the squared half-chord t = (1 − cos √K D)/(2K) composes by ∘ₖ with
   **k = −2K**, exactly, for every curvature (H1, polished in H4). Sphere (k = −2): bit flips and the piling-up lemma (H2).
   Flat (k = 0): variances add (H3). Hyperbolic (k = +2): barriers' mean resistance.
-- **Is it a k slide or a d reading?** A k slide. The law itself sits at d = 0 for every K; the background curvature
-  enters through k. The law's own curvature reading −Δ/4 = −k²/4 is negative on both sides and loses the sign. And since
+- **Is it a k slide or a d reading?** A k slide. The operation itself sits at d = 0 for every K; the background curvature
+  enters through k. The operation's own curvature reading −Δ/4 = −k²/4 is negative on both sides and loses the sign. And since
   rescaling lengths moves K and k together, only the sign of K (sphere, flat, hyperbolic) is invariant: the three stops
   again.
 - **Already known:** each average in its own field (Anderson et al. 1980; Matsui 1993; Flory). **New here:** k = −2K as one formula

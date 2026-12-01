@@ -1,6 +1,6 @@
 # Semiring audit: where our proofs already use semirings without naming them
 
-**Tree [0.4.3-O](../../../docs/TREE.md)** · open · 0 Trunk: the law › 0.4 The landscape of fused laws
+**Tree [0.4.3-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws
 
 Nov 25, 2026. Asked for by Brennan on a voice call: "do any of our proofs rely on these operations? ... we haven't
 really talked about them as those operations. We've just used the composite or their component functions."

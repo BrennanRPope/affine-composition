@@ -2278,6 +2278,13 @@ FusedAlgebra.Topics.Lean_4_4_29_18__ClockSync	ClockSync.series_springs	propext, 
 FusedAlgebra.Topics.Lean_4_4_29_18__ClockSync	ClockSync.tidal_axis_across	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_18__ClockSync	ClockSync.tidal_axis_along	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_18__ClockSync	ClockSync.tidal_trace	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.flat_no_spin	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.four_pi_lift	
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.hands_opposite	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.minus_one_moves_nothing	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.minus_one_not_identity	
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.two_pi_lift	
+FusedAlgebra.Topics.Lean_4_4_29_19__Whirl	Whirl.whirl_spin	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	

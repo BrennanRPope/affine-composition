@@ -8,7 +8,7 @@ vanishes at ζ's zeros, and it is already known: Mayer's transfer operator for t
 close the gap. The zeros enter as resonances, not as notes of a self-adjoint operator, so no
 positivity puts them on the line. Nothing from our newer rounds supplies that missing part.
 
-## Where the law led us
+## Where the operation led us
 
 This page is a waypoint in the Riemann work, kept because the path matters:
 
@@ -22,7 +22,7 @@ This page is a waypoint in the Riemann work, kept because the path matters:
    own step, written as an operator. It is Mayer's (1991), and ζ's zeros live exactly at the cusp
    we kept meeting: they are its echoes.
 
-So the law pointed at the right object, which mathematicians found by another road. The open part
+So the operation pointed at the right object, which mathematicians found by another road. The open part
 is the same one everyone faces: nothing yet pins those echoes to the line.
 
 ## What the operator is

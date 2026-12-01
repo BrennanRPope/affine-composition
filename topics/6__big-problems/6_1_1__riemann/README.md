@@ -51,7 +51,7 @@ I did this pass without reading anything on the Riemann hypothesis, only our own
 *Figure 1. Left: the cube on the primes 2, 3, 5. Its corners are the squarefree numbers, and folding ∘ₖ over the
 corner weights p^−s sums every corner with weight k^(number of primes). Right: where the dial k puts zeros.*
 
-- **What it is.** Put one direction of the cube on each prime, with weight x_p = p^−s. The lift of our law gives
+- **What it is.** Put one direction of the cube on each prime, with weight x_p = p^−s. The lift of our operation gives
   1 + k·(x₂ ∘ₖ x₃ ∘ₖ x₅ ∘ₖ …) = ∏ (1 + k p^−s) = Σ k^ω(n) n^−s over squarefree n, where ω(n) counts primes (check A1,
   gap 0). At k = 1 this is ζ(s)/ζ(2s); at k = −1 it is 1/ζ(s), with the Möbius signs as corner signs (A3).
 - **What the dial does.** In the region Re s > 1/2 the fold is ζ(s)^k times a factor that is analytic there and

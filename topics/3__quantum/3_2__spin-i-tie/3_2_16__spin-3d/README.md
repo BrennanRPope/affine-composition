@@ -1,8 +1,8 @@
-# Round 16: do two of the law's flips glue into full 3D spin?
+# Round 16: do two of the operation's flips glue into full 3D spin?
 
 **Tree [3.2.16-O](../../../../docs/TREE.md)** · open · 3 Quantum › 3.2 Spin and i
 
-**Result:** yes, with one extra rule. Take two flips, X and Z, each undoing itself (the XOR law) and each turned smoothly by the law's complex step from round 14. If the two flips anticommute (XZ = −ZX), their turns reach every direction in 3D: they make exactly the spin-½ turns. The third axis then forces i: the combined move ZX done twice gives −1, a quarter turn rather than a flip, and only −i·ZX is a flip. If the two flips commute instead, no 3D turns come out.
+**Result:** yes, with one extra rule. Take two flips, X and Z, each undoing itself (the XOR law) and each turned smoothly by the operation's complex step from round 14. If the two flips anticommute (XZ = −ZX), their turns reach every direction in 3D: they make exactly the spin-½ turns. The third axis then forces i: the combined move ZX done twice gives −1, a quarter turn rather than a flip, and only −i·ZX is a flip. If the two flips commute instead, no 3D turns come out.
 
 ![spin](s3_spin.png)
 
@@ -21,8 +21,8 @@
 
 ## Ours vs known
 - Known: all the matrix facts above. They are the Pauli algebra (Pauli 1927) and are close to Hamilton's quaternions (1843). Euler angles and the double cover of spin-½ are textbook too.
-- Ours: the reading. The law supplies each axis (XOR plus a smooth complex turn). One sign rule glues two axes, and the third axis can only be a flip with i.
-- The anticommutation rule does **not** come from the law. The law is commutative, so it can't say how two flips order.
+- Ours: the reading. The operation supplies each axis (XOR plus a smooth complex turn). One sign rule glues two axes, and the third axis can only be a flip with i.
+- The anticommutation rule does **not** come from the axioms. The operation is commutative, so it can't say how two flips order.
 
 ## Lead?
-Yes, a modest one, and it sharpens the tie between the two questions. "Spin" and "i" meet at one place: make two XOR flips anticommute, and both full 3D spin and a forced i come out together. The open question is where the anticommutation comes from. For a qubit, anticommuting flips are exactly the ones whose readings are mutually unbiased (S7, a known fact): knowing one leaves the other at 50/50. Testing whether any version of the law can supply that sign is the next step.
+Yes, a modest one, and it sharpens the tie between the two questions. "Spin" and "i" meet at one place: make two XOR flips anticommute, and both full 3D spin and a forced i come out together. The open question is where the anticommutation comes from. For a qubit, anticommuting flips are exactly the ones whose readings are mutually unbiased (S7, a known fact): knowing one leaves the other at 50/50. Testing whether any version of the operation can supply that sign is the next step.

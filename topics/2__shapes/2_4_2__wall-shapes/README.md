@@ -54,7 +54,7 @@ The full table is in `walls.py` / `walls.json`, with picture W1. Breaks: 12 posi
 - **I. Turn by i (12 walls).** Positivity proved on the real k axis is false or unknown at imaginary k. The rescue that keeps coming back is the even/odd split with Hermite–Biehler.
 - **II. Many scales (4 walls).** Walls appear when there are two or more independent stretch factors (rank ≥ 2). With one factor, the same questions are solved. W6 shows this with our own maps: neighbour types stay at 8 (or 6) for one ratio, and grow to 11,860 (rank 2) and 104,206 (rank 3). This is known math (Ngai–Wang; Zerner), shown on our maps.
 - **III. Depth (9 walls).** Each size works, the family does not: "pairs easy, triples the wall." For the positivity walls the mechanism is proved (section 3). For the others, three bodies and ladder rung 3, the match is only a count.
-- **IV. No daylight (6 walls).** The law is a disguised copy of something known. With a single centre, ∘ₖ is conjugate to multiplication through u = 1 + kx. These aren't walls to break. They mark places where the dial adds nothing new.
+- **IV. No daylight (6 walls).** The operation is a disguised copy of something known. With a single centre, ∘ₖ is conjugate to multiplication through u = 1 + kx. These aren't walls to break. They mark places where the dial adds nothing new.
 
 ## 3. The new idea: the phase budget (ours, proved by hand)
 

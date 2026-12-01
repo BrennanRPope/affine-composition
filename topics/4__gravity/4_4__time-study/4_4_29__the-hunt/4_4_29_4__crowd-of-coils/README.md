@@ -10,7 +10,7 @@
 
 ## The result first
 
-Put a crowd of the law's coils side by side and charge each neighbouring pair the law's misfit.
+Put a crowd of the operation's coils side by side and charge each neighbouring pair the operation's misfit.
 
 - **Coils all lined up behave like empty space.** That state costs nothing, it is the same everywhere, and gentle
   ripples run through it freely.
@@ -28,8 +28,8 @@ says energy does.
 
 ## The steps (checks.py, 6 of 6, about 2 s)
 
-**The setup.** Each coil is the law's arrow at k = i, u = width × e^(iθ), one per site of a flat grid. Two
-neighbours pay the law's misfit, 1 − Re(u_i ū_j). That is the cost of composing one coil with the other's undo, and
+**The setup.** Each coil is the operation's arrow at k = i, u = width × e^(iθ), one per site of a flat grid. Two
+neighbours pay the operation's misfit, 1 − Re(u_i ū_j). That is the cost of composing one coil with the other's undo, and
 it is zero only when they point the same way. With all widths 1 this is the XY model of magnets and superfluids.
 
 **K1. Lined up = empty space.** All coils lined up cost exactly 0, and every random jiggle costs something. A long,
@@ -56,7 +56,7 @@ reaches out a long way.
 - A clump of 400 same-sign tangles 200 away pulls with 12.6.
 - A clump of 400 mixed-sign tangles pulls with only 0.18: they cancel, as charges do. Gravity never cancels.
 - What every tangle does share, whatever its sign, is a positive misfit energy around it, falling as 1/r² (ratio 4.02
-  between radii 8 and 16). If that energy pulled, all tangles would attract alike. The law's misfit alone doesn't
+  between radii 8 and 16). If that energy pulled, all tangles would attract alike. The operation's misfit alone doesn't
   make it pull.
 
 **K6. The width dial sets the tangle's size.** We let the widths change, with a cost for widths away from 1 (the
@@ -69,7 +69,7 @@ to 0 (0.21 and 0.10 here) and recovers over a distance ξ. Doubling ξ nearly do
 ## Brennan's questions, answered as far as this goes
 
 - **A pressure from crowding?** Lining up isn't an outward push: the misfit pulls neighbours into line, like
-  stiffness. An outward push could only come from the cost on the width (crowding the same width). The law doesn't
+  stiffness. An outward push could only come from the cost on the width (crowding the same width). The operation doesn't
   set that cost's size or sign, so it's an input here, and we didn't measure a pressure.
 - **Width or density?** The width sets the size of matter (the tangle's core). The turn count carries its charge and
   its pull.
@@ -87,21 +87,21 @@ to 0 (0.21 and 0.10 here) and recovers over a distance ξ. Doubling ξ nearly do
 
 - **The pull is charge-like.** Mixed signs cancel (K5), so this is electromagnetism's pattern, not gravity's.
 - **Flat only.** The force is 1/d. A true 1/r² needs a point tangle in 3D, which a single angle can't make (in 3D its
-  tangles are lines). A three-component field can (a hedgehog), but that is not the law's arrow.
-- **No pressure measured.** The outward push needs an input the law doesn't fix.
+  tangles are lines). A three-component field can (a hedgehog), but that is not the operation's arrow.
+- **No pressure measured.** The outward push needs an input the operation doesn't fix.
 
 ## Forced fit
 
-- **Tuned:** The width cost (|u|² − 1)²/(2ξ²) in K6, put in by hand; the law gives the misfit between coils, not this term.
+- **Tuned:** The width cost (|u|² − 1)²/(2ξ²) in K6, put in by hand; the operation gives the misfit between coils, not this term.
 - **Against:** Coils that keep width 1 far from a tangle, the standard Ginzburg–Landau choice.
-- **Where it broke:** The crowd still gives no gravity (K5, kept as a miss) and no outward pressure, which needs an input the law doesn't fix.
+- **Where it broke:** The crowd still gives no gravity (K5, kept as a miss) and no outward pressure, which needs an input the operation doesn't fix.
 
 ## Assumptions
 
 - A flat square grid with nearest-neighbour misfit, and relaxation by steepest descent (no time evolution).
 - In K3, K4 and K6 the crowd's edge is held fixed, standing in for the rest of the crowd. K4 uses the exact
   continuum two-tangle pattern in a large grid, without relaxation.
-- In K6 the width cost (|u|² − 1)²/(2ξ²) is put in by hand; the law gives the misfit, not this term.
+- In K6 the width cost (|u|² − 1)²/(2ξ²) is put in by hand; the operation gives the misfit, not this term.
 - Checked numerically. No Lean.
 
 ## Known vs new
@@ -114,7 +114,7 @@ to 0 (0.21 and 0.10 here) and recovers over a distance ξ. Doubling ξ nearly do
 | Defects as curvature and torsion | known: Kleinert; Katanaev and Volovich 1992 (not tested here) |
 | Knotted vortices and solitons | known: Kelvin 1867; Skyrme 1961; Faddeev and Niemi 1997 |
 | Gravity from crowds | known: Jacobson 1995; Verlinde 2011 |
-| The law's misfit 1 − Re(u_i ū_j) as the crowd's cost; the vortex's turn count as Bilson-Thompson's charge | reframing (ours) |
+| The operation's misfit 1 − Re(u_i ū_j) as the crowd's cost; the vortex's turn count as Bilson-Thompson's charge | reframing (ours) |
 
 ## Files
 

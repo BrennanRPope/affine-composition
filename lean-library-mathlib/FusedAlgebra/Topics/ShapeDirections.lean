@@ -20,7 +20,7 @@ change of coordinate near `0`) and global (how many periods the log of the group
   (`ladder_forces_c3`, `ladder_forces_c4`, `ladder_jets_commute`); the rung-`s` law has
   discriminant `s` through third order (`rung_disc_is_height`) and a fourth-order coefficient that
   no point of the landscape plane has (`rung_leaves_plane`, `rung_crossings`, `jet_rank`).
-* **D. The nome.** Gluing `a ↦ a ✳ (q - 1)` commutes with the law and the law descends to every
+* **D. The nome.** Gluing `a ↦ a ✳ (q - 1)` commutes with the operation and the operation descends to every
   quotient (`glue_commutes`, `glue_twice`, `glue_descends`). Torsion through the 3-division
   polynomial: `cusp_psi3`, `node_psi3`, `node_three_points`.
 * **E. Several waves.** `pair_weight_survives`, `periods_outnumber_curves`.
@@ -175,7 +175,7 @@ theorem lens_jets_at_minus (s : ℚ) :
   constructor <;> ring
 
 /-- Through third order the rung's discriminant is its height: `r₁ ^ 2 - 4 * r₂ = s`. So rung `s`
-looks, to third order, like the law with one period `2 * π * i / √s` (rung `1`: mult-add; rung
+looks, to third order, like the operation with one period `2 * π * i / √s` (rung `1`: mult-add; rung
 `0`: no period; rung `-1`: real period `2 * π`, a circle). -/
 theorem rung_disc_is_height (s : ℚ) : s ^ 2 - 4 * (s * (s - 1) / 4) = s := by ring
 
@@ -206,9 +206,9 @@ section CommRing
 
 variable {R : Type*} [CommRing R]
 
-/-! ### D. The nome: a gluing the law never sees -/
+/-! ### D. The nome: a gluing the operation never sees -/
 
-/-- Gluing `a ↦ a ✳ (q - 1)` commutes with the law, for every `q`. -/
+/-- Gluing `a ↦ a ✳ (q - 1)` commutes with the operation, for every `q`. -/
 theorem glue_commutes (q a b : R) : a ✳ (q - 1) ✳ b = a ✳ b ✳ (q - 1) :=
   multAdd_right_comm a (q - 1) b
 
@@ -217,7 +217,7 @@ form). -/
 theorem glue_twice (q q' a : R) : a ✳ (q - 1) ✳ (q' - 1) = a ✳ (q * q' - 1) := by
   unfold multAdd; ring
 
-/-- The law descends to the quotient: glued inputs give a glued output, whatever the gluings. So
+/-- The operation descends to the quotient: glued inputs give a glued output, whatever the gluings. So
 the torus `ℂˣ / q ^ ℤ` carries mult-add for every nome, and the nome is invisible near `0`. -/
 theorem glue_descends (x y a b : R) :
     (a ✳ (x - 1)) ✳ (b ✳ (y - 1)) = a ✳ b ✳ (x * y - 1) := by
@@ -310,7 +310,7 @@ theorem pseries_five (k x : R) :
       + k ^ 4 * x ^ 5 := by
   simp only [wpow, wAdd]; ring
 
-/-- `2 ∣ k`: the 2-fold power is `2` times a whole number (the law is additive at `2`). -/
+/-- `2 ∣ k`: the 2-fold power is `2` times a whole number (the operation is additive at `2`). -/
 theorem additive_at_two (m x : R) : wpow (2 * m) x 2 = 2 * (x + m * x ^ 2) := by
   rw [pseries_two]; ring
 
@@ -327,7 +327,7 @@ theorem additive_at_five (m x : R) :
 
 /-- The 3-fold power is `k ^ 2 * x ^ 3` plus `3` times a whole number, and `k ^ 2` is `1` more
 than a multiple of `3` when `3 ∤ k` (`fermat_three_a`, `fermat_three_b`; in general Fermat's
-little theorem, `ZMod.pow_card_sub_one_eq_one`): the law is multiplicative at `3`. -/
+little theorem, `ZMod.pow_card_sub_one_eq_one`): the operation is multiplicative at `3`. -/
 theorem mult_at_three (k x : R) : wpow k x 3 - k ^ 2 * x ^ 3 = 3 * (x + k * x ^ 2) := by
   rw [pseries_three]; ring
 

@@ -18,14 +18,14 @@
   up as ln d. Worse, the thinning follows the coils' turning, not the tangles' energy. A +1 and a −1 together have
   positive energy (mass), but their thinning cancels far away.
 
-So the law's crowd gives matter mass, but that mass doesn't source a field. Gravity needs a field whose source is
+So the operation's crowd gives matter mass, but that mass doesn't source a field. Gravity needs a field whose source is
 energy itself, which is what general relativity's equation does and what Verlinde and Jacobson try to derive.
 
 ![A pull that ignores sign](figures/ge1_sign_blind_pull.png)
 
 ## The steps (checks.py, 5 of 5, about 8 s)
 
-The crowd is 4.4.29.4's: the law's coils u = width × e^(iθ) on a flat grid, neighbours paying the law's misfit, and
+The crowd is 4.4.29.4's: the operation's coils u = width × e^(iθ) on a flat grid, neighbours paying the operation's misfit, and
 widths away from 1 paying the Ginzburg–Landau cost with healing length ξ = 3.
 
 **E1. Every tangle thins the coils round it, as ξ²/r², whatever its sign.** After relaxing, the thinning 1 − width²
@@ -59,7 +59,7 @@ every pair.
 long-ranged.
 
 **What would make it gravity.** The coils would need a second field, sourced by energy and spreading freely, with a
-Poisson-type equation of its own (in 3D: 1/r² from spreading over a sphere, Brennan's clue 7). The law's misfit doesn't
+Poisson-type equation of its own (in 3D: 1/r² from spreading over a sphere, Brennan's clue 7). The operation's misfit doesn't
 supply one. Three known places it could come from, none tested here:
 
 - **The flow of the coils as a metric.** Sound in a flowing fluid moves as if in a curved spacetime (Unruh 1981;
@@ -69,13 +69,13 @@ supply one. Three known places it could come from, none tested here:
   (2011) gets Newton's pull from entropy on screens. Both need a count of the cells' states, which the hunt's log
   (4.4.25) could supply.
 - **A spin-2 ripple.** In Volovik's helium picture, gravity comes from a different part of the medium than charge.
-  The law's coils would need a second kind of ripple.
+  The operation's coils would need a second kind of ripple.
 
 ## Negative results, kept
 
 - **Short-ranged.** Energy ~ d^−1.75 (E3), against gravity's ln d in 2D.
 - **Cancels in a neutral crowd.** The thinning tracks the total turning, so +1 with −1 fades as 1/r⁴ (E4, E5).
-- **Mass without a field.** The crowd's energy is positive, but nothing in the law makes energy a source.
+- **Mass without a field.** The crowd's energy is positive, but nothing in the axioms makes energy a source.
 - **Flat only.** As on 4.4.29.4, a single angle in 3D makes lines, not points (that is the next round, tangles in 3D).
 
 ## Forced fit
@@ -102,7 +102,7 @@ supply one. Three known places it could come from, none tested here:
 | Sound in a flowing medium sees a curved metric | known: Unruh 1981; Visser 1998; Barceló, Liberati, Visser, *Analogue Gravity* (2005) |
 | Gravity from thermodynamics or entropy | known: Jacobson 1995; Verlinde 2011 |
 | Gravity and charge from different parts of an ordered medium | known: Volovik, *The Universe in a Helium Droplet* (2003) |
-| Reading the sign-blind pull and its miss as a test of gravity from the law's coils | reframing (ours) |
+| Reading the sign-blind pull and its miss as a test of gravity from the operation's coils | reframing (ours) |
 
 ## Files
 

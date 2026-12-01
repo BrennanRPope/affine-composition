@@ -9,7 +9,7 @@ Asked for by Brennan ("Yes." to testing the regular shapes the catalog was missi
 dual the 120-cell in 4D, and the E8 lattice in 8D). He also asked, mid-pass, for a light **polishing step** on every
 method; section 9 says what that was and what it cost.
 
-Builds on `hypersphere/` (our law splits as radius × sphere point only in dimensions 1, 2, 4, 8), `qsharp-functors/`
+Builds on `hypersphere/` (our operation splits as radius × sphere point only in dimensions 1, 2, 4, 8), `qsharp-functors/`
 (Paulis on the cross-polytope, the axis-cycling Cliffords on the tesseract, T on no corner), `polar-coordinates/`
 (the ℓp dial: cross-polytope p = 1, sphere p = 2, cube p = ∞) and `simplex/` (the separate cubic-form dial). Checks:
 `checks.py` → `checks_output.txt`, **61 of 61 pass** (numpy, scipy; 5.2 s plus 0.5 s of polish). Shared
@@ -18,7 +18,7 @@ to the theory**, **red = does not hold or adds nothing**. No Lean was compiled (
 
 ## The short answer
 
-**The 600-cell is the one that adds something.** Its 120 corners are closed under our law, and it is the first corner
+**The 600-cell is the one that adds something.** Its 120 corners are closed under our operation, and it is the first corner
 set the swap rule cannot wear down: every corner is itself a swap of two others. It brings the golden ratio into the
 theory. The 24-cell and E8 are bridges to known math (four squares, the D4 and E8 lattices, the octonions). The
 120-cell adds nothing beyond the 600-cell. "Only three families above 4D" is confirmed.
@@ -27,7 +27,7 @@ theory. The 24-cell and E8 are bridges to known math (four squares, the D4 and E
 
 *Figure 1. What each missing shape does in our framework.*
 
-- **Our law.** Put a corner g of the 3-sphere into our coordinates as x = (g − 1)/k. Then x ∘ₖ y = x + y + kxy is
+- **Our operation.** Put a corner g of the 3-sphere into our coordinates as x = (g − 1)/k. Then x ∘ₖ y = x + y + kxy is
   exactly multiplying corners, for every k ≠ 0. The 24-cell (24 corners) and the 600-cell (120) are closed under
   ∘ₖ: composing two corners always gives a corner. The 120-cell is not closed (not one of its 360,000 products lands
   on a corner), but it is exactly five 600-cells, and the 600-cell's corners act on it. The 600-cell in turn is
@@ -45,7 +45,7 @@ theory. The 24-cell and E8 are bridges to known math (four squares, the D4 and E
   orientation; H fits one, but never together with X, Y and Z. T is closer to the 600-cell (0.236) than to the
   Clifford corners (0.393), but on neither.
 - **E8.** E8's 240 corners are a 600-cell plus a 600-cell shrunk by the golden ratio, with the golden ratio's "twin"
-  (√5 → −√5) supplying the other four coordinates. As octonion units they are closed under our law, but grouping
+  (√5 → −√5) supplying the other four coordinates. As octonion units they are closed under our operation, but grouping
   matters: (ab)c = a(bc) for only 9.7% of triples.
 - **Only three families above 4D:** confirmed. The coordinator's guess that the gaps sit "in dimensions 4 and 8"
   needs one correction: extra regular shapes exist in 2D, 3D and 4D, and none in 8D. 8D's exceptional object, E8, is
@@ -72,13 +72,13 @@ dial d = k² (Q# page, section 1). Each new 4D shape is a set of points on it:
 Here φ = (1 + √5)/2 = 2 cos(π/5), the golden ratio. Checks A1 to A7 confirm the counts, edge lengths (24-cell edge =
 radius; 600-cell edge = 1/φ), and cell counts (24 octahedra, 600 tetrahedra, 120 dodecahedra).
 
-## 1. The core law: which corner sets are closed
+## 1. The core operation: which corner sets are closed
 
 ![Corner sets nest](figures/fig3-corner-sets-nest.png)
 
 *Figure 3. Corner sets closed under x ∘ₖ y, and how they sit inside one another.*
 
-With x = (g − 1)/k, our law gives x_g ∘ₖ x_h = x_{gh} (the lift 1 + kx turns ∘ₖ into multiplication). So a corner
+With x = (g − 1)/k, our operation gives x_g ∘ₖ x_h = x_{gh} (the lift 1 + kx turns ∘ₖ into multiplication). So a corner
 set is closed under ∘ₖ exactly when the corners multiply among themselves. Tested at k = 1, −1, ½ and 2 (B1):
 
 - **24-cell: closed (24).** It is the cross-polytope (8) plus the tesseract (16), the two shapes the Q# page found.
@@ -207,7 +207,7 @@ changes the answer for most triples.*
   scale on each half, the 240 points are an exact E8 root system (H3), and their shadow in the first four coordinates
   is the two 600-cells, radii in ratio φ (H4). **Already known** (Elser and Sloane 1987; Moody and Patera 1993; Conway and
   Sloane's icosians).
-- **As octonion units, closed under our law but grouping matters.** The 240 integral octonions of unit size are closed
+- **As octonion units, closed under our operation but grouping matters.** The 240 integral octonions of unit size are closed
   under octonion multiplication (H5), so under ∘ₖ. But (ab)c = a(bc) for only 9.7% of random triples and ab = ba for
   2.9% of pairs; the weaker Moufang law holds throughout (H6). This is the hypersphere page's "S⁷ is not even
   associative" made concrete on 240 corners. In our language: in 8D the swap rule gains a partner, a **grouping rule**.
@@ -225,14 +225,14 @@ finite set. Nothing here is a new theorem.
 
 ![Regular shapes by dimension](figures/fig8-regular-shapes-by-dimension.png)
 
-*Figure 8. Regular convex shapes by dimension, with the dimensions where our law splits shaded.*
+*Figure 8. Regular convex shapes by dimension, with the dimensions where our operation splits shaded.*
 
 Schläfli's test: a regular shape {p, q, r, …} exists exactly when a small matrix built from cos(π/p), cos(π/q), …
 is positive definite. Running it over every symbol with entries up to 12 (G1) gives **5 shapes in 3D, 6 in 4D and 3 in
 each of dimensions 5 to 8**: the simplex, cube and cross-polytope. Where the matrix is only just singular, the symbol
 tiles flat space instead (G2); in 4D the 24-cell tiles space, and above 4D only the cube does.
 
-**How this matches our law's split.** Extra regular shapes exist in 2D (every polygon), 3D (icosahedron,
+**How this matches our operation's split.** Extra regular shapes exist in 2D (every polygon), 3D (icosahedron,
 dodecahedron) and 4D (24-cell, 600-cell, 120-cell), and none in 8D.
 
 - 2D's polygons are the closed corner sets on the circle (the roots of unity).
@@ -241,7 +241,7 @@ dodecahedron) and 4D (24-cell, 600-cell, 120-cell), and none in 8D.
 - 8D has no extra regular polytope; its exceptional object is the E8 lattice, whose roots are the closed set of
   octonion units.
 
-So every exceptional shape traces back to a dimension where our law splits, but "the gaps sit in 4 and 8" is not
+So every exceptional shape traces back to a dimension where our operation splits, but "the gaps sit in 4 and 8" is not
 right as stated: 8D's contribution is a lattice, and 3D's extras come through 4D. **Already known:** Schläfli 1852,
 Coxeter's *Regular Polytopes*. **New here:** the tracing. **Status: counted.**
 
@@ -287,7 +287,7 @@ Total 0.5 s against 5.2 s for the checks: about 9% extra. Every polish agreed wi
 2. **E8 as the 600-cell plus its golden twin (section 6). Worth following if the string-theory or North Star work
    needs an 8D shape;** it is the cleanest bridge from our 4D gate shapes to 8D, and it shows where the grouping rule
    starts. Known math, so the value is in connecting, not discovering.
-3. **3D solids as 4D shadows (section 3). Worth keeping as a write-up point,** since it explains why our law's split
+3. **3D solids as 4D shadows (section 3). Worth keeping as a write-up point,** since it explains why our operation's split
    dimensions account for every exceptional regular shape. Known pieces, our tracing.
 4. **p-dial placement (section 4). Not a lead on its own.** It is a tidy way to file the shapes, but the exact p
    values depend on the measure chosen.

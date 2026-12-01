@@ -12,7 +12,7 @@ coordinates it didn't help because we'd had a lot of vortexes right around the o
 coordinates with um, 2 different maps, um in tandem then we could see or 3 different maps, you know, like, basically
 just more than one then we could see a clearer picture of what's really happening." Then: "think it was part of the
 Navier Stokes work." It came right after the call's point that giving each map its own k gives each map its own wall,
-"its own pin" (the same finding as [fractals through the law, 1.5.5](../../1__dials/1_5_5__fractals-through-the-law/README.md)).
+"its own pin" (the same finding as [fractals through the operation, 1.5.5](../../1__dials/1_5_5__fractals-through-the-law/README.md)).
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **28 of 28 pass** in about a second
 (numpy). Helpers: [`pins.py`](pins.py). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) (matplotlib,
@@ -28,19 +28,19 @@ wall.
 **One pin per vortex does what Brennan expected: each vortex becomes a pure turn in its own polar chart, and six pins,
 one number each, describe the whole crowd exactly, even between the vortices, where the single origin's view can never
 converge. But two or three pins placed at group centres are worse than one near the crowd, not better: the gain comes
-from putting a pin on every vortex, not from having more charts.** In the law's letters each vortex is a law element
+from putting a pin on every vortex, not from having more charts.** In the operation's letters each vortex is a law element
 on its own dial, k = −1/(its centre), so turns about one pin compose by a + b + k·ab and turns about different pins
 don't commute: the gap is a shift (1 − m₁)(1 − m₂)(c₁ − c₂), zero exactly when the pins coincide.
 
-What the pins make clearer, all known fluid mechanics read in the law's letters:
+What the pins make clearer, all known fluid mechanics read in the operation's letters:
 
 1. **Why the old view failed.** Seen from one pin, every vortex radius is a seam. Six vortices cut the plane into seven
    rings, each needing its own series, and inside the crowd's band the series blows up as terms are added.
 2. **Pairs.** Two same-spin vortices circle their shared mean pin. Two opposite spins leave no pin at all: their combined
-   map has slope 1, the law's k = 0 (plain adding), and the pair walks off in a straight line.
+   map has slope 1, the operation's k = 0 (plain adding), and the pair walks off in a straight line.
 3. **The crowd's own pin.** The spin-weighted mean of all the pins (the centre of vorticity) never moves.
 4. **Running the flow pin by pin.** Each pin turns a tracer about itself; doing the pins one after another misses by h²
-   per step, and the order matters by exactly the bracket of their flows. The law-letter gap from turns about two pins
+   per step, and the order matters by exactly the bracket of their flows. The operation-letter gap from turns about two pins
    carries 97.5% of that order effect at the tracer tried; the rest is shear.
 
 What the pins don't do: make the future simple. With six vortices a 10⁻⁹ nudge grows half a millionfold by t = 20
@@ -141,9 +141,9 @@ size zero, so it converges after one term everywhere (C3).
 So "more than one map" helps exactly when each map is centred on a vortex. That's the version the call pointed at
 ("give each map its own pin") and the version kept as the result. The grouped views are kept too: they bound the idea.
 
-## 6. Pins in the law's letters
+## 6. Pins in the operation's letters
 
-![Pins in the law](figures/5-pins-in-the-law.png)
+![Pins in the axioms](figures/5-pins-in-the-law.png)
 
 *Figure 5. (a) One pin: turns add in either order. (b) Two pins: the order matters; the dashed gap is a pure shift.
 (c) The gap grows in a straight line with the distance between pins.*
@@ -158,7 +158,7 @@ A turn by α about the pin c is y = m·x + b with m = e^{iα} and b = c·(1 − 
   (1 − m₁)(1 − m₂)(c₁ − c₂), which is zero exactly when the pins meet (D3). This is the full group of maps y = m·x + b
   (the ax + b group), where order matters.
 - **Small turns about two pins make one turn about the angle-weighted mean pin** (D4).
-- **Equal and opposite turns leave no pin:** slope 1, a pure shift, the law's k = 0 (D5).
+- **Equal and opposite turns leave no pin:** slope 1, a pure shift, the operation's k = 0 (D5).
 
 This is why the old view had to fail, in one line: the origin's chart treats every turn as a turn about the origin
 (one k), and these turns are about six other centres.
@@ -192,7 +192,7 @@ nearer it), so a step is a chain of turns about different pins:
 - **One pin after another misses by h² per step** (F1); forward then back through them by h³ (F2). These are the Lie–
   Trotter and Strang orders of operator splitting.
 - **Swapping two pins' order moves the tracer by h² times the bracket of their two flows** (F3, to 0.6%).
-- **The law-letter gap of section 6, with the angles frozen at the tracer, carries 97.5% of that swap** (F4). The rest
+- **The operation-letter gap of section 6, with the angles frozen at the tracer, carries 97.5% of that swap** (F4). The rest
   is shear: a vortex turns near points faster than far ones, so its flow is a turn on each circle but not one turn
   overall.
 
@@ -228,10 +228,10 @@ moment exactly, but no choice of chart makes the motion itself simple.
 | Four or more point vortices move chaotically | known | Ziglin 1980; Aref 1983 |
 | Lie–Trotter h², Strang h³; the order effect is the bracket of the flows | known | Trotter 1959; Strang 1968 |
 | Turns about different centres don't commute; the gap is a shift | known | the Euclidean motion group; composition of plane rotations (Chasles) |
-| A turn about c is the law element a = c(1 − m) on dial k = −1/c, with the wall on the pin | ours (a reading) | this page, D1; same move as 1.5.5's k = (m − 1)/b |
+| A turn about c is the operation element a = c(1 − m) on dial k = −1/c, with the wall on the pin | ours (a reading) | this page, D1; same move as 1.5.5's k = (m − 1)/b |
 | The single-origin polar failure is the one-k law failing to hold turns about other centres | ours (a reading) | this page, sections 3 and 6 |
 | Pins at group centres cost more than one origin pin just outside this crowd; only one pin per vortex converges everywhere | ours (measured here; expected from FMM separation rules) | C2 to C4 |
-| A dipole's combined map is the law's k = 0 (plain adding) | ours (a reading) | D5, E2 |
+| A dipole's combined map is the operation's k = 0 (plain adding) | ours (a reading) | D5, E2 |
 
 ## Open
 
@@ -241,7 +241,7 @@ moment exactly, but no choice of chart makes the motion itself simple.
   one way this page connects back to the core system.
   [6.2.8](../6_2_8__viscous-pins/README.md) carries the pins into viscous Navier–Stokes and turns this into a spec:
   walls that move by each other's charts, widen at 4ν, and fuse at the spin-weighted mean.
-- **Pins that move.** Kirchhoff's equations move the pins; the law-letter version (each step a chain of turns about the
+- **Pins that move.** Kirchhoff's equations move the pins; the operation-letter version (each step a chain of turns about the
   current pins) is section 8's splitting. A test that the splitting keeps Kirchhoff's other invariants (energy, angular
   impulse) would show how far the pin picture carries the dynamics.
 - **3D.** Vortex lines instead of points: each line's own chart is a tube, not a disc. Untried.

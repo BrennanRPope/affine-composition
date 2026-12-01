@@ -22,7 +22,7 @@ Colour key: **blue = our reading, orange = already known, grey = endpoints / bac
 I sorted the 65 law groups of `dial-catalog/catalog.py`. Holding k fixed and turning only d:
 
 - **17 groups slide** into another proved law, with the carrying quantity checked along the whole dial.
-- **3 are plausible**: the numbers slide, the law in between is not proved (rung heights, cube face weights, Newton's G).
+- **3 are plausible**: the numbers slide, the operation in between is not proved (rung heights, cube face weights, Newton's G).
 - **6 survive on part of the dial** and break on the rest (Bayes, the union rule, Maxwell's wave equation,
   causal-diamond counting, π, Euler's identity).
 - **1 is another parameter in disguise** (the elliptic modulus moves the t⁴ term, off the (k, d) plane).
@@ -75,7 +75,7 @@ Blue squares on k = 1: the finite clocks of section N1.*
 For each group I read the Lean module and the topic page it rests on, held k fixed, and turned d. A group **slides**
 when both ends are proved (a Lean theorem or a checked page) and the quantity that carries one end into the other is
 checked along the whole dial: exactly (sympy) where a closed form exists, numerically elsewhere. **Plausible** means
-the numbers move but the law in between is not proved. **Partly** means the law holds on one side and fails on the
+the numbers move but the operation in between is not proved. **Partly** means the operation holds on one side and fails on the
 other. Two facts are used everywhere:
 
 - **Units (check A6, Lean `Landscape.units_den`).** Rescaling a ↦ λa moves (k, d) to (λk, λ²d). So at k = 0 only the
@@ -97,7 +97,7 @@ comes in from infinity as d leaves 0, and the two walls merge at d = 1/4.*
 - **Both ends proved.** Galileo, Einstein and tangent addition are `NumberPlane.dual_point`, `split_point`,
   `complex_point` and `GroupsLie.theta_dual`, `theta_velocity`, `theta_tan`; associativity for every (k, d) is
   `Landscape.assoc_num/den` (check A2).
-- **The carrying quantity.** At k = 0 the law is T_d(T_d⁻¹a + T_d⁻¹b) with T_d(t) = tan(√d·t)/√d, one function that is
+- **The carrying quantity.** At k = 0 the operation is T_d(T_d⁻¹a + T_d⁻¹b) with T_d(t) = tan(√d·t)/√d, one function that is
   entire in d: tanh for d < 0, the identity at d = 0, tan for d > 0 (A1, polished to 30 digits in Q1). Einstein at
   d = −1/c² gives 0.5c ⊕ 0.6c = 0.846c (A3).
 - **Crossing d = 0.** The walls ±1/√(−d) run off to infinity as d → 0⁻ (A4). Past zero there is no wall: the value runs to
@@ -142,7 +142,7 @@ spreads them; each U_N first vanishes at a finite-clock setting (red dots, secti
 
 *Figure 4. The twist ω for two fixed half-velocities as d is turned. Zero at d = 0, opposite signs on the two sides.*
 
-- **The law (Lean `TwistedBoosts.twist_half_angle`):** tan(ω/2) = d(u × v)/(1 − d u·v). At d = 0 there is no twist in any
+- **The operation (Lean `TwistedBoosts.twist_half_angle`):** tan(ω/2) = d(u × v)/(1 − d u·v). At d = 0 there is no twist in any
   directions (`galilean_no_twist`, check C2). The sign of the twist follows the sign of d (C3).
 - **The carrying quantity, checked independently (C1).** |ω| equals |d| × the area of the triangle (0, u, u ⊕ v), with the
   area from L'Huilier's formula on the sphere (d > 0) and the hyperbolic plane (d < 0): 80 random pairs, error 3e-15.
@@ -214,7 +214,7 @@ infinity. They merge at d = 1/4 and then vanish.*
 *Figure 8. The d-boost keeps the operator ∂ₓ² + d∂ₜ². For d < 0 its characteristics form a light cone; as d → 0⁻ the
 cone opens flat; for d > 0 there is no cone, only ellipses (Laplace).*
 
-- **The law (G1, sympy):** ∂ₓ² + d∂ₜ² is unchanged by the d-boost t′ = γ(t + dvx), x′ = γ(x − vt), γ = (1 + dv²)^(−1/2), and two
+- **The operation (G1, sympy):** ∂ₓ² + d∂ₜ² is unchanged by the d-boost t′ = γ(t + dvx), x′ = γ(x − vt), γ = (1 + dv²)^(−1/2), and two
   d-boosts compose by (v + w)/(1 − dvw) (G2). So each d has its own invariant operator: a wave equation with c² = −1/d for
   d < 0, a degenerate ∂ₓ² at d = 0, Laplace's operator for d > 0 (G3).
 - **Maxwell (`electromagnetism/`):** the wave equation survives a dial boost only at d = −1/c², and ε₀μ₀ fixes that d. On
@@ -260,7 +260,7 @@ roots of unity, where the finite clocks of section N1 sit.*
   d = k − 1 is crossed only once.
 - **The shape picks the polynomial (I3).** h-vectors at q = −y: simplex [n]_q, cube (1 + q)ⁿ, permutohedron Eulerian,
   associahedron Narayana. All equal 1 at d = 0 (q = 0) and count corners on the parabola (q = 1): 4, 8, 24, 14, as in the
-  shape-dial survey's C5. Cube face weights q^area ride the same q, but the law between is not proved.
+  shape-dial survey's C5. Cube face weights q^area ride the same q, but the operation between is not proved.
 - **Already known:** Hirzebruch (1966); toric h-vectors (Danilov, Stanley). **New here:** "at fixed k, d is the χ_y parameter, and the
   turning side is |y| = 1". Likely folklore; treat it as a clean statement.
 - **Verdict: tidy, mostly known.** It is what makes the finite clocks of N1 meet Hirzebruch's level-N genera.
@@ -282,7 +282,7 @@ roots of unity, where the finite clocks of section N1 sit.*
 *Figure 12. In R[u]/(u² − ku + d), f(a + bu) samples f at a + αb and a + βb, the roots of u² − ku + d. At k = 1 the two
 points are real (finite difference), merge on the parabola (a jet, dual numbers) and become a complex pair (complex step).*
 
-- **The law (K1, sympy).** The u-part of f(a + bu) is the divided difference (f(a + αb) − f(a + βb))/(α − β). On the
+- **The operation (K1, sympy).** The u-part of f(a + bu) is the divided difference (f(a + αb) − f(a + βb))/(α − β). On the
   parabola it is b·f′(a + kb/2), the jet (K2). Checked for f = exp by matrix exponentials on both sides (K3). At k = 0,
   d = h², it is the complex-step derivative Im f(a + ih)/h, exact to 1e-12 at h = 1e-8 with no cancellation (K4).
 - **Both ends proved.** d = 0 is the jet-fields page's R[e]/(e² − ke), "two sample points k apart" (Lean `JetFields`);

@@ -10,7 +10,7 @@
 
 ## What we asked
 
-Brennan, 18:56 UTC, Dec 1 2026: "Yes, try a quark". In Bilson-Thompson's ribbon model an electron is three twisted strands and an up quark is two twisted strands and one untwisted one. Colour, in that model, is *which* of the three is the odd one. 4.4.29.10 found a crowd where three like tangles sit close without merging: two of the law's coils per site, one stiff (λ = 8) and one stretchy (λ = 1/4), sharing link turns. A tangle there is labelled by how many turns it makes in each coil, (n1, n2); the electron's strands are (1, 1). So the question is: put one odd strand among two (1, 1) strands, at each of the three places in turn, and see whether it stays put.
+Brennan, 18:56 UTC, Dec 1 2026: "Yes, try a quark". In Bilson-Thompson's ribbon model an electron is three twisted strands and an up quark is two twisted strands and one untwisted one. Colour, in that model, is *which* of the three is the odd one. 4.4.29.10 found a crowd where three like tangles sit close without merging: two of the operation's coils per site, one stiff (λ = 8) and one stretchy (λ = 1/4), sharing link turns. A tangle there is labelled by how many turns it makes in each coil, (n1, n2); the electron's strands are (1, 1). So the question is: put one odd strand among two (1, 1) strands, at each of the three places in turn, and see whether it stays put.
 
 ## What happened
 
@@ -35,7 +35,7 @@ The crowd does tell a quark from an electron: the odd strand has an identity and
 
 - The same lattice abelian Higgs crowd as 4.4.29.10: two coils (widths with costs (λ/8)(|ψ|²−1)²), λ1 = 8, λ2 = 1/4, one shared link turn U = e^{−ihA}, charge 1, grid 61 × 61 at spacing h = 0.5, flat gradient relaxation (no dynamics, no noise), fixed outer edge.
 - Strands are labelled by their turns in each coil, read on a small circle around each width minimum below 0.5. The counter can miss a half-tangle sitting on another one.
-- "Odd strand = untwisted ribbon" is our mapping of Bilson-Thompson's ribbons onto turns in two coils; it is a modelling choice, not derived from the law.
+- "Odd strand = untwisted ribbon" is our mapping of Bilson-Thompson's ribbons onto turns in two coils; it is a modelling choice, not derived from the axioms.
 - Energies and positions are checked numerically, not proved.
 
 ## Known vs new

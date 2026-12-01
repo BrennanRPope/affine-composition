@@ -42,16 +42,16 @@ B ≈ D = √(Σ dₙ²), within a factor of 2, in all 27 filter cases tried, ov
    times beyond D, but 0.65 to 0.91 of the plain sum Σ dₙ: its loss is a drift (the same numerical diffusion every
    step), so it adds plainly in size, not in squares.
 5. **The miss: stretching (figure 3).** Turbulence does stretch small errors, 16-fold by T = 16, and the exact solver's
-   own return error grows with T from that. But predicting B by letting the flow stretch each drop (the law at k > 0)
+   own return error grows with T from that. But predicting B by letting the flow stretch each drop (the operation at k > 0)
    overshoots 2 to 6 times. The drops don't ride the stretch; they just add.
 
-In the law's letters: each interval is the affine step e → m·e + d (slope m = how much the flow stretches, intercept
-d = the drop), and n steps compose by the law with element d on dial k = (m − 1)/d (check L1; the composition is C05).
+In the operation's letters: each interval is the affine step e → m·e + d (slope m = how much the flow stretches, intercept
+d = the drop), and n steps compose by the operation with element d on dial k = (m − 1)/d (check L1; the composition is C05).
 What the runs say is that the right dial for what is dropped is **k = 0 on the variances**: spreads add plainly, exactly
 the grain's rule proved in 6.2.9 (`GranularityDial.kernel_spread`). A drift instead adds at k = 0 on the sizes.
 
 **Does this open a lead?** Yes, a narrow one for time's arrow, and it is the reading the repo holds as a hypothesis
-([C25](../../../../docs/CLAIMS.md)): nothing is lost by the law itself, and the arrow is what a view throws away. Here
+([C25](../../../../docs/CLAIMS.md)): nothing is lost by the operation itself, and the arrow is what a view throws away. Here
 that gets a number. A coarse view's irreversibility is set by the variance it discards, at a steady rate the way a
 diffusion's is. That is testable on any flow and any filter with the tools in this folder. What it is not: a proof,
 a 3D result (in 3D it fails, [6.2.9.1.1](6_2_9_1_1__in-3d/)), or new physics. That coarse-graining makes reversible laws look irreversible goes back to Gibbs (1902) and
@@ -110,7 +110,7 @@ are not passive errors carried along. Kept as a bound: the stretching dial is th
 - Two flows only (one laminar shear layer, one decaying turbulent field with one seed). Settings act at fixed
   intervals; drops are measured as relative L2 norms of vorticity.
 - "Within a factor of 2" is an empirical band, not a derived constant. Nothing here is proved; the one exact
-  statement, that the error map e → m·e + d composes as the law at k = (m − 1)/d, is C05's composition rule, checked
+  statement, that the error map e → m·e + d composes as the operation at k = (m − 1)/d, is C05's composition rule, checked
   numerically in L1.
 - The stretch is read from random errors added at one moment and assumed to grow exponentially in the time left.
 
@@ -125,7 +125,7 @@ are not passive errors carried along. Kept as a bound: the stretching dial is th
 | B ≈ √(Σ dₙ²) within a factor of 2 for every filter tried, over a 250-fold range | ours, measured |
 | The coherent split loses like a spread (drop ∝ √interval); the graphics solver like a drift (B ≈ Σ dₙ) | ours, measured |
 | Stretch-weighted prediction overshoots 2 to 6× | ours, measured (a bound) |
-| The error map as the law's element d on dial (m − 1)/d | the composition is C05; the reading is ours |
+| The error map as the operation's element d on dial (m − 1)/d | the composition is C05; the reading is ours |
 
 ## Open
 
@@ -134,7 +134,7 @@ are not passive errors carried along. Kept as a bound: the stretching dial is th
   hold of them, so the rule above is 2D only.
 - A derivation of B ≈ D: why the drops add in squares though they point the same way. A guess worth testing: the
   setting re-projects each interval, so only the part of a drop not already removed counts.
-- What the graphics solver's drift rate is in the law's terms (6.2.9's C·U·h would predict it).
+- What the graphics solver's drift rate is in the operation's terms (6.2.9's C·U·h would predict it).
 
 ## Files
 

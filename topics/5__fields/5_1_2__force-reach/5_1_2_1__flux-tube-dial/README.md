@@ -50,13 +50,13 @@ The dial is real but known: it is the power δ in the Pagels–Tomboulis effecti
 ### 4. Real tubes: vortices, where the border is s = 1
 
 ![Vortex tensions](figures/g4_vortex_tensions.png)
-*g4. A: tension per flux unit of abelian Higgs vortices with n = 1..8 units, units e = v = 1. At λ = 1 it is flat (exactly π per unit); below it falls (units bunch), above it rises. B: worst error over n = 1..8 when the tensions are predicted from n = 1 and 2 alone. Green: power law n^s (an ℓp sum). Purple: our law ∘k with one k.*
+*g4. A: tension per flux unit of abelian Higgs vortices with n = 1..8 units, units e = v = 1. At λ = 1 it is flat (exactly π per unit); below it falls (units bunch), above it rises. B: worst error over n = 1..8 when the tensions are predicted from n = 1 and 2 alone. Green: power law n^s (an ℓp sum). Purple: our operation ∘k with one k.*
 
 - I solved the radial vortex equations for λ from 0.1 to 8 and n from 1 to 8 (D, `vortex_solver.py`).
 - **At the border λ = 1** (κ = 1/√2) the tension is exactly πn, Bogomol'nyi's bound (D1; polished to 1.0000000025 π at a finer grid, P1). That is plain addition: s = 1.
 - **Type I** (λ < 1): E(2) < 2E(1), units bunch, s < 1. **Type II** (λ > 1): E(2) > 2E(1), s > 1 (D2). This is the same split as g3.
 - A power law E(n) ∝ n^s is an ℓp sum with p = 1/s: E(n₁ + n₂) = (E(n₁)^p + E(n₂)^p)^{1/p} (A6). Fixed by n = 1, 2 only, it predicts n up to 8 **within 2% for λ = 0.5 to 2** (D3), drifting to 4% at λ = 0.1 and 6% at λ = 8 (D3b).
-- **Our law ∘k does not fit**: with k fixed the same way, errors are 7% to 104% (D4). Tube tensions combine along the ℓp exponent p, not the ∘k dial.
+- **Our operation ∘k does not fit**: with k fixed the same way, errors are 7% to 104% (D4). Tube tensions combine along the ℓp exponent p, not the ∘k dial.
 
 ### 5. The dial as a reading of a medium
 

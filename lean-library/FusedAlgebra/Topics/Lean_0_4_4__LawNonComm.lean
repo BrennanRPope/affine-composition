@@ -1,10 +1,10 @@
 /-
-  0.4.4 The law at more levels: the core facts where order matters (quaternions, matrices)
+  0.4.4 The operation at more levels: the core facts where order matters (quaternions, matrices)
   ========================================================================================
 
   Companion: topics/0__trunk/0_4_4__law-at-levels/README.md. Core Lean only (no mathlib), no `sorry`.
 
-  Base proves the law a ∘ₖ b = a + b + k·a·b over commuting numbers. Brennan, Dec 1, 2026: the law already runs
+  Base proves the operation a ∘ₖ b = a + b + k·a·b over commuting numbers. Brennan, Dec 1, 2026: the operation already runs
   on quaternions and other number systems (0.4.4), so its core facts should be proved there too. Here the values
   live in any ring R where order may matter (quaternions, n×n matrices); the dial k is an ordinary number, so it
   commutes with every value (`hk`). Proved:
@@ -23,7 +23,7 @@ open Lean.Grind
 section General
 variable {R : Type} [Ring R]
 
-/-- The law with values that need not commute; k is the dial. -/
+/-- The operation with values that need not commute; k is the dial. -/
 def circN (k a b : R) : R := a + b + k * a * b
 
 theorem lift (k a b : R) (hk : ∀ x : R, k * x = x * k) :
@@ -89,7 +89,7 @@ def Quat.add (p q : Quat) : Quat := ⟨p.w + q.w, p.x + q.x, p.y + q.y, p.z + q.
 def Quat.mul (p q : Quat) : Quat :=
   ⟨p.w*q.w - p.x*q.x - p.y*q.y - p.z*q.z, p.w*q.x + p.x*q.w + p.y*q.z - p.z*q.y,
    p.w*q.y - p.x*q.z + p.y*q.w + p.z*q.x, p.w*q.z + p.x*q.y - p.y*q.x + p.z*q.w⟩
-/-- The law at k = 1 on quaternions. -/
+/-- The operation at k = 1 on quaternions. -/
 def Quat.circ (a b : Quat) : Quat := Quat.add (Quat.add a b) (Quat.mul a b)
 
 def qi : Quat := ⟨0, 1, 0, 0⟩

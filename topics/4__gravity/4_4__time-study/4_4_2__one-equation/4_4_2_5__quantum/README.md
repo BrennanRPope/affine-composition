@@ -18,8 +18,8 @@ Hashes: [`SHA256SUMS`](SHA256SUMS).
    2π(n + ½), giving E = (n + ½)ħω (grid agrees to 4 × 10⁻⁴). On a horizon the Euclidean loop allows only rates n × 2πk_BT/ħ.
 2. **Interference: helices add (Q4, Q7).** Composing one after another multiplies lifts, so the size stays 1. Taking either path
    adds them, and |L₁ + L₂|² swings from 0 to 4. A double slit gives fringes every λL/d (10.05 against 10). Measured from −1/k,
-   the law is multiplying and superposition is plain adding (Q7), so both use −1/k as their origin. **Correction (Nov 28, `../4_4_2_1__adding/`):**
-   the adding is inside the law after all: the lift 1 + k·a is "nothing happens" plus "the step happens", so composing steps is
+   the operation is multiplying and superposition is plain adding (Q7), so both use −1/k as their origin. **Correction (Nov 28, `../4_4_2_1__adding/`):**
+   the adding is inside the axioms after all: the lift 1 + k·a is "nothing happens" plus "the step happens", so composing steps is
    already a sum over histories.
 3. **Hawking heat as entanglement (Q5, Q6).** Across a horizon the far side is half a turn round −1/k (Q6: half the loop sends
    every point to its mirror across the horizon). Each pair of modes has amplitude equal to the half-loop lift e^{−nEβ/2}. Hide
@@ -62,8 +62,8 @@ picture: the helix round the axis −1/k.
 
 ## Does it open a lead?
 
-**Yes, one** (now followed up in `../4_4_2_1__adding/`, which found the adding is inside the law's lift). This page first said the law gives the multiplying (things in sequence) but not the adding (alternatives). Q7 shows both are natural once you measure from −1/k. A concrete next test: whether a law-native rule fixes
+**Yes, one** (now followed up in `../4_4_2_1__adding/`, which found the adding is inside the operation's lift). This page first said the operation gives the multiplying (things in sequence) but not the adding (alternatives). Q7 shows both are natural once you measure from −1/k. A concrete next test: whether a law-native rule fixes
 when to add and when to multiply, for instance whether the two-axis helix from `../../../../3__quantum/3_2__spin-i-tie/3_2_19__helix-two-axes/` (where order
-matters) forces amplitudes to add. If it does, superposition would come from the law too; if not, it stays an outside rule like G.
+matters) forces amplitudes to add. If it does, superposition would come from the axioms too; if not, it stays an outside rule like G.
 
 Not unification. G still enters from outside.

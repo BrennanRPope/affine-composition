@@ -10,7 +10,7 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 Colour key on every picture: **green = proved or derived from stated assumptions, blue = observed, orange = conjectured or proposed,
 grey = contested, magenta = ours (a reading, not a unification), dashed = a link that is our reading.**
 
-Builds on, and doesn't redo: [`physics-bridges/`](../4_5_2__physics-bridges/README.md) (the law against the big theories),
+Builds on, and doesn't redo: [`physics-bridges/`](../4_5_2__physics-bridges/README.md) (the operation against the big theories),
 [`gr-bridges/`](../4_2_2__gr-bridges/README.md) (four routes to Einstein), [`bridge-survey/`](../../9__reviews/9_3_6__bridge-survey/README.md) (739 bridges inside maths),
 [`spin-i-tie/`](../../3__quantum/3_2__spin-i-tie/README.md) (linear mixing, interference, information causality) and
 [`gravity-from-theory/spinning-river/`](../4_2_4__gravity-from-theory/4_2_4_4__spinning-river/README.md).
@@ -57,7 +57,7 @@ Status words: *proved* = a theorem or a derivation from stated assumptions; *obs
 | Time from a clock | a stationary universe, Hψ = 0 | the Wheeler–DeWitt constraint | time = correlation with a clock | proposed; toy lab demo | Page–Wootters 1983; Moreva et al. 2014 |
 | Gravity-made entanglement | two masses in superposition | the Newtonian field between them | entanglement only if gravity is quantum | proposed, not yet done | Bose et al. 2017; Marletto–Vedral 2017 |
 | Non-additive horizon entropy | Tsallis-type entropies | black-hole and cosmological horizons | S ∝ A^δ, non-additive composition | proposed, disputed | Tsallis–Cirto 2013 (comment: Pessoa–Costa 2020) |
-| **New here** | linear mixing and phase averaging force k = 0; information causality plus the round state shape tie k to quantum structure | none directly; reaches gravity only through the known Tsallis/Rényi → Dong dictionary | the law a + b + k·ab; its lift 1 + kS = Tr ρⁿ | ours: a reading, with small checks | `spin-i-tie/` rounds 1–8 |
+| **New here** | linear mixing and phase averaging force k = 0; information causality plus the round state shape tie k to quantum structure | none directly; reaches gravity only through the known Tsallis/Rényi → Dong dictionary | the operation a + b + k·ab; its lift 1 + kS = Tr ρⁿ | ours: a reading, with small checks | `spin-i-tie/` rounds 1–8 |
 | Ours (gravity side) | none | Kerr built from a source shifted by i (the Newman–Janis shift) | the dial's rotation number i | ours: a rebuild of known GR | `spinning-river/` |
 
 The voice assistant on the call named Jacobson 1995 as the closest to Brennan's bridge because both run through entropy. That holds.
@@ -73,13 +73,13 @@ Dong 2016 is closer still in the mathematics, because it is the one bridge with 
 
 ![bq2](figures/bq2_one_dial.png)
 
-*bq2a. Dong's brane tension against the Rényi order n (bottom) and the law's dial k = 1 − n (top). The magenta line is n = 1, k = 0:
+*bq2a. Dong's brane tension against the Rényi order n (bottom) and the operation's dial k = 1 − n (top). The magenta line is n = 1, k = 0:
 no tension, no backreaction, Ryu–Takayanagi and Bekenstein–Hawking. Away from it the brane bends the geometry into a cone with
-deficit angle 2π(n−1)/n (check B4). bq2b. The law's lift 1 + kS_Tsallis is exactly Tr ρⁿ, which is the replica partition function
+deficit angle 2π(n−1)/n (check B4). bq2b. The operation's lift 1 + kS_Tsallis is exactly Tr ρⁿ, which is the replica partition function
 Zₙ/Z₁ⁿ that gravity computes (check B3). Every curve passes through 1 at k = 0.*
 
-   - Tsallis entropies combine by the law with k = 1 − q (check B1, Tsallis 1988); Rényi entropies add at every order (B2). The
-     two are the same thing in two coordinates: the lift 1 + kS_T equals e^{kS_R} (B3). That part is known; reading it as the law's
+   - Tsallis entropies combine by the operation with k = 1 − q (check B1, Tsallis 1988); Rényi entropies add at every order (B2). The
+     two are the same thing in two coordinates: the lift 1 + kS_T equals e^{kS_R} (B3). That part is known; reading it as the operation's
      lift is ours (from `spin-i-tie/chain-rule/`).
    - Jacobson's derivation needs the horizon entropy to be linear in area. If it goes as A^δ, Newton's constant becomes
      G ∝ A^{1−δ} and stops being a constant unless δ = 1 (check B6). So the additive point is also where G is a constant.
@@ -91,7 +91,7 @@ Zₙ/Z₁ⁿ that gravity computes (check B3). Every curve passes through 1 at k
 ## 3. Does the shape open leads?
 
 **Yes, one, and it is worth following on its merits.** The shape itself is mostly known: the two legs, the i hub (Bisognano–Wichmann,
-Gibbons–Hawking) and the dial with the standard at n = 1 (Dong) are all in print. What is ours is joining Dong's dial to the law's k
+Gibbons–Hawking) and the dial with the standard at n = 1 (Dong) are all in print. What is ours is joining Dong's dial to the operation's k
 and to our k = 0 result. That join makes a gravity-side claim our quantum work didn't make before: **an entropy at k ≠ 0 can't be the
 entropy of linearly mixing quantum states. In gravity it can only be a tensioned surface, a deformed geometry.** Several cosmology
 models use non-additive horizon entropies (Tsallis–Cirto, Barrow, Tsallis holographic dark energy). Our result says they owe an
@@ -113,18 +113,18 @@ The shape doesn't suggest any bridge that skips the hub. Every candidate below g
   whether the river's own rules then give Kerr's temperature, horizon spin rate and S = A/4 from smoothness alone.
   *Why it's worth it:* it would put our gravity model on the entropy leg, and it is where the dial's i and imaginary time meet in one
   calculation. The answer from general relativity is known, so pass or fail is clean.
-- **C3. Replica wormholes as the law's cross term.** For independent pieces the law's k is exactly 1 − q; correlation shows up as an
+- **C3. Replica wormholes as the operation's cross term.** For independent pieces the operation's k is exactly 1 − q; correlation shows up as an
   extra term (bq3, check B7). In a solvable black-hole model (JT gravity), replica wormholes are exactly where the two-piece partition
   function stops splitting. Track that extra term across the Page time.
-  *Why it's lower priority:* it is likely the known Rényi Page curve in the law's coordinates. Worth doing only if C1 shows the dial
+  *Why it's lower priority:* it is likely the known Rényi Page curve in the operation's coordinates. Worth doing only if C1 shows the dial
   matters on the gravity side.
 
 ![bq3](figures/bq3_cross_term.png)
 
-*bq3. The setup for C3. For two independent pieces the law's dial is exactly 1 − q (zero on the vertical axis). As the pieces become
+*bq3. The setup for C3. For two independent pieces the operation's dial is exactly 1 − q (zero on the vertical axis). As the pieces become
 correlated, an extra term appears and grows. Black dots are check B7.*
 
-**Candidates run (Nov 28):** C1, C2 and C3 are in [`candidates/`](4_5_1_2__candidates/README.md). C2 passed (Kerr's temperature and S = A/4 from the shifted source); its two-body follow-up failed and is in [`c2-two-body/`](4_5_1_1__c2-two-body/README.md), where spin shows up as a helix in imaginary time; the one-body follow-up in [`c2-one-body/`](4_5_1_4__c2-one-body/README.md) found the river's exact shift gives the moved mass and its horizon shell gives the helix, while the 1PN moving-body rules carry only the first step; and [`helix-from-law/`](4_5_1_3__helix-from-law/README.md) derives the helix as the horizon rim composed with itself, on the law's existing d dial (Coleman–McGuinness 1991, already in the repo); [`winding-slowdown/`](4_5_1_5__winding-slowdown/README.md) then derives the clock slowdown and the helix as the real and imaginary parts of one composition, (1 + iv)². What's derived and what's assumed is tallied in [`TALLY.md`](TALLY.md); C1 is narrower than hoped; C3 is known physics in the law's coordinates.
+**Candidates run (Nov 28):** C1, C2 and C3 are in [`candidates/`](4_5_1_2__candidates/README.md). C2 passed (Kerr's temperature and S = A/4 from the shifted source); its two-body follow-up failed and is in [`c2-two-body/`](4_5_1_1__c2-two-body/README.md), where spin shows up as a helix in imaginary time; the one-body follow-up in [`c2-one-body/`](4_5_1_4__c2-one-body/README.md) found the river's exact shift gives the moved mass and its horizon shell gives the helix, while the 1PN moving-body rules carry only the first step; and [`helix-from-law/`](4_5_1_3__helix-from-law/README.md) derives the helix as the horizon rim composed with itself, on the operation's existing d dial (Coleman–McGuinness 1991, already in the repo); [`winding-slowdown/`](4_5_1_5__winding-slowdown/README.md) then derives the clock slowdown and the helix as the real and imaginary parts of one composition, (1 + iv)². What's derived and what's assumed is tallied in [`TALLY.md`](TALLY.md); C1 is narrower than hoped; C3 is known physics in the operation's coordinates.
 
 ## 5. Checks
 
@@ -133,10 +133,10 @@ correlated, an extra term appears and grows. Black dots are check B7.*
 | B1 | Tsallis entropy of independent pieces combines by a + b + k·ab with k = 1 − q | pass (max err 4e-15) |
 | B2 | Rényi entropy adds at every order | pass |
 | B3 | the lift 1 + kS_T = Tr ρⁿ = e^{kS_R} on random quantum states | pass |
-| B4 | Dong's tension (n−1)/(4nG) vanishes only at n = 1; the deficit angle is 8πG·T; in the law's dial T = −k/(4G(1−k)) | pass |
+| B4 | Dong's tension (n−1)/(4nG) vanishes only at n = 1; the deficit angle is 8πG·T; in the operation's dial T = −k/(4G(1−k)) | pass |
 | B5 | T = κ/2π from the imaginary-time period (Schwarzschild); Kerr's T reduces to 1/(8πM) at zero spin | pass |
 | B6 | entropy γA^δ gives G ∝ A^{1−δ}, constant only at δ = 1 | pass |
-| B7 | the law's effective k drifts away from 1 − q as two pieces become correlated | pass |
+| B7 | the operation's effective k drifts away from 1 − q as two pieces become correlated | pass |
 | B8 | COW's phase is (potential difference × time)/ħ: Newtonian gravity inside Schrödinger's equation | pass |
 
 These are small identities. They make sure the dictionary in section 2 is stated correctly; none of them is new physics.

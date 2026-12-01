@@ -30,7 +30,7 @@ I sorted the 65 law groups of [`dial-catalog/`](../1_1_2__dial-catalog/) by what
 - **2 groups survive on part of the dial:** the two-piece dust (fine up to r = 1/2, then the pieces overlap), and the
   capped-copies ladder behind Stefan–Boltzmann's 7/8 (it counts something only at r = 1/2, 1/3, 1/4, ...).
 - **1 group is plausible:** Rényi entropy carried into the Rényi dimension.
-- **4 groups are another dial in disguise:** the core law and corner expansion (the k dial), thermodynamics (the
+- **4 groups are another dial in disguise:** the core operation and corner expansion (the k dial), thermodynamics (the
   temperature), and the two-loop flows (the curvature dial d).
 - **1 group is the dial itself** (the zoom dial, which sits in group 4).
 - **54 groups don't depend on r.** They are plane-dial or shape laws, or they have no piece with a size to turn.
@@ -87,7 +87,7 @@ For each group I asked whether a piece with a size enters its proof. If it does,
 uniformly and one piece alone, and followed what moves. A link counts as **slides** when both ends are proved (Lean or
 a checked page) and the quantity that carries one into the other is checked along the whole path. Where a closed form
 exists, the check is exact. **Partly** means it holds on part of the dial only. **Disguise** means the move is really
-another dial. **Plausible** means the numbers slide but the law in between isn't proved in the repo.
+another dial. **Plausible** means the numbers slide but the operation in between isn't proved in the repo.
 
 One fact is used everywhere. With N equal pieces, Moran's equation is N rᴰ = 1, so D = log N / log(1/r). It is a
 reading of r, never an input.
@@ -174,7 +174,7 @@ uniform-ratio measure are Rényi entropies divided by log(1/r). Natural weights 
 - **Both ends (slides):** `InformationFull.kraft_one` (every full binary tree has Kraft sum 1) and
   `ZoomDial.wall_every_depth` (all depth-n words weigh 1 at Moran's D). Check K1 re-proves `kraft_one` on 40 random
   trees in exact fractions.
-- **The law in between:** give left and right branches their own ratios r₁, r₂. Then every full tree weighs
+- **The operation in between:** give left and right branches their own ratios r₁, r₂. Then every full tree weighs
   Σ over leaves of Π rᴰ = 1 at the Moran D, and not at D + 0.1 (K2: 5 ratio pairs × 40 trees). The induction is
   `kraft_one`'s with 1/2 replaced by rᵢᴰ, so it is a few lines of Lean. With c + 1 branches at ratio 1/(c + 1) it gives
   D = 1 for every c (`dary_full`'s tree; K3).

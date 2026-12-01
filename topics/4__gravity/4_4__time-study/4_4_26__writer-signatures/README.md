@@ -16,15 +16,15 @@ floating-point runs; about five seconds). Numbers in [`results.json`](results.js
 [`figures.py`](figures.py) → [`figures/`](figures/) ws1 to ws5. Hashes: [`SHA256SUMS`](SHA256SUMS). Proved in Lean
 (core Lean, no mathlib) in
 [`Lean_4_4_26__WriterSignatures.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_26__WriterSignatures.lean)
-(7 theorems): birth order can't change what the scalar law writes, the matrix law's order can, the wall is the law's
+(7 theorems): birth order can't change what the scalar law writes, the matrix law's order can, the wall is the operation's
 only eraser, and a local writer stays within Bell's bound. Claims C55 and C56 in
 [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## The result first
 
-**A writer of the law's log would show itself by its rules and hide its hand.** Of eight traces a writer could leave, the
-two that describe the record show up from the law alone: a top write speed (a light cone, the same in every frame) and a
-record that is never erased. Two more show up only with an input the law doesn't supply: a direction of writing (needs a
+**A writer of the operation's log would show itself by its rules and hide its hand.** Of eight traces a writer could leave, the
+two that describe the record show up from the axioms alone: a top write speed (a light cone, the same in every frame) and a
+record that is never erased. Two more show up only with an input the operation doesn't supply: a direction of writing (needs a
 write rule that looks back unevenly) and a cell count equal to spacetime volume (needs randomly placed cells). The four
 that would describe the writer itself are hidden from inside the record:
 
@@ -39,10 +39,10 @@ that would describe the writer itself are hidden from inside the record:
    that writes a single bit outside its cone can, exactly (Toner and Bacon). But that bit can't be used to signal, and
    writing the other side first gives the same odds, so its order still can't be seen.
 
-**So the spinning twist bubble isn't the writer, and nothing inside the record can be:** what the law hides is precisely
+**So the spinning twist bubble isn't the writer, and nothing inside the record can be:** what the operation hides is precisely
 the writer's sequence. The one place a writer leaves a mark of its own is the wall, where it pays heat. Every piece of
 this is known physics in other words (causal sets' discrete general covariance, Landauer, Bell, Toner–Bacon, lattice
-dispersion); what is ours is that one property of the law, that its writes commute and undo, does the hiding for order and
+dispersion); what is ours is that one property of the operation, that its writes commute and undo, does the hiding for order and
 cost at once, and the wall is where both fail.
 
 **Does it open a lead? Yes, a sharp one.** The same thing that hides the writer's order (writes that commute, made from
@@ -56,7 +56,7 @@ Brennan asked about the Bartnik–McKinnon soliton from the November 27 round: "
 reality's writer?" The answer was that it is an object in the log, written like everything else. He followed up: "Let's
 look for a writer by its signatures."
 
-That turns a question nobody can answer directly (is there a writer?) into ones the law can test: if something writes the
+That turns a question nobody can answer directly (is there a writer?) into ones the operation can test: if something writes the
 log one entry at a time, what would it leave behind that a reader inside the log could find? A good detective list asks
 what the writer can't help leaving: how fast it writes, in what order, on what grid, at what cost, and whether its
 randomness is real.
@@ -80,23 +80,23 @@ The first four are about the record; the last four would be about the writer. Th
 
 ## Step 2: the traces that show
 
-**S1, the top write speed.** The law's self-writing log of [4.4.20](../4_4_20__grown-helix/) writes each new entry from
+**S1, the top write speed.** The operation's self-writing log of [4.4.20](../4_4_20__grown-helix/) writes each new entry from
 its neighbours and the undo of the entry before. Change one cell and the change reaches exactly t cells each way after t
 writes, never further (checked for t up to 31; proved in Lean as C28). On the speed rung, c ∘ v = c for every v, so the
-top speed is the same in every frame (4.4.20, H9). The law fixes that a top speed exists; it doesn't fix its value.
+top speed is the same in every frame (4.4.20, H9). The operation fixes that a top speed exists; it doesn't fix its value.
 Brennan's "the speed of light is how long it takes to write the log" holds in this sense.
 
 **S4, a record never erased.** On a ring of three cells mod 7, exhaustively, every state that never meets the wall goes
 to a different next state (46,656 of 46,656), and the same rule run backward returns the row before. Records merge only
-where a write composes with the wall. That is the law's version of Liouville's theorem and of unitarity (C27).
+where a write composes with the wall. That is the operation's version of Liouville's theorem and of unitarity (C27).
 
 ![Composing with w keeps every record except at the wall](figures/ws5_heat_only_at_the_wall.png)
 
 ## Step 3: the traces that need an input
 
-**S2, the write order as an arrow.** The law alone gives no arrow (C27). A rule that looks back unevenly does: a record
+**S2, the write order as an arrow.** The operation alone gives no arrow (C27). A rule that looks back unevenly does: a record
 of "next = last ∘ the one three back" read backward obeys its rule under none of four sign patterns, while "next = last
-∘ the one before" read backward obeys its own rule again (C29). Which rule nature uses is not something the law chooses.
+∘ the one before" read backward obeys its own rule again (C29). Which rule nature uses is not something the operation chooses.
 
 **S3, the cell count.** Counting cells in boosted boxes of fixed spacetime area: random cells give the area within 1.5%
 at rapidity 0, 2 and 3, with about 10% scatter (the √N of a Poisson count); a regular grid scatters 0%, 35% and 105%,
@@ -107,7 +107,7 @@ in full.
 ## Step 4: the traces that are hidden
 
 **S5, the writer's order. This is the centre of the page.** Sprinkle 150 events in a causal diamond. The value written
-at each event is its seed composed, by the law, with the values of the events just below it, in the order they were
+at each event is its seed composed, by the operation, with the values of the events just below it, in the order they were
 written. Pick 40 random birth orders (each one a way a writer could have added the events without breaking causality).
 The scalar law writes the same field all 40 times, exactly. The 2×2 matrix law writes 40 different fields.
 
@@ -115,7 +115,7 @@ The scalar law writes the same field all 40 times, exactly. The 2×2 matrix law 
 
 The reason is one line: the scalar law commutes and associates, so a reshuffle of what's below changes nothing (proved
 in Lean, `writeAt_perm`). Rideout and Sorkin built this in by hand for their growth models and called it discrete general
-covariance: the birth order is gauge, and only the causal order is physical. Here it comes from the law. A matrix write
+covariance: the birth order is gauge, and only the causal order is physical. Here it comes from the axioms. A matrix write
 breaks it (`matrix_order_shows`), so a writer whose writes don't commute would leave its sequence in the record.
 
 **S8, the tick.** In 1+1, at one cell per tick, every wavelength moves at exactly the write speed (error 10⁻¹⁵), so no
@@ -130,11 +130,11 @@ own non-locality, which causal-set work studies.)
 **S6, a cost per write.** Landauer: erasing a bit costs at least kT ln 2 of heat; a write that loses nothing need cost
 nothing (Bennett). Mod 101, for every dial and every element w, composing with w is one-to-one except at the wall, where
 101 inputs land on one (6.66 bits erased). Proved for every commutative ring and field in Lean (`wall_erases`,
-`off_wall_reads_back`, `erasure_only_at_wall`). So a writer using the law pays heat at the wall and nowhere else.
+`off_wall_reads_back`, `erasure_only_at_wall`). So a writer using the operation pays heat at the wall and nowhere else.
 
-A note of caution, kept because it bounds the law: earlier rounds read the wall as a horizon (the sonic horizon at −1/k).
+A note of caution, kept because it bounds the operation: earlier rounds read the wall as a horizon (the sonic horizon at −1/k).
 If that reading holds, this says horizons are where records are lost. Today's black-hole physics leans the other way
-(information comes back out in Hawking radiation, the Page curve). So either the law's wall is not a physical horizon,
+(information comes back out in Hawking radiation, the Page curve). So either the operation's wall is not a physical horizon,
 or the reading needs care. We don't know which.
 
 **S7, deterministic dice.** Brennan's hunch is that randomness "looks random but [has] determinism underneath". A writer
@@ -158,9 +158,9 @@ The idea in one sentence: **the record shows the writer's rules (a speed limit, 
 order, tick, cost and dice)**. That is why we see relativity and no absolute "now", even if reality is written in some
 order: the order is gauge wherever the writes commute.
 
-This explains something the law wasn't built for, in a modest way: the law was built to keep information (every step
+This explains something the operation wasn't built for, in a modest way: the operation was built to keep information (every step
 undoes) and to compose without caring about order. Those two properties were not chosen to hide a writer, and they turn
-out to be exactly what hides one's order and cost. Where the law fails them, at the wall and in the matrix law, a writer
+out to be exactly what hides one's order and cost. Where the operation fails them, at the wall and in the matrix law, a writer
 would show.
 
 It also fits the time study's earlier rounds: the arrow needs one extra input (C27); the dial written by the log runs one
@@ -189,17 +189,17 @@ caution that the append-only universe is a hypothesis (C25).
    law at the matrix level (where the repo's quantum results live: one mixing turn for the Born square, [3.3.1](../../../3__quantum/3_3_1__born-from-law/)),
    whose order is still gauge for everything a reader can measure? That would be a writer that is hidden and quantum at
    once. Narrowed on [4.4.26.1](4_4_26_1__hidden-order-bell/): not as a hidden writer of the scalar law (a finite-speed
-   bit shows its speed); what's left is the law's matrix form commuting across sites and not within one.
+   bit shows its speed); what's left is the operation's matrix form commuting across sites and not within one.
 2. **The wall as a horizon.** If the wall is a horizon, S6 puts the writer's heat at horizons, while the Page curve says
    records come back out. Which reading of the wall survives?
-3. **A random grid's tick.** S8 is for a regular grid. Causal sets avoid a frame but bring non-locality; how the law's
+3. **A random grid's tick.** S8 is for a regular grid. Causal sets avoid a frame but bring non-locality; how the operation's
    self-writing log behaves on random cells is 4.4.25's open item too.
 4. **Superdeterminism as a dial.** The third way out of Bell (settings correlated with the hidden rule). Tested on
-   [4.4.26.1](4_4_26_1__hidden-order-bell/): it costs 0.046 bits, and the law's log from a typical start gives 0.
+   [4.4.26.1](4_4_26_1__hidden-order-bell/): it costs 0.046 bits, and the operation's log from a typical start gives 0.
 
 ## Assumptions
 
-- **The law and its log.** An element a on dial k is the map y = (1 + k·a)x + a. The writer writes by the self-writing
+- **The operation and its log.** An element a on dial k is the map y = (1 + k·a)x + a. The writer writes by the self-writing
   log of 4.4.20 (S1, S4) or by composing the values just below an event (S5). Calling whatever does this a "writer" is a
   reading, not a result.
 - **Exact and floating point.** S1, S2, S4, S5, S6 are exact (integers mod a prime, fractions). S3 (counts), S7 (Monte
@@ -226,7 +226,7 @@ caution that the append-only universe is a hypothesis (C25).
 | One bit of communication simulates the singlet exactly | known (Toner and Bacon 2003) | S7 |
 | A lattice wave equation slows short waves by direction (numerical dispersion); at Courant 1 in 1+1 there is none | known (numerical analysis; Taflove and Hagness for the FDTD case) | S8 |
 | Lorentz violation from Planck-scale discreteness is bounded by photon timing from GRB 090510 | known (Abdo et al. 2009) | S8 |
-| The writer's order hidden by the law's own commutativity, its cost hidden by the law's undo, both failing exactly at the wall and in the matrix law; the scorecard as one reading ("rules show, hand hides"); the lead that a hidden writer must stop commuting to be quantum | new here, as a framing of the known pieces | C55, C56 |
+| The writer's order hidden by the operation's own commutativity, its cost hidden by the operation's undo, both failing exactly at the wall and in the matrix law; the scorecard as one reading ("rules show, hand hides"); the lead that a hidden writer must stop commuting to be quantum | new here, as a framing of the known pieces | C55, C56 |
 
 ## Sources
 

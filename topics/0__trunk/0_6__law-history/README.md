@@ -1,6 +1,6 @@
-# a history of the law a ∘ₖ b = a + b + k·ab, before this repo
+# a history of the operation a ∘ₖ b = a + b + k·ab, before this repo
 
-**Tree [0.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the law › 0.6 Where the law appeared before (history)
+**Tree [0.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.6 Where the operation appeared before (history)
 
 > **Names:** some words or symbols on this page (wall, lift, circle operation, ρ, κ, q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -13,7 +13,7 @@ the different ways this law is described in different places, and then put that 
 law before now ... it's getting a full treatment here." Earlier the same day he mentioned that the operation "turned out
 to be something from an old paper from 2000"; section 5 says which paper that most likely is.
 
-**The short answer.** The law is old and has been found many times: by Pascal and Fermat for "at least one" chances
+**The short answer.** The operation is old and has been found many times: by Pascal and Fermat for "at least one" chances
 (1654), by ring theorists as the circle composition (1940s), by topologists as the multiplicative formal group, by fuzzy
 logic and medical expert systems, by Tsallis's entropy (1988) and by quantum-gravity models of a maximum momentum
 (1991–94). Several fields already treat k as a dial: Popa groups (1965), Sugeno's λ-measure (1974), Tsallis's q (1988),
@@ -23,7 +23,7 @@ following: the functional-equation family around Popa groups and the Gołąb–S
 
 ![Timeline](figures/fig1-timeline.png)
 
-*Figure 1. Where the law turned up, by field and year. Filled dots were checked for this page (a source read here, or by
+*Figure 1. Where the operation turned up, by field and year. Filled dots were checked for this page (a source read here, or by
 an earlier repo page that read it). Hollow dots are standard attributions I did not re-read. The scale is squeezed before
 1900. Kaniadakis's κ-sum (2002) is left off on purpose: it is a different law (section 4).*
 
@@ -36,7 +36,7 @@ The search went in the order below, and the misses are kept because they show wh
    ([why-i/kappa-poincare](../../3__quantum/3_1__why-i/3_1_6__kappa-poincare/)), the known-math gallery
    ([known-math-gallery](../0_5__known-math-gallery/)) and the prior-art audit
    ([forces-as-curvature/prior-art-audit](../../4__gravity/4_2_5__forces-as-curvature/prior-art-audit/)) already name most of the
-   fields. What they never did was put them in time order, or ask who treated the law as a family rather than a tool. So
+   fields. What they never did was put them in time order, or ask who treated the operation as a family rather than a tool. So
    the first finding is that the repo already knew most of the "where" and none of the "when".
 2. **The 2000 paper.** I searched our past conversations for it. The transcript shows Brennan's remark and an honest "I
    don't know which paper he means". The likeliest match is our own Nov 27 prior-art check, which reported "the physics
@@ -53,26 +53,26 @@ The search went in the order below, and the misses are kept because they show wh
      Jacobson, so those dots are hollow.
    - The wikidoc page I meant to use for Sugeno's λ-measure failed to load. Sugeno's rule is cited from the repo's
      dial-names page and standard references; his 1974 thesis was not opened.
-   - Abe's paper does not say the law is the *only* entropy rule consistent with equilibrium. It says the most general
-     rule is the law after a change of variable H (his Eqs. 33–34), with the plain law as the simplest case. I had
+   - Abe's paper does not say the operation is the *only* entropy rule consistent with equilibrium. It says the most general
+     rule is the operation after a change of variable H (his Eqs. 33–34), with the plain law as the simplest case. I had
      expected the stronger claim; the weaker one is what's in print.
    - Amelino-Camelia's December 2000 DSR paper, in the part that was read, gives deformed boosts and conservation rules
      but no explicit maximum-momentum composition law. The κ-Poincaré match with k = −1/κ comes from Majid and Ruegg's
      basis (1994), as the repo's κ-Poincaré page already says.
-   - Kaniadakis's κ-sum and relativistic velocity addition are not the law (section 4). Cole–Hopf is kin, not the law: it
+   - Kaniadakis's κ-sum and relativistic velocity addition are not the operation (section 4). Cole–Hopf is kin, not the operation: it
      uses the same move (take the log of a lift) on a differential equation.
 
 ## 2. What each field calls it
 
-| Field | Its name for the law | Who, when | k | What they used it for | Treated as a general family? |
+| Field | Its name for the operation | Who, when | k | What they used it for | Treated as a general family? |
 |---|---|---|---|---|---|
 | Probability | chance of "at least one", 1 − (1 − p)(1 − q) | Pascal and Fermat, 1654 (de Méré's dice problem) | −1 | gambling odds; later reliability and noisy-OR in Bayesian networks | no |
 | Money | compound growth, stacked discounts | centuries old (not dated here) | 1 | interest, inflation, returns | no |
-| Geometry | homothety (scaling about a centre) | Chasles, 1827 (the word) | any | the law is doing one scaling about −1/k and then another | the geometry is general; the law wasn't written this way |
+| Geometry | homothety (scaling about a centre) | Chasles, 1827 (the word) | any | the operation is doing one scaling about −1/k and then another | the geometry is general; the operation wasn't written this way |
 | Physics, waves | stacking shifts as 1 + z | Doppler 1842; cosmological redshift (standard) | 1 | combining a galaxy's motion with cosmic expansion | no |
 | Optics | two thin lenses, P₁ + P₂ − g·P₁P₂ | Gullstrand (date not checked) | −g, the gap | lens design | no |
 | Ring theory | circle composition, quasi-regular product, adjoint operation | Perlis 1942, Jacobson 1945 (not re-read); Chick's thesis 1996; Coleman and Easdown 2002 | 1 (some books use −1) | the Jacobson radical; radical rings | inside rings only, at one k |
-| Formal groups, topology | the multiplicative formal group law x + y + xy | formal groups: Bochner 1946 (not re-read); complex K-theory's law: Quillen 1969 (seen in search) | 1 (or βxy) | cobordism, K-theory, number theory | yes, formal groups are a general theory; the law is one member |
+| Formal groups, topology | the multiplicative formal group law x + y + xy | formal groups: Bochner 1946 (not re-read); complex K-theory's law: Quillen 1969 (seen in search) | 1 (or βxy) | cobordism, K-theory, number theory | yes, formal groups are a general theory; the operation is one member |
 | Functional equations | Popa groups, x ∘ρ y = x + y + ρxy; the Gołąb–Schinzel equation | Gołąb and Schinzel 1959; Popa 1965; Javor 1968; Ostaszewski and Bingham 2014 on | ρ, a dial | solving f(x + y·f(x)) = f(x)·f(y); unifying regular variation | **yes**, ρ is a dial that runs from addition (ρ = 0) to multiplication |
 | Associativity | a generated law, f⁻¹(f(x) + f(y)) | Aczél 1948 | any | proving every such law is addition in disguise | yes, the whole class at once |
 | Fuzzy measures | the λ-rule, g(A ∪ B) = g(A) + g(B) + λ·g(A)g(B) | Sugeno 1974 (thesis not opened) | λ > −1 | measuring evidence that isn't additive | yes, λ is a dial |
@@ -93,10 +93,10 @@ negative, which is why its wall, the maximum momentum, is so far away.*
 
 ## 3. Two clusters, and why
 
-Most fields that found the law found it at k = −1 or k = 1, and for the same two reasons.
+Most fields that found the operation found it at k = −1 or k = 1, and for the same two reasons.
 
 - **k = 1 is "things that multiply, written as changes".** A growth of 10% is a factor 1.1; two factors multiply; the
-  change is the law at k = 1. Compound interest, redshift stacking and ring theory's circle composition are all this.
+  change is the operation at k = 1. Compound interest, redshift stacking and ring theory's circle composition are all this.
 - **k = −1 is "chances that multiply, written as what's left".** "At least one" is one minus the chance that none
   happens, and "none" multiplies. MYCIN's certainty factors, the probabilistic sum in fuzzy logic and noisy-OR are all
   this.
@@ -108,7 +108,7 @@ own reason: Sugeno to measure evidence, Tsallis to bend entropy, Popa to solve a
 McGuinness to classify formal groups. I did not check who cited whom, but the four use different letters and
 different names for the same law, which suggests they grew up apart.
 
-## 4. Look-alikes that are not the law
+## 4. Look-alikes that are not the operation
 
 - **Relativistic velocity addition**, (u + v)/(1 + uv/c²), has a denominator. It sits at (k, d) = (0, −1/c²) on the
   repo's plane, the d direction, not on the k line. The known-math gallery records this as a miss with two repairs.
@@ -140,7 +140,7 @@ Three papers from 2000 fit Brennan's memory. I think the first is the one he mea
 3. **Amelino-Camelia, December 2000.** G. Amelino-Camelia, "Relativity in space-times with short-distance structure
    governed by an observer-independent (Planckian) length scale", arXiv gr-qc/0012051. This started doubly special
    relativity, the setting where κ-Poincaré's maximum momentum is read as a second invariant scale. The paper itself, in
-   the part read, doesn't write the law down.
+   the part read, doesn't write the operation down.
 
 If Brennan remembers the paper's subject, that would settle it: curved space and loops means Nesterov–Sabinin, entropy
 means Abe, a Planck length means Amelino-Camelia.
@@ -155,20 +155,20 @@ means Abe, a Planck length means Amelino-Camelia.
   and the second solution is the lift cut off at the wall −1/k. So the wall is not something the repo added: it is where
   the only continuous homomorphism to multiplication has to stop.
 - **Popa (1965) made the dial explicit.** He turned the equation into a group, x ∘ρ y = x + y·η(x); with η = 1 + ρx this
-  is our law with ρ = k, a group on the points where η ≠ 0, that is, everywhere but the wall.
+  is our operation with ρ = k, a group on the points where η ≠ 0, that is, everywhere but the wall.
 - **The Goldie equation classifies maps between dials.** Ostaszewski (arXiv 1407.4089) and Bingham and Ostaszewski
   (arXiv 1901.05996, 1910.05816) use Popa groups to unify Karamata's and Beurling's regular variation, and they treat the
   solutions as homomorphisms between Popa groups. The repo knows two maps between dials: rescaling the ruler (k → k/λ)
-  and the flip (k → −k). Their classification says which other maps there are, which bears directly on the law's bounds:
+  and the flip (k → −k). Their classification says which other maps there are, which bears directly on the operation's bounds:
   it says exactly how one k can be carried to another, and where that fails.
 - **Why it's worth following.** It is a whole area of analysis (regular variation, how asymptotics compose) that uses
-  the law with a dial and that no repo page touches. It is testable with the repo's tools: the Gołąb–Schinzel solutions
+  the operation with a dial and that no repo page touches. It is testable with the repo's tools: the Gołąb–Schinzel solutions
   and the homomorphisms between ∘ₖ and ∘ₗ can be stated and checked in core Lean or the framework checks.
 - **What it isn't.** It is all known mathematics. Nothing here is a new theorem; the value is a tie to the toolkit and a
-  source for a Lean-checkable statement about which maps preserve the law.
+  source for a Lean-checkable statement about which maps preserve the operation.
 
-A smaller result, kept because it bears on the law's bounds: Abe's paper shows entropy cannot pick out k. The most
-general composable entropy is the law after any change of variable, so the dial is a free choice in statistical
+A smaller result, kept because it bears on the operation's bounds: Abe's paper shows entropy cannot pick out k. The most
+general composable entropy is the operation after any change of variable, so the dial is a free choice in statistical
 mechanics, not something equilibrium fixes. That is a negative result of the useful kind.
 
 ## 7. Did anyone treat it as a general lens?

@@ -1,12 +1,12 @@
-# Does the law force 2 states per step?
+# Does the operation force 2 states per step?
 
 **Tree [4.4.16-S](../../../../docs/TREE.md)** · solid · 4 Gravity, spacetime, time › 4.4 The time study
 
 ![Forced two](figures/fo1_forced_two.png)
 
-**Question (Brennan):** does the law itself make each step carry the 2 states of what moves at light speed, or is that only assumed?
+**Question (Brennan):** does the operation itself make each step carry the 2 states of what moves at light speed, or is that only assumed?
 
-**Answer:** mostly forced. The law allows only 2 or 1, and 1 gives no area steps at all. So any stepped horizon carries 2. What's left to assume is that horizon steps wind, rather than "states = what moves at c".
+**Answer:** mostly forced. The operation allows only 2 or 1, and 1 gives no area steps at all. So any stepped horizon carries 2. What's left to assume is that horizon steps wind, rather than "states = what moves at c".
 
 - **P1:** the chain's speed limit is a fixed point. c composed with any speed is still c.
 - **P2:** a horizon step sits on a line that moves at c. The Unruh clock's boost has zero length on the horizon.

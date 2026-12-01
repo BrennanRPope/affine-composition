@@ -1,4 +1,4 @@
-# Letting the dial roll, from the law itself
+# Letting the dial roll, from the axioms itself
 
 **Tree [4.4.2.11-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study
 
@@ -6,13 +6,13 @@
 
 ![rd1](figures/rd1_rolling_dial.png)
 
-**Result.** Sized by the universe's future horizon, the law's own tie (Λ = 3/L²) is holographic dark energy with its constant fixed at c = 1, and supernovae + DESI BAO, left free, pick c = 0.99. It beats a cosmological constant by 3.4 in chi-squared. That c = 1 is also exactly the horizon's temperature × entropy spread over its volume, the entropic value.
+**Result.** Sized by the universe's future horizon, the operation's own tie (Λ = 3/L²) is holographic dark energy with its constant fixed at c = 1, and supernovae + DESI BAO, left free, pick c = 0.99. It beats a cosmological constant by 3.4 in chi-squared. That c = 1 is also exactly the horizon's temperature × entropy spread over its volume, the entropic value.
 
 ## Does it open a lead?
 
 Yes, a modest one. The size of the dial is not fitted, and the data land on it. It is not yet a discovery:
 
-- Holographic dark energy is known (Cohen, Kaplan and Nelson 1999; Li 2004), and entropy-driven expansion is known (Easson, Frampton and Smoot 2010; Padmanabhan 2012). The new part is the law's tie landing on c = 1.
+- Holographic dark energy is known (Cohen, Kaplan and Nelson 1999; Li 2004), and entropy-driven expansion is known (Easson, Frampton and Smoot 2010; Padmanabhan 2012). The new part is the operation's tie landing on c = 1.
 - It has not been tested against the CMB. That test is the one most likely to kill it.
 - The plain rolling dial fits slightly better, by 1.5 in chi-squared.
 

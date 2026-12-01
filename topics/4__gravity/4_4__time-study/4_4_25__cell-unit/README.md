@@ -1,6 +1,6 @@
 # Can one cell of the self-writing log be the length unit?
 
-**Tree [4.4.25-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · follows [4.4.20](../4_4_20__grown-helix/) (the self-writing log) and [4.5.5](../../4_5_5__spin-networks/) (claim C46, the law adds no length unit)
+**Tree [4.4.25-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study · follows [4.4.20](../4_4_20__grown-helix/) (the self-writing log) and [4.5.5](../../4_5_5__spin-networks/) (claim C46, the operation adds no length unit)
 
 > **Names:** "log" is the append-only record of [4.4.19](../4_4_19__append-only-log/) and [4.4.20](../4_4_20__grown-helix/),
 > not a logarithm (written ln here). A "cell" is one site of that log at one tick; seen in spacetime it is the small
@@ -8,7 +8,7 @@
 
 ![One cell is a small patch of spacetime; a boost squashes it along the light lines and keeps its area](figures/cu2-cell-is-a-patch.png)
 
-**Status: open.** Dec 1, 2026. Brennan asked "Should we have a length unit in the law?" We agreed the law shouldn't carry
+**Status: open.** Dec 1, 2026. Brennan asked "Should we have a length unit in the law?" We agreed the operation shouldn't carry
 one, and that a cell of the self-writing log might. He said to test it ("Agreed. And yes"), and while it ran added: "I
 think the length might be a spacetime quantity. Not just a space quantity." Checks: [`checks.py`](checks.py) →
 [`checks_output.txt`](checks_output.txt), **10 of 10 pass** in about a tenth of a second. Pictures:
@@ -24,12 +24,12 @@ the cell while keeping its spacetime area. Counting cells measures spacetime are
 theory's bet (number of events = spacetime volume), and it buys Sorkin's known estimate of the cosmological constant's
 size.**
 
-**What the cell can't do: the law doesn't fix how big it is (that still needs ħ and G, giving the Planck length). On a
+**What the cell can't do: the operation doesn't fix how big it is (that still needs ħ and G, giving the Planck length). On a
 regular grid it shows a frame and, with two or three space directions, a direction: signals fill a diamond, not a circle.
 And one free value per Planck cell holds far more than a black hole of that size can.** The first is C46 again, the
 second points to random rather than regular cells, and the third says information can't live one value per cell.
 
-**Does it open a lead? Yes, a modest one we didn't build:** if the log's cells are a spacetime volume, the law's
+**Does it open a lead? Yes, a modest one we didn't build:** if the log's cells are a spacetime volume, the operation's
 self-writing log and causal sets meet, and the open question becomes how the log can be written on randomly placed cells.
 That is where 4.4.24's down-sets (on a branch) and Rideout–Sorkin growth already point.
 
@@ -37,10 +37,10 @@ That is where 4.4.24's down-sets (on a branch) and Rideout–Sorkin growth alrea
 
 ![The self-writing log carries a one-cell spike and a broad bump unchanged](figures/cu1-no-wave-sees-the-cell.png)
 
-The log of [4.4.20](../4_4_20__grown-helix/) writes each new value by the law and its undo:
-L(i, t+1) ∘ₖ L(i, t−1) = L(i−1, t) ∘ₖ L(i+1, t). In lifts m = 1 + k·L the law is multiplication, and in ln m it is the
+The log of [4.4.20](../4_4_20__grown-helix/) writes each new value by the operation and its undo:
+L(i, t+1) ∘ₖ L(i, t−1) = L(i−1, t) ∘ₖ L(i+1, t). In lifts m = 1 + k·L the operation is multiplication, and in ln m it is the
 grid wave equation at Courant number 1. Its solutions are f(i − t)·g(i + t) for any f and g
-(`GrownHelix.waves_solve`). Run by the law itself on random shapes, the log keeps that form to 4·10⁻¹⁵ (check W1). Every
+(`GrownHelix.waves_solve`). Run by the operation itself on random shapes, the log keeps that form to 4·10⁻¹⁵ (check W1). Every
 wavelength, down to two cells per wave, moves at exactly one cell per tick (cos ω = cos κ, W2).
 
 So a ruler made of waves can't measure the cell. Grid spacing usually shows up as waves of different lengths moving at
@@ -108,8 +108,8 @@ across a horizon (Dou and Sorkin 2003). This is a bound on the log as written, k
 
 ## Step 5. What fixes the size
 
-Nothing in the law or the log (check S1). The log's rule has no step in it: one cell per tick sets the speed, cell/tick
-= c, and nothing else. The law's dial rescales away, λ·(a ∘ₖ b) = λa ∘_{k/λ} λb, as on [0.4.4](../../../0__trunk/0_4_4__law-at-levels/). A size
+Nothing in the axioms or the log (check S1). The log's rule has no step in it: one cell per tick sets the speed, cell/tick
+= c, and nothing else. The operation's dial rescales away, λ·(a ∘ₖ b) = λa ∘_{k/λ} λb, as on [0.4.4](../../../0__trunk/0_4_4__law-at-levels/). A size
 in metres needs ħ and G: ℓ_P = √(ħG/c³) = 1.616·10⁻³⁵ m. That is claim C46 from the other side.
 
 What the spacetime reading adds is a count. If each cell is a fixed spacetime volume, the universe so far holds
@@ -122,18 +122,18 @@ physics, not ours, and it is order of magnitude only.
 
 | Question | Answer | Where |
 |---|---|---|
-| Does the law need a length unit? | No; its dial rescales away | S1, C46 |
+| Does the operation need a length unit? | No; its dial rescales away | S1, C46 |
 | Is a log cell a unit? | Yes, of spacetime: its area is the same in every frame | P1, P2 |
 | Can waves see it? | Not in 1+1; with more directions, short waves can | W1, W2, D1 |
 | Does a regular grid pick a frame or a direction? | Yes (ragged counts; a diamond-shaped signal); random cells don't | P2, D2 |
-| How big is it? | The law can't say; ħ and G say ℓ_P | S1 |
+| How big is it? | The operation can't say; ħ and G say ℓ_P | S1 |
 | Can each cell hold a free value? | No, not at the Planck size | I1 |
 | Does a spacetime unit explain anything else? | Sorkin's size for Λ, known | S2 |
 
 ## Assumptions
 
 - The log is the self-writing rule of 4.4.20. In 2+1 and 3+1 it is extended by the d-th root of the composed neighbours
-  (a choice; it is the standard grid wave equation at its stability edge, not forced by the law).
+  (a choice; it is the standard grid wave equation at its stability edge, not forced by the operation).
 - Light speed is one cell per tick in 1+1 and 1/√d cell per tick for long waves in d space directions.
 - The black-hole bound is the Bekenstein–Hawking entropy A/4 in Planck units; "free values" counts real numbers as one
   each, which is generous to the log.
@@ -157,13 +157,13 @@ physics, not ours, and it is order of magnitude only.
 ## Open
 
 1. **Write the log on random cells.** The log's rule needs neighbours on a grid. On a causal set there are none; the
-   d'Alembertian there is known (Sorkin 2007; Benincasa and Dowker 2010). Does the law's write-and-undo have a version
+   d'Alembertian there is known (Sorkin 2007; Benincasa and Dowker 2010). Does the operation's write-and-undo have a version
    on a sprinkling, and does it stay exactly undoable? *Tried on [4.4.27](../4_4_27__random-cells/):* yes, by a
    one-to-one pairing of small diamonds that picks no frame, but some cells need values from outside and the log loses
    its waves (C62, C63).
 2. **Where does the free information live?** A version of the log whose free values sit on a boundary would meet the
    area bound.
-3. **Can the cell's size come from the law plus one physical input?** Today it needs two (ħ and G).
+3. **Can the cell's size come from the axioms plus one physical input?** Today it needs two (ħ and G).
 
 ## Sources
 

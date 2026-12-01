@@ -94,7 +94,7 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 ### Write affine maps as y = mx + b (Brennan, Nov 30, 2026)
 
 When a page writes an affine map, use school algebra's letters: y = m·x + b, slope m, intercept b. The element a on
-dial k is the line with slope m = 1 + k·a (the lift) and intercept b = a. Where b would clash with the law's second
+dial k is the line with slope m = 1 + k·a (the lift) and intercept b = a. Where b would clash with the operation's second
 element, write m_b and b_b, or rename the elements a₁, a₂. Where the letters don't fit (a third letter for the plane
 law, matrices, tensors), say so rather than force them. The page
 [`topics/0__trunk/0_7__slope-intercept/`](topics/0__trunk/0_7__slope-intercept/README.md) has the full map and the
@@ -141,12 +141,12 @@ rule), page 1, and it is open. The number never changes; the mark moves:
 - **W** working: someone is on it now.
 - **O** open: saved with a named gap; anyone may pick it up. The page says what's missing.
 - **S** solid: settled, proved in Lean or checked by a framework check, with the geometric underpinning sure.
-- **X** dead end, kept: the road stops here, and the page stays because it marks a bound of the law.
+- **X** dead end, kept: the road stops here, and the page stays because it marks a bound of the operation.
 - **Forced fit (F flag):** beside any mark, for a page where a parameter, piece or form was chosen to match a target
   instead of derived. Mark it F in docs/TREE.tsv's `fit` column, add `· **forced fit**` to the tree header, and add a
   `## Forced fit` section (Tuned / Against / Where it broke). Claims use the `forced-fit` column of docs/claims.csv.
-  Trying a fit is welcome; labelling it is required (Brennan, Dec 1, 2026). Before proposing any addition to the law
-  itself, read [docs/LAW.md](docs/LAW.md).
+  Trying a fit is welcome; labelling it is required (Brennan, Dec 1, 2026). Before proposing any addition to the operation
+  itself, read [docs/AXIOMS.md](docs/AXIOMS.md).
 
 These marks replace the old DRAFT label. Nothing on a W or O page is claimed as a discovery unless it is proved, and a
 negative answer is a settled page too (X). Whether a page is S or X is the maintainer's call, so a pull request may
@@ -158,7 +158,7 @@ A new page starts as W (or O if you stop with a gap named).
 
 A topic is one question, with its answer and its evidence, in one folder.
 
-1. **Pick the branch and the code.** Folders sit under `topics/<branch>/`, one of `0__trunk` (the law), `1__dials`,
+1. **Pick the branch and the code.** Folders sit under `topics/<branch>/`, one of `0__trunk` (the operation), `1__dials`,
    `2__shapes`, `3__quantum`, `4__gravity`, `5__fields`, `6__big-problems`, `7__pure-math`, `8__applied` or
    `9__reviews`. Pick the branch line in [docs/TREE.md](docs/TREE.md) and take the next free number on it (or under the
    page your question grows from); numbers are never reused. Pages that aren't topics (glossaries, ledgers, plans) go

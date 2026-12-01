@@ -27,7 +27,7 @@ still an assumption. Second, that flat lattice fails at second order in spin: th
 that carry a rotation as well as a velocity, and a lattice that curves. That is the "more structure than velocity"
 Brennan described, and it shows up exactly there.
 
-The law itself, Q = 8πGρ, is known: it is Einstein's energy constraint (Arnowitt, Deser and Misner, 1959) written
+The operation itself, Q = 8πGρ, is known: it is Einstein's energy constraint (Arnowitt, Deser and Misner, 1959) written
 in river variables. What is ours is reading it as the cube's second layer of the river's jet, and the checks that
 this one layer carries every field equation of the river.
 

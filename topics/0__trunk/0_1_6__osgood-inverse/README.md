@@ -1,6 +1,6 @@
 # Inverse of the Osgood test
 
-**Tree [0.1.6-S](../../../docs/TREE.md)** · solid · 0 Trunk: the law › 0.1 Statement and axioms
+**Tree [0.1.6-S](../../../docs/TREE.md)** · solid · 0 Trunk: the operation › 0.1 Statement and axioms
 
 - page/index.html: the published page (with figures/row*.png)
 - checks.py: numeric checks (22/22 pass), output in checks_output.txt / checks.json

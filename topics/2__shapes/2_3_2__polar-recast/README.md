@@ -20,7 +20,7 @@ reading, not a new theorem). No Lean was compiled in this pass (no Lean on this 
 
 The polar view genuinely changes five families and leaves the rest as they were.
 
-- **Gets simpler or unifies:** the core law (composing is adding radii, and the flip disappears), the rungs (each
+- **Gets simpler or unifies:** the core operation (composing is adding radii, and the flip disappears), the rungs (each
   rung is one more radius taken), the curvature dial (it is the choice between an angle and a radius, and the
   composition-shape line counts angles 2 → 1 → 0), the swap rule (precession, the cube's face weights and Planck's
   constant become one area law), statistics (each model has its own shape), quantum correlations (round in the usual
@@ -40,7 +40,7 @@ The polar view genuinely changes five families and leaves the rest as they were.
 ![Right shape per family](figures/fig1-right-shape-per-family.png)
 
 *Figure 1. The shape that fits each family best. The cube is the right one only where the axes really are
-independent switches: the core law and independent events.*
+independent switches: the core operation and independent events.*
 
 | Family (Lean theorems) | Right shape | Why that shape |
 |---|---|---|
@@ -90,7 +90,7 @@ is a one-line consequence, now checked; it explains why `wAdd_flip` and `wAdd_ne
 The height flow E(x) = eˣ − 1 undoes the radius exactly (B1), so the ruler is "one rung down". Rung 3, the fused
 exponent 1 + (a ⊛ b) = (1 + a)^(1+b), becomes plain addition once you take the radius twice:
 log log(1 + a⊛b) = log log(1 + a) + log(1 + b) (B2). So the rung number counts how many times you take the radius
-before the law turns into addition.
+before the operation turns into addition.
 
 The polar view also names the obstacle the height-flow page met: the radius map log(1 + x) has a fixed point at 0
 with slope exactly 1 (B3), a parabolic fixed point, so fractional rungs are not unique and the two half-rungs differ
@@ -342,7 +342,7 @@ lead.*
 dial; angle dials put it on the unit circle. Right: the six staircase paths of Gr(2,4), weighted q^area; their sum is
 the genus of that Grassmannian.*
 
-- **Already known.** The law (x + y + kxy)/(1 − dxy) is the formal group law of Hirzebruch's two-parameter Todd genus
+- **Already known.** The operation (x + y + kxy)/(1 − dxy) is the formal group law of Hirzebruch's two-parameter Todd genus
   (topologists write it (x + y + μ₁xy)/(1 + μ₂xy), so k = μ₁, d = −μ₂). Its special points are named: d = 0 is the
   Todd genus (our core law), k = 0 is the signature, and k² = 4d is the Euler characteristic. The χ_y-genus of a
   Grassmannian is a Gaussian binomial, and Gaussian binomials count staircase paths by area (Pólya 1969). Musin

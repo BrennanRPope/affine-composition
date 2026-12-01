@@ -57,7 +57,7 @@ theorem tau2_free (a b : R) : tau2 1 a b = (1 + a) * (1 + b) := by
 theorem tau2_merge (a b : R) : tau2 0 a b = 1 + (a + b) := by
   unfold tau2; ring
 
-/-- For two solitons the law is rung 1 in a rescaled coordinate:
+/-- For two solitons the operation is rung 1 in a rescaled coordinate:
 `A * (τ - 1) = (A * a) ✳ (A * b)`. This is `MultAdd.mul_wAdd` read through `tau2`. -/
 theorem mul_tau2_sub_one (A a b : R) : A * (tau2 A a b - 1) = (A * a) ✳ (A * b) := by
   rw [← mul_wAdd, tau2_eq_one_add_wAdd, add_sub_cancel_left]

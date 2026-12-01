@@ -9,7 +9,7 @@
 population rides the dial's blow-up side from 1750 to 1960 and then leaves it. On a call he added that Moore's law "is
 going to be susceptible to that as well", and agreed to a page that puts real data next to the dial's curves, finds
 where each one leaves, and tests whether the break is just k slowly turning. He worried the piece is neither pure math
-nor physics; it is applied mathematics, and it is here because it tests where the law stops. Checks: `checks.py`,
+nor physics; it is applied mathematics, and it is here because it tests where the operation stops. Checks: `checks.py`,
 `checks_population.py`, `checks_moore.py` → `*_output.txt` (**12/12 pass**, numpy, scipy and sympy, under a second
 each). Pictures: `figures.py` → `figures/1` to `figures/6`. Data: `data/` (sources in
 [data/SOURCES.md](data/SOURCES.md)). No Lean: everything here needs real numbers (see Assumptions).
@@ -59,9 +59,9 @@ Nothing below is redone; this page builds on it.
 - **The growth dial** ([1.2.5](../1_2_5__growth-dial/)): Z_k(t) = (1 + k·t)^(1/k) solves dy/dt = y^(1 − k), with the wall
   at −1/k, and world population 1750–1960 fits k ≈ −1.01 (check R2 there). Its Open section asked for a k that moves.
 - **Where k moves** ([1.2.2](../1_2_2__where-k-moves/)): a drifting k means a forgotten hidden state, and drifting
-  with what (frozen or running) decides whether the law survives. Here k drifts in time, the "running" case.
-- **The written dial** ([4.4.22](../../4__gravity/4_4__time-study/4_4_22__written-dial/)): a k that evolves by the law itself.
-- **Real-world uses** ([6.8](../../6__big-problems/6_8__medium-problems-and-uses/)): where the law is used on real
+  with what (frozen or running) decides whether the operation survives. Here k drifts in time, the "running" case.
+- **The written dial** ([4.4.22](../../4__gravity/4_4__time-study/4_4_22__written-dial/)): a k that evolves by the operation itself.
+- **Real-world uses** ([6.8](../../6__big-problems/6_8__medium-problems-and-uses/)): where the operation is used on real
   problems. This page is the growth entry.
 
 ## How we got there
@@ -282,7 +282,7 @@ data, and the honest score of a turning k against the models people already use.
 
 - **Fit rates, not levels.** Fitting in the e-folding plane would time the population turn correctly (Step 5's miss);
   whether a hockey-stick k (hold, then turn) beats Kapitza there is the next test.
-- **What sets k?** The law itself doesn't say why k turned in the 1960s; 1.2.2 says a drifting k means a forgotten hidden
+- **What sets k?** The operation itself doesn't say why k turned in the 1960s; 1.2.2 says a drifting k means a forgotten hidden
   state, and the obvious one is the share of people past the transition. That would make k a mixture, which 1.2.2 can
   test.
 - **The UN's projected peak** (about 10.3 billion in the mid-2080s, World Population Prospects 2024) needs k to keep

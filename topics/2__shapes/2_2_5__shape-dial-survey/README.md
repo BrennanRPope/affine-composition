@@ -21,7 +21,7 @@ I sorted everything the Lean library and the pages have proved into **49 law gro
 still and only the shape slid:
 
 - **17 groups slide into another proved law.** For 15 the link is checked exactly or to machine precision; for 2 the
-  numbers slide but the law in the middle isn't proved yet.
+  numbers slide but the operation in the middle isn't proved yet.
 - **6 groups only look like they slide.** For laws that are a sum over outcomes, moving from the cube to the simplex is
   the same thing as turning k from 1 to 0, so the shape dial adds nothing there.
 - **1 group, Lee–Yang, survives on part of the dial** (the round and cube side) and **breaks** near the
@@ -87,7 +87,7 @@ p = 2, cube at p = ∞). Dial B is round ↔ triangle, the route in `simplex/` s
 For each law I took the shape its proof really uses (the `polar-recast/` table), held (k, d) fixed, and moved only the
 shape along one of the three dials. A link counts as **slides** when both ends are proved laws and the quantity that
 carries one into the other is checked along the whole path, exactly where a closed form exists. **Plausible** means the
-numbers slide but nothing proves the law in the middle. A shape move that turns out to be a change of k is marked as
+numbers slide but nothing proves the operation in the middle. A shape move that turns out to be a change of k is marked as
 the **k dial in disguise**.
 
 One tool shows up everywhere: the p-norm at roundness p is the soft maximum at temperature 1/p (check M1, error
@@ -113,7 +113,7 @@ disk.*
 - **Causal order (C12, plausible):** a triangle-shaped light cone gives the cube's product order, ordering fraction
   1/4 (0.249 measured). Sliding to the round cone it falls smoothly to Myrheim–Meyer's 0.2286 (0.226 measured,
   error bar ±0.003). The curved-space page's "curvature by counting" therefore slides from cube counting to round
-  counting, but the law in between isn't proved.
+  counting, but the operation in between isn't proved.
 - **Verdict: worth following.** It says which shapes can carry a "boost" at all, and the answer is just these two.
 
 ## C2. Bell's bound along the roundness dial — slides
@@ -255,7 +255,7 @@ energy = −fitness/2.*
 level sets, whose order is the norm's p, with k = 1 − p.*
 
 - 1 + (x₁ ∘ₖ … ∘ₖ xₙ) = 1 + Σ k^(|S|−1) x^S (K1): k = 0 keeps the single corners (simplex), k = 1 keeps every corner
-  (cube). So for the core law, corner expansion, logistic vs softmax, Rényi/Tsallis, Shannon and the repetition dial,
+  (cube). So for the core operation, corner expansion, logistic vs softmax, Rényi/Tsallis, Shannon and the repetition dial,
   the cube-to-simplex slide is just turning k (K2–K4).
 - **Verdict: no new slide**, but it explains why the shape dial and k look alike in so many places.
 
@@ -286,7 +286,7 @@ dial, and where it made sense the crossing of the first two. What came out:
 polished; none scores below 2√2. Middle: the roundness dial, with the same formula confirmed in three dimensions.
 Right: the saddle where the two dials cross.*
 
-- **The law.** Put Alice's measurements in a centrally symmetric shape and Bob's in its dual. The best Bell (CHSH) score
+- **The operation.** Put Alice's measurements in a centrally symmetric shape and Bob's in its dual. The best Bell (CHSH) score
   is the largest value of ‖x + y‖ + ‖x − y‖ over unit vectors, and it is **never below 2√2**. Angular symmetric shapes
   push it up, to 4 at the square or cross-polytope. The round disk sits on the floor, but so does the regular octagon
   (2.828427124746, polished), so the floor does not single out the round shape. Toward the triangle along the shape
@@ -307,7 +307,7 @@ Right: the saddle where the two dials cross.*
 
 *Figure 14. Every fraction p ≥ 1 with denominator up to 8. Only p = 1, 2 and ∞ have infinitely many rational points.*
 
-- **The law.** On |x|ᵖ + |y|ᵖ = 1 with p = m/n in lowest terms, a rational point needs x = uⁿ and y = vⁿ (a rational
+- **The operation.** On |x|ᵖ + |y|ᵖ = 1 with p = m/n in lowest terms, a rational point needs x = uⁿ and y = vⁿ (a rational
   number whose m/n-th power is rational must be an n-th power), and then uᵐ + vᵐ = 1. So the curve behaves exactly like
   Fermat's exponent m, the numerator. On p ≥ 1 that leaves **infinitely many rational points only at p = 1, 2 and ∞**;
   every other rational p has only the 4 trivial ones.
@@ -329,7 +329,7 @@ Right: the saddle where the two dials cross.*
 the break would only show beyond the range I could sum. Middle: at p = 1.5, just below and above the line. Right: the
 law in spin terms.*
 
-- **The law.** A spin uniform in the n-dimensional p-ball, read along one axis, has weight (1 − |x|ᵖ)^a with
+- **The operation.** A spin uniform in the n-dimensional p-ball, read along one axis, has weight (1 − |x|ᵖ)^a with
   a = (n − 1)/p. Its field function G(s) = ∫₀¹ (1 − xᵖ)^a cos(sx) dx has all its zeros on the Lee–Yang line
   **exactly when a ≤ p, that is n ≤ 1 + p²**, unless p is an even whole number, where it holds for every a.
 - **Why.** Far out, G is a wave coming from the rim, of size s^−(a+1), plus a steady push from the centre, where |x|ᵖ has
@@ -551,8 +551,8 @@ match one for one. Right: peeling one shell, the weighted lobes grow from the ve
 Asked next by Brennan: "Please" (try to prove the lobe-growth inequality). **Short answer: proved far out for every p,
 not yet from the first lobe.** Far out the lobes follow a simple law, and its safety margin is the same kink share,
 |sin(πp/2)|/p^(p−1), that the ball comparison had. That margin is below 1 for every p > 1, so the lobes grow from some
-point on at every a ≤ p, and the law fails exactly past a = p, where the rule breaks. Near the centre the lobes grow much
-faster than the law needs, so the tight place is far out, not near the centre. What's missing is an explicit radius
+point on at every a ≤ p, and the operation fails exactly past a = p, where the rule breaks. Near the centre the lobes grow much
+faster than the operation needs, so the tight place is far out, not near the centre. What's missing is an explicit radius
 where "far out" starts.
 
 ![Lobe law](figures/fig20-lee-yang-lobe-law.png)
@@ -560,14 +560,14 @@ where "far out" starts.
 *Figure 20. Top left: how much faster each weighted lobe is than the one before, divided by what the weight alone would
 give. It zigzags down onto two lines, 1 ± the kink share, and never goes below the lower one. Top right: why it zigzags.
 The rim wave rides on a small one-signed offset from the centre's kink, so lobes of one sign come out a bit bigger. Bottom
-left: at p = 3 the zigzag closes inside the strip and opens past a = p, until lobes shrink. Bottom right: the law's floor
+left: at p = 3 the zigzag closes inside the strip and opens past a = p, until lobes shrink. Bottom right: the operation's floor
 at a = p for every roundness, with the smallest value seen over all lobes; every case sits above the floor.*
 
 - **Why lobe growth is the whole job.** Pólya settles a ≤ 1. Peeling one shell, if G at a − 1 has real zeros and every
   weighted lobe beats the one before, G at a gets a zero in every gap, and the zero count against the ball (exact far out
   for a ≤ p) leaves room for no others. So lobe growth at every a between 1 and p, for every lobe, climbs in whole steps
   from Pólya's base to the top and proves the holding side at every p.
-- **The law.** Far out, G at a − 1 is a rim wave of size p^(a−1) Γ(a) t^(−a) plus a one-signed term from the centre's kink,
+- **The operation.** Far out, G at a − 1 is a rim wave of size p^(a−1) Γ(a) t^(−a) plus a one-signed term from the centre's kink,
   (a − 1) Γ(p + 1) sin(πp/2) t^(−p−1) (Erdélyi's endpoint expansion). The weight t^(ap) makes each lobe bigger by the
   factor (1 + π/z)^(a(p−1)), about 1 + πa(p − 1)/z. The rim's smaller terms change every lobe in the same smooth way, so
   they drop out of the ratio. The kink pushes alternate lobes up and down. Put together:
@@ -578,7 +578,7 @@ at a = p for every roundness, with the smallest value seen over all lobes; every
   At a = p this is 1 ± sin(πp/2)/p^(p−1). Below a = p the kink part fades. Above a = p it grows without bound, and
   lobes start shrinking: the same edge as the rule.
 - **Status.** This proves lobe growth past some radius, for every p and every a ≤ p, using standard asymptotics. The
-  radius isn't explicit. The numbers say the law's floor already holds from the first lobe: across 28 cases (7
+  radius isn't explicit. The numbers say the operation's floor already holds from the first lobe: across 28 cases (7
   roundnesses, a from 1.5 to p) every lobe sits above it, approaching from above. So the sharp inequality to prove is
 
   (L_(k+1)/L_k − 1) · z_k ≥ π a (p − 1) (1 − |B| z_k^(a−p)) for every lobe.

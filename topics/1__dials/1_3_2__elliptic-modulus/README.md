@@ -26,7 +26,7 @@ here (a = 1); it is written out because its usual letter, d, is our curvature di
 
 1. **One parameter, one reading.** In the slope chart t = x/y of the Edwards curve, Jacobi's modulus m shows up in our
    curvature reading as exactly **κ = 1 − 2m**. m = 0 is the circle (κ = +1, tan), m = 1 is relativity (κ = −1, tanh),
-   and halfway, m = 1/2, is κ = 0. The law's logarithm is ∫ dt/√(1 + 2κt² + t⁴); our conic laws are the case where the
+   and halfway, m = 1/2, is κ = 0. The operation's logarithm is ∫ dt/√(1 + 2κt² + t⁴); our conic laws are the case where the
    quartic under the root is a perfect square, (1 + κt²)².
 2. **The fingerprint has a closed form, and it is the k = 0 twin of F1.** For any odd law whose logarithm is
    ∫ dt/√(1 + 2κt² + εt⁴), the iterative residue is **R = 6/5 − (9/10)·ε/κ²**, linear in the one number that survives
@@ -69,7 +69,7 @@ the separatrix like ln(4/√(1 − m)).
   (A4, 40 digits).
 - **The reading.** G_m(u) = u + (1 − 2m)u³/3 + 2(1 − m + m²)u⁵/15 + … (A1). Our conic laws on the k = 0 line have
   generator tan_κ = u + κu³/3 + …, so the bend reads **κ = 1 − 2m**.
-- **The law's logarithm** (height 1 of its hypernatural logarithm) is
+- **The operation's logarithm** (height 1 of its hypernatural logarithm) is
   L(t) = ∫₀ᵗ dτ/√(1 + 2κτ² + τ⁴) (A2, checked at complex u and m; Lean `slope_log_quartic`). Our k = 0 conic laws have
   L′ = 1/(1 + κt²) = 1/√((1 + κt²)²): the same formula with t⁴ coefficient κ² instead of 1 (A3; Lean `conic_is_square`).
 - **Wick rotation** u → iu swaps the two sides exactly: G_m(iu) = i·G₁₋ₘ(u), so κ → −κ (A6). Its fixed point is m = 1/2.
@@ -137,14 +137,14 @@ the parabola ε = κ² (black), the sine charts the line ε = 0 (dashed), plain 
 ![Fig 4](figures/fig4-heights-move-the-modulus.png)
 
 **Fig 4.** (a), (b) Heights s = −1, −½, 0, ½, 1, 2 of the elliptic law at m = 0.2 (round side) and m = 0.8 (relativity
-side), drawn as G^s(x) − x. Half a height applied twice gives the law to 10⁻¹¹ (D1); heights add (D3). (c) The modulus m′
-whose elliptic law has the same fingerprint as height s of the law at m. Starts at m and 1 − m share a curve. Every curve
+side), drawn as G^s(x) − x. Half a height applied twice gives the operation to 10⁻¹¹ (D1); heights add (D3). (c) The modulus m′
+whose elliptic law has the same fingerprint as height s of the operation at m. Starts at m and 1 − m share a curve. Every curve
 heads to m = sin²15° as s grows.
 
 - **Heights exist.** G_m touches the identity, so it has fractional iterates (F3.9). `heights.py` computes them by regular
   iteration on the real line; they compose correctly (D1, D3) and agree with a 50-digit computation (polish P3).
 - **Heights divide the fingerprint**: R(G^s) = R(G)/s (B7, generic s and m; Lean `height_scales_fingerprint`). So by the
-  normal form, height s of the law at m is formally the elliptic law at the m′ with R(m′) = R(m)/s.
+  normal form, height s of the operation at m is formally the elliptic law at the m′ with R(m′) = R(m)/s.
 - **Directly, without a chart change**, the half height of the m = 0.2 law matches a rescaled elliptic law at
   m′ = 0.2567 through u⁵ and first differs at u⁷ (B8). On [0, 0.8] they differ by at most 0.0019, against a bend of 0.15
   (D2).
@@ -170,7 +170,7 @@ heads to m = sin²15° as s grows.
   numerator is a sum of squares (Lean `slope_monotone_sos`).
 - **Relativity's wall is the separatrix.** As m → 1, K → ∞ like ln(4/√(1 − m)) (C4) and G → tanh, whose law is velocity
   addition (C5). The pendulum that just reaches the top takes infinite time to get there: that is the light-speed wall.
-- **The wall distance is the law's logarithm at infinity**: K(m) = ∫₀^∞ dt/√(1 + 2κt² + t⁴) (polish P2, 19 digits).
+- **The wall distance is the operation's logarithm at infinity**: K(m) = ∫₀^∞ dt/√(1 + 2κt² + t⁴) (polish P2, 19 digits).
 - **Landmarks on one swing.** 30° swing: fingerprint 0, where heights end up. 90° swing: κ = 0, the square torus,
   contact order 5. 150° swing: fingerprint 0 again (κ = −√3/2). 180°: relativity.
 - **Imaginary time.** Wick rotation sends m to 1 − m (A6): in imaginary time a pendulum is the upside-down pendulum with
@@ -231,7 +231,7 @@ on each swing. (b) The whole energy line.
 - **The reading draws itself on the sheet.** The level curves of the slope reading are sine curves θ′ = sin θ/t, all
   through the bottom and the top. So the whole slope chart is one family of curves laid over the energy curves, and the
   law is "add times along one energy curve, read where you land".
-- **Halfway to the wall the reading is exactly 1, on every swing.** The law has a mirror: **G(u)·G(K − u) = 1** (P1, 10⁻³⁰;
+- **Halfway to the wall the reading is exactly 1, on every swing.** The operation has a mirror: **G(u)·G(K − u) = 1** (P1, 10⁻³⁰;
   Lean `complementary_time`). Time from the bottom and time left to the turning point give readings t and 1/t. So t = 1
   at exactly half the time to the turning point, at the angle **cos θ\* = 2 cos(θ₀/2) − 1** (P4, from the integrated
   pendulum; Lean `halfway_condition`, `halfway_root`). For a tiny swing this is θ₀/√2; on the separatrix it is the top,
@@ -239,7 +239,7 @@ on each swing. (b) The whole energy line.
   vertical line halfway to the wall (P2).
 - **Over the top the wall goes away and a cap comes in.** Past the separatrix (m > 1) the pendulum never stops, so the
   reading never blows up. It swings between ±(√m − √(m − 1)), always below 1 (P5 matches the integrated pendulum to 10⁻¹²;
-  P6 the cap to 10⁻³⁰; P8 its period 2K(1/m)/√m). The cap and its partner 1/cap are the roots of the law's quartic
+  P6 the cap to 10⁻³⁰; P8 its period 2K(1/m)/√m). The cap and its partner 1/cap are the roots of the operation's quartic
   1 + 2κt² + t⁴, which reads the same backwards (P7; Lean `cap_partner`, `cap_is_root`, `quartic_palindromic`).
 - **Wick swaps caps and walls.** In imaginary time going over the top becomes m < 0 (κ > 1), and there the real-time
   reading has walls again (P12). So the energy line has three bands (Fig 6b): κ < −1 capped, −1 < κ < 1 walls at the

@@ -218,7 +218,7 @@ refined orbits). Centre: an elliptic pair, written as x = tan(θ/2), iterates by
 x = tanh(μ/2), by velocity addition. Right: the index is the product of the pairs' dial signs.*
 
 - **E1.** R(F²) = 4R(1 − R) for each pair (Chebyshev doubling), on every refined orbit.
-- **E2.** For an elliptic pair with angle θ, x = tan(θ/2) and the n-th iterate is x ∘ x ∘ … ∘ x in the law
+- **E2.** For an elliptic pair with angle θ, x = tan(θ/2) and the n-th iterate is x ∘ x ∘ … ∘ x in the axioms
   (x + y)/(1 − xy), our two-dial law at k = 0, d = +1. For a hyperbolic pair with log-multiplier μ, x = tanh(μ/2)
   composes by (x + y)/(1 + xy), d = −1 (velocity addition, rapidities adding). This is the jet: the multipliers are the
   derivative of the return map, as Brennan's frame-dragging note asks for in place of plain velocity addition.

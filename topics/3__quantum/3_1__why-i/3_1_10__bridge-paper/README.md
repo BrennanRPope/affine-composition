@@ -114,12 +114,12 @@ quarter turn that every system shares, and network experiments rule out the alte
 
 ## Part 2. The information side (mostly known; the dial reading is ours)
 
-The law a ∘ₖ b = a + b + kab acts as a dial. Here the question is where quantum theory sits on that dial, from the side of
+The operation a ∘ₖ b = a + b + kab acts as a dial. Here the question is where quantum theory sits on that dial, from the side of
 information. The answer, every time, is **k = 0**, or the shape that goes with it.
 
 ### 2.1 Entropy on the dial
 
-- **Tsallis entropy is the law (known).** For independent systems, S_q(AB) = S_q(A) + S_q(B) + (1 − q)·S_q(A)·S_q(B). That is
+- **Tsallis entropy is the operation (known).** For independent systems, S_q(AB) = S_q(A) + S_q(B) + (1 − q)·S_q(A)·S_q(B). That is
   mult-add with k = 1 − q (check I1, error 4×10⁻¹⁶; Tsallis 1988). Shannon's entropy is k = 0.
 - **Linear mixing pins k = 0 (known theorem; the lift is ours).** Mixing quantum states with ordinary coin weights gives the
   grouping rule S(p₁, p₂, …) = S(p₁ + p₂, …) + (p₁ + p₂)·S(p₁/(p₁+p₂), p₂/(p₁+p₂)). Shannon passes. Tsallis at q = 2 (k = −1)
@@ -132,14 +132,14 @@ information. The answer, every time, is **k = 0**, or the shape that goes with i
 
 ![w4](figures/w4-interference-orders.png)
 
-*w4. The law at k ≠ 0 has interference at every order: a two-path term k·ab and a three-path term k²·abc. Quantum mechanics has
+*w4. The operation at k ≠ 0 has interference at every order: a two-path term k·ab and a three-path term k²·abc. Quantum mechanics has
 two-path interference and an exactly zero three-path term (Sorkin 1994). The blue band is what three-slit experiments allow.*
 
-- The law used as a measure gives I₂ = k·ab and I₃ = k²·abc, exactly (check I3, symbolic). Quantum amplitudes give I₃ = 0 to
+- The operation used as a measure gives I₂ = k·ab and I₃ = k²·abc, exactly (check I3, symbolic). Quantum amplitudes give I₃ = 0 to
   machine precision while I₂ ≠ 0 (same check). Averaging quantum outcomes gives only k = 0
   ([`spin-i-tie/interference-law/`](../../3_2__spin-i-tie/3_2_9__interference-law/)).
-- **The three-slit cap (new since the outline).** If the law touched quantum odds at all, the best three-slit data keep
-  **|k| < 0.073** (Kauten et al. 2017), or |k| < 0.73 from the older Sinha et al. 2010. This uses the forgiving reading: the law
+- **The three-slit cap (new since the outline).** If the operation touched quantum odds at all, the best three-slit data keep
+  **|k| < 0.073** (Kauten et al. 2017), or |k| < 0.73 from the older Sinha et al. 2010. This uses the forgiving reading: the operation
   rides on top of ordinary quantum interference, with each slit's share w = 1/3 (check I4;
   [`spin-i-tie/three-slit-cap/`](../../3_2__spin-i-tie/3_2_17__three-slit-cap/)). The cap is really on k·w.
 
@@ -153,8 +153,8 @@ two-path interference and an exactly zero three-path term (Sorkin 1994). The blu
 scores no better than classical. B. For the shape |x|^a + |y|^a ≤ 1, the best Bell (CHSH) score is 2^(2 − 1/a): 2 at a = 1,
 2√2 ≈ 2.83 at a = 2, and 4 as the shape becomes a square.*
 
-- **XOR is the law at k = −2 (ours, a restatement).** On bits, a + b − 2ab = a XOR b (check I5). Information causality
-  (Pawłowski et al. 2009) is built on XOR guessing games, so it is a statement about the law at k = −2.
+- **XOR is the operation at k = −2 (ours, a restatement).** On bits, a + b − 2ab = a XOR b (check I5). Information causality
+  (Pawłowski et al. 2009) is built on XOR guessing games, so it is a statement about the operation at k = −2.
 - **The circle gives 2√2 (known).** Correlations on a circle top out at 2√2 = 2.828427 (Tsirelson 1980; check I6, optimized).
   The ceiling 2^(2 − 1/a) matches at a = 1, 2 and the square limit (same check). Bit-flip symmetry plus smoothness picks a = 2
   ([`spin-i-tie/forces-circle/`](../../3_2__spin-i-tie/3_2_3__forces-circle/)).
@@ -232,7 +232,7 @@ argument for A4 stops at exactly the step that supplied the i.** This is where t
 *w6. One fused shift, two outcomes. With imaginary k the shift turns (a phase, invisible). With real k it grows (a Euclidean
 weight, or de Sitter expansion). The Wick rotation τ → it swaps one for the other.*
 
-In the law's language, one fused shift a ↦ 1 + k·a carries both. Imaginary k walks around the circle (|e^(it)| = 1). Real k walks
+In the operation's language, one fused shift a ↦ 1 + k·a carries both. Imaginary k walks around the circle (|e^(it)| = 1). Real k walks
 outward, like de Sitter expansion a(t) = e^(Ht) with H = √(8πGρ/3): a(2) = 1.784, 3.183 and 10.130 for ρ = 0.01, 0.04 and 0.16
 (check H5). Which one happens is set by the sign of k². That is the Wick rotation, which is textbook.
 
@@ -279,7 +279,7 @@ be additive.** The new claim is the converse: a k ≠ 0 horizon entropy can't co
 
 ### 4.5 The river model (known law; the reading is ours)
 
-Gravity's energy constraint, written in river variables, is one layer of the law's cube: Q = 8πGρ (Arnowitt, Deser and Misner
+Gravity's energy constraint, written in river variables, is one layer of the operation's cube: Q = 8πGρ (Arnowitt, Deser and Misner
 1959), with Q = 0 giving Schwarzschild ([`gravity-from-theory/jet-river/`](../../../4__gravity/4_2_4__gravity-from-theory/4_2_4_2__jet-river/)). The flat cell
 lattice is still an assumption.
 
@@ -362,8 +362,8 @@ falls (w0-wa, Δχ² −5.3 with the CMB) is still unexplained here; none of the
 - **Part 1:** A0 (observables lie in a set of Hamiltonians containing 1 and closed under H + c), A1 (antisymmetric generator),
   A2 (energy conserved), A3 (rotation rate |E|/ħ), A4 (the energy-zero rule); A5 to A7 for the complex and composite
   statements. Each is weakened or derived in the short paper. Finite dimensions only.
-- **Part 2:** the law is applied as a measure to odds or to entropy composition. The three-slit cap uses the forgiving reading
-  (the law on top of quantum interference) and slit shares w = 1/3; the cap is on k·w. Kauten's limit is taken as κ ≈ 10⁻⁴.
+- **Part 2:** the operation is applied as a measure to odds or to entropy composition. The three-slit cap uses the forgiving reading
+  (the operation on top of quantum interference) and slit shares w = 1/3; the cap is on k·w. Kauten's limit is taken as κ ≈ 10⁻⁴.
 - **Part 3:** "convention" means no measured average changes. The action comparison uses a classical action for illustration;
   the gravity term is the standard −ρ√(−g). The imaginary-time reading in 3.4 assumes the Euclidean path integral is the right
   starting point for gravity, which is itself unsettled (the conformal-factor problem).
@@ -382,11 +382,11 @@ falls (w0-wa, Δχ² −5.3 with the CMB) is still unexplained here; none of the
 | Check | What it shows |
 |---|---|
 | P1 | The theorem's own checks re-run: 32 of 32 pass |
-| I1 | Tsallis entropy composes by the law with k = 1 − q |
+| I1 | Tsallis entropy composes by the operation with k = 1 − q |
 | I2 | The coin-weighted grouping rule holds for Shannon (k = 0), fails for k = −1 |
-| I3 | The law has I₂ = k·ab, I₃ = k²·abc; quantum has I₃ = 0 |
+| I3 | The operation has I₂ = k·ab, I₃ = k²·abc; quantum has I₃ = 0 |
 | I4 | Three-slit cap: \|k\| < 0.073 (Kauten 2017), < 0.73 (Sinha 2010) |
-| I5 | XOR is the law at k = −2 |
+| I5 | XOR is the operation at k = −2 |
 | I6 | The circle gives 2√2; the ceiling 2^(2 − 1/a) gives 2, 2√2, 4 |
 | H1 | Shifting by c·1 changes no average; a non-commuting shift does |
 | H2 | A constant potential makes no field in an Abelian theory, a nonzero one in su(2) |

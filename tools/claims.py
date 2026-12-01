@@ -13,14 +13,14 @@ the claims it uses. This script fails if any of those links is broken:
   as `path/File.lean:name`, a file that does not declare that theorem or lemma;
 - a check script that does not exist;
 - a tree code that is not in docs/TREE.tsv;
-- a dependency on a claim that is not defined above it (so the table reads as a tree from the law);
+- a dependency on a claim that is not defined above it (so the table reads as a tree from the axioms);
 - an unknown label, a "proven" claim with no Lean theorem, a "checked" claim with no check script, or a
   "known" or "reframing" claim with no source;
 - a position (kind "position") without its "proved" and "promote" notes, or a claim that uses a position.
 
 The rows sit on a confidence ladder (Brennan, Nov 30, 2026), strongest first:
 theorem (proved in Lean), checked result (checked by a script), position (a reading we stand behind
-but haven't proved through the law; "a claim is a stronger statement than what we ended up with ...
+but haven't proved through the operation; "a claim is a stronger statement than what we ended up with ...
 more of a position") and open (a conjecture or unsettled question). The rung is worked out from the
 row: kind "position" makes a position, otherwise evidence proven, checked or hypothesis makes a
 theorem, a checked result or an open row. Each position says what is proved, what is only a reading,
@@ -37,7 +37,7 @@ strongest first, then ready write-ups before drafts (Brennan, Nov 30, 2026).
 Each row also carries an importance score, 0 to 3, beside its rung (Brennan, Dec 1, 2026: "the rigor is
 one thing but the actual how important is this we didn't actually get to"). The written rule is
 docs/IMPORTANCE.md: a base score from the README's guiding principle (0 foundation, 1 restates, 2 unifies or
-marks a sharp edge, 3 explains something the law wasn't built for), plus one step up, capped at 3, for a real
+marks a sharp edge, 3 explains something the operation wasn't built for), plus one step up, capped at 3, for a real
 lead on a famous problem, named in the "famous" column. Every score has a one-line reason, and a hinges note
 when open work would move it. CLAIMS.md opens with the core list: every row at 3, grouped by famous problem,
 with its rung beside it.
@@ -63,14 +63,14 @@ EVIDENCE = {
 }
 NOVELTY = {
     "known": "known mathematics or physics, with sources",
-    "reframing": "known result, read through the law here; the reading is ours",
+    "reframing": "known result, read through the operation here; the reading is ours",
     "new": "not found in print after searching (never a claim of priority)",
     "unsure": "not settled; needs an expert's look",
 }
 TIERS = {
     "theorem": ("Theorems", "proved in Lean, with no sorry and only the three standard axioms", "evidence proven"),
     "checked result": ("Checked results", "checked by a runnable script (numeric or exact), not proved", "evidence checked"),
-    "position": ("Positions", "a reading we stand behind but haven't proved through the law", "kind position"),
+    "position": ("Positions", "a reading we stand behind but haven't proved through the operation", "kind position"),
     "open": ("Open", "a conjecture or unsettled question; its checks cover only pieces of it", "evidence hypothesis"),
 }
 
@@ -82,10 +82,10 @@ def tier(r):
 
 
 IMPORTANCE = {
-    "0": ("foundation", "the law's own algebra; everything rests on it, it explains nothing beyond itself"),
-    "1": ("restates", "one known fact in the law's notation, or a limit of one tool or one example"),
-    "2": ("unifies", "joins facts known apart into one move, or marks a sharp edge of the law's reach"),
-    "3": ("core", "explains something the law wasn't built for, or a real lead on a famous problem"),
+    "0": ("foundation", "the operation's own algebra; everything rests on it, it explains nothing beyond itself"),
+    "1": ("restates", "one known fact in the operation's notation, or a limit of one tool or one example"),
+    "2": ("unifies", "joins facts known apart into one move, or marks a sharp edge of the operation's reach"),
+    "3": ("core", "explains something the operation wasn't built for, or a real lead on a famous problem"),
 }
 # Famous problems a row may name for the lift (docs/IMPORTANCE.md); add one when a row first gives a real lead.
 FAMOUS = ["time's arrow", "why 3+1", "gravity and quantum gravity", "union-closed sets", "Navier–Stokes"]
@@ -98,8 +98,8 @@ WRITEUP = {
 
 KIND = {
     "result": "result",
-    "bound": "bound: marks where the law stops or what it can't do",
-    "position": "position: a reading or stance we hold that is not proved through the law; listed apart from the claims",
+    "bound": "bound: marks where the operation stops or what it can't do",
+    "position": "position: a reading or stance we hold that is not proved through the operation; listed apart from the claims",
 }
 
 
@@ -332,7 +332,7 @@ def render(all_rows, tree, framework, branches):
         "This is the reviewer's way in. It lists what the theory stands on, each in one sentence, each labeled, "
         "each pointing to the exact Lean theorem or check script behind it and to the page where the work is told in "
         "full. It is kept small on purpose: the README's guiding principle is an idea, not a catalog, so a row goes "
-        "here only if the theory rests on it or it marks where the law stops. Everything else stays on its page. "
+        "here only if the theory rests on it or it marks where the operation stops. Everything else stays on its page. "
         "Brennan asked for this on Nov 30, 2026: \"reviewability is king\".\n"
     )
     rank0 = {t: i for i, t in enumerate(TIERS)}
@@ -342,12 +342,12 @@ def render(all_rows, tree, framework, branches):
         out.append(
             "Rigor says how sure we are; importance says how much a row matters (Brennan, Dec 1, 2026). Each row "
             "carries a score from 0 to 3 under the written rule in [IMPORTANCE.md](IMPORTANCE.md): a base score from "
-            "the guiding principle (a theory is a compression, so what counts is explaining something the law wasn't "
+            "the guiding principle (a theory is a compression, so what counts is explaining something the operation wasn't "
             "built for), plus one step up for a real lead on a famous problem, which Brennan added: \"if we found "
             "something in a lead on a famous problem, it feels like that would be important.\" The score treats "
             "the sentence as if it holds; the rung beside it says how sure we are. These are the rows at 3, grouped "
             "by the problem they bear on, strongest rung first. A bound counts as much as a result: knowing where "
-            "the law stops is part of the theory.\n")
+            "the operation stops is part of the theory.\n")
         groups = [f for f in FAMOUS if any(r["famous"] == f for r in core)] + [""]
         for f in groups:
             here = sorted((r for r in core if r["famous"] == f), key=lambda r: (rank0[tier(r)], r["id"]))
@@ -388,7 +388,7 @@ def render(all_rows, tree, framework, branches):
         out.append(f"| **{t}** | {len(on[t])} | {means} | {setby} |")
     out.append(
         f"\nBy novelty: {count('novelty', 'known')} known, {count('novelty', 'reframing')} known results read "
-        f"through the law, {count('novelty', 'new')} not found in print, {count('novelty', 'unsure')} unsure. "
+        f"through the operation, {count('novelty', 'new')} not found in print, {count('novelty', 'unsure')} unsure. "
         f"{count('kind', 'bound')} are bounds. Write-ups: {count('write-up', 'ready')} ready, "
         f"{count('write-up', 'draft')} draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is "
         "checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.\n"
@@ -398,7 +398,7 @@ def render(all_rows, tree, framework, branches):
         "Every row, grouped by branch of the tree, and within a branch sorted by strength (theorem, checked "
         "result, position, open) and then by write-up (ready before draft), as Brennan asked on Nov 30, 2026, so "
         "the table can grow branch by branch. Each row's full entry is further down; the Uses column keeps the "
-        "links back to the law, and the tree below draws them. The same rows, with every column, are "
+        "links back to the operation, and the tree below draws them. The same rows, with every column, are "
         "[claims.csv](claims.csv), ready to open in Excel and sort.\n"
     )
     rank = {t: i for i, t in enumerate(TIERS)}
@@ -423,7 +423,7 @@ def render(all_rows, tree, framework, branches):
     out.append(
         "A forced fit (Brennan, Dec 1, 2026: \"we're just trying to see how things fit, not trying to fit them... "
         "Sometimes you just have to try to fit them and then see where it doesn't fit\") is a row where a parameter, a "
-        "piece or a form was chosen to match a target instead of derived from the law. It keeps its rung, but it is "
+        "piece or a form was chosen to match a target instead of derived from the axioms. It keeps its rung, but it is "
         "labelled so it is never read as a derivation, and it can't be a headline. Each says what was tuned, against "
         "what, and where it broke. Pages carry the same flag on the [tree](TREE.md).\n"
     )
@@ -466,8 +466,8 @@ def render(all_rows, tree, framework, branches):
 
     out.append("## The tree\n")
     out.append(
-        "The same rows as links back to the law, for following what rests on what. The law (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after "
-        "it. Positions are left out, since none of them uses the law.\n"
+        "The same rows as links back to the operation, for following what rests on what. The operation (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after "
+        "it. Positions are left out, since none of them uses the operation.\n"
     )
     out.append("```")
 
@@ -487,8 +487,8 @@ def render(all_rows, tree, framework, branches):
     out.append("```\n")
     loose = [r for r in rows if not reaches_law(r["id"])]
     if loose:
-        out.append("**Not hanging off the law.** These are in the repo, but they don't use the law, so "
-                   "the law doesn't explain them. They are the first place to ask whether a row belongs here:\n")
+        out.append("**Not hanging off the operation.** These are in the repo, but they don't use the operation, so "
+                   "the operation doesn't explain them. They are the first place to ask whether a row belongs here:\n")
         for r in loose:
             out.append(f"- **{r['id']}** {short(r['claim'], 140)} ({page_link(r['page'])})")
         out.append("")
@@ -497,7 +497,7 @@ def render(all_rows, tree, framework, branches):
         "theorem": "Proved in Lean. The statement is the authority; the sentence is its plain reading.",
         "checked result": "Checked by a script. Evidence, not proof: each holds on the cases the script tries.",
         "position": (
-            "Readings we stand behind but haven't proved through the law. Brennan, Nov 30, 2026: a claim is \"a "
+            "Readings we stand behind but haven't proved through the operation. Brennan, Nov 30, 2026: a claim is \"a "
             "stronger statement\" than these, \"more of a position\". Each says what is proved, what is only a "
             "reading, and what Lean link would move it up."
         ),
@@ -533,7 +533,7 @@ def render(all_rows, tree, framework, branches):
     )
     out.append("## Adding a row, or moving one up\n")
     out.append(
-        "Add a row to [claims.csv](claims.csv) only if the theory rests on it or it bounds the law; a fact that is "
+        "Add a row to [claims.csv](claims.csv) only if the theory rests on it or it bounds the operation; a fact that is "
         "true but explains nothing new stays on its page. Ids are permanent and never reused. Score its importance "
         "under [IMPORTANCE.md](IMPORTANCE.md), with a one-line reason that opens with its base score. Name the claims it "
         "uses (they must sit above it), the Lean theorems and checks behind it, and a source for anything known. "

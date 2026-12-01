@@ -19,7 +19,7 @@ the same, measured with the body's own clock. The red line is the wall a group c
 
 ## The result first
 
-**Half right, then it stops.** Velocity composes by addition (rapidities add; it is the law, claim C10), and
+**Half right, then it stops.** Velocity composes by addition (rapidities add; it is the operation, claim C10), and
 acceleration really does get multiplied under a boost, by w³ with w = dt/dt′. But jerk does not move up to power. It
 gets multiplied by w⁴ and then shifted by an amount built from the acceleration, a map of the shape y = m·x + b. Every
 higher rung is the same shape: rung n is multiplied by w to the power n + 1 and shifted by its lower rungs. The climb
@@ -35,7 +35,7 @@ jerk and every rung above are the same in every frame. Only the rapidity changes
 terms the jet is "add, then nothing": the multiplying and shifting at rungs 2 and up come entirely from each frame
 using its own clock.
 
-**What was done before.** The repo had velocity addition as the law (C10, page 4.1.1), Brennan's Nov 27 rule
+**What was done before.** The repo had velocity addition as the operation (C10, page 4.1.1), Brennan's Nov 27 rule
 "wherever velocity addition shows up, consider the jet" (used for jets as layered numbers 1 + x·N on the Carnot page,
 and for spatial jets, the velocity field and its tide, in the [jet river](../4_2_4__gravity-from-theory/4_2_4_2__jet-river/)),
 and the full ladder with its associativity theorem (0.2.1). No page had worked out how acceleration and jerk change
@@ -65,7 +65,7 @@ proper time, the same curve in both. C and D: acceleration and jerk against each
 
 ### Step 2: the first rungs, in each frame's own time
 
-Rung 1 is Einstein's u′ = (u + v)/(1 + uv), and through d(u) = 2u/(1 − u) it is the law at k = 1 (R1a, R1b). Rung 2:
+Rung 1 is Einstein's u′ = (u + v)/(1 + uv), and through d(u) = 2u/(1 − u) it is the operation at k = 1 (R1a, R1b). Rung 2:
 lab acceleration a = α/cosh³θ, so a′ = w³·a exactly, with no shift (R4), where
 
   w = dt/dt′ = 1/(γ_v (1 + uv)) = B(D² + 1)/(B²D² + 1)   (`time_stretch`, denominators cleared).
@@ -79,10 +79,10 @@ The hunch says rung 3 should combine by something like power. What comes out is
   jerk′ = w⁴ · (jerk + 3a²(u − u′)/(1 − u²))   (R5c, exact)
 
 which is multiply-and-shift, the y = m·x + b shape the whole repo is built on. It is not power, and not even on one
-dial: for the law's own maps the shift and slope are tied (m = 1 + k·b for a fixed k), and here (m − 1)/b changes with
+dial: for the operation's own maps the shift and slope are tied (m = 1 + k·b for a fixed k), and here (m − 1)/b changes with
 the state (R6). In the language of [4.4.22](../4_4__time-study/4_4_22__written-dial/), which reads a whole map's
 dial as k = (m − 1)/b, the jerk map carries a dial, but one that moves with the body's speed and acceleration. So rung 3
-uses the whole affine group, of which the law at a fixed dial is one line.
+uses the whole affine group, of which the operation at a fixed dial is one line.
 
 ### Step 4: up the jet
 
@@ -115,11 +115,11 @@ c → ∞ leaves "add, then nothing" (R8).
 
 ## What this means
 
-The law sits exactly where boosts can live. It is the bridge between adding and multiplying (the dial k), and those
-are the only associative rungs. So a jet can never climb past the law: the relativity of every derivative is the law's
+The operation sits exactly where boosts can live. It is the bridge between adding and multiplying (the dial k), and those
+are the only associative rungs. So a jet can never climb past the operation: the relativity of every derivative is the operation's
 own y = m·x + b shape, at most. Brennan's picture of "add, then multiply" is right for velocity and acceleration in lab
-time, and the reason it stops there is the same reason the ladder loses associativity at rung 3. This bounds the law:
-it says what the law can't be asked to do for higher derivatives, and why.
+time, and the reason it stops there is the same reason the ladder loses associativity at rung 3. This bounds the operation:
+it says what the operation can't be asked to do for higher derivatives, and why.
 
 ## What's open
 
@@ -139,7 +139,7 @@ it says what the law can't be asked to do for higher derivatives, and why.
 
 | Claim | Status |
 |---|---|
-| Rapidity adds; velocity addition is the law at k = 1 | known (Einstein 1905; rapidity: Varićak 1910, Robb 1911); law reading is C10 |
+| Rapidity adds; velocity addition is the operation at k = 1 | known (Einstein 1905; rapidity: Varićak 1910, Robb 1911); law reading is C10 |
 | Proper acceleration and the proper-time jet are boost invariant | known (Rindler 2006) |
 | a′ = a/(γ³(1 + uv)³) | known (Rindler 2006 and any relativity text) |
 | Each lab rung n transforms as y ↦ w^(n+1)y + (lower rungs); the jet map is triangular | known in substance (prolongation of a group action to jets, Olver 1986); not found stated this way; checked here to rung 5 |

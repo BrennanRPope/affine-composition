@@ -5,7 +5,7 @@
 > **Names:** some words or symbols on this page (wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
 *Nov 26 2026.* Part of Root Composition Theory. Asked for by Brennan: "I'd like to see if the k dial and the d dial might come from a single shape: an affine sphere." Builds on `conics/` (each plane-dial setting is one conic
-x² + kxy + dy² = y, and its chord rule is the law) and `affine-names/` (names: homothety k, curvature dial d; readings
+x² + kxy + dy² = y, and its chord rule is the operation) and `affine-names/` (names: homothety k, curvature dial d; readings
 Δ = k² − 4d and curvature −Δ/4 = d − k²/4; cubic form C).
 Checks: `checks.py` → `checks_output.txt`, **29 of 29 pass** (sympy, exact or at 30 to 45 digits).
 Figure data: `measure.py` → `measured.json` (22 random settings). Pictures: `figures.py` → `figures/`.
@@ -18,7 +18,7 @@ the quadric x² + kxy + dy² + w² = y. Both dials can be read off it.
 - **Its affine mean curvature reads the curvature:** H = 2^(3/2)·(d − k²/4), for every k and d.
 - **Its affine normal at the identity reads k:** the normal is √2·(−k/2, 1, 0) and has no d in it.
 
-The qualifier is that only the curvature d − k²/4 belongs to the shape itself. k says how the shape sits in the law's
+The qualifier is that only the curvature d − k²/4 belongs to the shape itself. k says how the shape sits in the operation's
 frame. An area-preserving shear removes k, and on the curve that shear is the Cayley change of reading
 T = a/(1 + (k/2)a). The sphere is a quadric for every setting, so its cubic form C is zero. Known theorems leave room
 for a nonzero cubic form, the shape dial, only on the two-wall side (Δ > 0).
@@ -39,7 +39,7 @@ Through the identity O = (0, 0, 0) it has a rational parametrisation with the sa
 
   (x, y, w) = (u, u² + v², v) / q,  q = 1 + k·u + d·(u² + v²)  (check S1, for symbolic k and d).
 
-The slice w = 0 is the chord conic itself, with points (a, a²)/(1 + ka + da²) and the law as its chord rule.
+The slice w = 0 is the chord conic itself, with points (a, a²)/(1 + ka + da²) and the operation as its chord rule.
 
 **Affine sphere** means all affine normals meet in one point, the centre, or are all parallel. The affine normal is the
 transversal direction that equi-affine geometry picks out (Blaschke 1923). It is not the ordinary perpendicular.
@@ -96,10 +96,10 @@ Together, the normal at O and the mean curvature give back both settings from th
 
 ![Normal lean reads k](figures/fig4-normal-lean-reads-k.png)
 
-**Why k is placement and not shape.** The lean is measured against the axes in which the law writes its points
+**Why k is placement and not shape.** The lean is measured against the axes in which the operation writes its points
 (a, a²)/q. The shear x → x + (k/2)y fixes O, keeps areas and stands the normal upright. It carries the (k, d) sphere
 onto the (0, d − k²/4) sphere. On the curve, that shear is exactly the Cayley change of reading T = a/(1 + (k/2)a)
-(check S2b), which `conics/` already found removes k from the law. Two settings with the same d − k²/4 give the same
+(check S2b), which `conics/` already found removes k from the axioms. Two settings with the same d − k²/4 give the same
 sphere up to an equi-affine motion that fixes the identity.
 
 ## 4. Where a shape dial could live
@@ -125,7 +125,7 @@ H = −0.4387). That is the affine theorema egregium for its flat Blaschke metri
 
 ## 5. The other candidate: the generator matrix
 
-The law is also a matrix product: with X = [[k, 1], [−d, 0]], (I + aX)(I + bX) = (1 − dab)I + (a + b + kab)X
+The operation is also a matrix product: with X = [[k, 1], [−d, 0]], (I + aX)(I + bX) = (1 − dab)I + (a + b + kab)X
 (check S9). Its trace is k and its determinant is d, and its traceless part X₀ = X − (k/2)I has det X₀ = d − k²/4.
 So the matrix gives the same split: k is a shift along the identity, and the curvature picks a level of det on the
 traceless matrices.
@@ -133,7 +133,7 @@ traceless matrices.
 The shapes have the wrong types, though. On traceless 2×2 matrices det is −p² − q² + r² (check S9b). The round side
 lands on a two-sheeted hyperboloid, which is the hyperbolic type, and the two-wall side lands on a one-sheeted
 hyperboloid, which is not convex. These levels are the coadjoint orbits of SL(2, R) (Kirillov). They are a true picture
-of the same split, but they are not the affine sphere that matches the law.
+of the same split, but they are not the affine sphere that matches the operation.
 
 ![Matrix orbits](figures/fig6-matrix-orbits-wrong-types.png)
 
@@ -146,7 +146,7 @@ of the same split, but they are not the affine sphere that matches the law.
   two-wall side" statement is about complete ones.
 - **The size of H is fixed by the reading scale.** Rescaling the reading a → λa sends (k, d) to (λk, λ²d) and H to
   λ²H (`conics/` check D2). Equi-affine motions keep H, but only its sign survives every change of reading.
-- **Lean against a frame.** "The normal leans by k/2" is measured against the law's own axes. It is a statement about how
+- **Lean against a frame.** "The normal leans by k/2" is measured against the operation's own axes. It is a statement about how
   the sphere sits, which is why a shear can remove it.
 
 ## Checks (`checks_output.txt`)

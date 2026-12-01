@@ -21,7 +21,7 @@ on top of 6.2.9's [`grain.py`](../../grain.py).
 ## Result first
 
 **No, the 2D rule does not carry over. In 3D the flow stretches what is dropped, so a coarse view misses its start by
-its drops grown by the flow, not by its drops alone. That is the law at k > 0, the very reading that overshot in 2D.**
+its drops grown by the flow, not by its drops alone. That is the operation at k > 0, the very reading that overshot in 2D.**
 
 1. **The exact solver still comes home.** Run out and back with no viscosity on a 48³ grid, it misses its start by
    4 × 10⁻⁵ to 1 × 10⁻³ up to T = 2 (check X1). So any bigger miss is the setting's.
@@ -36,8 +36,8 @@ its drops grown by the flow, not by its drops alone. That is the law at k > 0, t
 5. **Kept from 2D:** what is dropped is noise-like here too (X3), and D hardly depends on how often the coherent split
    acts (I1).
 
-In the law's letters: each interval is the error map e → m·e + d (slope m = the stretch, intercept d = the drop), and
-the run composes those steps by the law with element d on dial k = (m − 1)/d (C05's composition; checked on 6.2.9.1,
+In the operation's letters: each interval is the error map e → m·e + d (slope m = the stretch, intercept d = the drop), and
+the run composes those steps by the operation with element d on dial k = (m − 1)/d (C05's composition; checked on 6.2.9.1,
 L1). In 2D the coarse settings kept resetting the small scales, the stretch never got hold of the drops, and the right
 dial was k = 0 on the variances. In 3D the stretch gets hold, and the dial is k > 0.
 

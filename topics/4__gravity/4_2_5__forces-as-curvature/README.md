@@ -12,7 +12,7 @@ Builds on, and does not repeat: `curved-space/` (2D counting, radial plane), `tw
 
 ## Verdict first
 
-1. **One recipe covers all four forces, and our law is that recipe written on matrices.** Put the law on square matrices: a ∘ₖ b = a + b + k·ab. Chain the link values round a small loop. What is left over, divided by the area, is the force's field: electromagnetism, weak, strong, and gravity's full curvature. **Already known** (Weyl 1929; Yang–Mills 1954; Utiyama 1956; Kibble 1961; Wilson 1974 for loops of links). **New here:** the exact loop identity below, and the reading that the law's cross term k·ab *is* each force's self-interaction.
+1. **One recipe covers all four forces, and our operation is that recipe written on matrices.** Put the operation on square matrices: a ∘ₖ b = a + b + k·ab. Chain the link values round a small loop. What is left over, divided by the area, is the force's field: electromagnetism, weak, strong, and gravity's full curvature. **Already known** (Weyl 1929; Yang–Mills 1954; Utiyama 1956; Kibble 1961; Wilson 1974 for loops of links). **New here:** the exact loop identity below, and the reading that the operation's cross term k·ab *is* each force's self-interaction.
 2. **The k·ab term is the difference between light and the other forces.** Values that commute (light's phases) cancel it round a loop, so the field is linear, F = dA. Matrix values keep it as k[A, A]: the weak and strong forces' self-interaction, and gravity's ω∧ω. Its size for the strong force, C_A = 3, is measured: ALEPH 2.93 ± 0.60, OPAL 3.02 ± 0.55; a theory without the term predicts 0, ruled out at about 5σ.
 3. **The 1 + 1D counting result lifts to 4D once we count loops instead of points.** All 20 curvature numbers of a black hole's spacetime come out of loops, and the mass shows directly (K = +2M/r³ in the t–r and θ–φ planes, −M/r³ in the other four). That also explains why the counting saw only free-fall energy: a volume count reads the Ricci part, and outside a mass Ricci is zero; the whole pull sits in the Weyl part, which only loops read.
 4. **Tested against measurement:** Gravity Probe B from one 4D chain round the orbit, 6603.9 vs 6601.8 ± 18.3 mas/yr (+0.1σ); Aharonov–Bohm (Tonomura 1986) from the U(1) chain; the gluon self-charge from LEP.
@@ -25,10 +25,10 @@ Builds on, and does not repeat: `curved-space/` (2D counting, radial plane), `tw
 | Counting → loops lifts the 2D result to 4D, and explains the missing mass | **Worth following.** Closes the gap the curved-space page left open, with a reason (Ricci vs Weyl). |
 | Gravity Probe B from one chain | Confirms the 4D tool works on real data; the same number as GR, so no new test of physics. |
 | Curvature ↔ twist trade in one 5 × 5 chain | **Worth following** toward "build them all in spacetime": it makes gravity look like light (abelian field T = de), which is where a joint build is most natural. |
-| Twist as the reason quantum and GR disagree | Partly. It is where spin meets geometry, but it doesn't cure non-renormalizability. A lead only if our law fixes the spin–twist coupling to a number different from Einstein–Cartan's (testable against the 10⁻³¹ GeV bounds). |
+| Twist as the reason quantum and GR disagree | Partly. It is where spin meets geometry, but it doesn't cure non-renormalizability. A lead only if our operation fixes the spin–twist coupling to a number different from Einstein–Cartan's (testable against the 10⁻³¹ GeV bounds). |
 
 
-## What is textbook and what our law adds (for citing)
+## What is textbook and what our operation adds (for citing)
 
 | Piece | Status | Who |
 |---|---|---|
@@ -44,7 +44,7 @@ Builds on, and does not repeat: `curved-space/` (2D counting, radial plane), `tw
 | Chains of many short links = Volterra's product integral / Wilson line | Known; noted earlier in `why-i/` | Volterra 1887 |
 | Writing every one of these in one notation, the circle operation a ∘ₖ b on matrices | **New here** (a reading) | |
 | The exact loop identity a∘b∘ā∘b̄ = k[a, b](1 + kā)(1 + kb̄) | **New here as a formula**; its content (a group commutator in a ring) is classical | |
-| Reading the law's cross term k·ab as the self-interaction: it cancels for light and is the [A, A], ω∧ω of the others | **New here** (a reading of the textbook expansion, not new physics) | |
+| Reading the operation's cross term k·ab as the self-interaction: it cancels for light and is the [A, A], ω∧ω of the others | **New here** (a reading of the textbook expansion, not new physics) | |
 | Ricci vs Weyl as the reason the 2D counting result could not see the mass, and loops as the fix | **New here** (diagnosis of our own earlier result, using textbook facts) | |
 | Frame dragging read as the twist of the time leg, de⁰; geodetic and frame dragging both carried by twist in star-fixed frames | **New here as a reading**; the formula is the textbook vorticity one | |
 
@@ -58,7 +58,7 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 
 *f1. Left: four link values chained by ∘ₖ round a small square; what is left over is curvature × area. Right: the same chain on different rings gives each force. Known: the recipe (Weyl, Yang–Mills, Utiyama, Kibble, Cartan, Wilson). Ours: the k·ab column.*
 
-- **The law on matrices** (checks A1–A3, for k = 1, −0.7 and 0.3i): the lift 1 + k·a (the slope of y = mx + b, here a matrix slope I + kA, [0.7](../../0__trunk/0_7__slope-intercept/README.md)) turns ∘ₖ into the matrix product; it stays associative; the way back ā = −a(1 + ka)⁻¹ undoes a value. At k = 1 this is the circle operation of ring theory (Perlis 1942, Jacobson 1945), which lives in non-commuting rings to begin with.
+- **The operation on matrices** (checks A1–A3, for k = 1, −0.7 and 0.3i): the lift 1 + k·a (the slope of y = mx + b, here a matrix slope I + kA, [0.7](../../0__trunk/0_7__slope-intercept/README.md)) turns ∘ₖ into the matrix product; it stays associative; the way back ā = −a(1 + ka)⁻¹ undoes a value. At k = 1 this is the circle operation of ring theory (Perlis 1942, Jacobson 1945), which lives in non-commuting rings to begin with.
 - **Loop identity (exact, check A4, error 2e-16):**
 
   **a ∘ₖ b ∘ₖ ā ∘ₖ b̄ = k·[a, b]·(1 + kā)(1 + kb̄)**
@@ -96,7 +96,7 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 
 *f3. Independent curvature numbers at a point. A volume count reads the Ricci part (Gibbons–Solodukhin; Benincasa–Dowker). In 2D and 3D that is everything; in 4D it is 10 of 20. Outside a mass Ricci = 0, so the count sees nothing of M, which is what the radial-plane page found.*
 
-- In 1 + 1D the Lorentz group has one boost, its values commute, and the law with numbers is the whole story (Bondi's k-factor: Doppler factors multiply). That is why the 2D counting worked exactly.
+- In 1 + 1D the Lorentz group has one boost, its values commute, and the operation with numbers is the whole story (Bondi's k-factor: Doppler factors multiply). That is why the 2D counting worked exactly.
 - In 4D the Lorentz group doesn't commute; curvature is a matrix-valued two-form, and the k·ab part (ω∧ω) carries it. The fix is to count loops, not points, with matrix values. This answers the curved-space page's open question with a reason: the missing mass is the Weyl part.
 
 ## 5. Tests against measurement
@@ -127,7 +127,7 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 
 - **What it gets right.** GR sets torsion to zero by hand. Spin-½ matter can't couple to the metric alone; it needs frames and the turn connection (Weyl 1929; Fock and Ivanenko 1929). Restore torsion and spin becomes its source (Einstein–Cartan: Sciama 1962, Kibble 1961; review Hehl et al., Rev. Mod. Phys. 48, 393, 1976). So twist is exactly where intrinsic spin, a quantum property, meets geometry. Our 5 × 5 chain shows turn and shift as one object.
 - **What it doesn't do.** The main clash, that quantum GR is not renormalizable (Goroff and Sagnotti 1986), survives. In Einstein–Cartan the twist doesn't travel: it can be solved away, leaving a four-fermion contact force that is itself not renormalizable. And the twist is tiny where we can look: about 10⁻³¹ GeV is the bound on 19 of its 24 components (Kostelecký, Russell and Tasson, PRL 100, 111102, 2008).
-- **So:** twist sits at one seam of the disagreement, not at its root. **What would make it a lead:** if our law fixed the spin–twist coupling to a value different from Einstein–Cartan's minimal one, that number could be tested against those bounds.
+- **So:** twist sits at one seam of the disagreement, not at its root. **What would make it a lead:** if our operation fixed the spin–twist coupling to a value different from Einstein–Cartan's minimal one, that number could be tested against those bounds.
 
 ## 6b. Round 2: frame dragging is the twist of the time leg
 
@@ -149,7 +149,7 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 - All 10 planes × 25 entries of the 5D curvature come out of loops (check H2, error 8e-8).
 - Contracting the loop-measured curvature gives R₅ = −(κ²/4)F_μνF^μν = −B²/2 (H1 exact in sympy, H3 from loops). In KK this is why Einstein's action in 5D becomes Einstein's plus Maxwell's in 4D (known).
 - A free fall in 5D with momentum p_w along the fifth direction is a charge with q/m = κp_w circling in the field (H4: closes after one cyclotron period, radius matches to 1e-3).
-- **Status:** all textbook Kaluza–Klein; ours is that one chain of our law on a 5 × 5 ring carries both. Its known limits stand: the fifth direction must be tiny and its size (the dilaton) must be held fixed, and plain KK gives magnetic moment g = 1 (the frame-drag page noted the electron needs g ≈ 2). The weak and strong forces need a bigger hidden space (for SU(2), a 3-sphere), which is the next step.
+- **Status:** all textbook Kaluza–Klein; ours is that one chain of our operation on a 5 × 5 ring carries both. Its known limits stand: the fifth direction must be tiny and its size (the dilaton) must be held fixed, and plain KK gives magnetic moment g = 1 (the frame-drag page noted the electron needs g ≈ 2). The weak and strong forces need a bigger hidden space (for SU(2), a 3-sphere), which is the next step.
 
 ## 6d. Round 4: the weak force's group from a hidden 3-sphere
 
@@ -160,11 +160,11 @@ None of the checks here tests physics beyond GR and the Standard Model: every me
 - A constant field with A¹ ∝ dx, A² ∝ dy has no derivative part at all: its whole field strength F³ = c₁c₂ is the commutator, the [A, A] term, which in our notation is the k·ab cross term (§2).
 - On the 3-sphere that term shows up as 7D curvature, because the sphere's own symmetries do not commute ([R₁, R₂] = +R₃, check I2). The loop-measured scalar is 3.524418 against the formula 3.524418 (I3); a sweep over c₂ stays on the curve (I5).
 - On a flat 3-torus, whose symmetries commute, the same field gives no curvature: every loop closes (I4, error 0). So in this picture the self-interaction of the weak force is the twist of the hidden space.
-- **Status:** all textbook non-abelian Kaluza–Klein (DeWitt 1964, Kerner 1968, Cho 1975). Ours is that one chain of our law now carries gravity, light (§6c) and SU(2), and that the k·ab term has a geometric home. The known limits stand and get worse here: Witten (1981) showed the smallest hidden space for all three forces makes spacetime 11D in all, and that plain Kaluza–Klein then cannot give the left-handed matter the weak force acts on. Our law does not change that yet.
+- **Status:** all textbook non-abelian Kaluza–Klein (DeWitt 1964, Kerner 1968, Cho 1975). Ours is that one chain of our operation now carries gravity, light (§6c) and SU(2), and that the k·ab term has a geometric home. The known limits stand and get worse here: Witten (1981) showed the smallest hidden space for all three forces makes spacetime 11D in all, and that plain Kaluza–Klein then cannot give the left-handed matter the weak force acts on. Our operation does not change that yet.
 
 ## 7. Next rounds toward "build them all in spacetime"
 
-1. **One ring for everything.** Light (§6c) and SU(2) (§6d) are done. Next: SU(3) from a hidden space such as CP², checked with loops, with Witten's no-go stated up front. The open question for us is whether anything in the law's twist can supply left-handed matter, which plain Kaluza–Klein cannot.
+1. **One ring for everything.** Light (§6c) and SU(2) (§6d) are done. Next: SU(3) from a hidden space such as CP², checked with loops, with Witten's no-go stated up front. The open question for us is whether anything in the operation's twist can supply left-handed matter, which plain Kaluza–Klein cannot.
 2. **Dynamics from loops.** The field equations themselves: Wilson's action Σ(1 − Re tr U_loop) for the gauge forces, MacDowell–Mansouri's de Sitter version for gravity, and the teleparallel action built from T. In our terms: an action made from the k·ab part of each loop.
 3. ~~Frame dragging as twist~~: done in §6b. Still open: whether a frame-free (local-Lorentz-invariant) part of the twist carries it.
 4. **Lean:** the loop identity in any ring.

@@ -7,7 +7,7 @@ look at c2 and c3". Follows [`../README.md`](../README.md) (the bridges study an
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **14 of 14 pass** (under a minute; numpy, sympy), numbers in
 [`results.json`](results.json). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) c1 to c3. Hashes: [`SHA256SUMS`](SHA256SUMS).
-Colour key: **green = known physics, magenta = the law or ours, orange = a model under test, grey = reference.**
+Colour key: **green = known physics, magenta = the operation or ours, orange = a model under test, grey = reference.**
 
 ## The results first
 
@@ -16,20 +16,20 @@ Colour key: **green = known physics, magenta = the law or ours, orange = a model
   horizon gives Kerr's temperature, and its action gives S = A/4. So the river lands on the entropy leg. ~~Opens a lead: spin looks like two bodies at an imaginary distance.~~ Tested since and corrected in
   [`../4_5_1_1__c2-two-body/`](../4_5_1_1__c2-two-body/README.md): the two half-masses are a feature of the Kerr–Schild scalar only. The moments are one mass
   moved by α, and the spin sits in a helical gluing of imaginary time.
-- **C1 is narrower than hoped.** The cosmology entropies (Tsallis–Cirto, Barrow, Tsallis dark energy) aren't the law's dial at all. They
+- **C1 is narrower than hoped.** The cosmology entropies (Tsallis–Cirto, Barrow, Tsallis dark energy) aren't the operation's dial at all. They
   change how entropy depends on area, so our k = 0 result doesn't touch them. It does rule out one family, the "Rényi entropy of a black
   hole" constructions, if the black-hole entropy is the entropy of a quantum state. Through Dong's dictionary they would also need a
   brane.
-- **C3 is a picture of known physics.** With Hawking's calculation alone, early and late radiation keep the law's k at exactly its
-  independent value forever. Replica wormholes add the law's extra term, and only after the Page time. That is the information coming
-  out, written in the law's coordinates. Not new.
+- **C3 is a picture of known physics.** With Hawking's calculation alone, early and late radiation keep the operation's k at exactly its
+  independent value forever. Replica wormholes add the operation's extra term, and only after the Page time. That is the information coming
+  out, written in the operation's coordinates. Not new.
 
 ## C1. The non-additive horizon entropies on our dial
 
 ![c1](figures/c1_horizon_entropies.png)
 
 *c1a. Split one horizon into two patches. For a power-of-area entropy the k the split would need changes with every split and every
-size, so it is not the law at any k. For the area law it is 0 every time. c1b. If a dial λ is put on the area itself, Dong's dictionary
+size, so it is not the operation at any k. For the area law it is 0 every time. c1b. If a dial λ is put on the area itself, Dong's dictionary
 (Rényi order n = 1 − λ) says the area must belong to a brane with tension −λ/(4G(1 − λ)). Only λ = 0 needs no brane.*
 
 | Proposal | What it changes | Sort | Does linear mixing rule it out? |
@@ -37,8 +37,8 @@ size, so it is not the law at any k. For the area law it is 0 every time. c1b. I
 | Tsallis–Cirto 2013, S ∝ A^δ | how entropy depends on area | area-law change, not our dial (D1) | No. Separate horizons still add. In Jacobson's route Newton's constant becomes area-dependent (D2, as arXiv:2407.00484 also says). |
 | Barrow 2020, S ∝ A^{1+Δ/2} | a rough, fractal horizon | area-law change (D2) | No. Read literally as the true area of a rough surface, it is the area law at k = 0. |
 | Tsallis holographic dark energy | builds on Tsallis–Cirto | area-law change | No, for the same reason. |
-| Rényi entropy of a black hole (Biró–Czinner 2013; Czinner–Iguchi 2016) | treats S_BH as composing by a + b + λab and takes ln(1 + λS)/λ | **exactly the law's dial and its unlift** (D3) | **Yes, if S_BH is a quantum state's entropy:** an unrelated coin would multiply what's left to learn by 1 + λS(coin) (D4). Holographically it needs a brane, with negative tension if λ > 0 (D5). |
-| The usual motive: S ∝ M² is not additive when black holes merge | — | not a fixed k: k_eff = 2/√(S₁S₂) (D6) | Merging isn't joining two independent systems, so it isn't a reason for the law. |
+| Rényi entropy of a black hole (Biró–Czinner 2013; Czinner–Iguchi 2016) | treats S_BH as composing by a + b + λab and takes ln(1 + λS)/λ | **exactly the operation's dial and its unlift** (D3) | **Yes, if S_BH is a quantum state's entropy:** an unrelated coin would multiply what's left to learn by 1 + λS(coin) (D4). Holographically it needs a brane, with negative tension if λ > 0 (D5). |
+| The usual motive: S ∝ M² is not additive when black holes merge | — | not a fixed k: k_eff = 2/√(S₁S₂) (D6) | Merging isn't joining two independent systems, so it isn't a reason for the operation. |
 
 **Verdict:** our k = 0 result says something about one family only. It is a clean short note. It won't settle the cosmology debate,
 because those models change the area law, not the composition. I didn't confirm which sign of λ the Rényi black-hole papers use.
@@ -55,7 +55,7 @@ combines two patches of a horizon as the ℓ^p sum, S₁₂ = (S₁^p + S₂^p)^
 - Tsallis–Cirto (δ = 3/2) and Barrow at its largest roughness (Δ = 1): both p = 2/3;
 - Barrow in general: p = 2/(2 + Δ), between 2/3 and 1.
 
-That gives horizon entropy two of the law's existing dials, each with the standard result at its additive point. **k** is the
+That gives horizon entropy two of the operation's existing dials, each with the standard result at its additive point. **k** is the
 composition dial (Tsallis/Rényi), and linear mixing pins it to 0 from the quantum side. **p** is the roundness dial; read in the derivation direction, the area law (p = 1) is what makes Newton's constant come out the
 same everywhere (D2). That is about G being constant, not about its value, which stays open (see `../../4_3__newton-g/`). That pairing, one pin from each side, is ours as a reading. The ℓ^p sum
 is textbook (Minkowski), so the identity itself isn't new.
@@ -80,11 +80,11 @@ Smoothness at the horizon gives the temperature κ/2π. The action I = βM/2 giv
 **Lead:** test whether the river's two-body rule from round 7 (clock-rate logs add, with a strut between bodies at rest), applied to two
 half-masses at ±α, rebuilds Euclidean Kerr. If it does, spin and two bodies in the river are one rule seen in two kinds of time. **Tested: it doesn't** (see `../4_5_1_1__c2-two-body/`).
 
-## C3. Replica wormholes as the law's extra term
+## C3. Replica wormholes as the operation's extra term
 
 ![c3](figures/c3_page_cross_term.png)
 
-*c3a. A 24-qubit black hole radiates. Split the radiation into early and late halves. The extra term on the law's k (order 2) is exactly
+*c3a. A 24-qubit black hole radiates. Split the radiation into early and late halves. The extra term on the operation's k (order 2) is exactly
 0 at every step with Hawking's calculation alone. With replica wormholes it appears after the Page time and reaches −1 when the black hole
 is gone. c3b. The same two contributions give the Page curve.*
 
@@ -92,7 +92,7 @@ is gone. c3b. The same two contributions give the Page curve.*
 - F2: it is a Hawking term 1/d_X plus a wormhole term 1/d_rest, the two saddles of Penington–Shenker–Stanford–Yang 2019.
 - F3: the track in c3a.
 
-**Verdict:** this is the known Page-curve physics (Page 1993; PSSY 2019; Almheiri–Hartman–Maldacena–Shaghoulian–Tajdini 2019) in the law's
+**Verdict:** this is the known Page-curve physics (Page 1993; PSSY 2019; Almheiri–Hartman–Maldacena–Shaghoulian–Tajdini 2019) in the operation's
 coordinates. The extra term is the order-2 mutual information between early and late radiation. Nice to look at; not a new result.
 
 ## Checks
@@ -103,7 +103,7 @@ coordinates. The extra term is the order-2 mutual information between early and 
 | D2 | Barrow's entropy gives an area-dependent Newton's constant unless Δ = 0 | pass |
 | D3 | ln(1 + λS)/λ turns a + b + λab into plain addition | pass |
 | D4 | at λ ≠ 0 an unrelated coin multiplies what's left to learn by 1 + λS(coin) | pass |
-| D5 | Dong's tension in the law's dial: −λ/(4G(1 − λ)); sign follows λ | pass |
+| D5 | Dong's tension in the operation's dial: −λ/(4G(1 − λ)); sign follows λ | pass |
 | D7 | γA^δ combines patches as the ℓ^p sum with p = 1/δ (the roundness dial) | pass |
 | D6 | black-hole mergers give k_eff = 2/√(S₁S₂), not a fixed k | pass |
 | E1 | Kerr's scalar = real part of a Coulomb field at z = i·a | pass |
@@ -112,7 +112,7 @@ coordinates. The extra term is the order-2 mutual information between early and 
 | E4 | S = A/4 from I = βM/2; Smarr holds | pass |
 | F1 | random-state purity matches Lubkin | pass |
 | F2 | purity = Hawking term + wormhole term | pass |
-| F3 | the law's extra term: 0 with Hawking alone, appears after the Page time with wormholes | pass |
+| F3 | the operation's extra term: 0 with Hawking alone, appears after the Page time with wormholes | pass |
 
 ## Sources checked in this pass
 

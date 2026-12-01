@@ -12,7 +12,7 @@ This door does not open on its own merits. Spacetime's dimension near Planck can
 works against the strong force:
 
 - A dimension other than 4 adds a term to every force's running that has the same form as gravity's term (c = d − 4
-  plays the role of −2f). The law's steps still compose by a ∘₁ b, and the lift is still the one-equation exponential.
+  plays the role of −2f). The operation's steps still compose by a ∘₁ b, and the lift is still the one-equation exponential.
 - The sign rule is the same as before. A force is pinned only if c has the same sign as its b (fixed point α* = 2πc/b).
 - **What quantum gravity finds is a falling dimension (toward 2).** That has gravity's sign, so it can pin
   hypercharge but never the strong force. Full d = 2 would pin hypercharge at α ≈ 3.1, 100 times too strong. With
@@ -58,7 +58,7 @@ point, which says nothing.
 ## Does it open a lead?
 
 No, not on its own merits. It closes the dimension door and makes the target sharper: to derive G's size through
-this route, something in the law would have to supply a push of about +2.1% per e-fold on antiscreening couplings
+this route, something in the axioms would have to supply a push of about +2.1% per e-fold on antiscreening couplings
 near Planck. Nothing known does that. The size of G stays traced to α_s(M_Pl) ≈ 0.019, not derived.
 
 ## Rerun

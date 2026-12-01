@@ -13,7 +13,7 @@ $$1 + k\,A \;=\; \exp\!\left(-\,\frac{k\,E\,t}{\hbar}\right),\qquad k = e^{i\the
 
 *ex1. Step 1: the standard phase S = 1 + iT on the unit circle. Step 2: the
 same point read as A, on the circle of radius 1/|k| round −1/k. Step 3: one
-tick multiplies the lift by 1 + k·a, which is the law. Step 4: the dial θ
+tick multiplies the lift by 1 + k·a, which is the operation. Step 4: the dial θ
 turns circling into spiralling. Drawn by [`explainer_figure.py`](explainer_figure.py),
 which also checks every claim on the picture.*
 
@@ -62,13 +62,13 @@ Two ticks together give
 $$(1 + k\,a)(1 + k\,b) \;=\; 1 + k\,(a \circ_k b),\qquad
 a \circ_k b \;=\; a + b + k\,a\,b.$$
 
-That is the law. So the running total is
+That is the operation. So the running total is
 
 $$A \;=\; a_1 \;\circ_k\; a_2 \;\circ_k\; \cdots \;\circ_k\; a_n,$$
 
 and multiplying the n lifts back together gives the exponential on the right
 of the equation. **The algebra is standard** (it is how exponentials multiply);
-**reading it as the law a ∘ₖ b, the one way A combines, is Brennan's.**
+**reading it as the operation a ∘ₖ b, the one way A combines, is Brennan's.**
 
 ## Step 4. The dial and the special point
 
@@ -85,7 +85,7 @@ $$A \;=\; -\frac{1}{k},\qquad\text{where}\qquad 1 + k\,A \;=\; 0.$$
 There the lift is zero, so everything multiplied onto it stays zero: it
 erases. Ordinary steps never reach it exactly. It is the centre of the Argand
 circle, which in scattering means total absorption (S = 0). It is also the
-axis the time helix winds round ([time helix](README.md#the-time-helix-drawn-as-the-laws-own-chain)).
+axis the time helix winds round ([time helix](README.md#the-time-helix-drawn-as-the-operations-own-chain)).
 
 ## The same equation in known objects only
 
@@ -100,7 +100,7 @@ With those two swaps the equation reads
 
 $$1 + i\,T \;=\; \exp\!\left(-\,\frac{i\,E\,\tau}{\hbar}\right),\qquad \tau = t\,e^{-i\varphi},$$
 
-which is the textbook time-evolution phase in rotated time. The law becomes
+which is the textbook time-evolution phase in rotated time. The operation becomes
 the ordinary rule for chaining two S-matrices,
 
 $$(1 + iT_1)(1 + iT_2) \;=\; 1 + i\,(T_1 + T_2 + i\,T_1T_2),$$
@@ -121,10 +121,10 @@ left in it is the dial k.
 | Job | What −1/k does there | Where it is tested |
 |---|---|---|
 | Arrow of time | spiralling in toward −1/k only runs one way | [sign](../4_4_2_8__sign/README.md), [record arrow](../4_4_2_6__record-arrow/README.md) |
-| Speed of light | the Doppler factors combine by the law, capped at the point | [one-equation](../README.md) |
+| Speed of light | the Doppler factors combine by the operation, capped at the point | [one-equation](../README.md) |
 | Wick switch | turning the dial θ from 90° to 0° | [one-equation](../README.md) |
 | Hawking temperature | the imaginary-time period set by the dial | [one-equation](../README.md) |
-| Decoherence | record overlaps multiply, which is the law at k = −1 | [decohere](../4_4_2_3__decohere/README.md) |
+| Decoherence | record overlaps multiply, which is the operation at k = −1 | [decohere](../4_4_2_3__decohere/README.md) |
 
 ## What still comes from outside
 
@@ -135,7 +135,7 @@ the pure numbers such as α ≈ 1/137, or the blank past the arrow needs. See
 ## Known and new
 
 - **Known:** S = e^{−iEt/ħ}, S = 1 + iT, the Argand circle, total absorption at S = 0, Wick rotation, the Hawking temperature.
-- **New here (Brennan's):** the dial k, the law a ∘ₖ b as the way A combines, and −1/k as the one point all five jobs share.
+- **New here (Brennan's):** the dial k, the operation a ∘ₖ b as the way A combines, and −1/k as the one point all five jobs share.
 
 This is not a unification of quantum mechanics and gravity. It is one
 equation that puts five known effects round a single point.

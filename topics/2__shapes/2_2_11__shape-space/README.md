@@ -1,4 +1,4 @@
-# The shape space: dimension, the law's k and roundness p
+# The shape space: dimension, the operation's k and roundness p
 
 **Tree [2.2.11-O](../../../docs/TREE.md)** · open · 2 Shapes › 2.2 Shape knobs and shape dials
 
@@ -15,14 +15,14 @@ only, 0.2 s). Pictures: `figures.py` → `figures/fig1`–`fig3`. Notation: a �
 
 1. **It is a space, and one formula fills it.** Every point (n, k, p) is the shape
    |x₁|ᵖ ∘ₖ |x₂|ᵖ ∘ₖ … ∘ₖ |xₙ|ᵖ ≤ 1. The three axes act at once, not in sequence: p is how each axis is measured
-   (roundness), k is how the axes combine (the law), n is how many there are (fig 1, fig 2).
+   (roundness), k is how the axes combine (the operation), n is how many there are (fig 1, fig 2).
 2. **The landmarks are lines running along n** (P1). The sphere is (k, p) = (0, 2); the cross-polytope is (0, 1), and
    its corner is the simplex; the cube is two whole faces of the space, k = −1 and p → ∞. On those cube faces the space
    collapses: once the axes are independent, roundness stops mattering (P4).
 3. **The two dials really are two** (P3): k and p bend the shape in different directions everywhere tried, so every
    shape in between can be reached by moving in any direction, not only along one track.
 4. **How moves compose differs by axis** (P2, P5, fig 3).
-   - **n composes by the law, exactly.** Adding a dimension is one law step on the running total:
+   - **n composes by the operation, exactly.** Adding a dimension is one law step on the running total:
      s → (1 + k·xᵖ)·s + xᵖ, which is y = mx + b with m = 1 + k·xᵖ and b = xᵖ.
    - **p composes by one fixed rule:** a p move is x → x^r at every point of the space, and r's multiply.
    - **k composes only by its endpoints.** A k move depends on where it starts, and two k moves don't commute (0.4%
@@ -31,7 +31,7 @@ only, 0.2 s). Pictures: `figures.py` → `figures/fig1`–`fig3`. Notation: a �
 5. **The sphere bound carries over.** The sphere is the one line p = 2, k = 0 (P6). On any other line of fixed p,
    fitting k to the sphere gets worse as n grows: 0% at n = 2, then 5.2%, 22% and 41% at n = 3, 10 and 100 for p = 1,
    and 2.0%, 9.0% and 24% for p = 1.5 (P7). This replaces 2.2.10's chained route: the sphere is a point of the space,
-   with the law (at k = 0) combining squares.
+   with the operation (at k = 0) combining squares.
 6. **"D" read as roundness p, not the plane law's d** (P8). The plane law (a + b + k·ab)/(1 − d·ab) gives, in 2D,
    exactly the region of k + d, so there d is the same knob as k. From 3D on it is a different way to combine axes
    (its ruler is arctan or artanh), but still never x², so it can't play roundness. If Brennan meant d, it is a fourth
@@ -39,8 +39,8 @@ only, 0.2 s). Pictures: `figures.py` → `figures/fig1`–`fig3`. Notation: a �
 
 ## How we got there
 
-**Step 1, from chain to space.** 2.2.10 ran the law's k from cube to simplex, then the power p from simplex to sphere.
-Brennan pushed back on the chaining. Putting the power inside the law (|xᵢ|ᵖ ∘ₖ …) makes both act on every shape at
+**Step 1, from chain to space.** 2.2.10 ran the operation's k from cube to simplex, then the power p from simplex to sphere.
+Brennan pushed back on the chaining. Putting the power inside the axioms (|xᵢ|ᵖ ∘ₖ …) makes both act on every shape at
 once, and the dimension count n becomes the third axis because each new axis is one more law step.
 
 **Step 2, place the landmarks** (P1, fig 1). Sampling 20,000 points in n = 2, 3 and 5 put the cross-polytope, sphere,
@@ -51,10 +51,10 @@ it is one corner of it; the regular simplex with its own symmetry is not in this
 twice. The derivatives of the ruler in k and in p are independent at every test point (P3). The weakest spot is far
 out at k = 2, p = 0.7, where the shapes are thin crosses.
 
-**Step 4, a guess that half failed.** We expected moves along k to compose by the law, since k is the law's own dial.
+**Step 4, a guess that half failed.** We expected moves along k to compose by the operation, since k is the operation's own dial.
 They don't: a k move from k to k′ is the axis map x → ((1 + kx)^λ − 1)/k′ with λ = ln(1 + k′)/ln(1 + k), which depends
-on k itself, and two such moves don't commute (P5). The law shows up on a different axis instead: n. That is the
-surprise of this round: **the law runs along the dimension axis**, not the k axis.
+on k itself, and two such moves don't commute (P5). The operation shows up on a different axis instead: n. That is the
+surprise of this round: **the operation runs along the dimension axis**, not the k axis.
 
 **Step 5, the sphere along n** (P7, fig 3). With p fixed away from 2, the best k keeps the sphere's diagonal in each
 dimension, but the 2D slice drifts off the circle, inside for p < 2 and outside for p > 2, and the drift grows with n.
@@ -75,7 +75,7 @@ along each axis composes.*
 
 ## Assumptions
 
-- Shapes are taken with |xᵢ|, so they are symmetric under sign flips; the law reads probabilities only in the corner.
+- Shapes are taken with |xᵢ|, so they are symmetric under sign flips; the operation reads probabilities only in the corner.
 - k ranges over (−1, ∞) and p over (0, ∞); k = −1 and p = ∞ are limits.
 - "No clean group along k" rests on a numeric commutator (P5) and the fact that all members of a one-parameter group
   of axis maps commute. "Sphere only at (0, 2)" uses that for n ≥ 3 a ruler that gives the sphere must be x²
@@ -86,9 +86,9 @@ along each axis composes.*
 ## Known vs new
 
 - **Known:** ℓᵖ balls; Orlicz balls (one sum, a ruler per axis); quasi-arithmetic sums; one-parameter groups commute.
-- **In the repo already:** the roundness dial p (2.3.1), face-power (2.2.4), the law's cube-to-simplex dial (2.2.10),
+- **In the repo already:** the roundness dial p (2.3.1), face-power (2.2.4), the operation's cube-to-simplex dial (2.2.10),
   the plane law (dial map, 1.1.1).
-- **New here (small):** the three-axis family with the landmarks as lines; the finding that the law composes along
+- **New here (small):** the three-axis family with the landmarks as lines; the finding that the operation composes along
   the dimension axis while k composes only by endpoints; the sphere bound along n on every fixed-p line; d equals k in
   2D for these regions.
 

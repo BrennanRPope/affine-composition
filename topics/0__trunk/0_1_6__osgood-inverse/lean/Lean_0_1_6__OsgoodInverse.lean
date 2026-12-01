@@ -81,7 +81,7 @@ theorem ric_step_circ (t h : K) (h1 : 1 - t ≠ 0) (h2 : 1 - (t + h) ≠ 0) :
     ric (t + h) - ric t = h * (1 + circ (ric t) (ric (t + h))) := by
   rw [ric_step t h h1 h2, circ_lift]; grind
 
-/-- Read in the clock coordinate, the climb is uniform: one step of the law
+/-- Read in the clock coordinate, the climb is uniform: one step of the operation
     lowers 1/(1+y) by exactly h. -/
 theorem riccati_clock_step (a b h : K) (ha : 1 + a ≠ 0) (hb : 1 + b ≠ 0)
     (hs : b - a = h * (1 + a) * (1 + b)) : 1 / (1 + b) = 1 / (1 + a) - h := by

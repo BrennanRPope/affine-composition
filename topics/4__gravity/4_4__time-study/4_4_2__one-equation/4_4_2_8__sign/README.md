@@ -12,14 +12,14 @@ Hashes: [`SHA256SUMS`](SHA256SUMS).
 
 ## The result first
 
-**They are one fact. The law with −k is exactly the law with k after flipping the sign of every step (S1), and a step is
-−E·dt/ħ, so flipping k is flipping E. Only the sign of k·E means anything.** What the law still can't supply is the physical part:
+**They are one fact. The operation with −k is exactly the operation with k after flipping the sign of every step (S1), and a step is
+−E·dt/ħ, so flipping k is flipping E. Only the sign of k·E means anything.** What the operation still can't supply is the physical part:
 the energy levels have to stop on one side (S3). Once they do, the side they stop on and the sign of k together give the arrow.
 
 1. **One sign, not two (S1).** −((−a) ∘ₖ (−b)) = a ∘₋ₖ b exactly. In the lift, flipping any two of k, E and t changes nothing.
 2. **Which pairs give an arrow (S2).** On oscillator levels (bounded below), imaginary time settles onto the ground state for
    k > 0 with E ≥ 0 (overlap 0.9999999), and identically for k < 0 with E ≤ 0. The mixed pairs blow up (gain 10¹³⁷ by τ = 8).
-3. **The real requirement (S3).** With levels running both up and down, both signs of k blow up: no arrow at all. So the law
+3. **The real requirement (S3).** With levels running both up and down, both signs of k blow up: no arrow at all. So the operation
    needs one outside fact, that energy stops on one side (stable matter). Calling that side "positive" and k "positive" is then
    one choice, not two.
 4. **The horizon agrees (S4).** With s = sign(k·κ), the light-ray coordinate falls to the horizon for s > 0 (black hole) and runs
@@ -42,13 +42,13 @@ helix run backward, round the same axis −1/k.*
 | Energy bounded below (the spectrum condition) is needed for a stable quantum theory and fixes which way imaginary time settles | known | Wightman axioms; standard |
 | Negative energy forward = positive energy backward (antiparticles) | known | Stueckelberg 1941; Feynman 1949 |
 | Black and white holes are time reverses | known | standard GR |
-| k → −k is the law's own symmetry a → −a, so the sign of k and the sign of E are one sign | **new here** (a short, exact fact about the law) | tested here; elementary, likely noted for x + y + kxy somewhere, not searched further |
+| k → −k is the operation's own symmetry a → −a, so the sign of k and the sign of E are one sign | **new here** (a short, exact fact about the operation) | tested here; elementary, likely noted for x + y + kxy somewhere, not searched further |
 
 ## Does it open a lead?
 
-**It closes a question more than it opens one.** The arrow's direction is now fully accounted for in the law's terms: one sign,
-k·E, plus one physical fact the law doesn't give, that energy stops on one side. "Why is k positive?" (from horizon-inside) and
-"why is energy bounded below?" are the same question. The law can't answer it alone; stability of matter does. The remaining
+**It closes a question more than it opens one.** The arrow's direction is now fully accounted for in the operation's terms: one sign,
+k·E, plus one physical fact the operation doesn't give, that energy stops on one side. "Why is k positive?" (from horizon-inside) and
+"why is energy bounded below?" are the same question. The operation can't answer it alone; stability of matter does. The remaining
 outside input on the one-equation page is G.
 
 Not unification.

@@ -27,7 +27,7 @@ qubit's two, and the pair that held a knot in 3D ([4.4.29.6](../4_4_29_6__tangle
 
 ## The steps (checks.py, 4 of 4, about 25 s)
 
-**The setup.** As on 4.4.29.8, but each site carries two of the law's coils, ψ₁ and ψ₂, each with its own
+**The setup.** As on 4.4.29.8, but each site carries two of the operation's coils, ψ₁ and ψ₂, each with its own
 stretchiness (stiffness λ₁ and λ₂). They share one turn on every link. A tangle turns both coils once round the
 same point. We used λ₁ = 8 (stiff) and λ₂ = ¼ (stretchy).
 
@@ -73,7 +73,7 @@ stretchy rope. H1's controls show the other two cases: both stiff fly apart, bot
 ## Negative results, kept
 
 - **Equal coils fail (H4).** One coil, or two equal ones, can't hold three like tangles apart.
-- **The inputs are three.** Two different stretchinesses and the link turns are all put in by hand. The law fixes the
+- **The inputs are three.** Two different stretchinesses and the link turns are all put in by hand. The operation fixes the
   misfit, not these.
 - **Grid-limited.** Cores sit on grid points 0.5 apart, so the favourite distance is known to about one step (3 to 4),
   and the spread to about ±0.1.
@@ -85,7 +85,7 @@ stretchy rope. H1's controls show the other two cases: both stiff fly apart, bot
 
 - **Tuned:** Two stiffness values, λ₁ = 8 (stiff) and λ₂ = ¼ (stretchy), and the link turns, all put in by hand.
 - **Against:** An electron of three tangles that holds one size from any start.
-- **Where it broke:** With equal stiffness (λ = 1) the tangles don't hold (H4); 4.4.29.15 found the law gives only one stiffness, so the pair stays borrowed.
+- **Where it broke:** With equal stiffness (λ = 1) the tangles don't hold (H4); 4.4.29.15 found the operation gives only one stiffness, so the pair stays borrowed.
 
 ## Assumptions
 

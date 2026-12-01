@@ -1,17 +1,17 @@
 /-
-  4.4.20 The grown helix: what the law says about an arrow of time, proved
+  4.4.20 The grown helix: what the operation says about an arrow of time, proved
   ========================================================================
 
   Companion: topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md and its
   checks.py, which checked these on numbers first. Core Lean 4.37.0-rc1 only (no mathlib),
   no `sorry`. Imports Base only.
 
-  The law is a ∘ₖ b = a + b + k·ab (CircleOp.circK). "Undo" of a means any a' with
+  The operation is a ∘ₖ b = a + b + k·ab (CircleOp.circK). "Undo" of a means any a' with
   a ∘ₖ a' = 0; it exists away from the wall and is unique (2 below).
 
   What is proved here (the page's H labels in brackets):
 
-    1. Undoing respects the law: the undo of a ∘ b is (undo a) ∘ (undo b), on any
+    1. Undoing respects the operation: the undo of a ∘ b is (undo a) ∘ (undo b), on any
        commutative ring and any dial [H1, one dial].
     2. The undo, when it exists, is unique.
     3. Reverse a log and undo every entry, and you get a log that folds to the undo of
@@ -27,7 +27,7 @@
        two consecutive rows the row before is fixed exactly [H10, reversible].
     6. Light cone: any write rule that builds a cell from its two neighbours and its own
        entry one row back spreads a change at most one cell per row [H10, the bound].
-       This holds for every such rule, the law's or not.
+       This holds for every such rule, the operation's or not.
     7. Every L_i(t) = f(i − t) ∘ g(i + t) is a solution: one signal moving left and one
        moving right, each at exactly one cell per row [H11, the "if" half].
 
@@ -39,7 +39,7 @@
     - The climb's arrow [H4] needs real logarithms (climb = ln|m|); the order fact it
       reduces to, "c ≥ 0 and −c ≥ 0 force c = 0", is one line and not restated.
     - Nothing here says which way is the future. That is the point: the extra bit
-      of the page's try 4 is not in the law.
+      of the page's try 4 is not in the axioms.
 -/
 import FusedAlgebra.Lean_0_1__Base
 
@@ -55,7 +55,7 @@ variable {R : Type} [CommSemiring R]
 private theorem zero_circK (k a : R) : circK k 0 a = a := by
   rw [circK_comm]; exact circK_zero k a
 
-/-- 1. Undoing respects the law: if a' undoes a and b' undoes b, then a' ∘ b' undoes a ∘ b. -/
+/-- 1. Undoing respects the operation: if a' undoes a and b' undoes b, then a' ∘ b' undoes a ∘ b. -/
 theorem undo_comp (k a a' b b' : R) (ha : circK k a a' = 0) (hb : circK k b b' = 0) :
     circK k (circK k a b) (circK k a' b') = 0 := by
   rw [circK_assoc, ← circK_assoc k b a' b', circK_comm k b a', circK_assoc k a' b b', hb,
@@ -113,7 +113,7 @@ end Law
 section Reverse
 variable {M : Type} [Semiring M]
 
-/-- Fold a log of steps by multiplication (for the law, these are the lifts 1 + k·a). -/
+/-- Fold a log of steps by multiplication (for the operation, these are the lifts 1 + k·a). -/
 def fold : List M → M
   | [] => 1
   | x :: xs => x * fold xs

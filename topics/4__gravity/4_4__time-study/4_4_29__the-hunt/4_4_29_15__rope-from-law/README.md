@@ -1,24 +1,24 @@
-# What the law gives the rope, and the coils-on-links picture
+# What the operation gives the rope, and the coils-on-links picture
 
 **Tree [4.4.29.15-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 4.5 (spin networks)
 
 > Brennan, Dec 1, 2026, 19:25: "Yes, try it" (the coils-on-links version, from a picture he made with Gemini). 19:35: "I'd like to try to encompass those in the law. and see if we can figure out a way to derive those." (the rope's hand-added pieces). 19:36: once a theorem is proved, "how can that be incorporated into the law, or should it be incorporated in the law? And I do want to be asked if it should be."
 
-**Result.** Two of the rope's three borrowed pieces come out of the law, and one does not. The **link turn** is forced as soon as each point may set its own zero of turn: that is the gauge principle, and it is proved in Lean here. The **second coil** comes from running the law on quaternions instead of complex numbers. A quaternion is exactly two of the law's coils, and a turn applied from the left turns both by the same amount: two coils with one shared turn and equal charge, which is the rope's structure. This is proved in Lean too. But the quaternion's width treats the two coils alike, so it gives them **equal stiffness**. With equal stiffness the held electron has no size of its own: it merges into one lump, or it stays wherever it started. Only the rope's two different stiffness values (one coil that pushes, one that pulls) bring it back to one size from any start. So **the stiffness pair stays borrowed**. Taken literally, the coils-on-links picture is a miss: coils on the links alone can't hold a tangle, because the flux just spreads out. The picture's other two ideas test out. The three tangles do share arms, which is their stretchy coil. And a stiff-one-way, stretchy-the-other grid splits the three colours into one plus two, so three equal colours need a grid with three equal directions.
+**Result.** Two of the rope's three borrowed pieces come out of the operation, and one does not. The **link turn** is forced as soon as each point may set its own zero of turn: that is the gauge principle, and it is proved in Lean here. The **second coil** comes from running the operation on quaternions instead of complex numbers. A quaternion is exactly two of the operation's coils, and a turn applied from the left turns both by the same amount: two coils with one shared turn and equal charge, which is the rope's structure. This is proved in Lean too. But the quaternion's width treats the two coils alike, so it gives them **equal stiffness**. With equal stiffness the held electron has no size of its own: it merges into one lump, or it stays wherever it started. Only the rope's two different stiffness values (one coil that pushes, one that pulls) bring it back to one size from any start. So **the stiffness pair stays borrowed**. Taken literally, the coils-on-links picture is a miss: coils on the links alone can't hold a tangle, because the flux just spreads out. The picture's other two ideas test out. The three tangles do share arms, which is their stretchy coil. And a stiff-one-way, stretchy-the-other grid splits the three colours into one plus two, so three equal colours need a grid with three equal directions.
 
 ![Links alone, the electron's size with and without two stiffnesses, shared arms, and the direction rule](figures/rl1_rope_from_law.png)
 
-## What is the law now, and what is still borrowed
+## What is the operation now, and what is still borrowed
 
 | Piece of the rope | Status | Where it comes from |
 |---|---|---|
-| The coil at each point (width and turn) | **law** | the law at k = i: 1 + i·a = w·e^{iθ} (4.4.28, 4.4.29.4) |
+| The coil at each point (width and turn) | **law** | the operation at k = i: 1 + i·a = w·e^{iθ} (4.4.28, 4.4.29.4) |
 | The turn on every link | **law** (local clocks, folded in Dec 1) | each point may re-zero its own turn (compose with its own unit element); then comparing neighbours needs a link element that re-zeros at both ends. Lean: `link_covariant`, `no_link_breaks`. Known: Weyl 1929, Wilson 1974. |
-| A second coil sharing that turn, with equal charge | **law** (its quaternion level, 0.4.4) | the law on quaternions; a turn from the left turns both coils alike. Lean: `left_turn_shared`, `right_turn_opposite`, `shared_turn_keeps_width`. The quaternion level is already part of the law (0.4.4); the rope uses it because one coil can't hold a knot in 3D and a pair can (4.4.29.6). Known: Hamilton 1843; Cayley–Dickson. |
-| Two different stiffness values (8 and 1/4) | **borrowed** | the quaternion's width can't tell the coils apart (Lean: `right_j_swaps`, `swap_keeps_width`), so the law gives one stiffness. C2 and C3 show the electron needs two. |
+| A second coil sharing that turn, with equal charge | **law** (its quaternion level, 0.4.4) | the operation on quaternions; a turn from the left turns both coils alike. Lean: `left_turn_shared`, `right_turn_opposite`, `shared_turn_keeps_width`. The quaternion level is already part of the operation (0.4.4); the rope uses it because one coil can't hold a knot in 3D and a pair can (4.4.29.6). Known: Hamilton 1843; Cayley–Dickson. |
+| Two different stiffness values (8 and 1/4) | **borrowed** | the quaternion's width can't tell the coils apart (Lean: `right_j_swaps`, `swap_keeps_width`), so the operation gives one stiffness. C2 and C3 show the electron needs two. |
 | The width cost's shape, (w² − 1)² | **borrowed** | the standard choice (Ginzburg–Landau). Not tested here. |
 
-A lead, untested: the dial k = i commutes with the first coil and anticommutes with the second (i·j = −j·i). So anything built from the law's own dial can tell the two coils apart, even though the quaternion's width can't. That is the one place inside the law where a stiffness split could come from.
+A lead, untested: the dial k = i commutes with the first coil and anticommutes with the second (i·j = −j·i). So anything built from the operation's own dial can tell the two coils apart, even though the quaternion's width can't. That is the one place inside the axioms where a stiffness split could come from.
 
 ## What the checks found (one-time run, saved)
 
@@ -34,17 +34,17 @@ A lead, untested: the dial k = i commutes with the first coil and anticommutes w
 
 ## What it means for the hunt
 
-- **The rope is mostly the law.** Coils, link turns and a shared second coil all come out once two things are allowed: points set their own zero of turn, and the law runs on quaternions. One thing is still hand-picked: the electron needs one coil that pushes and one that pulls, and the law doesn't say why.
+- **The rope is mostly the operation.** Coils, link turns and a shared second coil all come out once two things are allowed: points set their own zero of turn, and the operation runs on quaternions. One thing is still hand-picked: the electron needs one coil that pushes and one that pulls, and the operation doesn't say why.
 - **The picture is a lattice gauge theory.** Coils (or turns) on the links between points is how lattice gauge theory (Wilson 1974) and Penrose's spin networks are built. Our rope already carries its turn on the links. With the quaternion law, the link could carry a unit quaternion (SU(2)) instead of a plain turn. That is the spin-network and loop-quantum-gravity structure (4.5.5). It is a lead, not tested.
 - **Colour needs three equal directions.** On a square grid, any direction rule splits the three colour slots into one plus two. Three locked, equal colours need three equivalent directions: a triangular grid in 2D, or the triple helix's three strands in 3D. The 3D quark run should test exactly this.
 - **Shared arms are real but aren't colour.** The stretchy coil merges into one dip for all three tangles. 4.4.29.11 still found the odd strand's three places to be one state turned, so sharing arms doesn't make colour on its own.
 
-## Brennan's question: should any of this go into the law?
+## Brennan's question: should any of this go into the axioms?
 
 Brennan asked to be asked. These are questions for him, not changes made:
 
-1. **Points set their own zero of turn (local turns). Decided, Dec 1, 20:08: folded in.** Brennan: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process that that tends for them to be shared", then "it tends for them to be the same, not shared." So the link turn is now derived from the law (local clocks), and the law states a sync process whose form is still open. [docs/LAW.md](../../../../../docs/LAW.md) has the law as it now stands; [4.4.29.18](../4_4_29_18__clock-sync/README.md) tests the sync.
-2. ~~The law runs on quaternions.~~ Not a new fold: Brennan pointed out (20:03) that the law already runs on quaternions. The [law at levels page (0.4.4)](../../../../0__trunk/0_4_4__law-at-levels/README.md) runs it unchanged on reals, complex numbers, quaternions, matrices and tensors, and finds the half turn (spin ½) there. So the second coil follows from the law as it stands, at its quaternion level. What is still thin is the proving: Base's Lean definition is over commuting numbers, 0.4.4's quaternion results are numerical checks, and the two-coil facts here are proved with quaternions written as pairs of coils.
+1. **Points set their own zero of turn (local turns). Decided, Dec 1, 20:08: folded in.** Brennan: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process that that tends for them to be shared", then "it tends for them to be the same, not shared." So the link turn is now derived from the axioms (local clocks), and the operation states a sync process whose form is still open. [docs/AXIOMS.md](../../../../../docs/AXIOMS.md) has the operation as it now stands; [4.4.29.18](../4_4_29_18__clock-sync/README.md) tests the sync.
+2. ~~The operation runs on quaternions.~~ Not a new fold: Brennan pointed out (20:03) that the operation already runs on quaternions. The [law at levels page (0.4.4)](../../../../0__trunk/0_4_4__law-at-levels/README.md) runs it unchanged on reals, complex numbers, quaternions, matrices and tensors, and finds the half turn (spin ½) there. So the second coil follows from the axioms as it stands, at its quaternion level. What is still thin is the proving: Base's Lean definition is over commuting numbers, 0.4.4's quaternion results are numerical checks, and the two-coil facts here are proved with quaternions written as pairs of coils.
 
 ## Assumptions
 
@@ -57,7 +57,7 @@ Brennan asked to be asked. These are questions for him, not changes made:
 ## Known vs new
 
 - **Known:** the gauge principle (Weyl 1929; Yang and Mills 1954); lattice gauge theory with variables on links (Wilson 1974); quaternions as pairs of complex numbers (Hamilton 1843; Cayley–Dickson); two-component abelian Higgs models and semilocal strings (Vachaspati and Achúcarro 1991); type I attract and type II repel (Abrikosov 1957); pure compact U(1) in 2D has no stable flux lumps; spin networks (Penrose 1971).
-- **New (here):** reading the link turn and the second coil as coming from the law (local re-zeroing, and the law on quaternions), and finding that the stiffness pair is the one piece the law doesn't give. This is an organising result for the suspect, not new mathematics.
+- **New (here):** reading the link turn and the second coil as coming from the axioms (local re-zeroing, and the operation on quaternions), and finding that the stiffness pair is the one piece the operation doesn't give. This is an organising result for the suspect, not new mathematics.
 
 ## Files
 

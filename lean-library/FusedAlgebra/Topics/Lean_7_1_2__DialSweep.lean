@@ -22,7 +22,7 @@
        "U has eigenvalue −1". The pure units U² = κI give rotations (κ = −1, tangent
        addition), shears (κ = 0, plain addition) and boosts (κ = 1, velocity addition, walls
        at ±1).
-    5. A matrix weight inside the law: A ◯[K] B = A + B + AKB lifts through I + AK;
+    5. A matrix weight inside the axioms: A ◯[K] B = A + B + AKB lifts through I + AK;
        Sylvester det(I + AK) = det(I + KA); a rank-one weight leaves no corner terms.
 -/
 import FusedAlgebra.Lean_0_1__Base
@@ -133,13 +133,13 @@ theorem rotation_no_wall (a : R) :
     M2.det (M2.add M2.one (M2.smul a (unitU (-1)))) = 1 + a * a := by
   simp only [M2.det, M2.add, M2.smul, M2.one, unitU]; grind
 
-/-- κ = 0 (shears): det(I + aU) = 1, and the law is plain addition. -/
+/-- κ = 0 (shears): det(I + aU) = 1, and the operation is plain addition. -/
 theorem shear_is_add (a b : R) :
     M2.mul (M2.add M2.one (M2.smul a (unitU 0))) (M2.add M2.one (M2.smul b (unitU 0)))
       = M2.add M2.one (M2.smul (a + b) (unitU 0)) := by
   apply M2.ext' <;> simp only [M2.mul, M2.add, M2.smul, M2.one, unitU] <;> grind
 
-/-! ## 5. A matrix weight inside the law -/
+/-! ## 5. A matrix weight inside the axioms -/
 
 /-- A ◯[K] B = A + B + A·K·B. -/
 def kcirc (kk x y : M2 R) : M2 R := M2.add (M2.add x y) (M2.mul (M2.mul x kk) y)

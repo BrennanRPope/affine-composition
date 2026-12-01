@@ -10,7 +10,7 @@
      exact lens law V₁₂ = (a + b + k·ab)/(1 − q·ab) with
        k = −Z_ij(1/(E_j Z_si) + 1/(E_i Z_sj)),  q = Z_ij²/(E_i E_j Z_si Z_sj),
      proved here from the two-port equations in cleared form.
-  3. Writing k = −(A + B), q = A·B, the law factorises: 1 − A·V₁₂ = (1 − Aa)(1 − Ab)/(1 − ABab),
+  3. Writing k = −(A + B), q = A·B, the operation factorises: 1 − A·V₁₂ = (1 − Aa)(1 − Ab)/(1 − ABab),
      so T(v) = (1 − Av)/(1 − Bv) turns summation into multiplication. With q = 0 the lens law
      is the dial a + b + k·ab, the rule Hao et al. (2009) measured in CA1 pyramidal cells.
   4. Release from n sites, each with chance p, is wpow(−1).

@@ -57,14 +57,14 @@ e at the high-energy end and plain e at the low-energy end, which is two dials, 
 
 ![low-energy end](figures/h2-low-energy-end.png)
 
-The law +⁽ˢ⁾ has rate V_s(a) = (E^s)′(E^−s(a)); at s = 1 that is 1 + a. Its two ends:
+The operation +⁽ˢ⁾ has rate V_s(a) = (E^s)′(E^−s(a)); at s = 1 that is 1 + a. Its two ends:
 
 - **Finite wall** w_s = E^s(−∞) (−1 at s = 1, −0.94 at s = 1.1, −0.63 at s = 2): rate exactly 1 for every s (H8),
   because E^s = E^(s−1)∘E and E(x) + 1 = e^x.
 - **a → ∞ (low energy):** V_s(a)/a settles to 1 only at s = 1. For s < 1 it drifts to 0, for s > 1 it keeps
   growing like a log (H7, H9: at s = 1.1 still drifting 3.9% between a = 10⁴ and 10⁵).
 
-So under the law itself the ratio of the two end rates is 1 at s = 1 and not a number otherwise;
+So under the operation itself the ratio of the two end rates is 1 at s = 1 and not a number otherwise;
 it never equals 23/22. Off s = 1, G would keep creeping at low energy, against its classical constancy.
 The extra dial k in (1/k) (ka +⁽ˢ⁾ kb) multiplies both rates by k and moves the wall to w_s/k (H10),
 so it changes nothing about the ratio.

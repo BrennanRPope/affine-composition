@@ -81,7 +81,7 @@ theorem gen_sq (p q : Int) :
     M2.mul (gen p q) (gen p q) = M2.sub (M2.smul p (gen p q)) (M2.smul q M2.one) := by
   apply M2.ext' <;> simp only [M2.mul, M2.sub, M2.smul, gen, M2.one] <;> grind
 
-/-- The law is matrix multiplication up to the scale 1 − qab:
+/-- The operation is matrix multiplication up to the scale 1 − qab:
     mob a · mob b = (1 − qab)·I + (a + b + pab)·X. -/
 theorem mob_mul (p q a b : Int) :
     M2.mul (mob p q a) (mob p q b) =
@@ -135,7 +135,7 @@ theorem theta_circ (a b : Int) : tmul 1 0 (1, a) (1, b) = (1, a ◯ b) := by
 theorem theta_dual (a b : Int) : tmul 0 0 (1, a) (1, b) = (1, a + b) := by
   simp only [tmul]; ext <;> simp <;> grind
 
-/-- p = 0, q = 1: θ² = −1, the complex numbers; the law is tan addition (a + b)/(1 − ab). -/
+/-- p = 0, q = 1: θ² = −1, the complex numbers; the operation is tan addition (a + b)/(1 − ab). -/
 theorem theta_tan (a b : Int) : tmul 0 1 (1, a) (1, b) = (1 - a * b, a + b) := by
   simp only [tmul]; ext <;> simp <;> grind
 
