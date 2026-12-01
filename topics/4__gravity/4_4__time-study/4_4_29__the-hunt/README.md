@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 19:05; rewrite each session)
+## Where we are now (Dec 1, 2026, 19:20; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
@@ -44,6 +44,9 @@
 - **Quark** ([4.4.29.11](4_4_29_11__quark-colour/README.md)): an odd strand on the stretchy coil holds and always takes
   the middle of a row of three, but its three places are one state turned, so **no three colours** in a flat crowd.
   **Misses:** the uncharged odd strand splits into half-tangles; the charge comes out 5/6, not 2/3.
+- **Braid words and the happy valley** ([4.4.29.12](4_4_29_12__braid-words-and-kicks/README.md)): the held electron
+  sits in a valley whose edge is energy: no kick below it breaks it, just above it leaks out after a delay. **Misses:**
+  the figure-eight dies in the tangles' pull, closing orbits have empty words, and no topology locks the electron.
 - **Where the runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull; a pair of
   coils (one stiff, one stretchy) with link turns sizes and binds an electron with its three strands kept. Still
   missing: a field sourced by energy (gravity), colour as three places (not found in 2D), and the same in 3D.
@@ -402,6 +405,13 @@ at the same energy whichever place it started from; only the row's direction dif
 an electron, but "which strand is odd" is a free angle in 2D, not three colours. **Misses, kept:** no colour, the
 uncharged strand won't stay, and the held quark's charge is 5/6 of the electron's, not 2/3. Next: braid-word orbits.
 
+**19:06–19:20.** Brennan: braid words "to determine stable orbits of particles", then the happy valley. Run on
+[4.4.29.12](4_4_29_12__braid-words-and-kicks/README.md), with the three tangles as point bodies pulling as measured.
+The figure-eight couldn't be carried into that pull: it ran into a head-on meeting before a tenth of the way. What
+closes instead keeps the middle body in the middle, an empty word, and is unstable. The valley is real: kicks below an
+energy edge never break the electron, kicks just above let it wander for hundreds of time units and then lose a body.
+**Miss, kept:** that edge is the binding energy, not topology; the electron as three held tangles isn't locked.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -444,3 +454,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_9__solitons-and-tangles/](4_4_29_9__solitons-and-tangles/README.md): solitons and tangles (4.4.29.9)
 - [4_4_29_10__held-electron/](4_4_29_10__held-electron/README.md): a held electron (4.4.29.10)
 - [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11)
+- [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)

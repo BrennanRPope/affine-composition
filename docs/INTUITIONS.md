@@ -11,6 +11,29 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**A "happy valley": particles sit in a valley a kick can knock them out of**
+- *Context:* 18:59, on a call about using braid words for particle orbits: "with particles ... I feel like they stay in a
+  happy valley ... it would predict that ... something could knock it off of its happy valley and it would then fall
+  apart." He agreed that stable orbits are rare islands among chaotic ones, and that the lightest particles might be
+  locked in by their knot's topology.
+- *Tried:* [4.4.29.12](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_12__braid-words-and-kicks/) (5 checks): kick the held electron's three tangles at rest, 120 ways at each strength.
+- *Came out:* **held for the valley, missed for the lock.** No kick below a sharp energy edge (0.288) breaks it; just
+  above, it wanders a long time and then breaks; well above, at once. But the edge is only the binding energy, about 3%
+  of the tangles' own; nothing topological keeps the three together. Kept is the turn count, which is how the real
+  electron stays stable.
+- *Known:* break-up of bound three-body clusters after a random delay (Valtonen and Karttunen 2006); the energy edge is
+  a Hill-type bound. The reading as a particle's valley is ours.
+
+**"Use the topology that we were using for three body problem like the um words" to find stable orbits of particles**
+- *Context:* 18:56, after the quark run. The words are the braid words of 6.4.1 and 6.4.2 (Montgomery; Li and Liao),
+  which name an orbit by which body is in the middle each time the three line up.
+- *Tried:* [4.4.29.12](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_12__braid-words-and-kicks/): the three held tangles as point bodies with the measured pair pull; Newton's
+  figure-eight carried over into that pull; periodic orbits searched from Li and Liao's starts.
+- *Came out:* **miss.** The figure-eight (aBAb) dies in a head-on meeting before the tangles' pull is a tenth switched
+  on. The orbits that close never change order (empty word) and are unstable, so the words don't pick stable orbits
+  here.
+- *Known:* braid words and the figure-eight are known (Moore 1993; Chenciner and Montgomery 2000; Li and Liao 2017).
+
 **Solitons again: "just a coincidence ... or ... solitons are a pretty basic idea"**
 - *Context:* 18:18, hearing that the stretchy rope's tangles are close kin of solitons: "solitons were something that we
   had found pretty early on in our work as something that this law points to. So I'm curious if that's just a
