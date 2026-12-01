@@ -602,6 +602,7 @@ Folder: [topics/7__pure-math/](topics/7__pure-math/).
 | **7.2.7-S** | Measure and probability | [folder](topics/7__pure-math/7_2_7__measure-probability/) |
 | **7.2.8-S** | Statistics from the circle operation | [folder](topics/7__pure-math/7_2_8__statistics/) · [page](topics/7__pure-math/7_2_8__statistics/index.html) |
 | **7.2.9-S** | The jet solver: one small algebra (jets with the law as the step) and one solver for differential equations, from exponential growth to heat, wave and contest integrals; stability is the wall | [folder](topics/7__pure-math/7_2_9__jet-solver/) · [teachers' note, draft](docs/TEACHING-NOTE.md) |
+| **7.2.10-W** | The textbook side by side: 39 of Stewart's worked examples, limits to series, the textbook's method beside the law's; the law helps on 15 (mostly by giving a reason), same on 14, no help on 10 (existence, infinity, finding antiderivatives) | [folder](topics/7__pure-math/7_2_10__textbook-side-by-side/) · [teachers' note, draft](docs/TEACHING-NOTE.md) |
 
 ### 7.3 Topology and knots
 
