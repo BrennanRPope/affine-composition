@@ -8,7 +8,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
 - **39 columns** in the map: 10 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (37 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 20 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **Claims (40 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 23 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the law down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (20):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (23):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -39,7 +39,10 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C31 (branch 4): No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or …
 - C32 (branch 4): In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while …
 - C35 (branch 4): A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by …
+- C36 (branch 4): Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights …
+- C37 (branch 4): In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made …
 - C38 (branch 6): On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path …
+- C40 (branch 4): The law step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -149,8 +152,11 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C33 | worked | jets |
 | C34 | worked | jets |
 | C35 | beyond the core pieces | (none) |
+| C36 | beyond the core pieces | (none) |
+| C37 | beyond the core pieces | (none) |
 | C38 | beyond the core pieces | (none) |
 | C39 | worked | jets |
+| C40 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 
