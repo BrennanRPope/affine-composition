@@ -99,11 +99,3 @@ end Springs
 
 end ClockSync
 
-#print axioms ClockSync.relink_covariant
-#print axioms ClockSync.loop_invariant
-#print axioms ClockSync.link_syncs_away
-#print axioms ClockSync.series_springs
-#print axioms ClockSync.tidal_trace
-#print axioms ClockSync.tidal_axis_along
-#print axioms ClockSync.tidal_axis_across
-#print axioms ClockSync.schwarzschild_g00

@@ -1,6 +1,6 @@
 # Real growth curves on the growth dial: where they ride it, where they leave, and whether k turning explains it
 
-**Tree [1.2.6-S](../../../docs/TREE.md)** · solid · 1 Dials › 1.2 Homothety dial k · also at 6.8
+**Tree [1.2.6-S](../../../docs/TREE.md)** · **forced fit** · solid · 1 Dials › 1.2 Homothety dial k · also at 6.8
 
 > **Names:** some words or symbols on this page (wall, growth dial, E) also mean something else elsewhere.
 > [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) lists them.
@@ -237,6 +237,12 @@ are usually told separately:
 | 5 | Read k off Kapitza's model | k = 1 − 2x·arccot x: von Foerster's dial, made to turn (checked symbolically); both models time the turn 17–26 years late (a miss we keep) |
 | 6 | Moore's law | transistors: k = 0, no break through 2021, extra knobs only hurt (negative result kept); clock speed: leaves k = 0 after 2003, logistic best, turning dial second |
 | 7 | Can a fixed k make a ceiling? | no: a ceiling needs k without bound |
+
+## Forced fit
+
+- **Tuned:** The growth dial's k, fitted by least squares on ln N: one fixed k (k = −1.005 on population 1750 to 1960), and a turning dial whose k moves linearly in time, one more number.
+- **Against:** World population (UN estimates before 1960, the World Bank series after), and transistor count and clock speed of the best chip so far from Rupp's tables.
+- **Where it broke:** Population leaves the fixed-k curve by 1965, and fitted to the record up to 1970, 1980 or 1990 every curve that can bend misses badly, while the turning models time the turn 17 to 26 years late. For transistors the turning k hurts out of sample, and for clock speed the logistic wins once the plateau is in view.
 
 ## Assumptions
 

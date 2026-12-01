@@ -1,6 +1,6 @@
 # A held electron: can three like tangles stay close without merging?
 
-**Tree [4.4.29.10-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.10-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 18:42: "Yes, try it", to the offer to keep an electron's three tangles close without merging,
 > so colour survives. It follows the stretchy rope ([4.4.29.8](../4_4_29_8__stretchy-rope/README.md)), where the
@@ -80,6 +80,12 @@ stretchy rope. H1's controls show the other two cases: both stiff fly apart, bot
 - **Flat only, and no motion.** This is relaxation in 2D. Whether a 3D cluster of knotted lines holds the same way,
   and how it moves, is untested.
 - **Colour itself untested** (see above).
+
+## Forced fit
+
+- **Tuned:** Two stiffness values, λ₁ = 8 (stiff) and λ₂ = ¼ (stretchy), and the link turns, all put in by hand.
+- **Against:** An electron of three tangles that holds one size from any start.
+- **Where it broke:** With equal stiffness (λ = 1) the tangles don't hold (H4); 4.4.29.15 found the law gives only one stiffness, so the pair stays borrowed.
 
 ## Assumptions
 

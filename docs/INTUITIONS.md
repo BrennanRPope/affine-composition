@@ -11,16 +11,90 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**Try fits, and label them**
+- *Context:* 20:22, on a call, after a run where a piece was chosen to make a model match: "we're just trying to see
+  how things fit, not trying to fit them... Sometimes you just have to try to fit them and then see where it doesn't
+  fit", then "I want to make sure we add that kind of labeling to our repo because I feel like we've done a lot of that."
+- *Tried:* a forced-fit flag on the tree and in the claims table, each saying what was tuned, against what, and where
+  it broke; old pages audited.
+- *Came out:* 19 pages and 3 claims flagged (the hunt's borrowed stiffnesses and width costs, the frame-dragging draft's
+  hand-put pull, the G dial, the dark-energy and force-strength fits, the growth curves, the graphics fluid's
+  viscosity). Several pages checked and left unflagged, because what they borrowed was a published fit used as
+  background, not ours.
+- *Known:* the practice is standard (fitting versus prediction, held-out data); the flag is bookkeeping, not a claim.
+
+**Strings between knots ring like a guitar string**
+- *Context:* 20:18–20:20, after the Riemann zeros came up (Berry and Keating's idea that they are the energy levels of
+  some system): strings "not in loops, but... just these strings between knots, you could pluck on them... like a
+  ripple in a pond"; "I think their hunch is my hunch now because that feels correct." 20:21: "I think it's worth
+  looking at but I don't know how much I want to try to fit that model."
+- *Tried:* queued as a light look: one spacing-statistics check of the string-between-knots spectrum, reported
+  whatever class it lands in, no tuning.
+- *Came out:* pending.
+- *Known:* quantum graphs (Kottos and Smilansky 1997: generic graphs show random-matrix spacings); Berry and Keating
+  1999 (a Hamiltonian for the zeros); no claim about the Riemann hypothesis is made.
+
+**The whirl of a skipping rope**
+- *Context:* 20:15–20:17, on how a particle can carry spin without anything spinning: "pull on the center of a
+  spring... Where nothing actually rotates, it's just moving in a rotated way"; a telephone cord; "Yes, like a skipping
+  rope." Then "Okay, so let's try to incorporate that into our model then", and "I mean, only if it checks out, you know."
+- *Tried:* queued: a whirl (a circularly polarised wave on the rope) carrying angular momentum separate from twist,
+  so charge stays while spin changes; the rule-it-out test is whether it gives a half-integer spin (a 720° return).
+- *Came out:* pending.
+- *Known:* circularly polarised waves on a string carry angular momentum; the belt trick and spin ½ (Dirac).
+
+**A network of knots, not only a crowd**
+- *Context:* 20:13, after the jet idea: "i think we have not only a particle but we have a connected network... you
+  have to look at those interconnections and how those forces play with each other... let's just count two for now...
+  everything's the thread but the way it knots up in coils and supercoils... being able to look at it all in a network,
+  I think makes it different."
+- *Tried:* [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/) Z8: two knots each with its own pull through the
+  thread, and a crowd of one, two and four.
+- *Came out:* **the network view and the field view agree here.** Forces are equal and opposite, there is no
+  three-body term, and a crowd of 1, 2, 4 pulls 1×, 2×, 4×. That is what a linear net must give; a difference would need
+  the net to be nonlinear (supercoils), not yet tested.
+- *Known:* superposition in linear field theory; network (graph) and continuum views agree for linear springs.
+
+**Rates all the way up the chain**
+- *Context:* 20:08–20:11, on the clock-sync idea: "I wonder if it's even a... jet and not just one slope, but this whole
+  hyperoperations all the way up kind of idea", then "see if... treating these strings as if they're real particles
+  with all of this different derivatives all the way up the chain um, makes us get a closer view of reality."
+- *Tried:* 4.4.29.18 Z2–Z4: the sync field's rungs (the pull, then its slope, then higher).
+- *Came out:* **rung 1 is Newton (1/r²), rung 2 is tides (1/r³, stretch 2, squeeze 1, proved in Lean), rungs 3 and 4
+  add nothing new.** The law's own ladder (rate = exp(−U), from the lift) gives the second-order clock term that
+  Mercury's perihelion needs (β = 1).
+- *Known:* tidal tensors; the post-Newtonian expansion (Eddington; Will).
+
+**Distributed clocks that tend to agree, and gravity as their sync**
+- *Context:* 20:05–20:08, after the law picture: "I remember feeling strongly that there is a shared clock or a shared
+  seed at least"; "I've been thinking of this sort of like a distributed system, and those all have their own clocks";
+  "I wonder if there's a mechanism that tries to sync clocks together"; "even that sync process might be gravity at
+  work." He asked whether "the force of gravity is literally how different those clocks are", then: "no, that's not
+  right." Decided 20:08: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process
+  that that tends for them to be shared", "it tends for them to be the same, not shared." The shared seed stays an
+  intuition, not part of the law.
+- *Tried:* [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/): local clocks synced only to neighbours, against a shared clock;
+  rate sync against phase sync; the pull, tides, two knots, and the solar-system numbers.
+- *Came out:* **Newton and tides come out; light bending doesn't.** Neighbour-only sync reaches far (1/r²); a shared
+  clock screens it, which backs his no-shared-clock choice. Like clock offsets attract in proportion to their product.
+  Only rate sync makes clocks run slow near a mass; phase sync locks them all. But clocks alone leave space flat, so
+  light bends half as much as measured and Mercury moves a third as much. His correction holds: the pull isn't the clock
+  difference itself but its slope. The lead is that the slack field stretches space (γ = 1).
+- *Known:* clock synchronisation as a model of gravity has neighbours (gravitational redshift; Nordström's scalar
+  gravity, which fails light bending too; Kuramoto sync; Lamport clocks in distributed systems).
+
 **A universe of springs**
 - *Context:* 19:50, on a call, after the slack test was queued: "let's look at springs the math of springs ... I
   remember learning about that and ... some of the springs had really simple um, simple math ... let's think of our
   fabric as springs and see how that uh, plays out", the coils being ones "that have spring tension basically". On the
   same call he said gravity "requires stretchiness", and agreed ("Yeah. I think so.") that the stiff coil might carry
   twist and charge while the loose coil carries gravity, which could be why gravity is weak.
-- *Tried:* being tested with the slack test (next page in the hunt): Hooke's-law springs as the rope's fabric, whether
-  a helical spring's stretch is its wire's twist in disguise, how springs in series and parallel combine against the
-  law, and whether the pull's strength follows the loose coil's stiffness.
-- *Came out:* pending.
+- *Tried:* [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/): Hooke's-law springs as the rope's fabric, a helical
+  spring's stretch from its wire's twist, springs in series against the law, and whether the pull follows the loose
+  coil's stiffness.
+- *Came out:* **half yes.** Stretch ratios compose by the law (proved in Lean), and a helix spring's stiffness is its
+  wire's twist (Lean). A plain spring net doesn't pull at all (Eshelby). The loose coil gives a 1/r² pull only if it has
+  no spring of its own, which is borrowed; the held electron's loose coil has one, so its pull is screened.
 - *Known:* a helical spring's stiffness comes from its wire's torsion (k = G d⁴ / 8 D³ n); springs in series add as 1/k,
   in parallel as k; Kelvin's vortex atoms (1867); Sakharov's induced gravity (1967): gravity as the elasticity of the
   vacuum; Levin–Wen string-nets (2005).
@@ -33,7 +107,9 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Tried:* the slack test (queued first): a heavy knot in a net with a fixed total length of rope, how much tighter the
   net is at each distance, 1/r² in 3D or 1/r in 2D, a second knot's pull, and whether a horizon forms as it winds up.
   The rule-it-out check is a plain spring network, whose falloff isn't 1/r².
-- *Came out:* pending.
+- *Came out:* **partly.** The plain spring net fails (no pull). The loose-coil version pulls as 1/r² and its horizon
+  grows linearly with the slack drawn in (R = 0.064Q + 0.61); a spinning knot drags the net in the Lense–Thirring
+  pattern. Both need a loose coil with no spring of its own (borrowed, a forced fit).
 - *Known:* gravity as an emergent elasticity (Sakharov 1967); analogue horizons in fluids (Unruh 1981).
 
 **An image model as a brainstorm partner**
@@ -55,7 +131,8 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Tried:* [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/): local re-zeroing of the turn, the law on quaternions, and the
   electron's size with one stiffness against two.
 - *Came out:* **two of three.** The link turn and the second coil come out (seven Lean theorems); the stiffness pair
-  doesn't. Folding in local turns or quaternions was put to Brennan as a question, not done.
+  doesn't. Folding in local turns was put to Brennan as a question; he decided at 20:08 to fold it in as local clocks
+  that tend to agree (entry above); quaternions, he pointed out, were already a level of the law (0.4.4).
 - *Known:* the gauge principle (Weyl 1929); quaternions as pairs of complex numbers (Hamilton 1843; Cayley–Dickson).
 
 **Lean right away, and tests written first**

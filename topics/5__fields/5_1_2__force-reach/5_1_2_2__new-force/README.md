@@ -1,6 +1,6 @@
 # Does the theory predict a force we don't know about?
 
-**Tree [5.1.2.2-O](../../../../docs/TREE.md)** · open · 5 Fields, matter, heat, flow › 5.1 Forces and their reach
+**Tree [5.1.2.2-O](../../../../docs/TREE.md)** · **forced fit** · open · 5 Fields, matter, heat, flow › 5.1 Forces and their reach
 
 > **Names:** some words or symbols on this page (rung, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -513,3 +513,9 @@ Brennan: "Please look for a reason in our law for the electric reading and for t
 - P. G. O. Freund, M. A. Rubin, "Dynamics of dimensional reduction", Phys. Lett. B 97 (1980) 233: a field-strength flux holds a sphere (section 17; cited from memory).
 - Candelas–Weinberg's restriction to 3 + 4k dimensions: from the paper's abstract as indexed (checked Nov 29).
 - Repo pages used in section 17: time-study/one-equation (summary and plug-ins), time-study/g-weakness, and forces-as-curvature rounds 17, 18, 31, 33, 36, 37, 38, 39 and 40.
+
+## Forced fit
+
+- **Tuned:** The hidden 10-sphere's size, 32.5 Planck lengths (31 to 37 with round 39's middle stages), was fitted to measured strengths in round 38. In section 6 the circle's size is picked the same way, by the measured α (R = 23.4 Planck lengths).
+- **Against:** The measured strengths of the forces.
+- **Where it broke:** Run down to gravity's weakness, the fitted size gives α_G = 1.3e-38, 2.3 times the measured 5.9e-39, and the page says this is not a prediction since 32.5 was fitted. A quantum hold with the law's own particles puts the sphere at c = 0.11 to 0.37, below the fundamental length, far from the fitted 1.39.

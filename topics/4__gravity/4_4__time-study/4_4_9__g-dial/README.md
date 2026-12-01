@@ -1,6 +1,6 @@
 # Can the law's dials fix the entropy per area, and so G? (Nov 28, 2026)
 
-**Tree [4.4.9-X](../../../../docs/TREE.md)** · dead end, kept · 4 Gravity, spacetime, time › 4.4 The time study
+**Tree [4.4.9-X](../../../../docs/TREE.md)** · **forced fit** · dead end, kept · 4 Gravity, spacetime, time › 4.4 The time study
 
 **Not proved in Lean.** Follows `../4_4_7__einstein/`, where the chain supplied three of Jacobson's
 inputs but not η, the entropy per unit area, which sets G = 1/(4η). Brennan: "Test it", and "we can always add a dial if it
@@ -74,6 +74,12 @@ says, as log₁₀(prediction / measurement): G is fitted (0), light delay is 10
 | F6 | light delay for GRB 090510 ≈ 5 × 10⁻¹⁹ s vs ~1 s bound | pass |
 | F7 | empty-space energy 9/N Planck units, ~10¹²² too big | pass |
 | F8 | d read as curvature, at its real value, gives G ~10¹²² too big | pass |
+
+## Forced fit
+
+- **Tuned:** A new step-length dial ℓ for the chain, set so that the entropy per area η gives G = 1/(4η). It lands at ℓ = ℓ_Planck·√(N/12π), from 0.16 to 16 Planck lengths for 1 to 10,000 fields.
+- **Against:** The measured value of Newton's G. One number in, one number out, so G itself is fitted, not predicted.
+- **Where it broke:** The same fitted step predicts empty-space energy at 9/N in Planck units, about 10¹²² times what is seen. Its one clean new prediction, a light delay of about 10⁻¹⁸ s for GRB 090510 against a bound of about 1 s, is untestable for now.
 
 ## Already known vs new here
 

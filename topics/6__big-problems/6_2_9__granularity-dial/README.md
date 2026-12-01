@@ -1,6 +1,6 @@
 # The granularity dial: Navier–Stokes and the graphics fluid as one system
 
-**Tree [6.2.9-O](../../../docs/TREE.md)** · open · 6 Big open problems › 6.2 Navier–Stokes · also at 1.2 (growth dial), 4.4 (time's arrow), 5.3 (fluids)
+**Tree [6.2.9-O](../../../docs/TREE.md)** · **forced fit** · open · 6 Big open problems › 6.2 Navier–Stokes · also at 1.2 (growth dial), 4.4 (time's arrow), 5.3 (fluids)
 
 > **Names:** some words on this page (grain, wall, coherent, chart, dial) also mean something else in standard math,
 > physics or computing. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
@@ -215,6 +215,12 @@ Yakhot and Orszag 1986) and the dynamic subgrid model (Germano et al. 1991).
 scales larger than its separation: its centre of mass (the Jacobi coordinate) carries it, and the pair's inside shows up
 only as small corrections that fall off as (separation/distance)². That is the hierarchical expansion of celestial
 mechanics, known, and it is the same move as a coherent vortex seen at a coarse grain. It is not tested here.
+
+## Forced fit
+
+- **Tuned:** An effective viscosity for each graphics run, chosen as the exact solution that best matches it, which gives ν_eff − ν = C·U·h with C = 0.17 to 0.33 measured, not derived. In 2D the larger ν was picked from seven trial viscosities.
+- **Against:** The coarse graphics runs themselves: Burgers at 32 to 512 cells, and the 2D shear layer on grids from 32² to 256².
+- **Where it broke:** The textbook interpolation formula undercounts the fitted C 2 to 6 times, and the page kept the measured C without accounting for the rest. In 2D one viscosity is not enough: the energy budget asks for 1.7 to 2.4 times the viscosity the shapes pick, and even the best match leaves 11 to 14% field error.
 
 ## Assumptions
 

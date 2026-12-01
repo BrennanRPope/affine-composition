@@ -1,6 +1,6 @@
 # The dial's potential
 
-**Tree [5.5.2-S](../../../docs/TREE.md)** · solid · 5 Fields, matter, heat, flow › 5.5 Against the data
+**Tree [5.5.2-S](../../../docs/TREE.md)** · **forced fit** · solid · 5 Fields, matter, heat, flow › 5.5 Against the data
 
 Question: if the circle-operation dial k (a ∘₁ b = a + b + k·ab) behaves like a Higgs field, with a hump at k = 0 and dips at ±k0, what fixes its potential and its coupling? Approach (Brennan's): make 20 guesses, keep the closest, iterate.
 
@@ -30,3 +30,9 @@ Polish (Nov 26): `polish.py` (numpy only, 40 s CPU; output in `polish_output.txt
 - Hilltop (the sombrero): width 1.055 → 0.497, Δχ² 0.14 → 4.53, but held-out +0.56 → −14.7: fitted to BAO alone it rolls fast (w0 ≈ −0.40) and misses the supernovae by 28 in χ². Now ruled out (it was alive). Its BAO-only fit sits near the grid's lower edge (0.43 against 0.4), so a wider grid could only make that held-out score worse.
 - λ turns negative at 3.67×10¹⁰ → 3.62×10¹⁰ GeV.
 - Page rebuilt from `results.json` with `build_page.py`.
+
+## Forced fit
+
+- **Tuned:** The rolling dial's potential, an exponential in ln k, with its slope fitted to the data: best 0.82 (1σ 0.61 to 0.97). The cosine and hilltop shapes had their period and width fitted the same way.
+- **Against:** Pantheon+ supernovae and DESI DR2 BAO, where the exponential beats a cosmological constant by Δχ² ≈ 4.85 (about 2σ).
+- **Where it broke:** The exponential survives cross-validation (fit on one data set, score on the other), but the hilltop fitted to BAO alone misses the supernovae by 28 in χ² and is ruled out. The slope's closeness to the conformal value √(2/3) means nothing yet, since 14 of 43 simple values sit inside too, and the conformal reading gives γ = 5/7, which fails solar-system tests without screening.

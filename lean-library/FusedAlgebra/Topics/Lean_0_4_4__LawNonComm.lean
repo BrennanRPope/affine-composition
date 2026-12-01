@@ -107,13 +107,3 @@ theorem quat_full_turn :
   decide
 
 end CircleOp.LawNonComm
-#print axioms CircleOp.LawNonComm.lift
-#print axioms CircleOp.LawNonComm.zero_circ
-#print axioms CircleOp.LawNonComm.circ_zero
-#print axioms CircleOp.LawNonComm.order_gap
-#print axioms CircleOp.LawNonComm.assoc
-#print axioms CircleOp.LawNonComm.half_turn
-#print axioms CircleOp.LawNonComm.full_turn_home
-#print axioms CircleOp.LawNonComm.quat_order_matters
-#print axioms CircleOp.LawNonComm.quat_half_turn
-#print axioms CircleOp.LawNonComm.quat_full_turn

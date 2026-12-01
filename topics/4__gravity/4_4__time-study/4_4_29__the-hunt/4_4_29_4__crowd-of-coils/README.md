@@ -1,6 +1,6 @@
 # A crowd of coils: empty space, tangles, and the pull between them
 
-**Tree [4.4.29.4-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.4-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 16:20–16:23 (call): "see if we can have these helices creating a pressure with the crowding
 > effect"; "the way the coils fit together might describe the material"; "empty space might be just all the coils
@@ -89,6 +89,12 @@ to 0 (0.21 and 0.10 here) and recovers over a distance ξ. Doubling ξ nearly do
 - **Flat only.** The force is 1/d. A true 1/r² needs a point tangle in 3D, which a single angle can't make (in 3D its
   tangles are lines). A three-component field can (a hedgehog), but that is not the law's arrow.
 - **No pressure measured.** The outward push needs an input the law doesn't fix.
+
+## Forced fit
+
+- **Tuned:** The width cost (|u|² − 1)²/(2ξ²) in K6, put in by hand; the law gives the misfit between coils, not this term.
+- **Against:** Coils that keep width 1 far from a tangle, the standard Ginzburg–Landau choice.
+- **Where it broke:** The crowd still gives no gravity (K5, kept as a miss) and no outward pressure, which needs an input the law doesn't fix.
 
 ## Assumptions
 

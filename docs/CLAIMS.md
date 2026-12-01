@@ -92,7 +92,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C20 | theorem | 1 | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
 | C40 | theorem | 2 | ready | reframing | Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n … | C01, C02, C04 |
 | C41 | checked result | 2 | ready | reframing, bound | The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) … | C40 |
-| C43 | checked result | 2 | ready | reframing, bound | Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to … | C40 |
+| C43 | checked result | 2 | ready | reframing, bound, **forced fit** | Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to … | C40 |
 
 ### 2 · [Shapes](../topics/2__shapes/)
 
@@ -160,8 +160,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
 | C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
-| C48 | checked result | 2 | ready | reframing | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
-| C49 | checked result | 1 | ready | known, bound | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
+| C48 | checked result | 2 | ready | reframing, **forced fit** | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
+| C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
 | C57 | checked result | 1 | ready | reframing | Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve … | C48 |
 
@@ -181,6 +181,16 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C24 | checked result | 2 | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
 
 No rows yet on: 8 Applied fields.
+
+## Forced fits
+
+A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, not trying to fit them... Sometimes you just have to try to fit them and then see where it doesn't fit") is a row where a parameter, a piece or a form was chosen to match a target instead of derived from the law. It keeps its rung, but it is labelled so it is never read as a derivation, and it can't be a headline. Each says what was tuned, against what, and where it broke. Pages carry the same flag on the [tree](TREE.md).
+
+| Id | Rung | Tuned, against, where it broke |
+|---|---|---|
+| C43 | checked result | Tuned: the dial k (one fixed k, a k turning in time, and Kapitza's model) fitted to the growth record. Against: the UN and World Bank population record and Rupp's chip trend data. Where it broke: fitted to the record up to 1970, 1980 or 1990, no curve saw the turn coming, and both turning models put the turn 17 to 26 years late. |
+| C48 | checked result | Tuned: the constant C in the effective viscosity ν + C·U·h, set per run (C = 0.17 to 0.33). Against: exact Cole–Hopf solutions of Burgers' equation. Where it broke: in 2D the grain is not one viscosity; the energy budget asks 1.65 to 2.4 times the viscosity the shapes ask (C49). |
+| C49 | checked result | Tuned: a larger viscosity ν chosen so Navier–Stokes matches the graphics runs of a shear layer. Against: the graphics fluid's own runs. Where it broke: the energy budget and the shapes ask viscosities 1.65 to 2.4 times apart, so no single tuned ν fits both, and vorticity confinement fixes the energy while missing the field by 191%. |
 
 ## How to review a row
 
@@ -210,6 +220,7 @@ No rows yet on: 8 Applied fields.
 | importance | **2** unifies | joins facts known apart into one move, or marks a sharp edge of the law's reach; the rule is [IMPORTANCE.md](IMPORTANCE.md) |
 | importance | **3** core | explains something the law wasn't built for, or a real lead on a famous problem; the rule is [IMPORTANCE.md](IMPORTANCE.md) |
 | famous | a famous problem | the problem a row gives a real lead on, which lifts its score by one |
+| forced-fit | Tuned, Against, Where it broke | a parameter, piece or form chosen to match a target, not derived; see Forced fits |
 
 A check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); *by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) is the page's status on the [tree](TREE.md), which covers more than this one row.
 
@@ -677,6 +688,7 @@ Read as the slope of the e-folding time, the dial k measured on real growth turn
 - **Page:** [1.2.6-S](../topics/1__dials/1_2_6__real-growth-curves/README.md) Real growth curves on the growth dial: where they ride it, where they leave, and whether k turning explains it (write-up ready)
 - **Checks:** [`topics/1__dials/1_2_6__real-growth-curves/checks.py`](../topics/1__dials/1_2_6__real-growth-curves/checks.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_population.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_population.py) (by hand), [`topics/1__dials/1_2_6__real-growth-curves/checks_moore.py`](../topics/1__dials/1_2_6__real-growth-curves/checks_moore.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (sharp edge on real data): a turning k fits population but only ties Kapitza and foresaw nothing; answers 'does it predict?' honestly.
+- **Forced fit:** Tuned: the dial k (one fixed k, a k turning in time, and Kapitza's model) fitted to the growth record. Against: the UN and World Bank population record and Rupp's chip trend data. Where it broke: fitted to the record up to 1970, 1980 or 1990, no curve saw the turn coming, and both turning models put the turn 17 to 26 years late.
 - **Uses:** C40
 - **Sources and notes:** von Foerster, Mora and Amiot 1960 (hyperbolic population); Kapitza 1996 (Physics-Uspekhi 39, 57–71); Viboud, Simonsen and Chowell 2016 (the generalized-growth model, p = 1 − k); Moore 1965, 1975; data: UN, World Bank SP.POP.TOTL, Rupp's microprocessor trend data. New here is only the reading of k as dE/dt on real data and the score of a turning k against the known models.
 
@@ -729,6 +741,7 @@ Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burge
 - **Lean:** `GranularityDial.interp_parabola`, `GranularityDial.interp_line`, `GranularityDial.kernel_total`, `GranularityDial.kernel_mean`, `GranularityDial.kernel_spread`, `GranularityDial.retention_compose`
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
 - **Importance 2 (unifies):** Base 2 (ties Stam's graphics solver to Navier–Stokes through the fluid lens, and a number comes out: the grain's viscosity C·U·h and the wall at the pixel; the mechanism, numerical viscosity, is known). *Hinges on:* Falls to 1 if the lens reading turns out to add nothing beyond implicit large-eddy simulation's known viscosity.
+- **Forced fit:** Tuned: the constant C in the effective viscosity ν + C·U·h, set per run (C = 0.17 to 0.33). Against: exact Cole–Hopf solutions of Burgers' equation. Where it broke: in 2D the grain is not one viscosity; the energy budget asks 1.65 to 2.4 times the viscosity the shapes ask (C49).
 - **Uses:** C03, C04
 - **Sources and notes:** Stam 1999 (stable fluids); Staniforth and Côté 1991 (semi-Lagrangian damping); Hopf 1950 and Cole 1951 (Burgers); Boris et al. 1992 and Grinstein, Margolin and Rider 2007 (implicit large-eddy simulation)
 
@@ -739,6 +752,7 @@ The grain is not one viscosity in 2D: graphics runs of a shear layer match Navie
 - **Page:** [6.2.9-O](../topics/6__big-problems/6_2_9__granularity-dial/README.md) The granularity dial: Navier–Stokes and the graphics fluid as one system (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/checks.py) (CI)
 - **Importance 1 (restates):** Base 1 (a limit of one tool: no single viscosity fits a coarse 2D run, and a per-vortex push restores energy but not shape).
+- **Forced fit:** Tuned: a larger viscosity ν chosen so Navier–Stokes matches the graphics runs of a shear layer. Against: the graphics fluid's own runs. Where it broke: the energy budget and the shapes ask viscosities 1.65 to 2.4 times apart, so no single tuned ν fits both, and vorticity confinement fixes the energy while missing the field by 191%.
 - **Uses:** C48
 - **Sources and notes:** Bell, Colella and Glaz 1989 (shear layer); Fedkiw, Stam and Jensen 2001 (vorticity confinement); Forster, Nelson and Stephen 1977, Yakhot and Orszag 1986, Germano et al. 1991 (scale flow of coefficients)
 

@@ -1,6 +1,6 @@
 # Gravity from a tangle's energy: a pull that ignores sign, but no field
 
-**Tree [4.4.29.5-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.5-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 17:55: "wow. I would actually want to try all three." This is the first of the three: can a
 > tangle's energy pull everything alike, never cancelling, the way gravity does? It follows the crowd test
@@ -77,6 +77,12 @@ supply one. Three known places it could come from, none tested here:
 - **Cancels in a neutral crowd.** The thinning tracks the total turning, so +1 with −1 fades as 1/r⁴ (E4, E5).
 - **Mass without a field.** The crowd's energy is positive, but nothing in the law makes energy a source.
 - **Flat only.** As on 4.4.29.4, a single angle in 3D makes lines, not points (that is the next round, tangles in 3D).
+
+## Forced fit
+
+- **Tuned:** The width cost (|u|² − 1)²/(2ξ²), put in by hand as on 4.4.29.4.
+- **Against:** Coils that thin near a tangle and heal far away, so a tangle has a mass.
+- **Where it broke:** The mass doesn't source gravity: the pull fades about as 1/d², and a neutral pair's thinning cancels far away (E4).
 
 ## Assumptions
 

@@ -1,6 +1,6 @@
 # Why the held electron lasts, and what a decay looks like
 
-**Tree [4.4.29.14-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md)
+**Tree [4.4.29.14-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md)
 
 > Brennan, Dec 1, 2026, 19:01: "Yes." (to radioactivity as an orbit leaking out of its happy valley, the half-life set by the edge's height). 19:20: "Okay, let's ex- investigate that idea." (the electron lasts not because of a knot lock but because its charge is kept and nothing lighter carries it).
 
@@ -27,6 +27,12 @@ The rope is 4.4.29.13's suspect on the 61 x 61 grid of 4.4.29.10/11: two coils p
 - **Radioactivity has a shape.** A held cluster with more energy than its edge leaks out at a fixed rate. The half-life is set by how high the edge sits above the jiggle. Heavier tangles that share counts with lighter pieces (S3) are the unstable ones.
 - **The quark picture holds up.** Pulling half a strand out keeps costing more, so a lone odd strand can't be emitted. This is confinement-like, as in 4.4.29.11.
 - **Beta decay is missing.** One strand can't flip a single twist, because that would change a count. In the real world a W boson carries the change away. The rope has no such carrier yet, so a beta-decay analogue would need a new piece.
+
+## Forced fit
+
+- **Tuned:** The point model's pull, the Morse curve fitted on 4.4.29.12, and the held electron's chosen stiffness pair.
+- **Against:** A held electron that is the cheapest state with its counts and decays at a rate.
+- **Where it broke:** At T = 0.06 and 0.08 the half-life fit fails, because escape is no longer a rare event.
 
 ## Assumptions
 

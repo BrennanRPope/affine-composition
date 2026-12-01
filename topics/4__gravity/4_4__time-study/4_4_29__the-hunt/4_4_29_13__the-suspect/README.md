@@ -1,6 +1,6 @@
 # The suspect, defined: one object every test checks against
 
-**Tree [4.4.29.13-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md)
+**Tree [4.4.29.13-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md)
 
 > Brennan, Dec 1, 2026, 19:17: "Yes.", to writing a one-page definition of the hunt's suspect, after asking whether the object had been defined or wasn't clear enough yet. It wasn't. This page pins it down.
 
@@ -54,6 +54,12 @@
 3. **No fermions:** if no tangle needs two full turns to come back to itself.
 4. **Wrong charges:** if the charges −1, +2/3 and −1/3 can't all come out in the one crowd that holds the particles.
 5. **Not one object:** if each particle needs its own hand-picked stiffness, rather than one stiff and one stretchy coil for all.
+
+## Forced fit
+
+- **Tuned:** The second coil, the link turns and the two stiffness values, chosen, not derived from the law.
+- **Against:** One woven object that gives the held electron, its charges and its stability.
+- **Where it broke:** The woven background isn't built yet, and the page lists the open tests; 4.4.29.15 later derived the link turn and second coil, but the stiffness pair stays borrowed.
 
 ## Assumptions
 

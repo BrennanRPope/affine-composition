@@ -38,6 +38,23 @@ each page. `python3 tools/tree.py` checks that the registry, the folders, the pa
 | **S** solid | settled: proved in Lean or checked by a framework check, with the geometric underpinning sure | 193 |
 | **X** dead end, kept | the road stops here; the page stays because it marks a bound of the law | 16 |
 
+### The forced-fit flag (F)
+
+Brennan, Dec 1, 2026: "we're just trying to see how things fit, not trying to fit them... Sometimes you just have to
+try to fit them and then see where it doesn't fit." So a forced fit is allowed, and it is labelled so it is never
+mistaken for a result. A page is a **forced fit** when a parameter, a piece or a form on it was chosen to match a target
+(tuned, fitted to data, set to match, or put in by hand to make the model work) instead of derived from the law. The
+flag sits beside the status mark, not in place of it: a page can be O and a forced fit. A flagged page
+
+- is marked F in the `fit` column of [TREE.tsv](TREE.tsv);
+- says `· **forced fit**` in its tree header, right after the code;
+- has a `## Forced fit` section with three lines: **Tuned** (what was chosen), **Against** (the target),
+  **Where it broke** (where the fit fails, kept per the keep rule).
+
+`python3 tools/tree.py` checks all three. Textbook inputs that known physics also puts in by hand, written up as
+background, are not our forced fits. The claims table has the same flag in its `forced-fit` column
+([CLAIMS.md](CLAIMS.md)), and the borrowed pieces of the law itself are listed in [LAW.md](LAW.md).
+
 The work runs W → O, S or X, and an S or X can go back to O when a lead reopens. Whether a result is known math or new
 is a separate question, answered in each page's "Known vs new" section: a page can be S and wholly known (the gallery,
 0.5).

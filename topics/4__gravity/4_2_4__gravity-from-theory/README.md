@@ -1,6 +1,6 @@
 # Gravity from the theory: frame dragging and the inverse-square law (Nov 25, 2026)
 
-**Tree [4.2.4-O](../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.2 Curved space and general relativity
+**Tree [4.2.4-O](../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.2 Curved space and general relativity
 
 > **Names:** some words or symbols on this page (⊕, mult-add, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
@@ -236,6 +236,12 @@ bodies (Maxwell 1875, Poincaré 1908); no shielding is seen. Not followed.
    a reason for velocities to move on dial lines.
 3. **Frame dragging from Newton + the boost dial.** Done: it comes out, with the right numbers, and the 1/c² is the
    dial. Not new physics, but it removes the last precession that needed general relativity as input.
+
+## Forced fit
+
+- **Tuned:** Newton's static pull U = GM/r, put in by hand and then boosted by the dial; the law itself gives no static pull (docs/LAW.md lists it as borrowed).
+- **Against:** Newton's gravity, so that the boosted pull can be compared with frame dragging.
+- **Where it broke:** No break recorded on this page; the frame-dragging numbers are outputs once U is given. Attempts to supply U from the law since then need borrowed pieces of their own: a loose coil with no spring (4.4.29.16) or masses that all slow their clocks alike, which leaves light bending at half the measured value (4.4.29.18).
 
 ## What's still put in by hand
 

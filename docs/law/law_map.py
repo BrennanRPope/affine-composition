@@ -1,0 +1,41 @@
+"""Draws docs/law/law_map.png: the law at the centre, what is proved from it in Lean, what is derived but only
+checked numerically, and, outside, what is borrowed (added by hand), open, or ruled out. Rerun after any change
+to docs/LAW.md's lists."""
+import matplotlib; matplotlib.use('Agg')
+import matplotlib.pyplot as plt, numpy as np
+from matplotlib.patches import Circle, Wedge
+rings=[  # (inner radius, outer radius, colour, label, items)
+ (1.6,4.0,'#2a9d6f','proved in Lean',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
+ (4.0,6.0,'#3d7cc9','derived, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','graphics fluid = NS (C48)']),
+]
+outer=[('#e08a1e','borrowed',['two stiffnesses (8, 1/4)','width cost (w² − 1)²','loose coil with\nno own spring','three space\ndimensions','the sizes ħ and G (C53)','masses slow\nclocks alike']),
+       ('#8a5cc2','open, asked',['space stretches\nwith clocks (γ = 1)?','sync form:\nrates or phases?','append-only log (C25)','Kerr from a shift (C26)']),
+       ('#c94a4a','ruled out',['the law braids (C67)','coils on links alone','plain spring net pulls','halving by iteration (C20)','a shared clock\n(screens)','clocks alone\nas gravity (γ = 0)'])]
+fig,ax=plt.subplots(figsize=(14,14)); ax.set_aspect('equal'); ax.axis('off'); ax.set_xlim(-9.6,9.6); ax.set_ylim(-9.9,10.0)
+ax.add_patch(Circle((0,0),1.6,color='#1f2a36'))
+ax.text(0,0.55,'a ∘ₖ b =\na + b + k·ab',ha='center',va='center',color='white',fontsize=12.5,weight='bold')
+ax.text(0,-0.25,'1 + k(a∘b) =\n(1+ka)(1+kb)',ha='center',va='center',color='#cfd8e3',fontsize=9.5)
+ax.text(0,-0.95,'own clock at each point,\nclocks tend to agree',ha='center',va='center',color='#9fe0c4',fontsize=8)
+for r0,r1,col,lab,items in rings:
+    ax.add_patch(Wedge((0,0),r1,0,360,width=r1-r0,color=col,alpha=0.18))
+    ax.add_patch(Circle((0,0),r1,fill=False,color=col,lw=1.5))
+    n=len(items)
+    for i,t in enumerate(items):
+        a=np.pi/2-2*np.pi*(i+0.5)/n; rr=(r0+r1)/2+(0.25 if r0>1.6 else 0.15)
+        x,y=rr*np.cos(a),rr*np.sin(a); rot=np.degrees(a)-90 if y<0 else np.degrees(a)-90+180
+        rot=(np.degrees(a)+90)%180-90 if False else 0
+        ax.text(x,y,t if '\n' in t else t.replace(' (','\n('),ha='center',va='center',fontsize=9.5,color='#1f2a36',wrap=True)
+# outer marks as three arcs of boxes
+angles={'borrowed':(165,15),'open, asked':(-10,-82),'ruled out':(-98,-178)}
+for col,lab,items in outer:
+    a0,a1=angles[lab]; n=len(items)
+    ax.add_patch(Wedge((0,0),6.2,min(a0,a1),max(a0,a1),width=0.12,color=col))
+    for i,t in enumerate(items):
+        a=np.radians(a0+(a1-a0)*(i+0.5)/n); x,y=7.6*np.cos(a),7.6*np.sin(a)
+        ax.text(x,y,t,ha='center',va='center',fontsize=9,color='#1f2a36',bbox=dict(boxstyle='round,pad=0.35',fc='white',ec=col,lw=1.6))
+    am=np.radians((a0+a1)/2); ax.text(9.2*np.cos(am),9.2*np.sin(am),lab,ha='center',va='center',fontsize=12,color=col,weight='bold')
+for r0,r1,col,lab,items in rings:
+    pass
+ax.text(0,-9.75,'Green: proved in Lean from the law.   Blue: derived, checked numerically.   Orange: added by hand (borrowed).   Purple: open, waiting.   Red: tried and ruled out.',ha='center',fontsize=9.5,color='#44505c')
+ax.text(0,9.75,'What is in the law, and what is not (Dec 1, 2026)',ha='center',fontsize=15,weight='bold',color='#1f2a36')
+plt.savefig('law_map.png',dpi=110,bbox_inches='tight',facecolor='white')

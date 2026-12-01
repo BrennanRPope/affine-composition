@@ -1,0 +1,125 @@
+# The law: what is in it, and what is not
+
+Read this before proposing any addition to the law, and update it in the same push as any fold Brennan approves
+(Brennan, Dec 1, 2026: "a picture of the law that every new thread can refer to. So it doesn't lose track of what's
+all in the law versus what's not in the law").
+
+![The law at the centre; proved in Lean; derived numerically; borrowed, open and ruled out outside](law/law_map.png)
+
+*The picture: the law sits at the centre. The green ring is what is proved from it in Lean. The blue ring is derived
+from it but only checked numerically. Outside the rings: orange is added by hand (borrowed), purple is open and
+waiting on Brennan, red was tried and ruled out. Redraw with `python3 docs/law/law_map.py`.*
+
+## 1. The law as written
+
+**a ∘ₖ b = a + b + k·a·b**, with the lift **1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b)**: the slopes m = 1 + k·a multiply.
+The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05).
+
+- **Local clocks that tend to agree** (folded in Dec 1, 2026, 20:08, on Brennan's yes). His words: "let's move it
+  to local uh, local turns. And no shared clocks. But a synchronization process that that tends for them to be
+  shared", then "I mean, it, te- it, it, it tends for them to be the same, not shared." So each point carries its own
+  clock (its own zero of turn), there is no shared clock, and a sync process pulls neighbouring clocks toward the
+  same value. Lean makes the assumption explicit as `ClockSync.LocalClocks`. The sync process's form (a soft sync of
+  rates, or Kuramoto-style phase sync) is part of the law's stated content but still open; 4.4.29.18 found that only
+  a rate sync gives clocks that run slow near a mass.
+- **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
+  and clocks tend to agree with their neighbours. Nothing else is assumed: no length unit, no number of dimensions,
+  no time direction, no shared clock.
+- **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
+  complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
+  k·(ab − ba). The half turn (spin ½) falls out at the quaternion and 2×2 levels. Octonions keep only a weaker
+  grouping; sedenions lose it. *Today's lesson:* the quaternion level was already in the law (Brennan's catch, Dec 1),
+  so anything built from quaternions follows from the law as it stands.
+- **Lean:** Base (`CircleOp.circK`) proves the core over commuting numbers. `CircleOp.LawNonComm` proves the same
+  core where order matters (any ring, the dial a plain number): `lift`, `assoc`, `zero_circ`, `circ_zero`,
+  `order_gap`, `half_turn`, `full_turn_home`, and on actual quaternions `quat_half_turn`, `quat_full_turn`,
+  `quat_order_matters`.
+
+## 2. Derived and proved in Lean
+
+| What | Claim | Lean | Page |
+|---|---|---|---|
+| Identity 0, commutative and associative (commuting levels) | C01 | `CircleOp.circK_comm`, `circK_assoc`, `circK_zero` | [0.1](../topics/0__trunk/) |
+| The lift: slopes multiply | C02 | `CircleOp.circK_lift` | 0.1 |
+| One curved dial and one flat one, up to scale | C03 | `circK_weight_zero`, `circK_scale` | 0.1 |
+| The wall −1/k absorbs everything | C04 | `circK_wall`, `no_circInv_at_wall` | 0.1 |
+| Elements are lines y = mx + b; order gap across dials | C05, C06 | `SlopeIntercept.lawMap_comp`, `order_gap_dials` | [0.7](../topics/0__trunk/0_7__slope-intercept/) |
+| The core where order matters; the half turn on quaternions | (0.4.4) | `CircleOp.LawNonComm.*` | [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) |
+| Velocity addition is the law | C10 | `Relativity.dop_vel` | see CLAIMS.md |
+| The law alone gives no arrow of time | C27 | `GrownHelix.undo_comp` | [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/) |
+| The self-writing log reads back, erases nothing | C28, C29 | `GrownHelix.writes_mirror`, `WrittenEdge.write_reads_back` | 4.4.20, 4.4.21 |
+| The jet: rates on one step combine by the law | C33 | `JetSolver.sample_hom` | 7.2.9 |
+| The link turn (from local clocks, now part of the law) and the second coil (quaternion level) | (4.4.29.15) | `RopeFromLaw.link_covariant`, `ClockSync.relink_covariant`, `left_turn_shared`, `shared_turn_keeps_width` | [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md) |
+| Syncing removes every clock offset except turns held around a loop; free links make sync springs in series, K·s/(K + s) | (4.4.29.18) | `ClockSync.loop_invariant`, `link_syncs_away`, `series_springs` | [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md) |
+| A 1/r field's slope of the slope is tidal (trace zero; stretch 2, squeeze 1) | (4.4.29.18) | `ClockSync.tidal_trace`, `tidal_axis_along`, `tidal_axis_across` | 4.4.29.18 |
+| Kept turn counts; the cheapest state with its counts can't decay | (4.4.29.14) | `KeptTurns.total_append`, `cheapest_cannot_decay` | 4.4.29.14 |
+| Strains compose by the law (stretch ratios multiply) | (4.4.29.16) | `Springs.stretches_compose` | 4.4.29.16 |
+
+The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](../lean-library/THEOREMS.md).
+
+## 3. Derived, checked numerically only
+
+| What | Claim | Page |
+|---|---|---|
+| Runs unchanged on matrices, number systems, tensors; every signature allowed | C23 | 0.4.4 |
+| One complex dial is exactly one time and three space directions | C47 | 4.5.5.1 |
+| Feynman's path weight is the law at k = i | C61 | 4.4.28 |
+| Penrose's spin-network chances from the law | C44 | 4.5.5 |
+| Collapse fits the log only as bookkeeping | C60 | 4.4.28 |
+| Stam's graphics fluid is Navier–Stokes with a grain | C48 | 6.2.9 |
+| Frame dragging from the dial's boost of a static pull (Lense–Thirring, Gravity Probe B) | (4.2.4, draft) | [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) |
+| A 1/r² pull from the loose coil's width, if it has no spring of its own; a dragging pattern matching Lense–Thirring | (4.4.29.16) | [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md) |
+| The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
+
+## 4. Borrowed (added by hand), with how each might be derived
+
+Every piece here is a **forced fit** wherever it is used: chosen to make a model match a target, not derived. Pages that
+use one are flagged on the tree ([TREE.md](TREE.md), the forced-fit flag), each saying what was tuned, against what, and
+where it broke; claims carry the same flag in the claims table's `forced-fit` column. In the hunt that is 4.4.29.4 to
+4.4.29.14, 4.4.29.16 and 4.4.29.18; outside it, see `python3 tools/tree.py`'s count and the `fit` column of TREE.tsv.
+
+- **The rope's two stiffnesses (8 and 1/4).** The law gives one (4.4.29.15). *Might come from:* the dial k = i
+  commutes with one coil and anticommutes with the other; or a coil spring's stretch from its wire's twist (4.4.29.16).
+- **The width cost's shape (w² − 1)².** Standard Ginzburg–Landau choice. *Might come from:* the lift's own size
+  |1 + k·a|², untested.
+- **A loose coil with no spring of its own** (needed for a long-range 1/r² pull, 4.4.29.16). The held electron's
+  loose coil has one (λ = 1/4), so its pull is screened. *Might come from:* a separate, massless mode of the rope
+  (untested).
+- **Three space dimensions.** The law adds none (4.2.4, C46). *Might come from:* one complex dial = 1 + 3 (C47).
+- **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
+- **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
+  or the sync pull of local clocks (4.4.29.18).
+- **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
+  offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
+
+## 5. Open questions
+
+- **Local turns: decided** (Dec 1, 20:08): folded in as local clocks with no shared clock and a sync that tends to
+  make them the same (section 1). Brennan's earlier intuition of a shared seed is recorded in docs/INTUITIONS.md,
+  not in the law.
+- **The sync process's form:** a soft sync of rates or Kuramoto-style phase sync? 4.4.29.18: phase sync locks every
+  clock to one rate, so no clock runs slow; rate sync gives time dilation. Not decided.
+- **Space stretching with the clocks (γ = 1).** A clock field alone leaves space flat and fails light bending and
+  Mercury (4.4.29.18). Does the slack field supply the stretch? Untested.
+- Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
+
+## 6. Ruled out (results that bound the law)
+
+- The law cannot braid three strands (C67).
+- A dial varying only by place can't give non-constant curvature in 3D or 4D (C13).
+- No derivative rung composes by a power law under boosts (C31).
+- The law halves the power set by joining, never by iteration (C20).
+- A dial that pushes back gives time no direction (C35).
+- Coils on links alone can't hold a tangle; one stiffness gives the electron no size (4.4.29.15).
+- A plain spring net, with knots that draw in slack, doesn't pull a second knot (4.4.29.16; Eshelby 1956).
+- A shared clock (every clock pulled toward one absolute rate) screens the sync pull to a short range (4.4.29.18).
+- Clocks alone as gravity: a clock field leaves space flat, so light bends half as much as measured (4.4.29.18;
+  Nordström's scalar gravity fails the same way).
+
+## How to use this page
+
+- Before proposing that something be "folded into the law", find it here. If it is already in sections 1 to 3, it
+  follows from the law as it stands: say so, don't offer a fold.
+- A fold happens only on Brennan's yes. In the same push, move the item into section 1, 2 or 3, update the picture,
+  and note the date.
+- New borrowed pieces go in section 4 with one line on how they might be derived.

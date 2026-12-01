@@ -1,6 +1,6 @@
 # Solitons and tangles: are the old solitons the untangled case of the coil tangles?
 
-**Tree [4.4.29.9-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 5.4 (waves and solitons)
+**Tree [4.4.29.9-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 5.4 (waves and solitons)
 
 > Brennan, Dec 1, 2026, 18:18: "Yeah, let's check it." His question: "solitons were something that we had found pretty
 > early on in our work as something that this law points to. So I'm curious if that's just a coincidence that we're
@@ -91,6 +91,12 @@ Two known facts explain it.
 - **Part of the link is generic.** KdV and the cube formula show up in many media, so seeing them again is weak
   evidence for anything special about the law.
 - **The counter's early miscount** in D5.
+
+## Forced fit
+
+- **Tuned:** The motion, the Gross–Pitaevskii equation with μ, put in by hand; the law fixes the rope's cost, not how it moves.
+- **Against:** Tangles that move and break up like known solitons.
+- **Where it broke:** The tangle counter isn't exact while the stripes break (5 against 8 at t = 20), kept as a miss.
 
 ## Assumptions
 

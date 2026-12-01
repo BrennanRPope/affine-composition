@@ -10,7 +10,10 @@ docs/TREE.tsv is the registry: one row per page with its code, status mark, fold
   - every folder under topics/ that starts with a code is in the registry;
   - each page README that has a tree header (**Tree [3.3.1-O](...)**) agrees with the registry,
     and every README of a registered page has one;
-  - every Lean file named Lean_<code>__<Name>.lean carries a code that exists.
+  - every Lean file named Lean_<code>__<Name>.lean carries a code that exists;
+  - a page marked F in the "fit" column (a forced fit, Brennan, Dec 1, 2026) says "**forced fit**" in its
+    tree header and has a "## Forced fit" section (what was tuned, against what, where it broke), and a page
+    whose header says forced fit is marked F.
 Usage: python3 tools/tree.py
 """
 import csv, os, re, sys
@@ -66,6 +69,18 @@ def main():
             errs.append(f"{p}/README.md: no tree header (**Tree [{r['code']}-{r['status']}](...)**)")
         elif (m.group(1), m.group(2)) != (r["code"], r["status"]):
             errs.append(f"{p}/README.md: header says {m.group(1)}-{m.group(2)}, registry says {r['code']}-{r['status']}")
+        text = readme.read_text(encoding="utf-8", errors="replace")
+        hline = next((l for l in text[:4000].splitlines() if l.startswith("**Tree [")), "")
+        forced = (r.get("fit") or "").strip()
+        if forced not in ("", "F"):
+            errs.append(f"{r['code']}: fit must be F or empty, not {forced!r}")
+        if forced == "F":
+            if "**forced fit**" not in hline:
+                errs.append(f"{p}/README.md: marked F (forced fit) but its tree header doesn't say **forced fit**")
+            if not re.search(r"^## Forced fit\b", text, re.M):
+                errs.append(f"{p}/README.md: marked F (forced fit) but has no '## Forced fit' section")
+        elif "**forced fit**" in hline:
+            errs.append(f"{p}/README.md: header says forced fit, but docs/TREE.tsv doesn't mark it F")
     for base in ("topics", "lean-library"):
         for f in sorted((ROOT / base).rglob("Lean_*.lean")):
             m = LEAN.match(f.name)
@@ -76,7 +91,8 @@ def main():
             if c not in codes and c not in lines:
                 errs.append(f"{f.relative_to(ROOT)}: code {c} is not in the tree")
     marks = {k: sum(1 for r in rows if r["status"] == k) for k in "WOSX"}
-    print(f"{len(rows)} pages in the tree: " + ", ".join(f"{v} {k}" for k, v in marks.items()))
+    nf = sum(1 for r in rows if (r.get("fit") or "").strip() == "F")
+    print(f"{len(rows)} pages in the tree: " + ", ".join(f"{v} {k}" for k, v in marks.items()) + f"; {nf} forced fits (F)")
     for e in errs:
         print("ERROR", e)
     sys.exit(1 if errs else 0)

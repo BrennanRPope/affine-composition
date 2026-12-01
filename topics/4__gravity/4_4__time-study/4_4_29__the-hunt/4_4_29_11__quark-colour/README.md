@@ -1,6 +1,6 @@
 # A quark: does its odd strand keep its place among held tangles?
 
-**Tree [4.4.29.11-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.11-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 18:56: "Yes, try a quark".
 
@@ -24,6 +24,12 @@ We tried three odd strands (checks Q1–Q4, about 25 s).
 ## Where this leaves the hunt
 
 The crowd does tell a quark from an electron: the odd strand has an identity and a definite place, the middle. What it lacks is a reason to prefer one of three places, which is what colour needs. In a flat (2D) crowd the row can point any way, so "which one is odd" becomes a continuous angle rather than three choices. That matches 4.4.29.3's "colour is a turn" only loosely. Two things could change it, neither tried here: a third dimension, where a row of three could lock to the three helix strands; or a crowd where the rope's charge is shared so an uncharged strand can stay (needed for 2/3).
+
+## Forced fit
+
+- **Tuned:** The held electron's chosen stiffness pair and link turns, with the odd strand's turns picked to stand for a quark.
+- **Against:** A quark with charge 2/3 of the electron's and three colours.
+- **Where it broke:** The faithful strand (1, −1) splits (Q1), a stiff-only strand comes apart (Q2), and the charge comes out 5/6, not 2/3 (Q4).
 
 ## Assumptions
 

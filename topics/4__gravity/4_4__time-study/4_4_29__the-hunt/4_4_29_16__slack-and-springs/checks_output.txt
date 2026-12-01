@@ -1,0 +1,14 @@
+K1a: FAIL  one knot: the net is drawn in as u_r = A r + B/r with B = -0.0183, A = 5.65e-06 (the held edge), misfit 0.076: 2D elasticity, u ~ 1/r
+K1b: PASS  radial strands tighten as r^-1.88 (elasticity: r^-2)
+K1c: PASS  two knots: interaction [0.0047, 0.0012, 0.0006, 0.0005, 0.0004, 0.0004] x E1 at d=[4, 6, 8, 10, 12, 14]; a 2D pull would grow as log d. The plain spring net does not pull (Eshelby: point dilatations in an isotropic solid do not interact)
+  K1 took 6.6s
+K2a: PASS  no own spring (k0 = 0): the dip is a/r + b (Laplace in 3D, b from the held box edge), a = 1.84, misfit 0.002; capacitance C0 = 22.57, a*4pi/C0 = 1.02
+K2b: PASS  two knots both pinned to width zero attract: E_int = -A/d + c (energy 1/d, so force 1/d^2), A = 28.80 against C0^2/(4 pi) = 40.52, misfit 0.017
+K2c: PASS  pull scales as the product of dip depths (half-depth knot: 0.480 of the full pull); a knot pushing the width UP would repel (3.464 > 0). Tangles always pull the width down to zero, so every pair attracts
+K2d: PASS  giving the coil its own Hooke spring k0 screens the pull: E(14)/E(6) = 0.381 (k0=0), 0.225 (0.01), 0.082 (0.05); range ~ 1/sqrt(k0) (Yukawa). Long range needs the loose coil to have no spring of its own
+  K2 took 34.6s
+K3: PASS  a knot that keeps winding: the fully drawn region (width zero) grows in step with the slack it holds, R = 0.0641 Q + 0.61, misfit 0.083 (continuum R = Q/4pi, slope 0.0796); linear in the slack, as a horizon is linear in mass (r_s = 2GM/c^2)
+  K3 took 37.5s
+K4: PASS  in the rope, the loose coil's dip reaches further when it is softer: decay length 1.75 at lambda=1/4 (the held electron's value), 3.19 at 1/16. The electron's loose coil is a screened spring: short range, as 4.4.29.5 found
+K5: PASS  a twisted knot in a 3D spring net drags the net around it: the local turn falls as r^-3.03 on the axis, the equator turns the other way at -0.58 of the axis value, 45 degrees at 0.24; the Lense-Thirring pattern 3(J.r)r - J gives r^-3, -0.50, +0.25. Doubling the twist doubles the drag (2.000)
+9/10 passed in 49 s

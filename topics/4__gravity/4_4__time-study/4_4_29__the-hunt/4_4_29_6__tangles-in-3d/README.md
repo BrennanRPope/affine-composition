@@ -1,6 +1,6 @@
 # Tangles in 3D: one coil can't hold a knot, two coils can
 
-**Tree [4.4.29.6-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.6-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 17:55: "wow. I would actually want to try all three." This is the second: in 3D, do the law's
 > coils make knotted tangles, and where must strands pass through each other? It follows his hunch "I'm wondering if
@@ -75,6 +75,12 @@ that sets a size, and the law doesn't supply one.
   reconnecting (Kleckner and Irvine 2013), so evolving in time probably wouldn't change T2.
 - **The trefoil was tried and not scored.** A trefoil tangle stayed one loop and shrank away. We had no clean knot
   measure for a shrinking voxel line, so we don't say whether it untied first.
+
+## Forced fit
+
+- **Tuned:** The width cost, put in by hand, and a second coil so the pair can hold a knot in 3D.
+- **Against:** A knot that holds in three dimensions.
+- **Where it broke:** The knot has no size of its own and shrinks to a point (T5, Derrick's theorem); a size needs a four-derivative term the law doesn't supply.
 
 ## Assumptions
 

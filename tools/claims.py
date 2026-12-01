@@ -226,6 +226,11 @@ def validate(rows, theorems, tree, branches):
                 errors.append(f"{cid}: uses {d}, which is a position, not a claim")
             if d in opens and cid not in opens:
                 errors.append(f"{cid}: uses {d}, which is open; only another open row may use one")
+        ff = (r.get("forced-fit") or "").strip()
+        if ff and not re.fullmatch(r"Tuned: .+ Against: .+ Where it broke: .+", ff):
+            errors.append(f"{cid}: forced-fit must read 'Tuned: ... Against: ... Where it broke: ...' or be empty")
+        if ff and r.get("headline") == "yes":
+            errors.append(f"{cid}: a forced fit can't be a headline")
         imp = r.get("importance", "")
         if imp not in IMPORTANCE:
             errors.append(f"{cid}: importance must be 0, 1, 2 or 3 (docs/IMPORTANCE.md)")
@@ -308,6 +313,8 @@ def render(all_rows, tree, framework, branches):
         if r["importance-hinges"].strip():
             imp += f" *Hinges on:* {r['importance-hinges']}"
         lines.append(imp)
+        if (r.get("forced-fit") or "").strip():
+            lines.append(f"- **Forced fit:** {r['forced-fit']}")
         if r["depends"].split():
             lines.append(f"- **Uses:** {', '.join(r['depends'].split())}")
         if r["sources"].strip():
@@ -404,13 +411,27 @@ def render(all_rows, tree, framework, branches):
         out.append(f"### {code} · [{name}](../topics/{folder}/)\n")
         out.append("| Id | Rung | Importance | Write-up | Novelty | Claim | Uses |\n|---|---|---|---|---|---|---|")
         for r in here:
-            nov = r["novelty"] + (", bound" if r["kind"] == "bound" else "")
+            nov = r["novelty"] + (", bound" if r["kind"] == "bound" else "") + (", **forced fit**" if (r.get("forced-fit") or "").strip() else "")
             out.append(f"| {r['id']} | {tier(r)} | {r['importance']} | {r['write-up']} | {nov} | {cell(short(r['claim'], 120))} | "
                        f"{', '.join(r['depends'].split()) or '–'} |")
         out.append("")
     empty = [f"{c} {n}" for c, n in branches.items() if not any(r["branch"] == c for r in all_rows)]
     if empty:
         out.append(f"No rows yet on: {', '.join(empty)}.\n")
+    forced = [r for r in all_rows if (r.get("forced-fit") or "").strip()]
+    out.append("## Forced fits\n")
+    out.append(
+        "A forced fit (Brennan, Dec 1, 2026: \"we're just trying to see how things fit, not trying to fit them... "
+        "Sometimes you just have to try to fit them and then see where it doesn't fit\") is a row where a parameter, a "
+        "piece or a form was chosen to match a target instead of derived from the law. It keeps its rung, but it is "
+        "labelled so it is never read as a derivation, and it can't be a headline. Each says what was tuned, against "
+        "what, and where it broke. Pages carry the same flag on the [tree](TREE.md).\n"
+    )
+    if forced:
+        out.append("| Id | Rung | Tuned, against, where it broke |\n|---|---|---|")
+        for r in forced:
+            out.append(f"| {r['id']} | {tier(r)} | {cell(r['forced-fit'])} |")
+        out.append("")
     out.append("## How to review a row\n")
     out.append(
         "1. Read the one sentence, then the Lean statement it names (the names are in "
@@ -436,6 +457,7 @@ def render(all_rows, tree, framework, branches):
     for k, (name, v) in IMPORTANCE.items():
         out.append(f"| importance | **{k}** {name} | {v}; the rule is [IMPORTANCE.md](IMPORTANCE.md) |")
     out.append("| famous | a famous problem | the problem a row gives a real lead on, which lifts its score by one |")
+    out.append("| forced-fit | Tuned, Against, Where it broke | a parameter, piece or form chosen to match a target, not derived; see Forced fits |")
     out.append(
         "\nA check marked *CI* runs on every push (it is in [checks_framework.txt](../tools/checks_framework.txt)); "
         "*by hand* means it runs in the research checks, started from the Actions tab. The page's mark (W, O, S, X) "

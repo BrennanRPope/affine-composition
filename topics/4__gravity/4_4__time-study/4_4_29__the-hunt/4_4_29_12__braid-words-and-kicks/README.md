@@ -1,6 +1,6 @@
 # Braid-word orbits of three held tangles, and kicking them out of their happy valley
 
-**Tree [4.4.29.12-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 6.4 (three bodies)
+**Tree [4.4.29.12-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 6.4 (three bodies)
 
 > Brennan, Dec 1, 2026, 18:56: "I'd also like to use the topology that we were using for three body problem like the um words if, if that is something we could do to determine stable orbits of particles". 18:59: "yeah let's take a look at it", on his happy-valley hunch: particles "stay in a happy valley ... something could knock it off of its happy valley and it would then fall apart."
 
@@ -24,6 +24,12 @@ Orbits are named the way the three-body pages [6.4.1](../../../../6__big-problem
 ## Where this leaves the hunt
 
 Brennan's picture holds in one part: a bound cluster sits in a valley with an edge, small kicks wobble it, big kicks break it, and just over the edge it leaks out after a random delay, which is the shape of a decay. That delay is the bridge to the radioactivity run next. What fails is the lock: the electron in this model isn't kept by its topology. Kept is the count of turns, which is how the real electron stays stable (it is the lightest charged thing, so it has nothing to decay into). For our electron to be stable the same way, it would need to be one tangle that can't split, not three held together.
+
+## Forced fit
+
+- **Tuned:** A Morse pull V(r) = D[(1 − e^(−a(r − r_e)))² − 1], D = 0.144, fitted to 4.4.29.10's relaxed pair energies.
+- **Against:** The held electron's measured pair energies, so its tangles can move as point bodies.
+- **Where it broke:** The fit misses the data by up to 0.05 and its tail runs long; in this pull Newton's figure-eight dies (B2) and nothing locks the three together topologically (B5).
 
 ## Assumptions
 

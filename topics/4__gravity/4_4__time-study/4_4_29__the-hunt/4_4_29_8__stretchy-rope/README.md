@@ -1,6 +1,6 @@
 # A stretchy rope: does the rope's stretchiness change how tangles behave?
 
-**Tree [4.4.29.8-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.8-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 18:16: "is it possible to look at the stretchiness of the the rope that makes up the tangles to
 > see if a stretchier rope might behave differently." It follows the particle list
@@ -83,6 +83,12 @@ either.
 - **Stretchiness doesn't size the pair-of-coils knot** (Derrick stands).
 - **The balanced case drifts a little** on the grid (R4); in the continuum there is no force at λ = 1.
 - **No dynamics:** relaxation only, so nothing here says how fast tangles meet or what they radiate.
+
+## Forced fit
+
+- **Tuned:** The width cost (λ/8)(width² − 1)² with λ chosen to set how stretchy the rope is, and the link turns, both put in by hand.
+- **Against:** Tangles that hold a size, the miss of 4.4.29.7.
+- **Where it broke:** The rope alone never binds (R2), and stretchiness doesn't size the pair-of-coils knot (Derrick stands).
 
 ## Assumptions
 

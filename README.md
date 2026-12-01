@@ -34,7 +34,7 @@ That shared-centre family is this project's law. Put the centre at −1/k. A lin
 
     a ∘ₖ b = a + b + k·ab
 
-So the law is how intercepts combine when lines share a centre, and the slope 1 + k·a, the lift, turns it into plain multiplication. At k = 1, a = 1 and b = 2 give 1 + 2 + 2 = 5: the y = 6x + 5 above. At k = 0 the centre has run off to infinity, every slope is 1, and ∘₀ is ordinary addition.
+So the law is how intercepts combine when lines share a centre, and the slope 1 + k·a, the lift, turns it into plain multiplication. One more piece is part of the law's statement since Dec 1, 2026: each point keeps its own clock, there is no shared clock, and a sync process makes neighbouring clocks tend to agree (Brennan: "no shared clocks. But a synchronization process that... tends for them to be the same, not shared"). [docs/LAW.md](docs/LAW.md) is the first stop for what is in the law, what is derived from it, what is borrowed and what is ruled out. At k = 1, a = 1 and b = 2 give 1 + 2 + 2 = 5: the y = 6x + 5 above. At k = 0 the centre has run off to infinity, every slope is 1, and ∘₀ is ordinary addition.
 
 None of this is new: lines composed this way are the affine maps of the line, and those sharing a centre are what geometers call homotheties ([names, 0.1.4](topics/0__trunk/0_1_4__affine-names/README.md)). What the repo adds is following this one rule, with its dial k, through many parts of mathematics and physics. The working idea is that the rule is more basic than school makes it look; the pages below test how far that goes, and say where it stops.
 
@@ -106,7 +106,7 @@ Open questions that clear five boxes: still open, resting on a result proved in 
 1. [The idea in plain words](#the-idea-in-plain-words) and [Where it unifies](#where-it-unifies), below.
 2. [The Boolean lattice](topics/0__trunk/0_1_2__boolean-lattice/README.md): the theory's shape, short and picture-led, with 92 checks and 9 Lean theorems.
 3. [What's here that could help mathematicians](#whats-here-that-could-help-mathematicians): the strict list of what is usable now.
-4. [INDEX.md](INDEX.md): every page, as a tree. Each page has a code like `3.3.1-O`: where it hangs (main branch 3, quantum; branch line 3.3, the Born rule; page 1) and its state (W working, O open, S solid, X dead end kept). [docs/TREE.md](docs/TREE.md) explains the codes.
+4. [INDEX.md](INDEX.md): every page, as a tree. Each page has a code like `3.3.1-O`: where it hangs (main branch 3, quantum; branch line 3.3, the Born rule; page 1) and its state (W working, O open, S solid, X dead end kept). A page flagged **forced fit** had something tuned to match a target instead of derived; it says what was tuned, against what, and where it broke. [docs/TREE.md](docs/TREE.md) explains the codes and the flag.
 
 **Run it yourself.** Python 3 and four packages are enough for the framework checks; Lean is needed only to rebuild the proofs. [docs/SETUP.md](docs/SETUP.md) has every step, matching CI.
 
@@ -159,7 +159,14 @@ the negatives (Brennan: "It's a lot like test-driven development").
 
 **8. Ask before anything goes into the law.** A proved theorem does not change the law by itself. After each one,
 Brennan is asked whether and how to fold it in, with what that would change; pieces added by hand stay marked
-*borrowed* until they are derived (Brennan, Dec 1: "I do want to be asked if it should be").
+*borrowed* until they are derived (Brennan, Dec 1: "I do want to be asked if it should be"). Read
+[docs/LAW.md](docs/LAW.md) before proposing any addition, and update it in the same push as any fold Brennan approves.
+
+**9. Label every forced fit.** Trying a fit is fine, and a forced fit is never passed off as a result (Brennan, Dec 1:
+"we're just trying to see how things fit, not trying to fit them... Sometimes you just have to try to fit them and then
+see where it doesn't fit"). When a parameter, piece or form is chosen to match a target instead of derived, the page is
+flagged **forced fit** on the tree and the claim in the `forced-fit` column of the claims table, each saying what was
+tuned, against what, and where it broke ([docs/TREE.md](docs/TREE.md)).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how this applies to changes and pull requests, and [FORKING.md](docs/FORKING.md)
 for forking or reusing this work.

@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 20:00; rewrite each session)
+## Where we are now (Dec 1, 2026, 20:25; rewrite each session)
 
 ![The hunt at a glance: the chain from the law to particles, the open branches, and the board](figures/ob2_hunt_map.png)
 
@@ -23,15 +23,29 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
   while heavier tangles with an open channel split. Under a small jiggle a held cluster leaks out with a fixed
   half-life that grows as e^(edge/jiggle): radioactivity's shape. **Misses:** no single twist flip for beta decay (it
   would change a count), and the hop is thermal, not tunnelling.
+- **The law, pictured** ([docs/LAW.md](../../../../docs/LAW.md)): what is in the law, what is derived, what is
+  borrowed, open and ruled out. **Folded in (Brennan, 20:08):** each point has its own clock, no shared clock, and a
+  sync makes neighbouring clocks tend to agree. Pages that tune a piece to match are now flagged **forced fit**.
+- **Clock sync as gravity** ([4.4.29.18](4_4_29_18__clock-sync/README.md)): neighbour-only sync gives a 1/r² pull,
+  like offsets attract in proportion to their product, a crowd adds up, and the next rung is tides (1/r³). A shared clock
+  screens it. The law's own ladder gives Mercury's second-order clock term (β = 1). **Miss:** clocks alone leave space
+  flat, so light bends half as much as measured (γ = 0). Two knots each with its own pull: equal and opposite, no
+  three-body term, so the network view and the field view agree here.
+- **Slack and springs** ([4.4.29.16](4_4_29_16__slack-and-springs/README.md)): a plain spring net doesn't pull; the
+  loose coil pulls as 1/r² only with no spring of its own (borrowed). A horizon grows with the slack drawn in, and a
+  spinning knot drags the net in the Lense–Thirring pattern, joining the frame-dragging page 4.2.4. Literature for all
+  of this: [4.4.29.17](4_4_29_17__literature/README.md).
 - **What the law gives the rope** ([4.4.29.15](4_4_29_15__rope-from-law/README.md)): two of its three borrowed pieces.
   The turn on every link comes from letting each point set its own zero of turn, and the second coil, sharing that
   turn, comes from running the law on quaternions; both are proved in Lean. The two different stiffnesses do not come
   out: the law gives both coils one stiffness, and then the held electron has no size of its own. Coils on the links
-  alone can't hold a tangle. **Asked, not done:** whether to fold local turns or quaternions into the law.
+  alone can't hold a tangle. Local turns: **folded in** (20:08, as local clocks). Quaternions are already a level of the law (0.4.4), so the second coil needs no fold.
 - **Brainstorm pictures** (made by Brennan with Gemini; brainstorm images, not results):
 
   ![A woven rope of coils (Gemini, by Brennan)](figures/ob3_gemini_woven_rope.jpg)
   ![A woven net with a heavy knot denting it (Gemini, by Brennan)](figures/ob4_gemini_woven_net.jpg)
+  ![A yarn black hole: a whirlpool of strands, with a twist-plus-writhe inset (Gemini, by Brennan)](figures/ob5_gemini_yarn_black_hole.png)
+  ![Strands spiralling in toward a knot (Gemini, by Brennan)](figures/ob6_gemini_yarn_spiral.png)
 
   The second one starts the next test: a heavy knot that draws in the net's slack, and whether the net tightens as
   1/r² around it. Brennan's spring framing (19:50): treat the coils as springs and start from Hooke's law.
@@ -459,8 +473,23 @@ decay needs a carrier the rope doesn't have, and the hop is thermal, not tunnell
 those in the law" ([4.4.29.15](4_4_29_15__rope-from-law/README.md)). Five checks pass. The link turn and the second coil
 come from the law and are proved in Lean (seven theorems), with the 4.4.29.14 turn counts in Lean too (five theorems).
 The stiffness pair stays borrowed: with one stiffness the electron merges, or keeps whatever size it started at. A
-square grid with a direction rule splits the three colour slots one plus two. Two questions went to Brennan: fold local
-turns into the law, and fold quaternions into the law.
+square grid with a direction rule splits the three colour slots one plus two. Asked Brennan whether to fold local turns
+into the law; quaternions turned out to be in the law already (0.4.4, his catch).
+
+**20:00–20:05.** Springs and slack ([4.4.29.16](4_4_29_16__slack-and-springs/README.md)): a plain spring net doesn't
+pull (Eshelby); the loose coil pulls as 1/r² only with no spring of its own. A horizon grows with the slack drawn in,
+and a spinning knot drags the net like Lense–Thirring. The literature check ([4.4.29.17](4_4_29_17__literature/README.md)).
+Brennan asked for a picture of the law every thread can refer to: [docs/LAW.md](../../../../docs/LAW.md).
+
+**20:08–20:13.** Brennan: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process
+that... tends for them to be the same, not shared." Folded into the law. His hunch that the sync might be gravity, with
+rates "all the way up the chain" and two knots seen as a network: [4.4.29.18](4_4_29_18__clock-sync/README.md). Nine
+checks pass: 1/r², tides at the next rung, nothing new above; a shared clock screens; clocks alone fail light bending.
+
+**20:22.** Brennan: "we're just trying to see how things fit, not trying to fit them," and he wants that labelled. Every
+page that tuned a piece to match a target is now flagged **forced fit**, saying what was tuned, against what, and where
+it broke (19 pages, 3 claims). Next: the skipping-rope whirl and spin ½, yarn twist and writhe, the net's continuum
+equations, a light look at the strings' spectrum, and knots from subatomic to atomic.
 
 ## 5. Tests to run
 
@@ -498,6 +527,10 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_2__where-odds-come-from/](4_4_29_2__where-odds-come-from/README.md): where probability comes from (4.4.29.2)
 - [4_4_29_3__braided-ribbons/](4_4_29_3__braided-ribbons/README.md): Bilson-Thompson's ribbons through the law (4.4.29.3)
 - [4_4_29_4__crowd-of-coils/](4_4_29_4__crowd-of-coils/README.md): the crowd test (4.4.29.4)
+- [4_4_29_16__slack-and-springs/](4_4_29_16__slack-and-springs/README.md): slack and springs (4.4.29.16)
+- [4_4_29_17__literature/](4_4_29_17__literature/README.md): literature check (4.4.29.17)
+- [4_4_29_18__clock-sync/](4_4_29_18__clock-sync/README.md): local clocks that tend to agree (4.4.29.18)
+- `figures/ob5_gemini_yarn_black_hole.png`, `figures/ob6_gemini_yarn_spiral.png`: Brennan's Gemini pictures (brainstorm)
 - [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)
 - [4_4_29_7__particle-list/](4_4_29_7__particle-list/README.md): the particle list (4.4.29.7)

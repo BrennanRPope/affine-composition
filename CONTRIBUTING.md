@@ -142,6 +142,11 @@ rule), page 1, and it is open. The number never changes; the mark moves:
 - **O** open: saved with a named gap; anyone may pick it up. The page says what's missing.
 - **S** solid: settled, proved in Lean or checked by a framework check, with the geometric underpinning sure.
 - **X** dead end, kept: the road stops here, and the page stays because it marks a bound of the law.
+- **Forced fit (F flag):** beside any mark, for a page where a parameter, piece or form was chosen to match a target
+  instead of derived. Mark it F in docs/TREE.tsv's `fit` column, add `· **forced fit**` to the tree header, and add a
+  `## Forced fit` section (Tuned / Against / Where it broke). Claims use the `forced-fit` column of docs/claims.csv.
+  Trying a fit is welcome; labelling it is required (Brennan, Dec 1, 2026). Before proposing any addition to the law
+  itself, read [docs/LAW.md](docs/LAW.md).
 
 These marks replace the old DRAFT label. Nothing on a W or O page is claimed as a discovery unless it is proved, and a
 negative answer is a settled page too (X). Whether a page is S or X is the maintainer's call, so a pull request may

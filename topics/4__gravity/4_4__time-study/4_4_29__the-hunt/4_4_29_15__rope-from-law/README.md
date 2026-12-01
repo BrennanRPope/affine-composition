@@ -13,8 +13,8 @@
 | Piece of the rope | Status | Where it comes from |
 |---|---|---|
 | The coil at each point (width and turn) | **law** | the law at k = i: 1 + i·a = w·e^{iθ} (4.4.28, 4.4.29.4) |
-| The turn on every link | **law, given one assumption** | each point may re-zero its own turn (compose with its own unit element); then comparing neighbours needs a link element that re-zeros at both ends. Lean: `link_covariant`, `no_link_breaks`. Known: Weyl 1929, Wilson 1974. |
-| A second coil sharing that turn, with equal charge | **law, given one choice** | the law on quaternions; a turn from the left turns both coils alike. Lean: `left_turn_shared`, `right_turn_opposite`, `shared_turn_keeps_width`. The choice of quaternions over complex numbers is motivated (4.4.29.6: one coil can't hold a knot in 3D, a pair can) but not forced. Known: Hamilton 1843; Cayley–Dickson. |
+| The turn on every link | **law** (local clocks, folded in Dec 1) | each point may re-zero its own turn (compose with its own unit element); then comparing neighbours needs a link element that re-zeros at both ends. Lean: `link_covariant`, `no_link_breaks`. Known: Weyl 1929, Wilson 1974. |
+| A second coil sharing that turn, with equal charge | **law** (its quaternion level, 0.4.4) | the law on quaternions; a turn from the left turns both coils alike. Lean: `left_turn_shared`, `right_turn_opposite`, `shared_turn_keeps_width`. The quaternion level is already part of the law (0.4.4); the rope uses it because one coil can't hold a knot in 3D and a pair can (4.4.29.6). Known: Hamilton 1843; Cayley–Dickson. |
 | Two different stiffness values (8 and 1/4) | **borrowed** | the quaternion's width can't tell the coils apart (Lean: `right_j_swaps`, `swap_keeps_width`), so the law gives one stiffness. C2 and C3 show the electron needs two. |
 | The width cost's shape, (w² − 1)² | **borrowed** | the standard choice (Ginzburg–Landau). Not tested here. |
 
@@ -43,8 +43,8 @@ A lead, untested: the dial k = i commutes with the first coil and anticommutes w
 
 Brennan asked to be asked. These are questions for him, not changes made:
 
-1. **Points set their own zero of turn (local turns).** Folding this into the law would make the link turn part of the law instead of borrowed. It would also bring the law into line with every gauge theory. In return the law gains an assumption: there is no shared clock for the turn.
-2. **The law runs on quaternions.** Folding this in would make the second coil and its shared turn part of the law, and would put spin ½ (two full turns, SU(2)) within reach. It changes the law's home from complex numbers to quaternions, where order matters (i·j ≠ j·i), so the law's commuting results would hold only inside each coil.
+1. **Points set their own zero of turn (local turns). Decided, Dec 1, 20:08: folded in.** Brennan: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process that that tends for them to be shared", then "it tends for them to be the same, not shared." So the link turn is now derived from the law (local clocks), and the law states a sync process whose form is still open. [docs/LAW.md](../../../../../docs/LAW.md) has the law as it now stands; [4.4.29.18](../4_4_29_18__clock-sync/README.md) tests the sync.
+2. ~~The law runs on quaternions.~~ Not a new fold: Brennan pointed out (20:03) that the law already runs on quaternions. The [law at levels page (0.4.4)](../../../../0__trunk/0_4_4__law-at-levels/README.md) runs it unchanged on reals, complex numbers, quaternions, matrices and tensors, and finds the half turn (spin ½) there. So the second coil follows from the law as it stands, at its quaternion level. What is still thin is the proving: Base's Lean definition is over commuting numbers, 0.4.4's quaternion results are numerical checks, and the two-coil facts here are proved with quaternions written as pairs of coils.
 
 ## Assumptions
 

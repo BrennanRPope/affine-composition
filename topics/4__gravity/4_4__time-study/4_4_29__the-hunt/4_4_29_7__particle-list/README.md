@@ -1,6 +1,6 @@
 # The particle list: do the law's tangles give Bilson-Thompson's particles?
 
-**Tree [4.4.29.7-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
+**Tree [4.4.29.7-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 3.3 (quantum odds)
 
 > Brennan, Dec 1, 2026, 17:55: "wow. I would actually want to try all three." This is the third: do tangles of the
 > law's coils give the ribbon model's particles ([4.4.29.3](../4_4_29_3__braided-ribbons/README.md))? It uses the flat
@@ -70,6 +70,12 @@ from opposite tangles annihilating." It rests on the reading in the first assump
 - **No braid protection:** one coil lets strands swap (4.4.29.6), so a fermion's braid wouldn't last.
 - **Neutrino and antineutrino look alike** to the turn count (both 0). In the ribbon model the braid tells them apart.
 - **No mass, no generations:** nothing here sets a size or a crossing number.
+
+## Forced fit
+
+- **Tuned:** The Ginzburg–Landau width cost for the annihilation runs, put in by hand.
+- **Against:** Tangles that annihilate in pairs, as particles and antiparticles do.
+- **Where it broke:** Nothing holds a particle together: an electron's three like tangles fly apart (L4).
 
 ## Assumptions
 
