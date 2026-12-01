@@ -1,0 +1,229 @@
+# The hunt: what single object gives probability, information and gravity?
+
+**Tree [4.4.29-W](../../../../docs/TREE.md)** · working · 4 Gravity, spacetime, time › 4.4 The time study · also at 3.3 (quantum odds) · grew out of [4.4.28.1](../4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/README.md)
+
+> **This page records a hunt, not results.** The clues are what we know or suspect; the suspects were logged because
+> they resemble a link, not because they fit; nothing on the suspect list has been tested. Brennan picks what to test.
+> Brennan, Dec 1, 2026: "I really, really am liking this hunt ... I just kind of want to like start recording this."
+
+![The riddle: the 30 best-fitting suspects against every clue](figures/ob1_clue_grid.png)
+
+## 1. The riddle
+
+What single physical object gives probability, information and gravity? Brennan, Dec 1 (call): "there's some sort of
+underlying mechanism that shows both probability and information ... derive from the same underlying physical
+phenomenon", and the answer "needs to be a noun and it needs to be not just a property ... what is that elephant at the
+bottom". A twist is a property of a material; we want the material. He feels this is central to quantum gravity.
+
+## 2. Clues
+
+Each suspect is scored against every clue: ✓ fits, · doesn't, ? unknown. Status says how far the clue itself is
+established.
+
+| # | Clue | Source | Status |
+|---|---|---|---|
+| 1 | It's coiled or twisted | Brennan: probability is "a mod over a very tight coil" | partly tested: the coil read mod one turn gives each route's arrow, and a tight coil pulls the sum onto least action ([4.4.28.1](../4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/README.md) D10) |
+| 2 | It has an extra axis where superposition and phase live | The time helix's second axis ([4.4.2.2](../4_4_2__one-equation/4_4_2_2__born/README.md)) | tested: the second axis is what forces the Born square (4.4.2.2) |
+| 3 | That axis gives a pull toward the likely path | Brennan: "the pull of probability" | tested, holds: flow = (link) × &#124;a&#124;&#124;b&#124; × sin(phase gap) (4.4.28.1 D9, D11) |
+| 4 | Erasing information from it costs energy | Landauer 1961; Bérut et al. 2012 | known physics |
+| 5 | It doesn't close into a loop | Brennan, earlier call ("no loop") | open (his hunch) |
+| 6 | It's written once, cell by cell, never reused | The append-only log ([4.4.19](../4_4_19__append-only-log/README.md), [4.4.25](../4_4_25__cell-unit/README.md)) | open (C25 is still a hypothesis) |
+| 7 | It makes gravity, not just feels it | Brennan, 15:42 | open; a known version of the idea is Verlinde 2011 |
+| 8 | What it gives off spreads over a surface, so its pull falls as 1/r², with GR's corrections up close (✓+ where it could give those corrections too) | Brennan's yes, 15:43 | known physics (Newton's law is GR's weak, slow limit); open as a property of the object |
+| 9 | Gravity is a crowd effect of many of them; one alone carries none | Brennan, 15:44: "a congregation of these creates gravity ... like a crowd" | open; known versions: Jacobson 1995, Verlinde 2011 |
+| open | Does it have a direction (one-way time)? | offered | not settled |
+| open | Does it have a smallest size, or look the same at every scale? | offered | not settled |
+
+## 3. Suspects
+
+A hundred nouns, each a physical object or structure, with how probability and how information would come out of it.
+Ranked by fit (5 = known to give both from one mechanism; 4 = both with one open step; 3 = one, plausibly the other;
+2 = one; 1 = outlandish), then by clues met. Brennan's are marked **Brennan**.
+
+**A first read (not a test):**
+
+- **Best fits.** A Bohmian particle is the only suspect already known to give both: it relaxes to the Born odds |ψ|²
+  and its coarse entropy rises as it does (Valentini 1991). Next: a Rindler horizon (odds and entropy from one cut of
+  the vacuum, and Jacobson's route to Einstein's equations), Brennan's tight coil and time helix, a coiled thread, a
+  braid of history strands, a de Broglie clock.
+- **The riddle splits in two.** No suspect fits every clue. The coil family (tight coil, time helix, braid, world
+  line, de Broglie clock) fits clues 1 to 3. The crowd family (causal-set elements, horizon pixels, spin networks,
+  tensor-network nodes, log cells) fits the gravity clues. Only a few touch both: a world line, a braid, a scattered
+  photon, a string. So the elephant may be one thing seen two ways, or a coil written into a crowd of cells. That's a
+  question to test, not an answer.
+- **Wildest.** An observer's brain settling the odds, a slinky, a clock escapement, a Planck star, a cosmic string,
+  and the spinning soliton bubble from earlier today.
+
+**Properties, not suspects.** The first draft listed abstract quantities. They are properties the elephant would
+have, so they moved under nouns: counting the ways the log could be written → **the log**; distinguishability (Wootters
+1981) → **a Hopf fibration**, **a qubit**; area in Planck cells → **a horizon pixel**; write orders → **the log's
+writer**, **a braid**; the law at k = −1 (chances compose, information is its flat coordinate −ln(1 − a)) → **a record
+cell**; envariance (Zurek 2005), Gleason, the density matrix, typical sequences, maximum entropy, fluctuation theorems
+→ **an entangled pair**, **a Brownian particle**, **a gas molecule in a box**.
+
+**To add a suspect:** add a row to [candidates.csv](candidates.csv) with the next id, your name under `whose`, a fit
+and a letter for each clue (y, n or ?; g for clue 8 when it could give GR's corrections too), then run
+`python3 render.py` and `python3 figure.py`. **To add a clue:** add a column, score every row, and add it to render.py
+and figure.py.
+
+### The suspect list, best fit first
+
+<!-- candidates table start -->
+| # | Noun | Whose | Fit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Clues met | One way? | Size | How probability comes out | How information comes out | Why this fit |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | **A Bohmian particle** (N023) | Claude | 5 | · | ✓ | ✓ | ? | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Relaxes to |ψ|² by mixing (quantum equilibrium) | Coarse-grained entropy rises as it relaxes (an H-theorem) | Known: one relaxation gives the Born odds and an entropy rise |
+| 2 | **A Rindler horizon** (N098) | Claude | 4 | · | ✓ | · | ✓ | ✓ | · | ✓ | ✓+ | ? | 5 of 9 | ✓ | ? | The vacuum looks thermal to them (Unruh odds) | Entanglement across the horizon is the entropy | Odds and entropy from one cut of the vacuum |
+| 3 | **A tight coil** (N001) | **Brennan** | 4 | ✓ | ✓ | ✓ | ? | ✓ | ? | ? | ? | ? | 4 of 9 | ? | ? | Odds from how the turns line up when added ("a mod over a very tight coil") | How many turns it takes to tell two coils apart | The pull onto the least-action path is checked; the bits side is untested |
+| 4 | **The time helix** (N002) | **Brennan** | 4 | ✓ | ✓ | ✓ | ? | ✓ | ? | ? | ? | ? | 4 of 9 | ? | ? | The second axis moves odds between readings ("the pull of probability") | Its winding records elapsed time; turns are ticks | Flow = W|a||b| sin(phase gap) checked; information side untested |
+| 5 | **A coiled thread** (N009) | Claude | 4 | ✓ | ✓ | ✓ | ? | ✓ | ? | ? | ? | ? | 4 of 9 | ? | ? | Turns = probability: how the turns of many threads line up | Crossings = information: how often threads cross | Same object as his coil, with crossings added as the bits |
+| 6 | **A braid of history strands** (N011) | Claude | 4 | ✓ | ✓ | ? | ? | ✓ | ✓ | ? | ? | ? | 4 of 9 | ✓ | ? | Evaluating the braid (Jones polynomial) gives outcome odds, as in topological quantum computing | The braid word's length is the information | Known: braids of anyons do produce quantum odds |
+| 7 | **A de Broglie clock** (N043) | Claude | 4 | ✓ | ✓ | ✓ | ? | ✓ | · | · | ? | ? | 4 of 9 | · | ? | Odds from the clock's phase when paths meet | Its ticks count proper time | Each particle's clock is the time helix; this page D8 uses it |
+| 8 | **An atom of spacetime (a log cell)** (N051) | Claude | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ✓ | 4 of 9 | ✓ | smallest | Each cell writes with chance (ℓ_P|∇Δm|)²/8π per tick (Penrose's clock) | One write = one bit | Exact identity with Diósi–Penrose; mass must spread over ~10²⁴ cells (D5) |
+| 9 | **A causal-set element** (N052) | Claude | 4 | · | · | · | ? | ✓ | ✓ | ✓ | ? | ✓ | 4 of 9 | ✓ | smallest | Random sprinkling: Poisson odds | Count of elements = volume, so bits = volume | One random process gives both |
+| 10 | **A growing causal set** (N053) | Claude | 4 | · | · | ? | ? | ✓ | ✓ | ✓ | ? | ✓ | 4 of 9 | ✓ | smallest | Each birth has odds (Rideout–Sorkin) | Each birth is one entry | Brennan called it 'one step above mine' |
+| 11 | **A record cell** (N097) | Claude | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ✓ | 4 of 9 | ✓ | smallest | Chances of two independent writes compose by the law at k = −1: a + b − ab = 1 − (1−a)(1−b) | The same law's flat coordinate −ln(1 − a) is the bits of 'not yet written' | One law gives the chance rule and the information as its flat coordinate; the rule is known math, the reading is ours; Born square not yet |
+| 12 | **The log** (N003) | **Brennan** | 4 | · | ? | ? | ✓ | ✓ | ✓ | ? | ? | ? | 3 of 9 | ✓ | smallest | Odds as the share of logs consistent with what is written so far | Each entry is information; entropy is how scattered the entries are | Collapse = conditioning on the log (4.4.28); needs a rule for which entry |
+| 13 | **A walking droplet** (N021) | Claude | 4 | · | · | ✓ | ✓ | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Its long-run statistics follow wave-like odds (orbits, double slit claims) | Its wave field stores its past path (memory) | A real object giving wave-like odds from determinism; exact Born match disputed |
+| 14 | **A pilot wave** (N022) | Claude | 4 | · | ✓ | ✓ | ? | ✓ | · | · | · | · | 3 of 9 | · | ? | The particles' density follows |ψ|² | The wave's shape carries the information | Odds from the wave; equilibrium must be assumed or reached |
+| 15 | **An entangled pair** (N033) | Claude | 4 | · | ✓ | · | ? | ? | · | ✓ | ? | ✓ | 3 of 9 | · | ? | The shared weights are each part's odds | The same weights give the entanglement entropy | Literally the same numbers; doesn't say why the square |
+| 16 | **An anyon** (N034) | Claude | 4 | ✓ | ✓ | · | ? | ✓ | · | · | · | · | 3 of 9 | · | ? | Braiding sets the odds of fusion outcomes | Its fusion channel stores protected bits | Real (in fractional quantum Hall) and gives both |
+| 17 | **A neutrino** (N041) | Claude | 4 | ✓ | ✓ | · | ? | ✓ | · | · | · | · | 3 of 9 | · | ? | Flavour odds from two helices winding at different rates: sin²(Δm²L/4E) | Flavour is one of three | A real object where odds come from a winding gap, like this page's D9 |
+| 18 | **A spin network** (N054) | Claude | 4 | ✓ | · | ? | ? | · | · | ✓ | ? | ✓ | 3 of 9 | · | smallest | Angle odds from pure counting of spin combinations | Edges and spins count area as bits | Known odds from counting; already in the repo |
+| 19 | **A black hole** (N062) | Claude | 4 | ✓ | · | · | ✓ | ? | · | · | ✓+ | · | 3 of 9 | ✓ | ? | Hawking radiation has thermal odds | Area/4 in Planck units counts its bits | Both from one object, though thermal odds aren't Born odds |
+| 20 | **A gas molecule in a box** (N079) | Claude | 4 | · | · | ✓ | ✓ | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Boltzmann odds | Entropy = log of the count | The classical original of the idea |
+| 21 | **A Brownian particle** (N080) | Claude | 4 | · | · | ✓ | ✓ | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Diffusion odds | Entropy produced (fluctuation theorems) | Odds of a path vs its reverse = e^(entropy) |
+| 22 | **A roulette wheel** (N075) | Claude | 4 | ✓ | · | · | ? | · | · | · | · | · | 1 of 9 | · | ? | Fixed fair odds whatever the start | The fine start's digits become the result | Literally a tight coil giving probability; odds fair, not |ψ|² |
+| 23 | **A Sinai billiard** (N078) | Claude | 4 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | · | ? | Chaos gives an invariant measure (odds) | Bits produced at the Kolmogorov–Sinai rate | Known classically: one mechanism, both |
+| 24 | **A string** (N056) | Claude | 3 | ✓ | ✓ | ✓ | ? | ? | · | ✓ | ✓+ | · | 5 of 9 | · | smallest | Its modes give particle odds | Microstate counts give black-hole entropy | Gives entropy counts; odds standard |
+| 25 | **A horizon pixel** (N063) | Claude | 3 | · | · | · | ✓ | ✓ | ? | ✓ | ✓+ | ✓ | 5 of 9 | ✓ | smallest | Odds as the share of pixels per outcome | One bit per pixel | Information exact; odds a guess |
+| 26 | **A holographic screen** (N064) | Claude | 3 | · | · | · | ✓ | ✓ | · | ✓ | ✓+ | ✓ | 5 of 9 | ✓ | ? | Odds of bulk states | Entropy ≤ area/4 | Information bound only |
+| 27 | **A tensor-network node** (N065) | Claude | 3 | · | ✓ | · | ? | ✓ | · | ✓ | ✓ | ✓ | 5 of 9 | · | smallest | Contracted network gives amplitudes | Bonds cut count entropy (area) | A discrete object carrying both |
+| 28 | **A rewriting hypergraph** (N068) | Claude | 3 | · | ✓ | ? | ? | ✓ | ✓ | ✓ | ? | ✓ | 5 of 9 | ✓ | smallest | Odds from counting branches of updates | Each update is one entry | Branch counting gives both; not peer reviewed physics |
+| 29 | **A world line** (N071) | Claude | 3 | ✓ | ✓ | ✓ | ? | ✓ | ✓ | · | ? | ? | 5 of 9 | ✓ | ? | Path-sum weight e^(iS/ħ) along it | Proper time along it | The coil lies along it |
+| 30 | **A scattered photon** (N089) | Claude | 3 | ✓ | ✓ | · | ? | ✓ | ✓ | · | ✓ | · | 5 of 9 | ✓ | ? | Weights survive as branch weights | Each copy is a record | Copies are the log's entries |
+| 31 | **An instanton** (N028) | Claude | 3 | ✓ | ✓ | ✓ | ? | ✓ | · | · | · | · | 4 of 9 | · | ? | Tunnelling odds e^(−S/ħ) | Its topological charge | Odds as the law's real-dial weight; bits topological |
+| 32 | **A spin foam** (N055) | Claude | 3 | ✓ | ✓ | ? | ? | ? | · | ✓ | ? | ✓ | 4 of 9 | · | smallest | Amplitudes for each history | Faces count area | Gives amplitudes; odds via the square |
+| 33 | **The universe's wavefunction** (N074) | Claude | 3 | · | ✓ | ✓ | ? | ? | · | ✓ | ✓+ | · | 4 of 9 | ? | ? | Odds of whole histories | Its entropy as the arrow's start | Has both; at the scale of everything |
+| 34 | **A Galton board** (N077) | Claude | 3 | · | · | ✓ | ✓ | ✓ | ✓ | · | · | · | 4 of 9 | ✓ | ? | Binomial odds from deterministic bounces | The left/right path is the bits | Odds and bits from one path |
+| 35 | **A detector grain** (N087) | Claude | 3 | · | · | ✓ | ✓ | ✓ | ✓ | · | · | · | 4 of 9 | ✓ | ? | Where grains darken follows |ψ|² | The pattern of grains is the record | Where the log is physically written |
+| 36 | **A rope with twist and writhe** (N012) | Claude | 3 | ✓ | ✓ | · | ? | ✓ | · | · | · | · | 3 of 9 | · | ? | Twist as the phase that sets odds | Writhe as the shape that records the path | Gives Brennan's 'twist' a host object; untested |
+| 37 | **A superfluid vacuum** (N019) | Claude | 3 | ? | ✓ | · | ? | ? | · | ✓ | ? | ✓ | 3 of 9 | · | ? | Excitations inherit quantum odds from the fluid | Defects and windings store information | Gives gravity analogues; odds not derived |
+| 38 | **A kaon** (N042) | Claude | 3 | ✓ | ✓ | · | ? | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Odds from the beat of two clocks | Strangeness bit | Same mechanism as the neutrino |
+| 39 | **A superconducting loop** (N047) | Claude | 3 | ✓ | ✓ | · | ✓ | · | · | · | · | · | 3 of 9 | · | ? | Flux-qubit odds | Each flux quantum is a bit | A closed coil giving quantized bits |
+| 40 | **A Josephson junction** (N048) | Claude | 3 | · | ✓ | ✓ | ? | ✓ | · | · | · | · | 3 of 9 | · | ? | Current set by sin(phase gap) | The phase difference as a stored value | The same sine as this page's flow law |
+| 41 | **A thermal bath** (N090) | Claude | 3 | · | · | ✓ | ✓ | ✓ | · | · | · | · | 3 of 9 | ✓ | ? | Gibbs odds | Takes up the entropy of wiped records | Payer of both (4.4.28 payer) |
+| 42 | **An interferometer** (N099) | Claude | 3 | · | ✓ | ✓ | ? | ✓ | · | · | · | · | 3 of 9 | · | ? | Odds set by the phase gap between the arms' coils | Which-path information destroys the fringes | Odds and bits traded in one device |
+| 43 | **A Planck grain of spacetime** (N005) | **Brennan** | 3 | · | · | · | ? | ✓ | ? | ? | ? | ✓ | 2 of 9 | ? | smallest | Odds as how many grains each outcome takes up | One bit (one write) per grain | Bits per grain natural; odds need more (D5: mass can't sit on one grain) |
+| 44 | **A knot** (N010) | Claude | 3 | ✓ | · | · | ✓ | · | · | · | · | · | 2 of 9 | · | ? | Odds as the chance a random closed thread is a given knot type | The knot's invariants (crossing number) are robust bits | Knots carry robust information; odds only statistically |
+| 45 | **A Hopf fibration** (N014) | Claude | 3 | ✓ | ✓ | · | · | · | · | · | · | · | 2 of 9 | · | ? | The base point gives the odds (Bloch sphere) | The fibre circle is the phase; linking is topological information | Exactly the qubit's shape: odds below, phase above |
+| 46 | **A vortex ring in a fluid-like vacuum** (N017) | Claude | 3 | ✓ | ✓ | · | ? | · | · | ? | · | ? | 2 of 9 | · | ? | Odds from how the ring's circulation splits | Circulation comes in whole units: bits | Quantized circulation is real; odds side open |
+| 47 | **A quantized vortex in a superfluid** (N018) | Claude | 3 | ✓ | ✓ | · | ? | ? | · | · | · | · | 2 of 9 | · | smallest | Phase winds round it; odds from the condensate | Its winding number is a conserved integer | A real coil in a real quantum fluid |
+| 48 | **A Bose–Einstein condensate** (N020) | Claude | 3 | · | ✓ | · | ? | ? | · | · | · | ✓ | 2 of 9 | · | ? | Analog Hawking radiation has thermal odds | Entanglement across the analog horizon | Shows both at an analog horizon |
+| 49 | **A qubit** (N032) | Claude | 3 | · | ✓ | · | ✓ | ? | · | · | · | · | 2 of 9 | · | ? | Odds as the squared overlaps | At most one bit read out (Holevo) | Has both, but it is the thing to explain |
+| 50 | **A zitterbewegung loop** (N044) | Claude | 3 | ✓ | ✓ | · | ? | · | · | · | · | · | 2 of 9 | · | smallest | Phase of the loop sets the odds | The loop's turns are the clock | A helix inside the electron; a model, not settled |
+| 51 | **A spinor** (N045) | Claude | 3 | ✓ | ✓ | · | · | ? | · | · | · | · | 2 of 9 | · | ? | Odds from its half-angle overlaps (cos² θ/2) | Its sign is a hidden bit | The half-angle is where the square shows |
+| 52 | **An atom's standing wave** (N046) | Claude | 3 | ✓ | ✓ | · | ? | · | · | · | · | · | 2 of 9 | · | ? | Orbital odds |ψ|² | Quantum numbers count the windings | A coil closing on itself gives the whole numbers |
+| 53 | **A spinning coin** (N076) | Claude | 3 | ✓ | · | · | ? | ✓ | · | · | · | · | 2 of 9 | · | ? | Odds near ½ from the fast spin | One bit per toss from fine starting detail | Same as the wheel |
+| 54 | **Maxwell's demon's trapdoor** (N081) | Claude | 3 | · | · | · | ✓ | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Molecule odds | Each bit known buys kT ln 2 of work | Trades odds and bits for energy |
+| 55 | **A Szilard box** (N082) | Claude | 3 | · | · | · | ✓ | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Which side: ½ | One bit = kT ln 2 | Both meet in one box |
+| 56 | **A memory domain** (N083) | Claude | 3 | · | · | · | ✓ | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Thermal flip odds | Wiping it costs Landauer's heat | Information is physical here |
+| 57 | **A Turing machine head** (N084) | Claude | 3 | · | · | · | ✓ | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Odds of its output under random programs | Program length (algorithmic information) | One machine gives both, but uncomputable |
+| 58 | **An amplituhedron** (N060) | Claude | 3 | · | ✓ | · | ? | ? | · | ? | ? | · | 1 of 9 | · | ? | Amplitude = volume; odds = its square | Its cells count terms | Amplitudes as volumes of an object |
+| 59 | **A wormhole** (N061) | Claude | 3 | · | · | · | ? | ? | · | ✓ | ? | ? | 1 of 9 | · | ? | Entangled odds of its two mouths | Its length grows with complexity | Entanglement as geometry |
+| 60 | **A cellular-automaton cell** (N085) | Claude | 3 | · | · | · | ? | ✓ | · | · | ? | ? | 1 of 9 | ? | ? | Odds as ignorance of the grid | The grid's state | A level below quantum; Bell needs dodging |
+| 61 | **The log's writer** (N004) | **Brennan** | 3 | ? | ? | ? | ? | ? | ? | ? | ? | ? | 0 of 9 | ✓ | ? | Its hidden choices look like dice from inside the log | Its state is the hidden information | 4.4.26 shows the order and dice stay hidden; no square yet |
+| 62 | **A graviton** (N037) | Claude | 2 | ✓ | ✓ | ✓ | ? | ✓ | · | ✓ | ✓+ | · | 6 of 9 | · | ? | Would give gravity quantum odds | Would carry spacetime information | Unseen; would tie gravity in |
+| 63 | **A photon** (N036) | Claude | 2 | ✓ | ✓ | ✓ | ? | ✓ | · | · | · | · | 4 of 9 | · | ? | Detection odds |amplitude|² | Polarization bits | Shows both; explains neither |
+| 64 | **A wave packet** (N050) | Claude | 2 | ✓ | ✓ | ✓ | ? | ✓ | · | · | · | · | 4 of 9 | · | ? | |ψ|² across space | Its width trades against momentum bits | Shows both, explains neither |
+| 65 | **A world sheet** (N058) | Claude | 2 | · | ✓ | ✓ | ? | ? | · | ✓ | ? | · | 3 of 9 | · | ? | Path-sum weights over sheets | Its genus counts loops | Weights, not odds |
+| 66 | **A twistor** (N059) | Claude | 2 | ✓ | ✓ | · | ? | ✓ | · | ? | ? | · | 3 of 9 | · | ? | Amplitudes as twistor integrals | Helicity bits | Geometry of amplitudes |
+| 67 | **A quantum code block** (N066) | Claude | 2 | · | ✓ | · | ✓ | ✓ | · | ? | ? | · | 3 of 9 | · | ? | Recovery odds | Protected logical bits | Information only |
+| 68 | **A graph that cools into space** (N067) | Claude | 2 | · | · | · | ? | ✓ | · | ✓ | ? | ✓ | 3 of 9 | ✓ | smallest | Edge odds | Graph structure as bits | Model with both, untested |
+| 69 | **A number as a full structure** (N007) | **Brennan** | 2 | · | ? | · | ? | ✓ | ✓ | · | · | · | 2 of 9 | ? | ? | Odds as how the rungs stack | Every rung kept is information | Stores information; the odds link is a guess |
+| 70 | **A node of a distributed system** (N008) | **Brennan** | 2 | · | · | · | ✓ | ✓ | ? | · | ? | ? | 2 of 9 | ✓ | ? | Odds as which replica wins before they agree | Messages between nodes carry the bits | Suggestive; no known route to Born odds |
+| 71 | **A Möbius strip** (N013) | Claude | 2 | ✓ | ✓ | · | · | · | · | · | · | · | 2 of 9 | · | ? | Spinor sign flips that make odds interfere | One bit: which side you are on | A sign, not a measure |
+| 72 | **A hopfion** (N015) | Claude | 2 | ✓ | · | · | ✓ | · | · | · | · | · | 2 of 9 | · | ? | Odds of its knot states | Its linking number is conserved information | Robust information, odds unclear |
+| 73 | **A knotted light field** (N016) | Claude | 2 | ✓ | ✓ | · | ? | · | · | · | · | · | 2 of 9 | · | ? | Photon odds as usual | The knot carries topological bits | Real object, information only |
+| 74 | **A magnetic monopole** (N027) | Claude | 2 | · | · | · | ? | ✓ | · | · | ✓ | · | 2 of 9 | · | ? | Its existence would quantize charge (Dirac) | Charge units are bits | Ties to Brennan's charge hunch; no odds |
+| 75 | **A domain wall** (N030) | Claude | 2 | · | · | · | ✓ | ✓ | · | · | · | · | 2 of 9 | · | ? | Which side wins sets odds | One bit per domain | Classical bits |
+| 76 | **A false-vacuum bubble** (N031) | Claude | 2 | · | · | ✓ | ? | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Nucleation odds e^(−S/ħ) | Bubble count as information | Odds formula only |
+| 77 | **A Majorana mode** (N035) | Claude | 2 | · | ✓ | · | ? | ✓ | · | · | · | · | 2 of 9 | · | ? | Parity odds | One protected bit per pair | Information only |
+| 78 | **A phonon** (N038) | Claude | 2 | · | ✓ | · | ? | ✓ | · | · | · | · | 2 of 9 | · | ? | Thermal odds of occupation | Heat carried in bits | Emergent particle; thermal only |
+| 79 | **A brane** (N057) | Claude | 2 | · | ✓ | · | ? | ? | · | ? | ✓+ | · | 2 of 9 | · | ? | Open-string odds on it | Brane microstates count entropy | Information by counting |
+| 80 | **Spacetime foam** (N069) | Claude | 2 | ✓ | · | · | ? | · | · | ✓ | ? | ? | 2 of 9 | · | smallest | Fluctuation odds | Topology changes as bits | Picture, little math |
+| 81 | **A light cone** (N070) | Claude | 2 | · | · | · | · | ✓ | · | ✓ | ? | · | 2 of 9 | ✓ | ? | Odds limited to inside it | Information can't leave it | Sets limits, not values |
+| 82 | **A Feynman diagram vertex** (N072) | Claude | 2 | · | ✓ | · | ? | ✓ | · | · | ? | · | 2 of 9 | · | ? | Each vertex adds a factor to the amplitude | Counts interactions | Bookkeeping object |
+| 83 | **A measuring pointer** (N088) | Claude | 2 | · | · | · | ✓ | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Pointer odds | Its position is the record | The written end of a measurement |
+| 84 | **A branch of many worlds** (N100) | Claude | 2 | · | ✓ | · | · | ✓ | · | · | · | · | 2 of 9 | ✓ | ? | Branch weight | Branch count | Brennan rejects many-worlds; kept for completeness |
+| 85 | **A hat-like aperiodic tile** (N006) | **Brennan** | 2 | · | · | · | · | ✓ | · | · | · | · | 1 of 9 | · | every scale | Fixed frequencies of each tile orientation | The pattern never repeats, so its description keeps growing | Has both kinds of number, nothing quantum |
+| 86 | **A soliton** (N024) | Claude | 2 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | · | ? | Its position spread gives odds | Its conserved charges are bits | Object-like wave; little on odds |
+| 87 | **A skyrmion** (N026) | Claude | 2 | ✓ | · | · | ? | · | · | · | · | · | 1 of 9 | · | ? | Quantized, it gives a fermion's odds | Its winding number is baryon number | A twist that is a particle; information only |
+| 88 | **A gluon flux tube** (N039) | Claude | 2 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | · | ? | Breaking odds | String states | A real string; no odds source |
+| 89 | **A cavity mode** (N049) | Claude | 2 | · | ✓ | · | ? | · | · | · | · | · | 1 of 9 | · | ? | Photon-number odds | Number states as bits | Standard |
+| 90 | **A pseudorandom generator** (N086) | Claude | 2 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | ✓ | ? | Odds look fair | Bits = seed length | No reason for the square |
+| 91 | **A quasicrystal** (N092) | Claude | 2 | · | · | · | · | ✓ | · | · | · | · | 1 of 9 | · | every scale | Fixed tile frequencies | Growing description | Like the hat tile |
+| 92 | **A DNA strand** (N091) | Claude | 1 | ✓ | · | · | ✓ | ✓ | · | · | · | · | 3 of 9 | · | ? | Mutation odds | Four letters per base | Information only, nothing basic |
+| 93 | **A spinning soliton bubble** (N025) | Claude | 1 | ✓ | · | · | ? | · | · | · | ✓+ | · | 2 of 9 | · | ? | None known | Its winding states | Kept for the story; unstable, no odds |
+| 94 | **A quark** (N040) | Claude | 1 | · | · | · | ? | ✓ | · | · | ✓ | · | 2 of 9 | · | ? | Usual quantum odds | Colour and flavour bits | No new link |
+| 95 | **A slinky** (N094) | Claude | 1 | ✓ | · | · | · | ✓ | · | · | · | · | 2 of 9 | · | ? | Wave odds on a coil | Turns counted | A picture of the coil, not a source |
+| 96 | **An observer's brain** (N096) | Claude | 1 | · | · | · | ✓ | ✓ | ? | · | · | · | 2 of 9 | ✓ | ? | Odds settle at awareness | Memory as bits | No mechanism, no evidence |
+| 97 | **A cosmic string** (N029) | Claude | 1 | · | · | · | ? | ✓ | · | · | · | · | 1 of 9 | · | ? | None directly | A conical deficit records it | Hypothetical and silent on odds |
+| 98 | **A Planck star** (N073) | Claude | 1 | · | · | · | ? | · | · | · | ✓+ | · | 1 of 9 | · | smallest | Odds of its bounce time | Stores what fell in | Speculative |
+| 99 | **A crystal lattice** (N093) | Claude | 1 | · | · | · | · | ✓ | · | · | · | · | 1 of 9 | · | smallest | Thermal odds of defects | Defects as bits | Too regular |
+| 100 | **A clock escapement** (N095) | Claude | 1 | · | · | · | ✓ | · | · | · | · | · | 1 of 9 | ✓ | ? | None | Ticks as counted information | Turns a coil into counts; no odds |
+
+**Most clues met** (whatever the fit): A graviton (6); A Rindler horizon (5); A string (5); A horizon pixel (5); A holographic screen (5); A tensor-network node (5); A rewriting hypergraph (5); A world line (5); A scattered photon (5); A tight coil (4).
+
+**Could give GR's corrections up close as well as 1/r² (clue 8, ✓+):** A Rindler horizon; A black hole; A string; A horizon pixel; A holographic screen; The universe's wavefunction; A graviton; A brane; A spinning soliton bubble; A Planck star.
+<!-- candidates table end -->
+
+## 4. Hunt journal
+
+Times are UTC, Dec 1, 2026. Brennan's words are from a voice call and may be misheard.
+
+- **15:29, Brennan:** the helix's extra axis "might represent um, the the probable the pull of probability" (clue 3).
+- **15:30, Brennan:** "probability is um, you know a mod over a very um, tight coil ... see if there is some sort of
+  physical pull" (clue 1).
+- **15:31, Brennan:** "the physical nature of probabilities ... almost the physical nature of information ... maybe
+  they're even the same thing"; then sharpened: one underlying mechanism both come from (the riddle).
+- **15:3x, ours:** five starters: counting the ways the log could be written; the coil's winding; area in Planck
+  cells; write orders; distinguishability.
+- **15:34, Brennan:** brainstorm first, "any connection at all ... gets logged and we get to 100".
+- **15:35, Brennan:** he'll add his own ideas; ours bounce his.
+- **15:39, Brennan:** every suspect must be a noun, "not just a property ... what is that elephant". Ours: noun
+  starters (a coiled thread, a knot, a vortex ring, a log cell, a braid of history strands).
+- **15:4x, ours:** the clue checklist read to him (clues 1 to 6 and the two open clues); his answer: "yes i love this
+  ... it's like a riddle".
+- **15:42, Brennan:** the object may make gravity, not just feel it (clue 7; Verlinde credited).
+- **15:43, Brennan:** yes to the inverse-square clue (clue 8).
+- **15:44, Brennan:** "a congregation of these creates gravity ... like a crowd" (clue 9; Jacobson credited).
+- **15:45, Brennan:** "what if we created a universe with just one of these and see how it behaves" (test 1).
+- **15:47, Brennan:** record the hunt in the repo.
+
+## 5. Tests to run (none run yet)
+
+Nothing here runs until Brennan picks.
+
+1. **One, two, a crowd** (Brennan, 15:45: "what if we created a universe with just one of these and see how it
+   behaves"). For each suspect he picks, build a toy universe with one of the objects, then two, then a crowd, and
+   watch where anything gravity-like first appears: a pull between test bodies that falls as 1/r², later GR's
+   corrections up close. If clue 9 holds, one alone shows no pull and the pull appears only as the crowd grows. A
+   suspect whose single copy already pulls fails clue 9; one that never pulls fails clue 7.
+
+## Assumptions
+
+None: the hunt makes no claims. The fit and clue scores are first guesses by whoever added the row, to sort the
+list, not judgments of truth.
+
+## Known vs new
+
+Almost every candidate is a known object from the literature, credited in its row. The riddle's clue list and the
+reading of the law at k = −1 as "chances compose, information is the flat coordinate" are ours (the rule
+1 − (1 − a)(1 − b) itself is standard probability). Brennan's rows are his ideas in his words.
+
+## Files
+
+- [candidates.csv](candidates.csv): the suspects, with clue scores (UTF-8)
+- [build_list.py](build_list.py): wrote the first hundred suspects and their clue scores (run once)
+- [render.py](render.py): sorts the CSV into the table above
+- [figure.py](figure.py): the clue-grid picture

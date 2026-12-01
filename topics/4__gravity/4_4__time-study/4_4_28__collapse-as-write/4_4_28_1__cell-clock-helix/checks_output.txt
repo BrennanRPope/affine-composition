@@ -1,0 +1,13 @@
+PASS D1 E_G as the field energy of the difference matches the exact self-energy  grid vs exact at separations 0.5 to 8 widths: worst relative miss 5.1e-03
+PASS D2 Penrose's clock in Planck cells: one write when the summed squared slope-mismatch per cell reaches 8 pi  c^4/(G hbar) = c/l_P^2 to 0e+00; for a 0.5 micron sphere (tau = 0.85 s) the cell count over tau is 1.000000000000
+PASS D3 counting cells plainly is blind to mass: it can't be Penrose's clock  lead/foam rate ratio: count 1, Diosi-Penrose 1.43e+05; growth R^3 vs R^5; a count gives 1.8e+130 writes/s for a 1 micron sphere
+PASS D4 small separations: E_G ~ r^2/(12 sqrt(pi) R0^3), giving heating hbar G m/(4 sqrt(pi) R0^3)  coefficient 0.047016 vs 1/(12 sqrt pi) = 0.047016; 3 x coefficient = 1/(4 sqrt pi) exactly
+PASS D5 mass smeared on a Planck cell heats matter absurdly; the underground bound needs ~3e24 cells  heating per nucleon: Planck cell 3.9e+32 W, nuclear size 9.6e-28 W, at the bound 1.1e-41 W; Planck cell over the bound by 10^74; bound = 3.3e+24 Planck lengths
+PASS D6 an outside field cancels from E_G; it changes only the branches' winding, a coherent phase  E_G with a 50x outside mass nearby changes by 1e-15; neutron split 1 cm: winding gap 1.56e+06 rad/s (seen, coherent) vs D-P rate 1.0e-15 /s (tau ~ 3e+07 yr)
+PASS D7 Diosi-Penrose shrinks the helix's radius at E_G/hbar whatever its winding rate; the odds don't move  radius after 2/Gamma matches sin(theta) e^(-2) to 3e-07 for winding 1 to 1000 Gamma; height (odds) drifts 6e-17
+PASS D8 time-dilation decoherence is the 'tighter helix' settling; it scales unlike Diosi-Penrose  0.5 micron sphere split by its diameter: time dilation 1.8e+03 s at 300 K, 5.3e+05 s at 1 K, 1.8e+06 s at g/1000; Diosi-Penrose 0.85 s in every case
+PASS D9 the second axis is the pull of probability: flow = W |a||b| sin(phase gap); one axis gives none  flow law holds to 9e-08 (odds swing 0.26); helix alone: odds swing 9e-16; P0 - P1 = height on the helix axis to 1e-15
+PASS D10 a tight coil pulls the path sum onto the least-action path; the pull's width goes like sqrt(hbar)  within 6 widths of the least-action point the arrows sum to 0.949 of the whole at hbar=0.1, 0.947 of the whole at hbar=0.01, 0.947 of the whole at hbar=0.001; stationary phase exact to 2e-07; width ~ hbar^0.50
+PASS D11 in space the pull is the same formula: current = 2t |a||b| sin(phase gap); the packet rides its winding  odds change = current in - out to 3e-12; packet speed 1.429 vs 2t sin(k0) = 1.435
+
+11 of 11 checks pass

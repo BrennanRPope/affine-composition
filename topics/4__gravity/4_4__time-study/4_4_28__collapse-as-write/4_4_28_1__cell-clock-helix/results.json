@@ -1,0 +1,141 @@
+{
+ "D1": {
+  "pass": true,
+  "check": "D1 E_G as the field energy of the difference matches the exact self-energy",
+  "info": "grid vs exact at separations 0.5 to 8 widths: worst relative miss 5.1e-03",
+  "rows": [
+   [
+    0.5,
+    0.01152862008324796,
+    0.011536803211282476
+   ],
+   [
+    1.0,
+    0.0436569504539469,
+    0.04368970573470976
+   ],
+   [
+    2.0,
+    0.14270780149143797,
+    0.14283918707289883
+   ],
+   [
+    4.0,
+    0.31482763280006193,
+    0.3153590172930181
+   ],
+   [
+    8.0,
+    0.4369697324987218,
+    0.4391895854749135
+   ]
+  ],
+  "worst": 0.005054429908193948
+ },
+ "D2": {
+  "pass": true,
+  "check": "D2 Penrose's clock in Planck cells: one write when the summed squared slope-mismatch per cell reaches 8 pi",
+  "info": "c^4/(G hbar) = c/l_P^2 to 0e+00; for a 0.5 micron sphere (tau = 0.85 s) the cell count over tau is 1.000000000000",
+  "constant_ratio": 1.0,
+  "tau_sphere": 0.8505498948172624,
+  "count": 1.0
+ },
+ "D3": {
+  "pass": true,
+  "check": "D3 counting cells plainly is blind to mass: it can't be Penrose's clock",
+  "info": "lead/foam rate ratio: count 1, Diosi-Penrose 1.43e+05; growth R^3 vs R^5; a count gives 1.8e+130 writes/s for a 1 micron sphere",
+  "ratio_count": 1.0,
+  "ratio_dp": 142884.0,
+  "slope_count": 3.000000000000005,
+  "slope_dp": 5.000000000000007,
+  "count_rate_1um": 1.8402200612120412e+130
+ },
+ "D4": {
+  "pass": true,
+  "check": "D4 small separations: E_G ~ r^2/(12 sqrt(pi) R0^3), giving heating hbar G m/(4 sqrt(pi) R0^3)",
+  "info": "coefficient 0.047016 vs 1/(12 sqrt pi) = 0.047016; 3 x coefficient = 1/(4 sqrt pi) exactly",
+  "coef": [
+   0.04701579503496589,
+   0.04701576688464431,
+   0.047015446013043416
+  ],
+  "coef_theory": 0.04701579862897969
+ },
+ "D5": {
+  "pass": true,
+  "check": "D5 mass smeared on a Planck cell heats matter absurdly; the underground bound needs ~3e24 cells",
+  "info": "heating per nucleon: Planck cell 3.9e+32 W, nuclear size 9.6e-28 W, at the bound 1.1e-41 W; Planck cell over the bound by 10^74; bound = 3.3e+24 Planck lengths",
+  "heat_planck_W": 3.9383409022899e+32,
+  "heat_nuclear_W": 9.622750628338574e-28,
+  "heat_bound_W": 1.0559945819850287e-41,
+  "over_by": 3.729508625779801e+73,
+  "cells_across": 3.341056900089004e+24,
+  "dT_per_s_planck_K": 1.90168580249332e+55
+ },
+ "D6": {
+  "pass": true,
+  "check": "D6 an outside field cancels from E_G; it changes only the branches' winding, a coherent phase",
+  "info": "E_G with a 50x outside mass nearby changes by 1e-15; neutron split 1 cm: winding gap 1.56e+06 rad/s (seen, coherent) vs D-P rate 1.0e-15 /s (tau ~ 3e+07 yr)",
+  "EG_change": 9.72461747905708e-16,
+  "cow_rate": 1558076.7939081385,
+  "dp_rate_neutron": 1.0017207079714752e-15
+ },
+ "D7": {
+  "pass": true,
+  "check": "D7 Diosi-Penrose shrinks the helix's radius at E_G/hbar whatever its winding rate; the odds don't move",
+  "info": "radius after 2/Gamma matches sin(theta) e^(-2) to 3e-07 for winding 1 to 1000 Gamma; height (odds) drifts 6e-17",
+  "radius_err": 2.821276082892732e-07,
+  "odds_drift": 5.551115123125783e-17
+ },
+ "D8": {
+  "pass": true,
+  "check": "D8 time-dilation decoherence is the 'tighter helix' settling; it scales unlike Diosi-Penrose",
+  "info": "0.5 micron sphere split by its diameter: time dilation 1.8e+03 s at 300 K, 5.3e+05 s at 1 K, 1.8e+06 s at g/1000; Diosi-Penrose 0.85 s in every case",
+  "tau_pikovski_300K": 1771.282837815889,
+  "tau_pikovski_1K": 531384.8513447668,
+  "tau_pikovski_lowg": 1771282.8378158894,
+  "tau_dp": 0.8505498948172624,
+  "N_atoms": 34685040824.5691
+ },
+ "D9": {
+  "pass": true,
+  "check": "D9 the second axis is the pull of probability: flow = W |a||b| sin(phase gap); one axis gives none",
+  "info": "flow law holds to 9e-08 (odds swing 0.26); helix alone: odds swing 9e-16; P0 - P1 = height on the helix axis to 1e-15",
+  "flow_err": 8.72516293104475e-08,
+  "swing_two_axes": 0.2648762081600412,
+  "swing_one_axis": 8.881784197001252e-16
+ },
+ "D10": {
+  "pass": true,
+  "check": "D10 a tight coil pulls the path sum onto the least-action path; the pull's width goes like sqrt(hbar)",
+  "info": "within 6 widths of the least-action point the arrows sum to 0.949 of the whole at hbar=0.1, 0.947 of the whole at hbar=0.01, 0.947 of the whole at hbar=0.001; stationary phase exact to 2e-07; width ~ hbar^0.50",
+  "rows": [
+   [
+    0.1,
+    0.9489734661849135,
+    1.6021330866073767e-07,
+    0.22360679774997896
+   ],
+   [
+    0.01,
+    0.9465250270238021,
+    1.4405746093285198e-11,
+    0.07071067811865475
+   ],
+   [
+    0.001,
+    0.9469519302839311,
+    1.6001323344387058e-12,
+    0.022360679774997897
+   ]
+  ]
+ },
+ "D11": {
+  "pass": true,
+  "check": "D11 in space the pull is the same formula: current = 2t |a||b| sin(phase gap); the packet rides its winding",
+  "info": "odds change = current in - out to 3e-12; packet speed 1.429 vs 2t sin(k0) = 1.435",
+  "flow_err": 2.6520730056489583e-12,
+  "v_meas": 1.4291187690854905,
+  "v_th": 1.4347121817990456
+ }
+}

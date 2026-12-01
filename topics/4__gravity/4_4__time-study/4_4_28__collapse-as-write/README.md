@@ -229,6 +229,9 @@ Diósi–Penrose's).
 
 - **Does the log's cell give a Diósi–Penrose clock?** 4.4.25's cell needs ħ and G; does one write per cell of spacetime
   give τ ≈ ħ/E_G, and with which smearing length, inside the bounds of Donadi et al.?
+  **Followed up on [4.4.28.1](4_4_28_1__cell-clock-helix/README.md):** yes as a rewriting (one write per 8π of squared
+  clock-slope mismatch per Planck cell per tick), but a Planck-cell mass smear is out by 10⁷⁴; the smear must be about
+  3×10²⁴ Planck lengths.
 - **Who pays in the log?** The WAY reservoir is outside the law. Could the log's own earlier cells be the reservoir, so
   that the precision of a write grows with how much has been written?
 - **Which outcome?** Still the dice of 4.4.26: hidden from inside, as Bell requires.

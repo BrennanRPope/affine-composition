@@ -11,6 +11,60 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 1, 2026
 
+**The hunt: "it needs to be a noun and it needs to be not just a property ... what is that elephant at the bottom"**
+- *Context:* said on a call at 15:39, after the first brainstorm list for one source of probability and information
+  came back full of abstract quantities (Fisher information, area, counts). He gave the reason: "a twist, for example,
+  to me is a property of a material ... like they talk about gluons and quarks. Those are like the idea of physical
+  objects." Then he took to the clue list read to him as a riddle ("yes i love this ... it's like a riddle"), added
+  clues and asked that the hunt be recorded ("I really, really am liking this hunt").
+- *His clues, in order:* the object may make gravity, not just feel it (15:42); yes to "what it gives off spreads over a
+  surface, so its pull falls as 1/r², with GR's corrections up close" (15:43); "a congregation of these creates
+  gravity. So it's kind of the behavior of all of them together, like a crowd, that creates gravity" (15:44). His test:
+  "what if we created a universe with just one of these and see how it behaves" (15:45).
+- *Tried:* not tested; recorded as [4.4.29, the hunt](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/): nine
+  clues, 100 suspects scored against each, a journal, and his one-two-crowd test planned for when he picks.
+- *Came out:* **open.** A first read: no suspect fits every clue; the coil family fits the probability clues and the
+  crowd family fits the gravity clues.
+- *Known:* gravity from entropy or a crowd of degrees of freedom: Jacobson 1995, Verlinde 2011. The noun-hunt framing
+  and the clue list are his.
+
+**Probability and information "derive from the same underlying physical phenomenon"**
+- *Context:* 15:31 on a call, right after his tight-coil hunch: "I really want to look into the physical nature of
+  probabilities, kind of like almost the physical nature of information ... maybe they're even the same thing", then
+  sharpened at 15:31: not that they are the same, but that "there's some sort of underlying mechanism that shows both
+  probability and information". He asked for a brainstorm of 100 candidates before any test ("any connection at all
+  ... gets logged").
+- *Tried:* two checks (fine-grained counting of equal-weight branches, and the Landauer cost of a record) were written
+  and parked on his word; the brainstorm became the hunt (4.4.29).
+- *Came out:* **not yet tested**, by his choice.
+- *Known:* the shared formula (Shannon's −log p on Born weights; Zurek's envariance; Landauer) is known; whether one
+  physical object gives both is the open question.
+
+**Probability is "a mod over a very tight coil", with "some sort of physical pull"**
+- *Context:* 15:30 on a call, a minute after the extra-axis hunch below, while hearing about Feynman's arrows.
+- *Tried:* [4.4.28.1](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/) D10:
+  each route's weight is its action read mod one turn (the law at k = i); add the arrows route by route at smaller and
+  smaller ħ.
+- *Came out:* **held, in a precise form.** A tight coil pulls the sum onto the least-action path: the arrows of
+  fast-changing routes wind round and cancel, the routes near least action line up, and the band that counts narrows
+  as √ħ (95% of the sum within six widths, at every ħ tried). The mod gives the arrow; the odds are the square of the
+  summed arrows, so the coil gives the pull on the amplitude, not the odds directly.
+- *Known:* stationary phase and the Cornu spiral (Fresnel; Feynman 1948). The coil picture is his.
+
+**The time helix's extra axis "might represent ... the pull of probability"**
+- *Context:* 15:28–15:29 on a call: "tie in the work we did on the helix, the times helix, and how we had to add
+  another axis to make superposition show up", then "It feels like it might represent um, the the probable the pull of
+  probability." *(guess)* The second axis had been the step that forced the Born square on 4.4.2.2.
+- *Tried:* 4.4.28.1 D9 and D11: odds flow on a helix with one axis and with two; the probability current between
+  places.
+- *Came out:* **held, with a correction.** With one axis the odds never move; with the second axis they flow at exactly
+  (second axis) × |a| × |b| × sin(phase gap), and the same formula is how probability flows between places. So the
+  second axis is the pull's link and the phase gap steers it. It is not the phase itself, which winds round the first
+  axis. Also tested: whether a tighter helix changes Penrose's settling time. It doesn't: Diósi–Penrose closes the helix
+  whatever its winding, and the tighter-helix settling is a separate effect (time-dilation decoherence).
+- *Known:* the probability current (Schrödinger, Madelung); time-dilation decoherence (Pikovski et al. 2015). The
+  reading as the helix's second axis is ours, from his hunch.
+
 **"I liked these path integrals of Feynman seem promising ... we could look at it like, uh this is the path it it will
 probably take. Based on the path integrals, previous writings."**
 - *Context:* said on a call a minute after the collapse hunch below, while asking how the log's next entry is chosen.
@@ -191,6 +245,10 @@ Bell at the heart and the cosine derived.**
 
 ## Not yet tested
 
+- **Gravity is quantum, with a small-scale mechanism; there may be "another level below quantum"**, Dec 1 call (background
+  to the hunt above).
+- **Gravity has "no loop", so charge isn't quantized**, Dec 1 call (clue 5 of the hunt).
+- **Superposition and entanglement may be one thing**, Dec 1 call (a suspect on the hunt: an entangled pair).
 - **The helix is tighter when moving slowly** (a picture of time dilation), Dec 1 call.
 - **Numbers as full dimensional structures storing every rung**, Dec 1 call.
 - **Reality as a distributed system with causal consistency, and the speed of light as a processing limit**, Dec 1 call
