@@ -19,10 +19,12 @@ ones, so the two are never confused.
 The worked examples it reads:
   1. the known-math gallery, 0.5 (its end-to-end tests), one column per entry;
   2. the jet solver, 7.2.9, every check in its checks*.py files, grouped by the README step that first names it;
-  3. the side-by-side tables in docs/TEACHING-NOTE.md (any table whose header has "Textbook" and "Where"):
-     each row gets the pieces of the checks its Where cell points to ("Step 12", check ids such as "R1", or a
-     link to a page whose checks*.py is then traced too). New rows are picked up on the next run; a row that
-     points to no runnable check is listed as a gap.
+  3. the textbook side by side, 7.2.10 (Stewart's worked examples, each solved both ways), every check traced with
+     its helper module sbs.py, one column per chapter section of its checks.py;
+  4. the side-by-side tables in docs/TEACHING-NOTE.md (any table whose header has "Textbook"): each row gets the
+     pieces of the checks it points to ("Step 12", check ids such as "R1", a link to a page whose checks*.py is
+     then traced too, or a Stewart section such as "§3.4", matched to the 7.2.10 check for that section). New
+     rows are picked up on the next run; a row that points to no runnable check is listed as a gap.
 
 Writes docs/COVERAGE.md (the gaps first), docs/coverage.csv (UTF-8 with a BOM, opens in Excel) and
 docs/coverage.svg (the heat map: pieces down the side, examples across). --check regenerates them in memory,
@@ -37,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GALLERY = ROOT / "topics/0__trunk/0_5__known-math-gallery/checks_end_to_end.py"
 JETS = ROOT / "topics/7__pure-math/7_2_9__jet-solver/checks.py"
+SIDE = ROOT / "topics/7__pure-math/7_2_10__textbook-side-by-side/checks.py"
 TEACHING = ROOT / "docs/TEACHING-NOTE.md"
 CLAIMS = ROOT / "docs/claims.csv"
 OUT_MD, OUT_CSV, OUT_SVG = ROOT / "docs/COVERAGE.md", ROOT / "docs/coverage.csv", ROOT / "docs/coverage.svg"
@@ -156,7 +159,7 @@ class Probe:
         if event == "call":
             if name == "check" and self.on_check and code.co_filename in self.files and code.co_varnames:
                 caller = frame.f_back
-                self.on_check(frame.f_locals.get(code.co_varnames[0]),
+                self.on_check(frame.f_locals.get(code.co_varnames[0]), dict(frame.f_locals),
                               caller.f_lineno if caller is not None and caller.f_code.co_filename in self.files else None)
                 return
             pieces = NAMED.get(name)
@@ -341,20 +344,22 @@ def trace_gallery():
     return out
 
 
-def trace_checks(path):
+def trace_checks(path, extra_files=()):
     """Run a check script whose checks call check(name, ok); the pieces used since the previous check go to
     each check, with any '# uses:' comments written since the previous check. Returns
     [(check id, check name, traced pieces, declared pieces)] in run order."""
     path = Path(path).resolve()
-    probe = Probe([path])
+    probe = Probe([path] + list(extra_files))
     rows = []
 
     src = path.read_text(encoding="utf-8").splitlines()
     last_line = [0]
 
-    def flush(name, line):
-        name = str(name)
-        cid = name.split()[0] if name.split() else name
+    def flush(first, loc, line):
+        first = str(first)
+        cid = first.split()[0] if first.split() else first
+        name = loc.get("name") if isinstance(loc.get("name"), str) and loc.get("name") != first else first
+        name = name if name.startswith(cid) else f"{cid} {name}"
         decl = declared("\n".join(src[last_line[0]:line])) if line else set()
         last_line[0] = line or last_line[0]
         rows.append((cid, name, probe.finish(), decl))
@@ -411,6 +416,31 @@ def jet_examples(rows):
     return [groups[k] for k in sorted(groups)], steps
 
 
+def side_examples(rows):
+    """The textbook side by side (7.2.10): one column per section of its checks.py ('# --- 5, 6 Integrals ---'),
+    placed by the chapter in each check's name (§3.4 -> chapter 3)."""
+    heads = {}                              # chapter -> (column key, title)
+    for line in SIDE.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"#\s*-+\s*(\d+(?:\s*,\s*\d+)*)\s+(.+?)\s*-*\s*$", line)
+        if m:
+            chs = [int(x) for x in re.findall(r"\d+", m.group(1))]
+            for c in chs:
+                heads[c] = ("–".join(map(str, (chs[0], chs[-1]))) if len(chs) > 1 else str(chs[0]), m.group(2))
+    groups = {}
+    for cid, name, pieces, decl in rows:
+        m = re.search(r"§(\d+)\.", name)
+        key, title = heads.get(int(m.group(1)), (m.group(1), "other")) if m else ("0", "other")
+        g = groups.setdefault(key, {"source": "side", "id": "S" + key.split("–")[0], "checks": [], "traced": set(),
+                                    "declared": set(), "label": f"§{key} " + _short(title, 18),
+                                    "title": f"Stewart ch. {key}: {title}"})
+        g["checks"].append(cid)
+        g["traced"] |= pieces
+        g["declared"] |= decl
+    for g in groups.values():
+        g["declared"] -= g["traced"]
+    return [groups[k] for k in sorted(groups, key=lambda k: int(k.split("–")[0]))]
+
+
 def _short(text, n=22):
     text = re.sub(r"[*`]", "", text)
     text = re.sub(r"[,:].*$", "", text)
@@ -418,7 +448,7 @@ def _short(text, n=22):
     return text if len(text) <= n else text[: n - 1].rstrip() + "…"
 
 
-def teaching_rows(jet_rows, jet_steps, extra_cache):
+def teaching_rows(jet_rows, jet_steps, side_rows, extra_cache):
     """Rows of the side-by-side tables in the teachers' note."""
     out = []
     if not TEACHING.exists():
@@ -435,13 +465,16 @@ def teaching_rows(jet_rows, jet_steps, extra_cache):
         if line.startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|$", lines[i + 1].strip()):
             head = [c.strip() for c in line.strip().strip("|").split("|")]
             low = [h.lower() for h in head]
-            if any("textbook" in h for h in low) and "where" in low:
-                w = low.index("where")
+            if any("textbook" in h for h in low):
+                w = low.index("where") if "where" in low else None
                 j = i + 2
                 while j < len(lines) and lines[j].startswith("|"):
                     cells = [c.strip() for c in lines[j].strip().strip("|").split("|")]
                     if len(cells) == len(head):
-                        out.append(_teaching_row(cells[0], cells[w], by_id, by_step, extra_cache))
+                        row = _teaching_row(cells[0], cells[w] if w is not None else "", by_id, by_step, extra_cache)
+                        if not row["backing"]:
+                            _by_section(row, " ".join(cells), side_rows)
+                        out.append(row)
                     j += 1
                 i = j
                 continue
@@ -483,6 +516,19 @@ def _teaching_row(label, where, by_id, by_step, extra_cache):
             "traced": traced, "declared": decl - traced, "backing": backing}
 
 
+def _by_section(row, text, side_rows):
+    """A row that names a textbook section (§3.4) and nothing else is backed by the 7.2.10 check for that
+    section; when a section has several, the one whose name shares the most words with the row."""
+    words = lambda t: set(re.findall(r"[a-z]{3,}", t.lower()))
+    for sec in re.findall(r"§(\d+\.\d+)", text):
+        cands = [r for r in side_rows if re.search(rf"§{re.escape(sec)}\b", r[1])]
+        if cands:
+            best = max(cands, key=lambda r: len(words(r[1]) & words(text)))
+            row["traced"] |= best[2]
+            row["declared"] |= best[3] - row["traced"]
+            row["backing"].append(f"7.2.10 {best[0]}")
+
+
 # -- the run ----------------------------------------------------------------------------------------
 def collect():
     t0 = time.perf_counter()
@@ -491,10 +537,12 @@ def collect():
     for script in [JETS] + sorted(p for p in JETS.parent.glob("checks*.py") if p != JETS):
         jet_rows += trace_checks(script)
     jets, jet_steps = jet_examples(jet_rows)
-    teaching = teaching_rows(jet_rows, jet_steps, {})
-    examples = gallery + jets + teaching
+    side_rows = trace_checks(SIDE, [SIDE.parent / "sbs.py"]) if SIDE.exists() else []
+    side = side_examples(side_rows)
+    teaching = teaching_rows(jet_rows, jet_steps, side_rows, {})
+    examples = gallery + jets + side + teaching
     claims = list(csv.DictReader(open(CLAIMS, encoding="utf-8-sig")))
-    return examples, claims, jet_rows, jet_steps, time.perf_counter() - t0
+    return examples, claims, jet_rows + side_rows, jet_steps, time.perf_counter() - t0
 
 
 def cell(ex, p):
@@ -542,7 +590,7 @@ def _esc(s):
 def render_svg(examples):
     cw, ch, left, top = 18, 18, 330, 200
     groups = [("gallery", "gallery (0.5)"), ("jets", "jet solver steps (7.2.9)"),
-              ("teaching", "teachers' note")]
+              ("side", "Stewart (7.2.10)"), ("teaching", "teachers' note")]
     xs, x, gx = [], left, []
     for g, gname in groups:
         cols = [ex for ex in examples if ex["source"] == g]
@@ -615,9 +663,11 @@ def render_md(examples, claims, jet_rows, jet_steps):
     a("")
     a(f"- **{n_used} of {len(PIECES)} pieces** are exercised by at least one worked example "
       f"({n_traced} seen by the tracer, {n_used - n_traced} only declared).")
-    a(f"- **{len(examples)} worked examples** read: {sum(ex['source'] == 'gallery' for ex in examples)} gallery entries, "
-      f"{len(jet_rows)} jet-solver checks in {sum(ex['source'] == 'jets' for ex in examples)} steps, "
-      f"{len(teach)} side-by-side rows in the teachers' note.")
+    a(f"- **{len(examples)} columns** in the map: {sum(ex['source'] == 'gallery' for ex in examples)} gallery entries, "
+      f"{sum(ex['source'] == 'jets' for ex in examples)} jet-solver steps, "
+      f"{sum(len(ex['checks']) for ex in examples if ex['source'] == 'side')} Stewart side-by-side examples grouped "
+      f"into {sum(ex['source'] == 'side' for ex in examples)} chapters, "
+      f"{len(teach)} side-by-side rows in the teachers' note ({len(jet_rows)} checks traced in all).")
     tot = len(claims)
     wd = len(cstat.get("worked, partly by declaration", []))
     a(f"- **Claims ({tot} rows in docs/claims.csv):** {len(cstat.get('worked', [])) + wd} worked (every core piece they "
@@ -688,7 +738,7 @@ def render_md(examples, claims, jet_rows, jet_steps):
     for ex in examples:
         ps = [p for p in PIECE_IDS if cell(ex, p)]
         label = ex["title"]
-        if ex["source"] == "jets":
+        if ex["source"] in ("jets", "side"):
             label += " (checks " + ", ".join(ex["checks"]) + ")"
         if ex["source"] == "teaching":
             label = "Teachers' note: " + label + (" (backed by " + ", ".join(ex["backing"]) + ")" if ex["backing"] else " (no check)")
@@ -713,9 +763,12 @@ def render_md(examples, claims, jet_rows, jet_steps):
       "step 0 is the flat dial, and dividing by a jet with a sample at 0 is the wall.")
     a("- **The gallery** (0.5): each entry is one example. **The jet solver** (7.2.9): each check is traced on its own "
       "(the pieces used since the previous check), and checks are grouped by the README step that first names them. "
-      "**The teachers' note:** every table whose header has \"Textbook\" and \"Where\" is read row by row; a row "
-      "gets the pieces of the checks its Where cell points to (\"Step 12\", a check id, or a link to a page whose "
-      "checks are then traced too). New rows, such as more side-by-sides from a textbook, are picked up on the next run.")
+      "**The textbook side by side** (7.2.10): each check is traced on its own, with its helper `sbs.py`, and "
+      "grouped by the chapter sections of its checks.py. **The teachers' note:** every table whose header has "
+      "\"Textbook\" is read row by row; a row gets the pieces of the checks it points to (\"Step 12\", a check id, a "
+      "link to a page whose checks are then traced too, or a Stewart section such as §3.4, matched to the 7.2.10 "
+      "check for that section and, when a section has several, the one whose name shares the most words with the "
+      "row). New rows, such as more side-by-sides from a textbook, are picked up on the next run.")
     a("- **To add a source** or a named move, edit the lists at the top of `tools/law_coverage.py`.")
     a("")
     a("## Assumptions")

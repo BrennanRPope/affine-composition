@@ -1,0 +1,42 @@
+PASS E01 [S] §2.2 (x-1)/(x^2-1) -> 1/2 (textbook: factor and cancel)
+PASS E02 [H] §2.2 (sqrt(t^2+9)-3)/t^2 -> 1/6 (textbook: rationalise)
+PASS E03 [N] §2.3 x^2 sin(1/x) -> 0: no jet at 0; the squeeze |.| <= x^2 is the answer
+PASS E04 [S] §2.6 (3x^2-x-2)/(5x^2+4x+1) -> 3/5 (textbook: divide by x^2)
+PASS E05 [H] §2.7 x^2-8x+9: step-k quotient = 2a - 8 + k exactly (the k is the corner)
+PASS E06 [S] §2.8 sqrt from the definition: quotient = 1/(sqrt(a+k)+sqrt(a)) -> 1/(2 sqrt a)
+PASS E07 [H] §3.1 power rule: x^3 quotient = 3a^2 + 3ak + k^2; falling powers exact at every k
+PASS E08 [H] §3.1 e^x: at step k the solver compounds, samples (1+k)^i; (1+k)^(1/k) -> e
+PASS E09 [H] §3.2 product rule: D(fg) = f Dg + g Df + Df Dg (corner) exactly; (x e^x)'(1) = 2e
+PASS E10 [S] §3.2 quotient (x^2+x-2)/(x^3+6): y'(1) = 3/7; 1/g's step rate is the law's inverse
+PASS E11 [N] §3.3 sin t/t -> 1: the jet of sin assumes it; the textbook's squeeze stands
+PASS E12 [H] §3.4 sqrt(x^2+1): composed tangent lines have slope 2/sqrt5 = the jet's rate
+PASS E13 [S] §3.5 circle x^2+y^2 = 25 at (3,4): slope -3/4 (textbook: implicit differentiation)
+PASS E14 [H] §3.6 log differentiation: y'/y(1) = 3/4 + 1/2 - 3 = -7/4; at step k rates compose by the law
+PASS E15 [S] §3.9 ladder: top falls at 3/4 ft/s (textbook: implicit differentiation in t)
+PASS E16 [S] §3.10 sqrt(x+3) near 1: order-1 jet = tangent line; sqrt 3.98 ~ 1.995, sqrt 4.05 ~ 2.0125
+PASS E17 [N] §4.1 x^3-3x^2+1 on [-1/2,4]: max 17, min -3; finding f' = 0 is algebra, not the law
+PASS E18 [N] §4.2 MVT x^3-x on [0,2]: c = 2/sqrt3 (existence); stepped rates average exactly 3
+PASS E19 [H] §4.4 (tan x - x)/x^3 -> 1/3 in one jet pass (textbook: L'Hopital three times)
+PASS E20 [N] §4.4 e^x/x^2 -> oo: e^(1/u) has no jet at u = 0; L'Hopital twice it is
+PASS E21 [S] §4.7 fence: A'(600) = 0, A'' = -4 < 0, A = 720000 (textbook: same steps)
+PASS E22 [S] §4.8 Newton x^3-2x-5 from 2: 2.0945514815 (the jet supplies f and f')
+PASS E23 [S] §4.9 a = 6t+4, v(0) = -6, s(0) = 9: s = t^3 + 2t^2 - 6t + 9
+PASS E24 [H] §5.1 x^2 on [0,1]: S at step 1/n is the exact Riemann sum; R - 1/3 = k/2 + k^2/6
+PASS E25 [H] §5.3 FTC: D(S(a)) = a exactly at k = 1/3 and at k = 0 (the telescope)
+PASS E26 [N] §5.5 x^3 cos(x^4+2) on [0,1] = (sin 3 - sin 2)/4 numerically; no antiderivative
+PASS E27 [S] §6.2 ball by slices: pi * 4r^3/3 exactly (textbook: the same integral)
+PASS E28 [S] §7.1 x sin x: sin x - x cos x checks by one jet pass; by parts at step 1 keeps a corner
+PASS E29 [N] §7.3 sqrt(9-x^2)/x^2: trig substitution finds it; the jet only checks the answer
+PASS E30 [N] §7.4 partial fractions: (1/2)ln x + (1/10)ln(2x-1) - (1/10)ln(x+2) checks; not found
+PASS E31 [H] §7.7 1/x on [1,2], n = 5: T ~ 0.695635, M ~ 0.691908; trapezoid on y' = ly is the symmetric step
+PASS E32 [N] §7.8 1/x^2 on [1, b] = 1 - 1/b; the b -> oo limit is analysis, not the law
+PASS E33 [H] §9.2 Euler y' = x + y, h = 0.1: y(0.3) ~ 1.362 = three composed lines = solver at k = h
+PASS E34 [S] §9.3 y' = x^2/y^2, y(0) = 2: rungs of (x^3+8)^(1/3) with no separating; closed form still needs it
+PASS E35 [H] §9.4 logistic r = 0.08, K = 1000, P(0) = 100: a line in u = 1/P; P(40) = 1000/(1+9e^-3.2) ~ 731.6
+PASS E36 [H] §9.5 y' + 3x^2 y = 6x^2: y = 2 + (y0-2) e^(-x^3), a line in y0 (integrating factor = slope)
+PASS E37 [H] §11.2 sum 5(-2/3)^(n-1) = 3: the fixed point of the line s -> 5 - (2/3)s
+PASS E38 [N] §11.6 sum n^3/3^n converges (ratio -> 1/3; sum 33/8); the law has no part in it
+PASS E39 [S] §11.10 e^x sin x = x + x^2 + x^3/3 - x^5/30 + ... (multiplying jets = multiplying series)
+verdicts: law helps on 15, same on 14, doesn't help on 10 (of 39 worked examples)
+slowest check under 1 s: yes; whole file under 10 s: yes
+39 of 39 checks pass

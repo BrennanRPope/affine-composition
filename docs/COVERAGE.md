@@ -7,7 +7,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 ## The numbers
 
 - **15 of 16 pieces** are exercised by at least one worked example (14 seen by the tracer, 1 only declared).
-- **26 worked examples** read: 9 gallery entries, 59 jet-solver checks in 12 steps, 5 side-by-side rows in the teachers' note.
+- **38 columns** in the map: 9 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
 - **Claims (35 rows in docs/claims.csv):** 15 worked (every core piece they rest on has an example; 3 of them only through a declared piece), 1 partly, 0 with no worked example, and 19 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the law down the side, worked examples across](coverage.svg)
@@ -58,21 +58,21 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 
 | Piece | What it is | Claims | Examples using it |
 |---|---|---|---|
-| `law` | the law a ∘ₖ b = a + b + k·ab | C01 | G1, G2, G3, G4, G5, G6, G7, G8, G9, J2, J5 |
+| `law` | the law a ∘ₖ b = a + b + k·ab | C01 | G1, G2, G3, G4, G5, G6, G7, G8, G9, J2, J5, S3 |
 | `identity` | 0 does nothing (the identity) | C01 | G1, G3, J2, J5 |
 | `commute` | order doesn't matter on one dial | C01 | G7, J2 |
-| `assoc` | grouping doesn't matter | C01 | G8, J2 |
-| `lift` | the lift m = 1 + k·a turns the law into multiplying | C02 | G1*, G9, J6, J8, J13*, T3, T5* |
-| `flat` | k = 0 is plain adding | C03 | J2, J4, J7, J9, J10*, J11, J12, J13*, T1, T2, T4, T5* |
+| `assoc` | grouping doesn't matter | C01 | G8, J2, S9 |
+| `lift` | the lift m = 1 + k·a turns the law into multiplying | C02 | G1*, G9, J6, J8, J13*, S7, T3, T5* |
+| `flat` | k = 0 is plain adding | C03 | J2, J4, J7, J9, J10*, J11, J12, J13*, S2, S3, S4, S5, S7, S9, S11, T1, T2, T4, T5*, T7, T8, T9, T10 |
 | `units` | every nonzero dial is k = 1 in other units | C03 | **none** |
-| `wall` | the wall −1/k absorbs | C04 | G1, G2, G3, J4, J8, J11, J12, T1, T4 |
-| `wayback` | the way back −a/(1 + k·a) | C04 | G9, J4, J6, J8, J9, J11, J12, T1, T3, T4 |
+| `wall` | the wall −1/k absorbs | C04 | G1, G2, G3, J4, J8, J11, J12, S2, S4, T1, T4 |
+| `wayback` | the way back −a/(1 + k·a) | C04 | G9, J4, J6, J8, J9, J11, J12, S2, S3, S4, S7, S9, T1, T3, T4, T7, T8, T10 |
 | `line` | the element as the line y = mx + b, dial k = (m − 1)/b | C05 C30 | G9 |
 | `twodials` | two dials don't commute: gap b₁b₂(k₁ − k₂) | C06 | G9 |
 | `plane` | the two-dial law (a + b + k·ab)/(1 − d·ab) | C07 C10 | G5 |
 | `levels` | the law on matrices, quaternions, tensors | C23 | G7 |
 | `power` | repeating the law: its power, the first rung up | C08 | G2, G3, J5 |
-| `jets` | the step-k jet (ε² = k·ε) and the law as a time step | C33 C34 | J2, J3, J4, J5, J6, J7, J8, J9, J11, J12, T1, T2, T3, T4 |
+| `jets` | the step-k jet (ε² = k·ε) and the law as a time step | C33 C34 | J2, J3, J4, J5, J6, J7, J8, J9, J11, J12, S2, S3, S4, S5, S7, S9, S11, T1, T2, T3, T4, T6, T7, T8, T9, T10 |
 | `write` | the write rule next = last ∘ₖ old | C27 C28 C29 | J10*, J13*, T5* |
 
 \* declared with `# uses:`, not seen by the tracer.
@@ -102,11 +102,23 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | J11 | Step 11: the contest test, and the Gaussian (checks C1, C2, C3, C4, C5, C6, C7, C8, C9a, C9b, C9c) | flat, wall, wayback, jets |
 | J12 | Step 12: related rates, a cone filling with water (checks R1, R2, R3) | flat, wall, wayback, jets |
 | J13 | Step 13: the three simplest PDEs, each against its known solution (checks P1a, P1b, P2, P3) | lift*, flat*, write* |
+| S2 | Stewart ch. 2: Limits and derivatives (checks E01, E02, E03, E04, E05, E06) | flat, wall, wayback, jets |
+| S3 | Stewart ch. 3: Differentiation rules (checks E07, E08, E09, E10, E11, E12, E13, E14, E15, E16) | law, flat, wayback, jets |
+| S4 | Stewart ch. 4: Applications of differentiation (checks E17, E18, E19, E20, E21, E22, E23) | flat, wall, wayback, jets |
+| S5 | Stewart ch. 5–6: Integrals (checks E24, E25, E26, E27) | flat, jets |
+| S7 | Stewart ch. 7: Techniques (checks E28, E29, E30, E31, E32) | lift, flat, wayback, jets |
+| S9 | Stewart ch. 9: Differential equations (checks E33, E34, E35, E36) | assoc, flat, wayback, jets |
+| S11 | Stewart ch. 11: Series (checks E37, E38, E39) | flat, jets |
 | T1 | Teachers' note: Cone tank filling (Stewart §3.9) (backed by R1, R2, R3) | flat, wall, wayback, jets |
 | T2 | Teachers' note: y′ = y² (backed by N1, N2, N3) | flat, jets |
 | T3 | Teachers' note: y″ + y = 0 (backed by O1, O2a, O2b, O2c, O2d, O3, O4a, O4b, O4c, O4d, O5) | lift, wayback, jets |
 | T4 | Teachers' note: Gaussian integral (backed by C1, C2, C3, C4, C5, C6, C7, C8, C9a, C9b, C9c) | flat, wall, wayback, jets |
 | T5 | Teachers' note: Plucked string (backed by P1a, P1b, P2, P3) | lift*, flat*, write* |
+| T6 | Teachers' note: §2.7 f′ from the definition (backed by 7.2.10 E05) | jets |
+| T7 | Teachers' note: §3.4 chain rule (backed by 7.2.10 E12) | flat, wayback, jets |
+| T8 | Teachers' note: §4.4 (tan x − x)/x³ (backed by 7.2.10 E19) | flat, wayback, jets |
+| T9 | Teachers' note: §3.9 sliding ladder (backed by 7.2.10 E15) | flat, jets |
+| T10 | Teachers' note: §7.4 partial fractions (backed by 7.2.10 E30) | flat, wayback, jets |
 
 ## Claims
 
@@ -151,7 +163,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 ## How it reads the examples
 
 - **The tracer** (`sys.setprofile`) sees every Python call while an example runs. A call of the law (`circ`, `law`) is read by its values: k = 0 is the flat dial, an argument at −1/k is the wall, a result of 0 from a nonzero input is a way back, the same pair in both orders is commutativity, both groupings of three is associativity, and a result fed back in with the same step is the law's power. Named moves (`law_inv`, `forward`, `backward`, `symmetric`, the jet's `D`, `S`, `solve`, a line's `as_line` and `stack`, `two_dial`, `lawq`) count for the piece they implement; stacking two lines whose dials (m − 1)/b differ is the two-dials gap; a jet product at step 0 is the flat dial, and dividing by a jet with a sample at 0 is the wall.
-- **The gallery** (0.5): each entry is one example. **The jet solver** (7.2.9): each check is traced on its own (the pieces used since the previous check), and checks are grouped by the README step that first names them. **The teachers' note:** every table whose header has "Textbook" and "Where" is read row by row; a row gets the pieces of the checks its Where cell points to ("Step 12", a check id, or a link to a page whose checks are then traced too). New rows, such as more side-by-sides from a textbook, are picked up on the next run.
+- **The gallery** (0.5): each entry is one example. **The jet solver** (7.2.9): each check is traced on its own (the pieces used since the previous check), and checks are grouped by the README step that first names them. **The textbook side by side** (7.2.10): each check is traced on its own, with its helper `sbs.py`, and grouped by the chapter sections of its checks.py. **The teachers' note:** every table whose header has "Textbook" is read row by row; a row gets the pieces of the checks it points to ("Step 12", a check id, a link to a page whose checks are then traced too, or a Stewart section such as §3.4, matched to the 7.2.10 check for that section and, when a section has several, the one whose name shares the most words with the row). New rows, such as more side-by-sides from a textbook, are picked up on the next run.
 - **To add a source** or a named move, edit the lists at the top of `tools/law_coverage.py`.
 
 ## Assumptions

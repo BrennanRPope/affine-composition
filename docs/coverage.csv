@@ -1,17 +1,17 @@
-﻿piece,what it is,claims,examples using it,G1 1 Doppler and redshift…,G2 2 Compound growth,G3 3 At least one of indep…,G4 4 Tsallis entropy of in…,G5 5 Relativistic velocity…,G6 6 Lenses,G7 7 Turns in 3D,G8 8 Averaging,G9 9 Temperature scales as…,J2 2 number (a jet),J3 3 rate,J4 4 dividing,J5 5 exponential growth,J6 6 harmonic oscillator,J7 7 nonlinear equation,J8 8 heat equation,J9 9 bound,J10 10 wave equation at the…,J11 11 contest test,J12 12 related rates,J13 13 three simplest PDEs,T1 Cone tank filling,T2 y′ = y²,T3 y″ + y = 0,T4 Gaussian integral,T5 Plucked string
-law,the law a ∘ₖ b = a + b + k·ab,C01,11,traced,traced,traced,traced,traced,traced,traced,traced,traced,traced,,,traced,,,,,,,,,,,,,
-identity,0 does nothing (the identity),C01,4,traced,,traced,,,,,,,traced,,,traced,,,,,,,,,,,,,
-commute,order doesn't matter on one dial,C01,2,,,,,,,traced,,,traced,,,,,,,,,,,,,,,,
-assoc,grouping doesn't matter,C01,2,,,,,,,,traced,,traced,,,,,,,,,,,,,,,,
-lift,the lift m = 1 + k·a turns the law into multiplying,C02,7,declared,,,,,,,,traced,,,,,traced,,traced,,,,,declared,,,traced,,declared
-flat,k = 0 is plain adding,C03,12,,,,,,,,,,traced,,traced,,,traced,,traced,declared,traced,traced,declared,traced,traced,,traced,declared
-units,every nonzero dial is k = 1 in other units,C03,0,,,,,,,,,,,,,,,,,,,,,,,,,,
-wall,the wall −1/k absorbs,C04,9,traced,traced,traced,,,,,,,,,traced,,,,traced,,,traced,traced,,traced,,,traced,
-wayback,the way back −a/(1 + k·a),C04,10,,,,,,,,,traced,,,traced,,traced,,traced,traced,,traced,traced,,traced,,traced,traced,
-line,"the element as the line y = mx + b, dial k = (m − 1)/b",C05 C30,1,,,,,,,,,traced,,,,,,,,,,,,,,,,,
-twodials,two dials don't commute: gap b₁b₂(k₁ − k₂),C06,1,,,,,,,,,traced,,,,,,,,,,,,,,,,,
-plane,the two-dial law (a + b + k·ab)/(1 − d·ab),C07 C10,1,,,,,traced,,,,,,,,,,,,,,,,,,,,,
-levels,"the law on matrices, quaternions, tensors",C23,1,,,,,,,traced,,,,,,,,,,,,,,,,,,,
-power,"repeating the law: its power, the first rung up",C08,3,,traced,traced,,,,,,,,,,traced,,,,,,,,,,,,,
-jets,the step-k jet (ε² = k·ε) and the law as a time step,C33 C34,14,,,,,,,,,,traced,traced,traced,traced,traced,traced,traced,traced,,traced,traced,,traced,traced,traced,traced,
-write,the write rule next = last ∘ₖ old,C27 C28 C29,3,,,,,,,,,,,,,,,,,,declared,,,declared,,,,,declared
+﻿piece,what it is,claims,examples using it,G1 1 Doppler and redshift…,G2 2 Compound growth,G3 3 At least one of indep…,G4 4 Tsallis entropy of in…,G5 5 Relativistic velocity…,G6 6 Lenses,G7 7 Turns in 3D,G8 8 Averaging,G9 9 Temperature scales as…,J2 2 number (a jet),J3 3 rate,J4 4 dividing,J5 5 exponential growth,J6 6 harmonic oscillator,J7 7 nonlinear equation,J8 8 heat equation,J9 9 bound,J10 10 wave equation at the…,J11 11 contest test,J12 12 related rates,J13 13 three simplest PDEs,S2 §2 Limits and deriva…,S3 §3 Differentiation r…,S4 §4 Applications of d…,S5 §5–6 Integrals,S7 §7 Techniques,S9 §9 Differential equa…,S11 §11 Series,T1 Cone tank filling,T2 y′ = y²,T3 y″ + y = 0,T4 Gaussian integral,T5 Plucked string,T6 §2.7 f′ from the defi…,T7 §3.4 chain rule,T8 §4.4/x³,T9 §3.9 sliding ladder,T10 §7.4 partial fractions
+law,the law a ∘ₖ b = a + b + k·ab,C01,12,traced,traced,traced,traced,traced,traced,traced,traced,traced,traced,,,traced,,,,,,,,,,traced,,,,,,,,,,,,,,,
+identity,0 does nothing (the identity),C01,4,traced,,traced,,,,,,,traced,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,
+commute,order doesn't matter on one dial,C01,2,,,,,,,traced,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+assoc,grouping doesn't matter,C01,3,,,,,,,,traced,,traced,,,,,,,,,,,,,,,,,traced,,,,,,,,,,,
+lift,the lift m = 1 + k·a turns the law into multiplying,C02,8,declared,,,,,,,,traced,,,,,traced,,traced,,,,,declared,,,,,traced,,,,,traced,,declared,,,,,
+flat,k = 0 is plain adding,C03,23,,,,,,,,,,traced,,traced,,,traced,,traced,declared,traced,traced,declared,traced,traced,traced,traced,traced,traced,traced,traced,traced,,traced,declared,,traced,traced,traced,traced
+units,every nonzero dial is k = 1 in other units,C03,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+wall,the wall −1/k absorbs,C04,11,traced,traced,traced,,,,,,,,,traced,,,,traced,,,traced,traced,,traced,,traced,,,,,traced,,,traced,,,,,,
+wayback,the way back −a/(1 + k·a),C04,18,,,,,,,,,traced,,,traced,,traced,,traced,traced,,traced,traced,,traced,traced,traced,,traced,traced,,traced,,traced,traced,,,traced,traced,,traced
+line,"the element as the line y = mx + b, dial k = (m − 1)/b",C05 C30,1,,,,,,,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+twodials,two dials don't commute: gap b₁b₂(k₁ − k₂),C06,1,,,,,,,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+plane,the two-dial law (a + b + k·ab)/(1 − d·ab),C07 C10,1,,,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+levels,"the law on matrices, quaternions, tensors",C23,1,,,,,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+power,"repeating the law: its power, the first rung up",C08,3,,traced,traced,,,,,,,,,,traced,,,,,,,,,,,,,,,,,,,,,,,,,
+jets,the step-k jet (ε² = k·ε) and the law as a time step,C33 C34,26,,,,,,,,,,traced,traced,traced,traced,traced,traced,traced,traced,,traced,traced,,traced,traced,traced,traced,traced,traced,traced,traced,traced,traced,traced,,traced,traced,traced,traced,traced
+write,the write rule next = last ∘ₖ old,C27 C28 C29,3,,,,,,,,,,,,,,,,,,declared,,,declared,,,,,,,,,,,,declared,,,,,

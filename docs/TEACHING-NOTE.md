@@ -78,8 +78,25 @@ exist on [7.2.9](../topics/7__pure-math/7_2_9__jet-solver/README.md):
 | Gaussian integral | square it, switch to polar | same switch; the law doesn't make it, the person does | Step 11 |
 | Plucked string | d'Alembert's formula | one cell per step is exact | Step 13 |
 
-**Open, and the main job:** many more of these, taken in order from a standard textbook's worked examples, including
-the ones where the law does not help, so the comparison is honest.
+**Now done for a first run: [7.2.10](../topics/7__pure-math/7_2_10__textbook-side-by-side/).** 39 of Stewart's
+worked examples, in his order from limits to series, each worked both ways, with a check on every answer. The law
+helps on 15, does the same work on 14 and doesn't help on 10. Where it helps it mostly gives a reason (11 of the 15:
+the corner behind the product rule, lines composing behind the chain rule, the telescope behind the fundamental
+theorem, Euler's method as the law itself); only 4 are shortcuts (two 0/0 limits in one jet pass, an exact Riemann
+sum, the logistic as a line in 1/P). It doesn't help with existence (MVT, convergence), limits at infinity or finding
+antiderivatives; there the jet can only check an answer. A few rows, as a taste:
+
+| Stewart | Textbook method | With the law | Verdict |
+|---|---|---|---|
+| §2.7 f′ from the definition | expand, cancel h, let h → 0 | the step-k quotient is exactly 2a − 8 + k; drop the corner k | helps (reason) |
+| §3.4 chain rule | memorise f′(g(x))g′(x) | tangent lines y = mx + b compose, slopes multiply | helps (reason) |
+| §4.4 (tan x − x)/x³ | L'Hôpital three times | one jet pass: 1/3 | helps (routine) |
+| §3.9 sliding ladder | implicit differentiation in t | x = 6 + ε, y = 8 + sε: the same arithmetic | same |
+| §7.4 partial fractions | split and integrate | can't find it; checks it in one pass | doesn't help |
+
+The page also maps each row to the published alternative that already treats it the law's way (Thompson's corner,
+Keisler's infinitesimals, Bell's ε² = 0, automatic differentiation, *Concrete Mathematics*' falling powers).
+**Open:** more chapters (polar, partial derivatives, multiple integrals) and a second textbook.
 
 ## When students ask "which method do I use?"
 
@@ -91,7 +108,8 @@ method for choosing coordinates. The law sits underneath them as the stepping ru
 
 ## Open spots (where the idea is still fuzzy)
 
-- **Open:** no worked-example sheet or exercises yet, and nothing has been tried with students.
+- **Open:** a worked-example side by side now exists ([7.2.10](../topics/7__pure-math/7_2_10__textbook-side-by-side/)), but no
+  exercises yet, and nothing has been tried with students.
 - **Open:** how to get from "a number" to "a jet" (a number that keeps its rates) without losing a class. The
   samples picture (a jet is a few samples k apart) may be the way in; untested.
 - **Open:** the contest tricks (substitutions, splits, the Gaussian's polar move) are not folded into the law; the
