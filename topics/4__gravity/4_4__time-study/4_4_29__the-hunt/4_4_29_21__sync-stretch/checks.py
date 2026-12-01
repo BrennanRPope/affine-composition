@@ -244,5 +244,30 @@ say("T4  the budget follows from the minimum: where the mass has no pressure (no
 say("T4  beta is not reached by a quadratic cost (second order needs the cost's own self-sync: Deser 1970 gets GR from "
     "it). The lift's exponential rate gives beta = 1 in the isotropic form (4.4.29.18), consistent with GR to that order.")
 res['T4'] = dict(static_cost=str(Lstat), runs=t4)
+
+# ---------------- T5: Mercury's full turn, frame sync for space plus the lift for the clock ----------------
+# Brennan, 22:05, "Make it a frame": each point's clock is a whole frame. Frame sync fixes space to first order (Psi = Phi,
+# T2), which is all Mercury needs of space. Of the clock, Mercury needs the second order (PPN beta), and the axioms already
+# give it: the lift composes many small slowdowns by multiplying, so the clock rate is exp(-U) (4.4.29.18).
+# Rule-it-out: with nothing tuned, frame sync + the lift must give light AND Mercury in full; drop the lift (a clock rate
+# straight in U) and Mercury must come out wrong, by (2 + 2 gamma - beta)/3 = 4/3.
+iso = lambda r: (1+2/r)*r**2
+t5cases = {
+ 'frame sync (space 1 + 2U) + the lift (clock exp(-2U))': (lambda r: mp.e**(-2/r), lambda r: 1+2/r, iso),
+ 'frame sync (space 1 + 2U) + a clock straight in U (1 - 2U)': (lambda r: 1-2/r, lambda r: 1+2/r, iso),
+}
+t5 = {}
+for name, (A, Brr, C) in t5cases.items():
+    d, b = bend(A, Brr, C, mp.mpf('1e-8')); rb = float(d*b/4)
+    e_ = mp.mpf('0.2056'); eM = mp.mpf('1e-6')
+    rp = float(mp.re(turn(A, Brr, C, eM, e_))/(6*mp.pi*eM/(1-e_**2)))
+    t5[name] = dict(bending=rb, mercury=rp)
+    say(f"T5  {name}: light bending {rb:.4f} of measured, Mercury {rp:.4f} of measured")
+n5 = list(t5)
+ok5 = abs(t5[n5[0]]['bending']-1) < 1e-3 and abs(t5[n5[0]]['mercury']-1) < 1e-3 and abs(t5[n5[1]]['mercury']-4/3) < 1e-3
+say(f"T5  {'PASS' if ok5 else 'FAIL'}: with each clock a whole frame, the axioms give light bending 1.751\" and Mercury "
+    f"42.98\" a century, nothing tuned: space from frame sync (first order), the clock's second order from the lift. "
+    f"Without the lift's exponential, Mercury comes out 4/3 of measured.")
+res['T5'] = dict(cases=t5)
 open('checks_output.txt', 'w').write("\n".join(out) + "\n")
 json.dump(res, open('results.json', 'w'), indent=1)

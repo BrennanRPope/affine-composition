@@ -15,8 +15,8 @@ def save(fig, name): fig.savefig(os.path.join(OUT, name), dpi=130, bbox_inches="
 
 # ---------------------------------------------------------------- pb1: the bridge map
 fig, ax = plt.subplots(figsize=(18, 13)); ax.set_xlim(-10, 10); ax.set_ylim(-7.6, 7.6); ax.axis("off")
-ax.set_title("pb1 (DRAFT). Bridges from Affine Composition Theory to physics theories", fontsize=17)
-box(ax, 0, 0, "Affine Composition Theory\nlaw  a ∘ₖ b = a + b + k·ab", PURPLE, w=4.2, h=1.3, fs=14)
+ax.set_title("pb1 (DRAFT). Bridges from Root Composition Theory to physics theories", fontsize=17)
+box(ax, 0, 0, "Root Composition Theory\nlaw  a ∘ₖ b = a + b + k·ab", PURPLE, w=4.2, h=1.3, fs=14)
 parts = {  # the law's pieces that do the bridging (inner ring)
     "S10": (-3.3, 2.6, "law on a 10-sphere\n→ symmetry SO(10)"),
     "f": (3.3, 2.6, "twist family f\n(f = 1 is the law)"),

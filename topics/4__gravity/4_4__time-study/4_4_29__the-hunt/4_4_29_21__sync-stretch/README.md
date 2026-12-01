@@ -1,10 +1,10 @@
 # Can the stretch come free from clock sync?
 
-**Tree [4.4.29.21-O](../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 4.2 (gravity)
+**Tree [4.4.29.21-S](../../../../../docs/TREE.md)** · solid · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 4.2 (gravity)
 
-> Brennan, Dec 1, 2026. 21:07: syncing two clocks puts both out of step with their neighbours, "they're all in this dance together". 21:31, "Yes, absolutely", to: can the stretching come for free from clock sync? Of the added rule of 4.4.29.20: "Yes, it feels like a patch." 21:35, on a fixed spacetime budget per cell: "probably correct", but it "could be reworded in a different way that ... hints more at the underlying mechanics". 21:36: "I don't think it's just bookkeeping. I think it's kind of like action ... where it's just going to do the thing that's the cheapest."
+> Brennan, Dec 1, 2026. 21:07: syncing two clocks puts both out of step with their neighbours, "they're all in this dance together". 21:31, "Yes, absolutely", to: can the stretching come for free from clock sync? Of the added rule of 4.4.29.20: "Yes, it feels like a patch." 21:35, on a fixed spacetime budget per cell: "probably correct", but it "could be reworded in a different way that ... hints more at the underlying mechanics". 21:36: "I don't think it's just bookkeeping. I think it's kind of like action ... where it's just going to do the thing that's the cheapest." 22:05, asked whether each point's clock should become a whole frame: "Make it a frame". Axiom 2 now says so (docs/AXIOMS.md).
 
-**Result. Not from syncing rates, however the sync ripples. Yes, if what each point syncs is a whole frame, its clock and its three rulers together, and the sync cost is the cheapest-shape kind that doesn't charge for moving points.** Then space stretches by exactly as much as clocks slow (γ = 1) with no number tuned, and Brennan's fixed spacetime budget per cell comes out of it rather than going in: where nothing pushes on the rulers, the cheapest shape has rate × length = 1, and inside a star, where pressure pushes on them, the budget breaks, just as general relativity says. The catch is honest and small: axiom 2 gives each point its own clock; this needs each point to carry its own rulers too, synced with the clock as one piece. That is a change to an axiom, so it is Brennan's call. It is also known physics: it is the route Fierz and Pauli (1939), Feynman and Deser took to general relativity.
+**Result. Not from syncing rates, however the sync ripples. Yes, if what each point syncs is a whole frame, its clock and its three rulers together, and the sync cost is the cheapest-shape kind that doesn't charge for moving points.** Then space stretches by exactly as much as clocks slow (γ = 1) with no number tuned, and Brennan's fixed spacetime budget per cell comes out of it rather than going in: where nothing pushes on the rulers, the cheapest shape has rate × length = 1, and inside a star, where pressure pushes on them, the budget breaks, just as general relativity says. It needed one widening of axiom 2: each point carries its own rulers as well as its own clock, synced with the clock as one piece. Brennan said yes (22:05, "Make it a frame"), so this is now a core result. **With it, Mercury turns its full 42.98″ too, nothing tuned:** frame sync sets space to first order, which is all Mercury needs of space, and the lift already sets the clock's second order (step 6). It is also known physics: it is the route Fierz and Pauli (1939), Feynman and Deser took to general relativity.
 
 ![The dance ripples outward; rate sync gives a stretch far too small; frame sync's γ is free until the cost is fair to moving points; the fixed budget per cell; one cheapest cost over the net; three ways compared](figures/ss1_sync_stretch.png)
 
@@ -20,6 +20,8 @@
 
 **5. One cheapest cost over the net (panel 5).** Put clock jumps and cell-size jumps into one cost on the lattice: a·dΦ² + b·dΨ² + c·dΦ·dΨ, with the mass slowing clocks. Its cheapest shape has γ = −c/(2b) at every node, exactly. So "cheapest" alone does not fix γ; two numbers in the cost do (1, 0.5, 0, −1 for different choices). Frame sync's fair cost is the one with c = −2b and no clock stiffness of its own: 8Ψ(2Φ − Ψ) per wave, which gives γ = 1 (Lean: `cheapest_ratio`), and the budget then follows at first order wherever nothing pushes on Ψ. Its size term is negative, so the "cheapest" shape is a balance point rather than a bottom, the way mechanics' action and general relativity's own action work. Brennan's "kind of like action" is the right word.
 
+**6. Mercury's full turn (panel 4, last bars).** Mercury needs space only to first order (γ) but the clock to second order (β). Frame sync supplies γ = 1. The clock's second order is already in the axioms: the lift composes many small slowdowns by multiplying them, so the clock rate is e^(−U), which has β = 1 (4.4.29.18). Put together, exact light paths and orbits give light bending 1.0000 and Mercury 1.0000 of measured: 1.751″ and 42.98″ a century. Swap the lift's exponential for a clock rate straight in U and Mercury comes out 4/3 of measured, so the lift is doing real work. The earlier "β = 2" came only from forcing the budget along the radius, which frame sync doesn't ask for: its stretch is the same in every direction.
+
 ## What the checks found (one-time run, saved)
 
 | Test | Rule-it-out (written first) | Found | Verdict |
@@ -29,6 +31,7 @@
 | T2b: frame sync, cost fair to moving points | Must force γ = 1 with nothing tuned | Fierz–Pauli cost; ruler part = clock part, γ = 1 | **Yes** |
 | T3: fixed budget per cell | Must give γ = 1 and β = 1 with nothing tuned | Along the pull with the lift's rate: Mercury 2/3. With rate² = 1 − 2M/r: exact Schwarzschild. Fails inside stars (0.31) | Not a rule; a consequence |
 | T4: one cheapest cost, clocks and sizes | Must fix γ = 1 with nothing tuned | γ = −c/(2b); fixed only by frame sync's fairness | Cheapest + fair = yes |
+| T5: Mercury with frames + the lift | Must give light and Mercury in full with nothing tuned; without the lift, Mercury must miss | 1.0000 and 1.0000; with a clock straight in U, Mercury 1.3333 | **Yes** |
 
 Full printout: [checks_output.txt](checks_output.txt).
 
@@ -42,9 +45,9 @@ Brennan asked for a way to say it that hints at what's underneath. Three, tied t
 
 ## What it means for the hunt
 
-- The stretch can come for free, but not from sync as it stands: it needs each point to carry rulers as well as a clock. That is a widening of axiom 2 (own clock → own frame). With it, γ = 1, the budget, and its failure inside matter all follow, and the same cost predicts gravity waves at light speed with two polarisations. Its known completion, letting the frames' own sync count toward the cost (Deser, 1970), is full general relativity, with a horizon and GR's shadow, unlike the patch.
-- β (Mercury's second-order piece) is not reached by a quadratic cost. The lift's exponential rate gives β = 1 in the isotropic form (4.4.29.18), consistent with general relativity to that order. Taken literally in the radial budget, the lift's rate gives β = 2; that tension is open.
-- Not added to the axioms: the question for Brennan is whether each point's clock should become a whole frame.
+- The stretch comes for free once each point carries rulers as well as a clock. Brennan widened axiom 2 to say so (own clock → own frame, Dec 1, 22:05). With it, γ = 1, the budget, and its failure inside matter all follow, and the same cost predicts gravity waves at light speed with two polarisations. Its known completion, letting the frames' own sync count toward the cost (Deser, 1970), is full general relativity, with a horizon and GR's shadow, unlike the patch.
+- β (Mercury's second-order piece) is not reached by a quadratic cost, but the lift gives it: with frames and the lift together, Mercury turns in full (T5). The β = 2 seen in step 4 belongs to the radial budget only, which frame sync doesn't impose. Open: whether frame sync's own self-sync (Deser's completion) agrees with the lift's e^(−U) at second order. General relativity's does.
+- The patch of 4.4.29.20 is no longer needed for light or Mercury. Its own predictions (no horizon, a shadow 4.6% wider) come from its exact form past first order and stay a forced fit there; frame sync's known completion has a horizon instead.
 
 ## Assumptions
 
@@ -52,7 +55,8 @@ Brennan asked for a way to say it that hints at what's underneath. Three, tied t
 - T1's spring and sync costs are one simple choice; the U² scaling follows from the shift symmetry for any cost built from differences.
 - T2's "same for every moving observer" uses the dial's boosts (velocity addition is the operation, C10) and one complex dial = 1 + 3 (C47, checked numerically only).
 - T2 is exact computer algebra (sympy); T3 is exact geodesics to 40 digits; T4 is a 25³ lattice solved directly.
-- The frame step (a clock plus three rulers per point) is an assumption beyond axiom 2, not derived here.
+- The frame step (a clock plus three rulers per point) is axiom 2 as widened on Dec 1 (Brennan's yes), not derived here. The cost's lowest-order (quadratic) form is a choice; Mercury's second order comes from the lift, not from the cost.
+- T5 (Mercury) uses frame sync's first-order space part with the lift's clock rate e^(−U); the second-order space part does not enter Mercury at this order.
 
 ## Lean
 
@@ -62,9 +66,9 @@ Brennan asked for a way to say it that hints at what's underneath. Three, tied t
 
 - **Known:** Fierz–Pauli (1939), the unique fair quadratic cost for a symmetric tensor field; Feynman's *Lectures on Gravitation* (1962) and Weinberg (1964) on why a spin-2 field gives full light bending; Deser (1970), self-coupling gives full GR; frames as the variable (Kibble 1961; teleparallel gravity); g_tt·g_rr = −1 needs T^t_t = T^r_r (Jacobson, *Class. Quantum Grav.* 24, 2007); Schwarzschild's uniform-density interior (1916); the conformal-factor problem of GR's action (Gibbons, Hawking and Perry, 1978).
 - **Reframing:** "only differences between clocks are real" as the reason rate sync can't stretch space; the budget as a consequence of the cheapest fair cost rather than a rule; local clocks becoming local frames at the complex-dial level.
-- **New (to the theory, small):** the negative result for rate sync with its Lean form, and the comparison of the three routes on one page.
+- **New (to the theory, small):** the negative result for rate sync with its Lean form, the comparison of the three routes on one page, and Mercury's β from the lift rather than from the field's self-coupling. The exponential clock with γ = 1 at first order is known physics too (it is the first-order content of Yilmaz 1958 and of general relativity in isotropic form).
 
 ## Files
 
-- [checks.py](checks.py) → [checks_output.txt](checks_output.txt), [results.json](results.json): the one-time run (about 10 seconds; numpy, scipy, sympy, mpmath).
+- [checks.py](checks.py) → [checks_output.txt](checks_output.txt), [results.json](results.json): the one-time run (about 40 seconds; numpy, scipy, sympy, mpmath).
 - [figure.py](figure.py) → [figures/ss1_sync_stretch.png](figures/ss1_sync_stretch.png).

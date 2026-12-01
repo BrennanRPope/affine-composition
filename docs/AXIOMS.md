@@ -8,8 +8,8 @@ law versus what's not in the law").
 little too muddy." It uses two words instead:
 
 - **Axioms:** the starting assumptions, taken as true without proof (section 1). The first is the operation
-  a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local clocks and their tendency to
-  agree.
+  a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
+  rulers) and their tendency to agree.
 - **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
   is a **core theorem**. Borrowed pieces and forced fits stay labelled as such (section 4).
 
@@ -28,16 +28,23 @@ ring is core results derived from them but only checked numerically. Outside the
 **Axiom 1, the operation: a ∘ₖ b = a + b + k·a·b**, with the lift **1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b)**: the slopes m = 1 + k·a multiply.
 The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05).
 
-- **Axioms 2 and 3, local clocks that tend to agree** (added Dec 1, 2026, 20:08, on Brennan's yes). His words: "let's move it
+- **Axioms 2 and 3, local frames that tend to agree** (local clocks added Dec 1, 2026, 20:08, widened to frames at 22:05,
+  both on Brennan's yes). His words: "let's move it
   to local uh, local turns. And no shared clocks. But a synchronization process that that tends for them to be
   shared", then "I mean, it, te- it, it, it tends for them to be the same, not shared." So each point carries its own
   clock (its own zero of turn), there is no shared clock, and a sync process pulls neighbouring clocks toward the
   same value. Lean makes the assumption explicit as `ClockSync.LocalClocks`. The sync process's form (a soft sync of
   rates, or Kuramoto-style phase sync) is part of the axioms' stated content but still open; 4.4.29.18 found that only
   a rate sync gives clocks that run slow near a mass.
+  **Widened to frames (22:05).** Asked "Should each point's clock become a whole frame?", Brennan answered "Make it a
+  frame". So each point's clock is a whole frame: a clock and three rulers (the 1 + 3 that one complex dial already
+  has, C47), synced with its neighbours as one piece. The stretch then follows if the sync takes the cheapest cost that doesn't
+  charge for sliding points around (sliding points is only relabelling, 4.4.29.20); at lowest order that cost is
+  Fierz–Pauli's (4.4.29.21). That fairness is a working assumption of the derivation, not part of the axiom Brennan
+  approved; it comes from a principle (relabelling), not from a target, and 4.4.29.21's Assumptions list it.
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and clocks tend to agree with their neighbours. Nothing else is assumed: no length unit, no number of dimensions,
-  no time direction, no shared clock.
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours. Nothing else is assumed: no length unit, no number of dimensions, no time direction, no
+  shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
   k·(ab − ba). The half turn (spin ½) falls out at the quaternion and 2×2 levels. Octonions keep only a weaker
@@ -67,6 +74,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
 | A 1/r field's slope of the slope is tidal (trace zero; stretch 2, squeeze 1) | (4.4.29.18) | `ClockSync.tidal_trace`, `tidal_axis_along`, `tidal_axis_across` | 4.4.29.18 |
 | Kept turn counts; the cheapest state with its counts can't decay | (4.4.29.14) | `KeptTurns.total_append`, `cheapest_cannot_decay` | 4.4.29.14 |
 | Strains compose by the operation (stretch ratios multiply) | (4.4.29.16) | `Springs.stretches_compose` | 4.4.29.16 |
+| Sync of rates sees only differences, so it can't stretch space at first order; frame sync's fair cost forces ruler part = clock part (γ = 1) | C69 | `SyncStretch.shift_blind`, `frame_sync_gamma_one`, `cheapest_ratio` | [4.4.29.21](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md) |
 
 The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](../lean-library/THEOREMS.md).
 
@@ -83,6 +91,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | Frame dragging from the dial's boost of a static pull (Lense–Thirring, Gravity Probe B) | (4.2.4, draft) | [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) |
 | A 1/r² pull from the loose coil's width, if it has no spring of its own; a dragging pattern matching Lense–Thirring | (4.4.29.16) | [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md) |
 | The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
+| **Space stretches as much as clocks slow (γ = 1)**, from frame sync (core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned; the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars | C69 | 4.4.29.21 |
 
 ## 4. Borrowed (added by hand), with how each might be derived
 
@@ -112,17 +121,13 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   not in the axioms.
 - **The sync process's form:** a soft sync of rates or Kuramoto-style phase sync? 4.4.29.18: phase sync locks every
   clock to one rate, so no clock runs slow; rate sync gives time dilation. Not decided.
-- **Space stretching with the clocks (γ = 1): asked, waiting on Brennan.** The axioms as they stand leave space flat:
-  clocks touch only time, and the slack field only moves points, which never curves space (4.4.29.20, Lean). So light
-  bends half and Mercury turns a third. The smallest rule that fixes both, with nothing else tuned: **a cell's rest
-  length is the inverse of its clock's rate (rate × length = 1)**. It composes by the lift (Lean), predicts a
-  black-hole shadow 4.6% wider than general relativity and no horizon, and is a forced fit. Not in the axioms unless
-  Brennan says yes.
-- **Clocks as frames (4.4.29.21): asked, waiting on Brennan.** Brennan called the rule above "a patch". Syncing rates
-  can't give the stretch (only differences between clocks are real; Lean). If each point's clock is a whole frame, a
-  clock plus three rulers (the shape one complex dial already has, C47), and frames sync with the cheapest cost that
-  doesn't charge for moving points, γ = 1 follows with nothing tuned, and the fixed spacetime budget per cell follows
-  from it. That widens axiom 2 (own clock → own frame), so it is not in the axioms unless Brennan says yes.
+- **Space stretching with the clocks (γ = 1): decided** (Dec 1, 22:05). The axioms as they stood left space flat
+  (4.4.29.20, Lean). Brennan called the added rule rate × length = 1 "a patch", then widened axiom 2 to frames ("Make it
+  a frame"), and the stretch now follows (section 3, C69). The patch is no longer needed for light or Mercury; its exact
+  form past first order (no horizon, a shadow 4.6% wider) stays a forced fit, not in the axioms.
+- **Frame sync past first order:** does the frames' own self-sync (Deser's completion, which is full general
+  relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
+  Mercury tests; whether a horizon forms is open.
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)

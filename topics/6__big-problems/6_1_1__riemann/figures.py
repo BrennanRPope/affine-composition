@@ -23,7 +23,7 @@ for (x, y), txt, verdict, col in items:
     ax.text(x+1.5, y+0.66, txt, ha='center', va='center', fontsize=8.6)
     ax.text(x+1.5, y+0.1, verdict, ha='center', va='center', fontsize=8.6, color=col, weight='bold')
     ax.annotate('', xy=(4.1 if x < 4 else 6.9, 2.65), xytext=(x+3.0 if x < 4 else x, y+0.55), arrowprops=dict(arrowstyle='->', color=col, lw=1.2))
-ax.set_title('Six roads from Affine Composition Theory toward the Riemann zeros, with where each one ends', fontsize=11)
+ax.set_title('Six roads from Root Composition Theory toward the Riemann zeros, with where each one ends', fontsize=11)
 plt.savefig('figures/fig0-map.png', dpi=150, bbox_inches='tight'); plt.close()
 
 # ---- fig1: prime cube and local-zero lines

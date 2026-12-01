@@ -1,6 +1,6 @@
 # DRAFT. Figures for the bridges study. Colour key on every picture:
 # green = proved or derived from stated assumptions, blue = observed in a lab, orange = conjectured,
-# grey = contested, magenta = ours (Affine Composition Theory), dashed line = a link that is our reading.
+# grey = contested, magenta = ours (Root Composition Theory), dashed line = a link that is our reading.
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch

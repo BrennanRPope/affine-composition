@@ -37,14 +37,17 @@ for s in ['top', 'right']: ax.spines[s].set_visible(False)
 
 ax = axs[1, 0]
 t3 = r['T3']['cases']; nm = list(t3)
-lab3 = ['budget along the pull,\nclock rate from the lift', 'budget along the pull,\nrate² = 1 − 2M/r', 'budget every way\n(the patch, 4.4.29.20)']
-xs = np.arange(3); w = 0.36
-b1 = ax.bar(xs - w/2, [t3[n]['bending'] for n in nm], w*0.92, color=B, label='light bending')
-b2 = ax.bar(xs + w/2, [t3[n]['mercury'] for n in nm], w*0.92, color=O, label='Mercury\'s turn')
-ax.bar_label(b2, labels=[f"{t3[n]['mercury']:.2f}" for n in nm], fontsize=9, color=K, padding=2)
-ax.axhline(1, color=K, lw=1, ls=':'); ax.set_xticks(xs, lab3, fontsize=9); ax.set_ylim(0, 1.35)
+t5 = r['T5']['cases']; n5 = list(t5)
+vals_b = [t3[n]['bending'] for n in nm] + [t5[n5[0]]['bending']]
+vals_m = [t3[n]['mercury'] for n in nm] + [t5[n5[0]]['mercury']]
+lab3 = ['budget along\nthe pull, lift\'s rate', 'budget along\nthe pull, rate²\n= 1 − 2M/r', 'budget every\nway (the patch)', 'frames + the\nlift (axioms\nnow)']
+xs = np.arange(4); w = 0.36
+b1 = ax.bar(xs - w/2, vals_b, w*0.92, color=B, label='light bending')
+b2 = ax.bar(xs + w/2, vals_m, w*0.92, color=O, label='Mercury\'s turn')
+ax.bar_label(b2, labels=[f"{v:.2f}" for v in vals_m], fontsize=9, color=K, padding=2)
+ax.axhline(1, color=K, lw=1, ls=':'); ax.set_xticks(xs, lab3, fontsize=8.5); ax.set_ylim(0, 1.35)
 ax.set_ylabel('share of the measured value'); ax.legend(frameon=False, fontsize=9, loc='upper right', ncol=2)
-ax.set_title('4. A fixed spacetime budget per cell: right only\nwith the right clock rate; fails inside stars', fontsize=11, loc='left')
+ax.set_title('4. Light and Mercury: the budget alone needs the\nright clock; frames + the lift give both', fontsize=11, loc='left')
 for sd in ['top', 'right']: ax.spines[sd].set_visible(False)
 
 ax = axs[1, 1]

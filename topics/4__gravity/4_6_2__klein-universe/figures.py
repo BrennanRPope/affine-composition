@@ -11,7 +11,7 @@ with contextlib.redirect_stdout(io.StringIO()):
     g = runpy.run_path("checks.py")
 R = json.load(open("results.json"))
 OR, BL, GR, RD, GY = "#e07b00", "#1f6fb4", "#2a9d4b", "#c62828", "#777777"
-def draft(fig): fig.text(0.995, 0.005, "DRAFT · Nov 27 2026 · Affine Composition Theory", ha="right", va="bottom", fontsize=8, color=GY)
+def draft(fig): fig.text(0.995, 0.005, "DRAFT · Nov 27 2026 · Root Composition Theory", ha="right", va="bottom", fontsize=8, color=GY)
 
 F = np.array([[0, 0], [0.18, 0], [0.18, 0.5], [0.45, 0.5], [0.45, 0.66], [0.18, 0.66], [0.18, 0.84], [0.55, 0.84], [0.55, 1.0], [0, 1.0]])
 F = F - [0.27, 0.5]

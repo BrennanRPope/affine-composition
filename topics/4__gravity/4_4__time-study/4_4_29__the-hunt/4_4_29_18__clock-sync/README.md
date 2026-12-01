@@ -43,7 +43,7 @@ Each point of the net keeps its own clock, its own zero of turn (the local-turn 
 
 - **Tuned:** Every mass slows its clock the same way (a lag of the same sign), put in so every pair attracts.
 - **Against:** Gravity, which always attracts.
-- **Where it broke:** Opposite clock offsets repel; a clock field alone leaves space flat, so light bends half as much as measured (γ = 0) and Mercury's perihelion shifts a third as much.
+- **Where it broke:** Opposite clock offsets repel; a clock field alone leaves space flat, so light bends half as much as measured (γ = 0) and Mercury's perihelion shifts a third as much. (Fixed since: once each point's clock is a whole frame, frame sync gives the full bending and, with the lift, Mercury's full turn: 4.4.29.21.)
 
 ## Assumptions
 

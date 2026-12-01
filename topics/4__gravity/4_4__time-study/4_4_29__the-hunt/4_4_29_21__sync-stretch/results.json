@@ -204,5 +204,17 @@
     "gamma": -1.0000000000000016
    }
   }
+ },
+ "T5": {
+  "cases": {
+   "frame sync (space 1 + 2U) + the lift (clock exp(-2U))": {
+    "bending": 1.000000023561854,
+    "mercury": 1.0000022181665105
+   },
+   "frame sync (space 1 + 2U) + a clock straight in U (1 - 2U)": {
+    "bending": 1.0000000314157902,
+    "mercury": 1.3333402354442307
+   }
+  }
  }
 }

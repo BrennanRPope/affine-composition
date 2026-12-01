@@ -6,17 +6,17 @@ import matplotlib.pyplot as plt, numpy as np
 from matplotlib.patches import Circle, Wedge
 rings=[  # (inner radius, outer radius, colour, label, items)
  (1.6,4.0,'#2a9d6f','core theorems (Lean)',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
- (4.0,6.0,'#3d7cc9','core results, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','graphics fluid = NS (C48)']),
+ (4.0,6.0,'#3d7cc9','core results, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','space stretches\nwith clocks; light,\nMercury (C69)','graphics fluid = NS (C48)']),
 ]
 outer=[('#e08a1e','borrowed',['two stiffnesses (8, 1/4)','width cost (w² − 1)²','loose coil with\nno own spring','three space\ndimensions','the sizes ħ and G (C53)','masses slow\nclocks alike']),
-       ('#8a5cc2','open, asked',['cell stretches as\nclock slows (γ = 1)?','clocks as frames\n(clock + rulers)?','sync form:\nrates or phases?','append-only log (C25)','Kerr from a shift (C26)']),
+       ('#8a5cc2','open, asked',['frame sync past\nfirst order?','sync form:\nrates or phases?','append-only log (C25)','Kerr from a shift (C26)']),
        ('#c94a4a','ruled out',['the operation braids (C67)','coils on links alone','plain spring net pulls','halving by iteration (C20)','a shared clock\n(screens)','clocks alone\nas gravity (γ = 0)','slack curves\nspace (4.4.29.20)','rate sync\nstretches (4.4.29.21)'])]
 fig,ax=plt.subplots(figsize=(14,14)); ax.set_aspect('equal'); ax.axis('off'); ax.set_xlim(-9.6,9.6); ax.set_ylim(-9.9,10.0)
 ax.add_patch(Circle((0,0),1.6,color='#1f2a36'))
 ax.text(0,1.0,'AXIOMS',ha='center',va='center',color='#9fe0c4',fontsize=9,weight='bold')
 ax.text(0,0.5,'a ∘ₖ b =\na + b + k·ab',ha='center',va='center',color='white',fontsize=12.5,weight='bold')
 ax.text(0,-0.25,'1 + k(a∘b) =\n(1+ka)(1+kb)',ha='center',va='center',color='#cfd8e3',fontsize=9.5)
-ax.text(0,-0.95,'own clock at each point,\nclocks tend to agree',ha='center',va='center',color='#9fe0c4',fontsize=8)
+ax.text(0,-0.95,'own frame at each point\n(clock + rulers), frames\ntend to agree',ha='center',va='center',color='#9fe0c4',fontsize=8)
 for r0,r1,col,lab,items in rings:
     ax.add_patch(Wedge((0,0),r1,0,360,width=r1-r0,color=col,alpha=0.18))
     ax.add_patch(Circle((0,0),r1,fill=False,color=col,lw=1.5))

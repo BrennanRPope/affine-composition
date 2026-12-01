@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 25 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 30 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 26 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 31 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 28 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 33 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 34 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 11 known, 43 known results read through the operation, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 65 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 11 known, 44 known results read through the operation, 6 not found in print, 5 unsure. 26 are bounds. Write-ups: 66 ready, 0 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -144,6 +144,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C66 | checked result | 1 | ready | reframing | Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's … | C65 |
 | C67 | checked result | 2 | ready | reframing, bound | The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx … | – |
 | C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it … | C67 |
+| C69 | checked result | 2 | ready | reframing | With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't charge for … | C02, C47 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
@@ -235,6 +236,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C11 [theorem, reframing] Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), …
             C32 [checked result, known, bound] In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ …
         C15 [checked result, reframing] One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k …
+        C69 [checked result, reframing] With each point's clock a whole frame (clock plus three rulers) synced at the cheapest …   (also uses C47)
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -936,6 +938,17 @@ A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the
 - **Importance 1 (restates):** Base 1 (restates Burau's representation in the law's terms; it shows where C67's bound stops: braids need strands that read each other, not a law from outside). *Hinges on:* Rises to 2 if the moving dial (k set by a neighbour) turns out to be what gives Bilson-Thompson's twists their charge or the spinor sign.
 - **Uses:** C67
 - **Sources and notes:** Burau 1936; Magnus and Peluso 1969 (Burau faithful on three strands); Bilson-Thompson 2005; Bilson-Thompson Markopoulou Smolin 2006.
+
+### C69 · checked result · reframing
+
+With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't charge for sliding points, space stretches as much as clocks slow (γ = 1) with nothing tuned, and with the lift's clock rate e^(−U) light bends 1.751″ and Mercury turns 42.98″ a century; syncing rates alone stretches cells only by U².
+
+- **Page:** [4.4.29.21-S](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md) Can the stretch come free from clock sync? Not from syncing rates (only differences are real, so the stretch is U squared; Lean); yes if each point syncs a whole frame with the cheapest cost fair to moving points (Fierz-Pauli): gamma = 1, nothing tuned, and the fixed spacetime budget follows; with the lift's clock rate, Mercury turns in full; axiom 2 widened to frames on Brennan's yes (Dec 1, 22:05) (write-up ready)
+- **Lean:** `SyncStretch.shift_blind`, `SyncStretch.frame_sync_gamma_one`, `SyncStretch.cheapest_ratio`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies clocks and rulers as one synced frame and gives light bending and Mercury with nothing tuned, built on the known Fierz–Pauli route). *Hinges on:* Rises to base 3 if the fair quadratic sync cost comes from the operation instead of being chosen, or if the frame's 1 + 3 shape is derived from C47's complex dial.
+- **Uses:** C02, C47
+- **Sources and notes:** Fierz and Pauli 1939 (the unique fair quadratic cost of a symmetric tensor field); Feynman, Lectures on Gravitation 1962, and Weinberg 1964 (a spin-2 field bends light fully); Deser 1970 (its self-coupling is full general relativity); Will 2014 (PPN γ, β). New here is reading the field as each point's frame synced with its neighbours, the shift-symmetry reason rate sync fails, and β from the lift.
 
 ## Positions
 

@@ -73,7 +73,7 @@ def fig1():
     xs = [(0.005, 0.11), (0.125, 0.19), (0.33, 0.38), (0.725, 0.27)]
     h, gap, ytop = 0.148, 0.024, 0.885
     for x, t in [(0.22, "How foundations order maths"),
-                 (0.52, "Fused Hyperoperation Algebra +\nAffine Composition Theory"),
+                 (0.52, "Fused Hyperoperation Algebra +\nRoot Composition Theory"),
                  (0.86, "What backs it")]:
         ax.text(x, 0.915, t, ha="center", va="center", fontsize=12.5, weight="bold")
     for i, (lvl, found, ours, backing, col) in enumerate(levels):
@@ -236,7 +236,7 @@ def fig3():
     ax.text(2.55, -1.25, "Δ > 0\ntwo walls\n(relativity,\nscreening)", ha="center", va="top", fontsize=9.5)
     ax.set_xlim(-3.8, 3.9); ax.set_ylim(-3.0, 1.5); ax.set_aspect("equal"); ax.axis("off")
     ax.set_title("(c) The curvature dial d adds the plane law; the sign of\nΔ = k² − 4d sorts every law into three kinds.", fontsize=11.5)
-    fig.suptitle("Affine Composition Theory = the fused algebra (one centre) + curvature + maps with different centres",
+    fig.suptitle("Root Composition Theory = the fused algebra (one centre) + curvature + maps with different centres",
                  fontsize=14, weight="bold", y=1.03)
     save(fig, "fig3-one-centre-two-centres.png")
 
