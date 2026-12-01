@@ -6,7 +6,7 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 18:30; rewrite each session)
+## Where we are now (Dec 1, 2026, 18:45; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
@@ -27,7 +27,12 @@
 - **Tangles in 3D** ([4.4.29.6](4_4_29_6__tangles-in-3d/README.md)): one coil can't hold a knot. Its tangles are
   lines that shrink, and linked rings meet at a spot where the width is zero, swap strands and unlink. A **pair** of
   coils (the qubit's two) never has width zero and holds a whole-number knot. **Miss:** the knot has no size of its own.
-- **Next (Brennan, 17:55, "try all three"):** the particle list: do the pair's knots give the ribbon model's particles?
+- **Particle list** ([4.4.29.7](4_4_29_7__particle-list/README.md)): the labels come out. With helons read as
+  tangles, opposite tangles annihilate, so mixed triplets decay and exactly the ribbon model's 15 states survive
+  (its "no mixing" rule explained). Three colour turns are the electron's whole twist, read as −1. **Miss:** like
+  tangles fly apart; nothing binds or sizes a particle.
+- **Where the three runs leave it:** the law's coils give charge, colour, the state list and a sign-blind pull. Still
+  missing: what binds and sizes a tangle, and a field sourced by energy (gravity). Both point past one coil.
 - **Front pocket (Brennan, 16:24):** particles as knots and tangles, with his braided helices. **First read done**
   ([4.4.29.3](4_4_29_3__braided-ribbons/README.md)): in Bilson-Thompson's ribbon model a half twist is the law's half
   turn, charge is the coil's turn count (the helix keeps it, the lift forgets it), and colour is the triple helix's
@@ -348,6 +353,12 @@ has no zero-width spot and holds a whole-number knot (Hopf count −0.94 on the 
 **Miss, kept:** that knot has no size of its own and shrinks (Derrick). So "matter is tangles" needs two coils per
 point and something that sets size.
 
+**18:30–18:45.** Third, the particle list ([4.4.29.7](4_4_29_7__particle-list/README.md)). Read as tangles, the
+helons' charges come out in thirds; opposite tangles annihilate in the crowd, so mixed triplets decay, and exactly
+the ribbon model's 15 states survive. That explains the paper's assumed "no mixing" rule (our reading, loose). Three
+colour turns are one turn of the triplet, the electron's whole twist, which the law's moving dial reads as −1.
+**Miss, kept:** an electron's three like tangles flew apart; nothing in the crowd binds them.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -385,3 +396,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_4__crowd-of-coils/](4_4_29_4__crowd-of-coils/README.md): the crowd test (4.4.29.4)
 - [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)
+- [4_4_29_7__particle-list/](4_4_29_7__particle-list/README.md): the particle list (4.4.29.7)

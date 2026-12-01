@@ -25,7 +25,9 @@ the idea was already in print, so that nobody reads a match with the literature 
   ([4.4.29.6](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_6__tangles-in-3d/), 5 checks, after his
   17:55 "try all three"): one coil can't hold a knot (linked tangle rings meet at a zero-width spot and swap strands),
   but a pair of coils, the qubit's two, holds a whole-number knot that smooth changes can't undo; it has no size of
-  its own.
+  its own. Particle list ([4.4.29.7](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_7__particle-list/),
+  5 checks): with helons as tangles, opposite ones annihilate and exactly the ribbon model's 15 states survive; like
+  tangles fly apart, so nothing binds a particle.
 - *Came out:* **fits in part.** A half twist is the law's half turn. The charge (a 2π twist = e/3) is the coil's turn
   count, which the lift forgets and the helix keeps. Colour is the triple helix's turn of a third. Miss: on one dial
   the law sees braids only as lattice steps. When each crossing reads the strand it passes, the law braids fully and
