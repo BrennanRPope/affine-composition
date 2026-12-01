@@ -6,9 +6,13 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
-## Where we are now (Dec 1, 2026, 19:20; rewrite each session)
+## Where we are now (Dec 1, 2026, 19:28; rewrite each session)
 
 - **Question:** what single object, a noun, gives probability, information and gravity?
+- **The suspect, defined** ([4.4.29.13](4_4_29_13__the-suspect/README.md)): **a woven rope, where every point holds two
+  of the law's coils, one stiff and one stretchy, joined to its neighbours by one shared turn; particles are the places
+  where the rope is tangled.** Every run now checks against this one object. Its kill list: no 1/r² pull from heavy
+  knots, no three locked colours in 3D, no two-turn (spin ½) tangle, wrong charges, or a stiffness hand-picked per particle.
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
   The best fit is the pilot wave: the odds are not knowing where it started, its own steering (our pull) mixes them
   into the Born odds, and the same mixing erases what was known. That is **clue 10**, so probability and information
@@ -412,6 +416,12 @@ closes instead keeps the middle body in the middle, an empty word, and is unstab
 energy edge never break the electron, kicks just above let it wander for hundreds of time units and then lose a body.
 **Miss, kept:** that edge is the binding energy, not topology; the electron as three held tangles isn't locked.
 
+**19:22–19:28.** Brennan asked whether the object had been defined; it hadn't, clearly enough. He said yes to a
+one-page definition: [4.4.29.13](4_4_29_13__the-suspect/README.md). The noun is a woven rope of paired coils, stiff and
+stretchy, with a shared turn on each link, and particles are its tangles. The page lists what it already shows, each
+gap with the run that settles it, and five ways it could be ruled out. Queued against it: radioactivity, heavy-knot
+gravity (empty space and a woven background), the quark in 3D, and the read/write grid.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
@@ -455,3 +465,4 @@ and the reading of the law at k = −1 as "chances compose, information is the f
 - [4_4_29_10__held-electron/](4_4_29_10__held-electron/README.md): a held electron (4.4.29.10)
 - [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11)
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
+- [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
