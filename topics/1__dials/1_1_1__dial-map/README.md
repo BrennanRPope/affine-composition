@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (fused, rung, wall, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 26 2026.* Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
+*Nov 26 2026.* Part of Root Composition Theory, built on Fused Hyperoperation Algebra.
 Asked for by Brennan: one map of the dials and the results each one drives, to answer two questions from the night
 before: is the fused algebra really used, and how did Rulecraft turn into a math lead. He then added: "I want the map to
 sell the theory to me in terms of how set and category theory order the mathematical landscape", and "please sell it in real benefits, not overpromises".
@@ -102,7 +102,7 @@ Pólya, Laguerre and Cartwright–Levinson, not ∘ₖ. That is not a weakness t
 (b) A 10% raise and a grant of 500 have different centres, so the order matters: 1600 against 1650. The gap is an
 oriented area. (c) The curvature dial adds the plane law, and the sign of Δ sorts every law into three kinds.*
 
-So the layers sit inside one another. The fused algebra is the scalings that share one centre. Affine Composition Theory
+So the layers sit inside one another. The fused algebra is the scalings that share one centre. Root Composition Theory
 adds curvature (the plane law, where the composition laws are the one-parameter groups of Lie and Klein) and maps with
 different centres (where order turns on). Rulecraft's history result lives in panel (b).
 

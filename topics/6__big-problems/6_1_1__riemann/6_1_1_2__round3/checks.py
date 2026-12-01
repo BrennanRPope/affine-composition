@@ -66,8 +66,8 @@ md = open('README.md').read()
 _index = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..', 'INDEX.md')).read()
 _finished = _index.split('## Finished explorations', 1)[1].split('\n## ', 1)[0] if '## Finished explorations' in _index else ''
 _listed = 'topics/6__big-problems/6_1_1__riemann/6_1_1_2__round3/' in _finished
-check('P1 README names the theory (Affine Composition Theory, built on Fused Hyperoperation Algebra) and follows the label rule (DRAFT, or listed as a finished exploration)',
-      'Affine Composition Theory' in md[:600] and 'Fused Hyperoperation Algebra' in md[:600] and ('DRAFT' in md[:300] or _listed))
+check('P1 README names the theory (Root Composition Theory, built on Fused Hyperoperation Algebra) and follows the label rule (DRAFT, or listed as a finished exploration)',
+      'Root Composition Theory' in md[:600] and 'Fused Hyperoperation Algebra' in md[:600] and ('DRAFT' in md[:300] or _listed))
 shown = set(re.findall(r'figures/(fig[^)]+\.png)', md)); made = set(os.listdir('figures'))
 check('P2 every picture the README shows exists, and every picture made is shown', shown == made, f'{len(made)} pictures')
 bad = [w for w in ['proves RH', 'proof of RH', 'breakthrough', 'we prove the Riemann', 'solves', 'revolution'] if w.lower() in md.lower()]

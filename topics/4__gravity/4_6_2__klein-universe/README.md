@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 27 2026. Not versioned, not proved in Lean.** Part of Affine Composition Theory. Asked for by Brennan:
+**Nov 27 2026. Not versioned, not proved in Lean.** Part of Root Composition Theory. Asked for by Brennan:
 "Did we determine if reality was really a Klein bottle?" / "This is my hypothesis that I want to check". On a call the same
 evening he widened it to any twist of space, "Whether it's a Klein bottle or something else ... or a torsion to space ... that might explain why everything doesn't fit together quite the way we think", and asked to tie it to "this one clock", time itself.
 

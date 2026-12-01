@@ -43,7 +43,7 @@ table{{border-collapse:collapse;font-size:14.5px;width:100%}} th,td{{border-bott
 strong{{color:inherit}}
 </style></head><body>
 <header><span class="tag">DRAFT · Nov 26, 2026</span><h1>Fluid flow on a Klein bottle: what one twist does</h1>
-<p>Affine Composition Theory. The same rectangle glued straight (a torus) and glued with a flip (a Klein bottle), with 2D fluid left to settle on each. Not a lead for the Navier–Stokes problem or quantum gravity; one clean result: on the Klein bottle the flow ends as a single vortex.</p></header>
+<p>Root Composition Theory. The same rectangle glued straight (a torus) and glued with a flip (a Klein bottle), with 2D fluid left to settle on each. Not a lead for the Navier–Stokes problem or quantum gravity; one clean result: on the Klein bottle the flow ends as a single vortex.</p></header>
 <main><article>{body}</article></main></body></html>'''
 open(out, "w").write(html)
 print(len(html))

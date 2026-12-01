@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please read [CONTRIBUTING.md](https://github.com/BrennanRPope/affine-composition/blob/main/CONTRIBUTING.md) first. The project builds on published work first, so the most useful proposals say what they build on and what, exactly, is new.
+        Please read [CONTRIBUTING.md](https://github.com/BrennanRPope/root-composition/blob/main/CONTRIBUTING.md) first. The project builds on published work first, so the most useful proposals say what they build on and what, exactly, is new.
   - type: textarea
     id: result
     attributes:

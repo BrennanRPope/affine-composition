@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (fused, rung, wall, trace monoid) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 27 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Not reviewed.
+**Nov 27 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Not reviewed.
 Asked for by Brennan (voice, Nov 27): "can we look at some of the newer things we've found and see if anything ties them together?", "I'm trying to see if we can build anything with the new things", and "It doesn't
 have to be a North Star problem, just curious if we can do anything new, even more new … with our new stuff … in tandem."
 

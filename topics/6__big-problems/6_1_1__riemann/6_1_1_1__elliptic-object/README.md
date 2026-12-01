@@ -2,7 +2,7 @@
 
 **Tree [6.1.1.1-O](../../../../docs/TREE.md)** · open · 6 Big open problems › 6.1 Riemann hypothesis
 
-**Nov 26 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Brennan picked this
+**Nov 26 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Brennan picked this
 from three missing pieces ("Try the elliptic object"), then asked two follow-ups on the same call: whether our prime
 work has a positivity like Lee–Yang's lined-up spins, and whether our precession results give a probe-spin picture.
 Both are folded in as section 7.

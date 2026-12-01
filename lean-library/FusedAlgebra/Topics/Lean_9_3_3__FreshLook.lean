@@ -1,5 +1,5 @@
 /-
-  Affine Composition Theory · closed-leads-fresh-look (DRAFT, Nov 26 2026).
+  Root Composition Theory · closed-leads-fresh-look (DRAFT, Nov 26 2026).
   First compiled in the shared library on Nov 26 2026, as FusedAlgebra.Topics.Lean_9_3_3__FreshLook.
   Core Lean 4 (no mathlib), same style as order-dial/lean/OrderDial.lean.
   Polynomial identities only, over Int:

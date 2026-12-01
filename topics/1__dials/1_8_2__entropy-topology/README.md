@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, twist, circle degree) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-**Nov 27 2026.** Part of Affine Composition Theory, built on Fused Hyperoperation Algebra. Follows
+**Nov 27 2026.** Part of Root Composition Theory, built on Fused Hyperoperation Algebra. Follows
 [entropy-knots](../1_8_1__entropy-knots/README.md), which found that knot type can't tell a stable orbit from its unstable
 twin. Asked for by Brennan on Nov 27 ("Yes" to "Should I look into it as a new task, starting with the Conley index?"):
 does topology beyond knot type (the Conley index, Lefschetz and Nielsen fixed-point counts, Shub's entropy conjecture)

@@ -2,14 +2,14 @@
   Laws from the hypersphere: the exact algebra behind the hypersphere page and its orbits section
   ===============================================================================================
 
-  DRAFT. Part of Affine Composition Theory, built on Fused Hyperoperation Algebra (this library).
+  DRAFT. Part of Root Composition Theory, built on Fused Hyperoperation Algebra (this library).
   Names: the circle operation a ∘ₖ b = a + b + k·ab is `CircleOp.circ` in code (`MultAdd.multAdd` before 1.0), written
   a ◯ b here, the Lean glyph the 1.0 rename plan recommends (names-review/RENAME-PLAN.md); it was called mult-add
   before 1.0.
   Companion checks: ../checks.py (57 checks), ../orbits/checks_orbits.py (23), ../orbits/six (11),
   ../orbits/twov (8) and ../orbits/dcopy (11).
   Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. Imports Base only.
-  First compiled in the shared library on Nov 26; recompiled Nov 27 after the Affine Composition Theory clean-up.
+  First compiled in the shared library on Nov 26; recompiled Nov 27 after the Affine Composition Theory clean-up (the theory's name then).
   Every proof is `grind`, `decide` or a short induction; the facts that evaluate Rat definitions or Rat numerals
   (sections 7 to 9) use `unfold …; grind` or `grind`, because `decide` can't evaluate Rat arithmetic in core Lean.
 

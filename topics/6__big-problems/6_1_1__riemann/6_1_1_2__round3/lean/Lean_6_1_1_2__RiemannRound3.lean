@@ -1,5 +1,5 @@
 /-
-  Affine Composition Theory (built on Fused Hyperoperation Algebra):
+  Root Composition Theory (built on Fused Hyperoperation Algebra):
   the Riemann hypothesis, third look: the fused rewind, the Kerr turn and the barrier chain
   (DRAFT, Nov 26 2026). Core Lean 4 only (no mathlib). Imports FusedAlgebra.Lean_0_1__Base.
   First compiled in the shared library on Nov 26, as FusedAlgebra.Topics.Lean_6_1_1_2__RiemannRound3

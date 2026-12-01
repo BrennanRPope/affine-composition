@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Affine Composition Theory"
+title: "Root Composition Theory"
 type: software
 version: 0.6.0
 doi: 10.5281/zenodo.24539304
@@ -9,7 +9,7 @@ authors:
     given-names: Brennan R.
     orcid: "https://orcid.org/0009-0001-7248-7300"
 license: Apache-2.0
-repository-code: "https://github.com/BrennanRPope/affine-composition"
+repository-code: "https://github.com/BrennanRPope/root-composition"
 abstract: >-
   One geometric picture behind the composition law a + b + k·ab (mult-add):
   stretch a unit box by a one way and b the other, and the extra area is the

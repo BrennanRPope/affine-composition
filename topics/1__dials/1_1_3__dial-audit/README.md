@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (fused, rung, twist, Tsallis q) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 26 2026; update note Nov 29.* Part of Affine Composition Theory, built on Fused Hyperoperation Algebra.
+*Nov 26 2026; update note Nov 29.* Part of Root Composition Theory, built on Fused Hyperoperation Algebra.
 Asked for by Brennan (voice, Nov 26): "we should probably look at the other dials to make sure they really are
 fundamental ... what if one, like the curvature we found, is really k and d together", and "make sure it's really a new dial, in as rigorous a way as you can ... I only want to add things, and I also don't want things to be treated as
 fundamental if they really are derived."

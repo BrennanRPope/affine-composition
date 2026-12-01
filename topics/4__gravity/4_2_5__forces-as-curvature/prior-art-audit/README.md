@@ -1,4 +1,4 @@
-# Prior-art audit: what in Affine Composition Theory is actually new
+# Prior-art audit: what in Root Composition Theory is actually new
 
 > **Names:** some words or symbols on this page (⊕, fused, rung, wall, twist) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 

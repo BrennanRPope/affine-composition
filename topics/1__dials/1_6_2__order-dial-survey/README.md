@@ -6,7 +6,7 @@
 
 Page: [index.html](index.html)
 
-*Nov 26 2026.* Part of Affine Composition Theory (repo: affine-composition). Asked for by Brennan:
+*Nov 26 2026.* Part of Root Composition Theory (repo: root-composition). Asked for by Brennan:
 "I'd like similar surveys for the other dials as well", after the shape-dial survey ("a survey of all of our laws that
 we've proven to see if the shape dial is able to move from one to another ... really all of them", then "check all laws
 using the shape dial to see if a new law emerges and what it might be for", and "add a polishing step to all of our

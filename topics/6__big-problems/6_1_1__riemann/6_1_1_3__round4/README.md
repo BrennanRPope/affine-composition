@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (fused, rung, wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Affine Composition Theory, built on Fused Hyperoperation Algebra. Nov 26 2026. Rounds 1 to 3: [round 1](../README.md), [the elliptic object](../6_1_1_1__elliptic-object/README.md), [round 3](../6_1_1_2__round3/README.md).*
+*Root Composition Theory, built on Fused Hyperoperation Algebra. Nov 26 2026. Rounds 1 to 3: [round 1](../README.md), [the elliptic object](../6_1_1_1__elliptic-object/README.md), [round 3](../6_1_1_2__round3/README.md).*
 
 ## The answer
 

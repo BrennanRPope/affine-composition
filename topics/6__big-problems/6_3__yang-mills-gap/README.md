@@ -1,4 +1,4 @@
-# The Yang–Mills mass gap through Affine Composition Theory
+# The Yang–Mills mass gap through Root Composition Theory
 
 **Tree [6.3-O](../../../docs/TREE.md)** · open · 6 Big open problems › 6.3 Yang-Mills mass gap
 

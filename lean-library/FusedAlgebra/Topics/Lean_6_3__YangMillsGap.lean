@@ -1,5 +1,5 @@
 /-
-  Affine Composition Theory: the algebra behind the Yang–Mills gap DRAFT.
+  Root Composition Theory: the algebra behind the Yang–Mills gap DRAFT.
   Core Lean 4.37 only (no mathlib), no `sorry`. Imports FusedAlgebra.Lean_0_1__Base.
   Intended library path: FusedAlgebra/Topics/Lean_6_3__YangMillsGap.lean
 

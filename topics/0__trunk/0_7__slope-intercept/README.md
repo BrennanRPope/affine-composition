@@ -4,7 +4,7 @@
 
 > **Names:** some words or symbols on this page (wall, lift, slope, m, b) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
-*Nov 30, 2026.* Part of Affine Composition Theory (repo: affine-composition). Status: solid; every statement is known
+*Nov 30, 2026.* Part of Root Composition Theory (repo: root-composition). Status: solid; every statement is known
 mathematics or a reading of it, checked symbolically and proved in Lean at the number level. This page sets the repo's
 letters: an element's line is y = m·x + b, with slope m and intercept b.
 

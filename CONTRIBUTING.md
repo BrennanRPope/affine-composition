@@ -50,7 +50,7 @@ help with.
 
 ## How we work
 
-Work is tracked in [GitHub Issues](https://github.com/BrennanRPope/affine-composition/issues), one issue per
+Work is tracked in [GitHub Issues](https://github.com/BrennanRPope/root-composition/issues), one issue per
 piece of work, including each lead on the README's short list.
 
 1. **Pick an issue.** Comment on it to say you're taking it, so two people don't do the same work.
@@ -89,7 +89,7 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 - **Look at the dial map first.** For any problem, find the neighbouring work on `topics/1__dials/1_1_1__dial-map/` before starting.
 - **Neighbours include Mathlib.** Search Mathlib's Lean proofs, not just papers, for lemmas to depend on or borrow;
   record useful links in `topics/9__reviews/9_1_4__mathlib-map/`.
-- **Watch for new dials** in the affine-composition vein, and add any you find to the dial map.
+- **Watch for new dials** in the Root Composition vein, and add any you find to the dial map.
 
 ### Write affine maps as y = mx + b (Brennan, Nov 30, 2026)
 
@@ -269,7 +269,7 @@ A lead goes on the README's "Leads worth a first look" only if it clears the fiv
 
 ## Reporting a mistake
 
-Anyone can report a problem; you don't need to be a contributor. [Open an issue](https://github.com/BrennanRPope/affine-composition/issues/new/choose)
+Anyone can report a problem; you don't need to be a contributor. [Open an issue](https://github.com/BrennanRPope/root-composition/issues/new/choose)
 and pick the form that fits:
 
 - **[Report a mistake](.github/ISSUE_TEMPLATE/error-report.yml):** a claim, proof, check, citation or novelty label that
@@ -277,7 +277,7 @@ and pick the form that fits:
 - **[Challenge a claim](.github/ISSUE_TEMPLATE/challenge-claim.yml):** one of the core claims in
   [docs/CLAIMS.md](docs/CLAIMS.md) (C01, C02, …) looks false, overstated, mislabeled or already known.
 - **[Setup problem](.github/ISSUE_TEMPLATE/setup-problem.yml):** a check or the Lean build fails on your machine.
-- **Questions and ideas** go in [Discussions](https://github.com/BrennanRPope/affine-composition/discussions): anything from "what does this page mean" to a new
+- **Questions and ideas** go in [Discussions](https://github.com/BrennanRPope/root-composition/discussions): anything from "what does this page mean" to a new
   idea. When an idea is ready to be written up, the [propose a result](.github/ISSUE_TEMPLATE/propose-result.yml) form
   turns it into tracked work.
 
@@ -321,5 +321,5 @@ came from (see [docs/DATA.md](docs/DATA.md)).
 
 ## Getting help
 
-Ask in [Discussions](https://github.com/BrennanRPope/affine-composition/discussions) (the [question](.github/ISSUE_TEMPLATE/question.yml) form still works). For how to fork or reuse the work, see
+Ask in [Discussions](https://github.com/BrennanRPope/root-composition/discussions) (the [question](.github/ISSUE_TEMPLATE/question.yml) form still works). For how to fork or reuse the work, see
 [docs/FORKING.md](docs/FORKING.md); for how to cite it, [CITATION.cff](CITATION.cff).

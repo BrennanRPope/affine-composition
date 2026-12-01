@@ -1,4 +1,4 @@
-# Affine Composition Theory (Fused Hyperoperation Algebra)
+# Root Composition Theory (Fused Hyperoperation Algebra)
 
 > One law, a ∘ₖ b = a + b + k·ab, read as how lines y = mx + b compose when they share a centre (slope m = 1 + k·a, intercept b = a, wall −1/k), followed through mathematics and physics with its dials. Most of the pieces are known mathematics; the repo marks what is known and what is new. It has a core Lean 4 library (no sorry, only Lean's three standard axioms, checked by CI), Python checks, and one write-up page per topic.
 
