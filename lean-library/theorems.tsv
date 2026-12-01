@@ -2199,6 +2199,14 @@ FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.ownMirror_iff	propext, 
 FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.recip3_monic	
 FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.two_entry_mirror	propext
 FusedAlgebra.Topics.Lean_4_4_21__WrittenEdge	WrittenEdge.write_reads_back	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.climb_runs_alone	
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.dial_mean	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.dial_mean_maps	
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.same_dial	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.sandwich_mirror	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.sandwich_mirror_maps	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.slope_comp	
+FusedAlgebra.Topics.Lean_4_4_22__WrittenDial	WrittenDial.slope_of_write	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	

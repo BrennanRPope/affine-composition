@@ -20,8 +20,8 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 22 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 8 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 23 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 7 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the law | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
@@ -76,9 +76,9 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C27 | theorem | ready | known, bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | C01 |
 | C28 | theorem | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
 | C29 | theorem | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
+| C30 | theorem | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
 | C31 | theorem | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
 | C13 | checked result | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
-| C30 | checked result | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: every write still undoes, a … | C01, C28 |
 | C32 | checked result | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C25 | open | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -166,7 +166,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
     C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
-    C30 [checked result, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
+    C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
     C33 [theorem, reframing] On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine …
     C34 [checked result, reframing, bound] With the law as the time step, an explicit step of y′ = λy is stable exactly when its …   (also uses C33)
 ```
@@ -365,6 +365,16 @@ Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs lik
 - **Uses:** C01
 - **Sources and notes:** Lamb and Roberts 1998 (time-reversal symmetry; a reversible linear map has a self-reciprocal characteristic polynomial); Narayana's cows sequence (OEIS A000930). The count and the palindrome rule over all integers are ours. What is not proved: that failing the test rules out every linear relabelling (standard linear algebra, not redone), and that the record shows its direction (forward one growing mode, backward two), which needs the roots of x³ − x² − 1 and stays a checked result on 4.4.21.
 
+### C30 · theorem · reframing · bound
+
+Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the content-weighted mean of the dials, one dial in gives back the plain law, and the write is its own mirror (undo it and read backward); but slopes multiply, so the climb runs alone and the dial never feeds back.
+
+- **Page:** [4.4.22-O](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/README.md) Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way) (write-up ready)
+- **Lean:** `WrittenDial.dial_mean`, `WrittenDial.dial_mean_maps`, `WrittenDial.same_dial`, `WrittenDial.slope_comp`, `WrittenDial.slope_of_write`, `WrittenDial.climb_runs_alone`, `WrittenDial.sandwich_mirror`, `WrittenDial.sandwich_mirror_maps`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py) (by hand)
+- **Uses:** C01, C28
+- **Sources and notes:** Fixed point of a composed affine map (known; 1.5.5); slope is a homomorphism of the affine group (textbook); reversible cellular automata (Toffoli and Margolus 1987); a one-number dial gives at most Nordström's scalar gravity (4.2.2). What is not proved: the climb running alone is proved for the page's write, not for every rule made of compositions and undos (the induction is not written out); the flat and curved pictures and the one-sided rule's need for a mirror stay checked results on 4.4.22; two-way coupling would need a connection or the direction dial, untried.
+
 ### C31 · theorem · reframing · bound
 
 No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher hyperoperation: boosts form a group, a group carries only associative rules onto its labels, and the hyperoperation ladder is associative only at addition and multiplication.
@@ -434,15 +444,6 @@ Proofs through the law are not shorter: on six known results, the route through 
 - **Checks:** [`topics/9__reviews/9_2_3__proof-complexity/checks.py`](../topics/9__reviews/9_2_3__proof-complexity/checks.py) (by hand)
 - **Uses:** C01
 - **Sources and notes:** A negative result; all 17 proofs compile against Mathlib
-
-### C30 · checked result · reframing · bound
-
-Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: every write still undoes, a composite's dial is the content-weighted mean of the dials, flat means the climb is undone, and one dial in gives back the plain law; but slopes multiply, so the climb runs alone and the dial never feeds back.
-
-- **Page:** [4.4.22-O](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/README.md) Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way) (write-up ready)
-- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/checks.py) (by hand)
-- **Uses:** C01, C28
-- **Sources and notes:** Fixed point of a composed affine map (known; 1.5.5); slope is a homomorphism of the affine group (textbook); reversible cellular automata (Toffoli and Margolus 1987); a one-number dial gives at most Nordström's scalar gravity (4.2.2). What is not proved: none of it is in Lean yet (short ring identities, waiting on a Lean install here); two-way coupling would need a connection or the direction dial, untried.
 
 ### C32 · checked result · known · bound
 

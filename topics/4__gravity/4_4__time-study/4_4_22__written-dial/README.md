@@ -11,9 +11,10 @@
 **Status: open.** Dec 1, 2026. Asked by Brennan after a voice call ("the difference between geometry and dynamics. I
 was wanting to encompass both"). Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **9 of 9
 pass** (exact fractions and integers mod a prime; about 0.3 seconds). Numbers in [`results.json`](results.json).
-Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) gd1 to gd3. Hashes: [`SHA256SUMS`](SHA256SUMS). Nothing
-here is proved in Lean yet (see [What's open](#whats-open)); claim C30 in [CLAIMS.md](../../../../docs/CLAIMS.md) is a
-checked result.
+Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) gd1 to gd3. Hashes: [`SHA256SUMS`](SHA256SUMS). Proved
+in Lean (core Lean, no mathlib) in [`Lean_4_4_22__WrittenDial.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_22__WrittenDial.lean): D1 (the dial mean), D3 (one dial stays put), D5 (the slope of a write
+is the product of slopes, so the climb runs alone) and D9 (the symmetric write is its own mirror). Claim C30 in
+[CLAIMS.md](../../../../docs/CLAIMS.md) is a theorem; the flat and curved pictures (D8) and the rest stay checked.
 
 ## The result first
 
@@ -226,9 +227,9 @@ shows exactly which piece (the determinant) would still be one-way.
    equation's structure show up? Untried.
 2. **A connection.** A rule that reads a neighbour's dial and uses it as a number (comparing dials across places) can push
    back on the climb. Which such rule, if any, the law singles out is open; any choice is new input.
-3. **Lean.** D1 (the dial mean is a ring identity), D3 (one dial stays put), D5 (the slope of any composite is the product
-   of slopes) and D9 (the symmetric rule's reversal) are short proofs. Not done this round: Lean is not installed in this
-   workspace and installing it waits on Brennan's yes.
+3. **Lean, the rest.** D1, D3, D5 and D9 are proved (Dec 1). Still open in Lean: the climb running alone for *every*
+   rule made of compositions and undos (proved for the page's write; the induction over all words is not written out),
+   and the one-sided rule's need for a mirror (one counterexample, checked as D9).
 4. **Uneven memory on whole maps.** Combine 4.4.21's arrow with the written dial: does an uneven rule leave a direction in
    the dial field as well as in the climb?
 5. **Walls at infinity.** A map y = mx with m ≠ 1 has b = 0 and no finite dial (its wall is at 0, k = ∞). The checks skip
@@ -241,11 +242,11 @@ shows exactly which piece (the determinant) would still be one-way.
 - **The write rule.** The 4.4.20 rule on a ring of cells, with two choices of where the undo of the old entry goes
   (middle or end). Exact checks use integers mod the prime 1,000,003 (so every slope has an undo) and exact fractions; the
   pictures use floating point.
-- **One-way coupling.** D5 is checked for three rules; the general statement (any rule made of compositions and undos
-  has a self-contained slope log) follows from "slope of a composite is the product of slopes", argued here, not proved
-  in Lean.
-- **What is checked how.** D1 to D9 are exact checks on chosen and random examples. Nothing on this page is proved in
-  Lean yet. The physical readings (curvature pulses as gravitational-wave-like, the CPT comparison) are readings.
+- **One-way coupling.** D5 is checked for three rules and proved in Lean for the page's write (`slope_of_write`,
+  `climb_runs_alone`); the general statement (any rule made of compositions and undos has a self-contained slope log)
+  follows from `slope_comp` and the undo's slope, argued here, not proved for every word.
+- **What is checked how.** D1 to D9 are exact checks on chosen and random examples. D1, D3, D5 and D9 are also proved
+  in Lean over any commutative ring, with slope inverses passed in explicitly (no division). The physical readings (curvature pulses as gravitational-wave-like, the CPT comparison) are readings.
 
 ## Known vs new
 
@@ -256,7 +257,7 @@ shows exactly which piece (the determinant) would still be one-way.
 | Slope is a homomorphism of the affine group, so any word log has an autonomous slope log | known (textbook group theory) | D5 |
 | Reversible second-order cellular automata | known (Fredkin; Toffoli and Margolus 1987) | D4 |
 | A one-number dial gives at most scalar (Nordström) gravity | known, shown on 4.2.2 | try 5 |
-| The written dial as "geometry written by the log"; the one-way bound on the law; flat exactly where the climb is undone; time reversal paired with a mirror once dials vary | **ours**, readings checked here (claim C30) | D3 to D9 |
+| The written dial as "geometry written by the log"; the one-way bound on the law; flat exactly where the climb is undone; time reversal paired with a mirror once dials vary | **ours**; D1, D3, D5, D9 proved in Lean, the rest checked here (claim C30) | D3 to D9 |
 
 ## Sources
 
