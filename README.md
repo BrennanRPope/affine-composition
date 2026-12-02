@@ -69,19 +69,25 @@ A root is what things grow from, and the operation has roots in the plain sense 
 
 ## From one rule to a theory: the axioms
 
-An **axiom** is a starting assumption, taken as true without proof. Root Composition has three:
+An **axiom** is a starting assumption, taken as true without proof. Root Composition has six, numbered 1 to 7 because axiom 4 was retired. Three are the foundation:
 
 1. **The operation:** a ∘ₖ b = a + b + k·ab.
 2. **Local frames:** every point carries its own clock and its own rulers. There is no shared clock for the whole universe.
 3. **Frames tend to agree:** a syncing process pulls each frame toward its neighbours, so nearby clocks tend to run alike without being forced to.
 
-Four more rules were added by hand because the results needed them: how an entangled pair stays linked, how much of its past a point reads before its next step, and two rules that together make the values complex numbers. Each is marked as a patch, to be derived later, and none counts as a success until it is.
+Three more were added by hand because the results needed them. Each is flagged as a patch, to be derived later, and none counts as a success until it is:
+
+5. **Memory:** each point writes its next step from its last few entries, not only its last one.
+6. **Turns are multiplications:** the ways a cell's value can turn are multiplications by values of the same kind.
+7. **Cells combine as a product:** the joint values of two cells are the product of their values.
+
+Together, axioms 6 and 7 make the values complex numbers. Axiom 4, a patch for how an entangled pair stays linked, was retired on Dec 2, 2026, because entanglement now follows from axioms 6 and 7.
 
 The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. [docs/AXIOMS.md](docs/AXIOMS.md) puts the whole picture on one page: the axioms, the core results, what is borrowed from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
 
 ![The axioms at the centre; core results proved in Lean and checked numerically in rings around them; borrowed, open and ruled-out pieces outside](docs/axioms/axioms_map.png)
 
-*The axioms sit at the centre. The green ring is results proved from them in Lean; the blue ring is results derived from them but only checked numerically. Outside the rings, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.*
+*Axioms 1 to 3 sit at the centre; the flagged axioms 5 to 7 are with the borrowed pieces. The green ring is results proved from them in Lean; the blue ring is results derived from them but only checked numerically. Outside the rings, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.*
 
 ## What the axioms give, and what they don't
 
@@ -90,11 +96,13 @@ The **core results** are the main path from the axioms to what we observe. Each 
 - **Space stretches as much as clocks slow.** With frames that tend to agree, light grazing the Sun bends by 1.751 arcseconds and Mercury's orbit turns by 42.98 arcseconds a century, matching the measured values (about 1.75 and 43) with nothing tuned. The derivation rests on one working assumption, stated on its page: syncing frames charges nothing for merely relabelling points ([sync and stretch](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md)).
 - **The price of energy at a place is its clock rate.** One more unit of energy is worth more where clocks run fast, which is the gravitational redshift measured by Pound and Rebka and corrected for in every GPS satellite. It uses one borrowed piece: that energy couples to clocks ([price](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)).
 - **Relativity's velocity addition is the operation,** and the half turn of spin ½ falls out when the values are quaternions or 2 × 2 matrices. Both are proved in Lean.
+- **Frames kept fair at every order give Einstein's equation,** so a spinning black hole is Kerr's and rings as the GW250114 signal did, with no recipe added for spin. This is checked by script, not yet in Lean, and leans on one borrowed piece: fairness to smooth relabelling, which a grid of cells has only approximately. Whether it joins the core results is still to be decided ([ruler check](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md)).
+- **Entanglement follows from axioms 6 and 7.** A pair that has met holds one shared record that local turns can't undo, and reading one end settles the other without sending anything ([threads from products](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md)).
 - **The operation alone gives time no direction,** and a record that writes itself can always be read back and erases nothing (proved in Lean; [grown helix](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/)).
 
 ### Borrowed
 
-- **The four patches** named above.
+- **The three flagged axioms,** 5 to 7, named above.
 - **A particle's width.** The axioms' own costs give particles no width at all; only a borrowed cost from superconductivity theory (Ginzburg and Landau's) does.
 - **The sizes of Planck's constant ħ, Newton's G and the particle masses.** The axioms fix only one ratio, the smallest step in space over the smallest step in time, which is the speed of light.
 
@@ -145,7 +153,7 @@ Settled results, with no more work planned, that became easy to see once the pie
 Open questions that clear five boxes: still open, resting on a result proved in Lean or passing a framework check on main, testable with the repo's own tools, tied to a big question or to the toolkit itself, and honest about what is shown. There is no fixed number. [docs/LEADS.md](docs/LEADS.md) explains the boxes and keeps the full list, including leads that fail a box and leads that are closed.
 
 - **Lee–Yang on the ℓp ball.** For a spin spread evenly over the n-dimensional ℓp ball, every zero of its field function seems to be real exactly when n ≤ 1 + p², or when p is an even whole number. Most of it is proved, from Pólya's, Laguerre's and Cartwright and Levinson's theorems, with p from 1.1 to 8 done by computer-checked interval arithmetic; still open is the holding side at non-even p past 8. The rule is ours, not found in print. ([shape-dial-survey](topics/2__shapes/2_2_5__shape-dial-survey/README.md), section N3; Lean in [LeeYangCore](topics/9__reviews/9_1_4__mathlib-map/MathlibMap/LeeYangCore.lean))
-- **Why the Newman–Janis shift works.** Shifting a non-spinning black hole's source along its axis by i·a gives Kerr's spinning black hole, a trick Newman and Janis found in 1965 that nobody has explained. In the river picture that one move sets each cell's speed and turn, and every field equation of empty space holds to 50 digits. Since i is a setting of the dial here, the theory might explain the shift; it doesn't yet. Proved in Lean in part. ([spinning-river](topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/README.md))
+- **Why the Newman–Janis shift works.** Shifting a non-spinning black hole's source along its axis by i·a gives Kerr's spinning black hole, a trick Newman and Janis found in 1965 that nobody has explained. The Kerr hole itself now follows from frames kept fair at every order (above); what is still open is why the shift works. In the river picture that one move sets each cell's speed and turn, and every field equation of empty space holds to 50 digits. Since i is a setting of the dial here, the theory might explain the shift; it doesn't yet. Proved in Lean in part. ([spinning-river](topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/README.md))
 - **A fractional power set without the axiom of choice.** With choice, there is no dial of power sets: the halves P^(1/2), P^(1/4), … would have to shrink forever, and that is proved in Lean. Without choice the obstruction goes away (Karagila 2014), and nobody has built the dial or ruled it out; a permutation model is a concrete line of attack. ([fractional-powerset](topics/1__dials/1_4_5__fractional-powerset/))
 - **e at fractional rung heights.** Building e from the n-cube at any real rung height s gives a smooth family through 2, e and e^(e−1), using Szekeres's and Écalle's iteration theory. No closed form is known at the half rung (2.27102741…, which failed a 120-digit integer-relation search), and the follow-ups, starting with entropy and Rényi at height s, are open. The rung ladder at real height is a framework check. ([e-every-height](topics/0__trunk/0_2_2__fractional-rungs/0_2_2_1__e-every-height/))
 - **The Tate curve for Mathlib.** Mathlib has no Tate curve. A draft is in Lean, built by CI, with its E₄, E₆ and Δ matched to Mathlib's modular forms. Still to do: merge it with the overlapping pieces of Buzzard's FLT project, then the uniformisation, where the circle operation's node law would be the q = 0 end. Not yet sent to Mathlib. ([MathlibCandidates](lean-library-mathlib/MathlibCandidates/))
