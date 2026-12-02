@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**A level-2 version of the operation (14:09 to 14:14): "Can we adopt a level-2 version?", "How could a dial to level 2 be built?", and "I'm just trying to see if our [theory] could be improved."**
+- *Context:* the comparison with the reported Riemann proof (6.1.1.30) had just shown that the proof's engine is a level-2 (height 2) formal group and the operation is level 1. *(guess)* If the proof's power came from a level the operation lacks, raising the operation might add that power to the theory.
+- *Tried:* sketched the dial (6.1.1.30.1): cubic curves, where the node gives exactly a + b + k·ab with k the gap between its tangent slopes, the cusp gives k = 0, and smoothing the pinch gives elliptic curves, level 2 at (p − 1)/2 settings per prime. Proved in Lean that straight-line elements force the operation.
+- *Came out:* **not adopted; a picture kept.** Level 2 never sits at or near the pinch and depends on the prime; adopting it would cost y = m·x + b and explain nothing observed. Kept: k is the angle at the node.
+- *Known:* nodal, cuspidal and supersingular curves are textbook (Silverman; Deuring; Igusa); the tangent-slope reading of k and the judgment are ours.
+
 **Complex numbers don't read like an axiom (05:48): "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place of that axiom the 2 things we found that would make it fall right out."**
 - *Context:* the derivation (4.4.29.32) had just shown that axioms 1 to 3 pick complex values once two readings are granted. *(guess)* A statement about which numbers to use felt like a conclusion, while the two readings say how cells turn and combine, which is the kind of thing an axiom says.
 - *Tried:* "values are complex" left the axioms; the two readings went in as flagged axioms 6 and 7; complex values became a core result checked numerically (C82).
