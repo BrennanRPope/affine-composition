@@ -561,6 +561,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **21:50 (Dec 2).** Brennan, 21:20 to 21:26 UTC: "I think particles are like waves on the lattice", "A knotted wave", then "We should probably start with just solitions though" ([4.4.29.35](4_4_29_35__travelling-wave/README.md)). On one row of the clock net, from the axioms, no travelling bump keeps its shape: small ones spread, bigger ones spread faster, big ones tear a link by a whole turn. The dial drops out through the lift, and the clock's wrap slows big waves the same way the grain slows short ones, so nothing balances. A lasting 1D wave needs a borrowed stiffening cost or a shared clock. So a wave can only keep a turn around a loop, in 2D or 3D, which is where the knotted wave would live (C100, a bound).
 
+**22:25 (Dec 2).** Brennan, on a call: the smoke ring as "the most stable sort of soliton that might exist in 3D", then "Okay, well, let's go for that" ([4.4.29.36](4_4_29_36__vortex-ring/README.md)). In the 3D clock net, from the axioms, every ring of kept turn shrinks away: with axiom 5's momentum it collapses at about light speed like a loop of string, without it its area falls at a steady rate. The grain doesn't pin it, a push leaves as ripples, a link or a second turn doesn't help, and k drops out. On a borrowed fluid net the same ring travels and keeps its size, because phase and cell size push on each other; that first-order motion with a size per cell is what a lasting ring would need (C101, a bound).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

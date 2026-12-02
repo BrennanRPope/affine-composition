@@ -1,0 +1,11 @@
+PASS T1 momentum rings all collapse at about light speed: time to a quarter radius / string time: R=3: 0.76, R=4: 0.85, R=6: 1.01, R=8: 1.09, R=10: 1.14, R=12: 1.17, R=16: 1.21, R=24: 1.26
+PASS T2 energy kept with momentum: largest relative drift 5.6e-04
+PASS T3 plain-sync rings all shrink away: {28: 'gone', 20: 'gone', 12: 'gone', 10: 'gone', 6: 'gone', 3: 'gone', 2: 'gone'}
+PASS T4 sync lifetime grows like R^2: lifetime ~ R^2.03
+PASS T5 a pushed ring barely moves and still dies: v=0.6: moved 1.0 cells (a free ring would go 17), gone at 29.0 (at rest 29.5); v=0.9: moved 2.3 cells (a free ring would go 29), gone at 32.5 (at rest 29.5)
+PASS T6 link and double winding do not save it: linked ring at a quarter radius by {'twist2': 15.0, 'twist1': 42.0} (plain: momentum 15.0, sync 42.0); doubled ring gone by {'double2': 41.0, 'double1': 92.0} (plain: momentum 24.0, sync 44.0)
+PASS T7 borrowed fluid ring holds and travels: R=12, xi=1.0: smallest radius 0.87 R0, speed 0.184 vs 0.165; R=8, xi=1.0: smallest radius 0.87 R0, speed 0.236 vs 0.221; R=8, xi=0.7: smallest radius 0.90 R0, speed 0.256 vs 0.244; R=8, xi=1.5: smallest radius 0.88 R0, speed 0.201 vs 0.196
+PASS T8 the dial drops out of the net: largest cost difference over five dials 8.9e-16
+PASS T9 momentum run reverses exactly: largest clock error after 10 forward and 10 back 4.9e-15
+PASS T10 start ring reads right: 80 pierced faces, radius 10.00
+10 of 10 pass

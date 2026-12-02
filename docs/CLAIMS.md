@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 56 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 61 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 57 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 62 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 32 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 64 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 65 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 71 known results read through the operation, 8 not found in print, 6 unsure. 49 are bounds. Write-ups: 96 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 72 known results read through the operation, 8 not found in print, 6 unsure. 50 are bounds. Write-ups: 97 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -174,6 +174,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C94 | checked result | 2 | ready | reframing, **forced fit** | Three equal coils sharing one link turn give quark colour in thirds: a quark (one coil wound once) carries a third of … | C83, C92 |
 | C97 | checked result | 2 | ready | reframing, bound, **forced fit** | In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its bunch costs about in step with … | C94 |
 | C100 | checked result | 2 | ready | reframing, bound, **forced fit** | On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling bump keeps … | C03, C69, C75, C99 |
+| C101 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5's momentum it collapses at about light … | C03, C75, C78, C100 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -235,6 +236,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C94 | checked result | Tuned: three equal coils (lambda 1 each) sharing one link turn, a quark winding one coil once. Against: quarks never alone, held in neutral threes and pairs, charge in thirds. Where it broke: no string (the binding grows with the log of distance), held-apart rates only quoted, straight strands only, colours never change (not SU(3)). |
 | C97 | checked result | Tuned: round 5's three equal coils sharing one link turn; the bulge's shape. Against: a string, a cost in step with distance special to colour. Where it broke: the in-step cost comes from the legs lengthening, per length it is the flat log, and bending a neutral bunch costs as much or more. |
 | C100 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a wave travel. Against: a soliton on one row. Where it broke: even with the patch, every bump spreads or tears; the stiffening cost and the shared clock that do give solitons are borrowed. |
+| C101 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; only the borrowed Gross–Pitaevskii net, with cells of changing size, holds one. |
 
 ## How to review a row
 
@@ -295,6 +297,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
                 C78 [checked result, reframing, bound] Momentum on the clock net's sync, with no hidden loss (a lossless run reverses exactly), …
                 C99 [checked result, reframing, bound] Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 …   (also uses C78, C82)
         C100 [checked result, reframing, bound] On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom …   (also uses C69, C75, C99)
+        C101 [checked result, reframing, bound] On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5's …   (also uses C75, C78, C100)
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -1349,6 +1352,17 @@ On one row of the clock net (own clocks, sync at cost 1 − cos, motion from fla
 - **Forced fit:** Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a wave travel. Against: a soliton on one row. Where it broke: even with the patch, every bump spreads or tears; the stiffening cost and the shared clock that do give solitons are borrowed.
 - **Uses:** C03, C69, C75, C99
 - **Sources and notes:** Lattice dispersion; Zabusky and Kruskal 1965; Friesecke and Wattis 1994 (lattice solitary waves need a stiffening link); Frenkel and Kontorova 1938 and Peyrard and Kruskal 1984 (sine-Gordon kinks on a lattice); Derrick 1964. Ours: the axioms' own row tested for solitons, and the reading that the dial adds no size effect and the wrap softens.
+
+### C101 · checked result · reframing · bound
+
+On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5's momentum it collapses at about light speed like a string loop, with plain sync its area falls steadily; the grain, a push, a link or a second turn don't hold it and k drops out, so a lasting ring needs first-order motion pairing phase with a per-cell size, which the net lacks.
+
+- **Page:** [4.4.29.36-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/README.md) A smoke ring on the clock net: every ring of kept turn shrinks away from the axioms (at light speed with momentum, by its curvature without); a lasting ring needs first-order motion with a size per cell, which the borrowed fluid net has (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: no ring of turn lasts on the axioms' 3D net, and the contrast with a borrowed fluid net names the missing piece, first-order motion with a size per cell; bounds stop at 2). *Hinges on:* Would matter more if the theory gives each cell's value a size that moves (axioms 6 and 7, C61's k = i weight) without adding it by hand, and a ring then lasts.
+- **Forced fit:** Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; only the borrowed Gross–Pitaevskii net, with cells of changing size, holds one.
+- **Uses:** C03, C75, C78, C100
+- **Sources and notes:** Curve-shortening flow; Nambu–Goto loops (Kibble 1976; Vilenkin and Shellard 1994); Kelvin 1867, Roberts and Grant 1971 and Jones and Roberts 1982 (superfluid vortex rings); Lobb, Abraham and Tinkham 1983 (lattice vortex barrier); Derrick 1964. Ours: the axioms' own 3D net tested for a lasting ring, and the reading of what it lacks.
 
 ### C72 · checked result · reframing
 
