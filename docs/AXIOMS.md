@@ -157,6 +157,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Entanglement: decided, flagged** (Dec 1, 23:18). Added as axiom 4 (section 1) with a patch flag; it stays in
   section 4 as borrowed until it is derived. Next step: derive it from how a thread forms in a local trade under axioms
   1 to 3, so the flag can come off (3.3.3).
+- **What sets a body's pull?** Bodies move on their own clocks, so Misner's "nothing moves" objection to Yilmaz misses
+  us, but two and three bodies match general relativity (EIH) only if each body's pull is weighted by its clock rate,
+  m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
 ## 6. Ruled out (results that bound the theory)
@@ -177,6 +180,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Entanglement from a shared start (common descent): stays at Bell's 2 (C71, Lean; 3.3.3).
 - Long threads that sync or trade like short ones: they send messages faster than sync and change the field around a
   mass by up to 31%; any leftover message on a long thread is a message (C73; 3.3.3).
+- Sources built from bare masses: the double pulsar's orbit would turn 8.3% fast and an unequal pair would push
+  itself, 13 times PSR B1913+16's spin-down (4.4.29.27).
 
 ## 7. Two kinds of force (a way to sort, not a claim)
 

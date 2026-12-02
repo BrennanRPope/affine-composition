@@ -529,6 +529,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **00:20 (Dec 2).** Brennan, 23:53: "Mm, let's look at that" ([4.4.29.26](4_4_29_26__the-throat/README.md)). The throat is real: the smallest sphere sits at eM, where the clock has slowed by one e-fold, 1.36 times the horizon it replaces (not "half"). No curvature scalar, clock or ruler blows up at any place, but beyond the throat a faller reaches the frozen far end of a growing bag in finite time of its own and meets an unbounded sideways tide there; kept. Shadow +4.63% (Sgr A* allows it at about 1.4σ), no echoes, Love number 0, no surface glow. Ringdown tone about 4% low (test scalar, no spin), outside GW250114's ±2% on its face: the patch C74 is on trial.
 
+**00:45 (Dec 2).** Brennan, 23:56: "starting with two makes sense and then just kind of working our way up", and read Misner's critique ([4.4.29.27](4_4_29_27__many-bodies/README.md)). Misner's 'nothing moves' comes from Yilmaz's field equations; our bodies read their own clocks, so bodies at rest fall together. The metric's negative-energy source is Newton's field energy. Two bodies built from bare masses fail: the double pulsar would turn 8.3% fast and an unequal pair pushes itself (PSR B1913+16, 13 times its spin-down). Weighting each pull by the clock rate where the body sits, C70's energy price, gives general relativity's EIH motion for two and three bodies. Not added; Brennan's call.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

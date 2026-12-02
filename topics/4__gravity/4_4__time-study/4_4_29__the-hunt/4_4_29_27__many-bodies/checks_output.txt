@@ -1,0 +1,22 @@
+M1 three bodies at rest (masses 1, 0.5, 0.3; sides 30, 40, 50):
+M1   body 0: our pull / Newton's = 0.9139; Yilmaz with Misner's lambda = 1: 0 (stays put)
+M1   body 1: our pull / Newton's = 0.8834; Yilmaz with Misner's lambda = 1: 0 (stays put)
+M1   body 2: our pull / Newton's = 0.8409; Yilmaz with Misner's lambda = 1: 0 (stays put)
+M1 PASS: bodies here move on the clock's geodesics (each reads its own frame), so bodies at rest fall together; Misner's 'nothing moves' comes from Yilmaz's field equations (Bianchi gives div(T - t) = 0), which we don't use
+M2 energy density the exponential metric needs from Einstein's equations: rho = -exp(-2*U(x, y, z))/(4*pi)*lap(U) + (-(Derivative(U(x, y, z), x)**2 + Derivative(U(x, y, z), y)**2 + Derivative(U(x, y, z), z)**2)*exp(-2*U(x, y, z))/(8*pi))
+M2 outside the bodies (lap U = 0): rho = -(grad U)^2 e^(-2U)/(8 pi)  [check: difference = 0]
+M2 Newton's field energy round a mass is -(grad Phi)^2/(8 pi G); with Phi = -U it is the same to leading order: the 'negative-energy field' is gravity's own field energy, counted as a source (Yilmaz's t^mu_nu), not new matter
+M2 inside a body the lap(U) part, -exp(-2*U(x, y, z))/(4*pi)*lap U, is the body's own mass: with lap U = -4 pi rho_N it gives rho_N e^(-2U)
+M3 check: our EIH code's relative acceleration against the textbook 1PN formula: worst relative error in the 1PN part 5.4e-15
+M3 two bodies, a = 2000 M, e = 0.3: periastron advance per orbit (radians)
+M3   equal (nu = 0.250): clock-weighted 0.010332 (GR's 6 pi M/(a(1-e^2)) = 0.010357), bare 0.011203; ratio bare/weighted = 1.0844, predicted (6 + 2 nu)/6 = 1.0833
+M3   unequal (nu = 0.160): clock-weighted 0.010332 (GR's 6 pi M/(a(1-e^2)) = 0.010357), bare 0.010890; ratio bare/weighted = 1.0540, predicted (6 + 2 nu)/6 = 1.0533
+M3 centre of mass (1PN), masses 0.8 and 0.2, 12 orbits: steady acceleration along the periastron line: clock-weighted +8.97e-15, bare -2.06e-12; predicted for bare from the missing term: m1 m2 (m2 - m1)/M x pi e/(h p P) = -2.07e-12
+M3   largest stray from a straight line: clock-weighted 3.4e-02 M, bare 7.7e+00 M
+M3 so with bare sources the pair pushes itself: action and reaction fail at order G^2 (the missing pull is m1 m2/r^3 on each body, unequal forces when the masses differ); with clock-weighted sources it doesn't
+M3 1PN energy, clock-weighted: spread 1.2e-05 of its size over 6 orbits; at twice the size 2.9e-06, a quarter, so what's left is the next order (M/a)^2: conserved at this order
+M3 double pulsar J0737-3039 (masses ~1.338, 1.249, nu = 0.2497): bare sources speed the periastron advance by 8.3%, so the masses read off it come out 11.3% low, against masses from the other relativistic effects that agree with GR's to well under 1% (Kramer et al. 2021): ruled out
+M3 PSR B1913+16 (1.438, 1.390, e = 0.617): bare sources give the pair a self-acceleration of 5.7e-07 m/s^2 along its periastron line, which turns 4.2 deg a year; as a pulse-rate drift a/c = 1.9e-15 per second, against the pulsar's whole spin-down rate Pdot/P = 1.5e-16 per second
+M4 three bodies (0.5 and 0.3 in a pair at 400 M, 0.2 at 4800 M), half an outer orbit: the 1PN centre of mass strays from a straight line by 7.9e-02 M clock-weighted, 4.5e+00 M bare (ratio 57)
+M4 PASS: with clock-weighted sources three bodies keep their centre of mass moving straight to this order; bare sources don't
+ALL DONE
