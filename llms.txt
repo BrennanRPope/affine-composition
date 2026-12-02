@@ -1,11 +1,11 @@
 # Root Composition Theory (Fused Hyperoperation Algebra)
 
-> One law, a ∘ₖ b = a + b + k·ab, read as how lines y = mx + b compose when they share a centre (slope m = 1 + k·a, intercept b = a, wall −1/k), followed through mathematics and physics with its dials. Most of the pieces are known mathematics; the repo marks what is known and what is new. It has a core Lean 4 library (no sorry, only Lean's three standard axioms, checked by CI), Python checks, and one write-up page per topic.
+> One operation, a ∘ₖ b = a + b + k·ab, read as how lines y = mx + b compose when they share a centre (slope m = 1 + k·a, intercept b = a, wall −1/k), followed through mathematics and physics with its dials. Most of the pieces are known mathematics; the repo marks what is known and what is new. It has a core Lean 4 library (no sorry, only Lean's three standard axioms, checked by CI), Python checks, and one write-up page per topic.
 
 Guide for reviewers and agents:
 
-- The guiding principle is "an idea, not a catalog": a result belongs in the core only if the theory rests on it or it marks where the law stops.
-- Start from the claims table. Each row is one sentence on a ladder, strongest first: theorem (proved in Lean), checked result (checked by a script), position (a reading we stand behind but haven't proved through the law) and open (a conjecture or unsettled question). The rung comes from the labels: evidence proven, checked or hypothesis, or kind position. Novelty is known, reframing, new or unsure; kind is result, bound or position. Each row names its exact Lean theorems, check scripts, tree page and the rows it uses, and each position says what is proved, what is only a reading, and what Lean link would move it up. A separate write-up column (ready or draft) says whether the human page is finished; it says nothing about strength, since a Lean proof can be done while its page is rough.
+- The guiding principle is "an idea, not a catalog": a result belongs in the core only if the theory rests on it or it marks where the operation stops.
+- Start from the claims table. Each row is one sentence on a ladder, strongest first: theorem (proved in Lean), checked result (checked by a script), position (a reading we stand behind but haven't proved through the operation) and open (a conjecture or unsettled question). The rung comes from the labels: evidence proven, checked or hypothesis, or kind position. Novelty is known, reframing, new or unsure; kind is result, bound or position. Each row names its exact Lean theorems, check scripts, tree page and the rows it uses, and each position says what is proved, what is only a reading, and what Lean link would move it up. A separate write-up column (ready or draft) says whether the human page is finished; it says nothing about strength, since a Lean proof can be done while its page is rough.
 - Review the statement, not only the proof. The useful question is whether the one sentence says what the Lean statement says, with the same hypotheses.
 - Every page has a permanent tree code with a status mark: W working, O open, S solid, X dead end kept. Codes are never reused.
 - Run checks with `python3 tools/run_checks.py <path>`, never the script on its own. Rebuild the proofs with `bash lean-library/build.sh`.
@@ -13,7 +13,7 @@ Guide for reviewers and agents:
 
 ## Start here
 
-- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each: five headline theorems first, then every row grouped by tree branch, strongest first, plus the tree from the law
+- [CLAIMS.md](docs/CLAIMS.md): the core claims, one sentence each: five headline theorems first, then every row grouped by tree branch, strongest first, plus the tree from the operation
 - [claims.csv](docs/claims.csv): the full table as CSV, UTF-8 (id, branch, rung, write-up, headline, claim, evidence, novelty, kind, page, lean, checks, depends, sources, proved, promote)
 - [headlines.csv](docs/headlines.csv): the headline theorems only, generated from claims.csv
 - [README.md](README.md): the idea, from y = mx + b, and where it sits in known mathematics
