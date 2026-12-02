@@ -221,7 +221,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   giving momentum (section 1); kept in section 4 as borrowed until derived.
 - **What puts the clock net at its critical point?** The net the axioms build is the 3D XY model, with one fixed
   point of its flow near temperature 2.23 (4.4.29.33, C84), where agreement spans many cells. It needs one cost per
-  cell, which the axioms don't set. Untested: a net cooling through it, or one driving itself there. Free clock sizes
+  cell, which the axioms don't set. A lossless net doesn't drive itself there: it keeps its starting cost (4.4.29.34.2,
+  C91), and the plain no-shared-zero start lands 1.7% below it in 3D only. Untested: a net cooling through it. Free clock sizes
   (axiom 6 allows any value) don't widen particle cores near it (4.4.29.33.1, C86): the turns crowd the net instead.
 - **Does sync settle to exact agreement?** Deriving complex values (C82) reads axiom 3's "tend to agree" as
   neighbouring quarter turns ending exactly equal. If they never quite settle, a small hidden joint record (as in real
@@ -242,6 +243,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   The only such scale found in the axioms' own net is closeness to the critical point (4.4.29.34.1, C90): just above it
   clock waves get a mass that runs to zero there, but how close is a cost per cell the axioms don't set; the dial k and
   axiom 5's memory dial set none; and the charge-2 state there is two waves, not a lepton ratio.
+  Nothing in the axioms sets how close: a lossless net keeps the cost it starts with (4.4.29.34.2, C91). Started with
+  no shared zero (random turns at rest) the 3D net lands 1.7% below its critical point with no knob, but 2D lands far
+  too hot and 4D on the agreeing side, and the width it gives is about 7 cells, not the powers of ten masses need.
 - **What sets a body's pull?** Bodies move on their own clocks, so Misner's "nothing moves" objection to Yilmaz misses
   us, but two and three bodies match general relativity (EIH) only if each body's pull is weighted by its clock rate,
   m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.

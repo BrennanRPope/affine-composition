@@ -555,6 +555,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **15:24 (Dec 2).** Brennan, 15:05 UTC: "Yes" to looking for a scale between one cell and the whole net ([4.4.29.34.1](4_4_29_34__masses/4_4_29_34_1__a-scale/README.md)). One exists: closeness to the critical point. Just above it the clock waves' mass falls as t^0.63 toward zero (width four cells at T = 2.30), but how close is a cost per cell the axioms don't set. The dial k scales out and axiom 5's memory dial gives fading, not a mass. The charge-2 state near it weighs 1.92 charge-1 waves: two waves side by side, not a lepton ratio (C90).
 
+**16:10 (Dec 2).** Brennan, 15:52 UTC: "Yes let's go!" to looking for what sets how hot the clock net is ([4.4.29.34.2](4_4_29_34__masses/4_4_29_34_2__how-hot/README.md)). Nothing in the axioms does: the net keeps the cost it starts with, and no start is pulled to the critical point. Started blank it stays cold. Started with no shared zero (every clock's turn its own, at rest) the 3D net lands 1.7% below its critical point with no knob, but 2D lands far too hot and 4D on the agreeing side. The width it gives is about 7 cells, not a hierarchy (C91).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

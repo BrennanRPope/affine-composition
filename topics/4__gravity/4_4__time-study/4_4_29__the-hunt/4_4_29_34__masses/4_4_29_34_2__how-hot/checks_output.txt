@@ -1,0 +1,26 @@
+H1. Starts at rest with turns spread over (-A·pi, A·pi), 24^3 cells: settled temperature
+  A = 0.50: start cost 1.790 per cell -> temperature 1.553 ± 0.017, agreement 0.74; cost kept to 9e-05
+  A = 0.70: start cost 2.596 per cell -> temperature 2.015 ± 0.022, agreement 0.53; cost kept to 6e-05
+  A = 0.85: start cost 2.909 per cell -> temperature 2.134 ± 0.018, agreement 0.39; cost kept to 3e-05
+  A = 1.00: start cost 2.978 per cell -> temperature 2.161 ± 0.024, agreement 0.34; cost kept to 4e-05
+  PASS: each start keeps its cost and settles at its own temperature; nothing pulls the net to its critical point (as in 4.4.29.33, K1-K2)
+
+H2. The starts the axioms suggest
+  blank start (all clocks equal, at rest): cost 0.0, no force, nothing ever moves: temperature 0 (agreement everywhere, massless waves)
+  no shared zero, 24^3, run 1: temperature 2.161 ± 0.024 (0.982 of Tc = 2.2018), agreement 0.34, kept turns on 13.6% of squares
+  no shared zero, 24^3, run 2: temperature 2.164 ± 0.024 (0.983 of Tc = 2.2018), agreement 0.32, kept turns on 14.0% of squares
+  no shared zero, 32^3, run 3: temperature 2.166 ± 0.015 (0.984 of Tc = 2.2018), agreement 0.32, kept turns on 13.9% of squares
+  mean 2.164 = 0.983 of the critical temperature, 1.7% below it; the net-wide agreement stays (0.3) at 24^3 and 32^3 instead of shrinking, which points to the agreeing side
+  PASS: read as independent turns at rest, 'no shared zero' puts the 3D net about 2% below its critical point, with no knob (the link strength and the inertia both cancel)
+
+H3. The same start in 2 and 4 dimensions (one run each)
+  2D: start cost 2 per cell -> temperature 1.523, agreement 0.019;  Kosterlitz-Thouless temperature 0.893 (Hasenbusch 2005)
+  3D: start cost 3 per cell -> temperature 2.169, agreement 0.302;  critical temperature 2.2018
+  4D: start cost 4 per cell -> temperature 2.979, agreement 0.502;  agreement shows the agreeing side
+  PASS: in 2D the same start lands 1.7 times too hot, with no agreement; in 4D on the agreeing side (agreement 0.50 across the net); only 3D lands near its critical point
+
+H4. The scale this gives
+  2% from the critical point, on the line of 4.4.29.34.1 (mass 1.84·t^0.63, read on the hot side; the agreeing side differs by a fixed factor of order 1): a width of roughly 7 cells
+  PASS: a scale of a few cells, not the many powers of ten between a cell and a particle that real masses would need
+
+All: PASS
