@@ -4,6 +4,9 @@ Read this before proposing any addition, and update it in the same push as any a
 Dec 1, 2026: "a picture of the law that every new thread can refer to. So it doesn't lose track of what's all in the
 law versus what's not in the law").
 
+Every change to the axioms or the core results, with what it fixed and what it broke, is listed newest first in
+[AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md).
+
 **Words (Brennan, Dec 1, 2026, 20:55).** The repo no longer calls the theory "the law": in his words, "It's just a
 little too muddy." It uses two words instead:
 
@@ -203,7 +206,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
   giving momentum (section 1); kept in section 4 as borrowed until derived.
 - **What puts the clock net at its critical point?** The net the axioms build is the 3D XY model, with one fixed
-  point of its flow near temperature 2.23 (4.4.29.33, C83), where agreement spans many cells. It needs one cost per
+  point of its flow near temperature 2.23 (4.4.29.33, C84), where agreement spans many cells. It needs one cost per
   cell, which the axioms don't set. Untested: a net cooling through it, or one driving itself there; and whether free
   clock sizes (axiom 6 allows any value) widen particle cores near it.
 - **Does sync settle to exact agreement?** Deriving complex values (C82) reads axiom 3's "tend to agree" as
@@ -256,6 +259,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   the shadow, no echoes, Love number 0 ([4.4.29.26](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_26__the-throat/README.md)).
   Pages that rest on it (4.4.29.23's strong-field part, 4.4.29.26, 4.4.29.28's throat part, C77) stay as kept results
   about the patch.
+- Quark colour as a frame's three rulers: SO(3) makes two quarks a neutral pair with fractional charge, never seen;
+  colour needs a shared third of a turn on three complex slots (C83;
+  [4.4.29.11.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_1__colour-rule-out/README.md)).
 - The empty exponential throat returning a black hole's record: the outflow's entropy only rises, since partners leave
   through the throat; a Page-like fall needs matter stopped at depth (C77; 4.4.29.28).
 
@@ -287,6 +293,9 @@ weaken where the net is thin. Neither is tested.
 - Nothing is added to the axioms or the core results without Brennan's yes (his rule, Dec 1, 2026, 19:36: after a
   Lean proof, ask "should it be"). In the same push, move the item into section 1, 2 or 3, update the picture, and
   note the date.
+- Every change to the axioms or the core results (added, widened, flagged, unflagged, retired, swapped) also gets an
+  entry on top of [AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md) in the same push: what changed, why, what it fixed, what it
+  broke or put at risk, what it affects, and the commit (Brennan, Dec 2, 2026).
 - New borrowed pieces go in section 4 with one line on how they might be derived.
 - Test against what was observed, not against numbers another theory already inferred from it (Brennan, Dec 2, 2026,
   03:20). Where a page can only compare against a reading made with general relativity (a fitted mass, a calibrated

@@ -545,7 +545,7 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **05:58 (Dec 2).** Brennan, 05:48: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place of that axiom the 2 things we found that would make it fall right out." Done: "values are complex" leaves the axioms; flagged axiom 6 is now "turns at a cell are multiplications by its values" and flagged axiom 7 "two cells combine as a product". Complex values (and the 1 + 3) are a core result checked numerically (C82). Next release minor, not cut.
 
-**06:25 (Dec 2).** Brennan, 05:52: "start over completely fresh" ([4.4.29.33](4_4_29_33__critical-point/README.md)). The clock net built only from the current axioms (unit complex clocks, 3D grid, cost 1 − cos, lossless x = 2) is the 3D XY model; it settles by itself (rate and turn temperatures agree within 5%) and its flow has one fixed point near temperature 2.23 (known 2.2017). Wide correlations there; particle cores stay one cell (unit clocks); nothing yet puts the net at that setting (C83).
+**06:25 (Dec 2).** Brennan, 05:52: "start over completely fresh" ([4.4.29.33](4_4_29_33__critical-point/README.md)). The clock net built only from the current axioms (unit complex clocks, 3D grid, cost 1 − cos, lossless x = 2) is the 3D XY model; it settles by itself (rate and turn temperatures agree within 5%) and its flow has one fixed point near temperature 2.23 (known 2.2017). Wide correlations there; particle cores stay one cell (unit clocks); nothing yet puts the net at that setting (C84).
 
 ## 5. Tests to run
 
@@ -596,7 +596,7 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_8__stretchy-rope/](4_4_29_8__stretchy-rope/README.md): a stretchy rope (4.4.29.8)
 - [4_4_29_9__solitons-and-tangles/](4_4_29_9__solitons-and-tangles/README.md): solitons and tangles (4.4.29.9)
 - [4_4_29_10__held-electron/](4_4_29_10__held-electron/README.md): a held electron (4.4.29.10)
-- [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11)
+- [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11); round 2, which three colour can be (4.4.29.11.1)
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
 - [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)

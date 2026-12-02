@@ -45,7 +45,7 @@ No observations are used. The comparison is with known lattice mathematics (the 
 
 - **Known:** the 3D XY model and its critical point (Campostrini, Hasenbusch, Pelissetto, Rossi and Vicari 2001); that a closed Hamiltonian lattice can find its own temperature and show the transition (for the 2D case, Leoncini, Verga and Ruffo 1998); the renormalisation picture of critical points (Wilson 1971; Wilson and Kogut 1974); vortex lines in 3D XY.
 - **Ours (reframing):** that these axioms build exactly this model, with no heat bath and nothing tuned, so the clock net's one critical point is the 3D XY one; the reading of what it does and doesn't give for the particle-width question.
-- Row C83 in [CLAIMS.md](../../../../../docs/CLAIMS.md).
+- Row C84 in [CLAIMS.md](../../../../../docs/CLAIMS.md).
 
 ## Checks
 

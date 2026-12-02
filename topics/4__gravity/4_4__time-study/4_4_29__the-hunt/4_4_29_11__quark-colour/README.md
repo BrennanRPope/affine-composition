@@ -21,6 +21,8 @@ We tried three odd strands (checks Q1–Q4, about 25 s).
 - **(0, 1), stretchy coil only (holds, Q3).** This one stays. Wherever it starts, it ends at the centre of a straight row with the two full strands on either side, at the same energy (15.789) every time. The row points a different way from each start (104°, 34°, 164°), and those angles are not thirds of a turn: in this flat crowd the row's direction is free, so the three starts are one state turned, not three states (panels a–c).
 - **Charge (miss, Q4).** The held quark's field carries 2.5 turns against the electron's 3, a ratio of 5/6. A 2/3 ratio would need an odd strand with no charge, which is Q1's, and that one splits.
 
+**Round 2 (Dec 2):** [4.4.29.11.1](4_4_29_11_1__colour-rule-out/README.md) asks what kind of three colour can be before any 3D run: not the frame's rulers; three places with their own clock hands summing to zero would do.
+
 ## Where this leaves the hunt
 
 The crowd does tell a quark from an electron: the odd strand has an identity and a definite place, the middle. What it lacks is a reason to prefer one of three places, which is what colour needs. In a flat (2D) crowd the row can point any way, so "which one is odd" becomes a continuous angle rather than three choices. That matches 4.4.29.3's "colour is a turn" only loosely. Two things could change it, neither tried here: a third dimension, where a row of three could lock to the three helix strands; or a crowd where the rope's charge is shared so an uncharged strand can stay (needed for 2/3).

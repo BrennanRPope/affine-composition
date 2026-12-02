@@ -160,7 +160,8 @@ the negatives (Brennan: "It's a lot like test-driven development").
 **8. Ask before anything goes into the axioms or the core results.** A proved theorem does not change them by itself. After each one,
 Brennan is asked whether and how to add it, with what that would change; pieces added by hand stay marked
 *borrowed* until they are derived (Brennan, Dec 1: "I do want to be asked if it should be"). Read
-[docs/AXIOMS.md](docs/AXIOMS.md) before proposing any addition, and update it in the same push as any addition Brennan approves.
+[docs/AXIOMS.md](docs/AXIOMS.md) before proposing any addition, and update it in the same push as any addition Brennan approves. Each change also gets an entry in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md), the running list of
+every change to the axioms and core results, with what it fixed and what it broke.
 
 **9. Label every forced fit.** Trying a fit is fine, and a forced fit is never passed off as a result (Brennan, Dec 1:
 "we're just trying to see how things fit, not trying to fit them... Sometimes you just have to try to fit them and then

@@ -1,6 +1,6 @@
 # Changelog
 
-Each `## vX.Y.Z` section below becomes the notes of that GitHub release (and its Zenodo version).
+Each `## vX.Y.Z` section below becomes the notes of that GitHub release (and its Zenodo version). Changes to the axioms and core results are also logged one by one, with what each fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
 
 ## Version history
 
