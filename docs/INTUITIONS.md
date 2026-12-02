@@ -11,6 +11,13 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**A particle is a knotted wave (21:20 to 21:24).** "I think particles are like waves on the lattice"; the wave is "Travelling"; "Like that's the shape of the wave"; "More like a knot"; "A knotted wave".
+- *Context:* the tidy-up was done and the hunt's open question still stood: what makes a particle last. Frozen-and-stuck or warm-and-fleeting was all the clock net had given ([4.4.29.33.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/README.md)), and rolling tangles only slowed the meeting (entry below). Asked in a brainstorm whether the wave travels or stands, he said travelling, and turned down the picture of a wave made afresh at each step: the wave keeps going as one thing, and what makes it a particle is its shape. Offered a corkscrew (light the straight shape, mass a coiled one), he said a knot.
+- *The picture, as talked through:* a particle lasts because its travelling wave is knotted, and a knot can't come undone without cutting the string, so nothing but its own shape holds it together. Light would be the unknotted wave; more crossings would mean a heavier particle.
+- *Tried:* nothing yet. It differs from what the hunt has tested: knots and tangles of lattice links sitting still ([4.4.29.6](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_6__tangles-in-3d/), [4.4.29.9](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_9__solitons-and-tangles/README.md)) and kept turns that freeze or wander on the clock net (C75, C99, [4.4.29.33.3.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/4_4_29_33_3_1_1__swapping-threads/README.md)). Here the knot is in the shape of a wave that moves.
+- *Came out:* **untested** (Dec 2, 2026).
+- *Known:* borrowed context, not ours: Kelvin's knotted-vortex atoms (1867), each knot type an element; knotted solitons in field theory (Faddeev and Niemi 1997), called hopfions, where more complicated knots carry more energy. The knot as the shape of a travelling wave on the operation's lattice would be ours.
+
 **Tangles that gain and lose threads as they move, and "they can roll" (20:04).** "I think we need a way for the tangles to gain and lose threads as they move", then "Test it now", then "And they can roll".
 - *Context:* the wound-turn test ([4.4.29.33.3.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/README.md)) had just shown that warm kept turns get past the 12-cell freeze but always meet their partner, so nothing lasts. *(guess)* A tangle that takes on and sheds threads, or rolls like a wheel, might keep going where a fixed one runs into its partner.
 - *Tried:* [4.4.29.33.3.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/4_4_29_33_3_1_1__swapping-threads/README.md): the same wound pair with a hand-added rule (a core cuts the sync of the 4 links round it; the axioms give threads, C98, but not which links of a classical net are threads at a moment), with the threads sliding along as a block or rolling (picked up ahead, dropped behind).
@@ -835,6 +842,7 @@ Bell at the heart and the cosine derived.**
 
 ## Not yet tested
 
+- **A particle is a knotted wave on the lattice**, Dec 2, 2026 (full entry under Dec 2 above).
 - **Gravity is quantum, with a small-scale mechanism; there may be "another level below quantum"**, Dec 1 call (background
   to the hunt above).
 - **Gravity has "no loop", so charge isn't quantized**, Dec 1 call (clue 5 of the hunt).

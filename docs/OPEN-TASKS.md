@@ -54,7 +54,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C83** waits on **C82**: Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral pair with fractional charge, which no observation has seen; with charges in thirds, colour needs a shared third of a turn on three complex slots (a Z3 centre), which SU(3) or three places with their own clock hands summing to zero supply.
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
 
-## 3. Open pages: 257 pages with a named gap
+## 3. Open pages: 258 pages with a named gap
 
 Each page marked O on the [tree](TREE.md) says what is missing near its top. Anyone may pick one up.
 
@@ -156,7 +156,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 
 </details>
 
-<details><summary>Branch 4: 123 open pages</summary>
+<details><summary>Branch 4: 124 open pages</summary>
 
 - [4.2.3](../topics/4__gravity/4_2_3__curved-space/README.md) Curved space from the theory: counting and the river
 - [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) Gravity from the theory: frame dragging and the inverse-square law (Nov 25, 2026)
@@ -267,6 +267,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [4.4.29.33.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_2__size-knob/README.md) The size knob from the slope's own size: |1 + k·a|² gives the size-holding cost its shape near size 1 but not its knob (a lasting clock makes it infinite, the dial scales out, and read as the clock's rate it would cut gravity's reach to half a particle's width)
 - [4.4.29.33.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/README.md) The critical point beside the earlier attempts: the old 2D boil and freeze were the two sides of the 2D net's own critical point (the boil is C91's 2D start, heat 1.523 both); the lossless net never freezes, but no kept turn lasts at any heat tried
 - [4.4.29.33.3.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/README.md) A kept turn wound round the box: a cold net holds a pair 16 apart (past the 12-cell floor), any warmth tried lets it meet; even a balanced pair meets; nothing keeps them
+- [4.4.29.33.3.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/4_4_29_33_3_1_1__swapping-threads/README.md) Tangles that gain and lose threads as they move (hand-added rule): sliding changes little; rolling drags, pairs live 2 to 2.6 times longer; every opposite pair still meets
 - [4.4.29.34](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/README.md) Masses: the axioms fix no mass (a lone charge costs more with the box, a pair any amount, clock waves are massless, gaps and widths come from the borrowed knob, squared counts miss the leptons)
 - [4.4.29.34.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_1__a-scale/README.md) A scale between one cell and the whole net: only closeness to the critical point sets one (clock waves get a mass running to zero there), and it needs a cost per cell the axioms don't set; the charge-2 state is two waves
 - [4.4.29.34.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/README.md) How hot is the clock net: only its start sets it (no pull to the critical point); the plain 'no shared zero' start lands 1.7% below the point in 3D only, a width of about 7 cells, not a hierarchy
