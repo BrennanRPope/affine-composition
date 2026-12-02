@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 35 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 38 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 36 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 39 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 42 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 43 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 50 known results read through the operation, 7 not found in print, 5 unsure. 32 are bounds. Write-ups: 71 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 50 known results read through the operation, 8 not found in print, 5 unsure. 33 are bounds. Write-ups: 72 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -151,6 +151,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C70 | checked result | 2 | ready | reframing | The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at each cell … | C02, C69 |
 | C76 | checked result | 2 | ready | reframing, bound | A cell drops below the vacuum only when a record of its own jitter is used (classical frames never can), by E_max(1 − … | C28 |
 | C77 | checked result | 2 | ready | new, bound | With the flagged exponential clock a record is held, not destroyed (out after ~2∫e^(2M/r)dr; a Page time at depth M/97 … | C74 |
+| C79 | checked result | 2 | ready | new, bound, **forced fit** | The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring about 15% low at GW250114's … | C74 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -203,6 +204,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C49 | checked result | Tuned: a larger viscosity ν chosen so Navier–Stokes matches the graphics runs of a shear layer. Against: the graphics fluid's own runs. Where it broke: the energy budget and the shapes ask viscosities 1.65 to 2.4 times apart, so no single tuned ν fits both, and vorticity confinement fixes the energy while missing the field by 191%. |
 | C72 | checked result | Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand. |
 | C74 | checked result | Tuned: the rule that rulers compose like clocks past first order (rate × length = 1 at every order, 4.4.29.20's patch carried up), added flagged on Brennan's answer "Flag." (Dec 1, 23:48). Against: light bending, Mercury and the binary pulsars, which it passes without a number chosen. Where it broke: nowhere yet; it costs the horizon, so the EHT shadows, LIGO ringdowns and echoes, and Sgr A*'s missing surface glow can break it. |
+| C79 | checked result | Tuned: the spinning metric is the Newman–Janis recipe (Azreg-Aïnou's form), not derived; stands on C74; ℓ = 2 scaling from 4.4.29.26. Against: GW250114's ringdown and the EHT Sgr A* shadow. Where it broke: the ringdown, tone and length both; the shadow passes. |
 
 ## How to review a row
 
@@ -251,6 +253,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C70 [checked result, reframing] The price of one more unit of energy at a place is its clock rate: the shadow price of …   (also uses C69)
         C74 [checked result, known, write-up draft] With rulers composing like clocks at every order, the lift makes gravity's whole jet the …   (also uses C69)
             C77 [checked result, new, bound] With the flagged exponential clock a record is held, not destroyed (out after …
+            C79 [checked result, new, bound] The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring …
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -1030,6 +1033,17 @@ Momentum on the clock net's sync, with no hidden loss (a lossless run reverses e
 - **Importance 2 (unifies):** Base 2 (a sharp edge on a candidate addition to the axioms: momentum alone does not give particles free motion on the grain; bounds stop at 2). *Hinges on:* Would matter more if the log reading two entries is derived from the operation, or if a steady source of motion is found that lets particles move freely at a set rate.
 - **Uses:** C75
 - **Sources and notes:** Verlet 1967; Eckern and Schmid 1989 (vortex mass); van der Zant et al. 1991 (vortex motion in Josephson arrays); Kirkpatrick, Gelatt and Vecchi 1983 (annealing); Peyrard and Kruskal 1984 (lattice radiation)
+
+### C79 · checked result · new · bound
+
+The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring about 15% low at GW250114's spin 0.68 and fade about a third too fast at any mass and spin, so no mass refit rescues them; Sgr A*'s shadow allows them; GW250114 needs the rulers' second-order term c ≥ 1/3 (patch 0, Einstein 1/2).
+
+- **Page:** [4.4.29.29-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/README.md) The spin check, and reading LIGO's signal with our metric: spinning the throat (Newman-Janis, borrowed) widens the ringdown gap from about 4% to about 15% at GW250114's spin 0.68; the ringing dies about a third too fast at any mass and spin (mass cancels), so no refit rescues it; the Sgr A* shadow stays allowed; the miss is the rulers' second-order term, which must be at least 1/3 (Einstein 1/2, the patch 0) (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: the strongest-field test of the flagged clock patch fails, and the failure is located in the rulers' second-order term with a number). *Hinges on:* Rises if a derived ruler sync gives c ≥ 1/3 and passes; falls if a different spinning extension changes the cycles result (the ruler bound does not depend on it).
+- **Forced fit:** Tuned: the spinning metric is the Newman–Janis recipe (Azreg-Aïnou's form), not derived; stands on C74; ℓ = 2 scaling from 4.4.29.26. Against: GW250114's ringdown and the EHT Sgr A* shadow. Where it broke: the ringdown, tone and length both; the shadow passes.
+- **Uses:** C74
+- **Sources and notes:** LVK 2025 (arXiv:2509.08099, 2509.08054; GW250114); EHT 2022 Paper VI (Sgr A*); Newman and Janis 1965, Azreg-Aïnou 2014 (the spinning recipe); Cardoso et al. 2009 (light rings and ringdown); Berti, Cardoso and Will 2006. New here: this metric's ringdown at the measured spin, the mass-free cycles test, and the ruler bound.
 
 ### C72 · checked result · reframing
 

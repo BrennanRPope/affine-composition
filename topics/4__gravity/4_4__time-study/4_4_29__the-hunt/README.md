@@ -531,6 +531,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **00:45 (Dec 2).** Brennan, 23:56: "starting with two makes sense and then just kind of working our way up", and read Misner's critique ([4.4.29.27](4_4_29_27__many-bodies/README.md)). Misner's 'nothing moves' comes from Yilmaz's field equations; our bodies read their own clocks, so bodies at rest fall together. The metric's negative-energy source is Newton's field energy. Two bodies built from bare masses fail: the double pulsar would turn 8.3% fast and an unequal pair pushes itself (PSR B1913+16, 13 times its spin-down). Weighting each pull by the clock rate where the body sits, C70's energy price, gives general relativity's EIH motion for two and three bodies. Not added; Brennan's call.
 
+**03:40 (Dec 2).** Brennan, 03:12: "let's do the spin check"; 03:18, "yes" to reading LIGO's signal with our own equations; 03:20, compare against observations, not against another theory's readings ([4.4.29.29](4_4_29_29__spin-check/README.md)). Spinning the throat (a borrowed Newman–Janis recipe) widens the ringdown gap from about 4% to about 15% at spin 0.68. The ringing's length doesn't depend on mass and misses by a third at any spin, so no refit of mass and spin rescues it; a lighter remnant would fix only the pitch, and would need 19% of the pair's mass radiated. The Sgr A* shadow stays allowed. The miss is in the rulers' second-order term: GW250114 needs c ≥ 1/3 (the patch has 0, Einstein 1/2). C79, a bound; nothing in the axioms changed.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

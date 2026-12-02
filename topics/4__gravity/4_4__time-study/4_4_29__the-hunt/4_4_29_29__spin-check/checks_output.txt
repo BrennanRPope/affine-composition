@@ -1,0 +1,35 @@
+S1 recipe on Schwarzschild (F = 1 - 2M/r, K = r^2) gives Kerr in Boyer-Lindquist form: largest difference = 0
+S1 at zero spin it is the exponential metric again: differences [0, 0, 0, 0]
+S1 far field: g_t_phi x r / sin^2 -> -2*M*a (Lense-Thirring: -2 M a; frame dragging as general relativity's at first order, J = M a)
+S1 rho^2 x inverse metric splits into an r part plus a theta part (mixed r-theta derivatives all zero): True; so light has a Carter constant and the shadow can be traced exactly
+S2 Kerr check: light-ring radius against Bardeen's formula and frequency against 1/(r^1.5 + a): worst error 3.9e-11
+S2 Kerr chi = 0: Lyapunov 0.192450 (exact 1/(3 sqrt3) = 0.192450)
+S2 chi = 0.00: prograde light ring, circumference radius Kerr 3.000, ours 3.297 (+9.9%)
+S2 chi = 0.67: prograde light ring, circumference radius Kerr 2.267, ours 2.993 (+32.0%)
+S3 chi = 0: eikonal tone -4.42%, damping time +4.63% (4.4.29.26: -4.4% eikonal, -4.1% at l = 2)
+S3 GW250114's remnant, chi = 0.68 (0.67 to 0.69): tone of the (2,2) mode -16.63% (-17.05 to -16.23), damping time -21.17% against Kerr at the same mass and spin
+S3 scaled to l = 2 by the zero-spin ratio found in 4.4.29.26 (0.923): about -15.3%
+S3 for scale: Kerr eikonal 2 x Omega = 0.5532 at chi = 0.68, the real (2,2,0) tone 0.5267 (Berti et al. fit)
+S3 GW250114: delta f_220 = +0.02 +- 0.02 (credible level read as 90%); ours is 9 times that half-width away (zero spin was 3 times): spin widens the gap, it does not close it
+S4 zero spin: shadow radius Kerr 5.1962 (3 sqrt3 = 5.1962), ours 5.4366 (2e = 5.4366): +4.63%
+S4 i = 17 deg, chi = 0.3: mean shadow radius vs Schwarzschild's: Kerr -0.50%, ours +4.33%
+S4 i = 17 deg, chi = 0.68: mean shadow radius vs Schwarzschild's: Kerr -2.73%, ours +3.17%
+S4 i = 17 deg, chi = 0.94: mean shadow radius vs Schwarzschild's: Kerr -5.87%, ours +1.93%
+S4 i = 60 deg, chi = 0.3: mean shadow radius vs Schwarzschild's: Kerr -0.32%, ours +4.55%
+S4 i = 60 deg, chi = 0.68: mean shadow radius vs Schwarzschild's: Kerr -1.83%, ours +4.37%
+S4 i = 60 deg, chi = 0.94: mean shadow radius vs Schwarzschild's: Kerr -4.34%, ours +4.40%
+S4 i = 90 deg, chi = 0.3: mean shadow radius vs Schwarzschild's: Kerr -0.26%, ours +4.63%
+S4 i = 90 deg, chi = 0.68: mean shadow radius vs Schwarzschild's: Kerr -1.49%, ours +4.80%
+S4 i = 90 deg, chi = 0.94: mean shadow radius vs Schwarzschild's: Kerr -3.65%, ours +5.23%
+S4 Sgr A* (EHT 2022, Paper VI): delta = -0.08 +- 0.09 (VLTI prior) or -0.04 +0.09/-0.10 (Keck), 68%, for any spin 0 to 0.94; ours runs +1.9% to +5.2% over these spins and views: at most 1.5 sigma (VLTI) and 1.0 sigma (Keck) high; spin narrows the shadow, so it helps here, but the tension is mild either way
+S5 exponential clock, exponential rulers: tone shift (eikonal) -4.42%
+S5 exponential clock, Einstein's rulers: tone shift (eikonal) +1.45%
+S5 Einstein's clock, exponential rulers: tone shift (eikonal) -5.40%
+S5 so the miss is the rulers, not the clock: as logs, Einstein's clock is -2U - U^3/6 + ..., the exponential's -2U (equal to second order); Einstein's rulers are 2U - U^2/2 + U^3/6 + ..., the exponential's 2U: they part at U^2
+S5 rulers e^(2U - c U^2) with the exponential clock: c = 0 is the patch, c = 1/2 Einstein's to this order; spin multiplies the shift by 3.76 at chi = 0.68; GW250114's 90% range needs c >= 0.33 (at zero spin: c >= 0.33; the same, because the lower edge is zero shift, so this bound does not lean on the spinning construction)
+S5 the solar system can't see c: it sits at second order in the rulers (beyond the parameter gamma that light bending and Cassini fix)
+S6 sharpness Q (cycles before the ringing fades), ours over Kerr's at chi = 0.68: 0.58 to 0.68 for any spin 0 to 0.95 (highest at chi = 0.45); mass drops out of Q, so no mass refit changes this
+S6 GW250114 allows Q down to about 0.90 of Kerr's (delta f and delta tau both at their lower edges); ours reaches at most 0.68: our hole rings out about 32% too fast, whatever its mass and spin
+S6 the tone alone: to ring at the observed pitch with spin 0.68, our remnant must weigh 0.847 of Einstein's reading: 53.1 instead of 62.7 solar masses (l = 2 scaled), so the merger must radiate 19% of the pair's mass, not 4.7%
+S6 the two holes' masses come from the slow inspiral, where our clock and rulers agree with Einstein's through the first correction (same Newton term, same 1PN, 4.4.29.27); so the inspiral reading carries over, and only the radiated energy is free
+ALL DONE

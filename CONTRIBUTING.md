@@ -91,6 +91,17 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
   record useful links in `topics/9__reviews/9_1_4__mathlib-map/`.
 - **Watch for new dials** in the Root Composition vein, and add any you find to the dial map.
 
+### Test against observations, not against another theory's readings (Brennan, Dec 2, 2026)
+
+When a page tests the theory against data, compare its predictions with what was observed, refitted with our own
+model where that is possible. Don't compare against a number someone already inferred from the data with general
+relativity or another theory (a mass fitted with Einstein's waveforms, a shadow size calibrated with Kerr simulations),
+because that number already assumes the answer. Brennan, on the GW250114 ringdown: "in the future, as a design
+principal, I don't want to do that again. If we can avoid it, in general". Where the raw data or the refit is out of
+reach, say so and mark the comparison as borrowed, for example in a short "Raw or borrowed" table on the page
+([4.4.29.29](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/README.md) has one). Prefer
+quantities the other theory's reading can't move, like a ratio that cancels the fitted mass.
+
 ### Write affine maps as y = mx + b (Brennan, Nov 30, 2026)
 
 When a page writes an affine map, use school algebra's letters: y = m·x + b, slope m, intercept b. The element a on
