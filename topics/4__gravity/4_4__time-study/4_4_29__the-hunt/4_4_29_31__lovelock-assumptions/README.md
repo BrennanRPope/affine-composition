@@ -37,6 +37,14 @@
 - The hard piece is a known open problem in discrete gravity (how a lattice of cells recovers smooth relabelling). Our cells don't make it easier yet. A lead: Bahr and Dittrich's "perfect actions", which keep the fairness on coarse lattices.
 - This page changes no axiom and no core result.
 
+## What the published coarse-lattice work gets (Dec 2, reading)
+
+Brennan, 05:44, on a call: "let's go ahead and read the articles now, and just get ourselves up to speed", and "Do you feel like the dynamical systems really helps this time?" Read for three questions.
+
+- **Point-sliding fairness.** Proved only in low settings: one-dimensional reparametrised systems, two-dimensional electromagnetism and three-dimensional linearised gravity, where blocking cells into coarser cells (a "perfect action") keeps the fairness exactly (Bahr, Dittrich and He, arXiv:1011.3667; Dittrich, arXiv:1201.3840 and arXiv:1205.6127). Four-dimensional linearised gravity is left as future work there, and the full non-linear fairness is broken on any fixed lattice. In four dimensions there is only numerical evidence: in a cut-down spin-foam model on a hypercubic lattice, the coarse-graining flow has a fixed point (coupling about 0.64), and the fairness comes back approximately there (Bahr and Steinhaus, arXiv:1605.07649, 2016). **Stays borrowed.**
+- **Why things span many cells.** None of the four papers says. The standard answer is Wilson's: a lattice structure spans many cells only near a critical point of the coarse-graining flow, where the correlation length grows without limit (Wilson and Kogut 1974). Nothing here yet puts the clock net near one.
+- **Does the flow help?** As the tool, yes: the same fixed point is where the published work finds the fairness returning, and where wide structures would appear. It ties the two questions together; it derives neither.
+
 ## Raw or borrowed
 
 No observations are used here; every check is internal mathematics. No number is borrowed from a fit with Einstein's equations.
