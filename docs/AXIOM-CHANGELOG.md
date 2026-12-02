@@ -26,7 +26,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   where order matters stay fully in the theory. A version without that assumption (only that chaining two elements
   gives another element's line) is being proved next and may replace this entry, on Brennan's word.
 - **Affects:** AXIOMS section 2; C88 (uses C05); [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md).
-- **Commit:** this push (see `git log -- docs/AXIOM-CHANGELOG.md`).
+- **Commit:** `fc0a867`.
 
 ### 2026-12-02 05:48 · swapped: axiom 6 "values are complex" → flagged axioms 6 and 7; complex values become a core result (C82)
 

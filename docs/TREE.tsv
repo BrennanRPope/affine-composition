@@ -346,6 +346,7 @@ code	status	path	title	also_at	fit
 6.1.1.29	O	topics/6__big-problems/6_1_1__riemann/6_1_1_29__chain-operator	The chain's own operator		
 6.1.1.30	S	topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method	The reported Riemann proof's method, beside the operation		
 6.1.1.30.1	S	topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial	A dial to level 2: the operation as the pinched end of an elliptic curve		
+6.1.1.30.1.1	S	topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall	One wall forces the operation, with no order-free assumption		
 6.1.2	O	topics/6__big-problems/6_1_2__riemann-neighbours	Riemann's neighbours on the dial map (Nov 26 2026)		
 6.2.1	S	topics/6__big-problems/6_2_1__navier-stokes	Navier–Stokes through the mult-add lens: spin, helices and the medium		
 6.2.2	S	topics/6__big-problems/6_2_2__ns-rungs	Navier–Stokes at each rung		

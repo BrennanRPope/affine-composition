@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**Order does matter (14:39 to 14:40): "Order does matter though", and "I'm not wanting to only study systems where order matters."**
+- *Context:* asked whether the straight-lines proof (straight lines plus order-free force a + b + k·ab) should go into the core results. *(guess)* He saw that a result assuming order doesn't matter could read as narrowing a theory whose frames and quaternions are order-dependent.
+- *Tried:* the proof went in worded as the order-free slice (C88); then a version without the order-free assumption was proved (6.1.1.30.1.1).
+- *Came out:* **the assumption wasn't needed.** Over any field, chaining two elements plus at most one wall forces the slope 1 + k·a, and order-freeness follows; order still matters once elements need more than one number.
+- *Known:* affine maps commute exactly when they share a fixed point (elementary); the Lean proof and the one-wall form are ours, likely folklore.
+
 **A level-2 version of the operation (14:09 to 14:14): "Can we adopt a level-2 version?", "How could a dial to level 2 be built?", and "I'm just trying to see if our [theory] could be improved."**
 - *Context:* the comparison with the reported Riemann proof (6.1.1.30) had just shown that the proof's engine is a level-2 (height 2) formal group and the operation is level 1. *(guess)* If the proof's power came from a level the operation lacks, raising the operation might add that power to the theory.
 - *Tried:* sketched the dial (6.1.1.30.1): cubic curves, where the node gives exactly a + b + k·ab with k the gap between its tangent slopes, the cusp gives k = 0, and smoothing the pinch gives elliptic curves, level 2 at (p − 1)/2 settings per prime. Proved in Lean that straight-line elements force the operation.

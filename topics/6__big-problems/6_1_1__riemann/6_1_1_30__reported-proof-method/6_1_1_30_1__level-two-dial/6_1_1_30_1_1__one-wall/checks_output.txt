@@ -1,0 +1,11 @@
+PASS G1 slope 1 + k a (k = 1, -1/2, 3/7): chaining two lines gives another element's line, the one wall is -1/k, and order never matters (exact, 26 x 26 pairs each)
+PASS G2 every tilted element a pins the point a/(1 - m(a)), and closure forces slope 0 there: every pinned point is the wall   [pinned points ['-1/2', '5/3']]
+PASS G3 without "one wall": m(0) = 1 and m = 0 elsewhere is closed but is not the operation (every nonzero element sends everything to one point)
+PASS G4 on whole numbers slope (-1)^a is closed, has no wall, and is not the operation: its tilted element a = 1 would pin the point 1/2, which is not a whole number
+PASS G5 a line from dial k = 1 then one from k = -1/2 gives a composite pinning a third point, neither wall, and the other order gives another intercept: order matters once dials mix   [walls -1 and 2, composite pins 22/5; intercepts 11 vs 2]
+PASS P1 README opens with the tree header
+PASS P2 README has Assumptions and Known vs new sections
+PASS P3 every figure the README shows exists
+PASS P4 the theory is never called "the law" in prose
+PASS P5 the Lean file has no sorry or axiom and names the three theorems the README cites
+10 of 10 pass
