@@ -165,7 +165,8 @@ thread, E7; what's left is why sync can't run along it once the ends part, and w
 > **Later still (Dec 2, 2026, 19:19 UTC onward): the other two parts follow from axioms 6 and 7.** With axiom 7 a pair has one
 > record; any meeting beyond local turns ties it, the ends' own turns can't untie it, and a reading that keeps its entry with
 > half-turn chances is a projection that settles the far end ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98). So
-> axiom 4 adds nothing to axioms 6 and 7. Whether to retire it is Brennan's call; until then the flag and this page's forced fit stay.
+> axiom 4 adds nothing to axioms 6 and 7. Brennan retired axiom 4 at 19:36 ("Retire it"); its flag now rests on axioms 6 and 7,
+> and this page keeps its forced-fit label because those two are still borrowed.
 
 ## Forced fit
 
