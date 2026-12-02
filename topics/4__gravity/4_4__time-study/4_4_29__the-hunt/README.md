@@ -557,6 +557,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **16:10 (Dec 2).** Brennan, 15:52 UTC: "Yes let's go!" to looking for what sets how hot the clock net is ([4.4.29.34.2](4_4_29_34__masses/4_4_29_34_2__how-hot/README.md)). Nothing in the axioms does: the net keeps the cost it starts with, and no start is pulled to the critical point. Started blank it stays cold. Started with no shared zero (every clock's turn its own, at rest) the 3D net lands 1.7% below its critical point with no knob, but 2D lands far too hot and 4D on the agreeing side. The width it gives is about 7 cells, not a hierarchy (C91).
 
+**16:55 (Dec 2).** Brennan, 16:15 to 16:42 UTC: "Check other grids", "The grid should look random I thought", "Sort of like neurons in a brain", "Entanglement those long ones" ([4.4.29.34.2.1](4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md)). The near-miss was the cubic grid's: on a random 3D net the no-shared-zero start lands 12% below its critical point, on a sparse one 48% above. Brain-like long links that sync make the net a small world, not 3D; read as entanglement threads (axiom 4, no sync) they keep it 3D and change nothing (C93).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

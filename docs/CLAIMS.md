@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 7 at 0 (foundation), 22 at 1 (restates), 47 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 52 scores hinge on open work; each says how in its entry below.
+By importance: 7 at 0 (foundation), 22 at 1 (restates), 48 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 53 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 30 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 55 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 56 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 14 known, 61 known results read through the operation, 8 not found in print, 6 unsure. 42 are bounds. Write-ups: 85 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 14 known, 62 known results read through the operation, 8 not found in print, 6 unsure. 43 are bounds. Write-ups: 86 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -163,7 +163,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C89 | checked result | 2 | ready | reframing, bound | The axioms fix no mass: a lone kept turn's cost grows as π·ln(box) without limit, a turn and its opposite cost … | C86, C87, C70 |
 | C90 | checked result | 2 | ready | reframing, bound | The axioms' only scale between one cell and the whole net is closeness to the clock net's critical point: just above … | C89, C84, C87 |
 | C91 | checked result | 2 | ready | unsure, bound | Nothing in the axioms sets how hot the clock net is: a lossless net keeps its starting cost and settles at the … | C90, C84 |
-| C92 | checked result | 2 | ready | reframing, bound, **forced fit** | The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows with the log of the space, a quark … | C83, C85 |
+| C92 | checked result | 2 | ready | reframing, bound, **forced fit** | The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows with the log of the space, a quark and … | C83, C85 |
+| C93 | checked result | 2 | ready | reframing, bound | The no-shared-zero near-miss is the cubic grid's: on a random 3D net (Delaunay, no knob) the same start settles 12.5% … | C91, C73 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -338,6 +339,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
                 C89 [checked result, reframing, bound] The axioms fix no mass: a lone kept turn's cost grows as π·ln(box) without limit, a turn …   (also uses C87, C70)
                     C90 [checked result, reframing, bound] The axioms' only scale between one cell and the whole net is closeness to the clock …   (also uses C84, C87)
                         C91 [checked result, unsure, bound] Nothing in the axioms sets how hot the clock net is: a lossless net keeps its starting …   (also uses C84)
+                            C93 [checked result, reframing, bound] The no-shared-zero near-miss is the cubic grid's: on a random 3D net (Delaunay, no knob) …   (also uses C73)
 ```
 
 **Not hanging off the operation.** These are in the repo, but they don't use the operation, so the operation doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -1193,13 +1195,13 @@ Nothing in the axioms sets how hot the clock net is: a lossless net keeps its st
 
 - **Page:** [4.4.29.34.2-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/README.md) How hot is the clock net: only its start sets it (no pull to the critical point); the plain 'no shared zero' start lands 1.7% below the point in 3D only, a width of about 7 cells, not a hierarchy (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: the axioms leave the net's heat to its start, and the one plain start lands near the critical point only in 3D, giving a few cells, not a hierarchy). *Hinges on:* Rises if a reason is found why the plain start should land at the critical point itself, or if the 3D-only near-miss is shown to be more than the grid's numbers.
+- **Importance 2 (unifies):** Base 2 (a sharp edge: the axioms leave the net's heat to its start, and the one plain start lands near the critical point only in 3D, giving a few cells, not a hierarchy). *Hinges on:* Settled by C93: on random 3D nets the near-miss fails (12% below on the Delaunay net), so it was the cubic grid's; rises only if some start or net is found that lands at the critical point for a reason.
 - **Uses:** C90, C84
 - **Sources and notes:** Leoncini, Verga and Ruffo 1998 (lossless XY dynamics); Campostrini et al. 2001 (3D point); Hasenbusch 2005 (2D point); Bray 1994 (quench from random turns). Ours: that the start alone sets the heat, and the knob-free near-miss in 3D only.
 
 ### C92 · checked result · reframing · bound
 
-The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows with the log of the space, a quark with an antiquark costs a fixed amount rising slowly with distance, three quarks' leftover turns add (about nine times a lone growth) instead of cancelling, and the odd strand has no string to its own quark, so no neutral three-quark state.
+The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows with the log of the space, a quark and an antiquark let go pull together and cancel, three quarks' leftover turns add (about nine times a lone growth) instead of cancelling, and the odd strand has no string to its own quark, so no neutral three-quark state.
 
 - **Page:** [4.4.29.11.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_3__binding-in-3d/README.md) Colour, round 4: what holds a quark together; a lone odd strand costs without limit and a quark with an antiquark is held, but three quarks add their leftover turns instead of cancelling and the odd strand has no string, so the crowd's binding is abelian (quarks minus antiquarks), the kind round 2 ruled out (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_3__binding-in-3d/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_3__binding-in-3d/checks.py) (by hand)
@@ -1207,6 +1209,16 @@ The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows 
 - **Forced fit:** Tuned: round 1's coil stiffnesses, link turn and odd-strand winding. Against: quarks held in threes and never alone. Where it broke: never alone comes out, but three quarks do not cancel and there is no string.
 - **Uses:** C83, C85
 - **Sources and notes:** Fractional vortices in two-component superconductors (Babaev 2002; Babaev, Faddeev and Niemi 2002); log confinement in a flat world (2D Coulomb gas). Ours: reading it as the hunt's quark binding and tying it to the colour sorting.
+
+### C93 · checked result · reframing · bound
+
+The no-shared-zero near-miss is the cubic grid's: on a random 3D net (Delaunay, no knob) the same start settles 12.5% below its own critical point and on a sparse random net 48% above; brain-like long links that sync lift the critical point and make the net a small world, not 3D, while read as axiom-4 threads (no sync) they keep it 3D and change nothing.
+
+- **Page:** [4.4.29.34.2.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md) Other nets: the near-miss is the cubic grid's (a random 3D net lands 12% below, a sparse one 48% above); brain-like long links that sync make a small world, read as entanglement threads they keep the net 3D (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: closes the cubic-grid near-miss on the nets the spacetime hunch points to, and shows long links must not sync to keep space 3D, backing axiom 4's no-sync rule from a new side). *Hinges on:* Rises if the random-net result is turned into a reason for axiom 4's no-sync rule rather than a check of it.
+- **Uses:** C91, C73
+- **Sources and notes:** Campostrini et al. 2001 (cubic control); Binder 1981 (crossing method); Watts and Strogatz 1998 (small worlds); Barrat and Weigt 2000, Kim et al. 2001 (spin models on small worlds turn mean-field). Ours: the near-miss fails on random nets, and axiom-4 threads leave the net 3D and its heat unchanged.
 
 ### C72 · checked result · reframing
 

@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**The net should look random, "sort of like neurons in a brain", and "Entanglement those long ones" (16:16 to 16:42).**
+- *Context:* the cubic clock net had just landed 1.7% below its critical point from a no-shared-zero start (4.4.29.34.2, C91), and the next step offered was other regular grids. He pointed back to his Nov 30 hunch that spacetime's cells look random, then pictured the net as a brain (mostly short wiring plus a few long fibres) and read the long fibres as entanglement. *(guess)* Axiom 4's "a neighbour is a thread, not a place" made long links a natural home for entanglement.
+- *Tried:* [4.4.29.34.2.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md): random 3D nets (Delaunay, no knob; radius joining), brain-like nets with 2% or 10% long links, run with the long links syncing and read as axiom-4 threads that don't.
+- *Came out:* **the random net closed the near-miss; the entanglement reading held.** On random 3D nets the start lands 12% below or 48% above the critical point, so the 1.7% was the cubic grid's, and running only on a cube was a miss. Long links that sync turn the net into a small world, not 3D (95% of it within six links), while long links read as entanglement threads keep it 3D and leave its heat unchanged (C93).
+- *Known:* small worlds (Watts and Strogatz 1998) and spin models on them (Barrat and Weigt 2000); wormhole-like entanglement links (ER = EPR, Maldacena and Susskind 2013) are a known picture; the check against axiom 4 is ours.
+
 **Order does matter (14:39 to 14:40): "Order does matter though", and "I'm not wanting to only study systems where order matters."**
 - *Context:* asked whether the straight-lines proof (straight lines plus order-free force a + b + k·ab) should go into the core results. *(guess)* He saw that a result assuming order doesn't matter could read as narrowing a theory whose frames and quaternions are order-dependent.
 - *Tried:* the proof went in worded as the order-free slice (C88); then a version without the order-free assumption was proved (6.1.1.30.1.1).
