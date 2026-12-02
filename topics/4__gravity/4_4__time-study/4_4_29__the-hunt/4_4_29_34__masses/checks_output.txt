@@ -1,0 +1,35 @@
+M1. A lone kept turn: cost against box size (edge held at the turn's own pattern)
+  L =   16: cost =  10.9025
+  L =   32: cost =  13.0965
+  L =   64: cost =  15.2827
+  L =  128: cost =  17.4646
+  L =  256: cost =  19.6444
+  fit cost = 3.1526·ln L + 2.167;  slope / pi = 1.0035
+  cost added per doubling of the box: 2.194, 2.186, 2.182, 2.180  (pi·ln 2 = 2.178)
+  PASS: the cost grows as pi·ln(box) without limit, so a lone turn has no mass of its own
+
+M2. A kept turn and its opposite, distance d apart, in a 128-cell box (the four cells round each core held)
+  d =   2: cost =  11.6899
+  d =   4: cost =  16.4954
+  d =   8: cost =  21.0668
+  d =  16: cost =  25.4281
+  d =  32: cost =  29.5593
+  fit cost = 6.4447·ln d + 7.446;  slope / (2 pi) = 1.0257
+  PASS: the pair's cost is finite but runs smoothly with d: a continuum, no preferred mass
+
+M3. Wave masses: lowest frequency of small waves on a 1D ring of 256 cells
+  knob 0.0, turn waves: omega at the three longest waves = 0.0245, 0.0489, 0.0981;  gap = 0.0000 (expected 0.0000)
+  knob 0.1, turn waves: omega at the three longest waves = 0.0245, 0.0489, 0.0981;  gap = 0.0000 (expected 0.0000)
+  knob 0.1, size waves: omega at the three longest waves = 0.4479, 0.4499, 0.4578;  gap = 0.4472 (expected 0.4472)
+  knob 0.5, turn waves: omega at the three longest waves = 0.0245, 0.0489, 0.0981;  gap = 0.0000 (expected 0.0000)
+  knob 0.5, size waves: omega at the three longest waves = 1.0003, 1.0012, 1.0048;  gap = 1.0000 (expected 1.0000)
+  PASS: turn waves have no lowest frequency (massless) at every knob; size waves get one, sqrt(2·knob), only from the borrowed knob
+  If the size is the clock's rate (4.4.29.33.2, S3) the knob must be 0, and then nothing has a gap.
+
+M4. The only knob-free numbers: squared turn counts n^2 (far-field cost of n turns is n^2 times one turn's)
+  cost added from box 128 to 256 for n = 1, 2, 3: 2.180, 8.719, 19.617  ratios 1.000, 4.000, 8.999
+  muon/electron (CODATA 2018; via muonium, QED: borrowed): 206.7683; nearest square 14^2 = 196 (-5.21%)
+  tau/muon (PDG 2022 tau mass from threshold scans, raw kinematics; muon borrowed as above): 16.8170; nearest square 4^2 = 16 (-4.86%)
+  PASS: far-field costs go as n^2; neither lepton ratio is a square (both miss by about 5%), so squared counts don't give the masses
+
+All: PASS

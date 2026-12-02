@@ -551,6 +551,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **14:45 (Dec 2).** Brennan, 14:24 UTC: "Try it" on getting the size knob from the slope's own size ([4.4.29.33.2](4_4_29_33__critical-point/4_4_29_33_2__size-knob/README.md)). Shape yes, knob no: a slope applied every tick lasts only at size 1 (knob infinite); the stretch cost (ln|m|²)² matches the borrowed shape near 1 but leaves the knob free, and k scales out; read as the clock's rate (gravity's lift reading), a knob would make gravity fade within half a particle's width, which inverse-square tests rule out by about 10¹⁰ (C87).
 
+**14:55 (Dec 2).** Brennan, 14:43 UTC: "Start masses" ([4.4.29.34](4_4_29_34__masses/README.md)). The axioms fix no mass yet: a lone charge's cost grows as π·ln(box) without limit, a charge and its opposite cost 2π·ln(distance) for any distance, the clock's turn waves are massless, and the only gap (√(2·knob)) and width are the borrowed knob's. The only knob-free numbers, squared turn counts, miss the muon/electron and tau/muon ratios by about 5% (C89). Nothing to test against measured masses yet.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

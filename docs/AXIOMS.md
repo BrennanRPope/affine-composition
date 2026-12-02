@@ -235,6 +235,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Entanglement: decided, flagged** (Dec 1, 23:18). Added as axiom 4 (section 1) with a patch flag; it stays in
   section 4 as borrowed until it is derived. Next step: derive it from how a thread forms in a local trade under axioms
   1 to 3, so the flag can come off (3.3.3).
+- **What sets a mass?** Nothing in the axioms yet (4.4.29.34, C89). A lone charge's cost grows as π·ln(box) without
+  limit, a charge and its opposite cost 2π·ln(distance) for any distance, and the clock's turn waves are massless; the
+  only wave gap and particle width come from the borrowed size-holding knob. Something would have to set a scale
+  between the cell and the box. The only knob-free numbers, squared turn counts, miss the lepton ratios by about 5%.
 - **What sets a body's pull?** Bodies move on their own clocks, so Misner's "nothing moves" objection to Yilmaz misses
   us, but two and three bodies match general relativity (EIH) only if each body's pull is weighted by its clock rate,
   m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.
@@ -248,6 +252,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - The operation halves the power set by joining, never by iteration (C20).
 - A dial that pushes back gives time no direction (C35).
 - Coils on links alone can't hold a tangle; one stiffness gives the electron no size (4.4.29.15).
+- Heavier particles as more turns in one place: masses would go as squared counts, and the muon/electron (206.77)
+  and tau/muon (16.82) ratios miss the nearest squares by about 5% (C89).
 - A plain spring net, with knots that draw in slack, doesn't pull a second knot (4.4.29.16; Eshelby 1956).
 - A shared clock (every clock pulled toward one absolute rate) screens the sync pull to a short range (4.4.29.18).
 - Clocks alone as gravity: a clock field leaves space flat, so light bends half as much as measured (4.4.29.18;
