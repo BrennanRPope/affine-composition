@@ -69,25 +69,15 @@ A root is what things grow from, and the operation has roots in the plain sense 
 
 ## From one rule to a theory: the axioms
 
-An **axiom** is a starting assumption, taken as true without proof. Root Composition has six, numbered 1 to 7 because axiom 4 was retired. Three are the foundation:
+An **axiom** is a starting assumption, taken as true without proof. Root Composition starts from the operation above, from every point carrying its own frame (its own clock and rulers, with no shared clock for the whole universe), and from a syncing process that makes neighbouring frames tend to agree. A few more rules were added by hand because the results needed them. Each is flagged as a patch, to be derived later, and none counts as a success until it is; some have since been derived and retired.
 
-1. **The operation:** a ∘ₖ b = a + b + k·ab.
-2. **Local frames:** every point carries its own clock and its own rulers. There is no shared clock for the whole universe.
-3. **Frames tend to agree:** a syncing process pulls each frame toward its neighbours, so nearby clocks tend to run alike without being forced to.
+The axioms and their status are kept in one place, [docs/AXIOMS.md](docs/AXIOMS.md), so this page doesn't number or count them.
 
-Three more were added by hand because the results needed them. Each is flagged as a patch, to be derived later, and none counts as a success until it is:
-
-5. **Memory:** each point writes its next step from its last few entries, not only its last one.
-6. **Turns are multiplications:** the ways a cell's value can turn are multiplications by values of the same kind.
-7. **Cells combine as a product:** the joint values of two cells are the product of their values.
-
-Together, axioms 6 and 7 make the values complex numbers. Axiom 4, a patch for how an entangled pair stays linked, was retired on Dec 2, 2026, because entanglement now follows from axioms 6 and 7.
-
-The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. [docs/AXIOMS.md](docs/AXIOMS.md) puts the whole picture on one page: the axioms, the core results, what is borrowed from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
+The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. That page puts the whole picture in one place: the axioms, the core results, what is borrowed from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
 
 ![The axioms at the centre; core results proved in Lean and checked numerically in rings around them; borrowed, open and ruled-out pieces outside](docs/axioms/axioms_map.png)
 
-*Axioms 1 to 3 sit at the centre; the flagged axioms 5 to 7 are with the borrowed pieces. The green ring is results proved from them in Lean; the blue ring is results derived from them but only checked numerically. Outside the rings, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.*
+*The axioms sit at the centre, with the flagged patches among the borrowed pieces. The green ring is results proved from them in Lean; the blue ring is results derived from them but only checked numerically. Outside the rings, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.*
 
 ## What the axioms give, and what they don't
 
@@ -97,12 +87,12 @@ The **core results** are the main path from the axioms to what we observe. Each 
 - **The price of energy at a place is its clock rate.** One more unit of energy is worth more where clocks run fast, which is the gravitational redshift measured by Pound and Rebka and corrected for in every GPS satellite. It uses one borrowed piece: that energy couples to clocks ([price](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)).
 - **Relativity's velocity addition is the operation,** and the half turn of spin ½ falls out when the values are quaternions or 2 × 2 matrices. Both are proved in Lean.
 - **Frames kept fair at every order give Einstein's equation,** so a spinning black hole is Kerr's and rings as the GW250114 signal did, with no recipe added for spin. This is checked by script, not yet in Lean, and leans on one borrowed piece: fairness to smooth relabelling, which a grid of cells has only approximately. Whether it joins the core results is still to be decided ([ruler check](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md)).
-- **Entanglement follows from axioms 6 and 7.** A pair that has met holds one shared record that local turns can't undo, and reading one end settles the other without sending anything ([threads from products](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md)).
+- **Entanglement follows from the flagged rules that make values complex.** A pair that has met holds one shared record that local turns can't undo, and reading one end settles the other without sending anything ([threads from products](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md)).
 - **The operation alone gives time no direction,** and a record that writes itself can always be read back and erases nothing (proved in Lean; [grown helix](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/)).
 
 ### Borrowed
 
-- **The three flagged axioms,** 5 to 7, named above.
+- **The flagged axioms** named above.
 - **A particle's width.** The axioms' own costs give particles no width at all; only a borrowed cost from superconductivity theory (Ginzburg and Landau's) does.
 - **The sizes of Planck's constant ħ, Newton's G and the particle masses.** The axioms fix only one ratio, the smallest step in space over the smallest step in time, which is the speed of light.
 
