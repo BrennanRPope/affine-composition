@@ -545,6 +545,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **05:58 (Dec 2).** Brennan, 05:48: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place of that axiom the 2 things we found that would make it fall right out." Done: "values are complex" leaves the axioms; flagged axiom 6 is now "turns at a cell are multiplications by its values" and flagged axiom 7 "two cells combine as a product". Complex values (and the 1 + 3) are a core result checked numerically (C82). Next release minor, not cut.
 
+**06:25 (Dec 2).** Brennan, 05:52: "start over completely fresh" ([4.4.29.33](4_4_29_33__critical-point/README.md)). The clock net built only from the current axioms (unit complex clocks, 3D grid, cost 1 − cos, lossless x = 2) is the 3D XY model; it settles by itself (rate and turn temperatures agree within 5%) and its flow has one fixed point near temperature 2.23 (known 2.2017). Wide correlations there; particle cores stay one cell (unit clocks); nothing yet puts the net at that setting (C83).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

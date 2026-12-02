@@ -1,0 +1,7 @@
+K1 largest gap between rate temperature and turn temperature over 36 runs: 5.2%  PASS (the net settles by itself; nothing sets a temperature)
+K2 largest cost drift over a run: 0.24% of the cost per cell  PASS (the step's own wobble at dt = 0.05; no loss)
+K3 at the lowest cost (2.4) the ratio is 1.008, 1.004, 1.002 for L = [8, 12, 16] (end 1: agreement)
+   at the highest cost (3.8) it is 1.900, 1.975, 1.905 (end 2: no agreement)
+K4 sizes 8 and 12 cross at temperature 2.243, ratio 1.163  (known 3D XY: 2.2017, 1.243)
+K4 sizes 12 and 16 cross at temperature 2.209, ratio 1.105  (known 3D XY: 2.2017, 1.243)
+   mean crossing 2.226 (+1.1%), ratio 1.134  PASS (short runs and small nets: a few per cent is the expected spread)

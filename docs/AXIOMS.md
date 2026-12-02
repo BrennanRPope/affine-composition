@@ -202,6 +202,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
   giving momentum (section 1); kept in section 4 as borrowed until derived.
+- **What puts the clock net at its critical point?** The net the axioms build is the 3D XY model, with one fixed
+  point of its flow near temperature 2.23 (4.4.29.33, C83), where agreement spans many cells. It needs one cost per
+  cell, which the axioms don't set. Untested: a net cooling through it, or one driving itself there; and whether free
+  clock sizes (axiom 6 allows any value) widen particle cores near it.
 - **Does sync settle to exact agreement?** Deriving complex values (C82) reads axiom 3's "tend to agree" as
   neighbouring quarter turns ending exactly equal. If they never quite settle, a small hidden joint record (as in real
   quantum mechanics) would remain. Untested.
