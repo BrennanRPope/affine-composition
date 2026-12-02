@@ -1,0 +1,25 @@
+frame rulers (SO(3)): ruled out
+   neutral states: 1q0qbar=0, 2q0qbar=1, 1q1qbar=1, 3q0qbar=1, 2q1qbar=1, 4q0qbar=3, 3q1qbar=3, 2q2qbar=3
+   neutral with fractional charge: 2 quarks + 0 antiquarks; 2 quarks + 1 antiquarks; 4 quarks + 0 antiquarks; 3 quarks + 1 antiquarks
+two slots + a spare (SU(2) on 2, 1 left alone): ruled out
+   neutral states: 1q0qbar=1, 2q0qbar=2, 1q1qbar=2, 3q0qbar=4, 2q1qbar=4, 4q0qbar=9, 3q1qbar=9, 2q2qbar=9
+   neutral with fractional charge: 1 quarks + 0 antiquarks; 2 quarks + 0 antiquarks; 2 quarks + 1 antiquarks; 4 quarks + 0 antiquarks; 3 quarks + 1 antiquarks
+three places, real values (swaps only): ruled out
+   neutral states: 1q0qbar=1, 2q0qbar=2, 1q1qbar=2, 3q0qbar=5, 2q1qbar=5, 4q0qbar=14, 3q1qbar=14, 2q2qbar=14
+   neutral with fractional charge: 1 quarks + 0 antiquarks; 2 quarks + 0 antiquarks; 2 quarks + 1 antiquarks; 4 quarks + 0 antiquarks; 3 quarks + 1 antiquarks
+three places, own phase each (U(1)^3 + swaps): ruled out within our particle list (no neutral 3-quark state)
+   neutral states: 1q0qbar=0, 2q0qbar=0, 1q1qbar=1, 3q0qbar=0, 2q1qbar=0, 4q0qbar=0, 3q1qbar=0, 2q2qbar=3
+three places, phases with fixed product (torus of SU(3) + swaps): passes
+   neutral states: 1q0qbar=0, 2q0qbar=0, 1q1qbar=1, 3q0qbar=1, 2q1qbar=0, 4q0qbar=0, 3q1qbar=0, 2q2qbar=3
+smooth turns of three complex slots (SU(3)): passes
+   neutral states: 1q0qbar=0, 2q0qbar=0, 1q1qbar=1, 3q0qbar=1, 2q1qbar=0, 4q0qbar=0, 3q1qbar=0, 2q2qbar=2
+SU(N) colours that keep every neutral state integer-charged: N = 3, 6, 9
+PASS C1 the frame's three rulers make a neutral pair of two quarks (fractional charge): ruled out
+PASS C2 two slots with one left alone leave a lone quark neutral: ruled out
+PASS C3 three places with real values (swaps only) leave a lone quark neutral: ruled out
+PASS C4 three places with free phases have no neutral three-quark state
+PASS C5 three places with phases summing to zero pass (neutral only when n = m mod 3; meson and baryon neutral)
+PASS C6 smooth complex turns of three slots (SU(3)) pass
+PASS C7 the two survivors part at two quarks and two antiquarks (3 neutral states vs 2)
+PASS C8 SU(N) keeps every neutral state whole-charged only for N a multiple of 3 (N = 2..9)
+8 of 8 checks pass

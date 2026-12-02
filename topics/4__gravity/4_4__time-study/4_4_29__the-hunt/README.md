@@ -594,7 +594,7 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_8__stretchy-rope/](4_4_29_8__stretchy-rope/README.md): a stretchy rope (4.4.29.8)
 - [4_4_29_9__solitons-and-tangles/](4_4_29_9__solitons-and-tangles/README.md): solitons and tangles (4.4.29.9)
 - [4_4_29_10__held-electron/](4_4_29_10__held-electron/README.md): a held electron (4.4.29.10)
-- [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11)
+- [4_4_29_11__quark-colour/](4_4_29_11__quark-colour/README.md): a quark's odd strand and colour (4.4.29.11); round 2, which three colour can be (4.4.29.11.1)
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
 - [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)

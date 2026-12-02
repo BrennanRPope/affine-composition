@@ -255,6 +255,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   the shadow, no echoes, Love number 0 ([4.4.29.26](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_26__the-throat/README.md)).
   Pages that rest on it (4.4.29.23's strong-field part, 4.4.29.26, 4.4.29.28's throat part, C77) stay as kept results
   about the patch.
+- Quark colour as a frame's three rulers: SO(3) makes two quarks a neutral pair with fractional charge, never seen;
+  colour needs a shared third of a turn on three complex slots (C83;
+  [4.4.29.11.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_1__colour-rule-out/README.md)).
 - The empty exponential throat returning a black hole's record: the outflow's entropy only rises, since partners leave
   through the throat; a Page-like fall needs matter stopped at depth (C77; 4.4.29.28).
 

@@ -1,0 +1,132 @@
+{
+ "combos": [
+  "1q0qbar",
+  "2q0qbar",
+  "1q1qbar",
+  "3q0qbar",
+  "2q1qbar",
+  "4q0qbar",
+  "3q1qbar",
+  "2q2qbar"
+ ],
+ "results": {
+  "frame rulers (SO(3))": {
+   "counts": {
+    "1q0qbar": 0,
+    "2q0qbar": 1,
+    "1q1qbar": 1,
+    "3q0qbar": 1,
+    "2q1qbar": 1,
+    "4q0qbar": 3,
+    "3q1qbar": 3,
+    "2q2qbar": 3
+   },
+   "fractional_neutral": [
+    "2 quarks + 0 antiquarks",
+    "2 quarks + 1 antiquarks",
+    "4 quarks + 0 antiquarks",
+    "3 quarks + 1 antiquarks"
+   ],
+   "meson": true,
+   "baryon": true,
+   "verdict": "ruled out"
+  },
+  "two slots + a spare (SU(2) on 2, 1 left alone)": {
+   "counts": {
+    "1q0qbar": 1,
+    "2q0qbar": 2,
+    "1q1qbar": 2,
+    "3q0qbar": 4,
+    "2q1qbar": 4,
+    "4q0qbar": 9,
+    "3q1qbar": 9,
+    "2q2qbar": 9
+   },
+   "fractional_neutral": [
+    "1 quarks + 0 antiquarks",
+    "2 quarks + 0 antiquarks",
+    "2 quarks + 1 antiquarks",
+    "4 quarks + 0 antiquarks",
+    "3 quarks + 1 antiquarks"
+   ],
+   "meson": true,
+   "baryon": true,
+   "verdict": "ruled out"
+  },
+  "three places, real values (swaps only)": {
+   "counts": {
+    "1q0qbar": 1,
+    "2q0qbar": 2,
+    "1q1qbar": 2,
+    "3q0qbar": 5,
+    "2q1qbar": 5,
+    "4q0qbar": 14,
+    "3q1qbar": 14,
+    "2q2qbar": 14
+   },
+   "fractional_neutral": [
+    "1 quarks + 0 antiquarks",
+    "2 quarks + 0 antiquarks",
+    "2 quarks + 1 antiquarks",
+    "4 quarks + 0 antiquarks",
+    "3 quarks + 1 antiquarks"
+   ],
+   "meson": true,
+   "baryon": true,
+   "verdict": "ruled out"
+  },
+  "three places, own phase each (U(1)^3 + swaps)": {
+   "counts": {
+    "1q0qbar": 0,
+    "2q0qbar": 0,
+    "1q1qbar": 1,
+    "3q0qbar": 0,
+    "2q1qbar": 0,
+    "4q0qbar": 0,
+    "3q1qbar": 0,
+    "2q2qbar": 3
+   },
+   "fractional_neutral": [],
+   "meson": true,
+   "baryon": false,
+   "verdict": "ruled out within our particle list (no neutral 3-quark state)"
+  },
+  "three places, phases with fixed product (torus of SU(3) + swaps)": {
+   "counts": {
+    "1q0qbar": 0,
+    "2q0qbar": 0,
+    "1q1qbar": 1,
+    "3q0qbar": 1,
+    "2q1qbar": 0,
+    "4q0qbar": 0,
+    "3q1qbar": 0,
+    "2q2qbar": 3
+   },
+   "fractional_neutral": [],
+   "meson": true,
+   "baryon": true,
+   "verdict": "passes"
+  },
+  "smooth turns of three complex slots (SU(3))": {
+   "counts": {
+    "1q0qbar": 0,
+    "2q0qbar": 0,
+    "1q1qbar": 1,
+    "3q0qbar": 1,
+    "2q1qbar": 0,
+    "4q0qbar": 0,
+    "3q1qbar": 0,
+    "2q2qbar": 2
+   },
+   "fractional_neutral": [],
+   "meson": true,
+   "baryon": true,
+   "verdict": "passes"
+  }
+ },
+ "N_ok": [
+  3,
+  6,
+  9
+ ]
+}
