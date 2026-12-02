@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 32 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 35 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 34 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 37 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 39 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 41 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 48 known results read through the operation, 6 not found in print, 5 unsure. 29 are bounds. Write-ups: 68 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 49 known results read through the operation, 7 not found in print, 5 unsure. 31 are bounds. Write-ups: 70 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -149,6 +149,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it … | C67 |
 | C69 | checked result | 2 | ready | reframing | With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't charge for … | C02, C47 |
 | C70 | checked result | 2 | ready | reframing | The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at each cell … | C02, C69 |
+| C76 | checked result | 2 | ready | reframing, bound | A cell drops below the vacuum only when a record of its own jitter is used (classical frames never can), by E_max(1 − … | C28 |
+| C77 | checked result | 2 | ready | new, bound | With the flagged exponential clock a record is held, not destroyed (out after ~2∫e^(2M/r)dr; a Page time at depth M/97 … | C74 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -247,6 +249,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C69 [checked result, reframing] With each point's clock a whole frame (clock plus three rulers) synced at the cheapest …   (also uses C47)
         C70 [checked result, reframing] The price of one more unit of energy at a place is its clock rate: the shadow price of …   (also uses C69)
         C74 [checked result, known, write-up draft] With rulers composing like clocks at every order, the lift makes gravity's whole jet the …   (also uses C69)
+            C77 [checked result, new, bound] With the flagged exponential clock a record is held, not destroyed (out after …
     C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -283,6 +286,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C53 [checked result, known, bound] The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its …   (also uses C46, C52)
         C58 [checked result, reframing, bound] A hidden writer of the scalar law can't reach quantum odds unseen: a bit sent at any …   (also uses C55, C56)
         C59 [checked result, reframing, bound] Nothing earlier can read the probability cloud before it settles: no-signalling held for …   (also uses C58)
+        C76 [checked result, reframing, bound] A cell drops below the vacuum only when a record of its own jitter is used (classical …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
         C60 [checked result, reframing, bound] Collapse fits the law's log only as bookkeeping: summing only the paths through what is …   (also uses C59)
             C64 [checked result, reframing, bound] Diósi–Penrose's clock ħ/E_G is exactly one write per 8π of squared clock-slope mismatch …
@@ -994,6 +998,26 @@ Under the sync axiom alone, the clock net's kept turns stick to the grain: a lon
 - **Importance 2 (unifies):** Base 2 (a sharp edge on the axioms: sync alone can't carry particles over many cells, so motion needs momentum or a jiggle; bounds stop at 2). *Hinges on:* Would matter more if adding momentum to the sync frees the particles and that rule is derived from the operation, or if the 12-cell bound survives the quadratic cost with link turns and 3D.
 - **Uses:** C48
 - **Sources and notes:** Lobb, Abraham and Tinkham 1983 (lattice vortex barrier); Yurke, Pargellis, Kovacs and Huse 1993 (defect annihilation); Kosterlitz and Thouless 1973
+
+### C76 · checked result · reframing · bound
+
+A cell drops below the vacuum only when a record of its own jitter is used (classical frames never can), by E_max(1 − 2^(−2I)) with I the bits about that cell; never with the record erased, always covered by the write cost, and refilled as that cost arrives with nothing erased.
+
+- **Page:** [4.4.29.28-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/README.md) Negative energy as information not yet erased (Brennan's low-pressure picture): a low below the vacuum needs a record, its depth is E_max(1 - 2^-2I) in the bits about the place, erased records give none, the write cost refills it with nothing erased (literal reading ruled out); with the flagged exponential clock a record is held e^(2M/r) (Page time at M/97), the outflow is not thermal, a Page-like fall needs a deep wall and carries a negative-energy pulse, and there is no point of no return (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: rules out the literal 'unerased information' reading in an append-only log and fixes what a low costs). *Hinges on:* Rises if the quantisation of the sync springs (ħ) is derived instead of borrowed.
+- **Uses:** C28
+- **Sources and notes:** Hotta 2008-2011 and Nambu and Hotta 2010 (quantum energy teleportation on this chain); Ford and Roman 1995, 1999 (quantum inequalities, quantum interest); Flanagan 1997 (optimal 1+1 bound, matched within 7%). Ours: the 1 − 2^(−2I) bookkeeping in bits about the place, and the write cost, not erasure, as the refill.
+
+### C77 · checked result · new · bound
+
+With the flagged exponential clock a record is held, not destroyed (out after ~2∫e^(2M/r)dr; a Page time at depth M/97 for the Sun), the outflow is not thermal and never purifies in the empty throat, a Page-like fall needs matter stopped at depth and carries a negative-energy pulse, and nothing needs infinite support.
+
+- **Page:** [4.4.29.28-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/README.md) Negative energy as information not yet erased (Brennan's low-pressure picture): a low below the vacuum needs a record, its depth is E_max(1 - 2^-2I) in the bits about the place, erased records give none, the write cost refills it with nothing erased (literal reading ruled out); with the flagged exponential clock a record is held e^(2M/r) (Page time at M/97), the outflow is not thermal, a Page-like fall needs a deep wall and carries a negative-energy pulse, and there is no point of no return (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: what the flagged patch says about the information paradox, with numbers, and that it has no horizon-like threshold). *Hinges on:* Rises if the model's interior equations say where infalling matter stops (then echo spacings become a prediction); falls with C74 if ringdowns side with horizons.
+- **Uses:** C74
+- **Sources and notes:** Papapetrou 1954, Yilmaz 1958, Boonserm, Simpson and Visser 2018 (the exponential metric and its throat); Barceló, Liberati, Sonego and Visser 2006 (Hawking-like radiation needs exponential redshift); Bianchi and Smerlak 2014 and Holzhey, Larsen and Wilczek 1994 (entropy and flux in 1+1); Page 1993. New here: these numbers for the exponential clock.
 
 ### C72 · checked result · reframing
 

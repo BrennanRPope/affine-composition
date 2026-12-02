@@ -9,6 +9,31 @@ them, what led to it as far as we can tell, what we tried, and how it came out, 
 the idea was already in print, so that nobody reads a match with the literature as a discovery. Context marked
 *(guess)* is our reconstruction, not something he said. Newest first; add an entry whenever a hunch steers the work.
 
+## Dec 2, 2026
+
+**Negative energy as information not yet erased: "like heat in a low pressure system in weather... a vacuum of power",
+a "payback system", and a debt "no amount of flow inward to the system is going to cover"**
+- *Context:* on a call just after midnight, after the exponential clock was flagged (C74) and its throat studied
+  (4.4.29.26), whose GR source is a negative energy. He read negative energy as erasing information: "if I think about a
+  black hole, it makes sense because it's saying we're erasing a lot of information because it's all getting smashed
+  out. There's all this pressure," then "there has to be a flow, that is supplying the the energy back into the
+  system... it might be Hawking radiation, I don't know... there's a payback system, but we just don't know what it is
+  yet." Then the information paradox, "let's start working on the hard part," and a debt "where no amount of flow
+  inward to the system is going to cover the debt anymore." *(guess)* The C70 price page had just made energy a
+  market, so a deficit read as a debt, and his weather picture gave it a refill.
+- *Tried:* [4.4.29.28](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/README.md): lows on a quantised chain of sync springs with a record and a blind control; refill with
+  nothing erased; the deepest low per time window; the throat's source; holding time against the Page time; a falling
+  star's outflow and its entropy; the force needed to hold matter still.
+- *Came out:* **the literal reading missed, a sharper one held, and the payback is real but needs a wall.** A low does
+  need information, but used, not unerased: its depth is set by the bits about the place, and it refills from the
+  energy spent writing the record although nothing is ever erased (C76). The black hole holds its record, e^(2M/r)
+  long; the empty throat never gives it back, and a Page-like return needs matter at depth, with the outflow carrying
+  a negative-energy pulse as its entropy turns over: his payback, as a low (C77). No debt crisis: the debt is capped
+  and covered, and no depth needs infinite support.
+- *Known:* Hotta's energy teleportation; Ford and Roman's quantum interest; Flanagan's bound; Bianchi and Smerlak 2014
+  (negative flux when the outflow's entropy falls). The bookkeeping in bits about the place and the exponential clock's
+  numbers are ours.
+
 ## Dec 1, 2026
 
 **Entanglement: "I don't think entanglement falls out of the law that we have currently", then "Entangled particles

@@ -182,6 +182,11 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   mass by up to 31%; any leftover message on a long thread is a message (C73; 3.3.3).
 - Sources built from bare masses: the double pulsar's orbit would turn 8.3% fast and an unequal pair would push
   itself, 13 times PSR B1913+16's spin-down (4.4.29.27).
+- Negative energy as information waiting to be erased, read literally: in a log that erases nothing every low would be
+  permanent, yet a low made by using a record refills as the record's write cost arrives (C76; 4.4.29.28). Classical
+  frames can't go below the agreed state at all; lows need the quantum level (ħ, borrowed).
+- The empty exponential throat returning a black hole's record: the outflow's entropy only rises, since partners leave
+  through the throat; a Page-like fall needs matter stopped at depth (C77; 4.4.29.28).
 
 ## 7. Two kinds of force (a way to sort, not a claim)
 
