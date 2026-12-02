@@ -85,6 +85,12 @@ Folder: [topics/0__trunk/](topics/0__trunk/).
 |---|---|---|
 | **0.7-S** | The operation in the letters of y = mx + b (Nov 30): element a is the line with slope m = 1 + k·a and intercept b = a; one dial is the line m = k·b + 1 in the (b, m) plane, the wall its b-intercept; order matters exactly when dials differ (gap b₁b₂(k₁ − k₂)); the polar view (radii multiply, angles add, the wall is the origin) and three kinds of angle from ε² = s; where the letters fit and strain. All known; 36 checks, 25 Lean theorems. | [folder](topics/0__trunk/0_7__slope-intercept/) · `Lean_0_7__SlopeIntercept` |
 
+### 0.8 Knocking out axioms
+
+| Code | Page | Links |
+|---|---|---|
+| **0.8-O** | Knock out the axioms one at a time (Dec 2, Brennan: "All three"): C75's frozen particles rerun with each axiom removed. The freezing needs axioms 2, 3, 6 and 7 on a grain; the patches 4 and 5 don't lift it. A shared clock frees far pairs only by screening gravity (range 1/√h); real or quaternion values remove the particles instead of freeing them. A map of which key results use which axioms. 10 checks. | [folder](topics/0__trunk/0_8__knock-out/) |
+
 ## 1 Dials
 
 Folder: [topics/1__dials/](topics/1__dials/).

@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**Knock out the axioms one at a time (03:14; go-ahead 19:19, "All three").** Particles freezing past about 12 cells "really disturbed me".
+- *Context:* C75 had just shown that kept turns stick to the grain under sync, and momentum (axiom 5, C78) only stretched the reach to 18 cells. *(guess)* If one axiom were to blame, removing it would show which, and maybe that axiom was wrong.
+- *Tried:* [0.8](../topics/0__trunk/0_8__knock-out/README.md): C75's pair rerun with axiom 2 swapped for a shared clock, axiom 3 removed, and axioms 6 and 7 swapped for real or quaternion values; axiom 5 cited from C78; axiom 4 unused by the net. Plus a map of what seven other key results use.
+- *Came out:* **no axiom is the culprit alone, and the freezing sits in the core.** A shared clock frees far pairs only by screening gravity; real or quaternion values remove the particles instead of freeing them; no sync freezes everything; the patches don't help. The fix has to be something the axioms don't set yet (heat, or a grain that isn't a square lattice), C99.
+- *Known:* knock-out (ablation) testing is standard; the lattice barrier, the string from a symmetry-breaking field and the unwinding of O(3) and O(4) vortices are textbook; the reading for these axioms is ours.
+
 **The net should look random, "sort of like neurons in a brain", and "Entanglement those long ones" (16:16 to 16:42).**
 - *Context:* the cubic clock net had just landed 1.7% below its critical point from a no-shared-zero start (4.4.29.34.2, C91), and the next step offered was other regular grids. He pointed back to his Nov 30 hunch that spacetime's cells look random, then pictured the net as a brain (mostly short wiring plus a few long fibres) and read the long fibres as entanglement. *(guess)* Axiom 4's "a neighbour is a thread, not a place" made long links a natural home for entanglement.
 - *Tried:* [4.4.29.34.2.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md): random 3D nets (Delaunay, no knob; radius joining), brain-like nets with 2% or 10% long links, run with the long links syncing and read as axiom-4 threads that don't.

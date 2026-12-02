@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 22 at 1 (restates), 52 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 57 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 22 at 1 (restates), 53 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 58 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 31 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 60 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 61 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 66 known results read through the operation, 8 not found in print, 6 unsure. 45 are bounds. Write-ups: 91 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 67 known results read through the operation, 8 not found in print, 6 unsure. 46 are bounds. Write-ups: 92 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -83,6 +83,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C07 | theorem | 2 | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
 | C08 | theorem | 1 | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
 | C23 | checked result | 3 | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
+| C99 | checked result | 2 | ready | reframing, bound | Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain, and the patches 4 … | C75, C78, C82 |
 
 ### 1 · [Dials](../topics/1__dials/)
 
@@ -287,6 +288,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C57 [checked result, reframing] Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on …
             C75 [checked result, reframing, bound] Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− …
                 C78 [checked result, reframing, bound] Momentum on the clock net's sync, with no hidden loss (a lossless run reverses exactly), …
+                C99 [checked result, reframing, bound] Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 …   (also uses C78, C82)
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -1284,6 +1286,16 @@ With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting be
 - **Importance 2 (unifies):** Base 2 (unifies: folds a flagged patch chosen for entanglement into two axioms chosen for complex values, cutting the flagged patches from four to three if Brennan retires it). *Hinges on:* Rises if axioms 6 and 7 are themselves derived; the readings-keep-their-entry step leans on the append-only log (C25), which is still open, and is assumed here.
 - **Uses:** C44, C71, C82, C95
 - **Sources and notes:** Schrödinger 1935 (entanglement from product spaces); Hill and Wootters 1997, Wootters 1998 (concurrence); Zanardi, Zalka and Faoro 2000 (only local turns and the swap never entangle); von Neumann 1932, Lüders 1951 (repeatable readings with Born chances are projections); Coffman, Kundu and Wootters 2000 (monogamy). Ours: the axioms added for complex values already carry entanglement, making axiom 4 redundant as a separate patch.
+
+### C99 · checked result · reframing · bound
+
+Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain, and the patches 4 and 5 don't lift the freezing; the only knock-outs that free a far pair cost long-range gravity (a shared clock screens the pull past 1/√h cells) or the particles themselves (real or quaternion values leave no kept turn).
+
+- **Page:** [0.8-O](../topics/0__trunk/0_8__knock-out/README.md) Knock out the axioms one at a time: what freezes the particles, and what each result needs (write-up ready)
+- **Checks:** [`topics/0__trunk/0_8__knock-out/checks.py`](../topics/0__trunk/0_8__knock-out/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: the freezing is a fact about the core axioms, so its fix must be an addition or a setting, not a removal; bounds stop at 2). *Hinges on:* Would matter more if a random 3D net frees the pairs, or if something derived from the axioms makes a kept turn last (4.4.29.33.3: warm nets don't freeze, but no kept turn lasts).
+- **Uses:** C75, C78, C82
+- **Sources and notes:** Lobb, Abraham and Tinkham 1983 (lattice vortex barrier); José, Kadanoff, Kirkpatrick and Nelson 1977 (symmetry-breaking field binds vortex pairs); Mermin 1979 (topological defects; O(3), O(4) vortices unwind in 2D). Ours: the knock-out of the theory's axioms and the reading that every cure costs gravity or the particles.
 
 ### C72 · checked result · reframing
 

@@ -1,0 +1,11 @@
+PASS B1 baseline reproduces C75: meets at 11 cells or fewer; 12, 14, 16 stuck; 20, 24 not met by t = 4000
+PASS B2 the 2-vector form agrees with the angle form: same outcome at every distance
+PASS A3 no sync: nothing moves at any distance: cost never changes
+PASS A67 real values: every pair gone at every distance: 
+PASS A67 quaternion values: every pair gone at every distance: 
+PASS A2 a shared clock lengthens the reach, more with a stronger pull: reach 11 → 12, 16, 24 cells for h = 0, 0.001, 0.003, 0.01
+PASS A2 its screening range at h = 0.01 is 10 cells: the pull toward one zero gives sync waves a mass √h, so gravity-like pulls fall off past 1/√h
+PASS L1 real values: the kept turns are gone by t = 1: nothing wraps, so a turn is not kept
+PASS L2 quaternion values: the cores leave the complex plane by t = 10: largest off-plane part 0.95
+PASS L3 a pair 6 cells apart meets with every axiom in: 
+10 of 10 pass
