@@ -12,7 +12,7 @@ little too muddy." It uses two words instead:
 
 - **Axioms:** the starting assumptions, taken as true without proof (section 1). The first is the operation
   a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
-  rulers), their tendency to agree, and four flagged patches (long threads, axiom 4; the log reading its last x entries,
+  rulers), their tendency to agree, and four flagged patches (long threads, axiom 4, whose no-sync part is now derived; the log reading its last x entries,
   axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7).
 - **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
   is a **core theorem**. Borrowed pieces and forced fits stay labelled as such (section 4).
@@ -57,7 +57,12 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   gravity doesn't see it, but its two ends are one cell: reading either end settles both. A trade with an outsider
   breaks it.** Why: without it the axioms stop at Bell's 2 (C71, Lean) and experiment passes it; with it the pair reaches
   exactly 2√2 and sends nothing (C72), and the gravity results stand (C73). Chosen to match entanglement, not derived,
-  so every use is a forced fit ([3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md)).
+  so every use is a forced fit ([3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md)). **Flag narrowed Dec 2,
+  2026, 18:35** (Brennan: "Narrow the flag"): the no-sync part ("carries no trade or sync, so nothing is sent along it
+  and gravity doesn't see it") is derived, not borrowed. Given threads that outlive their meeting, any share of syncing
+  threads ends 3D at large scales and any sync strength sends ahead of the light cone (C95,
+  [3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md)). Still flagged: that a
+  meeting leaves a thread at all, and that its two ends are one cell (reading either settles both).
 - **Axiom 5, the log reads its last x entries (flagged: a patch, borrowed until derived).** Added Dec 2, 2026, 01:05,
   on Brennan's yes, in his words: "Yes please add the read the last x entries as flagged axiom" (after "Add momentum",
   then "this may be another thing we need to add to the to the axioms", then "before you just add it, I just was saying
@@ -168,9 +173,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
-- **Axiom 4, long threads** (added flagged, Dec 1, 23:18; 3.3.3). *Might come from:* how a thread forms in a local
-  trade under axioms 1 to 3: a meeting that trades spin already opens the thread (3.3.3, E7), so what remains is to show
-  that frame sync can't run along it once the ends part, and that the half-turn reading follows.
+- **Axiom 4, long threads** (added flagged, Dec 1, 23:18; 3.3.3; flag narrowed Dec 2, 18:35). The no-sync part is now
+  derived from the thread part plus 3D space and one light cone (C95, 3.3.3.1). *Might come from:* how a thread forms
+  in a local trade under axioms 1 to 3: a meeting that trades spin already opens the thread (3.3.3, E7), so what
+  remains is to show that the thread forms at all and that the half-turn reading follows.
 - **The exponential clock and rulers: retired Dec 2, 2026** (Brennan, 04:28: "Yes" to "Should I retire the exponential
   patch?"). Now in section 6.
 - **Axiom 5, the log reads its last x entries** (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
@@ -235,8 +241,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   might give new physics, or might only bring instabilities. Possible tests: whether x = 3 unsticks the frozen particle
   grid of 6.2.9.3.1, and whether it keeps the 1:2:3 ringing of 4.4.29.23 stable.
 - **Entanglement: decided, flagged** (Dec 1, 23:18). Added as axiom 4 (section 1) with a patch flag; it stays in
-  section 4 as borrowed until it is derived. Next step: derive it from how a thread forms in a local trade under axioms
-  1 to 3, so the flag can come off (3.3.3).
+  section 4 as borrowed until it is derived. Its no-sync part was derived on Dec 2 (C95, 3.3.3.1) and the flag narrowed.
+  Next step: derive the thread and its one-cell reading from how a thread forms in a local trade under axioms 1 to 3,
+  so the flag can come off (3.3.3).
 - **What sets a mass?** Nothing in the axioms yet (4.4.29.34, C89). A lone charge's cost grows as π·ln(box) without
   limit, a charge and its opposite cost 2π·ln(distance) for any distance, and the clock's turn waves are massless; the
   only wave gap and particle width come from the borrowed size-holding knob. Something would have to set a scale
@@ -277,7 +284,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Entanglement from a shared start (common descent): stays at Bell's 2 (C71, Lean; 3.3.3).
 - Long threads that sync or trade like short ones: they send messages faster than sync and change the field around a
   mass by up to 31%; any leftover message on a long thread is a message (C73; 3.3.3). A few such links in a random 3D
-  net also make it a small world, not 3D: with 2% of links long, 95% of 8000 clocks are within six links (C93).
+  net also make it a small world, not 3D: with 2% of links long, 95% of 8000 clocks are within six links (C93). Rarer
+  or weaker syncing threads don't escape either: any share ends 3D at large scales and any strength outruns light
+  (C95; 3.3.3.1).
 - Sources built from bare masses: the double pulsar's orbit would turn 8.3% fast and an unequal pair would push
   itself, 13 times PSR B1913+16's spin-down (4.4.29.27).
 - Negative energy as information waiting to be erased, read literally: in a log that erases nothing every low would be

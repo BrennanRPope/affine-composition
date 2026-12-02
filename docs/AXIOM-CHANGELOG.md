@@ -15,6 +15,23 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-02 18:35 · narrowed flag: axiom 4's no-sync part is derived (C95)
+
+- **Why:** Brennan, asked "Should I try to derive axiom 4's no-sync rule from space staying 3D?": "Look for it" (18:18);
+  then, shown the result and asked whether the no-sync part should count as derived with the other two parts still
+  flagged: "Narrow the flag" (18:35).
+- **Fixed:** the part of axiom 4 saying a long thread carries no trade or sync is no longer assumed. Given threads that
+  outlive their meeting, two rule-it-out tests leave no room for partial sync: any share of syncing threads ends 3D at
+  large scales (small-world crossover), and any sync strength sends ahead of the light cone, in proportion to the
+  strength ([3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md)).
+- **Broke or put at risk:** none known yet. The derivation leans on the light cone (C47, through the flagged axioms 6 and
+  7 via C82) and on space being 3D at large scales; the 3D step also assumes thread lengths spread widely (falling off
+  slower than length⁻⁶), the light-cone step does not. Checked numerically only, not in Lean. Axiom 4 stays flagged for
+  the thread itself and its one-cell reading.
+- **Affects:** AXIOMS sections 1, 4, 5 and 6; C95 (uses C73, C82, C93); 3.3.3, 3.3.3.1. Next release is a minor version
+  (v0.8.0), not cut: waits on Brennan's word.
+- **Commit:** see the commit that adds this entry (*unconfirmed hash at writing*).
+
 ### 2026-12-02 14:39 · added: core theorem "the order-free slice of straight-line maps is the operation" (C88)
 
 - **Why:** Brennan, asked whether the new Lean proof goes into the core results: "Add it". Then, "Order does matter
