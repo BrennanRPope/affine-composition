@@ -1,0 +1,59 @@
+{
+ "T0 every bunch kept its total winding (read on a loop near the box's edge)": {
+  "pass": true
+ },
+ "T1 a quark carries a third of a turn of the shared field, two quarks two thirds, one of each colour a whole turn": {
+  "pass": true,
+  "quark": 0.3332,
+  "rg": 0.6668,
+  "rgb": 1.0
+ },
+ "T2 a quark alone costs more in every bigger box, growing with the log of its size toward 2 pi/3 per unit log": {
+  "pass": true,
+  "rate": 1.8944,
+  "2pi/3": 2.0944
+ },
+ "T3 one quark of each colour costs the same in a bigger box: the three cancel (boxes 18 and 27; in box 12 it is still settling)": {
+  "pass": true,
+  "R12": 7.6672,
+  "R18": 7.5551,
+  "R27": 7.5315,
+  "rate 18-27": -0.0582
+ },
+ "T4 two quarks of different colours grow like one antiquark (about a quark's rate): r + g acts as anti-b": {
+  "pass": true,
+  "ratio": 0.965
+ },
+ "T5 three quarks of one colour don't cancel: from box 18 to 27 they grow over six times faster than one (nine is the far limit)": {
+  "pass": true,
+  "ratio 18-27": 8.017,
+  "ratio 12-18 (reds still pressed on the edge)": 3.185
+ },
+ "T6 a quark with its own antiquark cancels; with another colour's antiquark it doesn't (about three times a quark's rate)": {
+  "pass": true,
+  "r rbar R18": 0.0329,
+  "r gbar ratio": 2.638
+ },
+ "T7 let go from 4 apart, red, green and blue pull together into one place; three reds push out past radius 8": {
+  "pass": true,
+  "rgb spread": 0.333,
+  "rrr places": [
+   [
+    -9.5,
+    -5.4
+   ],
+   [
+    -0.1,
+    10.9
+   ],
+   [
+    0.5,
+    11.5
+   ],
+   [
+    9.5,
+    -5.4
+   ]
+  ]
+ }
+}
