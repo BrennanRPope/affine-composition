@@ -1,8 +1,8 @@
-PASS B0 every strand kept its windings while relaxing (none slid off or unwound)  {"runs": 16}
+PASS B0 every held quark and lone strand (or close group) kept its windings, read beyond the hold (none slid off or unwound)  {"runs": 11}
 PASS B1 a lone full strand costs a fixed amount: the same in a bigger box  {"R12": 6.70135, "R18": 6.70134}
 PASS B2 a lone odd strand (a quark alone) costs more in every bigger box, growing with the log of its size, toward pi/2 per unit log  {"R12": 5.13007, "R18": 5.70344, "slope per log": 1.4141, "pi/2": 1.5708}
-PASS B3 three odd strands together grow much faster than one (toward 9 times): three quarks don't cancel  {"slope per log": 11.3971, "ratio to one": 8.059}
-PASS B4 a quark and an antiquark cost a fixed amount whatever the box, and more the further apart they are  {"d6 R16": 4.1951, "d6 R24": 4.1523, "d3 R16": 3.591}
+PASS B3 three odd strands in one box grow much faster than one (toward 9 times): three quarks don't cancel (the hold can't keep them; they push apart, and the box's edge keeps all three turns)  {"slope per log": 11.3971, "ratio to one": 8.059}
+PASS B4 a quark and an antiquark let go 6 apart pull together and cancel: almost nothing is left, in either box  {"R12": 0.2294, "R18": 0.099}
 PASS B5 inside a held quark the odd strand is held only close in: its cost rises at first, then levels off (no string)  {"E(4)-E(1)": 0.5056, "E(12)-E(8)": 0.0299}
 PASS B6 a third full strand settles a few cells from the pair and can be pulled free at a small fixed cost  {"E(1)": 21.341, "E(4)": 20.1824, "E(8)": 20.3033}
 7 of 7 checks pass

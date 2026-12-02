@@ -22,15 +22,13 @@ ax.set_xlabel("box radius (cells of 0.5)", fontsize=9.5); ax.set_ylabel("extra c
 ax.legend(fontsize=8.3, frameon=False, loc="upper left")
 ax.set_title("1. Alone in a bigger and bigger box", loc="left", fontsize=12, color=INK)
 
-# 2. quark and antiquark
+# 2. quark and antiquark, let go
 ax = fig.add_axes([0.40, 0.55, 0.26, 0.33]); tidy(ax)
-for R, c in (("16", "#9bb7ea"), ("24", BLUE)):
-    d = sorted(S["qqbar"][R], key=float); ax.plot([float(v) for v in d], [S["qqbar"][R][v][0] for v in d], "-o", color=c, lw=2, label=f"box radius {R}")
-ax.set_xscale("log"); ax.minorticks_off(); ax.set_xticks([2, 3, 4, 6, 8, 12]); ax.set_xticklabels(["2", "3", "4", "6", "8", "12"])
-ax.set_xlabel("distance apart (cells of 0.5)", fontsize=9.5); ax.set_ylabel("cost per length", fontsize=9.5)
-ax.legend(fontsize=8.5, frameon=False, loc="upper left")
-ax.set_title("2. A quark and an antiquark", loc="left", fontsize=12, color=INK)
-ax.text(0.03, 0.62, "same cost in either box;\nkeeps rising, slowly", transform=ax.transAxes, fontsize=8.5, color=MUTED)
+ser = S["qqbar_let_go"]; ax.plot([max(s, 1) for s, _ in ser], [e for _, e in ser], "-o", color=BLUE, lw=2)
+ax.set_xscale("log"); ax.minorticks_off(); ax.set_xticks([1, 10, 100, 1000]); ax.set_xticklabels(["start", "10", "100", "1000"])
+ax.set_xlabel("relaxation steps", fontsize=9.5); ax.set_ylabel("cost per length", fontsize=9.5)
+ax.set_title("2. A quark and an antiquark, let go", loc="left", fontsize=12, color=INK)
+ax.text(0.97, 0.9, "they pull together\nand cancel", transform=ax.transAxes, ha="right", fontsize=9, color=MUTED)
 
 # 3. pulling one strand out of a held trio
 ax = fig.add_axes([0.73, 0.55, 0.24, 0.33]); tidy(ax)
@@ -47,10 +45,10 @@ ax.text(0.03, 0.88, "both level off: no string", transform=ax.transAxes, fontsiz
 fig.text(0.06, 0.42, "What it comes to", fontsize=13, color=INK)
 fig.text(0.06, 0.38,
  "An odd strand carries a leftover turn between the two coils. Alone, that turn costs more the bigger the space (panel 1),\n"
- "so a quark can never stand alone. Next to an antiquark the turns cancel and the cost stays fixed, growing only slowly as\n"
- "they part (panel 2). That is a real binding, but only quark with antiquark. Three quarks add their turns instead of\n"
- "cancelling (cost about 9 times a lone one's growth), so a proton isn't held as a neutral whole. The odd strand isn't\n"
- "tied to its own full partners by a string either: pulling it out costs a little at first, then nothing more (panel 3).\n\n"
+ "so a quark can never stand alone. An antiquark's opposite turn pulls it in and the two cancel (panel 2): a real binding,\n"
+ "but only quark with antiquark. Three quarks add their turns instead of cancelling (cost about 9 times a lone one's\n"
+ "growth), so a proton isn't held as a neutral whole. The odd strand isn't tied to its own full partners by a string\n"
+ "either: pulling it out costs a little at first, then nothing more (panel 3).\n\n"
  "So the crowd's binding counts quarks minus antiquarks (zero means neutral), the 'hands free' kind that round 2 ruled out\n"
  "because it has no neutral three-quark state.",
  fontsize=10.5, color=INK, va="top", linespacing=1.5)

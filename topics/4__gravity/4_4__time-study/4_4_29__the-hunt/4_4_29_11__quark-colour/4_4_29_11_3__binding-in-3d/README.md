@@ -6,13 +6,13 @@
 > next?"
 
 **Result.** Something does bind, but it's the wrong kind. The odd strand carries a leftover turn between the two
-coils. Alone, that turn costs more the bigger the space, without limit, so a quark can never stand alone. Next to an
-antiquark the turns cancel: the pair costs a fixed amount, rising slowly as they part. But three quarks add their turns
+coils. Alone, that turn costs more the bigger the space, without limit, so a quark can never stand alone. An
+antiquark's opposite turn pulls it in and the two cancel. But three quarks add their turns
 instead of cancelling, so a proton isn't held as a neutral whole. The crowd's binding counts quarks minus antiquarks,
 the "hands free" kind round 2 ruled out because it has no neutral three-quark state. And round 1's hint of a string
 was short-range: pulling the odd strand out of its quark costs a little at first, then nothing more.
 
-![Panel 1: extra cost of one strand alone as the box grows; a full strand stays flat, an odd strand climbs along the log of the box size close to (pi/2) log, three odd strands climb about nine times as fast. Panel 2: a quark and an antiquark cost the same in two box sizes and keep rising slowly with distance. Panel 3: pulling one strand out of a held trio; the odd strand's cost rises then levels off by about 8 cells, a full strand settles near 4 cells and levels off too](figures/b3d1_binding_in_3d.png)
+![Panel 1: extra cost of one strand alone as the box grows; a full strand stays flat, an odd strand climbs along the log of the box size close to (pi/2) log, three odd strands climb about nine times as fast. Panel 2: a quark and an antiquark let go 6 apart; the cost falls to almost nothing as they pull together and cancel. Panel 3: pulling one strand out of a held trio; the odd strand's cost rises then levels off by about 8 cells, a full strand settles near 4 cells and levels off too](figures/b3d1_binding_in_3d.png)
 
 ## The journey
 
@@ -26,8 +26,11 @@ and see how the cost changes with distance and with the size of the space.
 
 **2. A miss first.** The first run held each strand by setting its coils to zero at one cell. That doesn't hold the
 turn: a quark and antiquark unwound through the field around them and the cost fell below one lone strand's, which is
-impossible for two real strands. The fix holds each strand's cell and its four neighbours at their starting values,
-and reads the windings back round every strand after relaxing (B0: all kept).
+impossible for two real strands. The fix holds each strand's cell and its four neighbours at their starting values.
+A second miss, found while working on round 5: that hold still can't keep a quark and antiquark apart. Their windings
+slip off just outside the hold and cancel, and the first version of this page read the windings too close in to see
+it, so its "pair cost rising slowly with distance" was the hold, not a binding. Now the windings are read on a loop
+beyond the hold (B0), and the quark and antiquark are let go instead of held (B4).
 
 **3. One strand alone (panel 1; B1, B2).** A full strand costs the same in boxes of radius 12 and 18 (6.70135 and
 6.70134). An odd strand costs more in every bigger box: its cost climbs with the log of the box size, at 1.31, 1.41,
@@ -35,13 +38,15 @@ and reads the windings back round every strand after relaxing (B0: all kept).
 coils sharing one link turn: the shared link can soak up the coils' average turn but not their difference. So an odd
 strand alone in an endless space costs without limit.
 
-**4. A quark and an antiquark (panel 2; B4).** Opposite leftover turns cancel far away, so the pair costs the same in
-a box of radius 16 or 24 (4.195 and 4.152 at 6 apart). Pulled apart, the cost keeps rising, slowly: about one unit
-per unit log of distance by 12 cells and still climbing (far out the expected rate is π, twice a lone strand's). A log
-rise is a binding: pulling them fully apart costs without limit, though much more gently than a string.
+**4. A quark and an antiquark (panel 2; B4).** Let go 6 apart, they pull together and cancel: the cost falls from
+10.5 to 0.12 and no winding is left, in boxes of radius 12 and 18. That attraction is a binding. Held apart, the known
+continuum answer is a cost rising with the log of the distance at rate π (twice a lone strand's), so pulling them fully
+apart costs without limit, though much more gently than a string. That rate is quoted, not checked here, since the
+hold can't keep them apart.
 
 **5. Three quarks (panel 1; B3).** Three odd strands' turns add up to three, and the cost grows with the square of the
-leftover turn: about nine times a lone strand's rate (8.1 at these sizes, still rising). So three quarks are not
+leftover turn: about nine times a lone strand's rate (8.1 at these sizes, still rising). The hold can't keep the three
+in place either: they push each other apart, and the box's frozen edge is what keeps all three turns inside. So three quarks are not
 neutral in this crowd; they're three times as "coloured" as one. Only quarks minus antiquarks equal to zero is
 neutral.
 
@@ -53,8 +58,8 @@ because its odd strand's leftover turn is still there.
 
 ## What it means
 
-- **A binding, but abelian.** The crowd confines leftover turns the way charges in a flat world are confined: cost
-  growing with the log of distance, with neutral meaning quarks minus antiquarks equal zero. Quark plus antiquark is
+- **A binding, but abelian.** The crowd confines leftover turns the way charges in a flat world are confined (cost
+  growing with the log of distance, the known continuum answer), with neutral meaning quarks minus antiquarks equal zero. Quark plus antiquark is
   held; a proton is not. That is the "places with free hands" candidate in round 2's sorting
   ([4.4.29.11.1](../4_4_29_11_1__colour-rule-out/README.md)), which passes the fractional-charge test but has no
   neutral three-quark state.
@@ -79,8 +84,10 @@ because its odd strand's leftover turn is still there.
 - Straight, endless strands along a grid axis, fields constant along them, so the 3D grid reduces exactly to a flat
   square grid of columns; energies are per unit length. Bent or finite strands are not tried; a finite string could
   close into a loop, which this doesn't test.
-- Strands held at chosen places by fixing their wound coils on five cells each (B0 checks no strand unwound); this
-  adds a fixed cost per strand that cancels in every comparison.
+- Strands held at chosen places by fixing their wound coils on five cells each; B0 reads each winding on a loop
+  1.5 beyond each strand (strands closer than 3 are read together on one loop round the group). The hold adds a fixed cost per strand that cancels in every comparison. It can't hold a
+  quark and antiquark apart, so that pair is let go (B4) and its cost at a distance is the known formula, unchecked;
+  nor three odd strands, which push apart (B3 counts on the frozen edge to keep their three turns).
 - Disk-shaped box of radius 8 to 27 with a frozen edge set by the starting fields; energy measured to 1.5 beyond.
 - All numerical (`checks.py`, B0–B6, about 90 s; `scan.py` for the full runs). The rates π/2 and π are the known
   continuum values for this kind of leftover turn, quoted as what the numbers approach, not checked to the end.
@@ -103,4 +110,5 @@ because its odd strand's leftover turn is still there.
 - `checks.py`: checks B0–B6 (about 90 s); writes `results.json` and `checks_output.txt`. Run through
   `python3 tools/run_checks.py`.
 - `scan.py`: the full runs, more box sizes and distances (about 10 min, by hand); writes `scan_results.json`.
+- `let_go.py`: the quark and antiquark let go, cost against relaxation steps (adds to `scan_results.json`).
 - `figures.py`: draws `figures/b3d1_binding_in_3d.png` from `scan_results.json`.

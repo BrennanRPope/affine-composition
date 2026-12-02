@@ -1,7 +1,9 @@
 """What holds a held quark together? Straight strands along a grid axis (the cheapest direction, 4.4.29.11.2), so the
 3D grid reduces exactly to a flat square grid of columns and energies are per unit length of strand.
 Strands are held at chosen cells: the coils a strand winds are kept at the starting values on its cell and the four
-cells around it, so the strand can't slide off or unwind; everything else relaxes."""
+cells around it, and everything else relaxes. The hold can't stop a winding from slipping off just outside it (a quark
+and antiquark held apart did that), so the windings are read back on a loop 1.5 beyond each strand, outside the hold
+(strands closer than 3 are read together on one loop round the group)."""
 import numpy as np, json, sys, time
 import grain
 from grain import Grid, LAMS
@@ -32,18 +34,33 @@ def cell(G, x, y):
     i, j = np.unravel_index(np.argmin(np.hypot(G.X - x, G.Y - y)), G.X.shape)
     return (int(i), int(j)), (float(G.X[i, j]), float(G.Y[i, j]))
 
-def config(G, strands, steps):
+def config(G, strands, steps, hold=True):
     """strands: list of ((n_stiff, n_stretchy), (x, y)); each held at its nearest cell"""
     cores, pins = [], []
     for (n1, n2), (x, y) in strands:
         ij, xy = cell(G, x, y); cores.append(((n1, n2), xy))
         for a, nn in enumerate((n1, n2)):
-            if nn: pins += [(a, (ij[0] + di, ij[1] + dj)) for di, dj in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1))]
+            if nn and hold: pins += [(a, (ij[0] + di, ij[1] + dj)) for di, dj in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1))]
     psi, ph = G.ansatz(cores)
     psi, ph = relax_pinned(G, psi, ph, pins, steps)
-    return G.energy(psi, ph), winds(G, psi, [c[1] for c in cores])
+    gs = groups([c[1] for c in cores])
+    return G.energy(psi, ph), [winds(G, psi, [c], r)[0] for c, r, _ in gs]
 
-def winds(G, psi, centres, r=0.75):
+def groups(xy, near=3.0):
+    """strands closer than `near` are read together: one loop round the group, 1.5 beyond its farthest strand
+    (a loop round one strand that also went round a neighbour would count both). Returns (centre, radius, members)."""
+    lab = list(range(len(xy)))
+    for i in range(len(xy)):
+        for j in range(i):
+            if np.hypot(xy[i][0] - xy[j][0], xy[i][1] - xy[j][1]) < near:
+                a, b = lab[i], lab[j]; lab = [b if l == a else l for l in lab]
+    out = []
+    for l in sorted(set(lab)):
+        m = [i for i in range(len(xy)) if lab[i] == l]; c = tuple(np.mean([xy[i] for i in m], axis=0))
+        out.append((c, 1.5 + max(np.hypot(xy[i][0] - c[0], xy[i][1] - c[1]) for i in m), m))
+    return out
+
+def winds(G, psi, centres, r=1.5):
     """each coil's winding round a small loop about each strand, read from the relaxed field"""
     out = []
     for x0, y0 in centres:
