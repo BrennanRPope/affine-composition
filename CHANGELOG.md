@@ -16,6 +16,10 @@ A version changes only when VERSION is bumped, not with each commit. Every new D
 | [v0.2.0](#v020) | Nov 27, 2026 | [10.5281/zenodo.24589932](https://doi.org/10.5281/zenodo.24589932) | Headline: shared-centre fractals (new ties, DRAFT). The two-layer names (Fused Hyperoperation Algebra and Affine Composition Theory), 89 new topic folders, a Mathlib version of the library. Lean library 3,875 theorems in 181 modules. |
 | [v0.1.0](#v010) | Nov 25, 2026 | [10.5281/zenodo.24539305](https://doi.org/10.5281/zenodo.24539305) | First public release: the a + b + k·ab framework, a Lean library of 3,003 theorems in 119 modules, lens results for gravity and electromagnetism, and the licenses. |
 
+## Unreleased
+
+- **Axiom 5, the log reads its last x entries, flagged as a patch** (Dec 2, 2026, Brennan: "Yes please add the read the last x entries as flagged axiom"). Each new entry is written from the last x entries: x = 1 is plain sync, x = 2 is momentum. Needed so far for frame sync to ring (4.4.29.23), for prices to reach 1/r (4.4.29.25) and for particles to travel (6.2.9.3.1, C78); not derived, so counted as borrowed. What larger x would add is open. (Per Brennan's rule, an axiom change means the next release is a minor version.)
+
 ## v0.7.0
 
 Seventh release, two days after v0.6.0 (Nov 30 to Dec 2, 2026). A minor version because the axioms changed (Brennan: "anytime we change the axioms, we need to change the minor version"). Checked by its own scripts, not reviewed by anyone outside the project, and not claimed as a discovery unless proved.

@@ -618,7 +618,9 @@ just was saying maybe"** (Dec 2, after 6.2.9.3).
 - *Came out:* **missed as a cure, kept as a bound.** Momentum alone leaves stuck pairs stuck and stretches the reach only
   from 11 to 18 cells; particles go far only while the net is warm, and every version freezes once the motion fades
   (claim C78). Written step by step, momentum is the log reading its last two entries, so the axiom question becomes
-  whether the log's update reads one entry or two. Not added to the axioms.
+  whether the log's update reads one entry or two. Brennan's answer (Dec 2, 01:05): **"Yes please add the read the last
+  x entries as flagged axiom"**: added as axiom 5, flagged as a patch, x general (x = 1 plain sync, x = 2 momentum);
+  larger x left open, untested.
 - *Known:* vortex mass and radiation on lattices; annealing; Verlet's step. The log-memory reading is ours.
 
 **Testing the edges of the no-signalling rule: "it feels like we'd still be able to ... send the information ... back

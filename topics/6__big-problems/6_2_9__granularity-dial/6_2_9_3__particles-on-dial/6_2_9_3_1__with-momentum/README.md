@@ -1,12 +1,12 @@
 # With momentum: particles move only while the net is warm
 
-**Tree [6.2.9.3.1-O](../../../../../docs/TREE.md)** · open · 6 Big open problems › 6.2 Navier–Stokes › 6.2.9 The granularity dial › 6.2.9.3 Particles on the dial · follows [6.2.9.3](../README.md) · also at 4.4 (the hunt's clock net)
+**Tree [6.2.9.3.1-O](../../../../../docs/TREE.md)** · open · 6 Big open problems › 6.2 Navier–Stokes › 6.2.9 The granularity dial › 6.2.9.3 Particles on the dial · follows [6.2.9.3](../README.md) · also at 4.4 (the hunt's clock net) · **forced fit**
 
 > **Names:** "kept turn", "stuck" and "sync alone" as on [6.2.9.3](../README.md). "Momentum" here means each clock
 > keeps a rate of turning, and sync pulls on that rate; "loss" is how fast the rates fade (γ); "motion" is the mean
 > squared rate per cell. See [NAMING-COLLISIONS.md](../../../../../docs/NAMING-COLLISIONS.md).
 
-**open (Dec 2, 2026).** Written as the journey, misses included. A test only: momentum is **not** added to the axioms.
+**open (Dec 2, 2026).** Written as the journey, misses included. A test first; afterwards Brennan added "the log reads its last x entries" to the axioms as **axiom 5, flagged** as a patch (Dec 2, 01:05; [AXIOMS.md](../../../../../docs/AXIOMS.md)), so momentum (x = 2) is now borrowed, not derived.
 
 Asked for by Brennan (Dec 2, after 6.2.9.3 found that sync alone sticks particles to the grain): "Add momentum". Then:
 "this may be another thing we need to add to the axioms", and "before you just add it, I just was saying maybe."
@@ -54,7 +54,9 @@ exactly (check L1 reproduces the momentum run to 3 × 10⁻¹¹). That is the lo
 step it just took is carried forward, scaled by μ. Plain sync is μ = 0, the log reading only its last entry. So momentum
 is a memory dial on the log, from forgetting the last step (μ = 0, plain sync) to keeping it whole (μ = 1, no loss). The
 append-only log already holds the last step, so the question for Brennan is whether the update should read one entry or
-two. Nothing here derives that choice from the operation, and nothing has been added to the axioms or core results.
+two. Nothing here derives that choice from the operation. Brennan's answer (Dec 2, 01:05): "Yes please add the read the
+last x entries as flagged axiom". It is now axiom 5, flagged as a patch: x = 1 is plain sync, x = 2 is momentum, and
+what x = 3 or more would add is an open question on [AXIOMS.md](../../../../../docs/AXIOMS.md) (section 5), untested.
 
 The same addition turned up missing twice before, for other reasons: frame sync on a chain rings like a plucked string
 (1 : 2 : 3) only if a clock's rate carries momentum, which the Hulse–Taylor pulsar's decay requires
@@ -73,6 +75,14 @@ dial would serve all three. Here it helps particles only with a small loss, not 
 - **Third: the whole net.** With no loss, the random start's cost has nowhere to go: the net stays hot and keeps making
   kept turns. That was a surprise worth keeping: momentum with nothing to carry motion away gives a boiling field, not
   particles. A small loss gave the best sweep of all three, which is ordinary annealing.
+
+## Forced fit
+
+- **Tuned:** momentum itself (the log reading its last two entries, now flagged axiom 5) was added because sync alone
+  left particles stuck, not derived from the operation; the loss γ was set by hand to three values (0, 0.02, 0.2).
+- **Against:** particles that travel on the net, as real ones do.
+- **Where it broke:** a stuck pair stays stuck, the reach grows only to 18 cells, and every lossy net still freezes once
+  its motion fades; with no loss it boils instead.
 
 ## Assumptions
 
@@ -98,7 +108,8 @@ dial would serve all three. Here it helps particles only with a small loss, not 
 
 ## Open
 
-- Whether the log should read two entries: a question for Brennan, not a result.
+- Axiom 5 (the log reads its last x entries) is flagged: derive why x = 2, so the flag can come off. What x = 3 or more
+  would add is untested.
 - A steady source of motion (a jiggle that does not fade) and whether particles then move freely at a set rate.
 - Exact moving particles (a solved travelling profile) instead of first-order pushes; and 3D.
 

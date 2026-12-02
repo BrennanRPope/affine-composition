@@ -9,7 +9,8 @@ little too muddy." It uses two words instead:
 
 - **Axioms:** the starting assumptions, taken as true without proof (section 1). The first is the operation
   a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
-  rulers) and their tendency to agree.
+  rulers), their tendency to agree, and two flagged patches (long threads, axiom 4; the log reading its last x entries,
+  axiom 5).
 - **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
   is a **core theorem**. Borrowed pieces and forced fits stay labelled as such (section 4).
 
@@ -50,8 +51,21 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   breaks it.** Why: without it the axioms stop at Bell's 2 (C71, Lean) and experiment passes it; with it the pair reaches
   exactly 2√2 and sends nothing (C72), and the gravity results stand (C73). Chosen to match entanglement, not derived,
   so every use is a forced fit ([3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md)).
+- **Axiom 5, the log reads its last x entries (flagged: a patch, borrowed until derived).** Added Dec 2, 2026, 01:05,
+  on Brennan's yes, in his words: "Yes please add the read the last x entries as flagged axiom" (after "Add momentum",
+  then "this may be another thing we need to add to the to the axioms", then "before you just add it, I just was saying
+  maybe"). The rule: **each point's next entry is written from its last x entries, not only its last one.** x = 1 is
+  plain sync: the frame steps toward its neighbours and keeps no memory of how it was moving, so agreement relaxes but
+  never rings. x = 2 is momentum: θ_next = θ + μ·(θ − θ_prev) + (sync pull)·Δt², where the memory dial μ = e^(−γΔt)
+  sets how much of the last step carries over (μ = 1 no loss, the Verlet step; μ = 0 back to x = 1). Why: x = 1 alone
+  sticks particles on the grain past about 12 cells (C75), and three results so far came out right only with x = 2:
+  frame sync ringing at light speed for Hulse–Taylor and GW170817 (4.4.29.23), prices reaching Newton's 1/r behind a
+  light-speed front (4.4.29.25), and released particles meeting from 18 cells instead of 11 (C78). Not enough on its
+  own: the momentum test still freezes once motion fades (C78). Chosen because the results needed it, not derived, so
+  every use is a forced fit ([6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md)).
+  What x = 3 or more would add is open and untested (section 5).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and its own rulers, synced as one frame; frames tend to agree with their neighbours. Nothing else is assumed: no length unit, no number of dimensions, no time direction, no
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged). Nothing else is assumed: no length unit, no number of dimensions, no time direction, no
   shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
@@ -131,6 +145,11 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   past first order (Deser's completion gives general relativity instead, whose budget leaks by U²/4), or the strain
   rule of 4.4.29.16 holding at every order. *Checked by:* EHT shadows, LIGO ringdowns and echoes, Sgr A*'s missing
   surface glow.
+- **Axiom 5, the log reads its last x entries** (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
+  append-only log already keeps every past entry (C25), so reading more than the last one costs nothing new; what is
+  missing is why an update should read the last two and not one, or three. A start: a frame's pair of last entries is
+  its rate, and the clock axiom already makes the rate a physical thing (the price of energy is the clock rate, C70);
+  if the sync pull acts on that price, a second entry is forced. Untested.
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 
@@ -153,7 +172,14 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   (section 3, C74) and kept in section 4 as borrowed until the strong-field tests come in.
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
-  (4.4.29.23). Open; not added.
+  (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
+  giving momentum (section 1); kept in section 4 as borrowed until derived.
+- **What would a longer memory add (x = 3 or more)?** Untested. Reading three or more entries lets the update see
+  how the rate itself is changing, which in the continuum means third and higher time derivatives. Known warnings:
+  equations with higher time derivatives carry extra modes, often with negative energy (Ostrogradsky 1850; Woodard
+  2015 reviews it), and multistep updates past two entries can grow spurious solutions (Dahlquist 1956). So larger x
+  might give new physics, or might only bring instabilities. Possible tests: whether x = 3 unsticks the frozen particle
+  grid of 6.2.9.3.1, and whether it keeps the 1:2:3 ringing of 4.4.29.23 stable.
 - **Entanglement: decided, flagged** (Dec 1, 23:18). Added as axiom 4 (section 1) with a patch flag; it stays in
   section 4 as borrowed until it is derived. Next step: derive it from how a thread forms in a local trade under axioms
   1 to 3, so the flag can come off (3.3.3).
