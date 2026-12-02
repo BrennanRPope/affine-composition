@@ -99,15 +99,15 @@ would be a much bigger job, so for the rest I read off what each derivation uses
 - **Entanglement is the one result that needs axiom 4**, and needs nothing from 2, 3 or 5 for the 2√2 itself (C71
   shows the rest stop at Bell's 2). Axiom 3 comes in only through C95, which derives axiom 4's no-sync part. A page
   pushed the same afternoon ([3.3.3.2](../../3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md),
-  C98, waiting on Brennan) derives axiom 4's other two parts from axioms 6 and 7; if that holds, entanglement needs 6
-  and 7 instead of 4, and figure 3's entanglement row marks that.
+  C98) derives axiom 4's other two parts from axioms 6 and 7, and axiom 4 was retired on it at 19:36, so entanglement
+  now needs 6 and 7 instead of 4; figure 3's entanglement row marks that.
 - **The freezing row has the same needs as the gravity rows plus axioms 6 and 7.** That is the knot: the particles
   freeze for the same reasons gravity reaches far.
 
 ![A table. Rows: Newton's pull, light bending and Mercury, energy price equals clock rate, gravity waves, entanglement 2√2, complex values with one time and three space, particles freeze. Columns: axiom 1, 2, 3, 4, 5, and 6 with 7. The gravity rows need 1, 2 and 3, and 6 and 7 only via 3D; gravity waves also need 5. Entanglement needs 1 and 4, or 6 and 7 in place of 4 if 3.3.3.2 holds. Complex values need 1, 2, 3, 6 and 7. Particles freeze needs 1, 2, 3, 6 and 7.](figures/3-what-needs-what.png)
 
 *Figure 3. What each key result needs. Dark: the result uses the axiom. Green: only through three space dimensions.
-Gold: could stand in for axiom 4, if 3.3.3.2 (C98) holds. Light: not used. Every row but the last is read from the derivation, not rerun.*
+Gold: stands in for axiom 4 since 3.3.3.2 (C98) retired it. Light: not used. Every row but the last is read from the derivation, not rerun.*
 
 ## Part 2: is it the square grid? (Dec 2, 2026)
 

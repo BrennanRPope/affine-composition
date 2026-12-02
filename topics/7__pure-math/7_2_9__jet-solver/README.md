@@ -64,7 +64,7 @@ the Courant number, and Kovalevskaya's divergent series. What the page adds is o
 is the step and k is the only dial, so these become one picture.
 
 **Is it a lead worth following?** As research, a modest one: the honest next question is whether the same kit, with a
-separate dial per direction (the idea already raised on [4.4.22](../../4__gravity/4_4__time-study/4_4_22__evolving-k/)),
+separate dial per direction (the idea already raised on [4.4.22](../../4__gravity/4_4__time-study/4_4_22__written-dial/)),
 gives a clean, stable way to step PDEs, where the choice of dials is exactly the stability question. As a tool, yes,
 right now: it is about 250 lines, it solves the equations below, and it shows its geometry at every step.
 
@@ -323,7 +323,7 @@ reads a symmetry off an equation and hands back the operation's dial for it is t
 
 - **Per-direction dials for PDEs.** Give space and time their own step (k_t, k_x) and ask which pairs keep every mode
   off the wall; for heat that is the known k_t ≤ k_x²/2, for waves the Courant number. Is there one rule for choosing
-  them from the axioms? (Ties to [4.4.22](../../4__gravity/4_4__time-study/4_4_22__evolving-k/), where the dial is written by
+  them from the axioms? (Ties to [4.4.22](../../4__gravity/4_4__time-study/4_4_22__written-dial/), where the dial is written by
   the log.)
 - **Steps that move.** An adaptive step is a dial that changes as you go. Whether the operation's way of changing a dial
   gives a good adaptive rule has not been tried.
