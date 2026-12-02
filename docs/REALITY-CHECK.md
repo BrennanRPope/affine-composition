@@ -6,10 +6,9 @@ Reality Check is a list of 60 things we know about reality, from particles to th
 
 | How far | Targets |
 |---|---|
-| checked, not in Lean | 5 |
-| partly shown | 17 |
-| borrowed | 7 |
-| forced fit | 3 |
+| partly shown | 18 |
+| borrowed | 10 |
+| forced fit | 4 |
 | not yet | 28 |
 
 ## Run it
@@ -59,9 +58,9 @@ The wording of each target is the Reality Check repo's ([TARGETS.md](https://git
 |---|---|---|---|
 | G1 | Everything falls the same way, whatever it is made of. | partly shown | Gravity enters as each place's clock rate, which anything with a clock reads the same way (C69, C70). That matter is made of the net's turns isn't shown. |
 | G2 | Gravity pulls as 1/r² at long range, grows with mass and never cancels. | borrowed | Comes with Einstein's equation, which the relabelling-fair frame gives; fairness to sliding points in 4D is borrowed (C80, C81). |
-| G3 | Light grazing the Sun bends. | checked, not in Lean | 1.751 arcseconds with nothing tuned (C69), on the working assumption that relabelling points costs nothing. At this order the theory is general relativity, and the measured value is fitted through PPN's γ, so the comparison is borrowed. Lean: `SyncStretch.frame_sync_gamma_one`. |
-| G4 | Mercury's orbit turns faster than Newton's pull from the other planets explains. | checked, not in Lean | 42.98 arcseconds a century (C69), on the same working assumption as G3; the measured residual comes from ephemerides fitted in the PPN framework, so the comparison is borrowed. |
-| G5 | Clocks run slower lower down in a gravitational field. | checked, not in Lean | The price of energy at a place is its clock rate, which is the gravitational redshift (C70); compared with raw clock measurements. Lean: `BudgetPrice.shadow_price_is_potential`. |
+| G3 | Light grazing the Sun bends. | borrowed | 1.751 arcseconds with nothing tuned (C69), but on the working assumption that relabelling points costs nothing, which at this order makes the theory general relativity; and the measured value is fitted through PPN's γ. Both make it borrowed, so a Lean proof of the number would not make it count. Lean: `SyncStretch.frame_sync_gamma_one`. |
+| G4 | Mercury's orbit turns faster than Newton's pull from the other planets explains. | borrowed | 42.98 arcseconds a century (C69), on the same working assumption as G3, and the measured residual comes from ephemerides fitted in the PPN framework, so it is borrowed twice over. |
+| G5 | Clocks run slower lower down in a gravitational field. | borrowed | The price of energy at a place is its clock rate (proved), which reads as the gravitational redshift (C70), compared with raw clock measurements. But that every mass slows clocks the same way is put in, the borrowed piece of docs/AXIOMS.md section 4, so the slowing itself is borrowed. Lean: `BudgetPrice.shadow_price_is_potential`. |
 | G6 | Orbiting pairs lose energy to gravitational waves, which travel at light speed with two polarizations. | borrowed | Waves come with Einstein's equation from the relabelling-fair frame (C80), which borrows fairness to sliding points (C81). |
 | G7 | Black holes exist: they merge, ring down and cast shadows. | borrowed | The spinning hole is Kerr's and rings as GW250114 did, through the relabelling-fair frame (C80, C81). The earlier exponential patch rang about 15% low and was retired (C79). |
 | G8 | A spinning mass drags the space round it. | borrowed | Comes with the Kerr solution (C80). |
@@ -85,8 +84,8 @@ The wording of each target is the Reality Check repo's ([TARGETS.md](https://git
 | Q1 | Order matters: measuring position then momentum is not the same as measuring them the other way round. | partly shown | Maps on different dials don't commute (proved; C06). Measurement itself isn't built from the axioms. Lean: `CircleOp.LawNonComm.order_gap`, `CircleOp.LawNonComm.quat_order_matters`. |
 | Q2 | Single particles interfere with themselves, even sent one at a time. | partly shown | Feynman's path sum is the operation at k = i (C15, C61, C65); a single particle to interfere waits on M1. Lean: `Checkerboard.circ_chain`. |
 | Q3 | Odds are the squared size of an amplitude (the Born rule). | partly shown | For a pair read at two ends, the rule is forced to the half turn (1 + cos θ)/2 (C72), on flagged axioms 6 and 7. Not shown in general. Lean: `Entanglement.half_turn_trades_nothing`. |
-| Q4 | Amplitudes need complex numbers; real ones are not enough. | checked, not in Lean | Complex values are picked out by axioms 1 to 3 together with flagged axioms 6 and 7 (C82). |
-| Q5 | Entangled pairs beat Bell's limit of 2, up to 2√2, and still send no signal. | checked, not in Lean | The axioms alone stay within Bell's 2 (proved; C71). With flagged axioms 6 and 7 a pair reaches exactly 2√2 and sends no signal (C72, C98). Lean: `Entanglement.chshFixed_pm`. |
+| Q4 | Amplitudes need complex numbers; real ones are not enough. | forced fit | Complex values are picked out by axioms 1 to 3 together with flagged axioms 6 and 7 (C82, checked numerically). FORCED FIT: axioms 6 and 7 are the two readings found to make complex values fall out, so using them to get complex values is a fit to this target, not a derivation. |
+| Q5 | Entangled pairs beat Bell's limit of 2, up to 2√2, and still send no signal. | partly shown | The axioms alone stay within Bell's 2 (proved; C71). The half-turn rule reaches exactly 2√2, never more, and sends no signal (proved Dec 2; C72). Getting the half-turn rule still needs flagged axioms 6 and 7 (C98) and the append-only log (C25, a hypothesis), so it can't count yet. Lean: `Entanglement.chshFixed_pm`, `Entanglement.half_turn_never_more`, `Entanglement.half_turn_reaches`, `Entanglement.half_turn_no_signal`. |
 | Q6 | A measurement gives one definite result. | not yet | An append-only log keeps one record (C25, a hypothesis); collapse fits it only as bookkeeping (C60). |
 | Q7 | Energy comes in quanta set by Planck's constant, and bound systems have discrete levels. | borrowed | Energy is read as a turning rate (C14, a position), so E = ħω is built in, not derived. No discrete levels yet. |
 | Q8 | The electron's magnetic moment is g/2 = 1.00115965218059(13). | not yet | Nothing yet. |
@@ -131,9 +130,16 @@ The wording of each target is the Reality Check repo's ([TARGETS.md](https://git
 | N4 | Gravity is extremely weak: between two protons it is about 10³⁶ times weaker than their electric push. | not yet | The cell fixes only cell/tick = c; its size needs ħ and G (C53). |
 | N5 | The vacuum's energy (the cosmological constant) is tiny, about 10⁻¹²² in Planck units. | not yet | Nothing yet. |
 
-## Light bending and Mercury, honestly
+## The five quick wins, honestly (Dec 2, 2026)
 
-Both numbers come out with nothing tuned (C69), but three things keep them from counting as met. They are checked by script, not proved in Lean. They rest on one working assumption, that syncing frames charges nothing for relabelling points, and kept fair at every order that assumption gives Einstein's equation (C80), so at this order the theory agrees because it is general relativity. And the measured values are themselves fitted: light bending is reported as the PPN parameter γ and Mercury's 43″ is a residual from ephemerides fitted in the PPN framework, so by the testing rule (CONTRIBUTING.md) the comparison is marked borrowed.
+Brennan asked to start on the targets that were already checked by script and only needed Lean ("Quick wins first"). There were five: light bending (G3), Mercury (G4), clocks slowing lower down (G5), complex amplitudes (Q4) and Bell's limit beaten up to 2√2 (Q5). Reading each one back to what it rests on, none could be made to count by a Lean proof alone, and that is the result of the round:
+
+- **G3 and G4, light bending and Mercury: borrowed.** Both numbers come out with nothing tuned (C69), but they rest on one working assumption, that syncing frames charges nothing for relabelling points, and kept fair at every order that assumption gives Einstein's equation (C80), so at this order the theory agrees because it is general relativity. And the measured values are themselves fitted: light bending is reported as the PPN parameter γ and Mercury's 43″ is a residual from ephemerides fitted in the PPN framework. By the testing rule (CONTRIBUTING.md) the comparison is borrowed, so proving the number in Lean would not make it count.
+- **G5, clocks slow lower down: borrowed.** The price of energy at a place is its clock rate, proved in Lean (C70). But that every mass slows clocks the same way is put in by hand, the borrowed piece in docs/AXIOMS.md section 4, and that is the slowing itself.
+- **Q4, complex amplitudes: forced fit.** Axioms 1 to 3 with flagged axioms 6 and 7 pick complex values (C82). But axioms 6 and 7 are the two readings that were found to make complex values fall out, so getting complex values from them is a fit to this very target.
+- **Q5, Bell's limit beaten up to 2√2: partly, and the Lean part is new.** This round proved in Lean that the half-turn reading rule caps the CHSH sum at 2√2 (8 − S² is a sum of squares, Tsirelson's bound), reaches it exactly at the usual settings, and sends no signal (`Entanglement.half_turn_never_more`, `half_turn_reaches`, `half_turn_no_signal`, beside the old `chshFixed_pm` for Bell's 2). What stands between Q5 and met is upstream: the half-turn rule comes from flagged axioms 6 and 7 (C98) and the append-only log (C25, a hypothesis). If both were derived, or if flagged axioms were taken as the theory's own starting points and C25 were proved, Q5 would count.
+
+So the score stays at zero, and the shortest road off it is Q5's two upstream pieces, not more Lean on the numbers.
 
 ## Assumptions
 

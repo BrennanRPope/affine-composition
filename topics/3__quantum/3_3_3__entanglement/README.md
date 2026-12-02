@@ -199,8 +199,12 @@ thread, E7; what's left is why sync can't run along it once the ends part, and w
 ## Assumptions
 
 - Lean (`Lean_3_3_3__Entanglement.lean`): outcomes are ±1 and fixed per pair at the split (the shared-start model);
-  the one-cell and determinant results hold in any commutative ring with 1 ≠ 0. The quantum values (2√2, cosines) are
-  not in Lean, since the library has no reals or complex numbers; they are checked numerically.
+  the one-cell and determinant results hold in any commutative ring with 1 ≠ 0. Since Dec 2, 2026 the half-turn rule's
+  2√2 is in Lean too, for Reality Check's target Q5: `half_turn_never_more` shows 8 − S² is a sum of squares for unit
+  directions (Tsirelson's bound, so S² ≤ 8 wherever squares aren't negative), `half_turn_reaches` gives S² = 8 at the
+  usual settings with 1/√2 written as s, 2s² = 1, and `half_turn_no_signal` shows Bob's odds stay at 1/2. The library
+  has no reals, so the bound is stated as that sum of squares. The other quantum values (cosines at general angles,
+  Mermin's 4, monogamy) are checked numerically.
 - Checked numerically only (E1–E16): grid sizes, step sizes, random samples as stated in `checks_output.txt`.
 - Modelling: the half-turn reading rule is C44's; the "account" is the partner's frame set opposite to the draw; a thread
   carries no trade by assumption, and E3 and E14 show why it must.

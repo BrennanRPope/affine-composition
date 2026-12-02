@@ -1854,6 +1854,11 @@ FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.trade_
 FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.trade_up_down	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chshFixed_pm	
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chsh_mix	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chsh_sos	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_correlation	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_never_more	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_no_signal	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_reaches	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_trades_nothing	
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.merminFixed_pm	
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.mermin_mix	propext, Classical.choice, Quot.sound

@@ -37,7 +37,7 @@ jobs:
         run: |
           export LEAN_PATH="$PWD/lean-library/build"
           mkdir -p lean-library/build/RealityCheck
-          for m in Basic Targets Run; do
+          for m in Basic Bell Targets Run; do
             lean -o "lean-library/build/RealityCheck/$m.olean" "reality-check-targets/RealityCheck/$m.lean"
           done
           lean -o lean-library/build/RealityCheck.olean reality-check-targets/RealityCheck.lean

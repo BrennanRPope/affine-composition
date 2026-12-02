@@ -21,8 +21,13 @@
     5. The sharp rule trades [E5]: on the lopsided pair (3/5, 4/5), Bob reading along z gets 9/25 both ways with the
        half turn, but 9/25 or 0 with the sharp rule (numbers in fiftieths squared, from checks.py).
 
-  What is not proved here, and why: the quantum values themselves (2√2, Mermin's 4, Toner and Verstraete's
-  monogamy) need square roots and complex numbers, which core Lean lacks; they are floating-point checks in checks.py.
+    6. The half turn reaches 2√2 and never more [E3, E4] (added Dec 2, 2026): 8 − S² is a sum of squares for unit
+       directions (Tsirelson's bound), the usual settings reach S² = 8 with s = 1/√2 written as 2s² = 1, and the
+       half-turn chances give correlation −a·b and send no signal.
+
+  What is not proved here, and why: Mermin's 4 and Toner and Verstraete's monogamy need complex numbers, which core
+  Lean lacks; they are floating-point checks in checks.py. Section 6 states 2√2 through 2s² = 1 and the bound as a
+  sum of squares, which is ≤ 8 wherever squares are not negative.
 -/
 import FusedAlgebra.Lean_0_1__Base
 
@@ -103,5 +108,88 @@ end Ring
 theorem half_turn_trades_nothing : 18 * 50 + 32 * 0 = 25 * 18 + 25 * 18 := by decide
 
 theorem sharp_rule_trades : 18 * 50 + 32 * 0 ≠ 25 * 0 + 25 * 0 := by decide
+
+/-! ## 6. The half turn reaches 2√2 and never more [E3, E4]
+
+  Added Dec 2, 2026 for Reality Check's target Q5. Readings are unit directions a, c (Alice) and b, d (Bob) in
+  space, and the half-turn rule gives a pair the joint chance (1 − x·y·(a·b))/4 for answers x, y = ±1, so the
+  correlation is −a·b. The CHSH sum of the plain correlations a·b is S = a·(b + d) + c·(b − d) (the singlet's
+  minus sign flips S and leaves S² alone). Then:
+
+    6a. `chsh_sos`: 2(|a|²|b+d|² + |c|²|b−d|²) − S² is a sum of squares, in any commutative ring (Lagrange's
+        identity twice, then 2(x² + y²) − (x + y)² = (x − y)²).
+    6b. `half_turn_never_more`: with unit directions, 8 − S² is that sum of squares, so wherever squares are not
+        negative (the reals), S² ≤ 8: never past 2√2. This is Tsirelson's bound for the half-turn rule.
+    6c. `half_turn_reaches`: a = x, c = y, b = (x + y)/√2, d = (x − y)/√2 give S = 4/√2 = 2√2 exactly (S² = 8),
+        stated with s = 1/√2, that is 2s² = 1.
+    6d. `half_turn_correlation`: the joint chances (1 − x·y·e)/4 give the correlation −e, with e = a·b.
+    6e. `half_turn_no_signal`: Bob's chance of y, summed over Alice's answers, is 1/2 whatever her direction.
+
+  What this does not prove: that the half-turn rule itself follows from the axioms. That chain is C44 (the chance
+  is the half turn), C98 (threads from flagged axioms 6 and 7) and C72, with C98's step that readings keep their
+  entry resting on the append-only log (C25, a hypothesis).
+-/
+
+section HalfTurn
+variable {R : Type} [CommRing R]
+
+/-- 6a. The sum-of-squares certificate behind Tsirelson's bound, in any commutative ring. -/
+theorem chsh_sos (a₁ a₂ a₃ c₁ c₂ c₃ b₁ b₂ b₃ d₁ d₂ d₃ : R) :
+    2 * ((a₁*a₁ + a₂*a₂ + a₃*a₃) * ((b₁+d₁)*(b₁+d₁) + (b₂+d₂)*(b₂+d₂) + (b₃+d₃)*(b₃+d₃))
+       + (c₁*c₁ + c₂*c₂ + c₃*c₃) * ((b₁-d₁)*(b₁-d₁) + (b₂-d₂)*(b₂-d₂) + (b₃-d₃)*(b₃-d₃)))
+    - (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) + (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃)))
+      * (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) + (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃)))
+    = 2 * ((a₂*(b₃+d₃) - a₃*(b₂+d₂))*(a₂*(b₃+d₃) - a₃*(b₂+d₂))
+         + (a₃*(b₁+d₁) - a₁*(b₃+d₃))*(a₃*(b₁+d₁) - a₁*(b₃+d₃))
+         + (a₁*(b₂+d₂) - a₂*(b₁+d₁))*(a₁*(b₂+d₂) - a₂*(b₁+d₁)))
+    + 2 * ((c₂*(b₃-d₃) - c₃*(b₂-d₂))*(c₂*(b₃-d₃) - c₃*(b₂-d₂))
+         + (c₃*(b₁-d₁) - c₁*(b₃-d₃))*(c₃*(b₁-d₁) - c₁*(b₃-d₃))
+         + (c₁*(b₂-d₂) - c₂*(b₁-d₁))*(c₁*(b₂-d₂) - c₂*(b₁-d₁)))
+    + (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) - (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃)))
+      * (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) - (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃))) := by
+  grind
+
+/-- 6b. With unit directions, 8 − S² is a sum of squares: the half turn never passes 2√2. -/
+theorem half_turn_never_more (a₁ a₂ a₃ c₁ c₂ c₃ b₁ b₂ b₃ d₁ d₂ d₃ : R)
+    (ha : a₁*a₁ + a₂*a₂ + a₃*a₃ = 1) (hc : c₁*c₁ + c₂*c₂ + c₃*c₃ = 1)
+    (hb : b₁*b₁ + b₂*b₂ + b₃*b₃ = 1) (hd : d₁*d₁ + d₂*d₂ + d₃*d₃ = 1) :
+    8 - (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) + (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃)))
+      * (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) + (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃)))
+    = 2 * ((a₂*(b₃+d₃) - a₃*(b₂+d₂))*(a₂*(b₃+d₃) - a₃*(b₂+d₂))
+         + (a₃*(b₁+d₁) - a₁*(b₃+d₃))*(a₃*(b₁+d₁) - a₁*(b₃+d₃))
+         + (a₁*(b₂+d₂) - a₂*(b₁+d₁))*(a₁*(b₂+d₂) - a₂*(b₁+d₁)))
+    + 2 * ((c₂*(b₃-d₃) - c₃*(b₂-d₂))*(c₂*(b₃-d₃) - c₃*(b₂-d₂))
+         + (c₃*(b₁-d₁) - c₁*(b₃-d₃))*(c₃*(b₁-d₁) - c₁*(b₃-d₃))
+         + (c₁*(b₂-d₂) - c₂*(b₁-d₁))*(c₁*(b₂-d₂) - c₂*(b₁-d₁)))
+    + (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) - (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃)))
+      * (a₁*(b₁+d₁) + a₂*(b₂+d₂) + a₃*(b₃+d₃) - (c₁*(b₁-d₁) + c₂*(b₂-d₂) + c₃*(b₃-d₃))) := by
+  have h := chsh_sos a₁ a₂ a₃ c₁ c₂ c₃ b₁ b₂ b₃ d₁ d₂ d₃
+  rw [ha, hc] at h
+  have hsum : ((b₁+d₁)*(b₁+d₁) + (b₂+d₂)*(b₂+d₂) + (b₃+d₃)*(b₃+d₃))
+      + ((b₁-d₁)*(b₁-d₁) + (b₂-d₂)*(b₂-d₂) + (b₃-d₃)*(b₃-d₃))
+      = 2 * (b₁*b₁ + b₂*b₂ + b₃*b₃) + 2 * (d₁*d₁ + d₂*d₂ + d₃*d₃) := by grind
+  rw [hb, hd] at hsum
+  grind
+
+/-- 6c. The half turn reaches 2√2: with s = 1/√2 (2s² = 1), a = (1,0,0), c = (0,1,0), b = (s,s,0),
+    d = (s,−s,0) are unit directions and S = 4s, so S² = 8. -/
+theorem half_turn_reaches (s : R) (hs : 2 * (s * s) = 1) :
+    s*s + s*s + 0*0 = 1 ∧
+    (1*(s+s) + 0*(s+(-s)) + 0*(0+0) + (0*(s-s) + 1*(s-(-s)) + 0*(0-0))) = 4 * s ∧
+    (4 * s) * (4 * s) = 8 := by
+  refine ⟨by grind, by grind, by grind⟩
+
+/-- 6d. Joint chances (1 − x·y·e)/4 (here times 4) give the correlation −e: summing x·y·4P over the four
+    answer pairs (+,+), (+,−), (−,+), (−,−) gives −4e. -/
+theorem half_turn_correlation (e : R) :
+    1 * (1 - e) + (-1) * (1 + e) + (-1) * (1 + e) + 1 * (1 - e) = -4 * e := by
+  grind
+
+/-- 6e. No signal: Bob's chance of y (times 4), summed over Alice's two answers, is 2 (a chance of 1/2),
+    whatever e = a·b her direction makes. -/
+theorem half_turn_no_signal (e y : R) : (1 - 1 * y * e) + (1 - (-1) * y * e) = 2 := by
+  grind
+
+end HalfTurn
 
 end Entanglement

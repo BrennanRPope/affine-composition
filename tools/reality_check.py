@@ -179,15 +179,36 @@ def page(targets, answers):
             lines.append(f"| {tid} | {observed.replace('|', '/')} | {WORDS[a['evidence']]} | {note.replace('|', '/')} |")
     lines += [
         "",
-        "## Light bending and Mercury, honestly",
+        "## The five quick wins, honestly (Dec 2, 2026)",
         "",
-        "Both numbers come out with nothing tuned (C69), but three things keep them from counting as met. They are "
-        "checked by script, not proved in Lean. They rest on one working assumption, that syncing frames charges "
-        "nothing for relabelling points, and kept fair at every order that assumption gives Einstein's equation "
-        "(C80), so at this order the theory agrees because it is general relativity. And the measured values are "
-        "themselves fitted: light bending is reported as the PPN parameter γ and Mercury's 43″ is a residual from "
-        "ephemerides fitted in the PPN framework, so by the testing rule (CONTRIBUTING.md) the comparison is "
-        "marked borrowed.",
+        "Brennan asked to start on the targets that were already checked by script and only needed Lean (\"Quick "
+        "wins first\"). There were five: light bending (G3), Mercury (G4), clocks slowing lower down (G5), complex "
+        "amplitudes (Q4) and Bell's limit beaten up to 2√2 (Q5). Reading each one back to what it rests on, none "
+        "could be made to count by a Lean proof alone, and that is the result of the round:",
+        "",
+        "- **G3 and G4, light bending and Mercury: borrowed.** Both numbers come out with nothing tuned (C69), but "
+        "they rest on one working assumption, that syncing frames charges nothing for relabelling points, and kept "
+        "fair at every order that assumption gives Einstein's equation (C80), so at this order the theory agrees "
+        "because it is general relativity. And the measured values are themselves fitted: light bending is "
+        "reported as the PPN parameter γ and Mercury's 43″ is a residual from ephemerides fitted in the PPN "
+        "framework. By the testing rule (CONTRIBUTING.md) the comparison is borrowed, so proving the number in Lean "
+        "would not make it count.",
+        "- **G5, clocks slow lower down: borrowed.** The price of energy at a place is its clock rate, proved in "
+        "Lean (C70). But that every mass slows clocks the same way is put in by hand, the borrowed piece in "
+        "docs/AXIOMS.md section 4, and that is the slowing itself.",
+        "- **Q4, complex amplitudes: forced fit.** Axioms 1 to 3 with flagged axioms 6 and 7 pick complex values "
+        "(C82). But axioms 6 and 7 are the two readings that were found to make complex values fall out, so getting "
+        "complex values from them is a fit to this very target.",
+        "- **Q5, Bell's limit beaten up to 2√2: partly, and the Lean part is new.** This round proved in Lean that "
+        "the half-turn reading rule caps the CHSH sum at 2√2 (8 − S² is a sum of squares, Tsirelson's bound), "
+        "reaches it exactly at the usual settings, and sends no signal "
+        "(`Entanglement.half_turn_never_more`, `half_turn_reaches`, `half_turn_no_signal`, beside the old "
+        "`chshFixed_pm` for Bell's 2). What stands between Q5 and met is upstream: the half-turn rule comes from "
+        "flagged axioms 6 and 7 (C98) and the append-only log (C25, a hypothesis). If both were derived, or if "
+        "flagged axioms were taken as the theory's own starting points and C25 were proved, Q5 would count.",
+        "",
+        "So the score stays at zero, and the shortest road off it is Q5's two upstream pieces, not more Lean on the "
+        "numbers.",
         "",
         "## Assumptions",
         "",
