@@ -157,6 +157,11 @@ With it, everything in section 4 follows (checked); without it, the axioms stop 
 off: derive it from how a thread forms in a local trade under axioms 1 to 3 (a spin-trading meeting already opens the
 thread, E7; what's left is why sync can't run along it once the ends part, and why the reading is the half turn).
 
+> **Later (Dec 2, 2026, 18:18 UTC onward): the no-sync part follows.** Given the thread part, any share of syncing
+> threads ends 3D at large scales and any sync strength sends ahead of the light cone, so no partial sync fits
+> ([3.3.3.1](3_3_3_1__no-sync-threads/README.md), C95). What's left is why meetings leave threads and why the reading
+> is the half turn. The flag stays until Brennan says otherwise.
+
 ## Forced fit
 
 - **Tuned:** one rule chosen, not derived: a long thread carries no trade or sync, and its two ends are one cell. No

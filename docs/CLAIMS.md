@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 7 at 0 (foundation), 22 at 1 (restates), 49 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 54 scores hinge on open work; each says how in its entry below.
+By importance: 7 at 0 (foundation), 22 at 1 (restates), 50 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 55 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 30 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 57 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 58 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 14 known, 63 known results read through the operation, 8 not found in print, 6 unsure. 43 are bounds. Write-ups: 87 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 14 known, 64 known results read through the operation, 8 not found in print, 6 unsure. 44 are bounds. Write-ups: 88 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -107,6 +107,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C71 | theorem | 2 | draft | known, bound | With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's … | – |
 | C15 | checked result | 2 | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
+| C95 | checked result | 2 | ready | reframing, bound | Given that meetings leave threads that outlive them (axiom 4), any share of threads that sync ends 3D at large scales … | C73, C82, C93 |
 | C72 | checked result | 2 | draft | reframing, **forced fit** | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C71 |
 | C73 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C71 |
 | C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
@@ -1219,7 +1220,7 @@ The no-shared-zero near-miss is the cubic grid's: on a random 3D net (Delaunay, 
 
 - **Page:** [4.4.29.34.2.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md) Other nets: the near-miss is the cubic grid's (a random 3D net lands 12% below, a sparse one 48% above); brain-like long links that sync make a small world, read as entanglement threads they keep the net 3D (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: closes the cubic-grid near-miss on the nets the spacetime hunch points to, and shows long links must not sync to keep space 3D, backing axiom 4's no-sync rule from a new side). *Hinges on:* Rises if the random-net result is turned into a reason for axiom 4's no-sync rule rather than a check of it.
+- **Importance 2 (unifies):** Base 2 (a sharp edge: closes the cubic-grid near-miss on the nets the spacetime hunch points to, and shows long links must not sync to keep space 3D, backing axiom 4's no-sync rule from a new side). *Hinges on:* Turned into a reason for axiom 4's no-sync rule by C95, which carries that weight.
 - **Uses:** C91, C73
 - **Sources and notes:** Campostrini et al. 2001 (cubic control); Binder 1981 (crossing method); Watts and Strogatz 1998 (small worlds); Barrat and Weigt 2000, Kim et al. 2001 (spin models on small worlds turn mean-field). Ours: the near-miss fails on random nets, and axiom-4 threads leave the net 3D and its heat unchanged.
 
@@ -1233,6 +1234,16 @@ Three equal coils sharing one link turn give quark colour in thirds: a quark (on
 - **Forced fit:** Tuned: three equal coils (lambda 1 each) sharing one link turn, a quark winding one coil once. Against: quarks never alone, held in neutral threes and pairs, charge in thirds. Where it broke: no string (the binding grows with the log of distance), held-apart rates only quoted, straight strands only, colours never change (not SU(3)).
 - **Uses:** C83, C92
 - **Sources and notes:** Fractional vortices in multicomponent superconductors, flux in fractions of a quantum (Babaev 2002; Babaev, Faddeev and Niemi 2002); log confinement in a flat world (2D Coulomb gas). Ours: reading the three-coil crowd as the hunt's quark colour.
+
+### C95 · checked result · reframing · bound
+
+Given that meetings leave threads that outlive them (axiom 4), any share of threads that sync ends 3D at large scales (distances turn logarithmic) and any sync strength sends ahead of the light cone, in proportion to the strength; so axiom 4's no-sync part follows from its thread part plus 3D space and one light cone, while the thread part and the one-cell reading stay borrowed.
+
+- **Page:** [3.3.3.1-O](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md) Why long threads can't sync: axiom 4's no-sync part follows from its thread part plus 3D space and one light cone (write-up ready)
+- **Checks:** [`topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/checks.py`](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 4's no-sync clause from a choice into a consequence of 3D space and the light cone, narrowing a flagged patch). *Hinges on:* Rises if the thread part of axiom 4 (meetings leave threads, one cell read at both ends) is also derived.
+- **Uses:** C73, C82, C93
+- **Sources and notes:** Watts and Strogatz 1998; Newman and Watts 1999 (small-world crossover); Benjamini and Berger 2001, Biskup 2004 (long-range percolation); Ghirardi, Rimini and Weber 1980 (no-signalling). Ours: within these axioms no partial or weak sync fits 3D and one light cone, so the no-sync clause is derived given the thread clause.
 
 ### C72 · checked result · reframing
 

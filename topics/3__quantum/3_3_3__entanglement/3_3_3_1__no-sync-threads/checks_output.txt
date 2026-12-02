@@ -1,0 +1,27 @@
+R1. Rule-it-out: can a small share of syncing long links leave a random 3D net 3D at large scales?
+  share 0      of extra long links per clock: mean links apart  1000: 5.2  4000: 8.0  16000: 12.3  63999: 19.0  255998: 29.5   growth exponent at the largest sizes 0.318
+  share 0.001  of extra long links per clock: mean links apart  1000: 5.2  4000: 7.9  16000: 11.4  63999: 16.0  255998: 20.4   growth exponent at the largest sizes 0.176
+  share 0.01   of extra long links per clock: mean links apart  1000: 5.1  4000: 7.3  16000: 9.7  63999: 12.1  255998: 14.3   growth exponent at the largest sizes 0.122
+  share 0.1    of extra long links per clock: mean links apart  1000: 4.6  4000: 5.8  16000: 7.0  63999: 8.3  255998: 9.5   growth exponent at the largest sizes 0.093
+  a 3D net grows as N^(1/3) = N^0.333; the plain random net shows 0.318
+  share 0.001: the net falls 20% short of 3D by about 93,684 clocks (about 94 long links in all)
+  share 0.01: the net falls 20% short of 3D by about 13,968 clocks (about 140 long links in all)
+  share 0.1: the net falls 20% short of 3D by about 2,038 clocks (about 204 long links in all)
+  PASS: every share tried breaks 3D once the net holds about 140 long links (rarer links only push the break further out, as in Newman and Watts 1999); no share small enough keeps a big net 3D
+
+R2. Rule-it-out: can a weakly syncing long link avoid sending ahead of light?
+  plain net: the kick reaches each distance on a straight line, 0.59 time units per link (the light cone); the far clock, 21 links away, first moves (above 1e-6) at t = 10.74
+  at t = 2 (a fifth of the way to the cone), the far clock's turn without a long link: 2.3e-36
+  with one long link of strength 1e-06: 3.32e-08, that is 0.033 times the strength
+  with one long link of strength 0.0001: 3.32e-06, that is 0.033 times the strength
+  with one long link of strength 0.01: 3.36e-04, that is 0.034 times the strength
+  PASS: the early signal is the link's strength times a fixed number, so it never switches off short of zero; even at 1e-6 it is about 10^28 times what the light cone lets through (as C73 found on a line)
+
+R3. What the two together force
+  axiom 4 lets a thread live until an outside trade breaks it, so at any time some share of cells hold one. Even at the cosmic average of one particle
+  per cubic metre, each holding a thread, and a cell the Planck length, that share is 4e-105; syncing threads would end 3D beyond about 3e+106 cells, 5 metres across
+  (this assumes thread lengths spread like the uniform shortcuts here; any spread that falls off slower than length^-6 does the same in 3D, by long-range percolation)
+  and any one syncing thread sends ahead of light (R2), with no assumption on lengths. So with threads that outlive their meeting, space stays 3D with one light cone only if they carry no sync at all, which is axiom 4's no-sync clause
+  PASS: the no-sync clause follows from the thread clause plus 3D space with one light cone; the thread clause itself is not derived here
+
+All: PASS
