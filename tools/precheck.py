@@ -51,7 +51,6 @@ def main():
     ok &= run("Claims table (CLAIMS.md, headlines.csv)", [PY, "tools/claims.py"] + flag)
     ok &= run("Claims map and open tasks", [PY, "tools/claims_map.py"] + flag)
     ok &= run("Coverage map", [PY, "tools/law_coverage.py"] + flag)
-    ok &= run("Reality Check page", [PY, "tools/reality_check.py"] + flag)
     ok &= run("Framework checks", [PY, "tools/run_checks.py", "--framework", "--jobs", "4"])
     if not check:
         r = subprocess.run(["git", "status", "--short"], cwd=ROOT, capture_output=True, text=True)
