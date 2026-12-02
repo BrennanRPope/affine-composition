@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 38 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 41 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 39 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 42 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 45 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 46 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 52 known results read through the operation, 8 not found in print, 5 unsure. 34 are bounds. Write-ups: 74 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 53 known results read through the operation, 8 not found in print, 5 unsure. 34 are bounds. Write-ups: 75 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -154,6 +154,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C79 | checked result | 2 | ready | new, bound, **forced fit** | The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring about 15% low at GW250114's … | C74 |
 | C80 | checked result | 2 | ready | reframing | Whole-frame sync kept fair to relabelling at every order has Einstein's equation as its field equation, so empty space … | C69 |
 | C81 | checked result | 2 | ready | reframing, bound | Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness … | C10, C80 |
+| C82 | checked result | 2 | ready | reframing | Up to two readings (turns at a cell are multiplications by its values; two cells combine as a product), axioms 1 to 3 … | C01, C47, C70 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -313,6 +314,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
     C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
     C55 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
+    C82 [checked result, reframing] Up to two readings (turns at a cell are multiplications by its values; two cells combine …   (also uses C47, C70)
 ```
 
 **Not hanging off the operation.** These are in the repo, but they don't use the operation, so the operation doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -1068,6 +1070,16 @@ Of Lovelock's conditions for Einstein's equation, the axioms give a metric with 
 - **Importance 2 (unifies):** Base 2 (a sharp edge: names the one borrowed piece left between the axioms and Einstein's equation). *Hinges on:* Rises if fairness to sliding points in four dimensions is derived from the cells; the plain-sum miss stays either way.
 - **Uses:** C10, C80
 - **Sources and notes:** Lovelock 1971; Noether 1918; Wilson 1974 (loop products); Regge 1961; Rocek and Williams 1981; Bahr and Dittrich 2009 (relabelling broken on curved lattices). Ours: the sorting against the axioms and no shared clock forcing loop turns.
+
+### C82 · checked result · reframing
+
+Up to two readings (turns at a cell are multiplications by its values; two cells combine as a product), axioms 1 to 3 pick the complex rung for axiom 6: octonions break the operation's grouping, and reals and quaternions can't hold the one quarter turn that energy as turning rate, each point's own zero and sync ask neighbouring cells to share; local tomography then comes out.
+
+- **Page:** [4.4.29.32-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md) Why complex: up to two readings, the other axioms pick axiom 6's rung; octonions break the operation's grouping (axiom 1), reals and quaternions can't hold the one quarter turn that the clock axioms and sync ask every cell to share; local tomography comes out (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies: one shared quarter turn backs both 3 + 1 and quantum's i, each rival rung thrown out by a different axiom). *Hinges on:* Rises to 3 if the two readings come from the axioms, so axiom 6 is derived outright.
+- **Uses:** C01, C47, C70
+- **Sources and notes:** Frobenius 1878; Stueckelberg 1960; Adler 1995 (quaternionic composites); Wootters 1990, Hardy 2001, Masanes and Muller 2011 (local tomography); Baez 2012; Kugo and Townsend 1983; Renou et al. 2021 and the 2022 tests. Ours: the shared quarter turn read as the clock axioms plus sync, so local tomography is an output.
 
 ### C72 · checked result · reframing
 

@@ -541,6 +541,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **05:35 (Dec 2).** Brennan, 05:23: "What about holding complex numbers as an flagged axiom?", then 05:24, "Make the swap". Axiom 2's bare count (three rulers, four dimensions) is swapped for flagged axiom 6, values are complex. It pays for the 1 + 3 (2×2 Hermitian values give (1, 3) and the operation's wall is the light cone, 0.4.4) and for quantum's complex amplitudes (C61); local tomography is the known route to unflag it. 4.4.29.31 now reads four dimensions as following from axiom 6. The point-sliding question stays open.
 
+**05:55 (Dec 2).** Brennan, 05:25: "Let's try to derive the complex numbers axiom" ([4.4.29.32](4_4_29_32__why-complex/README.md)). Rule-it-out on the ladder. Octonions break the operation's grouping (axiom 1). The clock axioms give one quarter turn J per system (3.1.8 from C70 and axiom 2), sync makes neighbours' J agree; reals with separate turns hide 16 of 32 joint parameters from local reads, synced none; a pair of quaternion cells has only a real centre, so no shared J. Complex survives and gives 1 + 3. Kept gaps: two readings (turns are multiplications by values; cells combine as a product) and sync read as exact agreement (C82). Flag on axiom 6 left for Brennan.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

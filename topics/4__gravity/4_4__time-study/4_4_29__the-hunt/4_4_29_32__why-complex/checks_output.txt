@@ -1,0 +1,20 @@
+W1 real      : largest |(a∘b)∘c - a∘(b∘c)| over 300 random triples = 7.1e-15
+W1 complex   : largest |(a∘b)∘c - a∘(b∘c)| over 300 random triples = 7.1e-15
+W1 quaternion: largest |(a∘b)∘c - a∘(b∘c)| over 300 random triples = 2.8e-14
+W1 octonion  : largest |(a∘b)∘c - a∘(b∘c)| over 300 random triples = 2.5e+02
+   octonions break the operation's grouping (axiom 1, C01 in Lean needs it): ruled out by axiom 1 itself
+W2 one cell: 4 real observables commute with its turn (a qubit's 4: I, X, Y, Z)
+   two cells, separate turns (real quantum mechanics): joint state has 32 parameters; reads at each
+   cell reach 16: 16 parameters no local read can see (a record written nowhere)
+   synced turns: the joint values where the two turns agree form a 8-dimensional real space (= C^4), and there |J_A - J_B| = 0.0e+00
+   joint state then has 16 parameters and reads at each cell reach 16: nothing hidden
+   (local tomography comes out; it is not put in)
+W3 real      : joint values of two cells: 1 dims; centre (untouched by every local turn) 1 dims; a shared quarter turn there: no
+W3 complex   : joint values of two cells: 4 dims; centre (untouched by every local turn) 4 dims; a shared quarter turn there: yes
+W3 quaternion: joint values of two cells: 16 dims; centre (untouched by every local turn) 1 dims; a shared quarter turn there: no
+   reals have no turn to share; quaternion pairs fall to a real centre, so no turn can be shared by both cells
+   and commute with every local turn; complex numbers hold one (two copies, i at A and i at B, which sync makes one)
+W4 real      : 2x2 Hermitian values, det = t^2 - z^2 - |w|^2 with w on the rung: one time, 2 space
+W4 complex   : 2x2 Hermitian values, det = t^2 - z^2 - |w|^2 with w on the rung: one time, 3 space
+W4 quaternion: 2x2 Hermitian values, det = t^2 - z^2 - |w|^2 with w on the rung: one time, 5 space
+   the complex survivor gives one time and three space (0.4.4, G3; Kugo and Townsend 1983)

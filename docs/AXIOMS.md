@@ -149,8 +149,11 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Three space dimensions: now from axiom 6** (Dec 2). The operation adds none (4.2.4, C46); complex values give 1 + 3
   (0.4.4 G3; C47), so the count rests on flagged axiom 6.
 - **Axiom 6, values are complex** (added flagged, Dec 2, 05:24, swapped for the bare count in axiom 2). *Might come
-  from:* local tomography (Hardy 2001; Masanes and Müller 2011), which picks complex values over real and quaternion
-  ones; what is missing is local tomography from the log itself.
+  from:* the other axioms, up to two readings
+  ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md), C82):
+  octonions break axiom 1's grouping; the clock axioms and sync ask cells to share one quarter turn, which reals and
+  quaternions can't hold; local tomography (Hardy 2001; Masanes and Müller 2011) then comes out. Still assumed: turns
+  at a cell are multiplications by its values, two cells combine as a product, sync settles to exact agreement.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
