@@ -1,0 +1,25 @@
+T1 Kretschmann scalar = 4*M**2*(7*M**2 - 16*M*r + 12*r**2)*exp(-4*M/r)/r**8
+T1 Ricci scalar = -2*M**2*exp(-2*M/r)/r**4
+T1 largest Kretschmann anywhere (M = 1): 0.733 at r = 0.442; as r -> 0 it is 0.0e+00, as r -> infinity 4.8e-17 (Schwarzschild's is 48 M^2/R^6, infinite at its centre)
+T1 the clock e^(-M/r) and the rulers e^(M/r) are finite and nonzero at every r > 0
+T1 PASS (rule-it-out): no curvature invariant, clock or ruler blows up at any place a body can be
+T2 the area of spheres, 4 pi R^2 with R = r e^(M/r), is smallest at r = 1.0000 M (exactly r = M, where U = 1): R = 2.7183 M = e M, 1.359 x Schwarzschild's horizon (2M); not 'about half' of it
+T2 the clock there runs at e^(-1) = 0.3679 of a far clock (a horizon's runs at 0); in isotropic r Schwarzschild's horizon sits at r = M/2, so the throat is at twice that r and 1.36 x its area radius
+T3 from the throat inward the spheres grow again (R -> infinity as r -> 0): a second, inside-out region, a bag
+T3 standing still, the far end is infinitely far: the ruler distance from r = M to r = 0.05 M is already 1.4e+06 M
+T3 falling from rest far away (E = 1), a body takes only 1.020 M of its own time from the throat to the far end: near it, dr/dtau -> E, so the fall is finite
+T3 outside clocks: the fall takes forever (outside time t = integral e^(2M/r) dr diverges; to r = 0.3, 0.2, 0.15 M it is 5.4e+01, 5.8e+02, 8.3e+03 M); light from the body is redshifted by e^(M/r), without bound
+T3 tidal stretch across a static body (orthonormal): radial -2*M*(-M + r)*exp(-2*M/r)/r**4, sideways M*(-M + r)*exp(-2*M/r)/r**4
+T3 sideways tide on a falling body = R_tqtq + gamma^2 v^2 (R_tqtq + R_rqrq), with R_tqtq + R_rqrq = -M**2*exp(-2*M/r)/r**4 (zero in Schwarzschild) and gamma^2 = E^2 e^(2M/r): so it grows like E^2 M^2 / r^4 near the far end
+T3 sideways tide on a body falling from rest, M = 1: r = 1.0: 8.65e-01, r = 0.3: 1.23e+02, r = 0.1: 1.00e+04, r = 0.03: 1.23e+06
+T3 PASS (rule-it-out, kept): something does go to infinity: the tide on a falling body, at the far end, which it reaches in finite time of its own while outside clocks see it freeze. No curvature invariant sees it (they all go to 0 there); only a body's own stretch does. The far end plays a horizon's part (clock rate 0, outside time infinite, surface gravity 0) at infinite area, with a tidal singularity on it.
+T4 photon ring at r = 2M: area radius 3.2974 M (GR 3M, +9.9%); shadow radius b = 2eM = 5.4366 M (GR 3 sqrt3 M = 5.1962 M): +4.63% wider, confirming 4.4.29.23
+T5 check on Schwarzschild (scalar, l = 2): WKB gives M w = 0.4832 - 0.0968 i; the known value is 0.4836 - 0.0968 i
+T5 exponential metric (scalar, l = 2): M w = 0.4636 - 0.0924 i: tone -4.1%, damping rate -4.6% (rough: a test scalar, not the theory's own spin-2 waves, and no spin)
+T5 at l = 10: tone -4.40%, damping -4.44% (eikonal: tone set by 1/b, -4.4%)
+T5 at l = 30: tone -4.42%, damping -4.42% (eikonal: tone set by 1/b, -4.4%)
+T5 echoes: inward of the peak the potential falls to zero (2.8e-05, -4.6e-07, -3.1e-14 at r = 0.3, 0.2, 0.1 M) and the wave coordinate r* runs to minus infinity at the far end, so nothing reflects: waves are swallowed as at a horizon; no echoes
+T6 clock rate x ruler length A B = 1 at every order, so a static scalar obeys (r^2 phi')' = l(l+1) phi: flat space's equation
+T6 solutions r^l (the applied tide) and r^-(l+1) (the body's response); the response blows up at the far end with infinite energy (integral of r^2 phi'^2 diverges at r = 0), so a regular field has none: tidal Love number 0, the same as a black hole
+T6 PASS (test field): this horizonless throat doesn't get squeezed by tides the way a star or a surface would; no inspiral fingerprint at this level (the spin-2 answer needs the theory's own equations, open)
+ALL PASS

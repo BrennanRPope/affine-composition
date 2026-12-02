@@ -527,6 +527,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **23:55.** Brennan, 23:48, asked whether the exponential clock and rulers go straight into the core results or flagged: "Flag." Added to [AXIOMS.md](../../../../docs/AXIOMS.md) as a patch (C74), counted as borrowed until checked: it costs the horizon (shadow 4.6% wider, neutron stars about 1% redder), and the EHT shadows, LIGO ringdowns and echoes, and Sgr A*'s missing surface glow can test it. [4.4.29.23](4_4_29_23__whole-jet/README.md) now carries the forced-fit flag.
 
+**00:20 (Dec 2).** Brennan, 23:53: "Mm, let's look at that" ([4.4.29.26](4_4_29_26__the-throat/README.md)). The throat is real: the smallest sphere sits at eM, where the clock has slowed by one e-fold, 1.36 times the horizon it replaces (not "half"). No curvature scalar, clock or ruler blows up at any place, but beyond the throat a faller reaches the frozen far end of a growing bag in finite time of its own and meets an unbounded sideways tide there; kept. Shadow +4.63% (Sgr A* allows it at about 1.4σ), no echoes, Love number 0, no surface glow. Ringdown tone about 4% low (test scalar, no spin), outside GW250114's ±2% on its face: the patch C74 is on trial.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
