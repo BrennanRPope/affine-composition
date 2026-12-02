@@ -161,6 +161,11 @@ thread, E7; what's left is why sync can't run along it once the ends part, and w
 > threads ends 3D at large scales and any sync strength sends ahead of the light cone, so no partial sync fits
 > ([3.3.3.1](3_3_3_1__no-sync-threads/README.md), C95). What's left is why meetings leave threads and why the reading
 > is the half turn. The flag stays until Brennan says otherwise.
+>
+> **Later still (Dec 2, 2026, 19:19 UTC onward): the other two parts follow from axioms 6 and 7.** With axiom 7 a pair has one
+> record; any meeting beyond local turns ties it, the ends' own turns can't untie it, and a reading that keeps its entry with
+> half-turn chances is a projection that settles the far end ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98). So
+> axiom 4 adds nothing to axioms 6 and 7. Whether to retire it is Brennan's call; until then the flag and this page's forced fit stay.
 
 ## Forced fit
 

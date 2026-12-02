@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 22 at 1 (restates), 51 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 56 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 22 at 1 (restates), 52 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 57 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 31 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 59 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 60 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 65 known results read through the operation, 8 not found in print, 6 unsure. 45 are bounds. Write-ups: 90 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 66 known results read through the operation, 8 not found in print, 6 unsure. 45 are bounds. Write-ups: 91 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -108,6 +108,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C71 | theorem | 2 | draft | known, bound | With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's … | – |
 | C15 | checked result | 2 | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
 | C95 | checked result | 2 | ready | reframing, bound | Given that meetings leave threads that outlive them (axiom 4), any share of threads that sync ends 3D at large scales … | C73, C82, C93 |
+| C98 | checked result | 2 | ready | reframing | With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond local turns ties the record into … | C44, C71, C82, C95 |
 | C72 | checked result | 2 | draft | reframing, **forced fit** | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C71 |
 | C73 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C71 |
 | C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
@@ -333,6 +334,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C43 [checked result, reframing, bound] Read as the slope of the e-folding time, the dial k measured on real growth turns: world …
     C44 [checked result, reframing] Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the …   (also uses C02)
         C72 [checked result, reframing, write-up draft] If a pair is one cell in two places (reading either end settles both) and no account may …   (also uses C71)
+        C98 [checked result, reframing] With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond …   (also uses C71, C82, C95)
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
     C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
     C55 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
@@ -1271,6 +1273,17 @@ In full 3D the three-coil crowd makes no colour string: pulling a red strand out
 - **Forced fit:** Tuned: round 5's three equal coils sharing one link turn; the bulge's shape. Against: a string, a cost in step with distance special to colour. Where it broke: the in-step cost comes from the legs lengthening, per length it is the flat log, and bending a neutral bunch costs as much or more.
 - **Uses:** C94
 - **Sources and notes:** Fractional vortices in multicomponent superconductors, log cost per length of separation (Babaev 2002; Babaev, Faddeev and Niemi 2002); vortex lines can't end without a monopole; line tension of a bent vortex (textbook). Ours: testing the hunt's quark binding with bent strands in 3D.
+
+### C98 · checked result · reframing
+
+With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond local turns ties the record into a thread that local turns can't open or close, and a reading that keeps its entry with half-turn chances is a projection that settles the far end and sends nothing; so axiom 4's thread and one-cell parts follow, and with C95 axiom 4 adds nothing.
+
+- **Page:** [3.3.3.2-O](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md) Why meetings leave threads and reading one end settles both: axiom 4's last two parts from axioms 6 and 7 (write-up ready)
+- **Lean:** `ThreadsFromProducts.local_det`, `ThreadsFromProducts.local_never_opens`, `ThreadsFromProducts.local_never_closes`, `ThreadsFromProducts.trade_det`, `ThreadsFromProducts.reading_forced`, `ThreadsFromProducts.settledness_is_thread`, `ThreadsFromProducts.setting_free`
+- **Checks:** [`topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/checks.py`](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies: folds a flagged patch chosen for entanglement into two axioms chosen for complex values, cutting the flagged patches from four to three if Brennan retires it). *Hinges on:* Rises if axioms 6 and 7 are themselves derived; the readings-keep-their-entry step leans on the append-only log (C25), which is still open, and is assumed here.
+- **Uses:** C44, C71, C82, C95
+- **Sources and notes:** Schrödinger 1935 (entanglement from product spaces); Hill and Wootters 1997, Wootters 1998 (concurrence); Zanardi, Zalka and Faoro 2000 (only local turns and the swap never entangle); von Neumann 1932, Lüders 1951 (repeatable readings with Born chances are projections); Coffman, Kundu and Wootters 2000 (monogamy). Ours: the axioms added for complex values already carry entanglement, making axiom 4 redundant as a separate patch.
 
 ### C72 · checked result · reframing
 

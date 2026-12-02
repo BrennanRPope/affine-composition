@@ -1843,6 +1843,15 @@ FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.same_dial_no_twist	propext, Classical.ch
 FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.survival_two	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.wedge_antisymm	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_1__WhyI	WhyI.wedge_self	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.bloch_before	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.local_det	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.local_never_closes	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.local_never_opens	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.reading_forced	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.setting_free	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.settledness_is_thread	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.trade_det	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.trade_up_down	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chshFixed_pm	
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.chsh_mix	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3__Entanglement	Entanglement.half_turn_trades_nothing	

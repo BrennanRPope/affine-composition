@@ -1,0 +1,32 @@
+T1. Rule-it-out first: can axioms 1 to 3 alone (no axiom 7) leave a thread?
+  4000 random meetings with random reading rules: best CHSH 2.0000 (Bell's bound 2; C71 proves it in Lean)
+  PASS: with two separate records no meeting leaves a thread; the axioms need axiom 7 for this part
+
+T2. With axiom 7 (one joint record for a pair): can the ends' own turns open or close a thread?
+  a pair with thread 0.6673, 10000 ticks of random local turns at both ends: thread drifts at most 5.7e-13
+  a pair with no thread, same 10000 ticks: thread never above 8.0e-15
+  why: det(A T B^T) = det A det B det T, and a turn has |det| = 1 (Lean: ThreadsFromProducts.local_det)
+  PASS: once the ends part, their own turns neither open nor close the thread; it outlives the meeting
+
+T3. Does a meeting leave a thread? (a meeting = a joint turn of the pair's record, axiom 6 on the pair)
+  spin trade exp(-i t SWAP) on up-down: thread = |sin 2t| to 1.1e-16; zero only at t = 0 (no trade) and t = pi/2 (a full swap), 1 at t = pi/4
+  1000 random joint turns, each on 200 random untied starts: mean thread from 0.397 to 0.669, average 0.587; all 1000 leave threads
+  local turns only: at most 1.1e-16; local turns with a swap: at most 1.0e-16
+  Lean: the trade p.I + q.SWAP on up-down gives a table of determinant -pq (ThreadsFromProducts.trade_det), so it ties the pair exactly when both the stay and the swap parts are present
+  PASS: every joint turn that is not just two local turns (or those and a swap) leaves a thread (known: Zanardi, Zalka and Faoro 2000)
+
+T4. Does a trade with an outsider break it?
+  A tied to B, then A trades with an outsider C: A-B thread goes 1.000 -> 0.000, C-B thread 0.000 -> 1.000
+  PASS: the outsider's trade takes the thread over (as 3.3.3 E9 found; Coffman, Kundu and Wootters 2000)
+
+T5. Reading one end: what may a reading at A do to the pair's one record?
+  M = |a><m| with m = a + e.b: worst chance mismatch over 400 records 0.0e+00 at e = 0, 0.094 at e = 0.1, 1.549 at e = 1; m = a times a phase: 4.4e-16
+  why: ||(<m| x I) psi|| = ||(<a| x I) psi|| for every record needs |m><m| = |a><a|, so m is a up to a phase: the reading is forced to be the projection onto a (the Luders rule)
+  2000 random records: B's own settledness (Bloch length) before A is read = sqrt(1 - thread^2) to 5.1e-15; after A is read it is 1.000000000000 to 1.000000000000
+  so reading A leaves B fully settled, and how unsettled B was before is exactly how strong the thread was
+  after the reading the record is |a> x (row): a product, so the thread is spent by being read
+  A's choice of setting moves B's average record by at most 1.1e-15 over 500 records x 5 settings (Lean, real case: ThreadsFromProducts.setting_free)
+  on the fully tied pair (the singlet; the spin trade at t = pi/4 gives it up to a local turn), CHSH = 2.828427 (2 sqrt 2 = 2.828427), the same as 3.3.3's far account (C72)
+  PASS: a reading that keeps its entry and follows the half-turn chances settles both ends, sends nothing, and gives 2 sqrt 2
+
+ALL PASS

@@ -206,6 +206,7 @@ import FusedAlgebra.Topics.Lean_4_4_29_19__Whirl
 import FusedAlgebra.Topics.Lean_4_4_29_20__SpaceCurve
 import FusedAlgebra.Topics.Lean_4_4_29_21__SyncStretch
 import FusedAlgebra.Topics.Lean_3_3_3__Entanglement
+import FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts
 import FusedAlgebra.Topics.Lean_4_4_29_22__Yarn
 import FusedAlgebra.Topics.Lean_4_4_29_23__WholeJet
 import FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice
