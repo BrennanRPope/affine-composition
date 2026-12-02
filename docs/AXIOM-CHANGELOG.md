@@ -15,6 +15,27 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-02 19:36 · retired: axiom 4, long threads, because it follows from axioms 6 and 7 (C98)
+
+- **Why:** Brennan, asked to try deriving axiom 4's two still-flagged parts: "All three" (19:19). Shown the result and
+  asked "Should axiom 4 be retired as its own patch? Its flag would move onto axioms 6 and 7": "Retire it" (19:36).
+- **Fixed:** one fewer patch: flagged patches go from four to three (axioms 5, 6, 7). Axiom 4 was chosen to match
+  entanglement; all three of its parts are now results. Its no-sync part came from 3D space and one light cone (C95,
+  18:35). Its thread part (meetings leave threads that the ends' own turns can't open or close) and its one-cell part
+  (a reading that keeps its entry settles the far end and sends nothing; the pair reaches exactly 2√2) follow from
+  flagged axioms 6 and 7, chosen this morning for complex values, not for entanglement
+  ([3.3.3.2](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md), checked, algebra in
+  Lean). C98 joins the core results checked numerically. The number 4 stays empty; axioms 5 to 7 keep theirs.
+- **Broke or put at risk:** entanglement now stands or falls with axioms 6 and 7, which are still flagged, so nothing
+  became unflagged; 3.3.3 keeps its forced-fit label for that reason. The one-cell part also uses the half-turn chances
+  (C44) and the assumption that a reading keeps its entry, which the log erasing nothing (C25, open) motivates but
+  doesn't prove. The hoped-for route "axiom 7 from axiom 4's thread" is now circular, so axiom 7 has no proposed source.
+- **Affects:** AXIOMS sections 1 (axiom 4 retired, the patch count), 3 (C98 row), 4 (axiom 4 entry, axiom 7's
+  "might come from"), 5 (entanglement); the axioms map; C98 (now core), C95, C72, C71;
+  [3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md), [3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md),
+  3.3.3.2.
+- **Commit:** this push (see `git log -- docs/AXIOM-CHANGELOG.md`).
+
 ### 2026-12-02 18:56 · added: core theorem "one wall forces the operation" (C96), beside C88; C88 reworded
 
 - **Why:** Brennan, on the stronger proof: "Order is still necessary for some operations", then "Keep both and just be

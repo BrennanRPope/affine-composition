@@ -12,8 +12,8 @@ little too muddy." It uses two words instead:
 
 - **Axioms:** the starting assumptions, taken as true without proof (section 1). The first is the operation
   a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
-  rulers), their tendency to agree, and four flagged patches (long threads, axiom 4, whose no-sync part is now derived; the log reading its last x entries,
-  axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7).
+  rulers), their tendency to agree, and three flagged patches (the log reading its last x entries, axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7). A fourth patch, long threads (axiom 4), was retired on Dec 2: it follows
+  from axioms 6 and 7 (C95, C98).
 - **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
   is a **core theorem**. Borrowed pieces and forced fits stay labelled as such (section 4).
 
@@ -50,19 +50,19 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   values are complex, from which the 1 + 3 follows; axiom 2 now says only "a clock and rulers" (Brennan: "Make the swap").
   At 05:48 that axiom 6 was itself replaced by the two readings that make complex values fall out (axioms 6 and 7
   below), so the count now comes through a derived result (C82).
-- **Axiom 4, long threads (flagged: a patch, borrowed until derived).** Added Dec 1, 2026, 23:18, on Brennan's yes, in
-  his words: "that particular axiom sounds like a patch", then "Let's add it, but then let's continue to try to derive
-  it... flag it. Let's add it, but flag it." The rule: **a neighbour is a thread in the log, not a place. A meeting can
-  leave a thread whose two ends move apart. Such a thread carries no trade or sync, so nothing is sent along it and
-  gravity doesn't see it, but its two ends are one cell: reading either end settles both. A trade with an outsider
-  breaks it.** Why: without it the axioms stop at Bell's 2 (C71, Lean) and experiment passes it; with it the pair reaches
-  exactly 2√2 and sends nothing (C72), and the gravity results stand (C73). Chosen to match entanglement, not derived,
-  so every use is a forced fit ([3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md)). **Flag narrowed Dec 2,
-  2026, 18:35** (Brennan: "Narrow the flag"): the no-sync part ("carries no trade or sync, so nothing is sent along it
-  and gravity doesn't see it") is derived, not borrowed. Given threads that outlive their meeting, any share of syncing
-  threads ends 3D at large scales and any sync strength sends ahead of the light cone (C95,
-  [3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md)). Still flagged: that a
-  meeting leaves a thread at all, and that its two ends are one cell (reading either settles both).
+- **Axiom 4, long threads: retired Dec 2, 2026, 19:36, because it follows from axioms 6 and 7** (Brennan: "Retire it").
+  The number stays empty; axioms 5 to 7 keep theirs. It was added flagged on Dec 1, 23:18 (his words: "that particular
+  axiom sounds like a patch", then "Let's add it, but flag it"), with the rule: **a meeting can leave a thread whose two
+  ends move apart; the thread carries no trade or sync; its two ends are one cell, so reading either settles both; a
+  trade with an outsider breaks it.** It was chosen to match entanglement: without it the axioms stop at Bell's 2 (C71,
+  Lean), with it a pair reaches exactly 2√2 and sends nothing (C72). All three parts are now results. The no-sync part
+  follows from the thread part, 3D space and one light cone (C95,
+  [3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md); flag narrowed Dec 2, 18:35,
+  Brennan: "Narrow the flag"). The thread and one-cell parts follow from flagged axioms 6 and 7, with the half-turn
+  chances (C44) and readings that keep their entry: any meeting beyond local turns ties a pair's one record into a thread
+  that local turns can't open or close, and such a reading settles the far end and sends nothing (C98,
+  [3.3.3.2](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md), Lean for the algebra).
+  So entanglement no longer has a patch of its own: it stands on axioms 6 and 7, and their flag now carries it.
 - **Axiom 5, the log reads its last x entries (flagged: a patch, borrowed until derived).** Added Dec 2, 2026, 01:05,
   on Brennan's yes, in his words: "Yes please add the read the last x entries as flagged axiom" (after "Add momentum",
   then "this may be another thing we need to add to the to the axioms", then "before you just add it, I just was saying
@@ -143,6 +143,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | One complex dial is exactly one time and three space directions | C47 | 4.5.5.1 |
 | Feynman's path weight is the operation at k = i | C61 | 4.4.28 |
 | Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, quaternion and octonion values (Dec 2, on Brennan's word) | C82 | 4.4.29.32 |
+| Entanglement from flagged axioms 6 and 7: any meeting beyond local turns leaves a thread that local turns can't open or close, and a reading that keeps its entry settles the far end and sends nothing; with C95 this replaces axiom 4 (retired Dec 2, 19:36, Brennan: "Retire it"); the algebra is in Lean | C98 | 3.3.3.2 |
 | Penrose's spin-network chances from the axioms | C44 | 4.5.5 |
 | Collapse fits the log only as bookkeeping | C60 | 4.4.28 |
 | Stam's graphics fluid is Navier–Stokes with a grain | C48 | 6.2.9 |
@@ -172,16 +173,15 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Three space dimensions: now from complex values** (Dec 2). The operation adds none (4.2.4, C46); complex values give
   1 + 3 (0.4.4 G3; C47), and complex values follow from the axioms with flagged axioms 6 and 7 (C82).
 - **Axioms 6 and 7, turns are multiplications by values; cells combine as a product** (added flagged, Dec 2, 05:48,
-  replacing "values are complex"). *Might come from:* axiom 7 from the log having neighbours, not places (axiom 4's
-  thread), so a pair's record is the joint record of its two cells; axiom 6 from the lift, 1 + k(a∘b) = (1 + ka)(1 + kb),
+  replacing "values are complex"). *Might come from:* axiom 7 from the log having neighbours, not places, so a pair's
+  record is the joint record of its two cells (this was axiom 4's thread; since axiom 4 is now derived from axiom 7,
+  C98, that route would be circular, and axiom 7 needs a reason of its own); axiom 6 from the lift, 1 + k(a∘b) = (1 + ka)(1 + kb),
   which already makes each step a multiplication. Neither is derived yet.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
-- **Axiom 4, long threads** (added flagged, Dec 1, 23:18; 3.3.3; flag narrowed Dec 2, 18:35). The no-sync part is now
-  derived from the thread part plus 3D space and one light cone (C95, 3.3.3.1). *Might come from:* how a thread forms
-  in a local trade under axioms 1 to 3: a meeting that trades spin already opens the thread (3.3.3, E7), so what
-  remains is to show that the thread forms at all and that the half-turn reading follows.
+- **Axiom 4, long threads: retired Dec 2, 2026** (Brennan, 19:36: "Retire it"). Now derived from axioms 6 and 7
+  (C95, C98; section 1 and section 3).
 - **The exponential clock and rulers: retired Dec 2, 2026** (Brennan, 04:28: "Yes" to "Should I retire the exponential
   patch?"). Now in section 6.
 - **Axiom 5, the log reads its last x entries** (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
@@ -245,10 +245,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   2015 reviews it), and multistep updates past two entries can grow spurious solutions (Dahlquist 1956). So larger x
   might give new physics, or might only bring instabilities. Possible tests: whether x = 3 unsticks the frozen particle
   grid of 6.2.9.3.1, and whether it keeps the 1:2:3 ringing of 4.4.29.23 stable.
-- **Entanglement: decided, flagged** (Dec 1, 23:18). Added as axiom 4 (section 1) with a patch flag; it stays in
-  section 4 as borrowed until it is derived. Its no-sync part was derived on Dec 2 (C95, 3.3.3.1) and the flag narrowed.
-  Next step: derive the thread and its one-cell reading from how a thread forms in a local trade under axioms 1 to 3,
-  so the flag can come off (3.3.3).
+- **Entanglement: derived from axioms 6 and 7** (added as flagged axiom 4, Dec 1, 23:18; its no-sync part derived
+  Dec 2, 18:35, C95; the rest derived and axiom 4 retired Dec 2, 19:36, C98). Entanglement now stands or falls with
+  flagged axioms 6 and 7. Still open: deriving 6 and 7 themselves, and the assumption that a reading keeps its entry
+  (motivated by the log erasing nothing, C25, but not proved from it) (3.3.3.2).
 - **What sets a mass?** Nothing in the axioms yet (4.4.29.34, C89). A lone charge's cost grows as π·ln(box) without
   limit, a charge and its opposite cost 2π·ln(distance) for any distance, and the clock's turn waves are massless; the
   only wave gap and particle width come from the borrowed size-holding knob. Something would have to set a scale

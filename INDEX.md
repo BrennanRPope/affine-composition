@@ -85,6 +85,12 @@ Folder: [topics/0__trunk/](topics/0__trunk/).
 |---|---|---|
 | **0.7-S** | The operation in the letters of y = mx + b (Nov 30): element a is the line with slope m = 1 + k·a and intercept b = a; one dial is the line m = k·b + 1 in the (b, m) plane, the wall its b-intercept; order matters exactly when dials differ (gap b₁b₂(k₁ − k₂)); the polar view (radii multiply, angles add, the wall is the origin) and three kinds of angle from ε² = s; where the letters fit and strain. All known; 36 checks, 25 Lean theorems. | [folder](topics/0__trunk/0_7__slope-intercept/) · `Lean_0_7__SlopeIntercept` |
 
+### 0.8 Knocking out axioms
+
+| Code | Page | Links |
+|---|---|---|
+| **0.8-O** | Knock out the axioms one at a time (Dec 2, Brennan: "All three"): C75's frozen particles rerun with each axiom removed. The freezing needs axioms 2, 3, 6 and 7 on a grain; the patches 4 and 5 don't lift it. A shared clock frees far pairs only by screening gravity (range 1/√h); real or quaternion values remove the particles instead of freeing them. A map of which key results use which axioms. 10 checks. | [folder](topics/0__trunk/0_8__knock-out/) |
+
 ## 1 Dials
 
 Folder: [topics/1__dials/](topics/1__dials/).
@@ -285,9 +291,9 @@ Folder: [topics/3__quantum/](topics/3__quantum/).
 |---|---|---|
 | **3.3.1-O** | Does the whole Born rule fall out of the operation? (Nov 30, 2026) | [folder](topics/3__quantum/3_3_1__born-from-law/) |
 | **3.3.2-O** | Is probability entanglement? Time, small loops, the helix and the union rule. Mostly known results; one lead: the AdS₃ cross-ratio read as a clock's tick probability, which explains why ∘₋₁ appears there. A hidden loop or helix still hits Bell's wall. Section 9 (second pass): gluing by ∘₋₁ holds in heated, excited, squeezed and spinning states; the dial moves only when a bath is forgotten. | [folder](topics/3__quantum/3_3_2__probability-entanglement/) |
-| **3.3.3-W** | Entanglement against the axioms. As they stand they stop at Bell's 2 (Lean), and the 2015 experiments pass it. The pair as one cell in two places, read with the axioms' half-turn rule, gives exactly 2√2 and sends nothing; "no trade on any account" is what forces the half turn. Long threads must carry no sync or they signal and change gravity; the thread-length ladder has two rungs. Evolution's tenets mapped to Bell's ways out. Needs one new rule, proposed, not added. | [folder](topics/3__quantum/3_3_3__entanglement/) |
+| **3.3.3-W** | Entanglement against the axioms. As they stand they stop at Bell's 2 (Lean), and the 2015 experiments pass it. The pair as one cell in two places, read with the axioms' half-turn rule, gives exactly 2√2 and sends nothing; "no trade on any account" is what forces the half turn. Long threads must carry no sync or they signal and change gravity; the thread-length ladder has two rungs. Evolution's tenets mapped to Bell's ways out. The one new rule it needed was added flagged as axiom 4 and retired Dec 2, once 3.3.3.1 and 3.3.3.2 derived it from axioms 6 and 7. | [folder](topics/3__quantum/3_3_3__entanglement/) |
 | **3.3.3.1-O** | [Why long threads can't sync](topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md) (Brennan, Dec 2, 18:18 UTC, "Look for it"). Any share of syncing threads ends 3D at large scales, and any sync strength sends ahead of the light cone, so axiom 4's no-sync part follows from its thread part; the thread part and the one-cell reading stay borrowed (C95). | [folder](topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/) |
-| **3.3.3.2-O** | [Why meetings leave threads, and why reading one end settles both](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md) (Brennan, Dec 2, 19:19 UTC, "All three"). Not from axioms 1 to 3 alone, but from flagged axioms 6 and 7: any meeting that is more than local turns ties the pair's one record, the ends' own turns can't untie it, and a reading that keeps its entry with half-turn chances is a projection that settles the far end and sends nothing. With 3.3.3.1, axiom 4 is redundant as its own patch; retiring it waits on Brennan (C98). | [folder](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/) |
+| **3.3.3.2-O** | [Why meetings leave threads, and why reading one end settles both](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md) (Brennan, Dec 2, 19:19 UTC, "All three"). Not from axioms 1 to 3 alone, but from flagged axioms 6 and 7: any meeting that is more than local turns ties the pair's one record, the ends' own turns can't untie it, and a reading that keeps its entry with half-turn chances is a projection that settles the far end and sends nothing. With 3.3.3.1, axiom 4 is redundant as its own patch, and it was retired Dec 2, 19:36, on Brennan's "Retire it" (C98). | [folder](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/) |
 
 ### 3.4 Path sums and the classical limit
 

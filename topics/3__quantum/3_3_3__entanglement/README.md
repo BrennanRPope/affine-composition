@@ -2,6 +2,11 @@
 
 # Entanglement: one cell in two places
 
+> **Update, Dec 2, 2026, 19:36.** The rule this page proposes was added as flagged axiom 4 (Dec 1, 23:18) and has since
+> been retired: its no-sync part follows from 3D space and one light cone ([3.3.3.1](3_3_3_1__no-sync-threads/README.md),
+> C95), and its other two parts from flagged axioms 6 and 7 ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98).
+> The page below is kept as written on Dec 1. The axioms as they stand are on [docs/AXIOMS.md](../../../docs/AXIOMS.md).
+
 Brennan, Dec 1, 2026, 22:47: "one thing we haven't really looked at that I want to investigate in detail is
 entanglement", and on the call: "I don't think entanglement falls out of the law that we have currently. But correct me
 if I'm wrong."
@@ -165,7 +170,8 @@ thread, E7; what's left is why sync can't run along it once the ends part, and w
 > **Later still (Dec 2, 2026, 19:19 UTC onward): the other two parts follow from axioms 6 and 7.** With axiom 7 a pair has one
 > record; any meeting beyond local turns ties it, the ends' own turns can't untie it, and a reading that keeps its entry with
 > half-turn chances is a projection that settles the far end ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98). So
-> axiom 4 adds nothing to axioms 6 and 7. Whether to retire it is Brennan's call; until then the flag and this page's forced fit stay.
+> axiom 4 adds nothing to axioms 6 and 7. Brennan retired axiom 4 at 19:36 ("Retire it"); its flag now rests on axioms 6 and 7,
+> and this page keeps its forced-fit label because those two are still borrowed.
 
 ## Forced fit
 
