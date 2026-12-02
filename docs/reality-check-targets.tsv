@@ -1,0 +1,61 @@
+id	area	observed
+M1	matter	Some particles last indefinitely: the electron and the proton have never been seen to decay.
+M2	matter	Unstable particles decay at random, each kind with its own fixed half-life, so a sample falls off exponentially.
+M3	matter	Particles come in a few discrete kinds, and every particle of a kind has the same mass.
+M4	matter	Charge comes in whole steps of the electron's charge; quarks carry thirds and are never seen alone.
+M5	matter	Matter particles have spin one half: a full turn flips their sign and only two full turns bring them back.
+M6	matter	Two identical spin-½ particles never share a state (exclusion), while whole-spin particles bunch.
+M7	matter	Particles of one kind are exactly identical: swapping two changes nothing measurable.
+M8	matter	Every particle has an antiparticle with the same mass and opposite charge, and a pair can annihilate into light.
+M9	matter	Matter comes in three copies (generations) that differ only in mass.
+M10	matter	Quarks are confined: they come in colourless threes and pairs, and pulling them apart makes new particles, not free quarks.
+M11	matter	Particles have definite sizes: the electron shows none down to about 10⁻¹⁸ m, while the proton's charge radius is about 0.84 fm.
+M12	matter	The universe holds far more matter than antimatter.
+F1	forces	Charges pull or push as 1/r², and light is a wave of the same field.
+F2	forces	The weak force acts only on left-handed matter (parity is broken).
+F3	forces	The strong force binds quarks into protons and neutrons, weakens at short range and strengthens at long range.
+F4	forces	Forces are carried by whole-spin particles: the photon, the W and Z, and gluons.
+F5	forces	Particles get their masses from a field whose quantum is a spin-0 boson.
+G1	gravity	Everything falls the same way, whatever it is made of.
+G2	gravity	Gravity pulls as 1/r² at long range, grows with mass and never cancels.
+G3	gravity	Light grazing the Sun bends.
+G4	gravity	Mercury's orbit turns faster than Newton's pull from the other planets explains.
+G5	gravity	Clocks run slower lower down in a gravitational field.
+G6	gravity	Orbiting pairs lose energy to gravitational waves, which travel at light speed with two polarizations.
+G7	gravity	Black holes exist: they merge, ring down and cast shadows.
+G8	gravity	A spinning mass drags the space round it.
+G9	gravity	Galaxies spin faster at their edges than their visible matter explains.
+L1	light	There is one top speed, the same for every observer.
+L2	light	The laws are the same in every moving frame: there is no preferred frame.
+L3	light	Space has three directions and time has one.
+L4	light	Nothing outruns light, and causes come before their effects.
+L5	light	Moving clocks run slow and moving rulers shorten.
+L6	light	Two boosts in different directions leave a rotation (Thomas precession).
+Q1	quantum	Order matters: measuring position then momentum is not the same as measuring them the other way round.
+Q2	quantum	Single particles interfere with themselves, even sent one at a time.
+Q3	quantum	Odds are the squared size of an amplitude (the Born rule).
+Q4	quantum	Amplitudes need complex numbers; real ones are not enough.
+Q5	quantum	Entangled pairs beat Bell's limit of 2, up to 2√2, and still send no signal.
+Q6	quantum	A measurement gives one definite result.
+Q7	quantum	Energy comes in quanta set by Planck's constant, and bound systems have discrete levels.
+Q8	quantum	The electron's magnetic moment is g/2 = 1.00115965218059(13).
+Q9	quantum	Position and momentum can't both be sharp: the product of their spreads is at least ħ/2.
+T1	time	Time has a direction: we remember the past, not the future.
+T2	time	The entropy of a closed system never falls (the second law).
+T3	time	Erasing a bit of information costs at least kT ln 2 of heat.
+T4	time	Closed quantum systems lose no information: their evolution can be undone.
+C1	conservation	Energy is conserved.
+C2	conservation	Momentum is conserved.
+C3	conservation	Angular momentum is conserved.
+C4	conservation	Electric charge is conserved.
+K1	cosmos	The universe expands: farther galaxies recede faster.
+K2	cosmos	The expansion is speeding up.
+K3	cosmos	Space is filled with light from a hot, even early universe, the same in every direction to 1 part in 10⁵.
+K4	cosmos	The light elements formed in the first minutes: about a quarter of ordinary matter is helium.
+K5	cosmos	Galaxies and clusters grew from small early ripples.
+K6	cosmos	Space is close to flat on the largest scales.
+N1	numbers	Electromagnetism's strength, the fine-structure constant α.
+N2	numbers	The proton is 1836.15267343 times as heavy as the electron.
+N3	numbers	The muon is 206.7682830 times as heavy as the electron.
+N4	numbers	Gravity is extremely weak: between two protons it is about 10³⁶ times weaker than their electric push.
+N5	numbers	The vacuum's energy (the cosmological constant) is tiny, about 10⁻¹²² in Planck units.

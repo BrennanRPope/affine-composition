@@ -1,0 +1,54 @@
+# Reality Check: run Root Composition against the theory-neutral target list in
+# https://github.com/BrennanRPope/reality-check (Brennan, Dec 2, 2026: "basically a CI that doesn't pass that can be
+# run on demand"). Started by hand from the Actions tab (Run workflow). It prints every target as MET or OPEN and
+# fails while any is open, so a red run is the to-do list, not a broken build. Normal CI never runs it.
+# The answers are in lean-library/RootCompositionRealityCheck.lean; docs/REALITY-CHECK.md is written from them.
+name: Reality Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reality-check:
+    name: Root Composition against Reality Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Fetch the targets
+        uses: actions/checkout@v5
+        with:
+          repository: BrennanRPope/reality-check
+          path: reality-check-targets
+
+      - name: Install Lean (version from lean-library/lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain "$(cat lean-library/lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build the library
+        run: bash lean-library/build.sh
+
+      - name: Compile Reality Check's files next to the library
+        run: |
+          export LEAN_PATH="$PWD/lean-library/build"
+          mkdir -p lean-library/build/RealityCheck
+          for m in Basic Targets Run; do
+            lean -o "lean-library/build/RealityCheck/$m.olean" "reality-check-targets/RealityCheck/$m.lean"
+          done
+          lean -o lean-library/build/RealityCheck.olean reality-check-targets/RealityCheck.lean
+
+      - name: The answer sheet still names the targets the repo has
+        run: |
+          python3 tools/reality_check.py --targets reality-check-targets/RealityCheck/Targets.lean
+          git diff --exit-code docs/reality-check-targets.tsv || {
+            echo "The target list changed upstream: rerun python3 tools/reality_check.py --targets ... and answer the new ids." >&2
+            exit 1
+          }
+
+      - name: Run the check (fails while any target is open)
+        run: LEAN_PATH="$PWD/lean-library/build" lean --run lean-library/RootCompositionRealityCheck.lean

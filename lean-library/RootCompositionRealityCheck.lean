@@ -1,0 +1,136 @@
+import FusedAlgebra
+import RealityCheck
+
+/-!
+# Root Composition against Reality Check
+
+Reality Check (https://github.com/BrennanRPope/reality-check) is a theory-neutral list of what we know about
+reality. This file is Root Composition's answer sheet: one `Answer` per target id, with the evidence and the
+Lean theorems behind it. Theorem names sit in double backticks, so this file stops compiling if one is renamed.
+
+It is not part of `build.sh` (it needs the Reality Check sources). The on-demand workflow
+`.github/workflows/reality-check.yml` builds the library, compiles Reality Check's files next to it and runs
+
+    lean --run lean-library/RootCompositionRealityCheck.lean
+
+which prints every target and exits 1 while any is open. `tools/reality_check.py` writes
+docs/REALITY-CHECK.md from this file. A target counts as met only when it is proved in Lean; partly shown,
+checked, borrowed and forced-fit answers stay open. Labels follow docs/claims.csv; the claim ids are in the notes.
+-/
+
+namespace RootCompositionCheck
+
+open RealityCheck
+
+def answers : List Answer := [
+  -- Matter and particles
+  { id := "M1", evidence := .partly,
+    note := "Kept turns last on a cold net but never move (C75, C99); on a warm net they move but none lasts, and no travelling bump keeps its shape (4.4.29.33, C100). No thing yet both lasts and moves." },
+  { id := "M2", evidence := .partly, proofs := [``KeptTurns.cheapest_cannot_decay],
+    note := "The cheapest kept turn cannot decay (proved). No half-lives or exponential decay yet." },
+  { id := "M3", evidence := .notYet,
+    note := "The axioms fix no mass: a lone turn's cost grows without limit, and the only gap comes from a borrowed knob (C89)." },
+  { id := "M4", evidence := .forcedFit,
+    note := "Turn counts are whole by construction; charge in thirds comes from three coils chosen to match (C94, forced fit)." },
+  { id := "M5", evidence := .partly, proofs := [``Whirl.two_pi_lift, ``Whirl.four_pi_lift],
+    note := "A held turn flips at one full turn and returns at two (proved), but there is no lasting particle to carry it (M1)." },
+  { id := "M6", evidence := .notYet, note := "Nothing yet on exclusion or bunching." },
+  { id := "M7", evidence := .notYet, note := "Waits on a lasting particle (M1)." },
+  { id := "M8", evidence := .partly,
+    note := "Every kept turn has an opposite at the same cost (C89), and on a warm net a pair always meets and unwinds (4.4.29.33.3.1). Light from it, and masses to compare, wait on M1." },
+  { id := "M9", evidence := .notYet, note := "Nothing yet." },
+  { id := "M10", evidence := .forcedFit,
+    note := "Quarks never alone comes out with coils chosen to match, but three quarks don't cancel and there is no string (C92, C94, C97)." },
+  { id := "M11", evidence := .borrowed,
+    note := "A particle's width comes only from a borrowed size-holding knob (C86, C89); without it, about 7 cells (C91)." },
+  { id := "M12", evidence := .notYet, note := "Nothing yet." },
+  -- Forces
+  { id := "F1", evidence := .partly, proofs := [``Electromagnetism.wave_cross_zero_iff],
+    note := "Boosting the wave equation is a step of the operation (proved, a reframing of known math). The 1/r² pull and the field itself are not derived." },
+  { id := "F2", evidence := .notYet, note := "Nothing yet." },
+  { id := "F3", evidence := .forcedFit,
+    note := "Binding grows with the log of distance, not in step with it; the coils were chosen to match (C92, C94, C97)." },
+  { id := "F4", evidence := .notYet, note := "Nothing yet." },
+  { id := "F5", evidence := .notYet, note := "Nothing yet." },
+  -- Gravity
+  { id := "G1", evidence := .partly,
+    note := "Gravity enters as each place's clock rate, which anything with a clock reads the same way (C69, C70). That matter is made of the net's turns isn't shown." },
+  { id := "G2", evidence := .borrowed,
+    note := "Comes with Einstein's equation, which the relabelling-fair frame gives; fairness to sliding points in 4D is borrowed (C80, C81)." },
+  { id := "G3", evidence := .checked, value := some 1751000, proofs := [``SyncStretch.frame_sync_gamma_one],
+    note := "1.751 arcseconds with nothing tuned (C69), on the working assumption that relabelling points costs nothing. At this order the theory is general relativity, and the measured value is fitted through PPN's γ, so the comparison is borrowed." },
+  { id := "G4", evidence := .checked, value := some 4298,
+    note := "42.98 arcseconds a century (C69), on the same working assumption as G3; the measured residual comes from ephemerides fitted in the PPN framework, so the comparison is borrowed." },
+  { id := "G5", evidence := .checked, proofs := [``BudgetPrice.shadow_price_is_potential],
+    note := "The price of energy at a place is its clock rate, which is the gravitational redshift (C70); compared with raw clock measurements." },
+  { id := "G6", evidence := .borrowed,
+    note := "Waves come with Einstein's equation from the relabelling-fair frame (C80), which borrows fairness to sliding points (C81)." },
+  { id := "G7", evidence := .borrowed,
+    note := "The spinning hole is Kerr's and rings as GW250114 did, through the relabelling-fair frame (C80, C81). The earlier exponential patch rang about 15% low and was retired (C79)." },
+  { id := "G8", evidence := .borrowed, note := "Comes with the Kerr solution (C80)." },
+  { id := "G9", evidence := .notYet, note := "Nothing yet." },
+  -- Light, the speed limit and moving frames
+  { id := "L1", evidence := .partly, proofs := [``Relativity.dop_vel, ``Relativity.landscape_walls],
+    note := "Velocity addition is the operation, and its walls are the light cone ±c (proved, a reframing). The dial that gives a finite top speed is chosen, not derived." },
+  { id := "L2", evidence := .borrowed,
+    note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays borrowed (C81)." },
+  { id := "L3", evidence := .partly,
+    note := "Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7." },
+  { id := "L4", evidence := .partly, proofs := [``GrownHelix.light_cone],
+    note := "In the log a change spreads at most one cell per step, a light cone (proved; C56). That causes come first rests on the log being append-only (C25, a hypothesis)." },
+  { id := "L5", evidence := .partly,
+    note := "Follows from velocity addition at the chosen dial (C10), so it shares L1's gap." },
+  { id := "L6", evidence := .partly, proofs := [``TwistedBoosts.twist_half_angle],
+    note := "Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial." },
+  -- Quantum behaviour
+  { id := "Q1", evidence := .partly, proofs := [``CircleOp.LawNonComm.order_gap, ``CircleOp.LawNonComm.quat_order_matters],
+    note := "Maps on different dials don't commute (proved; C06). Measurement itself isn't built from the axioms." },
+  { id := "Q2", evidence := .partly, proofs := [``Checkerboard.circ_chain],
+    note := "Feynman's path sum is the operation at k = i (C15, C61, C65); a single particle to interfere waits on M1." },
+  { id := "Q3", evidence := .partly, proofs := [``Entanglement.half_turn_trades_nothing],
+    note := "For a pair read at two ends, the rule is forced to the half turn (1 + cos θ)/2 (C72), on flagged axioms 6 and 7. Not shown in general." },
+  { id := "Q4", evidence := .checked,
+    note := "Complex values are picked out by axioms 1 to 3 together with flagged axioms 6 and 7 (C82)." },
+  { id := "Q5", evidence := .checked, proofs := [``Entanglement.chshFixed_pm],
+    note := "The axioms alone stay within Bell's 2 (proved; C71). With flagged axioms 6 and 7 a pair reaches exactly 2√2 and sends no signal (C72, C98)." },
+  { id := "Q6", evidence := .notYet,
+    note := "An append-only log keeps one record (C25, a hypothesis); collapse fits it only as bookkeeping (C60)." },
+  { id := "Q7", evidence := .borrowed,
+    note := "Energy is read as a turning rate (C14, a position), so E = ħω is built in, not derived. No discrete levels yet." },
+  { id := "Q8", evidence := .notYet, note := "Nothing yet." },
+  { id := "Q9", evidence := .notYet, note := "Nothing yet." },
+  -- Time, heat and information
+  { id := "T1", evidence := .notYet, proofs := [``GrownHelix.undo_comp, ``TwoWayDial.time_symmetric],
+    note := "The operation gives no arrow of time (proved; C27, C35). An arrow comes only from the log being append-only (C25), a hypothesis." },
+  { id := "T2", evidence := .notYet, note := "Carnot's step is a step of the operation (C18), but the second law isn't derived." },
+  { id := "T3", evidence := .notYet, note := "Nothing yet." },
+  { id := "T4", evidence := .partly, proofs := [``WrittenEdge.write_reads_back],
+    note := "Every write of the log reads back exactly (proved; C29). That the universe is such a log is a hypothesis (C25)." },
+  -- What is conserved
+  { id := "C1", evidence := .partly, note := "A lossless net keeps its starting cost (C91). No energy tied to time yet." },
+  { id := "C2", evidence := .notYet, note := "Nothing yet." },
+  { id := "C3", evidence := .notYet, note := "Nothing yet." },
+  { id := "C4", evidence := .partly, proofs := [``KeptTurns.total_append],
+    note := "Kept-turn counts add up across any split (proved), so the total is kept. That kept turns are electric charge isn't shown." },
+  -- The universe as a whole
+  { id := "K1", evidence := .notYet, note := "Nothing yet." },
+  { id := "K2", evidence := .notYet, note := "Nothing yet." },
+  { id := "K3", evidence := .notYet, note := "Nothing yet." },
+  { id := "K4", evidence := .notYet, note := "Nothing yet." },
+  { id := "K5", evidence := .notYet, note := "Nothing yet." },
+  { id := "K6", evidence := .notYet, note := "Nothing yet." },
+  -- The numbers nature picked
+  { id := "N1", evidence := .notYet, note := "Nothing yet." },
+  { id := "N2", evidence := .notYet, note := "Nothing yet." },
+  { id := "N3", evidence := .notYet,
+    note := "The only knob-free try, squared turn counts, misses the muon's and tau's ratios by about 5% (C89)." },
+  { id := "N4", evidence := .notYet,
+    note := "The cell fixes only cell/tick = c; its size needs ħ and G (C53)." },
+  { id := "N5", evidence := .notYet, note := "Nothing yet." }
+]
+
+def theory : Theory := { name := "Root Composition", answers := answers }
+
+end RootCompositionCheck
+
+def main : IO UInt32 := RealityCheck.run RootCompositionCheck.theory

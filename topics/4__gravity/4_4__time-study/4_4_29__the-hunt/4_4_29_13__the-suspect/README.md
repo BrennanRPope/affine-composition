@@ -34,6 +34,8 @@
 
 ## What it doesn't do yet, and the test for each
 
+This table covers particles only. The full list of what any theory of everything has to match, from forces and gravity to cosmology and the numbers nature picked, is now [Reality Check](../../../../../docs/REALITY-CHECK.md) (Dec 2, 2026), with this theory's answer for each target.
+
 | Gap | What we have | The test that settles it |
 |---|---|---|
 | Colour as three states | in 2D the odd strand's row points any way (4.4.29.11) | **3D quark**: does the row lock to one of three helix strands? |
