@@ -4,6 +4,9 @@ PASS M2: pushed toward each other from 60 cells apart, the +1 moves {0.2: 1.0, 0
 PASS G1: with no loss the net holds 7150 to 7500 kept turns throughout, made and unmade, and its motion stays at 1.46 to 1.52
 PASS G2: light loss ends with 20 kept turns, frozen from t = 320 on, against 114 for sync alone
 PASS G3: heavy loss freezes with 104, within 9% of sync alone
+PASS F1: with no loss the step keeps the total cost to 2e-05 on a calm net and 1e-03 with particles, and halving the step cuts that four times: a step-size wobble, not a leak
+PASS F2: counting particles changes nothing, and a pushed run reversed comes home to cell 82 with turns off by 1e-14: nothing was lost
+PASS F3: the push leaves as ripples: the share of motion near the particles falls from 45% to 0.1% by t = 40
 PASS L1: theta_next = theta + (theta - theta_prev) + dt²·pull reproduces the momentum run to 3e-11
 
-7 of 7 pass
+10 of 10 pass

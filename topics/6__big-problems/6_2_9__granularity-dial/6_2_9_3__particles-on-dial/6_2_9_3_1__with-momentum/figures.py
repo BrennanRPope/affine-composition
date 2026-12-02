@@ -60,3 +60,25 @@ a.set_title('(d) the motion the net keeps: without loss it never cools', fontsiz
 a.legend(fontsize=8)
 fig.tight_layout()
 fig.savefig('figures/1-momentum.png', dpi=110)
+
+# Friction check (Dec 2): friction.py -> friction_results.json -> figures/2-friction.png
+Fr = json.load(open('friction_results.json'))
+fig, ax = plt.subplots(1, 2, figsize=(12, 4.4))
+fw = Fr['push']; bw = Fr['reverse']['trace']
+tf = [r[0] for r in fw]; tb = [150 + r[0] for r in bw]
+a = ax[0]
+a.plot(tf, [r[1] for r in fw], 'k-o', ms=4, label='forward, no loss')
+a.plot(tb, [r[1] for r in bw], '-o', c='#1f77b4', ms=4, label='every rate flipped, run back')
+a.axvline(150, c='gray', ls=':')
+a.set_xlabel('time'); a.set_ylabel('cell of the pushed +1')
+a.set_title('(a) a push carries the +1 three cells, ripples back round the box add two;\nrun backwards, it walks home to the same cell (error 1e-14)', fontsize=10)
+a.legend(fontsize=8)
+a = ax[1]
+a.semilogy(tf, [r[2] for r in fw], 'k-o', ms=4, label='forward')
+a.semilogy(tb, [r[2] for r in bw], '-o', c='#1f77b4', ms=4, label='backward')
+a.axvline(150, c='gray', ls=':')
+a.set_xlabel('time'); a.set_ylabel('share of all motion within 8 cells of a particle')
+a.set_title('(b) the push leaves as ripples (45% near the particles, then under 1%),\nand flipped, the ripples come back and push it home', fontsize=10)
+a.legend(fontsize=8)
+fig.tight_layout()
+fig.savefig('figures/2-friction.png', dpi=110)

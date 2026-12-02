@@ -57,6 +57,19 @@ nh = mean('0.2', 'n', TS[-1])
 check('G3', abs(nh / sync_end - 1) < 0.2 and mean('0.2', 'n', TS[-1]) == mean('0.2', 'n', '640'),
       f"heavy loss freezes with {nh:.0f}, within {abs(nh / sync_end - 1):.0%} of sync alone")
 
+# F1 to F3 friction check (Dec 2; friction.py -> friction_results.json): no hidden loss in the code
+F = json.load(open('friction_results.json'))
+check('F1', F['clean']['max_rel_drift'] < 1e-4 and F['pair20']['max_rel_drift'] < 3e-3
+      and 3 < F['pair20']['max_rel_drift'] / F['pair20_half_step']['max_rel_drift'] < 5,
+      f"with no loss the step keeps the total cost to {F['clean']['max_rel_drift']:.0e} on a calm net and "
+      f"{F['pair20']['max_rel_drift']:.0e} with particles, and halving the step cuts that four times: a step-size wobble, not a leak")
+check('F2', F['count_read_only'] and F['reverse']['max_theta_error'] < 1e-10 and F['reverse']['end_x'] == F['reverse']['start_x'],
+      f"counting particles changes nothing, and a pushed run reversed comes home to cell {F['reverse']['end_x']:.0f} "
+      f"with turns off by {F['reverse']['max_theta_error']:.0e}: nothing was lost")
+near = [r[2] for r in F['push']]
+check('F3', near[0] > 0.3 and min(near[:5]) < 0.01,
+      f"the push leaves as ripples: the share of motion near the particles falls from {near[0]:.0%} to {min(near[:5]):.1%} by t = 40")
+
 # L1 live: momentum is the log reading its last two steps
 rng = np.random.default_rng(0)
 th0 = rng.uniform(-3, 3, (32, 32))

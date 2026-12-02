@@ -623,6 +623,21 @@ just was saying maybe"** (Dec 2, after 6.2.9.3).
   larger x left open, untested.
 - *Known:* vortex mass and radiation on lattices; annealing; Verlet's step. The log-memory reading is ours.
 
+**The friction hunch: "Let's check the friction hunch."** (Dec 2, 03:16; on the call just before, recorded as context:
+"The particles freezing really disturbed me.")
+- *Context:* the momentum runs had frozen once their motion faded. His hunch, as relayed: with one entry the sync rule
+  averages and runs down by design, but with two (momentum) it should ripple like a wave and keep moving, so the freeze
+  might be friction hiding in the code.
+- *Tried:* [6.2.9.3.1, "Is it friction?"](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md):
+  read the step for any damping; tracked the total cost step by step with no loss, with and without particles; checked
+  that counting particles changes nothing; ran a pushed particle forward, flipped every rate and ran it back.
+- *Came out:* **half right.** No hidden friction: with no loss the cost holds to a step-size wobble and the reversed run
+  comes home to 1 part in 10¹⁴. But the motion goes into ripples, not into the particle: a push sheds 99.9% of its motion
+  as ripples within 40 time units. The freeze is the grid's bumps and that wake. It points to a new question: what would
+  make particles many cells wide, where the bumps fade (claim C78).
+- *Known:* radiation and pinning of particles on lattices (Peyrard and Kruskal 1984); leapfrog reversibility. The
+  measured numbers on this net are ours.
+
 **Testing the edges of the no-signalling rule: "it feels like we'd still be able to ... send the information ... back
 ... a short time ... while ... things are still being worked out ... as a probability"; "there may be some traces of what
 reality will be"; "maybe there's a real way that the fabric is leaning".**

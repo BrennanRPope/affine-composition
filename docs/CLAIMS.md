@@ -173,7 +173,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
 | C57 | checked result | 1 | ready | reframing | Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve … | C48 |
 | C75 | checked result | 2 | ready | reframing, bound | Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− pair more than about 12 cells … | C48 |
-| C78 | checked result | 2 | ready | reframing, bound | Momentum added to the clock net's sync does not unstick its kept turns: a stuck pair at rest stays stuck, a released … | C75 |
+| C78 | checked result | 2 | ready | reframing, bound | Momentum on the clock net's sync, with no hidden loss (a lossless run reverses exactly), does not unstick its kept … | C75 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -257,7 +257,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
             C57 [checked result, reframing] Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on …
             C75 [checked result, reframing, bound] Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− …
-                C78 [checked result, reframing, bound] Momentum added to the clock net's sync does not unstick its kept turns: a stuck pair at …
+                C78 [checked result, reframing, bound] Momentum on the clock net's sync, with no hidden loss (a lossless run reverses exactly), …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -1023,13 +1023,13 @@ With the flagged exponential clock a record is held, not destroyed (out after ~2
 
 ### C78 · checked result · reframing · bound
 
-Momentum added to the clock net's sync does not unstick its kept turns: a stuck pair at rest stays stuck, a released pair's reach grows only from 11 to 18 cells, and particles travel far only while the net holds motion; with no loss it boils, with light loss it anneals to 20 kept turns (sync alone 114) and still freezes.
+Momentum on the clock net's sync, with no hidden loss (a lossless run reverses exactly), does not unstick its kept turns: a stuck pair stays stuck, a released pair's reach grows only from 11 to 18 cells, a push leaves as ripples, and lossy nets anneal (20 kept turns against 114 for sync alone) and still freeze.
 
 - **Page:** [6.2.9.3.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md) With momentum: particles move only while the net is warm (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/checks.py) (CI)
 - **Importance 2 (unifies):** Base 2 (a sharp edge on a candidate addition to the axioms: momentum alone does not give particles free motion on the grain; bounds stop at 2). *Hinges on:* Would matter more if the log reading two entries is derived from the operation, or if a steady source of motion is found that lets particles move freely at a set rate.
 - **Uses:** C75
-- **Sources and notes:** Verlet 1967; Eckern and Schmid 1989 (vortex mass); van der Zant et al. 1991 (vortex motion in Josephson arrays); Kirkpatrick, Gelatt and Vecchi 1983 (annealing)
+- **Sources and notes:** Verlet 1967; Eckern and Schmid 1989 (vortex mass); van der Zant et al. 1991 (vortex motion in Josephson arrays); Kirkpatrick, Gelatt and Vecchi 1983 (annealing); Peyrard and Kruskal 1984 (lattice radiation)
 
 ### C72 · checked result · reframing
 

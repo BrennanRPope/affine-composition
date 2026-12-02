@@ -11,7 +11,7 @@
 Asked for by Brennan (Dec 2, after 6.2.9.3 found that sync alone sticks particles to the grain): "Add momentum". Then:
 "this may be another thing we need to add to the axioms", and "before you just add it, I just was saying maybe."
 
-Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **7 of 7 pass** in under a second (they
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **10 of 10 pass** in under a second (they
 read the saved runs, plus one live check). Runs: [`runs.py`](runs.py) → [`runs_results.json`](runs_results.json), about
 8 minutes on four cores. Pictures: [`figures.py`](figures.py) → [`figures/`](figures/). Tools:
 [`momentum.py`](momentum.py), on top of 6.2.9.3's [`particles.py`](../particles.py).
@@ -43,6 +43,44 @@ particles plain sync leaves, and then freezes all the same.**
 So the floor found on 6.2.9.3 is not lifted by momentum, only moved. Particles go far only while the net carries enough
 motion to shake them over the grain, and that motion has to come from somewhere and fade slowly. Once it fades, every
 version freezes with its particles stuck.
+
+## Is it friction? (Dec 2)
+
+Brennan, Dec 2: "Let's check the friction hunch." (On the call before it: "The particles freezing really disturbed
+me.") The hunch: with x = 1 the sync rule averages, so it runs down by design; with x = 2 (momentum, axiom 5) it should
+ripple like a wave and keep moving, so the freeze might be friction hiding in the code.
+
+**There is no hidden friction. With no loss the code keeps every bit of motion and runs backwards exactly. What stops a
+particle is the grid itself: moving, it shakes off ripples as it crosses each cell, the way a boat leaves a wake; at rest,
+it sits in a dip between cells.** Checked in four steps ([`friction.py`](friction.py) →
+[`friction_output.txt`](friction_output.txt), about a minute; checks F1 to F3):
+
+1. **The code.** The only loss is γ, written in on purpose and applied as e^(−γΔt/2) on each half kick. There is no cap
+   on rates, no clipping, no rounding, and no first-order step mixed in; the turns are not even wrapped during a run.
+   Points 1 to 3 above (the stuck pair, the released pairs, the pushes) were all run with γ = 0. The freezing in point 5
+   is the loss we chose; with γ = 0 (point 4) the net never freezes, it boils.
+2. **The cost, step by step, with no loss.** A calm net with long smooth waves keeps its total cost to 2 parts in 10⁵,
+   a released pair 20 cells apart to 1 part in 10³, a random start to 2 in 10³. Halving the step cuts that four times,
+   so it is the step's usual wobble around the true value, not a leak (F1). The pair 20 apart still does not meet.
+3. **Counting particles** reads the turns and changes nothing (F2).
+4. **Running it backwards (figure 2).** A +1 pushed from 60 cells at 0.8 moves 3 cells, and the share of all motion
+   within 8 cells of the particles falls from 45% to 0.1% by t = 40: the push leaves as ripples (F3). Near t = 110 the
+   ripples come back round the closed box and nudge it two more cells. Then every rate is flipped and the net run back
+   for the same time: every turn returns to its start to 1 part in 10¹⁴, and the +1 walks home to cell 82 (F2). The
+   motion was never destroyed, only handed to the ripples; run backwards, the ripples gather and push the particle home.
+   Since nothing leaked, there was no lossy step to replace with a reversible one: the code already is reversible.
+
+![Friction check: the pushed particle forward and backward, and the share of motion near it](figures/2-friction.png)
+
+So the hunch is half right. Momentum does keep everything moving, but as ripples spread over the net, not as the
+particle's own motion. In this closed box the ripples stay, which is why the lossless net boils (point 4); in an open
+world they would leave, and the net would cool by radiating, much as the lossy runs do. The freeze is the grid's bumps
+(the Peierls–Nabarro barrier) plus that radiation, both known for particles on lattices (Peyrard and Kruskal 1984 for
+kinks; Eckern and Schmid 1989 for vortices). On this net a particle's core is about one cell wide, so it always feels the
+grid. **A lead, untested here:** for kinks, the barrier and the radiation both fall off exponentially as the particle
+spans more cells (Ishimori and Munakata 1982; Peyrard and Kruskal 1984), so a particle many cells wide glides almost
+freely. Nothing in the clock net sets a particle's width; what in the axioms would make particles many cells wide is the
+open question this check leaves.
 
 ## Can momentum come out of what is already there?
 
@@ -82,7 +120,8 @@ dial would serve all three. Here it helps particles only with a small loss, not 
   left particles stuck, not derived from the operation; the loss γ was set by hand to three values (0, 0.02, 0.2).
 - **Against:** particles that travel on the net, as real ones do.
 - **Where it broke:** a stuck pair stays stuck, the reach grows only to 18 cells, and every lossy net still freezes once
-  its motion fades; with no loss it boils instead.
+  its motion fades; with no loss it boils instead. Not from friction in the code: with no loss the run keeps its cost
+  and reverses exactly (Dec 2 check).
 
 ## Assumptions
 
@@ -92,6 +131,8 @@ dial would serve all three. Here it helps particles only with a small loss, not 
 - Loss is a plain drag on each rate. Three losses, four random starts each; one lone pair per test distance; six push
   speeds, one geometry, and the push is a first-order moving field, not an exact moving particle. The pushed run's
   second jump near t = 110 is waves coming back round the periodic box.
+- The friction check uses the same step with γ = 0, one push (60 cells, speed 0.8), one released pair (20 cells) and one
+  random start; "near the particles" means within 8 cells.
 - "Never meets" for released pairs means not by t = 1500. All results are numerical. Nothing here is proved in Lean.
 
 ## Known vs new
@@ -101,6 +142,9 @@ dial would serve all three. Here it helps particles only with a small loss, not 
 | Underdamped lattice vortices have mass, radiate when they move over the lattice, and need driving or heat to cross its barrier | known (Eckern and Schmid 1989; van der Zant et al. 1991 on vortex motion in Josephson arrays) |
 | A conservative lattice field from a random start stays hot, above the vortex-unbinding temperature | known (Kosterlitz and Thouless 1973; equipartition) |
 | Slow cooling (annealing) removes more defects than a fast quench | known (Kirkpatrick, Gelatt and Vecchi 1983 for annealing in general) |
+| A particle moving over a lattice radiates ripples and is held by the lattice's bumps; both fall off exponentially as the particle spans more cells (for kinks) | known (Ishimori and Munakata 1982; Peyrard and Kruskal 1984) |
+| The lossless leapfrog step is time-reversible and keeps the cost to a wobble of order Δt² | known (Verlet 1967; Hairer, Lubich and Wanner 2003) |
+| The clock net's freeze is not friction in the code: with no loss a pushed run reverses to 10⁻¹⁴, and the push's motion leaves as ripples | ours, measured |
 | Verlet's step is θ_next = 2θ − θ_prev + Δt²·force | known (Verlet 1967) |
 | Momentum alone leaves the clock net's stuck pairs stuck; it stretches a released pair's reach only from 11 to 18 cells | ours, measured |
 | With light loss the net ends with 20 kept turns against 114 for sync alone, and still freezes | ours, measured |
@@ -110,16 +154,19 @@ dial would serve all three. Here it helps particles only with a small loss, not 
 
 - Axiom 5 (the log reads its last x entries) is flagged: derive why x = 2, so the flag can come off. What x = 3 or more
   would add is untested.
+- What in the axioms would make a particle many cells wide, so the grid's bumps and wake fade (Dec 2 friction check).
 - A steady source of motion (a jiggle that does not fade) and whether particles then move freely at a set rate.
 - Exact moving particles (a solved travelling profile) instead of first-order pushes; and 3D.
 
 ## Files
 
 - `momentum.py`: the momentum rule (leapfrog with loss), the settle, the push, the meet test, the log-memory form.
-- `runs.py` → `runs_results.json`; `checks.py` → `checks_output.txt`; `figures.py` → `figures/1-momentum.png`.
+- `runs.py` → `runs_results.json`; `checks.py` → `checks_output.txt`; `figures.py` → `figures/1-momentum.png` and `figures/2-friction.png`.
+- `friction.py` → `friction_results.json`, `friction_output.txt`: the friction check (no loss, cost kept, run reversed).
 
 ## Sources
 
 Verlet, L. (1967) Phys. Rev. 159, 98; Eckern, U. and Schmid, A. (1989) Phys. Rev. B 39, 6441; van der Zant, H. S. J.,
 Fritschy, F. C., Orlando, T. P. and Mooij, J. E. (1991) Phys. Rev. Lett. 66, 2531; Kosterlitz, J. M. and Thouless, D. J.
-(1973) J. Phys. C 6, 1181; Kirkpatrick, S., Gelatt, C. D. and Vecchi, M. P. (1983) Science 220, 671.
+(1973) J. Phys. C 6, 1181; Ishimori, Y. and Munakata, T. (1982) J. Phys. Soc. Jpn. 51, 3367; Peyrard, M. and Kruskal,
+M. D. (1984) Physica D 14, 88; Hairer, E., Lubich, C. and Wanner, G. (2003) Acta Numerica 12, 399; Kirkpatrick, S., Gelatt, C. D. and Vecchi, M. P. (1983) Science 220, 671.
