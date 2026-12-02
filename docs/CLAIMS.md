@@ -83,7 +83,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C07 | theorem | 2 | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
 | C08 | theorem | 1 | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
 | C23 | checked result | 3 | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
-| C99 | checked result | 2 | ready | reframing, bound | Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain, and the patches 4 … | C75, C78, C82 |
+| C99 | checked result | 2 | ready | reframing, bound | Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain (square, cubic or … | C75, C78, C82 |
 
 ### 1 · [Dials](../topics/1__dials/)
 
@@ -1289,7 +1289,7 @@ With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting be
 
 ### C99 · checked result · reframing · bound
 
-Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain, and the patches 4 and 5 don't lift the freezing; the only knock-outs that free a far pair cost long-range gravity (a shared clock screens the pull past 1/√h cells) or the particles themselves (real or quaternion values leave no kept turn).
+Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain (square, cubic or random 3D alike), and the patches 4 and 5 don't lift the freezing; the only knock-outs that free a far pair cost long-range gravity (a shared clock screens the pull past 1/√h cells) or the particles themselves (real or quaternion values leave no kept turn).
 
 - **Page:** [0.8-O](../topics/0__trunk/0_8__knock-out/README.md) Knock out the axioms one at a time: what freezes the particles, and what each result needs (write-up ready)
 - **Checks:** [`topics/0__trunk/0_8__knock-out/checks.py`](../topics/0__trunk/0_8__knock-out/checks.py) (by hand)

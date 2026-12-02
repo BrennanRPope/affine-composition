@@ -54,4 +54,17 @@ off = np.sqrt((s[..., 2:] ** 2).sum(-1)).max()
 check('L2 quaternion values: the cores leave the complex plane by t = 10', off > 0.5, f'largest off-plane part {off:.2f}')
 # live: a close pair still meets with every axiom in
 check('L3 a pair 6 cells apart meets with every axiom in', K.run(('base', 0.0, 6))['outcome'] == 'meets', '')
+# part 2: the same pair as two lines in 3D, on the cubic grid and on two random (Delaunay) nets
+N = json.loads(Path(__file__).with_name('nets3d_results.json').read_text())
+net = lambda nm: {r['r0']: r['outcome'] for r in N['runs'] if r['net'] == nm}
+cub, d0, d1 = net('cubic'), net('delaunay0'), net('delaunay1')
+check('N1 cubic 3D grid: lines meet up to 10 cells apart and are stuck from 12',
+      all(cub[d] == 'meets' for d in (6, 8, 10)) and all(cub[d] == 'stuck' for d in (12, 14, 16, 20, 24)), '')
+check('N2 random 3D nets: still stuck from 14 cells on both draws (12 splits: one stuck, one meets)',
+      all(o[d] == 'meets' for o in (d0, d1) for d in (6, 8, 10)) and all(o[d] == 'stuck' for o in (d0, d1) for d in (14, 16, 20, 24)),
+      'the random net moves the floor by at most one step; it does not free the pair')
+deg = {r['net']: r['mean_degree'] for r in N['runs']}
+check('N3 the random nets have about 15.5 links per point, the cubic grid 6',
+      abs(deg['cubic'] - 6) < 1e-9 and all(15 < deg[k] < 16 for k in ('delaunay0', 'delaunay1')),
+      ', '.join(f'{k} {v:.2f}' for k, v in deg.items()))
 print(f'{ok} of {total} pass')

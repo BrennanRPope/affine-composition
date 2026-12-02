@@ -35,8 +35,11 @@ memory) leaves it frozen. The only knock-outs that unfreeze a far pair cost some
    60 time units at every distance. Either way there are no lasting particles, and the derivation of complex values
    (C82), and with it the 1 + 3 of spacetime, breaks.
 3. **No sync (axiom 3 out) freezes everything**, even a pair 4 cells apart: nothing pulls.
-4. **The patches don't touch it.** Axiom 4's threads aren't used by the net at all. Axiom 5 at x = 2 was tested in
+4. **The patches don't touch it.** Axiom 4's threads aren't used by the net at all (axiom 4 was retired later the same
+   day, 19:36, as following from axioms 6 and 7, C98; that changes nothing here). Axiom 5 at x = 2 was tested in
    6.2.9.3.1 (C78): reach 11 → 18 cells, and stuck pairs stay stuck.
+5. **It isn't the square grid.** On a random 3D net the pair, now two lines, sticks at the same distance (part 2,
+   figure 4): they crawl a few cells closer, then snag on the randomness instead of the rows.
 
 **What it tells us:** the same axioms that give the long-range pull (own clocks plus sync) and the particles themselves (complex values) are what pin the particles to the grain. So the cure can't be to drop an axiom. A page pushed the same afternoon, [4.4.29.33.3](../../4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/README.md), shows the other route: the freeze needs a cold net, and the axioms as now read (a lossless log) keep the net warm, where kept turns are made and unmade and never freeze, but none lasts. Put together, the question moves from "why do particles freeze?" to "what makes a kept turn last?", and no single axiom removed answers it.
 
@@ -106,6 +109,35 @@ would be a much bigger job, so for the rest I read off what each derivation uses
 *Figure 3. What each key result needs. Dark: the result uses the axiom. Green: only through three space dimensions.
 Gold: could stand in for axiom 4, if 3.3.3.2 (C98) holds. Light: not used. Every row but the last is read from the derivation, not rerun.*
 
+## Part 2: is it the square grid? (Dec 2, 2026)
+
+**No. A random 3D net pins the pair at the same distance.** Brennan asked for this run after part 1: the square grid's
+bump (figure 1) is a lattice effect, and 4.4.29.34.2.1 had already found the cubic grid fooling us once, so the test
+was whether a net with no rows and columns lets the pair through.
+
+The pair here is the 3D form of C75's: two straight kept-turn lines along z, one turning each way, in a periodic box
+64 × 64 × 4 at one clock per unit volume, every axiom in, sync only. Two nets: the simple cubic grid (6 links each,
+the control) and two random draws of points joined by their Delaunay triangulation (about 15.5 links each, no knob,
+the same net as 4.4.29.34.2.1). Script [`nets3d.py`](nets3d.py), saved runs in `nets3d_results.json`, about 5 minutes
+on four cores.
+
+- **Cubic grid:** the lines meet when started 10 cells apart or closer, and are stuck from 12. That is C75's floor
+  again, as it should be: lines along z on a cubic grid are the square grid stacked.
+- **Random nets:** the same. Both draws meet up to 10 and are stuck from 14; at 12, one draw meets and one sticks.
+- **What changes is how they stick (figure 4b).** On the cubic grid the stuck lines barely move. On the random nets they
+  crawl a few cells closer first (16 → 9 to 11) and then snag on a spot where the random links happen to make a trap.
+  So the grain still pins them; randomness only moves where.
+
+![Left: a grid of outcomes, rows cubic grid and two random 3D nets, columns starting distance 6 to 24 cells. All three meet at 6, 8 and 10 and are stuck from 14; at 12 the cubic grid and the first random net are stuck and the second meets. Right: distance between the lines at the end against the starting distance. The cubic grid's stuck lines end almost where they started; the random nets' lines end a few cells closer, then stop.](figures/4-random-3d-net.png)
+
+*Figure 4. The frozen pair as two lines in 3D. Green: the lines meet. Red: stuck (the cost falls by less than 10⁻⁶
+over 100 time units). Right: where the stuck lines end up, read from the peaks of the cost along the pair's row.*
+
+**What it tells us:** the freezing is not a quirk of the square grid. Any grain of discrete clocks pins a kept turn
+that is pulled weakly from far away, whether the grain is regular (the Peierls–Nabarro bump) or random (disorder
+pinning, as in vortex glasses). This strengthens part 1's reading: the cure isn't a better net or a dropped axiom, it
+is whatever makes a kept turn last and move, which part 1 and 4.4.29.33.3 left open.
+
 ## What it means
 
 - **Kept as a bound:** within the axioms as they stand, no single knock-out unfreezes the particles without also
@@ -113,8 +145,7 @@ Gold: could stand in for axiom 4, if 3.3.3.2 (C98) holds. Light: not used. Every
   is a fact about the core, and its fix has to be an addition or a setting, not a removal.
 - **Not a reason to bring back a shared clock.** Even the weakest shared pull tried (h = 0.001, gravity screened past
   32 cells) moved the floor by only one cell.
-- **Next tests:** the same pair on a random 3D net (the square lattice's bump is what pins it; a random net pins
-  differently, and 4.4.29.34.2.1 found that the cubic grid had fooled us once already). Heat is covered by
+- **Next tests:** the random 3D net is done (part 2): it pins the pair at the same distance. Heat is covered by
   4.4.29.33.3: warm nets don't freeze, but no kept turn lasts there either, so the next knock-out worth running is on
   what makes a turn last, not on what frees it.
 
@@ -133,6 +164,11 @@ Gold: could stand in for axiom 4, if 3.3.3.2 (C98) holds. Light: not used. Every
   forms, under a fifth of any pair's cost here); "stuck" when the cost drops less than 10⁻⁹ over 2000 steps; runs end
   at t = 4000.
 - The screening range 1/√h is the linearised mass of a pull toward one zero, a standard result, not measured here.
+- Part 2: a periodic box 64 × 64 × 4 (lines only 4 cells long, so they can't bend much; longer, bendier lines were not
+  run); one clock per unit volume; update θᵢ += dt·Σⱼ sin(θⱼ − θᵢ) with dt = 0.4 over the largest number of links, so
+  each net runs at its own stable step; "meets" when the cost falls below 5% of its start, "stuck" when it falls by less
+  than 10⁻⁶ over 100 time units, runs end at t = 3000. Two random draws only. The 64-cell box puts the far pairs (20
+  and 24 cells) close to their periodic copies, so those two columns lean on the box as well as the net.
 - Figure 3's rows other than the freezing are read from their pages and claims, not rerun. All results are numerical;
   nothing here is proved in Lean.
 
@@ -144,6 +180,8 @@ Gold: could stand in for axiom 4, if 3.3.3.2 (C98) holds. Light: not used. Every
 | An XY field pulled toward one value (a symmetry-breaking field) binds a vortex pair with a string of constant tension | known (José, Kadanoff, Kirkpatrick and Nelson 1977) |
 | A pull toward one value gives the phase waves a mass, so pulls carried by them are screened (Yukawa) | known (any field theory text; 4.4.29.18's Z1 found it here) |
 | A real-valued field has no vortices; an O(3) or O(4) field's vortices unwind in 2D (escape into the extra directions) | known (Mermin 1979, the topological classification of defects; π₁ of a circle is the integers, of a 3-sphere nothing) |
+| Disorder pins vortex lines too (random pinning, vortex glass) | known (Larkin and Ovchinnikov 1979; Fisher, Fisher and Huse 1991) |
+| On a random 3D net (Delaunay) the frozen pair sticks at the same distance as on the cubic grid, after crawling a few cells | ours, measured (part 2) |
 | Within these axioms the freezing needs axioms 2, 3, 6 and 7, and the patches 4 and 5 don't lift it | ours, measured |
 | Every single knock-out that lifts it costs long-range gravity or the particles themselves | ours, the reading of the runs plus 4.4.29.18 and C82 |
 | The map of which key results use which axioms (figure 3) | ours, read from the derivations |
@@ -153,9 +191,14 @@ Gold: could stand in for axiom 4, if 3.3.3.2 (C98) holds. Light: not used. Every
 [`checks_output.txt`](checks_output.txt): B1 baseline reproduces C75, B2 the vector form agrees, A3 no sync freezes
 everything, A67 real and quaternion pairs all come undone, A2 the shared clock's reach (11 → 12, 16, 24) and its
 screening range at h = 0.01, and three live runs (L1 real turns gone by t = 1, L2 quaternion cores leave the plane, L3
-a 6-cell pair meets with every axiom in). Run with `python3 tools/run_checks.py topics/0__trunk/0_8__knock-out/checks.py`.
+a 6-cell pair meets with every axiom in). Part 2: N1 the cubic 3D grid's floor (meets to 10, stuck from 12), N2 both
+random nets still stuck from 14, N3 their link counts. Run with `python3 tools/run_checks.py topics/0__trunk/0_8__knock-out/checks.py`.
 
 ## Sources
+
+- Larkin, A. I. and Ovchinnikov, Yu. N. (1979). Pinning in type II superconductors. *J. Low Temp. Phys.* 34, 409–428.
+- Fisher, D. S., Fisher, M. P. A. and Huse, D. A. (1991). Thermal fluctuations, quenched disorder, phase transitions,
+  and transport in type-II superconductors. *Phys. Rev. B* 43, 130–159.
 
 - Lobb, C. J., Abraham, D. W. and Tinkham, M. (1983). Theoretical interpretation of resistive transition data from
   arrays of superconducting weak links. *Physical Review B* 27, 150.

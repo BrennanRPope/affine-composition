@@ -1,0 +1,27 @@
+cubic      r0=  6 deg=6.0  meets  t=100.07  cost 92.4 -> 0.5
+delaunay0  r0=  6 deg=15.5  meets  t=100.0  cost 391.4 -> 0.0
+delaunay1  r0=  6 deg=15.5  meets  t=100.0  cost 395.8 -> 0.0
+cubic      r0=  8 deg=6.0  meets  t=100.07  cost 108.7 -> 1.2
+delaunay0  r0=  8 deg=15.5  meets  t=100.0  cost 485.4 -> 0.0
+delaunay1  r0=  8 deg=15.5  meets  t=100.0  cost 465.2 -> 0.0
+cubic      r0= 10 deg=6.0  meets  t=100.07  cost 125.4 -> 4.5
+delaunay0  r0= 10 deg=15.5  meets  t=100.0  cost 578.3 -> 0.0
+delaunay1  r0= 10 deg=15.5  meets  t=100.0  cost 554.5 -> 0.0
+cubic      r0= 12 deg=6.0  stuck  t=900.33  cost 143.2 -> 95.8
+delaunay0  r0= 12 deg=15.5  stuck  t=400.04  cost 659.2 -> 342.1
+delaunay1  r0= 12 deg=15.5  meets  t=100.0  cost 649.8 -> 0.1
+cubic      r0= 14 deg=6.0  stuck  t=900.33  cost 162.3 -> 100.3
+delaunay0  r0= 14 deg=15.5  stuck  t=400.04  cost 754.0 -> 345.2
+delaunay1  r0= 14 deg=15.5  stuck  t=400.04  cost 764.0 -> 358.1
+cubic      r0= 16 deg=6.0  stuck  t=900.33  cost 182.5 -> 104.3
+delaunay0  r0= 16 deg=15.5  stuck  t=500.05  cost 868.4 -> 352.1
+delaunay1  r0= 16 deg=15.5  stuck  t=400.04  cost 869.4 -> 358.1
+cubic      r0= 20 deg=6.0  stuck  t=900.33  cost 226.0 -> 111.2
+delaunay0  r0= 20 deg=15.5  stuck  t=400.04  cost 1063.1 -> 424.9
+delaunay1  r0= 20 deg=15.5  stuck  t=400.04  cost 1079.8 -> 406.4
+cubic      r0= 24 deg=6.0  stuck  t=900.33  cost 272.5 -> 117.3
+delaunay0  r0= 24 deg=15.5  stuck  t=400.04  cost 1291.2 -> 432.6
+delaunay1  r0= 24 deg=15.5  stuck  t=400.04  cost 1283.5 -> 456.6
+seconds 286.5
+
+[exited with code 0]

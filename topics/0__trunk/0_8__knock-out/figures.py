@@ -121,6 +121,44 @@ def fig3():
     fig.savefig(OUT / '3-what-needs-what.png', dpi=130)
 
 
+def gap(run):
+    """Distance between the two line cores at the end, from the cost profile along the pair's row."""
+    p = np.array(run['profile'])
+    pk = [i for i in range(1, len(p) - 1) if p[i] > p[i - 1] and p[i] >= p[i + 1] and p[i] > 0.3 * p.max()]
+    return pk[-1] - pk[0] if len(pk) > 1 else 0
+
+
+def fig4():
+    N = json.loads((HERE / 'nets3d_results.json').read_text())
+    nets = [('cubic', 'Cubic 3D grid (6 links)'), ('delaunay0', 'Random 3D net, draw 1 (15.5 links)'),
+            ('delaunay1', 'Random 3D net, draw 2 (15.5 links)')]
+    D = N['distances']
+    fig, (a, b) = plt.subplots(1, 2, figsize=(12, 3.6), gridspec_kw={'width_ratios': [1.25, 1]})
+    for y, (nm, label) in enumerate(nets):
+        for x, d in enumerate(D):
+            r = next(q for q in N['runs'] if q['net'] == nm and q['r0'] == d)
+            a.add_patch(Rectangle((x, -y - 1), 0.95, 0.9, color=COL[r['outcome']]))
+            a.text(x + 0.47, -y - 0.55, 'meets' if r['outcome'] == 'meets' else 'stuck', ha='center', va='center',
+                   fontsize=7, color='white')
+        a.text(-0.15, -y - 0.55, label, ha='right', va='center', fontsize=9)
+    for x, d in enumerate(D):
+        a.text(x + 0.47, 0.2, str(d), ha='center', fontsize=8)
+    a.text(len(D) / 2, 0.75, 'starting distance between the two lines (cells)', ha='center', fontsize=8)
+    a.set_xlim(-0.1, len(D)); a.set_ylim(-3.2, 1.1); a.axis('off')
+    a.set_title('4a. The frozen pair as lines in 3D: meets or stuck', fontsize=10)
+    mk = {'cubic': ('s', '#264653'), 'delaunay0': ('o', '#e9c46a'), 'delaunay1': ('^', '#f4a261')}
+    for nm, label in nets:
+        rs = [q for q in N['runs'] if q['net'] == nm]
+        b.plot([q['r0'] for q in rs], [0 if q['outcome'] == 'meets' else gap(q) for q in rs], marker=mk[nm][0],
+               color=mk[nm][1], ls='-', label=label.split(' (')[0])
+    b.plot([0, 26], [0, 26], color='#adb5bd', ls=':', lw=1, label='did not move')
+    b.set_xlabel('starting distance (cells)'); b.set_ylabel('distance at the end (cells; 0 = met)')
+    b.set_xlim(4, 26); b.set_ylim(-1, 26); b.legend(fontsize=8, frameon=False)
+    b.set_title('4b. On the random nets the lines crawl a little closer, then snag', fontsize=10)
+    fig.tight_layout()
+    fig.savefig(OUT / '4-random-3d-net.png', dpi=130)
+
+
 if __name__ == '__main__':
-    fig1(); fig2(); fig3()
+    fig1(); fig2(); fig3(); fig4()
     print('wrote', sorted(p.name for p in OUT.glob('*.png')))
