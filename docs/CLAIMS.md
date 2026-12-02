@@ -154,7 +154,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C79 | checked result | 2 | ready | new, bound, **forced fit** | The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring about 15% low at GW250114's … | C74 |
 | C80 | checked result | 2 | ready | reframing | Whole-frame sync kept fair to relabelling at every order has Einstein's equation as its field equation, so empty space … | C69 |
 | C81 | checked result | 2 | ready | reframing, bound | Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness … | C10, C80 |
-| C82 | checked result | 2 | ready | reframing | Up to two readings (turns at a cell are multiplications by its values; two cells combine as a product), axioms 1 to 3 … | C01, C47, C70 |
+| C82 | checked result | 2 | ready | reframing | With flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two cells combine as a product), … | C01, C47, C70 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -314,7 +314,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
     C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
     C55 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
-    C82 [checked result, reframing] Up to two readings (turns at a cell are multiplications by its values; two cells combine …   (also uses C47, C70)
+    C82 [checked result, reframing] With flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two …   (also uses C47, C70)
 ```
 
 **Not hanging off the operation.** These are in the repo, but they don't use the operation, so the operation doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -1063,9 +1063,9 @@ Whole-frame sync kept fair to relabelling at every order has Einstein's equation
 
 ### C81 · checked result · reframing · bound
 
-Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness to turning each frame (no shared clock forces loop turns over a plain sync sum, which fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions follows from flagged axiom 6; fairness to sliding points in 4D stays borrowed.
+Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness to turning each frame (no shared clock forces loop turns over a plain sync sum, which fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions follows from complex values (C82); fairness to sliding points in 4D stays borrowed.
 
-- **Page:** [4.4.29.31-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/README.md) Lovelock's assumptions, one at a time: the axioms give a metric with one time direction, locality, and fairness to turning frames (no shared clock forces loop turns; a plain sync sum fails) and to renaming cells; smoothness and second order hold far above the cell; four dimensions follows from flagged axiom 6 (values are complex); fairness to sliding points smoothly in four dimensions stays borrowed, the hardest (write-up ready)
+- **Page:** [4.4.29.31-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/README.md) Lovelock's assumptions, one at a time: the axioms give a metric with one time direction, locality, and fairness to turning frames (no shared clock forces loop turns; a plain sync sum fails) and to renaming cells; smoothness and second order hold far above the cell; four dimensions follows from complex values (flagged axioms 6 and 7, C82); fairness to sliding points smoothly in four dimensions stays borrowed, the hardest (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (a sharp edge: names the one borrowed piece left between the axioms and Einstein's equation). *Hinges on:* Rises if fairness to sliding points in four dimensions is derived from the cells; the plain-sum miss stays either way.
 - **Uses:** C10, C80
@@ -1073,11 +1073,11 @@ Of Lovelock's conditions for Einstein's equation, the axioms give a metric with 
 
 ### C82 · checked result · reframing
 
-Up to two readings (turns at a cell are multiplications by its values; two cells combine as a product), axioms 1 to 3 pick the complex rung for axiom 6: octonions break the operation's grouping, and reals and quaternions can't hold the one quarter turn that energy as turning rate, each point's own zero and sync ask neighbouring cells to share; local tomography then comes out.
+With flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two cells combine as a product), axioms 1 to 3 pick complex values: octonions break the operation's grouping, and reals and quaternions can't hold the one quarter turn that energy as turning rate, each point's own zero and sync ask neighbouring cells to share; local tomography then comes out.
 
-- **Page:** [4.4.29.32-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md) Why complex: up to two readings, the other axioms pick axiom 6's rung; octonions break the operation's grouping (axiom 1), reals and quaternions can't hold the one quarter turn that the clock axioms and sync ask every cell to share; local tomography comes out (write-up ready)
+- **Page:** [4.4.29.32-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md) Why complex: with two readings (now flagged axioms 6 and 7), the other axioms pick complex values; octonions break the operation's grouping (axiom 1), reals and quaternions can't hold the one quarter turn that the clock axioms and sync ask every cell to share; local tomography comes out (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (unifies: one shared quarter turn backs both 3 + 1 and quantum's i, each rival rung thrown out by a different axiom). *Hinges on:* Rises to 3 if the two readings come from the axioms, so axiom 6 is derived outright.
+- **Importance 2 (unifies):** Base 2 (unifies: one shared quarter turn backs both 3 + 1 and quantum's i, each rival rung thrown out by a different axiom). *Hinges on:* Rises to 3 if flagged axioms 6 and 7 are derived, so complex values come from axioms 1 to 3 outright.
 - **Uses:** C01, C47, C70
 - **Sources and notes:** Frobenius 1878; Stueckelberg 1960; Adler 1995 (quaternionic composites); Wootters 1990, Hardy 2001, Masanes and Muller 2011 (local tomography); Baez 2012; Kugo and Townsend 1983; Renou et al. 2021 and the 2022 tests. Ours: the shared quarter turn read as the clock axioms plus sync, so local tomography is an output.
 

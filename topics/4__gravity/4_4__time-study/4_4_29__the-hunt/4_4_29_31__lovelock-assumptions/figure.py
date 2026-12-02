@@ -7,7 +7,7 @@ def clean(ax):
     for s in ['top', 'right']: ax.spines[s].set_visible(False)
 fig, axs = plt.subplots(2, 2, figsize=(16, 11.5))
 fig.suptitle("Lovelock's assumptions against the axioms: four are ours (metric and time sign, locality, two kinds of fairness); smoothness and second order hold\n"
-             "at scales much larger than a cell; four dimensions follows from flagged axiom 6; fairness to sliding points is the hard one", fontsize=13)
+             "at scales much larger than a cell; four dimensions follows from complex values (flagged axioms 6 and 7); fairness to sliding points is the hard one", fontsize=13)
 ax = axs[0, 0]; ax.axis('off'); ax.set_title('1. The scorecard', fontsize=11.5, loc='left')
 rows = [("A metric with one time direction", "ours: the frame is the metric; the operation's dial gives the time sign (C10, Lean)", G),
         ("Local", "ours: frames sync only with neighbours; long threads carry no sync (axioms 3, 4)", G),
@@ -15,7 +15,7 @@ rows = [("A metric with one time direction", "ours: the frame is the metric; the
         ("Fair to renaming cells", "ours: the log has neighbours, not coordinates", G),
         ("Smooth", "only at scales much larger than a cell", B),
         ("At most second derivatives", "only at scales much larger than a cell (corrections ~ h^2)", B),
-        ("Four dimensions", "follows from flagged axiom 6: values are complex, so 2x2 Hermitian values give 1 + 3 (0.4.4)", Gy),
+        ("Four dimensions", "follows from complex values (flagged axioms 6 and 7, C82): 2x2 Hermitian values give 1 + 3 (0.4.4)", Gy),
         ("Fair to sliding points smoothly", "exact in 2D and for flat space; on a 4D lattice only approximate (borrowed)", O),
         ("Conserved source", "follows once the cost is fair (Bianchi identity, check L4)", O)]
 for i, (a, b, c) in enumerate(rows):

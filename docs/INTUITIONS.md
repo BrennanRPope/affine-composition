@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**Complex numbers don't read like an axiom (05:48): "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place of that axiom the 2 things we found that would make it fall right out."**
+- *Context:* the derivation (4.4.29.32) had just shown that axioms 1 to 3 pick complex values once two readings are granted. *(guess)* A statement about which numbers to use felt like a conclusion, while the two readings say how cells turn and combine, which is the kind of thing an axiom says.
+- *Tried:* "values are complex" left the axioms; the two readings went in as flagged axioms 6 and 7; complex values became a core result checked numerically (C82).
+- *Came out:* **adopted, both flagged.** The axioms now say how cells act, and the number system follows.
+- *Known:* the readings are standard in reconstructions of quantum theory (composition by tensor product; Hardy 2001; Masanes and Müller 2011); putting them in place of a number-system axiom here is ours.
+
 **Holding complex numbers as a flagged axiom (05:23): "What about holding complex numbers as an flagged axiom?"**
 - *Context:* the Lovelock page (4.4.29.31) had just sorted the conditions behind Einstein's equation and left four
   dimensions as a bare count written into axiom 2. *(guess)* He saw that the complex numbers already sat under two

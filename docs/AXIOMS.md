@@ -9,8 +9,8 @@ little too muddy." It uses two words instead:
 
 - **Axioms:** the starting assumptions, taken as true without proof (section 1). The first is the operation
   a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
-  rulers), their tendency to agree, and three flagged patches (long threads, axiom 4; the log reading its last x entries,
-  axiom 5; values are complex, axiom 6).
+  rulers), their tendency to agree, and four flagged patches (long threads, axiom 4; the log reading its last x entries,
+  axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7).
 - **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
   is a **core theorem**. Borrowed pieces and forced fits stay labelled as such (section 4).
 
@@ -45,6 +45,8 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   approved; it comes from a principle (relabelling), not from a target, and 4.4.29.21's Assumptions list it.
   **The count moved to axiom 6 (Dec 2, 05:24).** The bare "three rulers" (four dimensions) was swapped for flagged axiom 6,
   values are complex, from which the 1 + 3 follows; axiom 2 now says only "a clock and rulers" (Brennan: "Make the swap").
+  At 05:48 that axiom 6 was itself replaced by the two readings that make complex values fall out (axioms 6 and 7
+  below), so the count now comes through a derived result (C82).
 - **Axiom 4, long threads (flagged: a patch, borrowed until derived).** Added Dec 1, 2026, 23:18, on Brennan's yes, in
   his words: "that particular axiom sounds like a patch", then "Let's add it, but then let's continue to try to derive
   it... flag it. Let's add it, but flag it." The rule: **a neighbour is a thread in the log, not a place. A meeting can
@@ -66,21 +68,24 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   own: the momentum test still freezes once motion fades (C78). Chosen because the results needed it, not derived, so
   every use is a forced fit ([6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md)).
   What x = 3 or more would add is open and untested (section 5).
-- **Axiom 6, values are complex (flagged: a patch, borrowed until derived).** Added Dec 2, 2026, 05:24, on Brennan's
-  word, as a swap, not an addition: his idea, "What about holding complex numbers as an flagged axiom?", then "Make the
-  swap". It replaces the bare count in axiom 2 (a clock and three rulers, so four dimensions). The rule: **the values
-  the operation acts on are complex.** What it pays for, two things at once: (1) **one time and three space
-  directions.** 2×2 Hermitian values over the complex numbers, tI + xσ_x + yσ_y + zσ_z, have determinant
-  t² − x² − y² − z², spacetime's (1, 3) form, and the operation's wall det(I + kX) = 0 on them is the light cone
-  ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), G3 and G4; real entries give (1, 2), quaternions (1, 5),
-  octonions (1, 9): Kugo and Townsend 1983); one complex dial is likewise 1 + 3 (C47). (2) **the complex amplitudes
-  quantum uses**: Feynman's path weight is the operation at k = i (C61), and the Born-rule work runs on complex values.
-  *Route to unflag it (known math):* local tomography, a whole known from its parts' joint statistics, picks complex
-  numbers over real or quaternion ones (Hardy 2001; Masanes and Müller 2011; KNOWN-VS-NEW row K10 reads it as the
-  operation at k = +1). Deriving local tomography from the log would take the flag off. Chosen because it pays for the
-  dimensions and the amplitudes, not derived, so pages that use the count are forced fits until then.
+- **Axiom 6, turns at a cell are multiplications by its values (flagged: a patch, borrowed until derived).** Added
+  Dec 2, 2026, 05:48, on Brennan's word, replacing the earlier axiom 6 ("values are complex", 05:24 to 05:48). His
+  words: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place
+  of that axiom the 2 things we found that would make it fall right out." The rule: **the ways a cell's value can turn
+  are multiplication by values of the same kind.** It is one of the two readings the derivation of complex values
+  needed ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md)).
+- **Axiom 7, two cells combine as a product (flagged: a patch, borrowed until derived).** Added with axiom 6, same
+  words. The rule: **the joint values of two cells are the product of their values (the real tensor product).** The
+  other reading. *What axioms 6 and 7 pay for together:* with axioms 1 to 3 they pick complex values over real,
+  quaternion and octonion ones (C82, checked numerically, not in Lean): octonions break the operation's grouping
+  (axiom 1); the clock axioms give one quarter turn per system (energy is a turning rate, C70; each point keeps its own
+  zero, axiom 2; 3.1.8) and sync (axiom 3) makes neighbours share it, which a quaternion pair can't hold (its centre is
+  real) and reals hold only by hiding part of the joint record from every local read. From complex values come the
+  1 + 3 (2×2 Hermitian values have determinant t² − x² − y² − z² and the operation's wall on them is the light cone;
+  [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) G3, G4; C47) and quantum's complex amplitudes (C61). The
+  derivation also reads axiom 3's "tend to agree" as settling to exact agreement of neighbouring quarter turns (section 5).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged); values are complex (axiom 6, flagged), which sets the number of dimensions. Nothing else is assumed: no length unit, no time direction, no
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged); turns at a cell are multiplications by its values (axiom 6, flagged); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
@@ -123,6 +128,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | Runs unchanged on matrices, number systems, tensors; every signature allowed | C23 | 0.4.4 |
 | One complex dial is exactly one time and three space directions | C47 | 4.5.5.1 |
 | Feynman's path weight is the operation at k = i | C61 | 4.4.28 |
+| Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, quaternion and octonion values (Dec 2, on Brennan's word) | C82 | 4.4.29.32 |
 | Penrose's spin-network chances from the axioms | C44 | 4.5.5 |
 | Collapse fits the log only as bookkeeping | C60 | 4.4.28 |
 | Stam's graphics fluid is Navier–Stokes with a grain | C48 | 6.2.9 |
@@ -146,14 +152,12 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **A loose coil with no spring of its own** (needed for a long-range 1/r² pull, 4.4.29.16). The held electron's
   loose coil has one (λ = 1/4), so its pull is screened. *Might come from:* a separate, massless mode of the rope
   (untested).
-- **Three space dimensions: now from axiom 6** (Dec 2). The operation adds none (4.2.4, C46); complex values give 1 + 3
-  (0.4.4 G3; C47), so the count rests on flagged axiom 6.
-- **Axiom 6, values are complex** (added flagged, Dec 2, 05:24, swapped for the bare count in axiom 2). *Might come
-  from:* the other axioms, up to two readings
-  ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md), C82):
-  octonions break axiom 1's grouping; the clock axioms and sync ask cells to share one quarter turn, which reals and
-  quaternions can't hold; local tomography (Hardy 2001; Masanes and Müller 2011) then comes out. Still assumed: turns
-  at a cell are multiplications by its values, two cells combine as a product, sync settles to exact agreement.
+- **Three space dimensions: now from complex values** (Dec 2). The operation adds none (4.2.4, C46); complex values give
+  1 + 3 (0.4.4 G3; C47), and complex values follow from the axioms with flagged axioms 6 and 7 (C82).
+- **Axioms 6 and 7, turns are multiplications by values; cells combine as a product** (added flagged, Dec 2, 05:48,
+  replacing "values are complex"). *Might come from:* axiom 7 from the log having neighbours, not places (axiom 4's
+  thread), so a pair's record is the joint record of its two cells; axiom 6 from the lift, 1 + k(a∘b) = (1 + ka)(1 + kb),
+  which already makes each step a multiplication. Neither is derived yet.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
@@ -190,14 +194,17 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   exponential failed GW250114's ringing (C79) and was retired (section 6). Whether C80 joins the core results waits on
   Brennan. **What C80 leans on** (4.4.29.31, C81, Dec 2): of Lovelock's conditions, the axioms give a metric with one
   time direction, locality, and fairness to turning each frame (no shared clock forces loop turns; a plain sync sum
-  fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions follows from flagged
-  axiom 6 (values are complex). One piece stays borrowed and is the hardest: fairness to sliding points smoothly in four dimensions, which a
+  fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions follows from complex
+  values, derived (C82) from flagged axioms 6 and 7. One piece stays borrowed and is the hardest: fairness to sliding points smoothly in four dimensions, which a
   lattice of cells gets only approximately (Regge; Bahr and Dittrich 2009). Lovelock also leaves a cosmological
   constant free.
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
   giving momentum (section 1); kept in section 4 as borrowed until derived.
+- **Does sync settle to exact agreement?** Deriving complex values (C82) reads axiom 3's "tend to agree" as
+  neighbouring quarter turns ending exactly equal. If they never quite settle, a small hidden joint record (as in real
+  quantum mechanics) would remain. Untested.
 - **What would a longer memory add (x = 3 or more)?** Untested. Reading three or more entries lets the update see
   how the rate itself is changing, which in the continuum means third and higher time derivatives. Known warnings:
   equations with higher time derivatives carry extra modes, often with negative energy (Ostrogradsky 1850; Woodard
