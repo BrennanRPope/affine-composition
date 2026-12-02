@@ -1,0 +1,18 @@
+R1 Einstein's tensor (G^t_t, G^r_r, G^th_th) for clock e^(-U), rulers squared e^(2U - cU^2), to second order in M:
+   G^t_t = -M**2*(2*c - 1)/r**4
+   G^r_r = M**2*(2*c - 1)/r**4
+   G^th_th = -M**2*(2*c - 1)/r**4
+R1 all three vanish (empty space) only for c = [{c: 1/2}]: Einstein's 1/2. First order is empty for every c (that is 4.4.29.21's result)
+R1 any other c needs a source of energy density M**2*(2*c - 1)/(8*pi*r**4) = 2*c - 1 x Newton's field energy (grad U)^2/8pi: negative for c below 1/2, and for c = 0 (the exponential patch) exactly minus Newton's field energy
+R2 Schwarzschild in these coordinates (isotropic): Einstein's tensor = [0, 0, 0]: the fair cost's empty-space solution (Birkhoff: the only round one)
+R2 clock log = -M**3/(12*r**3) - M/r  (the lift's e^(-U) has -M/r: equal through second order, beta = 1)
+R2 ruler log = M**3/(12*r**3) - M**2/(4*r**2) + M/r  (so rulers e^(U - U^2/4 + ...): c = 1/2)
+R2 clock rate x ruler length = -M**2/(4*r**2) + 1: the budget leaks by U^2/4 (the patch keeps it at 1); GW250114 needs a leak of at least U^2/6
+R2 horizon: the clock stops at r = M/2 (areal radius 2M); the exponential's throat at areal eM is gone
+R3 the fair cost's spinning solution is Kerr's (Kerr 1963; with a horizon, the only one: Carter, Robinson), so no borrowed recipe: at spin 0.68 its light ring sits at r = 2.0502 (Bardeen 2.0502)
+R3 tone and cycles against Kerr: 0 and 1 exactly, at every mass and spin (the exponential gave -15% and at most 0.68)
+R3 GW250114: delta f_220 = +0.02 +- 0.02, delta tau_220 = -0.01 +0.10/-0.09: zero sits inside both; LVK's own fit already reads the signal with this frame's equations, so under the testing rule the comparison is no longer borrowed (only the ringdown values are taken from their paper)
+R3 stopping at second order is not the same thing: the exponential clock with rulers e^(2U - U^2/2) and nothing above gives a tone +2.6% at zero spin and about +10% at spin 0.68 (4.4.29.29's curves); the exact match needs the fair cost at every order
+R4 the exponential frame, exactly: the fair cost needs energy density -M**2*exp(-2*M/r)/(8*pi*r**4), radial stress -M**2*exp(-2*M/r)/(8*pi*r**4), side stress M**2*exp(-2*M/r)/(8*pi*r**4)
+R4 that is -(grad U)^2 e^(-2U)/8pi with stresses of a field: gravity's own energy, which Einstein's tensor already counts, put in a second time as a negative source (4.4.29.27 found the same source). Fairness to relabelling alone does not forbid an added source, so the patch is not ruled out by the axioms; it is a second count of gravity's energy on top of what frame sync supplies
+ALL DONE

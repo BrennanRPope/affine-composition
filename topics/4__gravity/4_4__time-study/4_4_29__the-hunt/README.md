@@ -533,6 +533,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **03:40 (Dec 2).** Brennan, 03:12: "let's do the spin check"; 03:18, "yes" to reading LIGO's signal with our own equations; 03:20, compare against observations, not against another theory's readings ([4.4.29.29](4_4_29_29__spin-check/README.md)). Spinning the throat (a borrowed Newman–Janis recipe) widens the ringdown gap from about 4% to about 15% at spin 0.68. The ringing's length doesn't depend on mass and misses by a third at any spin, so no refit of mass and spin rescues it; a lighter remnant would fix only the pitch, and would need 19% of the pair's mass radiated. The Sgr A* shadow stays allowed. The miss is in the rulers' second-order term: GW250114 needs c ≥ 1/3 (the patch has 0, Einstein 1/2). C79, a bound; nothing in the axioms changed.
 
+**04:20 (Dec 2).** Brennan, 03:52: "Start the ruler check" ([4.4.29.30](4_4_29_30__ruler-check/README.md)). Whole-frame sync, with the fairness to relabelling that 4.4.29.21 used at lowest order kept at every order, has Einstein's equation as its only field equation (Lovelock). Empty space then needs c = 1/2, the rulers' near-hole stretch comes with nothing added, the spinning hole is Kerr's and rings as GW250114 did. The exponential patch is that frame plus gravity's own energy counted a second time, as a negative source. The price is the throat: a horizon comes back. C80; nothing in the axioms changed, and whether C74 gives way is Brennan's call.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
