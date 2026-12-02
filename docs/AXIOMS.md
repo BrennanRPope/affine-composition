@@ -179,8 +179,11 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as
   proved" and "The findings may still be useful, but not leads on the Riemann hypothesis"). A result borrowed from
   outside the theory, not a piece of the model, so not a forced fit, and no core result uses it. It is treated as proved
-  by choice for this work: a proof was reported to us, but a quick check found no public record of it, so no citation
-  is given here. The Riemann pages (6.1 and 6.1.2) keep every finding, read as results about ζ's zeros and the tools
+  by choice for this work. The proof as reported: *The Alpöge–Claude proof of the Riemann hypothesis explained for the
+  Riemann zeta function*, working draft, 21 November 2026,
+  https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper.pdf (by its own account unfinished: its key
+  inequality (M) is quoted from a Lean development, not proved in the draft). Its method stands one formal-group rung
+  above the operation and doesn't run on it ([6.1.1.30](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/README.md)). The Riemann pages (6.1 and 6.1.2) keep every finding, read as results about ζ's zeros and the tools
   around them (heat flow, Lee–Yang, Mayer's operator), not as leads toward the hypothesis. *Might come from:* nothing
   to derive.
 
