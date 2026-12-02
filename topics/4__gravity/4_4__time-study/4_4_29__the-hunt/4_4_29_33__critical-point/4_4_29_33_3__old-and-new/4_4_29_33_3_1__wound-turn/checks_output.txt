@@ -1,0 +1,7 @@
+W1 cold pair 16 apart: band width 16 to 16 in every slice for 600 time units  PASS
+W2 heat 0.49 (0.22 of the 3D point): pair 16 apart met at t = 80, no band left in any slice to t = 1000  PASS
+W3 heat 0.95: pair 16 apart met at t = 50; afterwards 0.31 of slices show a band, a net with no pair shows 0.42  PASS
+W4 balanced pair 48 apart at heat 1.0: width 48 -> 3, met at t = 570; middle within 2.1 cells of 48 while closing  PASS
+W5 miss kept: at heat 1.37 the paired run reads a band 10 wide, a net with no pair reads 11: the measure is noise there  PASS
+W6 miss kept: in the 36-cell box the cold pair 14 apart met at t = 40: no floor in a box that small  PASS
+6 of 6 pass
