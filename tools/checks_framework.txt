@@ -50,3 +50,4 @@ topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.
 topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/6_2_9_1_1__in-3d/checks.py   arrow from drops in 3D: squares rule fails for small drops, the flow's stretch predicts the miss, big drops saturate
 topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py   graphics fluid refined 32² to 768²: closes on Navier–Stokes smoothly, no kink or floor
 topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/checks.py   kept turns on the granularity dial: kept by coarse views, stuck past ~12 cells under sync alone
+topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/checks.py   momentum on the clock net: stuck pairs stay stuck; no loss boils, light loss anneals then freezes

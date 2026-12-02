@@ -1,0 +1,9 @@
+PASS M0: a pair stuck 14 cells apart, given momentum and no push, is still at [[105, 112], [119, 112]] after 1000 time units (largest rate 1.5e-04, cost kept to 2e-11)
+PASS M1: released from rest with momentum, pairs meet up to 18 cells apart and never from 20 (sync alone: up to 11)
+PASS M2: pushed toward each other from 60 cells apart, the +1 moves {0.2: 1.0, 0.4: 3.0, 0.6: 4.0, 0.7: 4.0, 0.8: 5.0, 0.9: 6.0} cells in 150 time units (meeting needs 30)
+PASS G1: with no loss the net holds 7150 to 7500 kept turns throughout, made and unmade, and its motion stays at 1.46 to 1.52
+PASS G2: light loss ends with 20 kept turns, frozen from t = 320 on, against 114 for sync alone
+PASS G3: heavy loss freezes with 104, within 9% of sync alone
+PASS L1: theta_next = theta + (theta - theta_prev) + dt²·pull reproduces the momentum run to 3e-11
+
+7 of 7 pass

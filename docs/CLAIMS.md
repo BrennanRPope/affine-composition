@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 34 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 37 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 35 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 38 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 41 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 42 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 49 known results read through the operation, 7 not found in print, 5 unsure. 31 are bounds. Write-ups: 70 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 50 known results read through the operation, 7 not found in print, 5 unsure. 32 are bounds. Write-ups: 71 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -173,6 +173,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
 | C57 | checked result | 1 | ready | reframing | Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve … | C48 |
 | C75 | checked result | 2 | ready | reframing, bound | Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− pair more than about 12 cells … | C48 |
+| C78 | checked result | 2 | ready | reframing, bound | Momentum added to the clock net's sync does not unstick its kept turns: a stuck pair at rest stays stuck, a released … | C75 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -256,6 +257,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
             C57 [checked result, reframing] Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on …
             C75 [checked result, reframing, bound] Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− …
+                C78 [checked result, reframing, bound] Momentum added to the clock net's sync does not unstick its kept turns: a stuck pair at …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -1018,6 +1020,16 @@ With the flagged exponential clock a record is held, not destroyed (out after ~2
 - **Importance 2 (unifies):** Base 2 (a sharp edge: what the flagged patch says about the information paradox, with numbers, and that it has no horizon-like threshold). *Hinges on:* Rises if the model's interior equations say where infalling matter stops (then echo spacings become a prediction); falls with C74 if ringdowns side with horizons.
 - **Uses:** C74
 - **Sources and notes:** Papapetrou 1954, Yilmaz 1958, Boonserm, Simpson and Visser 2018 (the exponential metric and its throat); Barceló, Liberati, Sonego and Visser 2006 (Hawking-like radiation needs exponential redshift); Bianchi and Smerlak 2014 and Holzhey, Larsen and Wilczek 1994 (entropy and flux in 1+1); Page 1993. New here: these numbers for the exponential clock.
+
+### C78 · checked result · reframing · bound
+
+Momentum added to the clock net's sync does not unstick its kept turns: a stuck pair at rest stays stuck, a released pair's reach grows only from 11 to 18 cells, and particles travel far only while the net holds motion; with no loss it boils, with light loss it anneals to 20 kept turns (sync alone 114) and still freezes.
+
+- **Page:** [6.2.9.3.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md) With momentum: particles move only while the net is warm (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/checks.py) (CI)
+- **Importance 2 (unifies):** Base 2 (a sharp edge on a candidate addition to the axioms: momentum alone does not give particles free motion on the grain; bounds stop at 2). *Hinges on:* Would matter more if the log reading two entries is derived from the operation, or if a steady source of motion is found that lets particles move freely at a set rate.
+- **Uses:** C75
+- **Sources and notes:** Verlet 1967; Eckern and Schmid 1989 (vortex mass); van der Zant et al. 1991 (vortex motion in Josephson arrays); Kirkpatrick, Gelatt and Vecchi 1983 (annealing)
 
 ### C72 · checked result · reframing
 

@@ -121,8 +121,9 @@ a number of cells, the same at every grain, and the whole net freezes once its p
 
 ## Open
 
-- Add momentum to the sync (a second-order rule) and see whether particles then cross the grain freely; the hunt's
-  clock-sync page already asks for momentum for another reason.
+- **Tried in [6.2.9.3.1](6_2_9_3_1__with-momentum/README.md): momentum.** It does not unstick a pair at rest; it
+  stretches the reach from 11 cells to 18, and only motion stored in the net moves particles far (no loss boils, light
+  loss anneals to 20 kept turns, then freezes).
 - A jiggle scan: the smallest noise that frees a stuck pair, and whether it scales with the bump.
 - The same test with 4.4.29.18's quadratic cost and link turns, and in 3D, where kept turns are lines, not points.
 

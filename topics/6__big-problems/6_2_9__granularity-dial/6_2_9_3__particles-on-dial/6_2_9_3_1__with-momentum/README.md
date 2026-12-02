@@ -1,0 +1,114 @@
+# With momentum: particles move only while the net is warm
+
+**Tree [6.2.9.3.1-O](../../../../../docs/TREE.md)** · open · 6 Big open problems › 6.2 Navier–Stokes › 6.2.9 The granularity dial › 6.2.9.3 Particles on the dial · follows [6.2.9.3](../README.md) · also at 4.4 (the hunt's clock net)
+
+> **Names:** "kept turn", "stuck" and "sync alone" as on [6.2.9.3](../README.md). "Momentum" here means each clock
+> keeps a rate of turning, and sync pulls on that rate; "loss" is how fast the rates fade (γ); "motion" is the mean
+> squared rate per cell. See [NAMING-COLLISIONS.md](../../../../../docs/NAMING-COLLISIONS.md).
+
+**open (Dec 2, 2026).** Written as the journey, misses included. A test only: momentum is **not** added to the axioms.
+
+Asked for by Brennan (Dec 2, after 6.2.9.3 found that sync alone sticks particles to the grain): "Add momentum". Then:
+"this may be another thing we need to add to the axioms", and "before you just add it, I just was saying maybe."
+
+Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **7 of 7 pass** in under a second (they
+read the saved runs, plus one live check). Runs: [`runs.py`](runs.py) → [`runs_results.json`](runs_results.json), about
+8 minutes on four cores. Pictures: [`figures.py`](figures.py) → [`figures/`](figures/). Tools:
+[`momentum.py`](momentum.py), on top of 6.2.9.3's [`particles.py`](../particles.py).
+
+## Result first
+
+**Momentum alone does not free the stuck particles. What moves them is motion stored in the net. With no loss the
+net never cools and boils with thousands of particles. With a little loss it cools slowly, sweeps out five in six of the
+particles plain sync leaves, and then freezes all the same.**
+
+1. **A stuck pair stays stuck (the rule-it-out test).** Give a pair stuck 14 cells apart momentum
+   but no push: after 1000 time units it has not moved a cell, and the total cost is kept to 2 parts in 10¹¹ (check M0).
+   This has to be so: a resting state at the bottom of a dip in the cost stays put under any rule that only follows the
+   cost downhill or rolls in it.
+2. **Let go from rest, the reach grows from 11 cells to 18, then stops (figure b).** Started from a smooth field instead
+   of a settled one, the pair's own settling gives it a run-up: pairs up to 18 cells apart meet, and pairs 20 or 24 apart
+   had not met by t = 1500 (M1).
+3. **A push carries a particle only a few cells (figure a).** Pushed toward each other from 60 cells apart, even at 0.9
+   of the clock waves' speed, the +1 moves 1 to 6 cells in 150 time units and stops (M2). The push mostly leaves as waves.
+4. **No loss: the net boils (figures c, d).** From a random start the motion never fades (1.46 to 1.52 per cell), and the
+   net holds 7,150 to 7,500 kept turns the whole time, made and unmade, sixty times what sync alone leaves
+   (G1). That is a hot phase-field, not a set of particles.
+5. **Light loss: anneals, then freezes (figures c, d).** With loss 0.02 the net cools over a few hundred time units.
+   While warm, its particles wander and meet, and it ends with 20 kept turns, frozen from t = 320 on, against 114 for
+   sync alone (G2). **Heavy loss** (0.2) cools fast and freezes with 104, within 9% of plain sync (G3).
+
+![Momentum: pushes, reach, count and motion](figures/1-momentum.png)
+
+So the floor found on 6.2.9.3 is not lifted by momentum, only moved. Particles go far only while the net carries enough
+motion to shake them over the grain, and that motion has to come from somewhere and fade slowly. Once it fades, every
+version freezes with its particles stuck.
+
+## Can momentum come out of what is already there?
+
+Partly, as a reading, not a derivation. Written out step by step, the momentum rule is
+
+> θ_next = θ + μ·(θ − θ_prev) + Δt²·pull(θ), with μ = e^{−γΔt}
+
+exactly (check L1 reproduces the momentum run to 3 × 10⁻¹¹). That is the log reading its last **two** entries: the
+step it just took is carried forward, scaled by μ. Plain sync is μ = 0, the log reading only its last entry. So momentum
+is a memory dial on the log, from forgetting the last step (μ = 0, plain sync) to keeping it whole (μ = 1, no loss). The
+append-only log already holds the last step, so the question for Brennan is whether the update should read one entry or
+two. Nothing here derives that choice from the operation, and nothing has been added to the axioms or core results.
+
+The same addition turned up missing twice before, for other reasons: frame sync on a chain rings like a plucked string
+(1 : 2 : 3) only if a clock's rate carries momentum, which the Hulse–Taylor pulsar's decay requires
+([4.4.29.23](../../../../4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/README.md)), and prices
+reach Newton's 1/r behind a light-speed front only with momentum
+([4.4.29.25](../../../../4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)). One memory
+dial would serve all three. Here it helps particles only with a small loss, not none.
+
+## The journey
+
+- **First try: a push.** The plan was to kick a stuck particle and see how far it went. The first kick built the moving
+  field wrongly (it moved both particles the same way, so they never closed). Fixed, a pair 30 apart pushed at 0.8
+  met; from 60 apart nothing met. Pushes radiate.
+- **Second: from rest.** A settled stuck pair given momentum did nothing at all, which on reflection had to be so. That
+  became the rule-it-out check.
+- **Third: the whole net.** With no loss, the random start's cost has nowhere to go: the net stays hot and keeps making
+  kept turns. That was a surprise worth keeping: momentum with nothing to carry motion away gives a boiling field, not
+  particles. A small loss gave the best sweep of all three, which is ordinary annealing.
+
+## Assumptions
+
+- Same net as 6.2.9.3: 2D, square, periodic, 225 × 225, cos sync cost, wave speed 1. Momentum runs update every cell at
+  once (leapfrog, Δt = 0.1); 6.2.9.3 found own turns and a shared tick give the same counts under sync, and that was not
+  rechecked here.
+- Loss is a plain drag on each rate. Three losses, four random starts each; one lone pair per test distance; six push
+  speeds, one geometry, and the push is a first-order moving field, not an exact moving particle. The pushed run's
+  second jump near t = 110 is waves coming back round the periodic box.
+- "Never meets" for released pairs means not by t = 1500. All results are numerical. Nothing here is proved in Lean.
+
+## Known vs new
+
+| Statement | Status |
+|---|---|
+| Underdamped lattice vortices have mass, radiate when they move over the lattice, and need driving or heat to cross its barrier | known (Eckern and Schmid 1989; van der Zant et al. 1991 on vortex motion in Josephson arrays) |
+| A conservative lattice field from a random start stays hot, above the vortex-unbinding temperature | known (Kosterlitz and Thouless 1973; equipartition) |
+| Slow cooling (annealing) removes more defects than a fast quench | known (Kirkpatrick, Gelatt and Vecchi 1983 for annealing in general) |
+| Verlet's step is θ_next = 2θ − θ_prev + Δt²·force | known (Verlet 1967) |
+| Momentum alone leaves the clock net's stuck pairs stuck; it stretches a released pair's reach only from 11 to 18 cells | ours, measured |
+| With light loss the net ends with 20 kept turns against 114 for sync alone, and still freezes | ours, measured |
+| Reading momentum as the log reading its last two entries (a memory dial μ from plain sync to no loss) | ours (a reframing, not a derivation) |
+
+## Open
+
+- Whether the log should read two entries: a question for Brennan, not a result.
+- A steady source of motion (a jiggle that does not fade) and whether particles then move freely at a set rate.
+- Exact moving particles (a solved travelling profile) instead of first-order pushes; and 3D.
+
+## Files
+
+- `momentum.py`: the momentum rule (leapfrog with loss), the settle, the push, the meet test, the log-memory form.
+- `runs.py` → `runs_results.json`; `checks.py` → `checks_output.txt`; `figures.py` → `figures/1-momentum.png`.
+
+## Sources
+
+Verlet, L. (1967) Phys. Rev. 159, 98; Eckern, U. and Schmid, A. (1989) Phys. Rev. B 39, 6441; van der Zant, H. S. J.,
+Fritschy, F. C., Orlando, T. P. and Mooij, J. E. (1991) Phys. Rev. Lett. 66, 2531; Kosterlitz, J. M. and Thouless, D. J.
+(1973) J. Phys. C 6, 1181; Kirkpatrick, S., Gelatt, C. D. and Vecchi, M. P. (1983) Science 220, 671.

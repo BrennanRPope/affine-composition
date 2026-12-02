@@ -609,6 +609,18 @@ after 6.2.9.2; "the simulation was not for me to look at", it was to tie particl
 - *Known:* vortex lattice barriers (Lobb, Abraham and Tinkham 1983); phase-ordering of defects (Yurke et al. 1993). The
   dial reading and the 12-cell bound are ours.
 
+**"Add momentum"**, then **"this may be another thing we need to add to the axioms"** and **"before you just add it, I
+just was saying maybe"** (Dec 2, after 6.2.9.3).
+- *Context:* sync alone had left particles stuck on the grain past about 12 cells, and momentum had already turned up
+  missing for the clock sync's string modes (4.4.29.23) and for prices behind a light-speed front (4.4.29.25).
+- *Tried:* [6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/):
+  the same net with each clock keeping a rate, at three losses; stuck pairs, released pairs, pushes and whole nets.
+- *Came out:* **missed as a cure, kept as a bound.** Momentum alone leaves stuck pairs stuck and stretches the reach only
+  from 11 to 18 cells; particles go far only while the net is warm, and every version freezes once the motion fades
+  (claim C78). Written step by step, momentum is the log reading its last two entries, so the axiom question becomes
+  whether the log's update reads one entry or two. Not added to the axioms.
+- *Known:* vortex mass and radiation on lattices; annealing; Verlet's step. The log-memory reading is ours.
+
 **Testing the edges of the no-signalling rule: "it feels like we'd still be able to ... send the information ... back
 ... a short time ... while ... things are still being worked out ... as a probability"; "there may be some traces of what
 reality will be"; "maybe there's a real way that the fabric is leaning".**
