@@ -150,8 +150,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 
 - **The rope's two stiffnesses (8 and 1/4).** The operation gives one (4.4.29.15). *Might come from:* the dial k = i
   commutes with one coil and anticommutes with the other; or a coil spring's stretch from its wire's twist (4.4.29.16).
-- **The width cost's shape (w² − 1)².** Standard Ginzburg–Landau choice. *Might come from:* the lift's own size
-  |1 + k·a|², untested.
+- **The width cost's shape (w² − 1)².** Standard Ginzburg–Landau choice. The only piece found that gives a particle
+  core a width, and its knob sets it (radius 1.51/√λ; the axioms' own costs give none, 4.4.29.33.1, C86).
+  *Might come from:* the lift's own size |1 + k·a|², untested.
 - **A loose coil with no spring of its own** (needed for a long-range 1/r² pull, 4.4.29.16). The held electron's
   loose coil has one (λ = 1/4), so its pull is screened. *Might come from:* a separate, massless mode of the rope
   (untested).
@@ -217,8 +218,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   giving momentum (section 1); kept in section 4 as borrowed until derived.
 - **What puts the clock net at its critical point?** The net the axioms build is the 3D XY model, with one fixed
   point of its flow near temperature 2.23 (4.4.29.33, C84), where agreement spans many cells. It needs one cost per
-  cell, which the axioms don't set. Untested: a net cooling through it, or one driving itself there; and whether free
-  clock sizes (axiom 6 allows any value) widen particle cores near it.
+  cell, which the axioms don't set. Untested: a net cooling through it, or one driving itself there. Free clock sizes
+  (axiom 6 allows any value) don't widen particle cores near it (4.4.29.33.1, C86): the turns crowd the net instead.
 - **Does sync settle to exact agreement?** Deriving complex values (C82) reads axiom 3's "tend to agree" as
   neighbouring quarter turns ending exactly equal. If they never quite settle, a small hidden joint record (as in real
   quantum mechanics) would remain. Untested.

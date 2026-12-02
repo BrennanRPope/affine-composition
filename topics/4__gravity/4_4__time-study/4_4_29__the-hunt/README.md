@@ -547,6 +547,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **06:25 (Dec 2).** Brennan, 05:52: "start over completely fresh" ([4.4.29.33](4_4_29_33__critical-point/README.md)). The clock net built only from the current axioms (unit complex clocks, 3D grid, cost 1 − cos, lossless x = 2) is the 3D XY model; it settles by itself (rate and turn temperatures agree within 5%) and its flow has one fixed point near temperature 2.23 (known 2.2017). Wide correlations there; particle cores stay one cell (unit clocks); nothing yet puts the net at that setting (C84).
 
+**08:20 (Dec 2).** Brennan, 07:53: "Yes" to letting each clock's size move ([4.4.29.33.1](4_4_29_33__critical-point/4_4_29_33_1__free-sizes/README.md), forced fit). No width from the axioms: the sync cost alone with free sizes is linear and never settles; costs fair to every shared multiplication keep sizes uniform around a kept turn. The borrowed (w² − 1)² cost gives cores of radius 1.51/√λ, the knob's; near the critical point (now about 1.1) kept turns touch most cells instead of widening (C86).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).
