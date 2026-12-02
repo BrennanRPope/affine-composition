@@ -535,6 +535,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **04:20 (Dec 2).** Brennan, 03:52: "Start the ruler check" ([4.4.29.30](4_4_29_30__ruler-check/README.md)). Whole-frame sync, with the fairness to relabelling that 4.4.29.21 used at lowest order kept at every order, has Einstein's equation as its only field equation (Lovelock). Empty space then needs c = 1/2, the rulers' near-hole stretch comes with nothing added, the spinning hole is Kerr's and rings as GW250114 did. The exponential patch is that frame plus gravity's own energy counted a second time, as a negative source. The price is the throat: a horizon comes back. C80; nothing in the axioms changed, and whether C74 gives way is Brennan's call.
 
+**04:35 (Dec 2).** Brennan, 04:28: "Yes" to "Should I retire the exponential patch?". The exponential clock and rulers (C74) moves to the ruled-out list on the [axioms page](../../../../../docs/AXIOMS.md), kept as a miss: it failed GW250114's ringing (C79), and frame sync kept fair at every order gives general relativity instead (C80). The whole jet's strong-field part, the throat and the throat part of negative energy (4.4.29.23, 4.4.29.26, 4.4.29.28, C77) now carry a banner saying they rest on it; nothing is deleted. The horizon is back, so the information work restarts from a horizon. Whether C80 joins the core results waits on Brennan.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

@@ -11,6 +11,20 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**The exponential clock and rulers: "It fits so well. Because curvature just falls right out of it" (Dec 1, 23:48)**
+- *Context:* the whole jet (4.4.29.23) had just shown that rulers composing like clocks at every order give the
+  exponential metric, which matches light bending, Mercury and the binary pulsars with nothing tuned. He answered
+  "Flag." to adding it, as a patch like axiom 4.
+- *Tried:* the throat it puts where a horizon would be (4.4.29.26), the spinning ringdown against GW250114 with the
+  signal refit by our own metric (4.4.29.29), and whether frame sync itself fixes the rulers past first order
+  (4.4.29.30).
+- *Came out:* **a miss, kept.** The fit to the weak field was real, but the ringdown wants rulers at least a third of
+  the way to general relativity's at second order and the exponential sits at zero (C79). Frame sync kept fair at every
+  order gives general relativity exactly (C80); the exponential is that frame with gravity's own energy counted again.
+  Retired Dec 2, 04:28 ("Yes"). The curvature he saw falling out does fall out, from the fair frame, not the exponential.
+- *Known:* Papapetrou 1954, Yilmaz 1958 (the metric and its long dispute); Lovelock 1971, Deser 1970 (why the fair
+  frame is general relativity). The ringdown numbers against GW250114 are ours.
+
 **Negative energy as information not yet erased: "like heat in a low pressure system in weather... a vacuum of power",
 a "payback system", and a debt "no amount of flow inward to the system is going to cover"**
 - *Context:* on a call just after midnight, after the exponential clock was flagged (C74) and its throat studied

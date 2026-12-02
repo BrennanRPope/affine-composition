@@ -18,6 +18,7 @@ A version changes only when VERSION is bumped, not with each commit. Every new D
 
 ## Unreleased
 
+- **The exponential clock and rulers retired, kept as a miss** (Dec 2, 2026, Brennan, 04:28: "Yes" to "Should I retire the exponential patch?"). It was a flagged borrowed piece (C74), not an axiom. It missed GW250114's ringing once spin was counted (4.4.29.29, C79), and frame sync kept fair to relabelling at every order gives general relativity's rulers and horizon instead (4.4.29.30, C80). The throat and its information pages are kept as results about the patch. The axioms are unchanged.
 - **Axiom 5, the log reads its last x entries, flagged as a patch** (Dec 2, 2026, Brennan: "Yes please add the read the last x entries as flagged axiom"). Each new entry is written from the last x entries: x = 1 is plain sync, x = 2 is momentum. Needed so far for frame sync to ring (4.4.29.23), for prices to reach 1/r (4.4.29.25) and for particles to travel (6.2.9.3.1, C78); not derived, so counted as borrowed. What larger x would add is open. (Per Brennan's rule, an axiom change means the next release is a minor version.)
 
 ## v0.7.0

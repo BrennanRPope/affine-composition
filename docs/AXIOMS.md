@@ -116,7 +116,6 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
 | **Space stretches as much as clocks slow (γ = 1)**, from frame sync (core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned; the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars | C69 | 4.4.29.21 |
 | **The price of energy at a place is its clock rate** (core result since Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the borrowed coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter | C70 | 4.4.29.25 |
-| **The exponential clock and rulers, flagged: a patch, borrowed until checked against observation** (added Dec 1, 23:48, on Brennan's answer "Flag." to "flagged, or straight into the core results?"): with rulers composing like clocks, the whole jet is the clock e^(−U) and rulers e^(+U), the exponential metric (Papapetrou 1954, Yilmaz 1958); equal to general relativity wherever the solar system and binary pulsars can see. **Costs:** no horizons (a throat at eM instead), a black hole shadow 4.6% wider, neutron stars about 1% redder at the surface. **Open tests:** the Event Horizon Telescope shadow (M87*, Sgr A*), LIGO–Virgo ringdowns and echo searches, and the missing surface glow from Sgr A* (a body with a surface should shine where a horizon would hide). Not a core result until those come out on its side. **First run (Dec 2, [4.4.29.26](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_26__the-throat/README.md)):** shadow allowed (Sgr A* about 1.4σ high), no echoes, tidal Love number 0 and no surface glow, as observed; ringdown tone about 4% below general relativity's, outside GW250114's ±2% on its face (test scalar, no spin, rough); and a faller meets an unbounded tide at the far end of the bag beyond the throat. **Second run (Dec 2, [4.4.29.29](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/README.md), C79):** spun with a borrowed Newman–Janis recipe, the tone gap grows to about 15% at GW250114's spin, and the ringing fades about a third too fast at any mass and spin, so no refit of the remnant rescues it; the Sgr A* shadow stays allowed. The miss is the rulers' second-order term: GW250114 needs rulers e^(2U − cU²) with c ≥ 1/3 (this patch 0, general relativity 1/2). **Ruler check (Dec 2, [4.4.29.30](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md), C80):** frame sync with its fairness assumption kept at every order gives c = 1/2 with nothing added (Lovelock), a Kerr hole that rings as GW250114 did, and a horizon; this patch is that frame plus gravity's own energy counted a second time, as a negative source. Whether the patch gives way is Brennan's call | C74 | [4.4.29.23](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/README.md) |
 
 ## 4. Borrowed (added by hand), with how each might be derived
 
@@ -139,12 +138,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Axiom 4, long threads** (added flagged, Dec 1, 23:18; 3.3.3). *Might come from:* how a thread forms in a local
   trade under axioms 1 to 3: a meeting that trades spin already opens the thread (3.3.3, E7), so what remains is to show
   that frame sync can't run along it once the ends part, and that the half-turn reading follows.
-- **The exponential clock and rulers** (added flagged, Dec 1, 23:48; 4.4.29.23, C74). Past first order the rulers are
-  taken to compose like clocks, which makes rate × length = 1 at every order, 4.4.29.20's patch carried all the way up.
-  It drops the patch from light and Mercury but costs the horizon. *Might come from:* frame sync's own self-coupling
-  past first order (Deser's completion gives general relativity instead, whose budget leaks by U²/4) (checked in 4.4.29.30, C80: it does, and that frame passes GW250114's ringdown), or the strain
-  rule of 4.4.29.16 holding at every order. *Checked by:* EHT shadows, LIGO ringdowns and echoes, Sgr A*'s missing
-  surface glow.
+- **The exponential clock and rulers: retired Dec 2, 2026** (Brennan, 04:28: "Yes" to "Should I retire the exponential
+  patch?"). Now in section 6.
 - **Axiom 5, the log reads its last x entries** (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
   append-only log already keeps every past entry (C25), so reading more than the last one costs nothing new; what is
   missing is why an update should read the last two and not one, or three. A start: a frame's pair of last entries is
@@ -168,8 +163,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
   Mercury tests; whether a horizon forms is open. 4.4.29.23: with rulers composing like clocks the whole jet is the
   exponential metric, which parts from GR only where GR's budget (rate × length) leaks by U²/4; no horizon, shadow
-  4.6% wider. **Decided, flagged** (Dec 1, 23:48, Brennan: "Flag."): listed with the core results as a patch
-  (section 3, C74) and kept in section 4 as borrowed until the strong-field tests come in.
+  4.6% wider. Flagged Dec 1, 23:48 (Brennan: "Flag."), then **answered Dec 2**: frame sync kept fair to relabelling at every order
+  gives general relativity exactly in empty space (4.4.29.30, C80), clock e^(−U) through second order and a horizon; the
+  exponential failed GW250114's ringing (C79) and was retired (section 6). Whether C80 joins the core results waits on
+  Brennan.
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
@@ -211,6 +208,16 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Negative energy as information waiting to be erased, read literally: in a log that erases nothing every low would be
   permanent, yet a low made by using a record refills as the record's write cost arrives (C76; 4.4.29.28). Classical
   frames can't go below the agreed state at all; lows need the quantum level (ħ, borrowed).
+- The exponential clock and rulers (rulers composing like clocks at every order, C74; Papapetrou and Yilmaz's metric).
+  Flagged Dec 1, 23:48 (Brennan: "Flag." and "It fits so well. Because curvature just falls right out of it"); retired
+  Dec 2, 04:28 (Brennan: "Yes"). Why: spun, it rings about 15% low at GW250114's spin and fades about a third too fast at
+  any mass and spin, so no refit rescues it; GW250114 needs the rulers' second-order term c ≥ 1/3 and it has 0 (C79;
+  [4.4.29.29](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/README.md)). Frame sync at every
+  order gives c = 1/2 with nothing added, and the exponential is that frame plus gravity's energy counted twice (C80;
+  [4.4.29.30](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md)). What passed is kept:
+  the shadow, no echoes, Love number 0 ([4.4.29.26](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_26__the-throat/README.md)).
+  Pages that rest on it (4.4.29.23's strong-field part, 4.4.29.26, 4.4.29.28's throat part, C77) stay as kept results
+  about the patch.
 - The empty exponential throat returning a black hole's record: the outflow's entropy only rises, since partners leave
   through the throat; a Page-like fall needs matter stopped at depth (C77; 4.4.29.28).
 
