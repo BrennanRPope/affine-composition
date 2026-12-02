@@ -30,7 +30,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   the thread itself and its one-cell reading.
 - **Affects:** AXIOMS sections 1, 4, 5 and 6; C95 (uses C73, C82, C93); 3.3.3, 3.3.3.1. Next release is a minor version
   (v0.8.0), not cut: waits on Brennan's word.
-- **Commit:** see the commit that adds this entry (*unconfirmed hash at writing*).
+- **Commit:** `e8e7e0a`.
 
 ### 2026-12-02 14:39 · added: core theorem "the order-free slice of straight-line maps is the operation" (C88)
 
