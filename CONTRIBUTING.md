@@ -114,6 +114,9 @@ Brennan's words: "I prefer to use existing work to try to figure this out as opp
   [docs/AXIOMS.md](docs/AXIOMS.md) before proposing any addition, update it in the same push as any addition Brennan
   approves, and add an entry to [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md), the running list of every change
   to the axioms and core results, with what it fixed and what it broke.
+- **Keep one list of axioms.** Only [docs/AXIOMS.md](docs/AXIOMS.md) says how many axioms there are or lists them; every
+  other page links there, so a change to the axioms is made in one place (Brennan, Dec 2, 2026: "Doesn't that seem
+  like it'd be easier? To maintain?").
 - **Label every forced fit.** Trying a fit is fine, and a forced fit is never passed off as a result (Brennan: "we're
   just trying to see how things fit, not trying to fit them... Sometimes you just have to try to fit them and then
   see where it doesn't fit"). When a parameter, piece or form is chosen to match a target instead of derived, the page

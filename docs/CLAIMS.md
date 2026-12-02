@@ -12,34 +12,34 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 
 | Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
 |---|---|---|---|---|---|
-| C27 | theorem | bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | Base 2 (sharp edge, group algebra) + famous-problem lift (time's arrow): the law alone gives no arrow, so any arrow must come from something added. | – |
-| C28 | theorem | result | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | Base 2 (the law's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. | Drops to 2 if the write speed as light speed stays a picture with no further use. |
+| C27 | theorem | bound | The operation alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | Base 2 (sharp edge, group algebra) + famous-problem lift (time's arrow): the operation alone gives no arrow, so any arrow must come from something added. | – |
+| C28 | theorem | result | The operation's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes … | Base 2 (the operation's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. | Drops to 2 if the write speed as light speed stays a picture with no further use. |
 | C30 | theorem | bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | Base 2 (sharp edge: the dial never feeds back, and the write is its own mirror) + famous-problem lift (time's arrow): closes the evolving-dial route to an arrow. | – |
-| C35 | theorem | bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). | A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations. |
-| C25 | open | result | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | Base 3 if it holds: it would derive time's arrow from the law (entropy as how hard the record is to read back), which the law wasn't built for. | Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows. |
+| C35 | theorem | bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the … | Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). | A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations. |
+| C25 | open | result | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | Base 3 if it holds: it would derive time's arrow from the operation (entropy as how hard the record is to read back), which the operation wasn't built for. | Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows. |
 
 **Why 3+1**
 
 | Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
 |---|---|---|---|---|---|
-| C23 | checked result | bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | Base 2 (sharp edge: the operation allows every signature) + famous-problem lift (why 3+1): the operation alone does not pick one time direction; readouts and mixing do. | Checked, not proved; a proof would not move the score, a counterexample would. |
-| C45 | checked result | bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | Base 2 (sharp edge: only so(3, 1) is one complex algebra; the law alone doesn't force a single complex dial) + famous-problem lift (why 3+1). | – |
-| C47 | checked result | result | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | Base 2 (a single complex dial is exactly 3 + 1, built on the known sl(2, C) = so(3, 1)) + famous-problem lift (why 3+1). | Rises to base 3 if the three requirements (commuting axis motions, one wall, a turn) come from the law instead of being held. |
+| C23 | checked result | bound | The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; … | Base 2 (sharp edge: the operation allows every signature) + famous-problem lift (why 3+1): the operation alone does not pick one time direction; readouts and mixing do. | Checked, not proved; a proof would not move the score, a counterexample would. |
+| C45 | checked result | bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | Base 2 (sharp edge: only so(3, 1) is one complex algebra; the operation alone doesn't force a single complex dial) + famous-problem lift (why 3+1). | – |
+| C47 | checked result | result | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | Base 2 (a single complex dial is exactly 3 + 1, built on the known sl(2, C) = so(3, 1)) + famous-problem lift (why 3+1). | Rises to base 3 if the three requirements (commuting axis motions, one wall, a turn) come from the operation instead of being held. |
 
 **Gravity and quantum gravity**
 
 | Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
 |---|---|---|---|---|---|
-| C13 | checked result | bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | Base 2 (sharp edge: a place-only dial can't curve 3D or 4D space) + famous-problem lift (gravity): says what the law must add to reach Einstein, a metric. | Hinges on the edge being checked, not proved; if a Lean proof shows a weaker addition suffices, the edge moves. |
+| C13 | checked result | bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | Base 2 (sharp edge: a place-only dial can't curve 3D or 4D space) + famous-problem lift (gravity): says what the operation must add to reach Einstein, a metric. | Hinges on the edge being checked, not proved; if a Lean proof shows a weaker addition suffices, the edge moves. |
 | C44 | checked result | result | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | Base 2 (Penrose's chance exact at every spin with sides shifted by ½; the operation's link is the lift 1 + 2j) + famous-problem lift (quantum gravity: spin networks to distances). | Hinges on a literature check: if the exact formula is in print it stays a reframing; the operation's part is one step of the lift. |
-| C46 | checked result | bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | Base 2 (sharp edge: the operation adds no length unit to spin networks) + famous-problem lift (quantum gravity: where the Planck scale comes from). | – |
+| C46 | checked result | bound | The operation adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, … | Base 2 (sharp edge: the operation adds no length unit to spin networks) + famous-problem lift (quantum gravity: where the Planck scale comes from). | – |
 | C26 | open | result | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | Base 3 if it holds: it would explain why the Newman–Janis shift works, a puzzle in gravity, from i being a dial setting. | Open: the page says the operation does not explain it yet. |
 
 **Union-closed sets**
 
 | Id | Rung | Kind | Claim | Why it scores 3 | Hinges on |
 |---|---|---|---|---|---|
-| C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
+| C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
 By importance: 8 at 0 (foundation), 22 at 1 (restates), 53 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 58 scores hinge on open work; each says how in its entry below.
 
@@ -47,10 +47,10 @@ By importance: 8 at 0 (foundation), 22 at 1 (restates), 53 at 2 (unifies), 13 at
 
 The few theorems to read first, all proved in Lean. The same list is [headlines.csv](headlines.csv), and the full table is [claims.csv](claims.csv); both open in Excel.
 
-- **C01** (importance 0) The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
+- **C01** (importance 0) The operation a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
 - **C02** (importance 0) The lift turns the operation into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b).
 - **C05** (importance 0) The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines gives the line of a ∘ₖ b, every one keeps the centre −1/k fixed, and the slope is 0 exactly at a = −1/k.
-- **C10** (importance 2) Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
+- **C10** (importance 2) Velocity addition (u + v)/(1 + uv) is the operation in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
 - **C12** (importance 1) In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = M/r, and full light bending forces γ = 1.
 
 ## The ladder
@@ -74,15 +74,15 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
-| C01 | theorem | 0 | ready | known | The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and … | – |
+| C01 | theorem | 0 | ready | known | The operation a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring … | – |
 | C02 | theorem | 0 | ready | known | The lift turns the operation into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b). | C01 |
-| C03 | theorem | 0 | ready | known | At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the k = 1 … | C01 |
+| C03 | theorem | 0 | ready | known | At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the … | C01 |
 | C04 | theorem | 0 | ready | known | Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 the wall −1 has no way back, … | C01, C02 |
 | C05 | theorem | 0 | ready | known | The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines … | C01, C02, C04 |
 | C06 | theorem | 0 | ready | known | Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in the two orders, so for … | C05 |
 | C07 | theorem | 2 | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
 | C08 | theorem | 1 | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
-| C23 | checked result | 3 | ready | unsure, bound | The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only … | C05, C06, C07 |
+| C23 | checked result | 3 | ready | unsure, bound | The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; … | C05, C06, C07 |
 | C99 | checked result | 2 | ready | reframing, bound | Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain (square, cubic or … | C75, C78, C82 |
 
 ### 1 · [Dials](../topics/1__dials/)
@@ -90,8 +90,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
 | C19 | theorem | 1 | ready | reframing | With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering are exactly the dials with t … | C01 |
-| C20 | theorem | 1 | ready | reframing, bound | The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and … | C19 |
-| C40 | theorem | 2 | ready | reframing | Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n … | C01, C02, C04 |
+| C20 | theorem | 1 | ready | reframing, bound | The operation's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, … | C19 |
+| C40 | theorem | 2 | ready | reframing | Each step of the operation stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at … | C01, C02, C04 |
 | C41 | checked result | 2 | ready | reframing, bound | The geometric and dynamic views of the growth dial meet at the wall: one more derivative of the flow dy/dt = y^(1 − k) … | C40 |
 | C43 | checked result | 2 | ready | reframing, bound, **forced fit** | Read as the slope of the e-folding time, the dial k measured on real growth turns: world population held k ≈ −1 to … | C40 |
 
@@ -99,7 +99,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
-| C21 | theorem | 1 | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's … | C01 |
+| C21 | theorem | 1 | ready | new | In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the … | C01 |
 | C22 | position | 1 | ready | new | For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + … | – |
 
 ### 3 · [Quantum](../topics/3__quantum/)
@@ -112,44 +112,44 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C98 | checked result | 2 | ready | reframing | With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond local turns ties the record into … | C44, C71, C82, C95 |
 | C72 | checked result | 2 | draft | reframing, **forced fit** | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C71 |
 | C73 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C71 |
-| C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a … | – |
+| C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the operation's quantum dial: … | – |
 
 ### 4 · [Gravity, spacetime, time](../topics/4__gravity/)
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
-| C10 | theorem | 2 | ready | reframing | Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the … | C02, C07 |
+| C10 | theorem | 2 | ready | reframing | Velocity addition (u + v)/(1 + uv) is the operation in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and … | C02, C07 |
 | C11 | theorem | 1 | ready | reframing | Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one … | C10 |
 | C12 | theorem | 1 | ready | reframing | In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = … | C04, C10 |
-| C27 | theorem | 3 | ready | known, bound | The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | C01 |
-| C28 | theorem | 3 | ready | reframing | The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the … | C01 |
+| C27 | theorem | 3 | ready | known, bound | The operation alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is … | C01 |
+| C28 | theorem | 3 | ready | reframing | The operation's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes … | C01 |
 | C29 | theorem | 2 | ready | reframing | Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = L(t) ∘ₖ L(t−2) erase nothing; a … | C01 |
 | C30 | theorem | 3 | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
 | C31 | theorem | 2 | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
-| C35 | theorem | 3 | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law … | C01, C30 |
-| C55 | theorem | 1 | ready | reframing | A writer of the law's log hides its order and cost: an event's seed composed with the values just below it is the same … | C01, C04, C27 |
+| C35 | theorem | 3 | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the … | C01, C30 |
+| C55 | theorem | 1 | ready | reframing | A writer of the operation's log hides its order and cost: an event's seed composed with the values just below it is … | C01, C04, C27 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C44 | checked result | 3 | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
 | C45 | checked result | 3 | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
-| C46 | checked result | 3 | ready | unsure, bound | The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the … | C04, C44 |
+| C46 | checked result | 3 | ready | unsure, bound | The operation adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, … | C04, C44 |
 | C47 | checked result | 3 | ready | reframing | A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and … | C01, C23, C45 |
 | C51 | checked result | 2 | ready | reframing | Run out and back with no viscosity, a coarse view misses its start by its drops added like spreads, B ≈ √(Σ dₙ²) … | C05, C50 |
 | C52 | checked result | 2 | ready | reframing | One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can measure it (every wavelength … | C28, C46 |
 | C53 | checked result | 2 | ready | known, bound | The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its size needs ħ and G; a regular … | C28, C46, C52 |
 | C54 | checked result | 2 | ready | reframing, bound | In 3D turbulence (48³, out and back with no viscosity) the 2D squares rule fails: settings that drop little miss their … | C05, C51 |
-| C56 | checked result | 2 | ready | reframing, bound | Of eight traces a writer of the law's log would leave, the record shows its rules (a light cone, nothing erased off … | C27, C28, C29, C55 |
-| C58 | checked result | 2 | ready | reframing, bound | A hidden writer of the scalar law can't reach quantum odds unseen: a bit sent at any finite speed drops CHSH from 2√2 … | C28, C55, C56 |
+| C56 | checked result | 2 | ready | reframing, bound | Of eight traces a writer of the operation's log would leave, the record shows its rules (a light cone, nothing erased … | C27, C28, C29, C55 |
+| C58 | checked result | 2 | ready | reframing, bound | A hidden writer of the scalar operation can't reach quantum odds unseen: a bit sent at any finite speed drops CHSH … | C28, C55, C56 |
 | C59 | checked result | 1 | ready | reframing, bound | Nothing earlier can read the probability cloud before it settles: no-signalling held for every local operation tried … | C28, C58 |
-| C60 | checked result | 2 | ready | reframing, bound | Collapse fits the law's log only as bookkeeping: summing only the paths through what is written gives … | C29, C59 |
-| C61 | checked result | 1 | ready | reframing | Feynman's path weight is the law at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly … | – |
+| C60 | checked result | 2 | ready | reframing, bound | Collapse fits the operation's log only as bookkeeping: summing only the paths through what is written gives … | C29, C59 |
+| C61 | checked result | 1 | ready | reframing | Feynman's path weight is the operation at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly … | – |
 | C62 | checked result | 2 | ready | new | On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly when each cell is written by the … | C27, C52, C53 |
-| C63 | checked result | 2 | ready | new, bound | On random cells the log's local rules fail and its waves are lost: making every small diamond obey the law freezes the … | C62 |
+| C63 | checked result | 2 | ready | new, bound | On random cells the log's local rules fail and its waves are lost: making every small diamond obey the operation … | C62 |
 | C64 | checked result | 2 | ready | reframing, bound | Diósi–Penrose's clock ħ/E_G is exactly one write per 8π of squared clock-slope mismatch (ℓ_P\|∇Δm\|)² summed over Planck … | C60 |
 | C65 | checked result | 1 | ready | reframing | The time helix's second axis is the pull of probability: odds move between two readings at W\|a\|\|b\| sin(phase gap) and … | C61 |
 | C66 | checked result | 1 | ready | reframing | Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's … | C65 |
-| C67 | checked result | 2 | ready | reframing, bound | The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx … | – |
-| C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it … | C67 |
+| C67 | checked result | 2 | ready | reframing, bound | The operation cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y … | – |
+| C68 | checked result | 1 | ready | reframing | A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a step of the operation on the dial k = −1/x_{i+1} set by … | C67 |
 | C69 | checked result | 2 | ready | reframing | With each point's clock a whole frame (clock plus three rulers) synced at the cheapest cost that doesn't charge for … | C02, C47 |
 | C70 | checked result | 2 | ready | reframing | The price of one more unit of energy at a place is its clock rate: the shadow price of the supply budget at each cell … | C02, C69 |
 | C76 | checked result | 2 | ready | reframing, bound | A cell drops below the vacuum only when a record of its own jitter is used (classical frames never can), by E_max(1 − … | C28 |
@@ -171,7 +171,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C94 | checked result | 2 | ready | reframing, **forced fit** | Three equal coils sharing one link turn give quark colour in thirds: a quark (one coil wound once) carries a third of … | C83, C92 |
 | C97 | checked result | 2 | ready | reframing, bound, **forced fit** | In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its bunch costs about in step with … | C94 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
-| C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
+| C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
 
 ### 5 · [Fields, matter, heat, flow](../topics/5__fields/)
@@ -179,7 +179,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
 | C16 | theorem | 2 | ready | reframing | A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and the Doppler factor obeys (D₁D₂)² … | C07, C10 |
-| C17 | theorem | 2 | ready | reframing | Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to … | C01, C04 |
+| C17 | theorem | 2 | ready | reframing | Folding eigenvalues by the operation splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold … | C01, C04 |
 | C18 | theorem | 1 | ready | reframing | Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = 1 − s². | C01 |
 
 ### 6 · [Big open problems](../topics/6__big-problems/)
@@ -188,7 +188,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C88 | theorem | 0 | ready | known | Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones are exactly the operation … | C05 |
 | C96 | theorem | 0 | ready | known | Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does nothing and at most one … | C88, C05 |
-| C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
+| C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | C01, C02 |
 | C48 | checked result | 2 | ready | reframing, **forced fit** | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
@@ -200,16 +200,16 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
-| C33 | theorem | 2 | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the law r ∘ₖ s; the … | C01 |
+| C33 | theorem | 2 | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the operation r ∘ₖ s; the … | C01 |
 | C34 | theorem | 1 | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
-| C39 | checked result | 1 | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's … | C33, C34 |
+| C39 | checked result | 1 | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
-| C09 | theorem | 1 | ready | reframing | At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson … | C01, C04 |
-| C24 | checked result | 2 | ready | new, bound | Proofs through the law are not shorter: on six known results, the route through the operation never beat a control … | C01 |
+| C09 | theorem | 1 | ready | reframing | At k = 1 the operation is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its … | C01, C04 |
+| C24 | checked result | 2 | ready | new, bound | Proofs through the operation are not shorter: on six known results, the route through the operation never beat a … | C01 |
 
 No rows yet on: 8 Applied fields.
 
@@ -222,7 +222,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C43 | checked result | Tuned: the dial k (one fixed k, a k turning in time, and Kapitza's model) fitted to the growth record. Against: the UN and World Bank population record and Rupp's chip trend data. Where it broke: fitted to the record up to 1970, 1980 or 1990, no curve saw the turn coming, and both turning models put the turn 17 to 26 years late. |
 | C48 | checked result | Tuned: the constant C in the effective viscosity ν + C·U·h, set per run (C = 0.17 to 0.33). Against: exact Cole–Hopf solutions of Burgers' equation. Where it broke: in 2D the grain is not one viscosity; the energy budget asks 1.65 to 2.4 times the viscosity the shapes ask (C49). |
 | C49 | checked result | Tuned: a larger viscosity ν chosen so Navier–Stokes matches the graphics runs of a shear layer. Against: the graphics fluid's own runs. Where it broke: the energy budget and the shapes ask viscosities 1.65 to 2.4 times apart, so no single tuned ν fits both, and vorticity confinement fixes the energy while missing the field by 191%. |
-| C72 | checked result | Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand. |
+| C72 | checked result | Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails. Axiom 4 was retired Dec 2, 19:36, once its parts followed from flagged axioms 6 and 7 (C95, C98), so the rule is no longer added on its own; it now stands on those two flagged axioms. |
 | C74 | checked result | Tuned: the rule that rulers compose like clocks past first order (rate × length = 1 at every order, 4.4.29.20's patch carried up), added flagged on Brennan's answer "Flag." (Dec 1, 23:48). Against: light bending, Mercury and the binary pulsars, which it passes without a number chosen. Where it broke: the ringdown. GW250114's tone and damping need rulers at least a third of the way to general relativity's at second order (4.4.29.23, 4.4.29.29, C79), and the exponential sits at zero; the ruler check (4.4.29.30, C80) shows it is the relabelling-fair frame with gravity's own energy counted again. Retired Dec 2, 2026. |
 | C79 | checked result | Tuned: the spinning metric is the Newman–Janis recipe (Azreg-Aïnou's form), not derived; stands on C74; ℓ = 2 scaling from 4.4.29.26. Against: GW250114's ringdown and the EHT Sgr A* shadow. Where it broke: the ringdown, tone and length both; the shadow passes. |
 | C85 | checked result | Tuned: round 1's coil stiffnesses, link turns and odd-strand winding. Against: three colours as three distinct places. Where it broke: strands prefer the grid axis, where the row has two places. |
@@ -268,9 +268,9 @@ A check marked *CI* runs on every push (it is in [checks_framework.txt](../tools
 The same rows as links back to the operation, for following what rests on what. The operation (C01) is the root. Each row sits under the first row it uses; the others it uses are listed after it. Positions are left out, since none of them uses the operation.
 
 ```
-C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, …
+C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its …
     C02 [theorem, known] The lift turns the operation into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b).
-        C10 [theorem, reframing] Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with …   (also uses C07)
+        C10 [theorem, reframing] Velocity addition (u + v)/(1 + uv) is the operation in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) …   (also uses C07)
             C11 [theorem, reframing] Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), …
             C32 [checked result, known, bound] In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ …
             C81 [checked result, reframing, bound] Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time …   (also uses C80)
@@ -281,7 +281,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C74 [checked result, known, write-up draft] With rulers composing like clocks at every order, the lift makes gravity's whole jet the …   (also uses C69)
             C77 [checked result, new, bound] With the exponential clock (retired Dec 2, 2026; C79, C80) a record is held, not …
             C79 [checked result, new, bound] The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring …
-    C03 [theorem, known] At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so …
+    C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
             C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
@@ -292,12 +292,12 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
-        C25 [open, unsure] Hypothesis: the universe is an append-only log of law steps, so information is never …   (also uses C05, C27, C28, C29)
-        C46 [checked result, unsure, bound] The law adds no length unit to spin networks: Penrose's chances depend only on ratios of …   (also uses C44)
+        C25 [open, unsure] Hypothesis: the universe is an append-only log of steps of the operation, so information …   (also uses C05, C27, C28, C29)
+        C46 [checked result, unsure, bound] The operation adds no length unit to spin networks: Penrose's chances depend only on …   (also uses C44)
     C05 [theorem, known] The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = …   (also uses C02, C04)
         C06 [theorem, known] Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in …
         C13 [checked result, reframing, bound] A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's …   (also uses C12)
-        C23 [checked result, unsure, bound] The law runs unchanged on matrices, number systems and tensors, and allows every …   (also uses C06, C07)
+        C23 [checked result, unsure, bound] The operation runs unchanged on matrices, number systems and tensors, and allows every …   (also uses C06, C07)
         C51 [checked result, reframing] Run out and back with no viscosity, a coarse view misses its start by its drops added …   (also uses C50)
         C54 [checked result, reframing, bound] In 3D turbulence (48³, out and back with no viscosity) the 2D squares rule fails: …   (also uses C51)
         C88 [theorem, known] Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free …
@@ -305,33 +305,33 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C07 [theorem, known] The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x …   (also uses C05)
         C16 [theorem, reframing] A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and …   (also uses C10)
     C08 [theorem, reframing] On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, …
-    C09 [theorem, reframing] At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a …   (also uses C04)
-    C17 [theorem, reframing] Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall …   (also uses C04)
+    C09 [theorem, reframing] At k = 1 the operation is Mathlib's PreQuasiregular multiplication, and an element of a …   (also uses C04)
+    C17 [theorem, reframing] Folding eigenvalues by the operation splits over disjoint groups, one eigenvalue on the …   (also uses C04)
     C18 [theorem, reframing] Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) ∘₋₁ (1 − s) = …
     C19 [theorem, reframing] With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points of partnering …
-        C20 [theorem, reframing, bound] The law's dials halve the power set by joining but never by iteration: a dial rule gives …
+        C20 [theorem, reframing, bound] The operation's dials halve the power set by joining but never by iteration: a dial rule …
     C21 [theorem, new] In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the …
-    C24 [checked result, new, bound] Proofs through the law are not shorter: on six known results, the route through the …
-    C27 [theorem, known, bound] The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with …
-        C56 [checked result, reframing, bound] Of eight traces a writer of the law's log would leave, the record shows its rules (a …   (also uses C28, C29, C55)
+    C24 [checked result, new, bound] Proofs through the operation are not shorter: on six known results, the route through …
+    C27 [theorem, known, bound] The operation alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed …
+        C56 [checked result, reframing, bound] Of eight traces a writer of the operation's log would leave, the record shows its rules …   (also uses C28, C29, C55)
         C62 [checked result, new] On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly …   (also uses C52, C53)
             C63 [checked result, new, bound] On random cells the log's local rules fail and its waves are lost: making every small …
-    C28 [theorem, reframing] The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same …
+    C28 [theorem, reframing] The operation's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the …
         C52 [checked result, reframing] One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can …   (also uses C46)
         C53 [checked result, known, bound] The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its …   (also uses C46, C52)
-        C58 [checked result, reframing, bound] A hidden writer of the scalar law can't reach quantum odds unseen: a bit sent at any …   (also uses C55, C56)
+        C58 [checked result, reframing, bound] A hidden writer of the scalar operation can't reach quantum odds unseen: a bit sent at …   (also uses C55, C56)
         C59 [checked result, reframing, bound] Nothing earlier can read the probability cloud before it settles: no-signalling held for …   (also uses C58)
         C76 [checked result, reframing, bound] A cell drops below the vacuum only when a record of its own jitter is used (classical …
     C29 [theorem, reframing] Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs like L(t+1) = …
-        C60 [checked result, reframing, bound] Collapse fits the law's log only as bookkeeping: summing only the paths through what is …   (also uses C59)
+        C60 [checked result, reframing, bound] Collapse fits the operation's log only as bookkeeping: summing only the paths through …   (also uses C59)
             C64 [checked result, reframing, bound] Diósi–Penrose's clock ħ/E_G is exactly one write per 8π of squared clock-slope mismatch …
     C30 [theorem, reframing, bound] Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − …   (also uses C28)
     C33 [theorem, reframing] On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine …
         C39 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
-    C38 [checked result, reframing, bound] On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
-    C40 [theorem, reframing] Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at …   (also uses C02, C04)
+    C38 [checked result, reframing, bound] On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
+    C40 [theorem, reframing] Each step of the operation stretches about the wall −1/k by its slope m = 1 + k·a (a …   (also uses C02, C04)
         C41 [checked result, reframing, bound] The geometric and dynamic views of the growth dial meet at the wall: one more derivative …
         C43 [checked result, reframing, bound] Read as the slope of the e-folding time, the dial k measured on real growth turns: world …
     C44 [checked result, reframing] Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the …   (also uses C02)
@@ -339,7 +339,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C98 [checked result, reframing] With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond …   (also uses C71, C82, C95)
     C45 [checked result, reframing, bound] Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and …   (also uses C23)
     C47 [checked result, reframing] A single complex dial is exactly one time and three space directions: of the real, …   (also uses C23, C45)
-    C55 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
+    C55 [theorem, reframing] A writer of the operation's log hides its order and cost: an event's seed composed with …   (also uses C04, C27)
     C82 [checked result, reframing] With flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two …   (also uses C47, C70)
         C83 [checked result, reframing, bound] Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral …
             C85 [checked result, reframing, bound] The cubic cell grid does not give quark colour: straight held-quark strands run cheapest …
@@ -358,11 +358,11 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
 **Not hanging off the operation.** These are in the repo, but they don't use the operation, so the operation doesn't explain them. They are the first place to ask whether a row belongs here:
 
 - **C31** No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher hyperoperation: … ([4.1.4-S](../topics/4__gravity/4_1_4__derivative-rungs/README.md))
-- **C61** Feynman's path weight is the law at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly e^{iS/ħ}, each step's flat … ([4.4.28-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/README.md))
+- **C61** Feynman's path weight is the operation at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly e^{iS/ħ}, each step's … ([4.4.28-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/README.md))
 - **C65** The time helix's second axis is the pull of probability: odds move between two readings at W|a||b| sin(phase gap) and never with the first … ([4.4.28.1-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/README.md))
 - **C66** Three strands turning together around time carry one phase (the time helix) plus a shape on a sphere that is a qubit's state space (n … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
-- **C67** The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
-- **C68** A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it passes; read this … ([4.4.29.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/README.md))
+- **C67** The operation cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal … ([4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md))
+- **C68** A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a step of the operation on the dial k = −1/x_{i+1} set by the strand it … ([4.4.29.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/README.md))
 - **C71** With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's CHSH sum stays within … ([3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md))
 - **C73** A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync field (gravity) around … ([3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md))
 
@@ -372,12 +372,12 @@ Proved in Lean. The statement is the authority; the sentence is its plain readin
 
 ### C01 · theorem · known
 
-The law a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
+The operation a ∘ₖ b = a + b + k·ab is commutative and associative, with 0 as its identity, over any commutative ring and for every dial k.
 
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_comm`, `CircleOp.circK_assoc`, `CircleOp.circK_zero`
 - **Checks:** [`topics/0__trunk/0_1_3__operations-catalog/checks.py`](../topics/0__trunk/0_1_3__operations-catalog/checks.py) (CI)
-- **Importance 0 (foundation):** Foundation: the law's own algebra (a formal group law); everything rests on it, it explains nothing beyond itself.
+- **Importance 0 (foundation):** Foundation: the operation's own algebra (a formal group law); everything rests on it, it explains nothing beyond itself.
 - **Sources and notes:** Multiplicative formal group law (Bochner 1946, Lazard 1955); at k = 1 the circle operation of ring theory (Perlis 1942, Jacobson 1945)
 
 ### C02 · theorem · known
@@ -392,11 +392,11 @@ The lift turns the operation into multiplication: 1 + k·(a ∘ₖ b) = (1 + k·
 
 ### C03 · theorem · known
 
-At k = 0 the law is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the k = 1 law in other units.
+At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), so every nonzero dial is the operation at k = 1 in other units.
 
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_weight_zero`, `CircleOp.circK_scale`
-- **Importance 0 (foundation):** Foundation: every nonzero dial is the k = 1 law in other units.
+- **Importance 0 (foundation):** Foundation: every nonzero dial is the operation at k = 1 in other units.
 - **Uses:** C01
 - **Sources and notes:** Rescaling of formal group laws; one curved and one flat one-parameter subgroup of the ax + b group
 
@@ -406,7 +406,7 @@ Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k)
 
 - **Page:** [0.1.1-S](../topics/0__trunk/0_1_1__axioms/README.md) Mult-add as an axiom: what follows (write-up ready)
 - **Lean:** `CircleOp.circK_wall`, `CircleOp.no_circInv_at_wall`, `CircleOp.circInv_circ`
-- **Importance 0 (foundation):** Foundation: the wall and the way back, the law's own algebra.
+- **Importance 0 (foundation):** Foundation: the wall and the way back, the operation's own algebra.
 - **Uses:** C01, C02
 - **Sources and notes:** Quasiregular elements and the adjoint group (Perlis 1942, Jacobson 1945)
 
@@ -428,7 +428,7 @@ Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b
 - **Page:** [0.7-S](../topics/0__trunk/0_7__slope-intercept/README.md) The operation in the letters of y = mx + b, and its polar view (write-up ready)
 - **Lean:** `SlopeIntercept.order_gap_dials`
 - **Checks:** [`topics/0__trunk/0_7__slope-intercept/checks.py`](../topics/0__trunk/0_7__slope-intercept/checks.py) (CI)
-- **Importance 0 (foundation):** Foundation: lines on different dials don't commute; the law's own algebra, used by the signature rows.
+- **Importance 0 (foundation):** Foundation: lines on different dials don't commute; the operation's own algebra, used by the signature rows.
 - **Uses:** C05
 - **Sources and notes:** Elementary affine geometry: affine maps commute exactly when they share a fixed point
 
@@ -455,17 +455,17 @@ On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, a
 
 ### C09 · theorem · reframing
 
-At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson radical exactly when it has a way back at every dial.
+At k = 1 the operation is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its Jacobson radical exactly when it has a way back at every dial.
 
 - **Page:** [9.1.4-S](../topics/9__reviews/9_1_4__mathlib-map/README.md) Mathlib map: what Mathlib already has that is ours (write-up ready)
 - **Lean:** [`circK_one_eq_quasiregular_mul`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/CircleOperation.lean) (Mathlib), [`mem_jacobson_iff_wayBack`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/Jacobson.lean) (Mathlib)
-- **Importance 1 (restates):** Base 1: the Jacobson radical through quasiregularity, known ring theory in the law's notation.
+- **Importance 1 (restates):** Base 1: the Jacobson radical through quasiregularity, known ring theory in the operation's notation.
 - **Uses:** C01, C04
 - **Sources and notes:** The Jacobson radical by quasiregularity is textbook ring theory; the Lean link to Mathlib is ours
 
 ### C10 · theorem · reframing
 
-Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
+Velocity addition (u + v)/(1 + uv) is the operation in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
 
 - **Page:** [4.1.1-S](../topics/4__gravity/4_1_1__relativity/README.md) Special relativity's velocity addition through the circle operation (Nov 25, 2026) (write-up ready)
 - **Lean:** `Relativity.dop_vel`, `Relativity.landscape_walls`
@@ -475,11 +475,11 @@ Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘
 
 ### C11 · theorem · reframing
 
-Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one cross term of the law.
+Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming from the one cross term of the operation.
 
 - **Page:** [4.1.2-S](../topics/4__gravity/4_1_2__twisted-boosts/README.md) Twisted boosts: non-collinear boosts in the circle-operation picture (Nov 25, 2026) (write-up ready)
 - **Lean:** `TwistedBoosts.twist_half_angle`
-- **Importance 1 (restates):** Base 1: the Thomas–Wigner twist, known (Ungar's gyrovectors), read off the law's cross term.
+- **Importance 1 (restates):** Base 1: the Thomas–Wigner twist, known (Ungar's gyrovectors), read off the operation's cross term.
 - **Uses:** C10
 - **Sources and notes:** Thomas precession and the Wigner rotation (Thomas 1926, Wigner 1939)
 
@@ -489,7 +489,7 @@ In Schwarzschild's metric the clock and radial-ruler deficits are circle inverse
 
 - **Page:** [4.2.1-S](../topics/4__gravity/4_2_1__general-relativity/README.md) General relativity through the circle operation (Nov 25, 2026) (write-up ready)
 - **Lean:** `GeneralRelativity.deficits_inverse`, `GeneralRelativity.full_bending_iff`
-- **Importance 1 (restates):** Base 1: the one known fact g_tt·g_rr = −1 read as law inverses; γ = 1 comes from the light-bending formula, not the law.
+- **Importance 1 (restates):** Base 1: the one known fact g_tt·g_rr = −1 read as inverses under the operation; γ = 1 comes from the light-bending formula, not the operation.
 - **Uses:** C04, C10
 - **Sources and notes:** Painlevé 1921, Gullstrand 1922, Hamilton and Lisle 2008 (the river model); the PPN parameter γ
 
@@ -499,13 +499,13 @@ A dial boost keeps the wave equation free of a cross term exactly when c²·d = 
 
 - **Page:** [5.1.1-S](../topics/5__fields/5_1_1__electromagnetism/README.md) Electromagnetism through the circle operation (Nov 25, 2026) (write-up ready)
 - **Lean:** `Electromagnetism.wave_cross_zero_iff`, `Electromagnetism.doppler_circ`
-- **Importance 2 (unifies):** Base 2: the wave equation's own symmetry picks the light-cone dial c²·d = −1, and Doppler factors compose by the law; known (Voigt, Lorentz).
+- **Importance 2 (unifies):** Base 2: the wave equation's own symmetry picks the light-cone dial c²·d = −1, and Doppler factors compose by the operation; known (Voigt, Lorentz).
 - **Uses:** C07, C10
 - **Sources and notes:** Standard special relativity of the wave equation; the dial reading is ours and makes no new prediction
 
 ### C17 · theorem · reframing
 
-Folding eigenvalues by the law splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to the wall, and the variance is a straight line in k through the Poisson value.
+Folding eigenvalues by the operation splits over disjoint groups, one eigenvalue on the wall −1/k sends the whole fold to the wall, and the variance is a straight line in k through the Poisson value.
 
 - **Page:** [5.2.4-S](../topics/5__fields/5_2_4__dial-point-processes/README.md) Point processes on the dial (Nov 25, 2026) (write-up ready)
 - **Lean:** `DialPointProcesses.fold_append`, `DialPointProcesses.wall_absorbs`, `DialPointProcesses.fano_line`
@@ -519,7 +519,7 @@ Two Curzon–Ahlborn steps make one Carnot step: with s² = T_c/T_h, (1 − s) �
 
 - **Page:** [5.2.1-S](../topics/5__fields/5_2_1__thermodynamics/README.md) Thermodynamics (write-up ready)
 - **Lean:** `ThermoFused.curzon_ahlborn_half`
-- **Importance 1 (restates):** Base 1: engines in series multiply 1 − η, the law at k = −1; Curzon–Ahlborn as the half step is a nice picture of a root.
+- **Importance 1 (restates):** Base 1: engines in series multiply 1 − η, the operation at k = −1; Curzon–Ahlborn as the half step is a nice picture of a root.
 - **Uses:** C01
 - **Sources and notes:** Curzon and Ahlborn 1975; the k = −1 reading is ours
 
@@ -529,13 +529,13 @@ With r² = 2 the dial h = r − 1 satisfies h ∘₁ h = 1, and the fixed points
 
 - **Page:** [1.4.6-S](../topics/1__dials/1_4_6__fractional-powerset-dials/README.md) The power set with one dial per element (Nov 25, 2026) (write-up ready)
 - **Lean:** `PowersetDials.half_dial`, `PowersetDials.partner_fixed_iff`
-- **Importance 1 (restates):** Base 1: √2 − 1 as the law's square root of 1 at k = 1; one line of algebra, reaches nothing outside its page.
+- **Importance 1 (restates):** Base 1: √2 − 1 as the operation's square root of 1 at k = 1; one line of algebra, reaches nothing outside its page.
 - **Uses:** C01
 - **Sources and notes:** Elementary; the power-set reading is ours
 
 ### C20 · theorem · reframing · bound
 
-The law's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and no size rule with f 0 = 1 has f (f n) = 2ⁿ; with the axiom of choice there is no dyadic dial at all, since no monotone family F k on the natural numbers has F (k + 1) ∘ F (k + 1) = F k with F 0 strictly growing.
+The operation's dials halve the power set by joining but never by iteration: a dial rule gives the empty set weight 1, and no size rule with f 0 = 1 has f (f n) = 2ⁿ; with the axiom of choice there is no dyadic dial at all, since no monotone family F k on the natural numbers has F (k + 1) ∘ F (k + 1) = F k with F 0 strictly growing.
 
 - **Page:** [1.4.5-S](../topics/1__dials/1_4_5__fractional-powerset/README.md) Fractional power set: a dial between X and P(X) (Nov 25, 2026) (write-up ready)
 - **Lean:** `PowersetDials.no_iterate_half`, `FractionalPowerset.no_dyadic_dial`
@@ -545,7 +545,7 @@ The law's dials halve the power set by joining but never by iteration: a dial ru
 
 ### C21 · theorem · new
 
-In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the law's own dial runs from cube to simplex.
+In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whole cube at k = −1 and the simplex at k = 0, so the operation's own dial runs from cube to simplex.
 
 - **Page:** [2.2.10-O](../topics/2__shapes/2_2_10__cube-simplex-sphere/README.md) Cube, simplex and sphere on one dial: what each step gives up (write-up ready)
 - **Lean:** `CubeSimplex.fold_cube`, `CubeSimplex.fold_simplex`, `CubeSimplex.either_unit`, `CubeSimplex.fold_either`
@@ -556,23 +556,23 @@ In the corner [0, 1]ⁿ the region x₁ ∘ₖ … ∘ₖ xₙ ≤ 1 is the whol
 
 ### C27 · theorem · known · bound
 
-The law alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is unique; a log reversed with every entry undone folds to the undo of the original, in any semiring (so for matrices too); and on turns by fractions of a full turn, any set closed under composition holds an undo of each of its turns.
+The operation alone gives no arrow of time: the undo of a ∘ₖ b is the undo of a composed with the undo of b, and it is unique; a log reversed with every entry undone folds to the undo of the original, in any semiring (so for matrices too); and on turns by fractions of a full turn, any set closed under composition holds an undo of each of its turns.
 
 - **Page:** [4.4.20-O](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log? (write-up ready)
 - **Lean:** `GrownHelix.undo_comp`, `GrownHelix.undo_unique`, `GrownHelix.fold_reverse_undo`, `GrownHelix.turn_rule_contains_undo`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py) (by hand)
-- **Importance 3 (core):** Base 2 (sharp edge, group algebra) + famous-problem lift (time's arrow): the law alone gives no arrow, so any arrow must come from something added.
+- **Importance 3 (core):** Base 2 (sharp edge, group algebra) + famous-problem lift (time's arrow): the operation alone gives no arrow, so any arrow must come from something added.
 - **Uses:** C01
-- **Sources and notes:** Loschmidt 1876 (reversible steps pick no direction); inverse of a product reversed (textbook group theory); a submonoid of a finite group is a subgroup. What is not proved: the climb's two arrows (they need real logarithms), and that no other part of the law supplies the missing bit (argued on 4.4.20, try 5).
+- **Sources and notes:** Loschmidt 1876 (reversible steps pick no direction); inverse of a product reversed (textbook group theory); a submonoid of a finite group is a subgroup. What is not proved: the climb's two arrows (they need real logarithms), and that no other part of the operation supplies the missing bit (argued on 4.4.20, try 5).
 
 ### C28 · theorem · reframing
 
-The law's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the row before from two consecutive rows, spreads a change at most one cell per row, and is solved by every f(i − t) ∘ₖ g(i + t), a signal running each way at exactly the write speed.
+The operation's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes the row before from two consecutive rows, spreads a change at most one cell per row, and is solved by every f(i − t) ∘ₖ g(i + t), a signal running each way at exactly the write speed.
 
 - **Page:** [4.4.20-O](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log? (write-up ready)
 - **Lean:** `GrownHelix.writes_mirror`, `GrownHelix.writes_prev_unique`, `GrownHelix.light_cone`, `GrownHelix.waves_solve`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/checks.py) (by hand)
-- **Importance 3 (core):** Base 2 (the law's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. *Hinges on:* Drops to 2 if the write speed as light speed stays a picture with no further use.
+- **Importance 3 (core):** Base 2 (the operation's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. *Hinges on:* Drops to 2 if the write speed as light speed stays a picture with no further use.
 - **Uses:** C01
 - **Sources and notes:** Reversible cellular automata (Fredkin; Toffoli and Margolus 1987); discrete d'Alembert solution of the 1+1 wave equation; Lieb and Robinson 1972 for the cone bound. What is not proved: that these products are all the solutions, that a change reaches the cone's edge, and the physical reading that light is the writing; c's value is a choice of units (4.4.20, try 8).
 
@@ -589,7 +589,7 @@ Every write next = last ∘ₖ old reads back exactly, so uneven-memory logs lik
 
 ### C30 · theorem · reframing · bound
 
-Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the content-weighted mean of the dials, one dial in gives back the plain law, and the write is its own mirror (undo it and read backward); but slopes multiply, so the climb runs alone and the dial never feeds back.
+Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the content-weighted mean of the dials, one dial in gives back the plain operation, and the write is its own mirror (undo it and read backward); but slopes multiply, so the climb runs alone and the dial never feeds back.
 
 - **Page:** [4.4.22-O](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/README.md) Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way) (write-up ready)
 - **Lean:** `WrittenDial.dial_mean`, `WrittenDial.dial_mean_maps`, `WrittenDial.same_dial`, `WrittenDial.slope_comp`, `WrittenDial.slope_of_write`, `WrittenDial.climb_runs_alone`, `WrittenDial.sandwich_mirror`, `WrittenDial.sandwich_mirror_maps`
@@ -610,12 +610,12 @@ No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combin
 
 ### C33 · theorem · reframing
 
-On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the law r ∘ₖ s; the implicit step of y′ = λy has slope 1/(1 − kλ), the lift of the law's inverse −a/(1 + k·a); and the symmetric step (half forward, half back) is undone by running time backwards, while the explicit step leaves 1 − k²λ².
+On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the operation r ∘ₖ s; the implicit step of y′ = λy has slope 1/(1 − kλ), the lift of the operation's inverse −a/(1 + k·a); and the symmetric step (half forward, half back) is undone by running time backwards, while the explicit step leaves 1 − k²λ².
 
 - **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the operation for differential equations (write-up ready)
 - **Lean:** `JetSolver.eps_corner`, `JetSolver.sample_hom`, `JetSolver.product_rule_step`, `JetSolver.rates_by_law`, `JetSolver.forward_reversed`, `JetSolver.law_inv_cancel`, `JetSolver.backward_is_law_inverse`, `JetSolver.symmetric_reversed`
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
-- **Importance 2 (unifies):** Base 2: explicit, implicit and symmetric time steps as moves of the law, with the symmetric one undone by running time back; known methods joined.
+- **Importance 2 (unifies):** Base 2: explicit, implicit and symmetric time steps as moves of the operation, with the symmetric one undone by running time back; known methods joined.
 - **Uses:** C01
 - **Sources and notes:** Finite differences and Newton's form (Boole 1860, Jordan 1939); dual numbers with ε² = kε and the time-scale product rule (Hilger 1988); adjoint and symmetric one-step methods (Hairer, Lubich and Wanner 2006); Crank and Nicolson 1947. Proved at order 1 only; the higher orders are checked in checks.py.
 
@@ -628,22 +628,22 @@ An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real ra
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
 - **Importance 1 (restates):** Base 1 (bound, one tool): the known forward-Euler limit, seen as an interval centred on the wall.
 - **Uses:** C01, C33
-- **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis). New here is only the reading: the stability region is centred on the law's wall. Proved for real rates; the complex disc (the oscillator) is checked in checks.py. Split on Dec 1, 2026: the k = 0 divergence is now C39.
+- **Sources and notes:** Absolute stability region of forward Euler (Dahlquist 1963); the explicit heat-step limit (Courant, Friedrichs and Lewy 1928; von Neumann analysis). New here is only the reading: the stability region is centred on the operation's wall. Proved for real rates; the complex disc (the oscillator) is checked in checks.py. Split on Dec 1, 2026: the k = 0 divergence is now C39.
 
 ### C35 · theorem · new · bound
 
-A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the law with roles swapped gives a two-way rule that undoes exactly, returns the plain law on a uniform dial, and is its own time reverse with nothing undone or mirrored, as Einstein's equations are; started smooth it does not clump.
+A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the operation with roles swapped gives a two-way rule that undoes exactly, returns the plain operation on a uniform dial, and is its own time reverse with nothing undone or mirrored, as Einstein's equations are; started smooth it does not clump.
 
 - **Page:** [4.4.23-O](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/README.md) Does a dial that pushes back give time a direction? (no, as in general relativity; and the operation's two-way rule does not clump) (write-up ready)
 - **Lean:** `TwoWayDial.duality`, `TwoWayDial.undo_cancel`, `TwoWayDial.write_relation`, `TwoWayDial.reads_back`, `TwoWayDial.time_symmetric`, `TwoWayDial.fixed_dial_stays`, `TwoWayDial.fixed_dial_write`, `TwoWayDial.climb_feels_dial`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/checks.py`](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/checks.py) (by hand)
 - **Importance 3 (core):** Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). *Hinges on:* A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations.
 - **Uses:** C01, C30
-- **Sources and notes:** Einstein's equations are time-symmetric and general relativity's arrow is a boundary condition (Past Hypothesis, Albert 2000; Weyl curvature hypothesis, Penrose 1979); gravitational clumping (Lynden-Bell and Wood 1968; Padmanabhan 1990); two-headed arrows (Carroll and Chen 2004; Barbour, Koslowski and Mercati 2014); reversible second-order rules (Toffoli and Margolus 1987). What is not proved: that the two halves are free waves at first order and that a smooth start does not clump (an exact limit check and a floating-point run on 4.4.23), and that the whole matrix slope runs alone on maps of the plane (textbook, checked); the carry (values kept, p = 0) is a choice the law does not make.
+- **Sources and notes:** Einstein's equations are time-symmetric and general relativity's arrow is a boundary condition (Past Hypothesis, Albert 2000; Weyl curvature hypothesis, Penrose 1979); gravitational clumping (Lynden-Bell and Wood 1968; Padmanabhan 1990); two-headed arrows (Carroll and Chen 2004; Barbour, Koslowski and Mercati 2014); reversible second-order rules (Toffoli and Margolus 1987). What is not proved: that the two halves are free waves at first order and that a smooth start does not clump (an exact limit check and a floating-point run on 4.4.23), and that the whole matrix slope runs alone on maps of the plane (textbook, checked); the carry (values kept, p = 0) is a choice the operation does not make.
 
 ### C40 · theorem · reframing
 
-Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n steps compound by mⁿ, and the weight Z_k(t) = (1 + k·t)^(1/k) is exponential in its own clock, Z(s ∘ₖ t) = Z(s)·Z(t), with rungs ∏(1 − j·k): a line at k = 1, degree m at k = 1/m, e^t at k = 0, blow-up for k < 0.
+Each step of the operation stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n steps compound by mⁿ, and the weight Z_k(t) = (1 + k·t)^(1/k) is exponential in its own clock, Z(s ∘ₖ t) = Z(s)·Z(t), with rungs ∏(1 − j·k): a line at k = 1, degree m at k = 1/m, e^t at k = 0, blow-up for k < 0.
 
 - **Page:** [1.2.5-S](../topics/1__dials/1_2_5__growth-dial/README.md) The growth dial: exponential growth as one turn of the operation's dial (write-up ready)
 - **Lean:** `GrowthDial.stretch_about_wall`, `GrowthDial.translate_at_zero`, `GrowthDial.wpow_from_wall`, `GrowthDial.wpow_at_zero`, `GrowthDial.clock_pow`, `GrowthDial.periods_pow`, `GrowthDial.size_zero_at_wall`, `GrowthDial.no_size_at_wall`, `GrowthDial.rung_at_zero`, `GrowthDial.rung_line_stops`, `GrowthDial.rung_at_neg_one`
@@ -654,14 +654,14 @@ Each step of the law stretches about the wall −1/k by its slope m = 1 + k·a (
 
 ### C55 · theorem · reframing
 
-A writer of the law's log hides its order and cost: an event's seed composed with the values just below it is the same for every reshuffle, so every birth order of a causal set writes the same field (the matrix law's order shows); and composing with w is one-to-one off the wall and merges all inputs at it, so records are lost, and Landauer heat paid, only at the wall.
+A writer of the operation's log hides its order and cost: an event's seed composed with the values just below it is the same for every reshuffle, so every birth order of a causal set writes the same field (the matrix operation's order shows); and composing with w is one-to-one off the wall and merges all inputs at it, so records are lost, and Landauer heat paid, only at the wall.
 
 - **Page:** [4.4.26-O](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/README.md) Looking for the log's writer by its signatures (its rules show, its hand hides: order, tick, cost and dice can't be seen from inside) (write-up ready)
 - **Lean:** `WriterSignatures.writeAt_perm`, `WriterSignatures.writeAt_seed`, `WriterSignatures.matrix_order_shows`, `WriterSignatures.wall_erases`, `WriterSignatures.off_wall_reads_back`, `WriterSignatures.erasure_only_at_wall`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/checks.py`](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/checks.py) (by hand)
-- **Importance 1 (restates):** Base 1 (restates two known facts, Rideout and Sorkin's covariance and Landauer's erasure cost, as the law's commutativity and its wall). *Hinges on:* Rises to 2 if the same two properties are shown to force each other (a writer that hides its order must also be free except at the wall).
+- **Importance 1 (restates):** Base 1 (restates two known facts, Rideout and Sorkin's covariance and Landauer's erasure cost, as the operation's commutativity and its wall). *Hinges on:* Rises to 2 if the same two properties are shown to force each other (a writer that hides its order must also be free except at the wall).
 - **Uses:** C01, C04, C27
-- **Sources and notes:** Birth order as gauge, discrete general covariance (Rideout and Sorkin 1999); erasure costs kT ln 2, reversible writes need not (Landauer 1961; Bennett 1973). Checked: 1 field from 40 birth orders on 150 sprinkled events for the scalar law, 40 for the matrix law; mod 101 every dial's only eraser is its wall.
+- **Sources and notes:** Birth order as gauge, discrete general covariance (Rideout and Sorkin 1999); erasure costs kT ln 2, reversible writes need not (Landauer 1961; Bennett 1973). Checked: 1 field from 40 birth orders on 150 sprinkled events for the scalar operation, 40 for the matrix operation; mod 101 every dial's only eraser is its wall.
 
 ### C88 · theorem · known
 
@@ -706,7 +706,7 @@ A dial that varies only by place cannot give non-constant curvature in 3D or 4D 
 - **Page:** [4.2.2-S](../topics/4__gravity/4_2_2__gr-bridges/README.md) Curved space from the circle operation: four bridges to Einstein (write-up ready)
 - **Lean:** `GRBridges.sand_assoc`
 - **Checks:** [`topics/4__gravity/4_2_2__gr-bridges/checks.py`](../topics/4__gravity/4_2_2__gr-bridges/checks.py) (by hand)
-- **Importance 3 (core):** Base 2 (sharp edge: a place-only dial can't curve 3D or 4D space) + famous-problem lift (gravity): says what the law must add to reach Einstein, a metric. *Hinges on:* Hinges on the edge being checked, not proved; if a Lean proof shows a weaker addition suffices, the edge moves.
+- **Importance 3 (core):** Base 2 (sharp edge: a place-only dial can't curve 3D or 4D space) + famous-problem lift (gravity): says what the operation must add to reach Einstein, a metric. *Hinges on:* Hinges on the edge being checked, not proved; if a Lean proof shows a weaker addition suffices, the edge moves.
 - **Uses:** C05, C12
 - **Sources and notes:** Schur's theorem; Jacobson 1995, teleparallel gravity, Lovelock 1971, Deser 1970. The Lean theorem covers only the matrix sandwich law the page uses
 
@@ -723,7 +723,7 @@ One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerbo
 
 ### C23 · checked result · unsure · bound
 
-The law runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only the readouts and mixing pick a single time direction, (1, n).
+The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only the readouts and mixing pick a single time direction, (1, n).
 
 - **Page:** [0.4.4-O](../topics/0__trunk/0_4_4__law-at-levels/README.md) The operation at more levels: matrices, number systems, tensors (Nov 30, 2026) (write-up ready)
 - **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/checks.py) (by hand)
@@ -733,11 +733,11 @@ The law runs unchanged on matrices, number systems and tensors, and allows every
 
 ### C24 · checked result · new · bound
 
-Proofs through the law are not shorter: on six known results, the route through the operation never beat a control with the same proof plan and the operation taken out, and Mathlib's own proof was shortest every time.
+Proofs through the operation are not shorter: on six known results, the route through the operation never beat a control with the same proof plan and the operation taken out, and Mathlib's own proof was shortest every time.
 
 - **Page:** [9.2.3-X](../topics/9__reviews/9_2_3__proof-complexity/README.md) Do proofs through the operation come out shorter than standard proofs? (write-up ready)
 - **Checks:** [`topics/9__reviews/9_2_3__proof-complexity/checks.py`](../topics/9__reviews/9_2_3__proof-complexity/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (sharp edge): on six known results, proofs through the law were never shorter; answers a question every reviewer asks.
+- **Importance 2 (unifies):** Base 2 (sharp edge): on six known results, proofs through the operation were never shorter; answers a question every reviewer asks.
 - **Uses:** C01
 - **Sources and notes:** A negative result; all 17 proofs compile against Mathlib
 
@@ -754,21 +754,21 @@ In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung
 
 ### C38 · checked result · reframing · bound
 
-On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: Frankl's union-closed sets conjecture is the open k = −1 case, its k = −2 twin holds exactly at 1/2, and the entropy method's (3 − √5)/2 barrier is the k = −1 equation p ∘ p = 1 − p, whose lift is 1/φ.
+On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: Frankl's union-closed sets conjecture is the open k = −1 case, its k = −2 twin holds exactly at 1/2, and the entropy method's (3 − √5)/2 barrier is the k = −1 equation p ∘ p = 1 − p, whose lift is 1/φ.
 
 - **Page:** [6.8-O](../topics/6__big-problems/6_8__medium-problems-and-uses/README.md) Medium open problems and real-world uses: where the operation fits, ranked, with four tried (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_8__medium-problems-and-uses/checks.py`](../topics/6__big-problems/6_8__medium-problems-and-uses/checks.py) (CI)
-- **Importance 3 (core):** Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). *Hinges on:* The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading.
+- **Importance 3 (core):** Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). *Hinges on:* The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading.
 - **Uses:** C01, C02
-- **Sources and notes:** Frankl 1979 (conjecture); Gilmer 2022, Chase and Lovett 2022, Alweiss, Huang and Sellke 2022, Sawin 2022 (the (3 − √5)/2 bound and its entropy cause); Costa and Sadhu 2026 (best bound 0.38289). The bit settings and the GF(2) fact are elementary; new here is only the reading of the barrier as the law's equation.
+- **Sources and notes:** Frankl 1979 (conjecture); Gilmer 2022, Chase and Lovett 2022, Alweiss, Huang and Sellke 2022, Sawin 2022 (the (3 − √5)/2 bound and its entropy cause); Costa and Sadhu 2026 (best bound 0.38289). The bit settings and the GF(2) fact are elementary; new here is only the reading of the barrier as the operation's equation.
 
 ### C39 · checked result · reframing · bound
 
-At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the law's time step needs a finite space step to work, not just to be tidier.
+At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the operation's time step needs a finite space step to work, not just to be tidier.
 
 - **Page:** [7.2.9-S](../topics/7__pure-math/7_2_9__jet-solver/README.md) The jet solver: the smallest toolkit on the operation for differential equations (write-up ready)
 - **Checks:** [`topics/7__pure-math/7_2_9__jet-solver/checks.py`](../topics/7__pure-math/7_2_9__jet-solver/checks.py) (CI)
-- **Importance 1 (restates):** Base 1 (bound, one tool): Kovalevskaya's example shows the law's time step needs a finite space step.
+- **Importance 1 (restates):** Base 1 (bound, one tool): Kovalevskaya's example shows the operation's time step needs a finite space step.
 - **Uses:** C33, C34
 - **Sources and notes:** Divergence of the heat equation's formal power series (Kovalevskaya 1875). Split from C34 on Dec 1, 2026.
 
@@ -795,7 +795,7 @@ Read as the slope of the e-folding time, the dial k measured on real growth turn
 
 ### C44 · checked result · reframing
 
-Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows is exactly (1 + cos θ)/2 for the triangle with sides a, b + ½ and c + ½, at every spin and not only in the large-spin limit; each length j + ½ is half the number of states 2j + 1, which is the law's lift at k = 2, and the Casimir j(j + 1) is (j ∘₂ j)/2.
+Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows is exactly (1 + cos θ)/2 for the triangle with sides a, b + ½ and c + ½, at every spin and not only in the large-spin limit; each length j + ½ is half the number of states 2j + 1, which is the operation's lift at k = 2, and the Casimir j(j + 1) is (j ∘₂ j)/2.
 
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Lean:** `SpinNetworks.dim_lift`, `SpinNetworks.casimir_self`, `SpinNetworks.length_sq`, `SpinNetworks.transfer_sum`, `SpinNetworks.transfer_geometry`, `SpinNetworks.half_turn`
@@ -806,17 +806,17 @@ Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin
 
 ### C45 · checked result · reframing · bound
 
-Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the law at dial 2i and boosts at dial 2, with one complex lift e^(η+iθ); so the law gives 3 + 1 if its dial is single and complex, while 4 + 0 and 2 + 2 need two dials; the law alone does not force one (4.5.5.1 narrows it to three requirements).
+Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the operation at dial 2i and boosts at dial 2, with one complex lift e^(η+iθ); so the operation gives 3 + 1 if its dial is single and complex, while 4 + 0 and 2 + 2 need two dials; the operation alone does not force one (4.5.5.1 narrows it to three requirements).
 
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
-- **Importance 3 (core):** Base 2 (sharp edge: only so(3, 1) is one complex algebra; the law alone doesn't force a single complex dial) + famous-problem lift (why 3+1).
+- **Importance 3 (core):** Base 2 (sharp edge: only so(3, 1) is one complex algebra; the operation alone doesn't force a single complex dial) + famous-problem lift (why 3+1).
 - **Uses:** C01, C23
 - **Sources and notes:** Cartan 1914 and Knapp 2002 (real forms; so(3, 1) ≅ sl(2, C)); Penrose 1959 and Penrose and Rindler 1984 (Lorentz group on the sky, complex rapidity). The centroid computation runs for p + q ≤ 5; higher dimensions rest on the classification. New here is stating the isomorphism as the signature of a single complex dial.
 
 ### C46 · checked result · unsure · bound
 
-The law adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the law's own scale, its wall −1/k, sits at spin −½ on the k = 2 dial, where there are no states; loop gravity's γ·ℓ_P² and causal sets' density remain inputs.
+The operation adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, and the operation's own scale, its wall −1/k, sits at spin −½ on the k = 2 dial, where there are no states; loop gravity's γ·ℓ_P² and causal sets' density remain inputs.
 
 - **Page:** [4.5.5-O](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances (write-up ready)
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/checks.py`](../topics/4__gravity/4_5_5__spin-networks/checks.py) (by hand)
@@ -825,14 +825,14 @@ The law adds no length unit to spin networks: Penrose's chances depend only on r
 
 ### C47 · checked result · reframing
 
-A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and quaternion dials, only the complex one has axis motions that commute (one law per axis), one wall (one time, an arrow) and a turn (spin ½), giving 3 + 1; each of the three is a requirement held, not derived from the law.
+A single complex dial is exactly one time and three space directions: of the real, complex, split-complex, dual and quaternion dials, only the complex one has axis motions that commute (one law per axis), one wall (one time, an arrow) and a turn (spin ½), giving 3 + 1; each of the three is a requirement held, not derived from the operation.
 
 - **Page:** [4.5.5.1-O](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/README.md) Why only one complex dial? (write-up ready)
 - **Lean:** `OneDial.split_law_u`, `OneDial.split_law_v`, `OneDial.split_zero_divisor`, `OneDial.complex_size`, `OneDial.quat_ij_ne_ji`, `OneDial.quat_law_not_grouped`
 - **Checks:** [`topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py`](../topics/4__gravity/4_5_5__spin-networks/4_5_5_1__one-dial/checks.py) (by hand)
-- **Importance 3 (core):** Base 2 (a single complex dial is exactly 3 + 1, built on the known sl(2, C) = so(3, 1)) + famous-problem lift (why 3+1). *Hinges on:* Rises to base 3 if the three requirements (commuting axis motions, one wall, a turn) come from the law instead of being held.
+- **Importance 3 (core):** Base 2 (a single complex dial is exactly 3 + 1, built on the known sl(2, C) = so(3, 1)) + famous-problem lift (why 3+1). *Hinges on:* Rises to base 3 if the three requirements (commuting axis motions, one wall, a turn) come from the operation instead of being held.
 - **Uses:** C01, C23, C45
-- **Sources and notes:** Kugo and Townsend 1983, Sudbery 1984, Baez and Huerta 2010 (division algebras and spacetime dimension); Yaglom 1979 (planar number systems); Koecher 1957 and Vinberg 1963 (one time, convex cones); Tegmark 1997. New here is reading the three as requirements on the law's dial; the lead is why the motions keeping an axis compose by one law.
+- **Sources and notes:** Kugo and Townsend 1983, Sudbery 1984, Baez and Huerta 2010 (division algebras and spacetime dimension); Yaglom 1979 (planar number systems); Koecher 1957 and Vinberg 1963 (one time, convex cones); Tegmark 1997. New here is reading the three as requirements on the operation's dial; the lead is why the motions keeping an axis compose by one law.
 
 ### C48 · checked result · reframing
 
@@ -873,7 +873,7 @@ Run out and back with no viscosity, a coarse view misses its start by its drops 
 
 - **Page:** [6.2.9.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/README.md) What a coarse view drops sets its arrow of time (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_1__arrow-from-drops/checks.py) (CI)
-- **Importance 2 (unifies):** Base 2 (joins what a coarse view drops and how far it fails to run backwards into one measured rule, with drops adding as spreads at k = 0). No famous-problem step since the 3D run (C54): the rule is 2D only, so it is not a general lead on time's arrow. *Hinges on:* Rises back to 3 only if a combined rule (drops carried by the flow's own error growth) holds across 2D, 3D and forced flows; rises in base only with a derivation of the squares rule from the law.
+- **Importance 2 (unifies):** Base 2 (joins what a coarse view drops and how far it fails to run backwards into one measured rule, with drops adding as spreads at k = 0). No famous-problem step since the 3D run (C54): the rule is 2D only, so it is not a general lead on time's arrow. *Hinges on:* Rises back to 3 only if a combined rule (drops carried by the flow's own error growth) holds across 2D, 3D and forced flows; rises in base only with a derivation of the squares rule from the operation.
 - **Uses:** C05, C50
 - **Sources and notes:** Gibbs 1902 and P. and T. Ehrenfest 1911 (coarse-graining irreversibility); Loschmidt 1876, Peres 1984, Jalabert and Pastawski 2001 (reversal and echoes); Farge, Schneider and Kevlahan 1999 (coherent split)
 
@@ -911,7 +911,7 @@ In 3D turbulence (48³, out and back with no viscosity) the 2D squares rule fail
 
 ### C56 · checked result · reframing · bound
 
-Of eight traces a writer of the law's log would leave, the record shows its rules (a light cone, nothing erased off the wall), an arrow and count = volume need inputs, and its order, tick, cost and dice are hidden: a Planck grid's tick slows light by (1/48)(E/E_Pl)², a local deterministic writer stays at CHSH ±2, and one bit outside the cone gives −cos θ with no signal in either write order.
+Of eight traces a writer of the operation's log would leave, the record shows its rules (a light cone, nothing erased off the wall), an arrow and count = volume need inputs, and its order, tick, cost and dice are hidden: a Planck grid's tick slows light by (1/48)(E/E_Pl)², a local deterministic writer stays at CHSH ±2, and one bit outside the cone gives −cos θ with no signal in either write order.
 
 - **Page:** [4.4.26-O](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/README.md) Looking for the log's writer by its signatures (its rules show, its hand hides: order, tick, cost and dice can't be seen from inside) (write-up ready)
 - **Lean:** `WriterSignatures.chsh_local`
@@ -926,23 +926,23 @@ Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on 
 
 - **Page:** [6.2.9.2-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/README.md) How far the graphics fluid refines smoothly toward Navier–Stokes (write-up ready)
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/checks.py) (CI)
-- **Importance 1 (restates):** Base 1 (restates expected first-order convergence of a semi-Lagrangian scheme, measured to show the granularity dial of C48 reaches Navier–Stokes smoothly with no switch). *Hinges on:* Would rise to 2 if the slow inviscid rate after roll-up gets a reading through the law, or if a 3D or forced run shows a kink or floor.
+- **Importance 1 (restates):** Base 1 (restates expected first-order convergence of a semi-Lagrangian scheme, measured to show the granularity dial of C48 reaches Navier–Stokes smoothly with no switch). *Hinges on:* Would rise to 2 if the slow inviscid rate after roll-up gets a reading through the operation, or if a 3D or forced run shows a kink or floor.
 - **Uses:** C48
 - **Sources and notes:** Stam 1999; Staniforth and Côté 1991 and Falcone and Ferretti 1998 (semi-Lagrangian convergence); Brown and Minion 1995 (the shear-layer test)
 
 ### C58 · checked result · reframing · bound
 
-A hidden writer of the scalar law can't reach quantum odds unseen: a bit sent at any finite speed drops CHSH from 2√2 to 2 once the detectors are out of its reach, and writing the future needs 0.046 bits of the later settings in the source, while the law's log from a typical start gives far settings exactly 0 bits about the source in all 1576 placements tried.
+A hidden writer of the scalar operation can't reach quantum odds unseen: a bit sent at any finite speed drops CHSH from 2√2 to 2 once the detectors are out of its reach, and writing the future needs 0.046 bits of the later settings in the source, while the operation's log from a typical start gives far settings exactly 0 bits about the source in all 1576 placements tried.
 
 - **Page:** [4.4.26.1-O](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/README.md) Can a hidden writer beat Bell's bound with its order unseen? (no: it shows its speed or must write the future, which the log doesn't); the edges of no-signalling (the future's lean is readable only in hindsight) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/checks.py`](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (sharp edge: closes 4.4.26's lead for the scalar law's writer: it is Bell-local and its log doesn't write the future). *Hinges on:* Rises if the law's matrix form gives the quantum way (commuting across sites, not within one); falls to 1 if the zero-bit result for group-law logs is in print.
+- **Importance 2 (unifies):** Base 2 (sharp edge: closes 4.4.26's lead for the scalar operation's writer: it is Bell-local and its log doesn't write the future). *Hinges on:* Rises if the operation's matrix form gives the quantum way (commuting across sites, not within one); falls to 1 if the zero-bit result for group-law logs is in print.
 - **Uses:** C28, C55, C56
 - **Sources and notes:** Bell 1964; CHSH 1969; Toner and Bacon 2003; finite-speed influences signal (Bancal et al. 2012); experiments (Salart et al. 2008; Yin et al. 2013); price of measurement dependence (Hall 2010, 2011); superdeterminism ('t Hooft 2016) not refuted, only not helped.
 
 ### C59 · checked result · reframing · bound
 
-Nothing earlier can read the probability cloud before it settles: no-signalling held for every local operation tried (largest change 6×10⁻¹⁶), weak readings lean toward a later outcome only once sorted by it (unsorted, identical for every later choice), and a reader of the law's log holding 2h+1 cells knows the cell ahead exactly for h writes, then shares exactly 0 bits with it.
+Nothing earlier can read the probability cloud before it settles: no-signalling held for every local operation tried (largest change 6×10⁻¹⁶), weak readings lean toward a later outcome only once sorted by it (unsorted, identical for every later choice), and a reader of the operation's log holding 2h+1 cells knows the cell ahead exactly for h writes, then shares exactly 0 bits with it.
 
 - **Page:** [4.4.26.1-O](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/README.md) Can a hidden writer beat Bell's bound with its order unseen? (no: it shows its speed or must write the future, which the log doesn't); the edges of no-signalling (the future's lean is readable only in hindsight) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/checks.py`](../topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell/checks.py) (by hand)
@@ -952,17 +952,17 @@ Nothing earlier can read the probability cloud before it settles: no-signalling 
 
 ### C60 · checked result · reframing · bound
 
-Collapse fits the law's log only as bookkeeping: summing only the paths through what is written gives collapse-then-evolve odds exactly, a write undoes only with every copy, but energy balances only if the reading commutes with energy or something pays (an energy-exact write of a non-commuting reading errs 1/M with a flat M-level reservoir), and the law gives neither outcome nor timing.
+Collapse fits the operation's log only as bookkeeping: summing only the paths through what is written gives collapse-then-evolve odds exactly, a write undoes only with every copy; energy balances only if the reading commutes with energy or something pays (an energy-exact write of a non-commuting reading errs 1/M with a flat M-level reservoir), and the operation gives neither outcome nor timing.
 
 - **Page:** [4.4.28-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/README.md) Is collapse the operation writing a new log entry, with energy balanced? (as bookkeeping yes: collapse is the path sum restricted to what is written, and Feynman's weight is the operation at k = i; energy balances only with a payer; which outcome and when stay outside) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/checks.py`](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (sharp edge: answers where a log entry is born in the bookkeeping sense, and shows the law adds no new physics to collapse: energy needs a payer, outcome and timing come from outside). *Hinges on:* Rises if the log's cell (4.4.25) gives a Diósi–Penrose clock ħ/E_G, which would make it a testable collapse rule.
+- **Importance 2 (unifies):** Base 2 (sharp edge: answers where a log entry is born in the bookkeeping sense, and shows the operation adds no new physics to collapse: energy needs a payer, outcome and timing come from outside). *Hinges on:* Rises if the log's cell (4.4.25) gives a Diósi–Penrose clock ħ/E_G, which would make it a testable collapse rule.
 - **Uses:** C29, C59
 - **Sources and notes:** Decoherence (Zeh 1970; Joos and Zeh 1985; Zurek 2003); consistent histories (Griffiths 1984; Gell-Mann and Hartle 1990) and the quantum measure (Sorkin 1994); WAY theorem (Wigner 1952; Araki and Yanase 1960; Ozawa 2002); GRW 1986, CSL (Pearle 1989), dCSL (Smirne and Bassi 2015); Diósi 1987, Penrose 1996, Donadi et al. 2021.
 
 ### C61 · checked result · reframing
 
-Feynman's path weight is the law at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly e^{iS/ħ}, each step's flat coordinate log(1 + i·a_j)/i is ΔS_j/ħ (the action is the law's flat coordinate), and on a lattice the product of lifts 1 + i·(−εH) is the sum over paths and converges to e^{−iHt} at rate 1/N.
+Feynman's path weight is the operation at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i compose by ∘ᵢ to a lift of exactly e^{iS/ħ}, each step's flat coordinate log(1 + i·a_j)/i is ΔS_j/ħ (the action is the operation's flat coordinate), and on a lattice the product of lifts 1 + i·(−εH) is the sum over paths and converges to e^{−iHt} at rate 1/N.
 
 - **Page:** [4.4.28-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/README.md) Is collapse the operation writing a new log entry, with energy balanced? (as bookkeeping yes: collapse is the path sum restricted to what is written, and Feynman's weight is the operation at k = i; energy balances only with a payer; which outcome and when stay outside) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/checks.py`](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/checks.py) (by hand)
@@ -971,17 +971,17 @@ Feynman's path weight is the law at k = i: steps a_j = (e^{iΔS_j/ħ} − 1)/i c
 
 ### C62 · checked result · new
 
-On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly when each cell is written by the law from one small diamond in a one-to-one pairing, which picks no frame (a boost leaves it unchanged), but some cells are written by no diamond and need values from outside (27% of middle cells at 1600 cells, falling with density).
+On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly when each cell is written by the operation from one small diamond in a one-to-one pairing, which picks no frame (a boost leaves it unchanged), but some cells are written by no diamond and need values from outside (27% of middle cells at 1600 cells, falling with density).
 
 - **Page:** [4.4.27-O](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/README.md) Can the self-writing log run on randomly placed cells? (yes, by a one-to-one pairing that picks no frame, but values enter at births and waves are lost) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_27__random-cells/checks.py`](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (unifies: the law's exact undo survives on random cells, removing the frame a regular grid of log cells picks; the price is a nonlocal pairing and inflow at births). *Hinges on:* Rises to 3 if a pairing from the axioms keeps the undo and recovers waves in the dense limit; falls to 1 if the births don't fade.
+- **Importance 2 (unifies):** Base 2 (unifies: the operation's exact undo survives on random cells, removing the frame a regular grid of log cells picks; the price is a nonlocal pairing and inflow at births). *Hinges on:* Rises to 3 if a pairing from the axioms keeps the undo and recovers waves in the dense limit; falls to 1 if the births don't fade.
 - **Uses:** C27, C52, C53
 - **Sources and notes:** Random sprinkling and no preferred frame (Bombelli, Lee, Meyer and Sorkin 1987; Bombelli, Henson and Sorkin 2009); growing links (Moore 1988); sequential growth (Rideout and Sorkin 1999).
 
 ### C63 · checked result · new · bound
 
-On random cells the log's local rules fail and its waves are lost: making every small diamond obey the law freezes the log to a handful of free values (18 at 800 cells; grid 55), writing each cell from its smallest diamond cannot run backward, and the paired log written from a wave drifts away, its miss growing with time and with the number of cells.
+On random cells the log's local rules fail and its waves are lost: making every small diamond obey the operation freezes the log to a handful of free values (18 at 800 cells; grid 55), writing each cell from its smallest diamond cannot run backward, and the paired log written from a wave drifts away, its miss growing with time and with the number of cells.
 
 - **Page:** [4.4.27-O](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/README.md) Can the self-writing log run on randomly placed cells? (yes, by a one-to-one pairing that picks no frame, but values enter at births and waves are lost) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_27__random-cells/checks.py`](../topics/4__gravity/4_4__time-study/4_4_27__random-cells/checks.py) (by hand)
@@ -995,7 +995,7 @@ Diósi–Penrose's clock ħ/E_G is exactly one write per 8π of squared clock-sl
 
 - **Page:** [4.4.28.1-O](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/README.md) Penrose's clock against the log's cell, the helix's second axis, the tight coil (the clock fits as a rewriting, but a Planck-cell mass smear is out by 10^74; the second axis is the link of the probability current; a tight coil pulls the sum onto least action) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_28__collapse-as-write/4_4_28_1__cell-clock-helix/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (sharp edge: the log's cell can carry Penrose's clock only as a rewriting, and the smear it needs is far above one cell, which bounds a cell-level collapse rule). *Hinges on:* Rises if the law itself supplies the slope-mismatch weighting of cells or the smear width, which would make a testable collapse rule.
+- **Importance 2 (unifies):** Base 2 (sharp edge: the log's cell can carry Penrose's clock only as a rewriting, and the smear it needs is far above one cell, which bounds a cell-level collapse rule). *Hinges on:* Rises if the operation itself supplies the slope-mismatch weighting of cells or the smear width, which would make a testable collapse rule.
 - **Uses:** C60
 - **Sources and notes:** Diósi 1987, 1989; Penrose 1996; Donadi et al. 2021 (Nature Physics 17, 74).
 
@@ -1015,26 +1015,26 @@ Three strands turning together around time carry one phase (the time helix) plus
 
 - **Page:** [4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md) The triple helix: three space strands turning together around time (rigid = the time helix; its shapes = a qubit; the pull of probability = the triangle's area; the operation braids only as its turn; no 1/r² from shapes) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py) (by hand)
-- **Importance 1 (restates):** Base 1 (restates known shape-space geometry as the time helix plus a qubit, and puts the pull of probability and the Born overlap on one object, Brennan's triple helix). *Hinges on:* Rises to 2 if the shape's motion (the mixing) comes from the law or the log rather than being put in, or if the dropped size is shown to carry a crowd's 1/r² pull.
+- **Importance 1 (restates):** Base 1 (restates known shape-space geometry as the time helix plus a qubit, and puts the pull of probability and the Born overlap on one object, Brennan's triple helix). *Hinges on:* Rises to 2 if the shape's motion (the mixing) comes from the operation or the log rather than being put in, or if the dropped size is shown to carry a crowd's 1/r² pull.
 - **Uses:** C65
 - **Sources and notes:** Kendall 1984 (shape spaces CP^(n-2)); Montgomery 2002 and Iwai 1987 (shape sphere, height = signed area).
 
 ### C67 · checked result · reframing · bound
 
-The law cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope leaves (m²−m+1)(b₁−b₂), so they differ only at m = e^(±iπ/3) (k·a a cube root of unity), where two crossings make the triple helix's 120° turn and a full turn is the identity, losing the spinor sign.
+The operation cannot braid three strands: on one dial it commutes, and across dials the braid rule for two crossings y = mx + b of equal slope leaves (m²−m+1)(b₁−b₂), so they differ only at m = e^(±iπ/3) (k·a a cube root of unity), where two crossings make the triple helix's 120° turn and a full turn is the identity, losing the spinor sign.
 
 - **Page:** [4.4.29.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/README.md) The triple helix: three space strands turning together around time (rigid = the time helix; its shapes = a qubit; the pull of probability = the triangle's area; the operation braids only as its turn; no 1/r² from shapes) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_1__triple-helix/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (sharp edge: the law's affine maps carry no braid of three strands beyond the triple helix's own turn, so braids must come from outside the law). *Hinges on:* Falls to 1 if a braid is never needed; a braid forced by a later result would make this the reason it lies outside the operation.
+- **Importance 2 (unifies):** Base 2 (sharp edge: the operation's affine maps carry no braid of three strands beyond the triple helix's own turn, so braids must come from outside the operation). *Hinges on:* Falls to 1 if a braid is never needed; a braid forced by a later result would make this the reason it lies outside the operation.
 - **Sources and notes:** de Rham; Burde 1967 (affine representations of knot groups at roots of the Alexander polynomial); B3 as the trefoil group.
 
 ### C68 · checked result · reframing
 
-A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a law step on the dial k = −1/x_{i+1} set by the strand it passes; read this way the law's crossings are Burau's: they braid at every slope, tell all three-strand braids apart, and make the full twist t³, −1 at t = e^(iπ/3), the sign C67 lost.
+A crossing that moves strand i to (1 − t)x_i + t·x_{i+1} is a step of the operation on the dial k = −1/x_{i+1} set by the strand it passes; read this way the operation's crossings are Burau's: they braid at every slope, tell all three-strand braids apart, and make the full twist t³, −1 at t = e^(iπ/3), the sign C67 lost.
 
 - **Page:** [4.4.29.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/README.md) Bilson-Thompson's braided ribbons read through the operation (a half twist is the operation's half turn; charge is the coil's turn count, which the lift forgets and the helix keeps; one dial sees braids only as lattice steps; strands that read each other braid fully, full twist −1) (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_3__braided-ribbons/checks.py) (by hand)
-- **Importance 1 (restates):** Base 1 (restates Burau's representation in the law's terms; it shows where C67's bound stops: braids need strands that read each other, not a law from outside). *Hinges on:* Rises to 2 if the moving dial (k set by a neighbour) turns out to be what gives Bilson-Thompson's twists their charge or the spinor sign.
+- **Importance 1 (restates):** Base 1 (restates Burau's representation in the operation's terms; it shows where C67's bound stops: braids need strands that read each other, not a rule from outside). *Hinges on:* Rises to 2 if the moving dial (k set by a neighbour) turns out to be what gives Bilson-Thompson's twists their charge or the spinor sign.
 - **Uses:** C67
 - **Sources and notes:** Burau 1936; Magnus and Peluso 1969 (Burau faithful on three strands); Bilson-Thompson 2005; Bilson-Thompson Markopoulou Smolin 2006.
 
@@ -1304,8 +1304,8 @@ If a pair is one cell in two places (reading either end settles both) and no acc
 - **Page:** [3.3.3-W](../topics/3__quantum/3_3_3__entanglement/README.md) Entanglement: one cell in two places (Dec 1, 2026) (write-up draft)
 - **Lean:** `Entanglement.singlet_one_cell`, `Entanglement.half_turn_trades_nothing`, `Entanglement.sharp_rule_trades`
 - **Checks:** [`topics/3__quantum/3_3_3__entanglement/checks.py`](../topics/3__quantum/3_3_3__entanglement/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (unifies the Born chance C44 with Bell's cap: the same half turn that gives the chance caps the correlation). *Hinges on:* Uses axiom 4, added flagged as a patch on Brennan's yes (Dec 1, 23:18); rises to 3 if that rule is derived from frame sync and local trade instead of added.
-- **Forced fit:** Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand.
+- **Importance 2 (unifies):** Base 2 (unifies the Born chance C44 with Bell's cap: the same half turn that gives the chance caps the correlation). *Hinges on:* Used axiom 4, added flagged as a patch on Brennan's yes (Dec 1, 23:18) and retired Dec 2, 19:36, when its parts were derived from flagged axioms 6 and 7 (C95, C98); rises to 3 if axioms 6 and 7 are derived instead of added.
+- **Forced fit:** Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails. Axiom 4 was retired Dec 2, 19:36, once its parts followed from flagged axioms 6 and 7 (C95, C98), so the rule is no longer added on its own; it now stands on those two flagged axioms.
 - **Uses:** C44, C71
 - **Sources and notes:** Tsirelson 1980; Gisin 1990, 1991; Simon, Bužek and Gisin 2001 (nonlinear rules signal); Popescu and Rohrlich 1994; Toner and Verstraete 2006; Horodecki 1995. New here is the one-cell reading and the axioms' half turn as the forced rule.
 
@@ -1337,10 +1337,10 @@ Readings we stand behind but haven't proved through the operation. Brennan, Nov 
 
 ### C14 · position · unsure
 
-One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the law's quantum dial: a single imaginary setting, k = −i/ħ, not one per system.
+One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the operation's quantum dial: a single imaginary setting, k = −i/ħ, not one per system.
 
-- **What is proved, and what is only a reading:** Lean proves the algebra step without the law: if B² = −H², (B + J)² = −(H + 1)² and (B − J)² = −(H − 1)² in a ring where 2x = 0 forces x = 0, then J and B commute with H, so one shared J plays i. That J is the law's dial is only checked by numbers (T7: the dial chain 1 + (t/N)·k·H at imaginary k builds exp(tJH/ħ)).
-- **Would move up with:** A Lean theorem tying the law's dial chain at imaginary k to the shared J, for example that its limit is the evolution exp(tJH/ħ) with the same J for every Hamiltonian.
+- **What is proved, and what is only a reading:** Lean proves the algebra step without the operation: if B² = −H², (B + J)² = −(H + 1)² and (B − J)² = −(H − 1)² in a ring where 2x = 0 forces x = 0, then J and B commute with H, so one shared J plays i. That J is the operation's dial is only checked by numbers (T7: the dial chain 1 + (t/N)·k·H at imaginary k builds exp(tJH/ħ)).
+- **Would move up with:** A Lean theorem tying the operation's dial chain at imaginary k to the shared J, for example that its limit is the evolution exp(tJH/ħ) with the same J for every Hamiltonian.
 - **Page:** [3.1.8-S](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md) Do rotations force quantum mechanics to use complex numbers? (Nov 26, 2026) (write-up ready)
 - **Lean:** `CircleOp.EnergyShift.A2_redundant`, `CircleOp.EnergyShift.J_comm_H`
 - **Checks:** [`topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py`](../topics/3__quantum/3_1__why-i/3_1_8__rotations-force-i/checks.py) (by hand)
@@ -1349,10 +1349,10 @@ One shared quarter turn J does the job of i for every Hamiltonian, and we read t
 
 ### C22 · position · new
 
-For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + p², and we read the rule as a fact about the law's shape space, where the ℓp ball is the law's region at k = 0.
+For a spin spread evenly over the n-dimensional ℓp ball every zero of its field function is real exactly when n ≤ 1 + p², and we read the rule as a fact about the operation's shape space, where the ℓp ball is the operation's region at k = 0.
 
-- **What is proved, and what is only a reading:** Proved: the breaking half, the rule for every p from 1.1 to 8 (computer-assisted) and every even p; the Lean theorem is conditional on named analytic inputs. Open: the holding half at non-even p past 8. Only a reading: the tie to the law, which at k = 0 is plain addition.
-- **Would move up with:** A Lean result on how the rule moves along the law's own dial k away from 0, or a link to the law's Lee–Yang result on the dial gas (odd rings vanish exactly on the wall, 5.2.3).
+- **What is proved, and what is only a reading:** Proved: the breaking half, the rule for every p from 1.1 to 8 (computer-assisted) and every even p; the Lean theorem is conditional on named analytic inputs. Open: the holding half at non-even p past 8. Only a reading: the tie to the operation, which at k = 0 is plain addition.
+- **Would move up with:** A Lean result on how the rule moves along the operation's own dial k away from 0, or a link to the operation's Lee–Yang result on the dial gas (odd rings vanish exactly on the wall, 5.2.3).
 - **Page:** [2.2.5-O](../topics/2__shapes/2_2_5__shape-dial-survey/README.md) Shape-dial survey: which proved laws slide into one another (write-up ready)
 - **Lean:** [`rule_of_alternatesBelow`](../topics/9__reviews/9_1_4__mathlib-map/MathlibMap/LeeYangCore.lean) (Mathlib)
 - **Checks:** [`topics/2__shapes/2_2_5__shape-dial-survey/checks.py`](../topics/2__shapes/2_2_5__shape-dial-survey/checks.py) (by hand)
@@ -1365,17 +1365,17 @@ Conjectures and unsettled questions. Their checks cover only pieces; none is a r
 
 ### C25 · open · unsure
 
-Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy measures how hard the scattered record is to read back, and time's arrow is that difficulty.
+Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the wall, entropy measures how hard the scattered record is to read back, and time's arrow is that difficulty.
 
 - **Page:** [4.4.19-O](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/README.md) Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py`](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py) (by hand)
-- **Importance 3 (core):** Base 3 if it holds: it would derive time's arrow from the law (entropy as how hard the record is to read back), which the law wasn't built for. *Hinges on:* Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows.
+- **Importance 3 (core):** Base 3 if it holds: it would derive time's arrow from the operation (entropy as how hard the record is to read back), which the operation wasn't built for. *Hinges on:* Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows.
 - **Uses:** C04, C05, C27, C28, C29
-- **Sources and notes:** The checks pass on the pieces the law can test. The law alone gives no arrow, now proved (C27); the self-writing log and uneven memory are proved in C28 and C29. The hypothesis itself is about the universe and stays open. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
+- **Sources and notes:** The checks pass on the pieces the operation can test. The operation alone gives no arrow, now proved (C27); the self-writing log and uneven memory are proved in C28 and C29. The hypothesis itself is about the universe and stays open. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
 
 ### C26 · open · unsure
 
-Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the river picture, and since i is a dial setting the law might explain why the shift works; it does not yet.
+Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the river picture, and since i is a dial setting the operation might explain why the shift works; it does not yet.
 
 - **Page:** [4.2.4.4-O](../topics/4__gravity/4_2_4__gravity-from-theory/4_2_4_4__spinning-river/README.md) The spinning river, and every idea of a frame (Nov 26, 2026) (write-up ready)
 - **Lean:** `CircleOp.SpinningRiver.kerr_radial_newton_plus_one`

@@ -42,7 +42,7 @@ another axis to make superposition show up" (15:28), and added that the extra ax
 probable the pull of probability" (15:29). Then: "I still think probability is um, you know a mod over a very um,
 tight coil ... see if there is some sort of physical pull" (15:30). His follow-on question, whether probability and
 information come from one physical mechanism, became the brainstorm on
-[4.4.29](../../4_4_29__one-source-brainstorm/README.md): he asked for ideas first and no tests yet.
+[4.4.29](../../4_4_29__the-hunt/README.md): he asked for ideas first and no tests yet.
 
 ## Step 1: E_G is the field energy of the difference (D1)
 
@@ -125,7 +125,7 @@ of least action gives 95% of the whole, and the width shrinks exactly as √ħ; 
 - The first grid check missed by 0.51% against a 0.5% bar: that's the grid's resolution, so the bar is now 1%. The
   helix integrator missed by 3×10⁻⁷ against 10⁻⁸ for the same reason (step size), bar now 10⁻⁶.
 - Two checks on probability and information (fine-grained counting, Landauer's cost of a record) were written and
-  then parked: Brennan asked to brainstorm before testing that question ([4.4.29](../../4_4_29__one-source-brainstorm/README.md)).
+  then parked: Brennan asked to brainstorm before testing that question ([4.4.29](../../4_4_29__the-hunt/README.md)).
 
 ## What's open
 
