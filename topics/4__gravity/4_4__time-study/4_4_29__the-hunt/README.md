@@ -539,6 +539,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **05:20 (Dec 2).** Brennan, 04:59: "let's start working on these assumptions" ([4.4.29.31](4_4_29_31__lovelock-assumptions/README.md)). Lovelock's conditions one at a time. Ours: a metric with one time direction (C10), locality, fairness to turning each frame (no shared clock rules out a plain sync sum, kept as a miss, and forces loop turns) and to renaming cells. Far above the cell only: smooth, second order. Written into axiom 2: four dimensions. Borrowed and hardest: fairness to sliding points smoothly in four dimensions; conservation follows from it. C81. No axiom changed.
 
+**05:35 (Dec 2).** Brennan, 05:23: "What about holding complex numbers as an flagged axiom?", then 05:24, "Make the swap". Axiom 2's bare count (three rulers, four dimensions) is swapped for flagged axiom 6, values are complex. It pays for the 1 + 3 (2×2 Hermitian values give (1, 3) and the operation's wall is the light cone, 0.4.4) and for quantum's complex amplitudes (C61); local tomography is the known route to unflag it. 4.4.29.31 now reads four dimensions as following from axiom 6. The point-sliding question stays open.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

@@ -11,6 +11,19 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**Holding complex numbers as a flagged axiom (05:23): "What about holding complex numbers as an flagged axiom?"**
+- *Context:* the Lovelock page (4.4.29.31) had just sorted the conditions behind Einstein's equation and left four
+  dimensions as a bare count written into axiom 2. *(guess)* He saw that the complex numbers already sat under two
+  results (the 1 + 3 of one complex dial, C47, and quantum's k = i), so one assumption could stand in for both.
+- *Tried:* swapped in for the bare count, on his "Make the swap" (05:24): axiom 2 now says "a clock and rulers", and
+  flagged axiom 6 says values are complex. From it, 2×2 Hermitian values give spacetime's (1, 3) form with the
+  operation's wall as the light cone (0.4.4), and quantum's amplitudes come along.
+- *Came out:* **adopted, flagged.** One patch now pays for two results, which is his test for a patch worth keeping.
+  At 05:25 he asked to derive it; that work is next.
+- *Known:* complex numbers giving 3 + 1 through 2×2 Hermitian matrices (Penrose's spinors; Kugo and Townsend 1983) and
+  being picked by local tomography (Hardy 2001; Masanes and Müller 2011) are known; using it as the swap in these
+  axioms is ours.
+
 **The exponential clock and rulers: "It fits so well. Because curvature just falls right out of it" (Dec 1, 23:48)**
 - *Context:* the whole jet (4.4.29.23) had just shown that rulers composing like clocks at every order give the
   exponential metric, which matches light bending, Mercury and the binary pulsars with nothing tuned. He answered

@@ -7,7 +7,7 @@ def clean(ax):
     for s in ['top', 'right']: ax.spines[s].set_visible(False)
 fig, axs = plt.subplots(2, 2, figsize=(16, 11.5))
 fig.suptitle("Lovelock's assumptions against the axioms: four are ours (metric and time sign, locality, two kinds of fairness); smoothness and second order hold\n"
-             "at scales much larger than a cell; four dimensions is written into the axioms; fairness to sliding points is the hard one", fontsize=13)
+             "at scales much larger than a cell; four dimensions follows from flagged axiom 6; fairness to sliding points is the hard one", fontsize=13)
 ax = axs[0, 0]; ax.axis('off'); ax.set_title('1. The scorecard', fontsize=11.5, loc='left')
 rows = [("A metric with one time direction", "ours: the frame is the metric; the operation's dial gives the time sign (C10, Lean)", G),
         ("Local", "ours: frames sync only with neighbours; long threads carry no sync (axioms 3, 4)", G),
@@ -15,7 +15,7 @@ rows = [("A metric with one time direction", "ours: the frame is the metric; the
         ("Fair to renaming cells", "ours: the log has neighbours, not coordinates", G),
         ("Smooth", "only at scales much larger than a cell", B),
         ("At most second derivatives", "only at scales much larger than a cell (corrections ~ h^2)", B),
-        ("Four dimensions", "written into axiom 2 (a clock and three rulers); not derived", Gy),
+        ("Four dimensions", "follows from flagged axiom 6: values are complex, so 2x2 Hermitian values give 1 + 3 (0.4.4)", Gy),
         ("Fair to sliding points smoothly", "exact in 2D and for flat space; on a 4D lattice only approximate (borrowed)", O),
         ("Conserved source", "follows once the cost is fair (Bianchi identity, check L4)", O)]
 for i, (a, b, c) in enumerate(rows):
@@ -23,7 +23,7 @@ for i, (a, b, c) in enumerate(rows):
     ax.scatter([0.02], [y], s=170, color=c, transform=ax.transAxes, clip_on=False)
     ax.text(0.06, y + 0.012, a, fontsize=10.5, weight='bold', color=K, transform=ax.transAxes, va='bottom')
     ax.text(0.06, y - 0.012, b, fontsize=9.3, color='#44505c', transform=ax.transAxes, va='top')
-ax.text(0.0, -0.09, "green: ours   blue: large scales only   gray: stated, not derived   orange: borrowed for now", fontsize=9.3, color=K, transform=ax.transAxes)
+ax.text(0.0, -0.09, "green: ours   blue: large scales only   gray: from a flagged axiom   orange: borrowed for now", fontsize=9.3, color=K, transform=ax.transAxes)
 ax = axs[0, 1]; d = res['L2']; h = np.array(d['h'])
 ax.loglog(h, d['cost_err'], 'o-', color=B, lw=2, label='sync cost vs its smooth version')
 ax.loglog(h, d['eq_err'], 's-', color=K, lw=1.6, label='field equation vs f\'\'')
