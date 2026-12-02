@@ -824,6 +824,7 @@ Folder: [topics/9__reviews/](topics/9__reviews/).
 
 | File | What it is |
 |---|---|
+| [docs/FOR-MATHEMATICIANS.md](docs/FOR-MATHEMATICIANS.md) | For mathematicians: where the operation sits in standard mathematics, the full table of fields it ties together, the catalog of what is usable now, and what the results rest on (the README's longer version) |
 | [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md) | Axiom change log: every change to the axioms and core results, newest first, with why, what it fixed and what it broke |
 | [docs/COVERAGE.md](docs/COVERAGE.md) | Coverage map of the operation: which pieces of the operation the worked examples (gallery 0.5, jet solver 7.2.9, teachers' note) exercise, traced as they run, with a heat map, a CSV and the gaps; made by `tools/law_coverage.py` |
 | [topics/6__big-problems/6_5_2__flt-tracking/lean/](topics/6__big-problems/6_5_2__flt-tracking/lean/) | FLT leads checked in Lean with Mathlib (part of 6.5.2) |

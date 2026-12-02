@@ -36,6 +36,7 @@ Guide for reviewers and agents:
 
 ## Optional
 
+- [FOR-MATHEMATICIANS.md](docs/FOR-MATHEMATICIANS.md): where the operation sits in standard mathematics, the catalog of what is usable now, and what the results rest on
 - [INDEX.md](INDEX.md): every page as a tree, with a line each
 - [DEPENDENCY-MAP.md](docs/DEPENDENCY-MAP.md): one review's dependency graph, prerequisites for a G dial
 - [CONTRIBUTING.md](CONTRIBUTING.md): what a change needs

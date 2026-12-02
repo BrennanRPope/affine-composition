@@ -23,6 +23,7 @@ in. The [code of conduct](CODE_OF_CONDUCT.md) applies to every part of the proje
 - [Proposing a result](#proposing-a-result)
 - [Reporting a mistake](#reporting-a-mistake)
 - [Commits and pull requests](#commits-and-pull-requests)
+- [Releases](#releases)
 - [Licensing of contributions](#licensing-of-contributions)
 - [Getting help](#getting-help)
 
@@ -81,6 +82,14 @@ The project's first design principle is to build on published work, and most of 
 
 Follow the existing literature wherever possible: its names, notation, conventions and results. Don't invent new ones.
 Anything that goes beyond the literature is welcome, but it has to be labeled clearly as new.
+Brennan's words: "I prefer to use existing work to try to figure this out as opposed to just inventing new stuff."
+
+- Every claim is marked **known** (with the published work it rests on) or **new**, labeled plainly. The running tally
+  [docs/KNOWN-VS-NEW.md](docs/KNOWN-VS-NEW.md) does this for the whole project; a write-up can also carry its own
+  Known vs new section.
+- Names follow the literature, so mult-add is the *circle operation* of ring theory. Where one of our names still
+  means something else elsewhere, [NAMING-COLLISIONS.md](docs/NAMING-COLLISIONS.md) says so.
+- When an idea turns out to be a case of an existing theory, say so and use that theory's language.
 
 ### The other design principles (Brennan, Nov 26, 2026)
 
@@ -90,6 +99,26 @@ Anything that goes beyond the literature is welcome, but it has to be labeled cl
 - **Neighbours include Mathlib.** Search Mathlib's Lean proofs, not just papers, for lemmas to depend on or borrow;
   record useful links in `topics/9__reviews/9_1_4__mathlib-map/`.
 - **Watch for new dials** in the Root Composition vein, and add any you find to the dial map.
+
+### How results are made and labeled (Brennan, Dec 1, 2026)
+
+- **Prove it in Lean as soon as it is exact.** Any piece of the model clear enough to state as a theorem goes into
+  Lean right away (Brennan: "the more we can prove um, strongly, the better"). Numerical checks are one-time runs
+  with saved output and a picture, kept out of CI so CI stays quick. Every report says which parts went into Lean and
+  which stayed numerical.
+- **Write the rule-it-out test first.** Before a run, write down what result would kill the idea, then run it, and
+  keep the negatives (Brennan: "It's a lot like test-driven development").
+- **Ask before anything goes into the axioms or the core results.** A proved theorem does not change them by itself.
+  After each one, Brennan is asked whether and how to add it, with what that would change; pieces added by hand stay
+  marked *borrowed* until they are derived (Brennan: "I do want to be asked if it should be"). Read
+  [docs/AXIOMS.md](docs/AXIOMS.md) before proposing any addition, update it in the same push as any addition Brennan
+  approves, and add an entry to [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md), the running list of every change
+  to the axioms and core results, with what it fixed and what it broke.
+- **Label every forced fit.** Trying a fit is fine, and a forced fit is never passed off as a result (Brennan: "we're
+  just trying to see how things fit, not trying to fit them... Sometimes you just have to try to fit them and then
+  see where it doesn't fit"). When a parameter, piece or form is chosen to match a target instead of derived, the page
+  is flagged **forced fit** on the tree and the claim in the `forced-fit` column of the claims table, each saying what
+  was tuned, against what, and where it broke ([docs/TREE.md](docs/TREE.md)).
 
 ### Test against observations, not against another theory's readings (Brennan, Dec 2, 2026)
 
@@ -200,7 +229,7 @@ A topic is one question, with its answer and its evidence, in one folder.
    ```
 
    Leave out the Names note if no name on the page collides. Keep the write-up readable by someone who has only read
-   the README's [plain-words section](README.md#the-idea-in-plain-words).
+   the README's [plain-words opening](README.md#it-starts-with-y--mx--b).
 3. **Add a check script,** `checks.py`, that tests every claim it can, and save its output next to it (see the next
    section).
 4. **Add the pictures** and the script that draws them (`figures.py` by convention).
@@ -280,7 +309,7 @@ an existing topic can go straight to a pull request.
 
 A result that holds up gets its own folder and tree code. If it could help working mathematicians (a formal check,
 a sharp open question, a measurable number, a negative result that saves effort), it may also join the "What's here
-that could help mathematicians" catalogue in the README, with its status and an honest novelty label.
+that could help mathematicians" catalogue in [docs/FOR-MATHEMATICIANS.md](docs/FOR-MATHEMATICIANS.md#whats-here-that-could-help-mathematicians), with its status and an honest novelty label.
 A lead goes on the README's "Leads worth a first look" only if it clears the five boxes in
 [docs/LEADS.md](docs/LEADS.md); every lead, open or closed, is kept in that file.
 
@@ -318,11 +347,20 @@ A check that fails on your machine but passes in CI is usually a setup problem: 
 - **Keep a pull request to one topic or one kind of change** where you can. A long pull request is fine when it is
   one piece of work.
 - **Don't change VERSION or add a release section to CHANGELOG.md.** Releases are the maintainer's call
-  ([README, Releases](README.md#releases)).
+  ([Releases](#releases)).
 - **Don't change math claims you didn't check.** Correcting a result is welcome, with the evidence in the pull request.
 - **AI assistants** are welcome as tools; much of this project was built with them. [CLAUDE.md](CLAUDE.md) is the
   short guide for coding agents. You are responsible for what you submit: run the checks, read the diff, and say in
   the pull request which parts an assistant wrote.
+
+## Releases
+
+Releases are made automatically, and cutting one is the maintainer's call. To cut one, add a `## vX.Y.Z` section to
+[CHANGELOG.md](CHANGELOG.md), set the same number in [VERSION](VERSION) and in `version:` in
+[CITATION.cff](CITATION.cff), and push to main. The release workflow then tags it and publishes the GitHub release,
+and Zenodo archives that snapshot under a new permanent DOI. Pushes that leave VERSION unchanged make no release. The
+[version history](CHANGELOG.md#version-history) at the top of CHANGELOG.md lists every release with its DOI; once
+Zenodo mints a new one, add it there.
 
 ## Licensing of contributions
 
