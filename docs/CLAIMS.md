@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 41 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 44 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 22 at 1 (restates), 41 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 45 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 48 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 49 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 55 known results read through the operation, 8 not found in print, 5 unsure. 35 are bounds. Write-ups: 77 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 56 known results read through the operation, 8 not found in print, 5 unsure. 36 are bounds. Write-ups: 78 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -157,6 +157,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C82 | checked result | 2 | ready | reframing | With flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two cells combine as a product), … | C01, C47, C70 |
 | C83 | checked result | 2 | ready | reframing, bound | Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral pair with fractional charge, … | C82 |
 | C84 | checked result | 2 | ready | reframing | The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY … | C82 |
+| C85 | checked result | 1 | ready | reframing, bound, **forced fit** | The cubic cell grid does not give quark colour: straight held-quark strands run cheapest along a grid axis, where the … | C83 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -210,6 +211,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C72 | checked result | Tuned: one rule chosen to match entanglement, not derived (axiom 4, added flagged Dec 1, 23:18): a long thread carries no trade or sync and its two ends are one cell. Against: loophole-free Bell results and no-signalling. Where it broke: no check fails; the rule is still added by hand. |
 | C74 | checked result | Tuned: the rule that rulers compose like clocks past first order (rate × length = 1 at every order, 4.4.29.20's patch carried up), added flagged on Brennan's answer "Flag." (Dec 1, 23:48). Against: light bending, Mercury and the binary pulsars, which it passes without a number chosen. Where it broke: the ringdown. GW250114's tone and damping need rulers at least a third of the way to general relativity's at second order (4.4.29.23, 4.4.29.29, C79), and the exponential sits at zero; the ruler check (4.4.29.30, C80) shows it is the relabelling-fair frame with gravity's own energy counted again. Retired Dec 2, 2026. |
 | C79 | checked result | Tuned: the spinning metric is the Newman–Janis recipe (Azreg-Aïnou's form), not derived; stands on C74; ℓ = 2 scaling from 4.4.29.26. Against: GW250114's ringdown and the EHT Sgr A* shadow. Where it broke: the ringdown, tone and length both; the shadow passes. |
+| C85 | checked result | Tuned: round 1's coil stiffnesses, link turns and odd-strand winding. Against: three colours as three distinct places. Where it broke: strands prefer the grid axis, where the row has two places. |
 
 ## How to review a row
 
@@ -318,6 +320,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
     C55 [theorem, reframing] A writer of the law's log hides its order and cost: an event's seed composed with the …   (also uses C04, C27)
     C82 [checked result, reframing] With flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two …   (also uses C47, C70)
         C83 [checked result, reframing, bound] Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral …
+            C85 [checked result, reframing, bound] The cubic cell grid does not give quark colour: straight held-quark strands run cheapest …
         C84 [checked result, reframing] The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, …
 ```
 
@@ -1104,6 +1107,17 @@ The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 �
 - **Importance 2 (unifies):** Base 2 (a sharp edge: the one place in the clock net where structures span many cells, and the setting it needs). *Hinges on:* Rises if something in the axioms drives the net to its critical point, or if free clock sizes widen particle cores there.
 - **Uses:** C82
 - **Sources and notes:** Campostrini et al. 2001 (3D XY critical point); Leoncini, Verga and Ruffo 1998 (Hamiltonian XY dynamics); Wilson and Kogut 1974. Ours: these axioms build exactly this model, nothing tuned.
+
+### C85 · checked result · reframing · bound
+
+The cubic cell grid does not give quark colour: straight held-quark strands run cheapest along a grid axis, where the odd strand's row has two best directions, not three; three appear only along the body diagonal, whose extra cost per unit length is over a thousand times its three-way pin, at every cell size tried.
+
+- **Page:** [4.4.29.11.2-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_2__colour-in-3d/README.md) Colour, round 3: straight strands in 3D; the cell grid pins the odd strand's row, but strands run cheapest along a grid axis, where the row has two best directions; three only along the body diagonal, which costs over a thousand times its pin, so the grid gives no three colours (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_2__colour-in-3d/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_2__colour-in-3d/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (restates known lattice pinning; bounds one candidate for colour). *Hinges on:* Rises if a non-straight strand (helix or joined triplet) turns the grid's three-fold pin into a winner.
+- **Forced fit:** Tuned: round 1's coil stiffnesses, link turns and odd-strand winding. Against: three colours as three distinct places. Where it broke: strands prefer the grid axis, where the row has two places.
+- **Uses:** C83
+- **Sources and notes:** Lattice pinning of vortex lines and arrays (Peierls–Nabarro; vortex-lattice orientation locking, textbook). Ours: testing the cell grid as the source of colour.
 
 ### C72 · checked result · reframing
 

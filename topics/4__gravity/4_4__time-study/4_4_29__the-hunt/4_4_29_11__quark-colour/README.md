@@ -23,6 +23,8 @@ We tried three odd strands (checks Q1–Q4, about 25 s).
 
 **Round 2 (Dec 2):** [4.4.29.11.1](4_4_29_11_1__colour-rule-out/README.md) asks what kind of three colour can be before any 3D run: not the frame's rulers; three places with their own clock hands summing to zero would do.
 
+**Round 3 (Dec 2):** [4.4.29.11.2](4_4_29_11_2__colour-in-3d/README.md) runs straight strands in 3D: the cell grid pins the row, but to two directions where strands prefer to run; three only along the body diagonal, which costs too much to be chosen.
+
 ## Where this leaves the hunt
 
 The crowd does tell a quark from an electron: the odd strand has an identity and a definite place, the middle. What it lacks is a reason to prefer one of three places, which is what colour needs. In a flat (2D) crowd the row can point any way, so "which one is odd" becomes a continuous angle rather than three choices. That matches 4.4.29.3's "colour is a turn" only loosely. Two things could change it, neither tried here: a third dimension, where a row of three could lock to the three helix strands; or a crowd where the rope's charge is shared so an uncharged strand can stay (needed for 2/3).

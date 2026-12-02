@@ -1,0 +1,49 @@
+{
+ "run 001@0.0": {
+  "energy": 15.734639112992138,
+  "end_angle": 179.9999979158678
+ },
+ "run 001@45.0": {
+  "energy": 15.726362003424171,
+  "end_angle": 44.99999999999999
+ },
+ "run 110@0.0": {
+  "energy": 15.786124491765094,
+  "end_angle": 0.0
+ },
+ "run 110@45.0": {
+  "energy": 15.779874301747935,
+  "end_angle": 44.33572470596244
+ },
+ "run 111@0.0": {
+  "energy": 15.803459299421515,
+  "end_angle": 0.0
+ },
+ "run 111@30.0": {
+  "energy": 15.803435675222104,
+  "end_angle": 29.999999999999996
+ },
+ "K1 strands are cheapest run along a grid axis (axis < face diagonal < body diagonal, per unit length)": {
+  "pass": true,
+  "001": 15.72636,
+  "110": 15.77987,
+  "111": 15.80344
+ },
+ "K2 on the axis grid the row prefers 45 degrees to the axes: two orientations (45 and 135), not three": {
+  "pass": true,
+  "E(0) - E(45)": 0.00828
+ },
+ "K3 on the body-diagonal grid the row's best orientations are 30, 90, 150 degrees: three": {
+  "pass": true,
+  "E(0) - E(30)": 2.36e-05
+ },
+ "K4 but the diagonal grid's pin is under a hundredth of the axis grid's": {
+  "pass": true,
+  "ratio": 0.00285
+ },
+ "K5 and running along the diagonal costs over a thousand times that pin, so the three places are never chosen": {
+  "pass": true,
+  "extra cost per unit length": 0.07707,
+  "pin": 2.36e-05
+ }
+}
