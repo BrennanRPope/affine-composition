@@ -553,6 +553,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **14:55 (Dec 2).** Brennan, 14:43 UTC: "Start masses" ([4.4.29.34](4_4_29_34__masses/README.md)). The axioms fix no mass yet: a lone charge's cost grows as π·ln(box) without limit, a charge and its opposite cost 2π·ln(distance) for any distance, the clock's turn waves are massless, and the only gap (√(2·knob)) and width are the borrowed knob's. The only knob-free numbers, squared turn counts, miss the muon/electron and tau/muon ratios by about 5% (C89). Nothing to test against measured masses yet.
 
+**15:24 (Dec 2).** Brennan, 15:05 UTC: "Yes" to looking for a scale between one cell and the whole net ([4.4.29.34.1](4_4_29_34__masses/4_4_29_34_1__a-scale/README.md)). One exists: closeness to the critical point. Just above it the clock waves' mass falls as t^0.63 toward zero (width four cells at T = 2.30), but how close is a cost per cell the axioms don't set. The dial k scales out and axiom 5's memory dial gives fading, not a mass. The charge-2 state near it weighs 1.92 charge-1 waves: two waves side by side, not a lepton ratio (C90).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

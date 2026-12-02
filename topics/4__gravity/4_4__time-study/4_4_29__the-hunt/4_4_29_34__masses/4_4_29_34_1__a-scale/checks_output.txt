@@ -1,0 +1,33 @@
+A1. The dial k: replace k by c·k and every a by a/c
+  slope before 1.114193830001, after 1.114193830001; composed slope before 1.416689763653, after 1.416689763653
+  PASS: every slope is unchanged, so k can't set a length or a mass
+
+A2. Axiom 5's memory dial: theta'' + gamma·theta' = lap theta  (mu = e^(-gamma dt))
+  q = 0.01: frequency 0.0000, fading rate 0.1995
+  q = 0.02: frequency 0.0000, fading rate 0.0020
+  q = 0.05: frequency 0.0000, fading rate 0.0134
+  q = 0.10: frequency 0.0000, fading rate 0.0971
+  q = 0.20: frequency 0.1728, fading rate 0.1000
+  q = 0.50: frequency 0.4846, fading rate 0.1000
+  long waves stop oscillating below q = gamma/2 and fade (a length 2/gamma = 10 cells), but nothing has a lowest frequency
+  PASS: the memory dial sets a fading length, not a rest mass; and it is a dial the axioms leave free
+
+A3. Above the critical point (Tc = 2.2018, 3D XY on this grid): mass of charge-1 waves, 16x16x48 cells
+  T = 2.30: m1 = 0.252 ± 0.006  (width 1/m1 = 3.97 cells)
+  T = 2.40: m1 = 0.415 ± 0.011  (width 1/m1 = 2.41 cells)
+  T = 2.55: m1 = 0.564 ± 0.024  (width 1/m1 = 1.77 cells)
+  T = 2.80: m1 = 0.810 ± 0.008  (width 1/m1 = 1.23 cells)
+  T = 3.20: m1 = 1.105 ± 0.054  (width 1/m1 = 0.90 cells)
+  fit m1 = 1.84·t^0.63, t = (T - Tc)/Tc;  3D XY exponent nu = 0.6717 (Campostrini et al. 2001)
+  PASS: the mass shrinks toward zero as the net nears its critical point, so the width 1/m1 can be any size between a cell and the net
+  But it is set by how far the net sits above its critical point: a cost per cell the axioms don't set (C84). One knob, borrowed, for every mass.
+
+A4. The knob-free ratio: the lightest charge-2 state, from two charge-1 waves put in together
+  T = 2.30: m1 = 0.257, charge-2 mass = 0.493, ratio = 1.92;  correlator over its no-binding value 2·G1² at z = 2..8: 0.852, 0.825, 0.821, 0.850, 0.918, 0.962, 1.010
+  T = 2.40: m1 = 0.410, charge-2 mass = 0.678, ratio = 1.66;  correlator over its no-binding value 2·G1² at z = 2..8: 0.951, 0.983, 1.172, 1.559, 2.083, 2.493, 5.324
+  At T = 2.40 the two-wave signal sinks into the noise past z = 4 (G1² is small there), so only T = 2.30 is read; T = 2.40 is kept as a miss.
+  PASS: at T = 2.30 the lightest charge-2 state weighs 1.92 charge-1 waves, and far out its correlator is the two-free-wave value (0.92 to 1.01):
+  two waves side by side, any binding under about 10%, not a new heavier particle;
+  the knob-free ratios near the critical point are whole numbers of waves, far from the lepton ratios (206.77, 16.82)
+
+All: PASS

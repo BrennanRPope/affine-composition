@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 7 at 0 (foundation), 22 at 1 (restates), 44 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 49 scores hinge on open work; each says how in its entry below.
+By importance: 7 at 0 (foundation), 22 at 1 (restates), 45 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 50 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 30 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 52 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 53 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 14 known, 59 known results read through the operation, 8 not found in print, 5 unsure. 39 are bounds. Write-ups: 82 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 14 known, 60 known results read through the operation, 8 not found in print, 5 unsure. 40 are bounds. Write-ups: 83 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -161,6 +161,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C86 | checked result | 2 | ready | reframing, bound, **forced fit** | Freeing the clocks' sizes gives particles no width from the axioms: with the sync cost alone the net is linear and … | C84 |
 | C87 | checked result | 2 | ready | reframing, bound | The slope's own size \|1 + k·a\|² gives the size-holding cost its shape near size 1 (the stretch cost (ln\|m\|²)², fair to … | C86, C70 |
 | C89 | checked result | 2 | ready | reframing, bound | The axioms fix no mass: a lone kept turn's cost grows as π·ln(box) without limit, a turn and its opposite cost … | C86, C87, C70 |
+| C90 | checked result | 2 | ready | reframing, bound | The axioms' only scale between one cell and the whole net is closeness to the clock net's critical point: just above … | C89, C84, C87 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -331,6 +332,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C86 [checked result, reframing, bound] Freeing the clocks' sizes gives particles no width from the axioms: with the sync cost …
                 C87 [checked result, reframing, bound] The slope's own size |1 + k·a|² gives the size-holding cost its shape near size 1 (the …   (also uses C70)
                 C89 [checked result, reframing, bound] The axioms fix no mass: a lone kept turn's cost grows as π·ln(box) without limit, a turn …   (also uses C87, C70)
+                    C90 [checked result, reframing, bound] The axioms' only scale between one cell and the whole net is closeness to the clock …   (also uses C84, C87)
 ```
 
 **Not hanging off the operation.** These are in the repo, but they don't use the operation, so the operation doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -1169,6 +1171,16 @@ The axioms fix no mass: a lone kept turn's cost grows as π·ln(box) without lim
 - **Importance 2 (unifies):** Base 2 (a sharp edge: every mass found is set by the box, a distance or the borrowed knob, so the axioms make no mass prediction yet). *Hinges on:* Rises if a reading of the axioms sets a scale between the cell and the box, so a mass ratio can be predicted and tested.
 - **Uses:** C86, C87, C70
 - **Sources and notes:** Kosterlitz and Thouless 1973 (vortex and pair energies); Goldstone 1961 (massless phase mode); CODATA 2018 and PDG 2022 (lepton masses; muon and electron read through QED, borrowed). Ours: that nothing in the axioms sets a mass, and that squared counts miss the leptons.
+
+### C90 · checked result · reframing · bound
+
+The axioms' only scale between one cell and the whole net is closeness to the clock net's critical point: just above it clock waves get a mass that runs to zero as t^0.63, but t is a cost per cell the axioms don't set; the dial k and axiom 5's memory dial set no mass, and there the charge-2 state is two charge-1 waves (ratio 1.92).
+
+- **Page:** [4.4.29.34.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_1__a-scale/README.md) A scale between one cell and the whole net: only closeness to the critical point sets one (clock waves get a mass running to zero there), and it needs a cost per cell the axioms don't set; the charge-2 state is two waves (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_1__a-scale/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_1__a-scale/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: names the one place a mass scale could come from in the axioms, and the one number it needs). *Hinges on:* Rises if the axioms fix the net's temperature or drive it to its critical point, so the in-between scale stops being a knob.
+- **Uses:** C89, C84, C87
+- **Sources and notes:** Campostrini et al. 2001 (3D XY exponent); Privman, Hohenberg and Aharony 1991 (universal ratios); Wilson 1971. Ours: that closeness to the critical point is the axioms' only in-between scale, set by a cost per cell they don't fix.
 
 ### C72 · checked result · reframing
 

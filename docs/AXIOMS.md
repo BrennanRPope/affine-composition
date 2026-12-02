@@ -239,6 +239,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   limit, a charge and its opposite cost 2π·ln(distance) for any distance, and the clock's turn waves are massless; the
   only wave gap and particle width come from the borrowed size-holding knob. Something would have to set a scale
   between the cell and the box. The only knob-free numbers, squared turn counts, miss the lepton ratios by about 5%.
+  The only such scale found in the axioms' own net is closeness to the critical point (4.4.29.34.1, C90): just above it
+  clock waves get a mass that runs to zero there, but how close is a cost per cell the axioms don't set; the dial k and
+  axiom 5's memory dial set none; and the charge-2 state there is two waves, not a lepton ratio.
 - **What sets a body's pull?** Bodies move on their own clocks, so Misner's "nothing moves" objection to Yilmaz misses
   us, but two and three bodies match general relativity (EIH) only if each body's pull is weighted by its clock rate,
   m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.
