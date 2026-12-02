@@ -537,6 +537,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **04:35 (Dec 2).** Brennan, 04:28: "Yes" to "Should I retire the exponential patch?". The exponential clock and rulers (C74) moves to the ruled-out list on the [axioms page](../../../../../docs/AXIOMS.md), kept as a miss: it failed GW250114's ringing (C79), and frame sync kept fair at every order gives general relativity instead (C80). The whole jet's strong-field part, the throat and the throat part of negative energy (4.4.29.23, 4.4.29.26, 4.4.29.28, C77) now carry a banner saying they rest on it; nothing is deleted. The horizon is back, so the information work restarts from a horizon. Whether C80 joins the core results waits on Brennan.
 
+**05:20 (Dec 2).** Brennan, 04:59: "let's start working on these assumptions" ([4.4.29.31](4_4_29_31__lovelock-assumptions/README.md)). Lovelock's conditions one at a time. Ours: a metric with one time direction (C10), locality, fairness to turning each frame (no shared clock rules out a plain sync sum, kept as a miss, and forces loop turns) and to renaming cells. Far above the cell only: smooth, second order. Written into axiom 2: four dimensions. Borrowed and hardest: fairness to sliding points smoothly in four dimensions; conservation follows from it. C81. No axiom changed.
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

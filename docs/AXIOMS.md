@@ -166,7 +166,12 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   4.6% wider. Flagged Dec 1, 23:48 (Brennan: "Flag."), then **answered Dec 2**: frame sync kept fair to relabelling at every order
   gives general relativity exactly in empty space (4.4.29.30, C80), clock e^(−U) through second order and a horizon; the
   exponential failed GW250114's ringing (C79) and was retired (section 6). Whether C80 joins the core results waits on
-  Brennan.
+  Brennan. **What C80 leans on** (4.4.29.31, C81, Dec 2): of Lovelock's conditions, the axioms give a metric with one
+  time direction, locality, and fairness to turning each frame (no shared clock forces loop turns; a plain sync sum
+  fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions is stated in
+  axiom 2. One piece stays borrowed and is the hardest: fairness to sliding points smoothly in four dimensions, which a
+  lattice of cells gets only approximately (Regge; Bahr and Dittrich 2009). Lovelock also leaves a cosmological
+  constant free.
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2

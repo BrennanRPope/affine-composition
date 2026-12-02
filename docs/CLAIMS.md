@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 37 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 40 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 38 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 41 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 44 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 45 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 51 known results read through the operation, 8 not found in print, 5 unsure. 33 are bounds. Write-ups: 73 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 52 known results read through the operation, 8 not found in print, 5 unsure. 34 are bounds. Write-ups: 74 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -153,6 +153,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C77 | checked result | 2 | ready | new, bound | With the exponential clock (retired Dec 2, 2026; C79, C80) a record is held, not destroyed (out after ~2∫e^(2M/r)dr; a … | C74 |
 | C79 | checked result | 2 | ready | new, bound, **forced fit** | The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring about 15% low at GW250114's … | C74 |
 | C80 | checked result | 2 | ready | reframing | Whole-frame sync kept fair to relabelling at every order has Einstein's equation as its field equation, so empty space … | C69 |
+| C81 | checked result | 2 | ready | reframing, bound | Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness … | C10, C80 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -249,6 +250,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C10 [theorem, reframing] Velocity addition (u + v)/(1 + uv) is the law in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with …   (also uses C07)
             C11 [theorem, reframing] Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), …
             C32 [checked result, known, bound] In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ …
+            C81 [checked result, reframing, bound] Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time …   (also uses C80)
         C15 [checked result, reframing] One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k …
         C69 [checked result, reframing] With each point's clock a whole frame (clock plus three rulers) synced at the cheapest …   (also uses C47)
             C80 [checked result, reframing] Whole-frame sync kept fair to relabelling at every order has Einstein's equation as its …
@@ -1056,6 +1058,16 @@ Whole-frame sync kept fair to relabelling at every order has Einstein's equation
 - **Importance 2 (unifies):** Base 2 (unifies: the frame-sync axiom's own fairness, carried to every order, supplies the near-hole stretch the spin check found missing, and sorts the exponential patch as an added source). *Hinges on:* Rises if the fairness assumption is derived from the operation rather than assumed; the throat-based results (C77) would need redoing if C74 gives way.
 - **Uses:** C69
 - **Sources and notes:** Lovelock 1971; Deser 1970, Gupta 1954, Kraichnan 1955 (fair self-coupled spin 2 is general relativity); Birkhoff; Kerr 1963, Carter 1971, Robinson 1975; LVK 2025 (arXiv:2509.08099). Ours: the route from axioms 2 and 3 and the reading of the exponential patch as a double count.
+
+### C81 · checked result · reframing · bound
+
+Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness to turning each frame (no shared clock forces loop turns over a plain sync sum, which fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions is stated; fairness to sliding points in 4D stays borrowed.
+
+- **Page:** [4.4.29.31-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/README.md) Lovelock's assumptions, one at a time: the axioms give a metric with one time direction, locality, and fairness to turning frames (no shared clock forces loop turns; a plain sync sum fails) and to renaming cells; smoothness and second order hold far above the cell; four dimensions is stated; fairness to sliding points smoothly in four dimensions stays borrowed, the hardest (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: names the one borrowed piece left between the axioms and Einstein's equation). *Hinges on:* Rises if fairness to sliding points in four dimensions is derived from the cells; the plain-sum miss stays either way.
+- **Uses:** C10, C80
+- **Sources and notes:** Lovelock 1971; Noether 1918; Wilson 1974 (loop products); Regge 1961; Rocek and Williams 1981; Bahr and Dittrich 2009 (relabelling broken on curved lattices). Ours: the sorting against the axioms and no shared clock forcing loop turns.
 
 ### C72 · checked result · reframing
 

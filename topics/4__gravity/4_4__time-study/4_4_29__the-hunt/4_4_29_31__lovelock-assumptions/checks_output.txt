@@ -1,0 +1,24 @@
+L1 composing velocities with the operation on dial 1 through C10's map: max |result - (u+v)/(1+uv)| = 2.3e-15
+   50 boosts in a row: every |speed| stays below light's 1 (closest gap to 1: 9.4e-13)
+   the composed frame keeps -t^2 + x^2: |B^T eta B - eta| = 1.5e-12
+   the all-ruler (Euclidean) rule (u+v)/(1-uv) after 10 steps: 5.47; it has no wall and passes through infinity,
+   so the one time direction comes from the operation's dial, not from a choice (C10, proved in Lean).
+L2 nearest-neighbour sync on a ring, spacing h: cost error falls as h^1.99, field-equation error as h^1.99
+   (the neighbour equation is f'' + (h^2/12) f'''' + ...: every derivative past the second carries a factor h^2 or smaller,
+   so at scales much larger than a cell the equation is second order; at the cell scale it is not)
+L3a turning each frame on its own: plain cost 200.4 -> 8049.2; loop-turn cost 90.709930 -> 90.709930
+L3b sphere, two labellings (n = 8): loop-turn total = 4.000000 pi (lat-long), 4.000000 pi (cube); plain frame cost = 63.67 (lat-long), 193.46 (cube)
+L3b sphere, two labellings (n = 16): loop-turn total = 4.000000 pi (lat-long), 4.000000 pi (cube); plain frame cost = 99.66 (lat-long), 389.45 (cube)
+L3b sphere, two labellings (n = 32): loop-turn total = 4.000000 pi (lat-long), 4.000000 pi (cube); plain frame cost = 165.60 (lat-long), 775.11 (cube)
+   the loop-turn total is 4 pi on every mesh and labelling (Descartes, Gauss-Bonnet): fair to relabelling, exactly, in 2D.
+   the plain cost depends on the labelling and grows as the mesh refines (any frames on a sphere need defects:
+   the hairy-ball theorem), so on the sphere the plain sum is not even finite in the limit.
+L3c flat sheet, smoothly relabelled (n = 16): plain frame cost = 2.8902; largest loop turn = 8.9e-16
+L3c flat sheet, smoothly relabelled (n = 32): plain frame cost = 2.9218; largest loop turn = 8.9e-16
+L3c flat sheet, smoothly relabelled (n = 64): plain frame cost = 2.9297; largest loop turn = 1.8e-15
+L3c flat sheet, smoothly relabelled (n = 128): plain frame cost = 2.9317; largest loop turn = 1.8e-15
+   flat space costs nothing under loop turns on any labels; the plain cost settles to a nonzero value (the labels'
+   own bending), so a plain sync sum charges for relabelling: ruled out as the fair cost.
+L4 divergence of Einstein's tensor for any static round metric (A(r), B(r) free): [0, 0, 0, 0]
+   zero identically: with a fair cost, the source side has to be conserved, nothing added (Bianchi; Noether 1918)
+   Lovelock also allows + Lambda g (a cosmological constant); it is just as fair and the axioms here do not fix it
