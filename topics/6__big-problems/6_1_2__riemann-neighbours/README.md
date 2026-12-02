@@ -2,6 +2,8 @@
 
 **Tree [6.1.2-O](../../../docs/TREE.md)** · open · 6 Big open problems › 6.1 Riemann hypothesis
 
+> **Dec 2, 2026: the Riemann hypothesis is no longer a goal of this work.** It is treated as proved and borrowed ([AXIOMS.md](../../../docs/AXIOMS.md), section 4; Brennan: "I want to drop it as a goal. Treat it as proved"). The findings here stand on their own, as results about ζ's zeros and the tools around them (heat flow, Lee–Yang, Mayer's operator); where the text below speaks of a gap or a route toward the hypothesis, read it as the history of how the finding was reached, not as an open lead.
+
 > **Names:** some words or symbols on this page (wall) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
 **Short answer.** In every neighbour where a Riemann-type statement is actually proved (graphs, curves over finite fields, hyperbolic surfaces, Lee–Yang magnets), the proof does the same two things: it makes the prime fold finite (the determinant of an operator, or for Lee–Yang a polynomial on a coupled cube), and then a positivity fact puts every factor on the elliptic side of our (k, d) plane. Our dials can say the positivity half for ζ but not the operator half, which is exactly the old Hilbert–Pólya gap, so this is not a lead toward RH; what it gives us is one picture of the whole family and a list of Mathlib theorems to build on. No new dial turned up: the candidates were existing dials in disguise (the Lee–Yang coupling is k placed on each edge, Bartholdi's weight is d).

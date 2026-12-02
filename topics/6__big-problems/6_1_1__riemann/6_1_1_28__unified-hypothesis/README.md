@@ -2,6 +2,8 @@
 
 **Tree [6.1.1.28-S](../../../../docs/TREE.md)** · solid · 6 Big open problems › 6.1 Riemann hypothesis
 
+> **Dec 2, 2026: the Riemann hypothesis is no longer a goal of this work.** It is treated as proved and borrowed ([AXIOMS.md](../../../../docs/AXIOMS.md), section 4; Brennan: "I want to drop it as a goal. Treat it as proved"). The findings here stand on their own, as results about ζ's zeros and the tools around them (heat flow, Lee–Yang, Mayer's operator); where the text below speaks of a gap or a route toward the hypothesis, read it as the history of how the finding was reached, not as an open lead.
+
 > **Names:** some words or symbols on this page (fused) also mean something else in standard math, physics or computing, or inside this project. [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md) says which meaning is in play.
 
 **Not a lead.** The unified statement holds up, but it is Newman's framework (1974–76), not something new: every kernel gets one number, the rewind constant Λ, and "all zeros real" means Λ ≤ 0. The p-ball kernels sit strictly below 0 (from −8.5 to −0.07) where the rule holds and jump straight to +∞ where it breaks. Riemann's Φ sits somewhere in [0, 0.2], and RH says exactly 0. Every real-rooted parent we tried for Φ either loses real zeros or turns out to be RH restated. The 5D space needs three inputs (Re z, Im z and heat time), plus the number of coupled spins as a genuine fourth. The spin field turns out to be z itself, and pressure is the height, not an input. A bath keeps the zeros on the line only at half filling, k′ = −2.
