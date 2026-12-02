@@ -8,12 +8,62 @@ A version changes only when VERSION is bumped, not with each commit. Every new D
 
 | Version | Released | DOI | What changed |
 |---|---|---|---|
-| [v0.6.0](#v060) | Nov 30, 2026 | (minted on release) | Headline: the law in the letters of y = mx + b, and its polar view. An element a is the line with slope m = 1 + k·a (the lift) and intercept b = a; the dial k is itself a slope; three root kinds of angle (circular, plain, hyperbolic). The README gets a subtitle, *A map of maps*, and Brennan's perspective line. Also the law at more levels (matrices to sedenions, tensors). Lean library 3,985 theorems in 184 modules. |
-| [v0.5.0](#v050) | Nov 30, 2026 | (minted on release) | Headline: the repo as a tree. Every page has a permanent decimal code (the law is the trunk, 0; nine branches; 57 branch lines; 382 pages) and a status mark, W working, O open, S solid, X dead end kept, which replaces DRAFT. Folders and Lean files carry the codes. Also the law's history page. Lean library unchanged at 3,960 theorems. |
+| [v0.7.0](#v070) | Dec 2, 2026 | (minted on release) | Headline: the axioms, named and widened. The project is now Root Composition, and the theory is told as axioms and core results (no more "the law"). Local frames that tend to agree become axioms 2 and 3; long-thread entanglement (axiom 4) and the exponential clock and rulers are added flagged as patches. New core results: space stretches as much as clocks slow (light 1.751″, Mercury 42.98″ a century, nothing tuned), and the price of energy at a place is its clock rate. Lean library 4,161 theorems in 207 modules. |
+| [v0.6.0](#v060) | Nov 30, 2026 | none: Zenodo did not archive it | Headline: the law in the letters of y = mx + b, and its polar view. An element a is the line with slope m = 1 + k·a (the lift) and intercept b = a; the dial k is itself a slope; three root kinds of angle (circular, plain, hyperbolic). The README gets a subtitle, *A map of maps*, and Brennan's perspective line. Also the law at more levels (matrices to sedenions, tensors). Lean library 3,985 theorems in 184 modules. |
+| [v0.5.0](#v050) | Nov 30, 2026 | none: Zenodo did not archive it | Headline: the repo as a tree. Every page has a permanent decimal code (the law is the trunk, 0; nine branches; 57 branch lines; 382 pages) and a status mark, W working, O open, S solid, X dead end kept, which replaces DRAFT. Folders and Lean files carry the codes. Also the law's history page. Lean library unchanged at 3,960 theorems. |
 | [v0.4.0](#v040) | Nov 29, 2026 | [10.5281/zenodo.24660408](https://doi.org/10.5281/zenodo.24660408) | Headline: the law reaches every useful shape (DRAFT): one system of knobs, the law's own equations for Q⁵ and K3, and the law forcing all four knobs. Also one equation for the time helix, the naming pass (NAMES.md), Navier–Stokes rounds 6 to 10 ending at Miller's proved blow-up, spinning-river rounds 35 to 40, the strong-coupling hunt behind gravity's weakness, a Mathlib map of 17 modules, the DRAFT label limited to open work, and a narrower per-push CI. Lean library 3,960 theorems in 183 modules. |
 | [v0.3.0](#v030) | Nov 28, 2026 | [10.5281/zenodo.24622769](https://doi.org/10.5281/zenodo.24622769) | Headline: what time could be (time study, DRAFT). Also the quantum–gravity bridges study, unimodular gravity, the Navier–Stokes blow-up hunt and the known-vs-yours tally. Lean library 3,957 theorems in 183 modules; CI split into three quick jobs. |
 | [v0.2.0](#v020) | Nov 27, 2026 | [10.5281/zenodo.24589932](https://doi.org/10.5281/zenodo.24589932) | Headline: shared-centre fractals (new ties, DRAFT). The two-layer names (Fused Hyperoperation Algebra and Affine Composition Theory), 89 new topic folders, a Mathlib version of the library. Lean library 3,875 theorems in 181 modules. |
 | [v0.1.0](#v010) | Nov 25, 2026 | [10.5281/zenodo.24539305](https://doi.org/10.5281/zenodo.24539305) | First public release: the a + b + k·ab framework, a Lean library of 3,003 theorems in 119 modules, lens results for gravity and electromagnetism, and the licenses. |
+
+## v0.7.0
+
+Seventh release, two days after v0.6.0 (Nov 30 to Dec 2, 2026). A minor version because the axioms changed (Brennan: "anytime we change the axioms, we need to change the minor version"). Checked by its own scripts, not reviewed by anyone outside the project, and not claimed as a discovery unless proved.
+
+![The axioms at the centre; core theorems proved in Lean around them; core results checked numerically; borrowed, open and ruled out outside](https://github.com/BrennanRPope/root-composition/raw/v0.7.0/docs/axioms/axioms_map.png)
+
+*The axioms and the core results as they stand at this release ([docs/AXIOMS.md](https://github.com/BrennanRPope/root-composition/blob/v0.7.0/docs/AXIOMS.md)). Green: proved in Lean. Blue: checked numerically. Orange: added by hand (borrowed). Red: tried and ruled out.*
+
+### Headline: the axioms, named and widened
+
+- **New words.** The project is now **Root Composition** (formerly Affine Composition Theory), and it no longer calls the theory "the law" (Brennan: "It's just a little too muddy"). **Axioms** are the starting assumptions; **core results** are the main path from them to what we observe; a core result proved in Lean is a **core theorem**. One page, [docs/AXIOMS.md](https://github.com/BrennanRPope/root-composition/blob/v0.7.0/docs/AXIOMS.md), lists what is in and what is out, with a picture, and every new piece of work starts from it.
+- **Axiom 1, the operation** a ∘ₖ b = a + b + k·ab, unchanged.
+- **Axioms 2 and 3, local frames that tend to agree.** Each point carries its own clock and three rulers, there is no shared clock, and a sync pulls neighbouring frames toward the same values (Brennan: "it tends for them to be the same, not shared"; then "Make it a frame").
+- **Axiom 4, long threads, flagged as a patch.** A neighbour is a thread in the log, not a place. A thread whose two ends move apart carries no trade or sync, but its two ends are one cell: reading either settles both. Without it the axioms stop at Bell's 2 (proved in Lean); with it a pair reaches exactly 2√2 and sends no message, and gravity is untouched (C71 to C73, page [3.3.3](https://github.com/BrennanRPope/root-composition/blob/v0.7.0/topics/3__quantum/3_3_3__entanglement/README.md)). Chosen to match entanglement rather than derived, so it is counted as borrowed until it is derived.
+- **The exponential clock and rulers, flagged as a patch** (C74, page [4.4.29.23](https://github.com/BrennanRPope/root-composition/blob/v0.7.0/topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/README.md)). Taking the rulers to compose like the clocks gives the exponential metric (Papapetrou 1954, Yilmaz 1958): the same as general relativity wherever the solar system and binary pulsars can see, but with no horizon, a black hole shadow 4.6% wider, and neutron stars about 1% redder at the surface. Listed with the core results, counted as borrowed until the Event Horizon Telescope shadows, LIGO ringdowns and echo searches, and Sgr A*'s missing surface glow test it.
+
+### New core results
+
+- **Space stretches as much as clocks slow** (C69, page [4.4.29.21](https://github.com/BrennanRPope/root-composition/blob/v0.7.0/topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md), Lean). Frames synced by the cheapest fair cost give the full stretch. With the lift's clock e^(−U), light bends 1.751″ at the Sun's edge and Mercury's orbit turns 42.98″ a century, nothing tuned.
+- **The price of energy at a place is its clock rate** (C70, page [4.4.29.25](https://github.com/BrennanRPope/root-composition/blob/v0.7.0/topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md), Lean for the price theorems). Read as a market with local prices and players who check only their neighbours, one more unit of energy is worth the local clock rate, which is the measured gravitational redshift (Pound and Rebka, GPS). Local prices agree only as temperature × clock rate (Tolman), and the market's Nash state is the frame-sync state.
+
+### Results that set the bounds (kept on purpose)
+
+- Space doesn't curve from the operation and local clocks alone: moving points never curves space (4.4.29.20, Lean; Saint-Venant 1864). That is why the frames were widened.
+- Syncing rates alone stretches cells by U², not U (4.4.29.21, Lean).
+- Entanglement from a shared start stays at Bell's 2 (C71, Lean); long threads that traded like short ones would change the field around a mass by up to 31% (C73).
+- Every hyperoperation rung above the exponential adds 7″ a century to Mercury, so the tower stops at exp (4.4.29.23).
+- What sits where a black hole would be, under the exponential clock (4.4.29.26, forced fit): a throat at 2.72 M, nothing infinite at any place, no echoes, no surface glow, but the ringdown tone comes out about 4% below general relativity's where GW250114 allows about 2%. A rough number and a warning, not a kill; the first strong-field test the patch fails on its face.
+- Many bodies against Misner's objection (4.4.29.27): bodies at rest do fall here (his test hits Yilmaz's field equations, which we don't use), and the field's negative energy is Newton's own field energy. But two and three bodies move correctly only if each body's pull is weighted by the clock rate where it sits; bare masses fail the double pulsar and action and reaction, and are ruled out.
+- Negative energy as information (4.4.29.28, from Brennan's hunch on the Dec 2 call): a place drops below the vacuum only if someone holds a record of its jitter and acts on it, and the low refills from the cost of writing that record, with nothing erased. The literal reading, negative energy as information waiting to be erased, is ruled out (C76); with the exponential clock a record is held for a time that grows like e^(2M/r), with no point of no return (C77).
+- The critics of emergent gravity, run against these results (4.4.29.24): the neutron and interference tests miss us (the pull here is an ordinary energy, not an entropy), but Verlinde's galaxy claims don't apply either, so dark matter is still needed. The gap is kept.
+
+### Also new since v0.6.0 (marked O unless settled)
+
+- **Spin ½ from a skipping-rope whirl** (4.4.29.19): a rope circling its own centre line carries real turning while nothing spins, and a held −1 can't be synced away. Twist and writhe in Lean (4.4.29.22).
+- **Two kinds of force** (AXIOMS section 7, a way to sort, not a claim): exchange forces along single threads (electromagnetism, weak, strong) and crowd forces of the whole net (gravity, like pressure).
+- **The hunt** (4.4.29 to 4.4.29.25): what single object gives probability, information and gravity, as a two-partner expedition log, misses kept: helices, braided ribbons, coil crowds, tangles, a held electron, quark colour, stability and decay, slack and springs, clock sync.
+- **The time study** 4.4.21 to 4.4.28: memory written by links, a dial written by the log, a dial that pushes back gives no arrow, one cell of the log as a unit, looking for the log's writer (and why a hidden writer can't be quantum), random cells, collapse as a write.
+- **Navier–Stokes on a granularity dial** (6.2.9 and its rounds): the graphics fluid and Navier–Stokes as one system, what a coarse view drops sets its arrow of time, in 3D the flow stretches what a coarse view drops, and how far the graphics fluid refines smoothly toward Navier–Stokes. The theory's particles go on the same dial (6.2.9.3): a coarse view keeps every particle's turn count exactly and drops only close pairs, but with sync alone a lone pair more than about 12 cells apart never meets, so the finest net freezes (C75, a bound).
+- **Penrose's spin networks** from angles to distances (4.5.5), and why only one complex dial (4.5.5.1: one time and three space directions).
+- **Calculus**: the jet solver for differential equations (7.2.9), derivative rungs under a boost (4.1.4), 39 Stewart textbook examples side by side (7.2.10: helps 15, same 14, doesn't help 10), and a teachers' note (draft).
+- **The growth dial**: exponential growth as one turn of the dial (1.2.5), and real growth curves on it (1.2.6).
+- **For reviewers**: a core claims table (docs/claims.csv, opens in Excel; CLAIMS.md) with evidence, novelty and an importance score; forced fits flagged on the tree and the claims; a coverage map of which pieces the worked examples exercise; Brennan's hunches in docs/INTUITIONS.md; GitHub Discussions for ideas and a Challenge-a-claim form.
+
+### The library and the build
+
+- Lean library: 4,161 theorems in 207 modules (from 3,985 in 184), core Lean 4 only, no `sorry`, only the three standard axioms.
+- The tree: 453 pages, 3 W, 234 O, 200 S, 16 X; 24 pages flagged as forced fits.
 
 ## v0.6.0
 
