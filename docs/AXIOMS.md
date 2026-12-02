@@ -176,6 +176,13 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   if the sync pull acts on that price, a second entry is forced. Untested.
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
+- **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as
+  proved" and "The findings may still be useful, but not leads on the Riemann hypothesis"). A result borrowed from
+  outside the theory, not a piece of the model, so not a forced fit, and no core result uses it. It is treated as proved
+  by choice for this work: a proof was reported to us, but a quick check found no public record of it, so no citation
+  is given here. The Riemann pages (6.1 and 6.1.2) keep every finding, read as results about ζ's zeros and the tools
+  around them (heat flow, Lee–Yang, Mayer's operator), not as leads toward the hypothesis. *Might come from:* nothing
+  to derive.
 
 ## 5. Open questions
 

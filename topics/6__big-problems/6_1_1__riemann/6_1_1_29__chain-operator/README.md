@@ -2,11 +2,14 @@
 
 **Tree [6.1.1.29-O](../../../../docs/TREE.md)** · open · 6 Big open problems › 6.1 Riemann hypothesis
 
+> **Dec 2, 2026: the Riemann hypothesis is no longer a goal of this work.** It is treated as proved and borrowed ([AXIOMS.md](../../../../docs/AXIOMS.md), section 4; Brennan: "I want to drop it as a goal. Treat it as proved"). The findings here stand on their own, as results about ζ's zeros and the tools around them (heat flow, Lee–Yang, Mayer's operator); where the text below speaks of a gap or a route toward the hypothesis, read it as the history of how the finding was reached, not as an open lead.
+
 **Plain result.** Yes, there is a finite operator built from our chain's step whose determinant
 vanishes at ζ's zeros, and it is already known: Mayer's transfer operator for the Gauss map
-(1991). A 40×40 truncation finds the first four zeros, the first to 15 digits. But it does not
-close the gap. The zeros enter as resonances, not as notes of a self-adjoint operator, so no
-positivity puts them on the line. Nothing from our newer rounds supplies that missing part.
+(1991). A 40×40 truncation finds the first four zeros, the first to 15 digits. The zeros enter
+as resonances of the chain's cusp, not as notes of a self-adjoint operator, so the operator alone
+says nothing about where they sit. The finding is that the operation's chain step, followed on
+its own, lands on Mayer's operator.
 
 ## Where the operation led us
 
@@ -22,8 +25,8 @@ This page is a waypoint in the Riemann work, kept because the path matters:
    own step, written as an operator. It is Mayer's (1991), and ζ's zeros live exactly at the cusp
    we kept meeting: they are its echoes.
 
-So the operation pointed at the right object, which mathematicians found by another road. The open part
-is the same one everyone faces: nothing yet pins those echoes to the line.
+So the operation pointed at the right object, which mathematicians found by another road. The
+operator does not by itself pin those echoes to the line.
 
 ## What the operator is
 

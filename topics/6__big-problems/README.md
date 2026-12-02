@@ -4,7 +4,7 @@
 
 The branch lines on this branch, each with its pages, are listed in [INDEX.md](../../INDEX.md#6-big-open-problems). Every folder here starts with its code (dots written as underscores), so the folders sort in tree order.
 
-- **6.1** Riemann hypothesis (31 pages)
+- **6.1** Riemann hypothesis (31 pages; since Dec 2, 2026 treated as proved and borrowed, see [AXIOMS.md](../../docs/AXIOMS.md); the pages are kept as findings about ζ's zeros)
 - **6.2** Navier-Stokes (8 pages)
 - **6.3** Yang-Mills mass gap (1 page)
 - **6.4** Three bodies (4 pages)
