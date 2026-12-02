@@ -62,7 +62,7 @@ Nothing is fitted and no measurement of nature is compared. The cubic grid's cri
 
 - **Known:** the 3D XY model's critical point on the cubic grid (Campostrini et al. 2001), and that the crossing value of Binder's ratio is shared across nets of one kind (universality); Binder's crossing method (Binder 1981); small-world nets and how a few shortcuts shrink distances (Watts and Strogatz 1998); spin models on small-world nets turning mean-field (Barrat and Weigt 2000; Kim et al. 2001); random Delaunay nets having about 15.54 neighbours per point.
 - **Ours (reframing, a bound):** that the knob-free near-miss of C91 is the cubic grid's and fails on random 3D nets, and that reading brain-like long links as axiom-4 threads keeps the net 3D and leaves the clock net's heat where the plain random net puts it, while syncing long links make it a small world.
-- Row C92 in [CLAIMS.md](../../../../../../../docs/CLAIMS.md).
+- Row C93 in [CLAIMS.md](../../../../../../../docs/CLAIMS.md).
 
 ## Checks
 

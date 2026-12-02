@@ -223,7 +223,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   point of its flow near temperature 2.23 (4.4.29.33, C84), where agreement spans many cells. It needs one cost per
   cell, which the axioms don't set. A lossless net doesn't drive itself there: it keeps its starting cost (4.4.29.34.2,
   C91), and the plain no-shared-zero start lands 1.7% below it on the cubic grid only; on random 3D nets it lands 12% below or
-  48% above (4.4.29.34.2.1, C92), so that was the grid's. Untested: a net cooling through it. Free clock sizes
+  48% above (4.4.29.34.2.1, C93), so that was the grid's. Untested: a net cooling through it. Free clock sizes
   (axiom 6 allows any value) don't widen particle cores near it (4.4.29.33.1, C86): the turns crowd the net instead.
 - **Does sync settle to exact agreement?** Deriving complex values (C82) reads axiom 3's "tend to agree" as
   neighbouring quarter turns ending exactly equal. If they never quite settle, a small hidden joint record (as in real
@@ -247,7 +247,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   Nothing in the axioms sets how close: a lossless net keeps the cost it starts with (4.4.29.34.2, C91). Started with
   no shared zero (random turns at rest) the 3D net lands 1.7% below its critical point with no knob, but 2D lands far
   too hot and 4D on the agreeing side, and the width it gives is about 7 cells, not the powers of ten masses need.
-  On random 3D nets the near-miss fails (4.4.29.34.2.1, C92): it was the cubic grid's.
+  On random 3D nets the near-miss fails (4.4.29.34.2.1, C93): it was the cubic grid's.
 - **What sets a body's pull?** Bodies move on their own clocks, so Misner's "nothing moves" objection to Yilmaz misses
   us, but two and three bodies match general relativity (EIH) only if each body's pull is weighted by its clock rate,
   m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.
@@ -273,7 +273,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Entanglement from a shared start (common descent): stays at Bell's 2 (C71, Lean; 3.3.3).
 - Long threads that sync or trade like short ones: they send messages faster than sync and change the field around a
   mass by up to 31%; any leftover message on a long thread is a message (C73; 3.3.3). A few such links in a random 3D
-  net also make it a small world, not 3D: with 2% of links long, 95% of 8000 clocks are within six links (C92).
+  net also make it a small world, not 3D: with 2% of links long, 95% of 8000 clocks are within six links (C93).
 - Sources built from bare masses: the double pulsar's orbit would turn 8.3% fast and an unequal pair would push
   itself, 13 times PSR B1913+16's spin-down (4.4.29.27).
 - Negative energy as information waiting to be erased, read literally: in a log that erases nothing every low would be
@@ -295,6 +295,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Quark colour from the cell grid: straight strands run cheapest along an axis, where the row has two places, not three;
   the three-fold body diagonal costs over a thousand times its pin (C85;
   [4.4.29.11.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_2__colour-in-3d/README.md)).
+- Quark binding from the two-coil crowd: a quark can't be alone and quark with antiquark is held, but three quarks'
+  leftover turns add instead of cancelling and there is no string (C92;
+  [4.4.29.11.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_3__binding-in-3d/README.md)).
 - The empty exponential throat returning a black hole's record: the outflow's entropy only rises, since partners leave
   through the throat; a Page-like fall needs matter stopped at depth (C77; 4.4.29.28).
 
