@@ -292,6 +292,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - Quark colour from the cell grid: straight strands run cheapest along an axis, where the row has two places, not three;
   the three-fold body diagonal costs over a thousand times its pin (C85;
   [4.4.29.11.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_2__colour-in-3d/README.md)).
+- Quark binding from the two-coil crowd: a quark can't be alone and quark with antiquark is held, but three quarks'
+  leftover turns add instead of cancelling and there is no string (C92;
+  [4.4.29.11.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_3__binding-in-3d/README.md)).
 - The empty exponential throat returning a black hole's record: the outflow's entropy only rises, since partners leave
   through the throat; a Page-like fall needs matter stopped at depth (C77; 4.4.29.28).
 
