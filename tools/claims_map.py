@@ -111,7 +111,7 @@ def draw(rows, st):
     for r in rows:
         rank[depth[r["id"]]].append(r)
     for k in rank:
-        rank[k].sort(key=lambda r: (r["branch"], r["id"]))
+        rank[k].sort(key=lambda r: (r["branch"], int(r["id"][1:])))
     bw, bh, gx, gy, pad, top = 54, 26, 10, 46, 24, 70
     width_n = max(len(v) for v in rank.values())
     W = pad * 2 + width_n * bw + (width_n - 1) * gx

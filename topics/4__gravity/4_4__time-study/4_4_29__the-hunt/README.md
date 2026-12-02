@@ -559,6 +559,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **16:55 (Dec 2).** Brennan, 16:15 to 16:42 UTC: "Check other grids", "The grid should look random I thought", "Sort of like neurons in a brain", "Entanglement those long ones" ([4.4.29.34.2.1](4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md)). The near-miss was the cubic grid's: on a random 3D net the no-shared-zero start lands 12% below its critical point, on a sparse one 48% above. Brain-like long links that sync make the net a small world, not 3D; read as entanglement threads (axiom 4, no sync) they keep it 3D and change nothing (C93).
 
+**21:50 (Dec 2).** Brennan, 21:20 to 21:26 UTC: "I think particles are like waves on the lattice", "A knotted wave", then "We should probably start with just solitions though" ([4.4.29.35](4_4_29_35__travelling-wave/README.md)). On one row of the clock net, from the axioms, no travelling bump keeps its shape: small ones spread, bigger ones spread faster, big ones tear a link by a whole turn. The dial drops out through the lift, and the clock's wrap slows big waves the same way the grain slows short ones, so nothing balances. A lasting 1D wave needs a borrowed stiffening cost or a shared clock. So a wave can only keep a turn around a loop, in 2D or 3D, which is where the knotted wave would live (C100, a bound).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

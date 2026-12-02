@@ -167,7 +167,7 @@ def validate(rows, theorems, tree, branches):
     opens = set()
     for r in rows:
         cid = r["id"]
-        if not re.fullmatch(r"C\d\d", cid):
+        if not re.fullmatch(r"C\d{2,}", cid):
             errors.append(f"{cid}: id must look like C01")
         if cid in seen:
             errors.append(f"{cid}: duplicate id")
@@ -350,7 +350,7 @@ def render(all_rows, tree, framework, branches):
             "the operation stops is part of the theory.\n")
         groups = [f for f in FAMOUS if any(r["famous"] == f for r in core)] + [""]
         for f in groups:
-            here = sorted((r for r in core if r["famous"] == f), key=lambda r: (rank0[tier(r)], r["id"]))
+            here = sorted((r for r in core if r["famous"] == f), key=lambda r: (rank0[tier(r)], int(r["id"][1:])))
             if not here:
                 continue
             out.append(f"**{f[0].upper() + f[1:] if f else 'No famous problem'}**\n")

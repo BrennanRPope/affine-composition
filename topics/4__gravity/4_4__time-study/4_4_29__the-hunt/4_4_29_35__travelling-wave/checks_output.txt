@@ -1,0 +1,11 @@
+T1 x = 1: moved 0 cells, height kept 0.27 after t = 100  PASS
+T2 x = 2, A <= 0.8: height kept 0.49 to 0.93; bigger loses more at every speed: True  PASS
+T3 6 runs tore (tallest step 4.2x to 751x the start); A = 1.5 below the sound speed did not  PASS
+T4 height t=1200 / t=600: A0.05 0.899, A0.3 0.847, A0.8 0.807  PASS
+T5 A = 0.05 at the sound speed: clock row kept 0.884, straight spring 0.886  PASS
+T6 stiffening spring, A = 0.3: soliton height 0.429 at t = 600, 0.428 at t = 1200  PASS
+T7 shared clock: h=0.01 v=0.3: height 1.008, moved 120/120, h=0.01 v=0.6: height 1.013, moved 238/240, h=0.04 v=0.3: height 1.030, moved 117/120, h=0.04 v=0.6: height 1.057, moved 234/240  PASS
+T8 largest difference 3.1e-10 over k = 0.0, 0.5, 1.0, 2.0, -1.0  PASS
+T9 wide gentle bump: height 0.999 after 400 cells, 0.715 after 100000  PASS
+T10 largest relative energy drift 3.4e-04  PASS
+10 of 10 pass

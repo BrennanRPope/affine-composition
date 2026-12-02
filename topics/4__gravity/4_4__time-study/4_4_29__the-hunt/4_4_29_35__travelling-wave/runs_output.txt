@@ -1,0 +1,54 @@
+x=1 (no momentum), A=0.5, t=100: keep 0.273, match 0.725, moved 0 cells
+clock x=2  A=0.05 v=0.6: keep 0.708 match 0.940 moved 399
+clock x=2  A=0.05 v=0.9: keep 0.840 match 0.968 moved 399
+clock x=2  A=0.05 v=1.0: keep 0.884 match 0.969 moved 399
+clock x=2  A=0.05 v=1.1: keep 0.928 match 0.968 moved 398
+clock x=2  A=0.3  v=0.6: keep 0.658 match 0.910 moved 397
+clock x=2  A=0.3  v=0.9: keep 0.760 match 0.918 moved 396
+clock x=2  A=0.3  v=1.0: keep 0.792 match 0.915 moved 396
+clock x=2  A=0.3  v=1.1: keep 0.822 match 0.908 moved 396
+clock x=2  A=0.8  v=0.6: keep 0.486 match 0.731 moved 391
+clock x=2  A=0.8  v=0.9: keep 0.529 match 0.698 moved 389
+clock x=2  A=0.8  v=1.0: keep 0.542 match 0.682 moved 389
+clock x=2  A=0.8  v=1.1: keep 0.554 match 0.667 moved 388
+clock x=2  A=1.5  v=0.6: keep 0.345 match 0.563 moved 383
+clock x=2  A=1.5  v=0.9: keep 0.370 match 0.524 moved 379
+clock x=2  A=1.5  v=1.0: keep 4.185 match 0.331 moved 1
+clock x=2  A=1.5  v=1.1: keep 4.183 match 0.327 moved 1
+clock x=2  A=2.5  v=0.6: keep 534.364 match 0.046 moved 4
+clock x=2  A=2.5  v=0.9: keep 661.376 match 0.045 moved 3
+clock x=2  A=2.5  v=1.0: keep 699.696 match 0.045 moved 4
+clock x=2  A=2.5  v=1.1: keep 750.592 match 0.048 moved 4
+clock x=2  w=2.0  A=0.05 v=1.0: keep 0.549 match 0.709 moved 397
+clock x=2  w=2.0  A=1.5  v=1.0: keep 0.283 match 0.397 moved 386
+clock x=2  w=5.0  A=0.05 v=1.0: keep 0.884 match 0.969 moved 399
+clock x=2  w=5.0  A=1.5  v=1.0: keep 4.185 match 0.331 moved 1
+clock x=2  w=10.0 A=0.05 v=1.0: keep 0.987 match 0.998 moved 399
+clock x=2  w=10.0 A=1.5  v=1.0: keep 8.392 match 0.252 moved 2
+clock x=2  w=20.0 A=0.05 v=1.0: keep 1.000 match 1.000 moved 400
+clock x=2  w=20.0 A=1.5  v=1.0: keep 8.322 match 0.332 moved 368
+linear x=2  A=0.05 v=1.0: keep 0.886 match 0.971 moved 399
+linear x=2  A=0.3  v=1.0: keep 0.886 match 0.971 moved 399
+linear x=2  A=0.8  v=1.0: keep 0.886 match 0.971 moved 399
+linear x=2  A=1.5  v=1.0: keep 0.886 match 0.971 moved 399
+stiff  x=2  A=0.05 v=1.0: keep 0.907 match 0.981 moved 399
+stiff  x=2  A=0.3  v=1.0: keep 1.387 match 0.673 moved 420
+stiff  x=2  A=0.8  v=1.0: keep 1.205 match 0.393 moved 514
+stiff  x=2  A=1.5  v=1.0: keep 0.886 match 0.327 moved 679
+shared clock h=0.01 v=0.3: kink keep 1.008, moved 120 (expected 120)
+shared clock h=0.01 v=0.6: kink keep 1.013, moved 238 (expected 240)
+shared clock h=0.04 v=0.3: kink keep 1.030, moved 117 (expected 120)
+shared clock h=0.04 v=0.6: kink keep 1.057, moved 234 (expected 240)
+dial k=0.0 : reading through the lift matches the k=0 chain to 0.0e+00
+dial k=0.5 : reading through the lift matches the k=0 chain to 8.1e-11
+dial k=1.0 : reading through the lift matches the k=0 chain to 1.6e-10
+dial k=2.0 : reading through the lift matches the k=0 chain to 3.1e-10
+dial k=-1.0: reading through the lift matches the k=0 chain to 1.6e-10
+trace linear_A0.3    : peak 0.297 -> 0.250 (t=600) -> 0.225 (t=1200); width 8 -> 12 -> 14; bonds past a half turn at end 0; max energy drift 1.4e-07
+trace clock_A0.05    : peak 0.050 -> 0.041 (t=600) -> 0.037 (t=1200); width 8 -> 12 -> 14; bonds past a half turn at end 0; max energy drift 2.2e-07
+trace clock_A0.3     : peak 0.297 -> 0.216 (t=600) -> 0.183 (t=1200); width 8 -> 15 -> 18; bonds past a half turn at end 0; max energy drift 4.3e-06
+trace clock_A0.8     : peak 0.792 -> 0.380 (t=600) -> 0.306 (t=1200); width 8 -> 24 -> 30; bonds past a half turn at end 0; max energy drift 3.7e-05
+trace clock_A1.5     : peak 1.485 -> 6.347 (t=200) -> 6.214 (t=400); width 8 -> 1 -> 1; bonds past a half turn at end 1; max energy drift 1.1e-04
+trace clock_w20_A1.5 : peak 1.499 -> 12.744 (t=200) -> 12.467 (t=400); width 36 -> 1 -> 1; bonds past a half turn at end 1; max energy drift 9.0e-05
+trace stiff_A0.3     : peak 0.297 -> 0.429 (t=600) -> 0.428 (t=1200); width 8 -> 3 -> 3; bonds past a half turn at end 0; max energy drift 2.8e-05
+trace stiff_A0.8     : peak 0.792 -> 0.968 (t=600) -> 1.062 (t=1200); width 8 -> 2 -> 1; bonds past a half turn at end 0; max energy drift 3.4e-04

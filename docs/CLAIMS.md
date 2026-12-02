@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 55 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 60 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 56 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 61 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 32 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 63 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 64 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 70 known results read through the operation, 8 not found in print, 6 unsure. 48 are bounds. Write-ups: 95 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 71 known results read through the operation, 8 not found in print, 6 unsure. 49 are bounds. Write-ups: 96 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -173,6 +173,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C93 | checked result | 2 | ready | reframing, bound | The no-shared-zero near-miss is the cubic grid's: on a random 3D net (Delaunay, no knob) the same start settles 12.5% … | C91, C73 |
 | C94 | checked result | 2 | ready | reframing, **forced fit** | Three equal coils sharing one link turn give quark colour in thirds: a quark (one coil wound once) carries a third of … | C83, C92 |
 | C97 | checked result | 2 | ready | reframing, bound, **forced fit** | In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its bunch costs about in step with … | C94 |
+| C100 | checked result | 2 | ready | reframing, bound, **forced fit** | On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling bump keeps … | C03, C69, C75, C99 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -233,6 +234,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C92 | checked result | Tuned: round 1's coil stiffnesses, link turn and odd-strand winding. Against: quarks held in threes and never alone. Where it broke: never alone comes out, but three quarks do not cancel and there is no string. |
 | C94 | checked result | Tuned: three equal coils (lambda 1 each) sharing one link turn, a quark winding one coil once. Against: quarks never alone, held in neutral threes and pairs, charge in thirds. Where it broke: no string (the binding grows with the log of distance), held-apart rates only quoted, straight strands only, colours never change (not SU(3)). |
 | C97 | checked result | Tuned: round 5's three equal coils sharing one link turn; the bulge's shape. Against: a string, a cost in step with distance special to colour. Where it broke: the in-step cost comes from the legs lengthening, per length it is the flat log, and bending a neutral bunch costs as much or more. |
+| C100 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a wave travel. Against: a soliton on one row. Where it broke: even with the patch, every bump spreads or tears; the stiffening cost and the shared clock that do give solitons are borrowed. |
 
 ## How to review a row
 
@@ -292,6 +294,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
             C75 [checked result, reframing, bound] Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− …
                 C78 [checked result, reframing, bound] Momentum on the clock net's sync, with no hidden loss (a lossless run reverses exactly), …
                 C99 [checked result, reframing, bound] Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 …   (also uses C78, C82)
+        C100 [checked result, reframing, bound] On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom …   (also uses C69, C75, C99)
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -1335,6 +1338,17 @@ Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 
 - **Importance 2 (unifies):** Base 2 (a sharp edge: the freezing is a fact about the core axioms, so its fix must be an addition or a setting, not a removal; bounds stop at 2). *Hinges on:* Would matter more if a random 3D net frees the pairs, or if something derived from the axioms makes a kept turn last (4.4.29.33.3: warm nets don't freeze, but no kept turn lasts).
 - **Uses:** C75, C78, C82
 - **Sources and notes:** Lobb, Abraham and Tinkham 1983 (lattice vortex barrier); José, Kadanoff, Kirkpatrick and Nelson 1977 (symmetry-breaking field binds vortex pairs); Mermin 1979 (topological defects; O(3), O(4) vortices unwind in 2D). Ours: the knock-out of the theory's axioms and the reading that every cure costs gravity or the particles.
+
+### C100 · checked result · reframing · bound
+
+On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling bump keeps its shape: small ones spread, bigger ones spread faster, big ones tear a link by a whole turn; k drops out through the lift and the clock's wrap softens, so a lasting 1D wave needs a stiffening cost or a shared clock, both outside the axioms.
+
+- **Page:** [4.4.29.35-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_35__travelling-wave/README.md) A travelling wave on one row: from the axioms no bump keeps its shape (small ones spread, big ones tear); k drops out, the clock's wrap softens, and a lasting 1D wave needs a stiffening cost or a shared clock (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_35__travelling-wave/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_35__travelling-wave/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: plain travelling waves on the axioms' row don't last, and the reason, wrap softens and k is only units, says a lasting wave needs a turn held around a loop; bounds stop at 2). *Hinges on:* Would matter more if a knotted wave in 2D or 3D, from the axioms, keeps its shape while moving (Brennan's knotted-wave hunch; Derrick's theorem is the known hurdle).
+- **Forced fit:** Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a wave travel. Against: a soliton on one row. Where it broke: even with the patch, every bump spreads or tears; the stiffening cost and the shared clock that do give solitons are borrowed.
+- **Uses:** C03, C69, C75, C99
+- **Sources and notes:** Lattice dispersion; Zabusky and Kruskal 1965; Friesecke and Wattis 1994 (lattice solitary waves need a stiffening link); Frenkel and Kontorova 1938 and Peyrard and Kruskal 1984 (sine-Gordon kinks on a lattice); Derrick 1964. Ours: the axioms' own row tested for solitons, and the reading that the dial adds no size effect and the wrap softens.
 
 ### C72 · checked result · reframing
 
