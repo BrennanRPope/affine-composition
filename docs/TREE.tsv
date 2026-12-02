@@ -241,6 +241,7 @@ code	status	path	title	also_at	fit
 4.4.21	O	topics/4__gravity/4_4__time-study/4_4_21__written-edge	Can the operation give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers)	0.4.4	
 4.4.22	O	topics/4__gravity/4_4__time-study/4_4_22__written-dial	Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way)	0.7	
 4.4.23	O	topics/4__gravity/4_4__time-study/4_4_23__two-way-dial	Does a dial that pushes back give time a direction? (no, as in general relativity; and the operation's two-way rule does not clump)	0.7	
+4.4.24	O	topics/4__gravity/4_4__time-study/4_4_24__down-set-growth	Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price)	1.4	
 4.4.25	O	topics/4__gravity/4_4__time-study/4_4_25__cell-unit	Can one cell of the self-writing log be the length unit? (yes, of spacetime, not space; its size still needs ħ and G)	4.5.5	
 4.4.26	O	topics/4__gravity/4_4__time-study/4_4_26__writer-signatures	Looking for the log's writer by its signatures (its rules show, its hand hides: order, tick, cost and dice can't be seen from inside)	3.3	
 4.4.26.1	O	topics/4__gravity/4_4__time-study/4_4_26__writer-signatures/4_4_26_1__hidden-order-bell	Can a hidden writer beat Bell's bound with its order unseen? (no: it shows its speed or must write the future, which the log doesn't); the edges of no-signalling (the future's lean is readable only in hindsight)	3.3	

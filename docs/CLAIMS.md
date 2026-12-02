@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 22 at 1 (restates), 53 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 58 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 55 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 60 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 31 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 61 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 32 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 63 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 67 known results read through the operation, 8 not found in print, 6 unsure. 46 are bounds. Write-ups: 92 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 70 known results read through the operation, 8 not found in print, 6 unsure. 48 are bounds. Write-ups: 95 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -127,9 +127,12 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C30 | theorem | 3 | ready | reframing, bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | C01, C28 |
 | C31 | theorem | 2 | ready | reframing, bound | No derivative rung of a worldline (velocity, acceleration, jerk, ...) can combine under boosts by power or any higher … | – |
 | C35 | theorem | 3 | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the … | C01, C30 |
+| C36 | theorem | 2 | ready | reframing | Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and … | C01 |
 | C55 | theorem | 1 | ready | reframing | A writer of the operation's log hides its order and cost: an event's seed composed with the values just below it is … | C01, C04, C27 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
+| C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
+| C42 | checked result | 1 | ready | reframing, bound | The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd … | C37 |
 | C44 | checked result | 3 | ready | reframing | Penrose's spin-network chance (take one spin-½ unit from spin a, add it to spin b, the two making spin c) that b grows … | C01, C02 |
 | C45 | checked result | 3 | ready | reframing, bound | Only so(3, 1) among all so(p, q) is one complex algebra (its centroid holds an i), and on one axis rotations are the … | C01, C23 |
 | C46 | checked result | 3 | ready | unsure, bound | The operation adds no length unit to spin networks: Penrose's chances depend only on ratios of spins at large spin, … | C04, C44 |
@@ -330,6 +333,9 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C39 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
+    C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
+        C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
+            C42 [checked result, reframing, bound] The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential …
     C38 [checked result, reframing, bound] On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric …   (also uses C02)
     C40 [theorem, reframing] Each step of the operation stretches about the wall −1/k by its slope m = 1 + k·a (a …   (also uses C02, C04)
         C41 [checked result, reframing, bound] The geometric and dynamic views of the growth dial meet at the wall: one more derivative …
@@ -641,6 +647,17 @@ A dial that pushes back gives time no direction: carrying values between dials a
 - **Uses:** C01, C30
 - **Sources and notes:** Einstein's equations are time-symmetric and general relativity's arrow is a boundary condition (Past Hypothesis, Albert 2000; Weyl curvature hypothesis, Penrose 1979); gravitational clumping (Lynden-Bell and Wood 1968; Padmanabhan 1990); two-headed arrows (Carroll and Chen 2004; Barbour, Koslowski and Mercati 2014); reversible second-order rules (Toffoli and Margolus 1987). What is not proved: that the two halves are free waves at first order and that a smooth start does not clump (an exact limit check and a floating-point run on 4.4.23), and that the whole matrix slope runs alone on maps of the plane (textbook, checked); the carry (values kept, p = 0) is a choice the operation does not make.
 
+### C36 · theorem · reframing
+
+Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and k·b give exactly 1 + k(a ∘ₖ b), while a piece stacked below another composes as maps y = mx + b (m its whole weight, b the rest), associative but not commutative: the scalar operation counts what is unordered, and order lives in the composition of lines.
+
+- **Page:** [4.4.24-O](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
+- **Lean:** [`par_count`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`two_points_law`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`antichain_count`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`ser_is_comp`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`ser_assoc`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`comp_assoc`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies: down-set counting, the scalar operation and the line composition in one split, which explains 4.4.20 H1 and 4.4.21 W10, results it wasn't built for; the side-by-side count is one step of the lift). *Hinges on:* Counts N-free toy orders only; a rule that also counts through an N (2-dimensional orders) would raise it.
+- **Uses:** C01
+- **Sources and notes:** Order ideals of disjoint unions and ordinal sums (Stanley, Enumerative Combinatorics 1, ch. 3); Birkhoff 1937. The list descriptions of side-by-side and stacked down-sets are definitions in the Lean file, matched to brute force in checks S1. Series-parallel orders are exactly the N-free ones (Valdes, Tarjan and Lawler 1982), and sprinkled 1+1 causal sets almost always contain an N (checks S3), so this counts toy orders, not spacetime.
+
 ### C40 · theorem · reframing
 
 Each step of the operation stretches about the wall −1/k by its slope m = 1 + k·a (a slide at k = 0, centre at infinity), n steps compound by mⁿ, and the weight Z_k(t) = (1 + k·t)^(1/k) is exponential in its own clock, Z(s ∘ₖ t) = Z(s)·Z(t), with rungs ∏(1 − j·k): a line at k = 1, degree m at k = 1/m, e^t at k = 0, blow-up for k < 0.
@@ -752,6 +769,17 @@ In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung
 - **Uses:** C10
 - **Sources and notes:** Rindler 2006 (acceleration transformation, proper acceleration); Olver 1986 (prolongation to jets). Checked exactly to rung 5; Lean covers only the stretch w and its cocycle in Doppler factors.
 
+### C37 · checked result · reframing · bound
+
+In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the lines y = px and y = (1 − p)x + p, run from one even seed, writes transitive percolation exactly (so covariance and Bell causality hold), spending n(n − 1)/2 seed digits for n elements; chaotic sources pass and regular ones fail.
+
+- **Page:** [4.4.24-O](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
+- **Lean:** [`cyl_slope`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`cyl_split`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (sharp edge: a deterministic writer can match Rideout–Sorkin growth exactly, but only by spending the full entropy as seed; nothing short comes from the operation yet). *Hinges on:* A short deterministic birth rule from the operation that matched some Rideout–Sorkin couplings would make it a result.
+- **Uses:** C36
+- **Sources and notes:** Rideout and Sorkin, Phys. Rev. D 61, 024002 (2000), arXiv gr-qc/9904062; inverse-transform sampling and Bernoulli shifts (Ornstein 1970); Fine 1982 on classical hidden variables. Lean proves the interval widths and splits in any commutative ring; that a uniform seed then gives independent bits needs measure theory and is checked (W1). The dust bound is read off eq. 12 and checked on random couplings (G2); the source test (W2) is sampled; normality of the digits of √2 is a known open problem.
+
 ### C38 · checked result · reframing · bound
 
 On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: Frankl's union-closed sets conjecture is the open k = −1 case, its k = −2 twin holds exactly at 1/2, and the entropy method's (3 − √5)/2 barrier is the k = −1 equation p ∘ p = 1 − p, whose lift is 1/φ.
@@ -781,6 +809,17 @@ The geometric and dynamic views of the growth dial meet at the wall: one more de
 - **Importance 2 (unifies):** Base 2 (sharp edge): the geometric and dynamic views meet at the wall, Taylor radius = time to the wall; known for this family.
 - **Uses:** C40
 - **Sources and notes:** Radius of convergence from the nearest singularity (Cauchy); the ODE y′ = yᵖ and its finite-time blow-up are textbook. New here is only the reading of the radius as the dial's wall.
+
+### C42 · checked result · reframing · bound
+
+The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential generator (and every LCG with odd increment is one), and a seed of about log₂(bits read) bits grows causal sets that no test here tells from a strong reference; 8- and 16-bit seeds fail at a million bits, and as switches only the rule and the state size matter.
+
+- **Page:** [4.4.24-O](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/README.md) Is the partial power set the causal order's down-sets, and is Rideout–Sorkin growth a deterministic log seen from above? (yes, at a price) (write-up ready)
+- **Lean:** [`law_step_line`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib), [`lcg_is_law`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/lean/Lean_4_4_24__DownSetGrowth.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks_seed.py`](../topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks_seed.py) (by hand)
+- **Importance 1 (restates):** Base 1 (a limit of one tool: a known generator read as the operation's step, and how short a seed it needs for these tests).
+- **Uses:** C37
+- **Sources and notes:** Lehmer 1949; Knuth, TAOCP vol. 2; Hull and Dobell 1962; Blum, Blum and Shub 1986; NIST SP 800-22. Lean proves only that an LCG is a step of the operation. The statistics are checked: six bit tests on 2^14 to 2^22 bits and seven causal-set statistics on 300 sets of 30, against SHA-256 (itself deterministic); a long enough read catches any short seed, so this is weaker than the exact writer of C37. Heavy sweeps in seed_sweep.py and iterative_fit.py.
 
 ### C43 · checked result · reframing · bound
 
@@ -1283,7 +1322,7 @@ With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting be
 - **Page:** [3.3.3.2-O](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md) Why meetings leave threads and reading one end settles both: axiom 4's last two parts from axioms 6 and 7 (write-up ready)
 - **Lean:** `ThreadsFromProducts.local_det`, `ThreadsFromProducts.local_never_opens`, `ThreadsFromProducts.local_never_closes`, `ThreadsFromProducts.trade_det`, `ThreadsFromProducts.reading_forced`, `ThreadsFromProducts.settledness_is_thread`, `ThreadsFromProducts.setting_free`
 - **Checks:** [`topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/checks.py`](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (unifies: folds a flagged patch chosen for entanglement into two axioms chosen for complex values, cutting the flagged patches from four to three; Brennan retired it Dec 2, 19:36: Retire it")." *Hinges on:* Rises if axioms 6 and 7 are themselves derived; the readings-keep-their-entry step leans on the append-only log (C25), which is still open, and is assumed here.
+- **Importance 2 (unifies):** Base 2 (unifies: folds a flagged patch chosen for entanglement into two axioms chosen for complex values, cutting the flagged patches from four to three; Brennan retired it Dec 2, 19:36: "Retire it"). *Hinges on:* Rises if axioms 6 and 7 are themselves derived; the readings-keep-their-entry step leans on the append-only log (C25), which is still open, and is assumed here.
 - **Uses:** C44, C71, C82, C95
 - **Sources and notes:** Schrödinger 1935 (entanglement from product spaces); Hill and Wootters 1997, Wootters 1998 (concurrence); Zanardi, Zalka and Faoro 2000 (only local turns and the swap never entangle); von Neumann 1932, Lüders 1951 (repeatable readings with Born chances are projections); Coffman, Kundu and Wootters 2000 (monogamy). Ours: the axioms added for complex values already carry entanglement, making axiom 4 redundant as a separate patch.
 
