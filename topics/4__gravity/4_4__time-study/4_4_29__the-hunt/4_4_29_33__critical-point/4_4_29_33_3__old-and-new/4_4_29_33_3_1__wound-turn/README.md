@@ -26,6 +26,8 @@
 
 The comparison page left one gap seen from both sides: cold kept turns are stuck, warm ones are fleeting. This page closes the cold side. With any warmth, even a fifth of the critical heat, the grid's bumps no longer hold a kept turn in place, so the old 12-cell freeze is not something the axioms as now read produce. The warm side stays as it was: nothing in the plain clock net holds an opposite pair apart, so the warm net has kept turns that move but never last. Whatever would make a lasting particle is not in the plain net.
 
+Followed up on [4.4.29.33.3.1.1](4_4_29_33_3_1_1__swapping-threads/README.md): tangles that gain and lose threads as they move (a hand-added rule) live longer when the threads roll, but every pair still meets.
+
 This page changes no axiom and no core result, and adds no claim row: it bounds C75 (the freeze needs a cold net) and repeats in 3D the attraction of opposite kept turns.
 
 ## Raw or borrowed

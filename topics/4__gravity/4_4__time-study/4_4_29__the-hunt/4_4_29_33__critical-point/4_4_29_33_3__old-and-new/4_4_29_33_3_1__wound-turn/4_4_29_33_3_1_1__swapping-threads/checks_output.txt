@@ -1,0 +1,10 @@
+S0 rule tests: 9 of 9 pass  PASS
+S1 threads off: the first 100 time units match the wound-turn run row for row; met at t = 80 both  PASS
+S2 cold pair 16 apart with threads: width 16 throughout, sliding and rolling, for 400 time units  PASS
+S3 sliding: met at 110 (baseline 80) for d=16, heat 0.5, 80 (baseline 50) for d=16, heat 1.0, 580 (baseline 570) for d=48, heat 1.0  PASS
+S4 rolling: pair 16 apart met at 180 (baseline 80) at heat 0.5, 120 (baseline 50) at heat 1.0  PASS
+   rolling balanced pair: width 48 at t = 0, 30 at t = 900, met at t = 1500 (baseline met at 570; sliding at 580)
+S5 rolling balanced pair outlasts the baseline more than twice over but meets at t = 1500  PASS
+S6 threads per core face, balanced pair at heat 1.0, from t = 100 until it meets: sliding 3.80 ± 0.47, rolling 7.85 ± 1.25  PASS
+S7 energy over the balanced run: threads off +0.20% (100 time units), sliding -1.9% (900), rolling -6.2% (3000); heat 0.94 at t = 10 -> 0.89 rolling  PASS
+8 of 8 pass

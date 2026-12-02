@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 2, 2026
 
+**Tangles that gain and lose threads as they move, and "they can roll" (20:04).** "I think we need a way for the tangles to gain and lose threads as they move", then "Test it now", then "And they can roll".
+- *Context:* the wound-turn test ([4.4.29.33.3.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/README.md)) had just shown that warm kept turns get past the 12-cell freeze but always meet their partner, so nothing lasts. *(guess)* A tangle that takes on and sheds threads, or rolls like a wheel, might keep going where a fixed one runs into its partner.
+- *Tried:* [4.4.29.33.3.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/4_4_29_33_3_1_1__swapping-threads/README.md): the same wound pair with a hand-added rule (a core cuts the sync of the 4 links round it; the axioms give threads, C98, but not which links of a classical net are threads at a moment), with the threads sliding along as a block or rolling (picked up ahead, dropped behind).
+- *Came out:* **rolling slows the pair, nothing stops it.** Sliding changes almost nothing; rolling drags a trail of cut links and lives 2 to 2.6 times longer (a balanced pair lasts to t ≈ 1 500 instead of 570), but every opposite pair still meets. Cold pairs stay stuck either way.
+- *Known:* vortex pinning by missing couplings and friction from a dragged cloud are known in the XY model; the test of this hunch is ours.
+
 **Knock out the axioms one at a time (03:14; go-ahead 19:19, "All three").** Particles freezing past about 12 cells "really disturbed me".
 - *Context:* C75 had just shown that kept turns stick to the grain under sync, and momentum (axiom 5, C78) only stretched the reach to 18 cells. *(guess)* If one axiom were to blame, removing it would show which, and maybe that axiom was wrong.
 - *Tried:* [0.8](../topics/0__trunk/0_8__knock-out/README.md): C75's pair rerun with axiom 2 swapped for a shared clock, axiom 3 removed, and axioms 6 and 7 swapped for real or quaternion values; axiom 5 cited from C78; axiom 4 unused by the net. Plus a map of what seven other key results use.
@@ -829,11 +835,6 @@ Bell at the heart and the cosine derived.**
 
 ## Not yet tested
 
-- **"I think we need a way for the tangles to gain and lose threads as they move"**, Dec 2, 2026, 20:04. A hunch, not
-  yet tested. It came right after the wound-turn test
-  ([4.4.29.33.3.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/README.md)),
-  which showed that warm kept turns get past the 12-cell freeze but always meet, so nothing lasts. *(guess)* A tangle
-  that can take on and shed threads might keep going where a fixed one runs into its partner.
 - **Gravity is quantum, with a small-scale mechanism; there may be "another level below quantum"**, Dec 1 call (background
   to the hunt above).
 - **Gravity has "no loop", so charge isn't quantized**, Dec 1 call (clue 5 of the hunt).
