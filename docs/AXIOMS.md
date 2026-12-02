@@ -263,7 +263,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Where quark colour comes from.** Nothing in the axioms yet. Three equal coils sharing one link turn give colour in
   thirds (4.4.29.11.4, C94, a forced fit): a quark can't be alone, one of each colour is neutral and pulls together,
   three of one colour repel, flux comes in thirds. But the binding has no string, the colours never change into one
-  another (not SU(3)), and the three equal coils are chosen by hand, not derived; not added.
+  another (not SU(3)), and the three equal coils are chosen by hand, not derived; not added. Bent strands in full 3D give no string
+  either (4.4.29.11.5, C97): the pull is the flat log per length summed along the pulled-out stretch.
 - **What sets a body's pull?** Bodies move on their own clocks, so Misner's "nothing moves" objection to Yilmaz misses
   us, but two and three bodies match general relativity (EIH) only if each body's pull is weighted by its clock rate,
   m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.

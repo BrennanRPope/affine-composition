@@ -29,6 +29,8 @@ We tried three odd strands (checks Q1–Q4, about 25 s).
 
 **Round 5 (Dec 2):** [4.4.29.11.4](4_4_29_11_4__three-coils/README.md) tries three equal coils on one shared link turn: one quark of each colour cancels and pulls together, a quark can't be alone, three of one colour repel, and flux comes in thirds; round 2's surviving scheme, but with no string and with the equal coils chosen by hand.
 
+**Round 6 (Dec 2):** [4.4.29.11.5](4_4_29_11_5__bent-strands/README.md) bends strands in full 3D: pulling red out of its bunch costs about in step with the distance, but only because the pulled-out legs lengthen; per length it is round 5's log, and bending a neutral bunch costs as much. No colour string.
+
 ## Where this leaves the hunt
 
 The crowd does tell a quark from an electron: the odd strand has an identity and a definite place, the middle. What it lacks is a reason to prefer one of three places, which is what colour needs. In a flat (2D) crowd the row can point any way, so "which one is odd" becomes a continuous angle rather than three choices. That matches 4.4.29.3's "colour is a turn" only loosely. Two things could change it, neither tried here: a third dimension, where a row of three could lock to the three helix strands; or a crowd where the rope's charge is shared so an uncharged strand can stay (needed for 2/3).

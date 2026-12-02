@@ -1,0 +1,6 @@
+PASS G0 the hand-worked gradient matches a finite difference  {"largest error": 4.3e-08}
+PASS G1 a straight red strand held apart from its green + blue pair costs more per length the farther it is, but less than in step with the distance (like a log)  {"per length at 0.0": 0.0, "per length at 0.5": 0.0743, "per length at 1.0": 0.2858, "per length at 2.0": 1.0429, "per length at 3.0": 2.0158, "per length at 4.5": 3.2566}
+PASS G2 pulled out in a bulge, the red strand costs more the farther it goes, and the cost keeps rising about in step with the distance (the last 1.5 adds at least 60% of what the first 3 added, per unit distance)  {"d 3": 17.897, "d 4.5": 33.892}
+PASS G3 most of that cost (over 80%, and never more than all of it plus a fifth) is the flat separation cost summed along the strand, the bulge's top plus its two legs; the rest is small  {"d 3.0 [measured, summed]": [17.897, 15.196], "d 4.5 [measured, summed]": [33.892, 29.172]}
+PASS G4 bending the whole neutral bunch the same way costs at least as much: a cost that grows with the distance isn't special to colour  {"bunch d 4.5": 55.197, "red d 4.5": 33.892}
+5 of 5 checks pass

@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 22 at 1 (restates), 50 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 55 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 22 at 1 (restates), 51 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 56 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 31 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 58 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 59 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 64 known results read through the operation, 8 not found in print, 6 unsure. 44 are bounds. Write-ups: 89 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 65 known results read through the operation, 8 not found in print, 6 unsure. 45 are bounds. Write-ups: 90 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -167,6 +167,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C92 | checked result | 2 | ready | reframing, bound, **forced fit** | The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows with the log of the space, a quark and … | C83, C85 |
 | C93 | checked result | 2 | ready | reframing, bound | The no-shared-zero near-miss is the cubic grid's: on a random 3D net (Delaunay, no knob) the same start settles 12.5% … | C91, C73 |
 | C94 | checked result | 2 | ready | reframing, **forced fit** | Three equal coils sharing one link turn give quark colour in thirds: a quark (one coil wound once) carries a third of … | C83, C92 |
+| C97 | checked result | 2 | ready | reframing, bound, **forced fit** | In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its bunch costs about in step with … | C94 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -226,6 +227,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C86 | checked result | Tuned: the size-holding cost's shape (\|ψ\|² − 1)² and knob λ. Against: the axioms' own costs and the healing-length law. Where it broke: the width is the knob's (1.51/√λ), and near the critical point turns crowd instead of widening. |
 | C92 | checked result | Tuned: round 1's coil stiffnesses, link turn and odd-strand winding. Against: quarks held in threes and never alone. Where it broke: never alone comes out, but three quarks do not cancel and there is no string. |
 | C94 | checked result | Tuned: three equal coils (lambda 1 each) sharing one link turn, a quark winding one coil once. Against: quarks never alone, held in neutral threes and pairs, charge in thirds. Where it broke: no string (the binding grows with the log of distance), held-apart rates only quoted, straight strands only, colours never change (not SU(3)). |
+| C97 | checked result | Tuned: round 5's three equal coils sharing one link turn; the bulge's shape. Against: a string, a cost in step with distance special to colour. Where it broke: the in-step cost comes from the legs lengthening, per length it is the flat log, and bending a neutral bunch costs as much or more. |
 
 ## How to review a row
 
@@ -339,6 +341,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C85 [checked result, reframing, bound] The cubic cell grid does not give quark colour: straight held-quark strands run cheapest …
             C92 [checked result, reframing, bound] The two-coil crowd binds quarks the abelian way: a lone odd strand's cost grows with the …   (also uses C85)
             C94 [checked result, reframing] Three equal coils sharing one link turn give quark colour in thirds: a quark (one coil …   (also uses C92)
+                C97 [checked result, reframing, bound] In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its …
         C84 [checked result, reframing] The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, …
             C86 [checked result, reframing, bound] Freeing the clocks' sizes gives particles no width from the axioms: with the sync cost …
                 C87 [checked result, reframing, bound] The slope's own size |1 + k·a|² gives the size-holding cost its shape near size 1 (the …   (also uses C70)
@@ -1257,6 +1260,17 @@ Given that meetings leave threads that outlive them (axiom 4), any share of thre
 - **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 4's no-sync clause from a choice into a consequence of 3D space and the light cone, narrowing a flagged patch). *Hinges on:* Rises if the thread part of axiom 4 (meetings leave threads, one cell read at both ends) is also derived.
 - **Uses:** C73, C82, C93
 - **Sources and notes:** Watts and Strogatz 1998; Newman and Watts 1999 (small-world crossover); Benjamini and Berger 2001, Biskup 2004 (long-range percolation); Ghirardi, Rimini and Weber 1980 (no-signalling). Ours: within these axioms no partial or weak sync fits 3D and one light cone, so the no-sync clause is derived given the thread clause.
+
+### C97 · checked result · reframing · bound
+
+In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its bunch costs about in step with the distance only because a strand can't end and its pulled-out legs lengthen; the cost is the flat log per unit length summed along the separated stretch, and bending the whole neutral bunch the same way costs as much or more.
+
+- **Page:** [4.4.29.11.5-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_5__bent-strands/README.md) Colour, round 6: bent strands in full 3D; pulling a red strand out of its bunch costs about in step with the distance, but only because its legs lengthen; per length it is round 5's log, no tube of field, and bending the whole neutral bunch costs as much; no colour string (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_5__bent-strands/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_11__quark-colour/4_4_29_11_5__bent-strands/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: in this crowd colour binds by a log per length, never a string, and a quark is a stretch of line, not a point). *Hinges on:* Rises if strands are given ends (a monopole of the shared turn) or the colours are made to turn into one another, and a tube then forms.
+- **Forced fit:** Tuned: round 5's three equal coils sharing one link turn; the bulge's shape. Against: a string, a cost in step with distance special to colour. Where it broke: the in-step cost comes from the legs lengthening, per length it is the flat log, and bending a neutral bunch costs as much or more.
+- **Uses:** C94
+- **Sources and notes:** Fractional vortices in multicomponent superconductors, log cost per length of separation (Babaev 2002; Babaev, Faddeev and Niemi 2002); vortex lines can't end without a monopole; line tension of a bent vortex (textbook). Ours: testing the hunt's quark binding with bent strands in 3D.
 
 ### C72 · checked result · reframing
 
