@@ -257,6 +257,10 @@ mechanics, known, and it is the same move as a coherent vortex seen at a coarse 
 
 ## Open
 
+- **Particles on the dial in [6.2.9.3](6_2_9_3__particles-on-dial/README.md):** the clock net's kept turns from the
+  finest grain to coarse. Coarse views keep them exactly and drop close pairs smoothly, but under sync alone the finest
+  grain sticks a lone pair more than about 12 cells apart, so the fine end has a floor.
+
 - **Refined in [6.2.9.2](6_2_9_2__refine-to-ns/README.md):** how far the graphics end goes smoothly. All the way: from
   32² to 768² it closes on Navier–Stokes with no kink and no floor, at first order once past the smallest swirls.
 

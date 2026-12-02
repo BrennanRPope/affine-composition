@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 21 at 1 (restates), 31 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 34 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 21 at 1 (restates), 32 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 35 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 38 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 39 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 47 known results read through the operation, 6 not found in print, 5 unsure. 28 are bounds. Write-ups: 67 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 48 known results read through the operation, 6 not found in print, 5 unsure. 29 are bounds. Write-ups: 68 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -170,6 +170,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
 | C50 | checked result | 2 | ready | reframing | Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 to 3.4% of the field from 32² … | C48 |
 | C57 | checked result | 1 | ready | reframing | Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on Navier–Stokes along one smooth curve … | C48 |
+| C75 | checked result | 2 | ready | reframing, bound | Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− pair more than about 12 cells … | C48 |
 
 ### 7 · [Pure-math branches](../topics/7__pure-math/)
 
@@ -251,6 +252,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
             C50 [checked result, reframing] Farge and Schneider's coherent wavelet split, run as a granularity dial, is within 1.8 …
             C57 [checked result, reframing] Refined from 32² to 768² on a 2D shear layer, Stam's graphics fluid closes on …
+            C75 [checked result, reframing, bound] Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− …
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -982,6 +984,16 @@ The price of one more unit of energy at a place is its clock rate: the shadow pr
 - **Importance 2 (unifies):** Base 2 (ties the axioms' clock sync to a measured number, the gravitational redshift, and joins clock rate, energy and price in one move; the identification itself is known from ADM). *Hinges on:* Rises if the coupling of energy to clocks (borrowed: every mass slows its clock the same way) is derived from the operation, so that the price comes with nothing borrowed.
 - **Uses:** C02, C69
 - **Sources and notes:** Arnowitt, Deser and Misner 1959–62 (the lapse, the clock rate, is the Lagrange multiplier of general relativity's energy constraint); Pound and Rebka 1960, Pound and Snider 1965, Vessot et al. 1980 and GPS (the redshift); Tolman 1930 (temperature times clock rate is uniform); Jacobson 1995, 2007. New here is reading the theory's own budgets as a market: clock offset as the price of supply, clock rate as the price of energy, push as the price of the frame budget.
+
+### C75 · checked result · reframing · bound
+
+Under the sync axiom alone, the clock net's kept turns stick to the grain: a lone +/− pair more than about 12 cells apart never meets, at every grain, so the finest net freezes; coarse views keep every block's kept turn exactly away from its edges and drop close pairs along one smooth curve.
+
+- **Page:** [6.2.9.3-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/README.md) Particles on the granularity dial: kept turns at every grain (write-up ready)
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/checks.py) (CI)
+- **Importance 2 (unifies):** Base 2 (a sharp edge on the axioms: sync alone can't carry particles over many cells, so motion needs momentum or a jiggle; bounds stop at 2). *Hinges on:* Would matter more if adding momentum to the sync frees the particles and that rule is derived from the operation, or if the 12-cell bound survives the quadratic cost with link turns and 3D.
+- **Uses:** C48
+- **Sources and notes:** Lobb, Abraham and Tinkham 1983 (lattice vortex barrier); Yurke, Pargellis, Kovacs and Huse 1993 (defect annihilation); Kosterlitz and Thouless 1973
 
 ### C72 · checked result · reframing
 

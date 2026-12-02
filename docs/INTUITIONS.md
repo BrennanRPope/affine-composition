@@ -570,6 +570,20 @@ Stokes"**, then **"how far it can go down smoothly"** (on a call, after the 3D r
   sits in the molecules underneath); and with no viscosity the approach after roll-up is smooth but slow.
 - *Known:* first-order convergence of semi-Lagrangian schemes (Staniforth and Côté 1991); the measured curve is ours.
 
+**"Can we add a dial that would allow us to view particles at the most infinite versus a coarser grain"** (on a call,
+after 6.2.9.2; "the simulation was not for me to look at", it was to tie particles to the Navier–Stokes dial).
+- *Context:* *(guess)* the fluid side of the granularity dial had just come out smooth all the way down, and he wanted
+  to know whether the theory's own particles behave the same from the finest cells to a coarse view.
+- *Tried:* [6.2.9.3](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/): the clock net's
+  kept turns under sync alone, seen through block averages and run as coarse engines, from random starts and as lone
+  pairs.
+- *Came out:* **half held, and a miss worth keeping.** The coarse direction is smooth: coarse views keep kept turns
+  exactly and drop close pairs along one curve. The fine end is not: a lone pair more than about 12 cells apart never
+  meets, at any grain, so the finest net freezes (claim C75). Sync alone can't carry particles far; momentum or a jiggle
+  has to.
+- *Known:* vortex lattice barriers (Lobb, Abraham and Tinkham 1983); phase-ordering of defects (Yurke et al. 1993). The
+  dial reading and the 12-cell bound are ours.
+
 **Testing the edges of the no-signalling rule: "it feels like we'd still be able to ... send the information ... back
 ... a short time ... while ... things are still being worked out ... as a probability"; "there may be some traces of what
 reality will be"; "maybe there's a real way that the fabric is leaning".**
