@@ -13,6 +13,10 @@
 
 ![The extra source the fair sync cost needs in empty space, (2c − 1) times Newton's field energy: −1 for the exponential patch, 0 for frame sync's c = 1/2, inside GW250114's allowed c ≥ 1/3; the clock-ruler budget, held at 1 by the patch and leaking as 1 − U²/4 under frame sync down to zero at the horizon; the ringing at spin 0.68, −15% tone and 0.68 of the cycles for the patch, Kerr's exactly for frame sync](figures/rc1_ruler_check.png)
 
+![AI-made illustration: on the left, the retired exponential patch, a funnel narrowing to a throat whose ringing is too short; on the right, whole-frame sync, a funnel ending at a horizon whose ringing lines up with GW250114](figures/rc0_illustration_gemini.png)
+
+*An illustration, not a plot: made by Brennan with Gemini (Dec 2, 2026) to picture this result. The numbers are in the plot above.*
+
 ## The journey
 
 **1. Where 4.4.29.21 stopped.** The whole-frame sync page found the stretch at first order: sync a whole frame (a clock and three rulers), use the cheapest cost that doesn't charge for relabelling, and the cost is Fierz–Pauli's, which makes space stretch as much as clocks slow (γ = 1). Fierz–Pauli is the lowest-order piece. It says nothing about U², which is where the spin check found the miss. The axioms page already noted where the next order might come from: "frame sync's own self-coupling past first order (Deser's completion gives general relativity instead)". This page does that check.
