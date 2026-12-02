@@ -170,7 +170,7 @@ start. Dashed grey: a flat flow alone, which only decays. Bottom: share of energ
 | 0.005, untwisted | 1.88, 1.84, 1.93 | 21.4, 19.2, 21.7 | 67–74% |
 
 Six more seeds at viscosity 0.005 (`batch3.sh`, to t = 4): twisted 1.90× on average, untwisted 1.96×; the twisted run is lower
-in 6 of 9 pairs (check C5).
+in 6 of 9 pairs (check NS5).
 
 At the peak, spin along the shared line holds 24–35% of the total, close to the third it would have if the flow had
 forgotten its planes entirely. The 64³ and 96³ grids agree on the peak total spin to 0.1% (figure 7), so these runs are
@@ -224,7 +224,7 @@ Left: total spin. Middle: share of spin in the flat part (the straight pair, a f
 stretching split by which part supplies the spin and which the stretching.*
 
 - The straight pair is one flat flow: 51% of the spin at the start sits in it, and it does no stretching at all
-  (check C10, exact to 10⁻²⁹). Every bit of stretching involves the bend.
+  (check NS10, exact to 10⁻²⁹). Every bit of stretching involves the bend.
 - **ours:** the stretching comes in two phases. First the **crossing feed**: the straight pair's strain stretches the
   bend (73% of all stretching at t = 1). It peaks at t ≈ 1.4, just before the peak spin (t ≈ 1.9) and the peak total
   spin (t ≈ 2.1). After that the flat pair is mostly used up (its share falls to 13%, then 8%), the crossing feed runs
@@ -269,18 +269,18 @@ split, nothing is left over and no direction is special.
 **Which plane stretches what (exact).** Total stretching splits into 27 terms ⟨ω_i ω_j ∂_j u⁽ᵐ⁾_i⟩. Every term with
 i = m is zero, because plane m's flow has no speed along e_m. So **a plane never stretches its own spin**: every unit
 of stretching is one plane's flow acting on another plane's spin, and planes i and m meet on the third axis. All
-stretching therefore sits on the three crossing lines (checks C11, C12).
+stretching therefore sits on the three crossing lines (checks NS11, NS12).
 
 **Runs (ours, 64³, viscosity 0.005, 3 seeds each, same starting energy 0.5).** Four starts: two flat flows with and
 without the quarter-turn twist (round 1's setup), and three flat flows with and without it.
 
 | question | answer | numbers |
 |---|---|---|
-| Does the third plane carry its own share? | **Yes, its full share.** In two-plane starts plane y has no spin at first and ends holding a third of it | plane y takes 0.33–0.43 of the spin gain up to the peak; spin share 0.32–0.37 at t = 4 (C13, figure 9) |
-| Do the three crossing lines share the stretching? | **Yes, after a start on one line.** Two-plane starts stretch first on their shared line, then spread to all three | line y holds 0.73–0.87 at t = 0.4; every line ≥ 0.15 up to the peak (C14). Three-plane starts: about a third each from the start |
-| Do three planes grow more than two? | **Yes**, at the same energy | peak spin/start: three planes 2.13–2.30, two planes 1.64–1.93; every three-plane seed is above every two-plane seed (C15, figure 10) |
-| Does the twist help when all three planes are counted? | **No.** Twisted is slightly higher, within seed scatter | 2.24 vs 2.17, twisted higher in 3 of 3 seeds by +0.01 to +0.12 (C16) |
-| Does any plane stay quiet? | **No.** Every plane's own spin at least doubles in three-plane starts | each plane takes 1/3 ± 0.03 of the gain (C17) |
+| Does the third plane carry its own share? | **Yes, its full share.** In two-plane starts plane y has no spin at first and ends holding a third of it | plane y takes 0.33–0.43 of the spin gain up to the peak; spin share 0.32–0.37 at t = 4 (NS13, figure 9) |
+| Do the three crossing lines share the stretching? | **Yes, after a start on one line.** Two-plane starts stretch first on their shared line, then spread to all three | line y holds 0.73–0.87 at t = 0.4; every line ≥ 0.15 up to the peak (NS14). Three-plane starts: about a third each from the start |
+| Do three planes grow more than two? | **Yes**, at the same energy | peak spin/start: three planes 2.13–2.30, two planes 1.64–1.93; every three-plane seed is above every two-plane seed (NS15, figure 10) |
+| Does the twist help when all three planes are counted? | **No.** Twisted is slightly higher, within seed scatter | 2.24 vs 2.17, twisted higher in 3 of 3 seeds by +0.01 to +0.12 (NS16) |
+| Does any plane stay quiet? | **No.** Every plane's own spin at least doubles in three-plane starts | each plane takes 1/3 ± 0.03 of the gain (NS17) |
 
 **The twist with three planes (exact).** The quarter-turn twist swaps two of the planes and leaves the third (the
 shared line's plane) in place, so it cannot treat all three alike. A twist that cycles x → y → z would need a
@@ -300,7 +300,7 @@ all three planes' spins grow together, at the same rate. Only the abstract of Ch
 
 **Grades.** The split, the zero own-plane terms and the no-cyclic-twist result are exact (known mathematics in
 substance; ours as statements in this language). The shares and the two-versus-three comparison are runs at one
-resolution and one viscosity with 3 seeds; the round-1 grid check (C8) suggests 64³ is enough at this viscosity, but
+resolution and one viscosity with 3 seeds; the round-1 grid check (NS8) suggests 64³ is enough at this viscosity, but
 it was not repeated for these runs. Nothing here bounds anything.
 
 **What would make it a lead.** A structural reason why two planes cannot feed each other's spin without the third
@@ -320,24 +320,24 @@ at the instant-by-instant level, and this route to a proof is closed. It is not 
 
 **The question, made exact.** Total spin Z grows at dZ/dt = 2(stretching − viscosity × |change of spin|²). In a
 two-plane flow (no spin along the shared line), the stretching is two terms: each plane's flow stretching the other
-plane's spin, both on the shared line (exact; check C19). For any flow the classical bound is
+plane's spin, both on the shared line (exact; check NS19). For any flow the classical bound is
 dZ/dt ≤ 27/(8π⁴ν³) Z³, and it is sharp: Lu and Doering (Indiana Univ. Math. J. 57, 2008) found flows that come
 close to it, pairs of colliding vortex rings (as later papers describe them; I have not read the original). A useful
 limit would be a smaller bound for two-plane flows.
 
 **The test (ours).** Search for the flow that grows total spin fastest at one instant, with total spin fixed at 1, in
 the 2π box, the way Lu and Doering did. The search is a conjugate-gradient climb and its gradient matches finite
-differences to 1e-9 (C18). Four kinds of flow:
+differences to 1e-9 (NS18). Four kinds of flow:
 
 | kind of flow | what it means | fastest growth found, relative to any flow on the same grid |
 |---|---|---|
 | any 3D flow | no restriction | 1 |
-| two planes sharing the box diagonal | no spin along (1,1,1) | 0.9987–1.0000 at three viscosities and two grids (C22) |
-| two planes sharing a box axis | no spin along y | 0.76, 0.93, 0.94 as viscosity drops (64³), 0.95 at 96³ (C21, C23); **cannot grow at all** at viscosity 0.1 and 0.07, where a box-sized 3D flow can (C20) |
-| one layered flat flow | no speed along x | can stretch (a strict flat flow cannot), but the best found is under 6% of two planes; a search result, not a bound (C24) |
+| two planes sharing the box diagonal | no spin along (1,1,1) | 0.9987–1.0000 at three viscosities and two grids (NS22) |
+| two planes sharing a box axis | no spin along y | 0.76, 0.93, 0.94 as viscosity drops (64³), 0.95 at 96³ (NS21, NS23); **cannot grow at all** at viscosity 0.1 and 0.07, where a box-sized 3D flow can (NS20) |
+| one layered flat flow | no speed along x | can stretch (a strict flat flow cannot), but the best found is under 6% of two planes; a search result, not a bound (NS24) |
 
 **The key finding (ours, figure 12).** The fastest-growing 3D flow has no spin at all along one fixed direction: the
-smallest share of its spin along any direction is under 1e-4 (C22). So it is a two-plane flow with its shared line
+smallest share of its spin along any direction is under 1e-4 (NS22). So it is a two-plane flow with its shared line
 along that direction (at or near the box diagonal in most runs). The pictures show what it is: two colliding vortex rings
 on a common axis. A swirl-free ring pair spins only around its axis, never along it, which is exactly "two planes
 sharing the axis". Two planes on a box axis fall a few percent short only because the periodic box fits the ring pair
@@ -353,7 +353,7 @@ the rest.
 
 **Grades.** The two-plane stretching formula is exact. The search results are numbers at 32³–96³ with one to three
 starts each. The fastest rate itself is not settled at viscosity 0.025: it moves 26% from 64³ to 96³. But the
-comparisons between kinds of flow on the same grid hold within 2% (C23). A climb can stop at a local best, so each
+comparisons between kinds of flow on the same grid hold within 2% (NS23). A climb can stop at a local best, so each
 number is the best found, not a proved maximum.
 
 **Is it a lead?** No. The limit we looked for does not exist. The one open direction is controlling the tilt onto the
@@ -375,7 +375,7 @@ an extra stress from the hidden w-varying motion (the same kind of term as the R
 idea can only help if that extra stress acts as a brake.
 
 **Test 1 (ours, figure 13 left): the worst case in 4D.** Same search as round 3, written for any number of
-dimensions (C25; in 4D its formula matches growth computed straight from 4D Navier–Stokes, C26). Total spin fixed at 1.
+dimensions (NS25; in 4D its formula matches growth computed straight from 4D Navier–Stokes, NS26). Total spin fixed at 1.
 
 | | viscosity 0.1 | viscosity 0.05 |
 |---|---|---|
@@ -383,16 +383,16 @@ dimensions (C25; in 4D its formula matches growth computed straight from 4D Navi
 | 4D | 0.300 (16⁴), 0.606 (24⁴) | 0.804 (16⁴), 1.67 (24⁴), at least 2.85 (32⁴) |
 
 In 3D the worst case settles on a finite value. In 4D it roughly doubles each time the grid allows smaller swirls
-(C27), and the winning flow shrinks with the grid. That is what the known scaling says: in 3D stretching is at most
+(NS27), and the winning flow shrinks with the grid. That is what the known scaling says: in 3D stretching is at most
 C·Z^{3/4}·D^{3/4}, which has a finite top, while in 4D it is at most C·Z^{1/2}·D (D = size of the spin's change), so
 once spin passes a threshold, smaller swirls win without limit. The 4D winners vary along all four directions equally
-(C28, figure 14), so the extra direction is used, not ignored.
+(NS28, figure 14), so the extra direction is used, not ignored.
 
 **Test 2 (ours, figure 13 right): can hidden motion brake the 3D view?** Start from the fastest-growing 3D flow (the
 colliding rings) and add the motion along w that drains the 3D view's growth most per unit of hidden spin. That best
 pattern comes from an exact eigenproblem (strongest drain λ = 5.04 per unit hidden spin at the longest w-wavelength).
-The drain is exactly linear (C29): hidden spin of 4% of the visible spin stops the 3D view from growing, and more turns
-it negative. But the hidden part grows faster than the view slows, so the total 4D growth goes **up** (C30). The
+The drain is exactly linear (NS29): hidden spin of 4% of the visible spin stops the 3D view from growing, and more turns
+it negative. But the hidden part grows faster than the view slows, so the total 4D growth goes **up** (NS30). The
 hidden motion acts like a pump that takes spin out of the 3D view and puts it where the view can't see it.
 
 **What it means.** A 3D view of a 4D flow is limited only in the sense that some growth is out of view. Only flows
@@ -444,11 +444,11 @@ exponentially, each doubling buys the same extra time, and the ratio sits near 1
 | 0.95 | 1.72 / 2.11 / 2.47 | 0.91 | no (ratio 1.03 at threshold 4) |
 | 1 (real flow) | 1.88 / 2.24 / 2.60 | 0.98 | no (ratio 1.14 at threshold 4) |
 
-- **The test works:** dust closes in on 0.97–0.98 against the exact 1 (C33). Rings dust stops just before its exact 0.1105 (C35).
-- **Half push-back** still closes in, on about 1.6 (C34).
-- **From 0.8 up** the closing-in weakens (Taylor–Green, threshold 2 in the table; 256³ was not run at 0.98). The ratio climbs steadily toward 1 (C38). By 0.9 the answer swings with the
+- **The test works:** dust closes in on 0.97–0.98 against the exact 1 (NS33). Rings dust stops just before its exact 0.1105 (NS35).
+- **Half push-back** still closes in, on about 1.6 (NS34).
+- **From 0.8 up** the closing-in weakens (Taylor–Green, threshold 2 in the table; 256³ was not run at 0.98). The ratio climbs steadily toward 1 (NS38). By 0.9 the answer swings with the
   threshold, from 3.5 to 9.7, which is not a finite time anyone could trust.
-- **Real flow** does not close in: ratio 0.98 at threshold 2 and 1.14 at threshold 4 (C37).
+- **Real flow** does not close in: ratio 0.98 at threshold 2 and 1.14 at threshold 4 (NS37).
 
 **Real flow, two starts (figure 16).**
 
@@ -458,12 +458,12 @@ exponentially, each doubling buys the same extra time, and the ratio sits near 1
   same flow on grids up to 4096³ and saw the same steady shrink (Brachet et al. 1983, 1992; Bustamante and Brachet 2012).
 - **Bent antiparallel tube pair** (our Klein-style start): 256³ follows it 0.31 further than 128³, ten times the
   64³→128³ gain, so the grids spread apart rather than close in. On 256³ δ shrinks more and more slowly: its rate falls from
-  2.9 to 1.1 (C39). The 64³ grid can't hold this start properly (its δ runs above the finer grids'), so only 128³ and 256³
+  2.9 to 1.1 (NS39). The 64³ grid can't hold this start properly (its δ runs above the finer grids'), so only 128³ and 256³
   count.
 - **Colliding rings:** the start sits near grid scale, so the rings are support only. The dial times agree across 64³ and
   128³ up to θ = 0.95, and 128³ follows the real flow further than 64³.
 - **Navier–Stokes, viscosity 0.005:** on 128³ all three stay resolved to the end. Peak spin rises to 11–16 and falls back
-  (C36).
+  (NS36).
 
 **What it means.** Gravity's kind of collapse is a **fold**: fluid piles onto a sheet because nothing pushes back. The dial
 shows that push-back kills it. The fold survives partial push-back and fades as θ nears 1. In real flow the squeeze is
@@ -491,8 +491,8 @@ starts is the least likely place to find one.
   give exponents of 20–40, which can't be told apart from exponential.
 - Solvers:
   - [`hunt.py`](hunt.py): double precision, the first version.
-  - [`hunt2.py`](hunt2.py): single precision with threads, about 7× faster on 256³. It matches hunt.py to 4 digits (C31)
-    and keeps Euler energy to 2·10⁻⁶ (C32).
+  - [`hunt2.py`](hunt2.py): single precision with threads, about 7× faster on 256³. It matches hunt.py to 4 digits (NS31)
+    and keeps Euler energy to 2·10⁻⁶ (NS32).
 - Analysis is in [`hunt_an.py`](hunt_an.py); runs are in [`batch10.sh`](batch10.sh) → `runs/hunt2/`.
 
 **Is it a lead?** Not toward a counterexample. Our resolvable starts show no blow-up in real flow. What it does give is
@@ -525,8 +525,8 @@ viscosity), already proved by Chen and Hou. It does show what the box is missing
 **The solver (ours, using Hou and Li's variables): [`wall.py`](wall.py).**
 
 - Chebyshev points across the radius, which crowd toward the wall, and Fourier modes along the axis.
-- The pieces are exact on a test function to 10⁻¹⁴ (C40).
-- Euler carries the spin around the axis along with the fluid, so its top value must stay at 100. It does, to 0.004% (C41).
+- The pieces are exact on a test function to 10⁻¹⁴ (NS40).
+- Euler carries the spin around the axis along with the fluid, so its top value must stay at 100. It does, to 0.004% (NS41).
 
 **Real flow (figure 17).**
 
@@ -542,10 +542,10 @@ Times are in thousandths. Luo and Hou: 3.5056.
 
 - **The width plunges like a power of the time left.** On every fine grid the power law fits about 100 times better than a
   steady (exponential) shrink. The fitted blow-up time stays at 0.00342–0.00344, within 2% of Luo and Hou's, and the power
-  stays at 2.4–2.5 (C43).
-- **Finer grids close in.** From 128 to 256 to 512 points the step ratio is 0.65 (0.70 at threshold 4) (C44).
+  stays at 2.4–2.5 (NS43).
+- **Finer grids close in.** From 128 to 256 to 512 points the step ratio is 0.65 (0.70 at threshold 4) (NS44).
 - **A prediction came true.** The 256 fit said where the 512 grid would give out, and it was off by 1.5 millionths of a time
-  unit (C45).
+  unit (NS45).
 - **The contrast with the box.** On Taylor–Green in the box, the same fits gave powers of 20 to 40, which can't be told
   apart from a steady shrink, and the step ratio was 0.98–1.14. Here the power is 2.5 and the grids close in.
 - **Why we read 2% early:** our grids give out at t ≈ 0.0031, before the last stage that Luo and Hou followed. The operation
@@ -553,7 +553,7 @@ Times are in thousandths. Luo and Hou: 3.5056.
 
 **The dial with a wall (ours, [`wall_dial.py`](wall_dial.py); figure 18).**
 
-- **How the dial works here:** it uses the same push-back setting θ, written for velocity (C42: at θ = 1 it matches
+- **How the dial works here:** it uses the same push-back setting θ, written for velocity (NS42: at θ = 1 it matches
   wall.py to 3.5·10⁻⁶).
 - **The wall's own push stays on at every setting:** otherwise fluid would be flung straight through the wall.
 - **What the dial scales:** only the push-back against squeezing inside the fluid. So θ = 0 is dust in a container: the
@@ -572,7 +572,7 @@ Times are in thousandths. The grid-extrapolated time comes out below the fit's b
 to their final value yet (2^(−1/power), about 0.76 for real flow): both point at a finite time, and the fit is the
 better estimate.
 
-- **Every setting blows up (C46), and on 512 the grids close in at every setting run (C47).** The blow-up time rises smoothly, from 0.0023 for dust to 0.0034 for real flow.
+- **Every setting blows up (NS46), and on 512 the grids close in at every setting run (NS47).** The blow-up time rises smoothly, from 0.0023 for dust to 0.0034 for real flow.
 - **The blow-up also sharpens as push-back rises:** the power goes from 1.5 to 2.5.
 - **This is the opposite of the box.** There, push-back made the grids stop closing in (figure 18, right). Here they close
   in at every setting.
@@ -632,12 +632,12 @@ investigated more, then "turn the dial of stickiness lower and lower ... then mo
 
 Without viscosity and with a slippery wall (section 12), the same start blows up at 0.0035.
 
-- **Sticky wall (C51):** smooth all the way to t = 0.006 on the 256 grid, and grids 128 and 256 agree. The vorticity peaks
+- **Sticky wall (NS51):** smooth all the way to t = 0.006 on the 256 grid, and grids 128 and 256 agree. The vorticity peaks
   in the thin layer the wall holds still.
-- **Slippery wall, viscosity 0.001 (C52):** the growth follows Euler's at first, then levels off by t = 0.005. Viscosity wins.
+- **Slippery wall, viscosity 0.001 (NS52):** the growth follows Euler's at first, then levels off by t = 0.005. Viscosity wins.
 - **Slippery wall, viscosity 0.0001:** it tracks Euler's blow-up curve until the 256 grid gives out at t ≈ 0.0033. Whether it
   levels off needs a finer grid.
-- **Where the growth switches on moves (C53).** With a thinner spinning layer at the start (0.005 instead of 0.02), less
+- **Where the growth switches on moves (NS53).** With a thinner spinning layer at the start (0.005 instead of 0.02), less
   slip is enough: slip length 0.01 gives ×9.2 instead of ×4.6. So "slippery enough" means slip length compared with the
   thickness of the spinning layer at the wall, not a fixed number.
 
@@ -680,16 +680,16 @@ t = 0.0022868 with adaptive meshes near 10⁻⁸ and fitted no blow-up time. It 
 round 7 solver on grids 64 to 384 points across the radius. Our spacing next to the axis is about 1/250 of the radius,
 close to the box's 1/256 of its width.
 
-- **The grids agree early (C55):** 128, 256 and 384 agree within 1% until t ≈ 0.0019–0.0021. The peak spin grows 10
+- **The grids agree early (NS55):** 128, 256 and 384 agree within 1% until t ≈ 0.0019–0.0021. The peak spin grows 10
   times while they agree and over 200 times by t = 0.00227.
-- **The spin heads for the axis (C54):** its peak moves from radius 0.16 to about 0.01, three grid points from the
+- **The spin heads for the axis (NS54):** its peak moves from radius 0.16 to about 0.01, three grid points from the
   axis. That is where the grids give out (figure 20, right).
-- **Finer grids close in (C56):** the time each pair of neighbouring grids stops agreeing moves out by less each
+- **Finer grids close in (NS56):** the time each pair of neighbouring grids stops agreeing moves out by less each
   doubling. The step ratio per doubling is 0.57 (1% agreement) or 0.14 (3%), closing in on 0.0026 or 0.0022. Those bracket
   Hou's last time, 0.0022868. For comparison, Taylor–Green in the box gave 0.98 (no closing in) and the proved wall
   blow-up gave 0.65.
 - **Checks on accuracy:** the wall conditions hold to round-off. The circulation r²u1, which can never rise above its
-  start in real flow, rises by less than 0.1% while the grids agree (C57).
+  start in real flow, rises by less than 0.1% while the grids agree (NS57).
 
 **What it means for the box.** The worry with "nothing in the box" was that our grids might be too coarse to see a real
 candidate. Here is the best-known Navier–Stokes candidate, at a comparable resolution, and the same kind of test flags it.
@@ -724,26 +724,26 @@ be able to talk to each other via composition", "I think they should be very clo
 plank length perhaps?", "How about the distance from one water molecule to the next".
 
 **Setup (ours).** Two horizontal planes in the periodic box, each carrying the same flat cell flow
-(sin x cos y, −cos x sin y, 0), which on its own as a 2D flow is steady: its whole push is pressure (C58). Each plane is a
+(sin x cos y, −cos x sin y, 0), which on its own as a 2D flow is steady: its whole push is pressure (NS58). Each plane is a
 Gaussian layer of thickness 0.3, at heights π ∓ gap/2. *Same*: the same flow in both. *Mirror*: the cells turn the other way
 in the second plane (the same cells shifted by π). Gaps 1, 0.5, 0.25 and the exact zero-gap limit. Every start is scaled to
 top speed 1, so the gaps compare fairly. Euler (no viscosity), grid 128³, with 64³ and one 256³ check.
 
 **Talking through composition (ours, as in section 4).** The push of the two planes splits as
 N(u₁ + u₂) = N(u₁) + N(u₂) + C, where C is how they talk. The k setting scales C: k = 1 is the real flow (it keeps energy
-exactly, C59) and k = 0 lets each plane talk only to itself. Unlike the crossing-planes split of section 4, k = 0 here does
+exactly, NS59) and k = 0 lets each plane talk only to itself. Unlike the crossing-planes split of section 4, k = 0 here does
 **not** keep energy, because the two planes overlap.
 
-- **Same flow (C60):** at every gap the peak spin grows ×2.05–2.25 by t = 2.08, against ×2.02 for one plane alone. As the
+- **Same flow (NS60):** at every gap the peak spin grows ×2.05–2.25 by t = 2.08, against ×2.02 for one plane alone. As the
   gap goes to zero the two planes simply become one plane.
-- **Mirror flow (C61):** the closer the planes, the more spin the start has at the same top speed (2.1× one plane at gap
+- **Mirror flow (NS61):** the closer the planes, the more spin the start has at the same top speed (2.1× one plane at gap
   0.5, 2.7× at zero gap), because the sheet between them shears. On 128³ growth is larger than one plane (×2.5–2.75 vs
   ×2.02 by t = 2.08) and stops changing as the gap shrinks: the zero-gap limit (×2.68) and gap 0.25 (×2.75) are within 3%.
   The 256³ check of the zero-gap limit agrees with 128³ within 5% until t = 1.24 and then grows more: ×2.91 by t = 2
   against ×2.53. So 128³ under-counts the sheet even while our trust rule says it is fine, and the true growth is at
-  least ×2.9. (The first version of check C61 asked the grids to agree until t = 1.5; that failed, and the check now
+  least ×2.9. (The first version of check NS61 asked the grids to agree until t = 1.5; that failed, and the check now
   states what the runs show.)
-- **Talking (C62):** at gap 1, switching the talk off moves the growth by 1% (mirror) and 13% (same). At gap 0.25 it decides
+- **Talking (NS62):** at gap 1, switching the talk off moves the growth by 1% (mirror) and 13% (same). At gap 0.25 it decides
   everything: identical planes that ignore each other grow ×1.25 instead of ×2.05, and mirror planes that ignore each other
   stop adding up to a real flow (energy off by 143%), because each runs at its own strength instead of mostly cancelling.
 - **Every case runs past the 128³ grid by t ≈ 2–2.5**, one plane alone included. One thick plane is itself a stack of thin
@@ -804,11 +804,11 @@ recorded throughout: the largest rate at which the spin direction turns from one
 with at least half the peak spin. A grid can show at most a full flip between neighbouring grid planes: 20.4 on 128³,
 10.2 on 64³.
 
-- **The sheet (C63):** the twist grows from 4.2 to 14.1 by t = 1.4, then hits the 128³ limit at t = 1.47 and stays there.
+- **The sheet (NS63):** the twist grows from 4.2 to 14.1 by t = 1.4, then hits the 128³ limit at t = 1.47 and stays there.
   On 64³ it hits that grid's limit at t = 0.77, so the finer grid holds out longer, as it should. The frames (figure 22)
   show why: the flat sheet buckles into V-shaped folds, and the strong spin gathers in thin rings where the direction
   reverses over a grid spacing.
-- **One plane alone (C64):** the twist stays between 9.0 and 9.6 until t = 2.2 while the peak spin grows ×2.1. Its spin
+- **One plane alone (NS64):** the twist stays between 9.0 and 9.6 until t = 2.2 while the peak spin grows ×2.1. Its spin
   grows without the planes twisting against each other.
 
 **Grades.**
@@ -847,7 +847,7 @@ vary up and down. To make a space of dimension D between 2 and 3, keep all the p
 each other wave with a chance that falls off with its size, so the number kept at size k grows like k^(D−1) instead of k².
 The draw is fixed once per wave, the same on every grid. At D = 3 nothing is dropped; at D = 2 almost only the plane's waves
 are left. This is Fourier decimation (Frisch, Pomyalov, Procaccia and Ray, 2012). The flow on what is kept is an exact flow of
-its own and keeps energy (C65), and a fitted dimension lands within 0.1 of D (C66).
+its own and keeps energy (NS65), and a fitted dimension lands within 0.1 of D (NS66).
 
 **The ladder link (a label, not the mechanism).** On the ladder, the height setting runs from plain adding, where two planes
 don't talk, to full composition a + b + ab, where they do. Here D = 2 + s plays that role. The ladder names the dial; the
@@ -860,11 +860,11 @@ t = 0, 1, 1.6 and 2.
 - **The cross-sections (figure 23):** at D = 2 the band stays flat and slowly fades. As D rises, finer folds appear above
   and below it, and at D = 3 the spin pulls into a bright, thin core with diamond-shaped folds around it. The change across
   the row is gradual at every time.
-- **Growth by t = 2, 128³ (C67):** ×0.88, 1.03, 1.14, 1.75 and 2.53 for D = 2, 2.25, 2.5, 2.75 and 3. It rises steadily
+- **Growth by t = 2, 128³ (NS67):** ×0.88, 1.03, 1.14, 1.75 and 2.53 for D = 2, 2.25, 2.5, 2.75 and 3. It rises steadily
   with no jump, and fastest in the last step.
-- **Flat at the bottom (C68):** at D = 2 the spin doesn't grow and the twist between neighbouring planes stays at 8.1,
+- **Flat at the bottom (NS68):** at D = 2 the spin doesn't grow and the twist between neighbouring planes stays at 8.1,
   well under the 20.4 the grid can show.
-- **Twist outrunning the grid (C69):** on 128³ only at D = 2.75 (t = 2.30) and D = 3 (t = 1.47). 64³ hits its limit for
+- **Twist outrunning the grid (NS69):** on 128³ only at D = 2.75 (t = 2.30) and D = 3 (t = 1.47). 64³ hits its limit for
   every D from 2.25 up, so it is too coarse to judge the twist.
 
 **Grades.**
@@ -909,16 +909,16 @@ fine as the last, and lets each wave move only in one direction. With a symmetri
 equations, one per layer, where energy runs from each layer to the next. He proved it reaches infinitely fine layers in finite
 time.
 
-- **Shell equations (C70):** we worked them out from his waves directly, summing every interaction. Each layer talks only to
+- **Shell equations (NS70):** we worked them out from his waves directly, summing every interaction. Each layer talks only to
   its two neighbours, and the coefficients match his printed ones exactly, over 24 layers.
-- **Our grid (C71):** his flow run on our periodic-box solver matches those equations to about a billionth on 64³ (to
+- **Our grid (NS71):** his flow run on our periodic-box solver matches those equations to about a billionth on 64³ (to
   t = 2.4) and on 128³ (to t = 1), with energy kept.
-- **The blow-up (C72, C73):** started with all energy in the first layer, the front of the energy reaches the finest layers
+- **The blow-up (NS72, NS73):** started with all energy in the first layer, the front of the energy reaches the finest layers
   at t ≈ 2.06 with 30 layers, and that time doesn't move as layers are added: the blow-up. Energy then drains away down the
   layers, a tenth of it by t ≈ 2.18. The time a tenth of the energy reaches the last layer kept settles on 2.18 as layers are
   added, each step about 0.64× the one before: closing in, the same test as our earlier rounds. Both sit well inside Miller's
   proved bound (about 41 in our units; his bound is loose).
-- **What the grids can hold (C74):** 64³ holds 4 of his layers, 128³ holds 5 and 256³ would hold 6, because his waves double
+- **What the grids can hold (NS74):** 64³ holds 4 of his layers, 128³ holds 5 and 256³ would hold 6, because his waves double
   in size each layer. With 6 layers a tenth of the energy piles into the last layer at 1.81, early, because it has nowhere further to go.
 
 **Grades.**
@@ -945,77 +945,77 @@ what each grid can hold marked.*
 
 | check | result | numbers |
 |---|---|---|
-| C1 exact algebra (algebra.py) | pass | 13 of 13 pass |
-| C2 a flat flow alone never grows its total spin | pass | largest peak/start over 12 flat runs = 1.000000; stays exactly flat |
-| C3 two crossing flat flows grow total spin in all 12 runs | pass | 0.01 twisted: 1.04, 1.21, 1.26; 0.01 untwisted: 1.16, 1.23, 1.23; 0.005 twisted: 1.65, 1.75, 1.86; 0.005 untwisted: 1.88, 1.84, 1.93 |
-| C4 most energy leaves the two planes by t = 8 | pass | off-plane share at t=8: 0.53 to 0.75 |
-| C5 the twist does not tame the crossing (9 seeds, viscosity 0.005, peak by t = 4) | pass | twisted lower in 6 of 9; differences -0.24, -0.09, -0.07, +0.15, +0.10, -0.16, +0.00, -0.09, -0.16; means 1.90 vs 1.96 |
-| C6 k setting on the crossing: peak spin rises with k (k = 0, 0.1, 0.25, 0.5, 1) | pass | twisted: 1.00, 1.00, 1.00, 1.06, 1.65; untwisted: 1.01, 1.02, 1.04, 1.17, 1.88 |
-| C7 k = 0: planes stay nearly flat and spin does not grow | pass | peak/start 1.000, 1.015; off-plane share 0.035, 0.112 (the leak is the out-of-plane part fed through the shared line) |
-| C8 grid check: 64³ and 96³ agree on total spin within 3% at every time | pass | peak 4.699 vs 4.697; largest gap 0.6%; peak spin 17.9 vs 18.0 |
-| C9 twisted part: about a quarter of a random flow, closed under the nonlinear term | pass | share 0.275; sector -1 self-interaction lands in twisted part: 1.000 |
-| C10 Klein pair: the flat part alone does no stretching; all of it involves the bend | pass | max \|P(flat,flat,flat)\| = 1.1e-29 vs max total 12.55; flat share of spin 0.51 -> 0.08 |
-| C11 three-plane algebra (algebra3.py): exact split, spins add up, all stretching on crossing lines, no cyclic twist on the cube | pass | 8 of 8 pass |
-| C12 runs: no plane stretches its own spin; all stretching sits on the three crossing lines (12 runs) | pass | largest own-plane term / total = 0.0e+00 |
-| C13 two-plane starts: the third plane (y, no spin at start) takes at least ~0.3 of the spin gain and ends with ~1/3 of the spin | pass | gain share of plane y: 0.35, 0.33, 0.40, 0.42, 0.43, 0.40; spin share at t=4: 0.34, 0.32, 0.37, 0.33, 0.34, 0.33 |
-| C14 two-plane starts: stretching starts on the shared line y (>0.7 at t=0.4), then spreads to all three lines | pass | line y early: 0.87, 0.82, 0.75, 0.73, 0.73, 0.74; smallest line share up to the peak: 0.21, 0.16, 0.21, 0.18, 0.15, 0.24 |
-| C15 three planes grow more than two at the same energy (every three-plane seed above every two-plane seed) | pass | two-tw: 1.64, 1.75, 1.86; two-un: 1.88, 1.85, 1.93; three-tw: 2.30, 2.29, 2.14; three-un: 2.18, 2.20, 2.13 |
-| C16 the twist does not lower growth with three planes counted (3 seeds) | pass | twisted minus untwisted: +0.12, +0.08, +0.01; means 2.24 vs 2.17 |
-| C17 three-plane starts: every plane's own spin grows (no plane stays quiet), each plane ~1/3 of the gain | pass | smallest per-plane growth at the peak: 2.1x, 2.1x, 2.0x, 2.0x, 2.1x, 2.1x; gain shares within 0.03 of 1/3 |
-| C18 fastest-growth search: its gradient matches finite differences in every class | pass | any 5e-10, two 9e-10, twod 4e-09, one 1e-09 |
-| C19 in a two-plane flow all stretching sits on the shared line (every two-plane optimum) | pass | largest stretching off the shared line = 1.1e-16 |
-| C20 at high viscosity no two-plane flow (shared line on a box axis) can grow its spin, while some 3D flow can | pass | 32³ visc 0.1: two -0.100, any +0.043; 32³ visc 0.07: two -0.017, any +0.086; 64³ visc 0.07: two -0.016, any +0.086 |
-| C21 at lower viscosity two planes on a box axis come close to the fastest 3D growth, closer as viscosity drops (64³) | pass | visc 0.05: 0.76, visc 0.035: 0.93, visc 0.025: 0.94 |
-| C22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2% | pass | smallest spin-direction share: 64³ visc 0.05 seed 0 3e-05, 64³ visc 0.025 seed 1 5e-05, 64³ visc 0.025 seed 0 4e-05, 64³ visc 0.035 seed 0 2e-06, 96³ visc 0.025 seed 0 9e-06; diagonal ÷ any: 64³ visc 0.025 0.9987, 64³ visc 0.035 1.0000, 64³ visc 0.05 0.9998, 96³ visc 0.025 0.9999 |
-| C23 grid check at viscosity 0.025: the two-plane ÷ any comparison holds at 96³ (the rate itself is not settled) | pass | two ÷ any 0.938 (64³) vs 0.954 (96³); fastest rate itself 1.122 vs 1.412, so 64³ is too coarse for the rate at this viscosity |
-| C24 one layered flat flow alone can stretch (a strict one cannot, C2); best found growth is far below two planes | pass | stretching > 0 in all 19 one-plane optima; best found at visc 0.025: 0.060 vs two planes 1.053 (a search result, not a bound) |
-| C25 any-dimension search (feedd.py): gradient matches finite differences in 3D and 4D, and in 3D it gives the same growth as feed.py on the same flow | pass | gradient error 3D 5e-10, 4D 4e-09; growth feedd -0.4682291866 vs feed -0.4682291866 |
-| C26 in 4D the search formula equals the growth computed straight from 4D Navier–Stokes (Leray-projected advection) on the 4D winner | pass | formula 0.8041301613 vs direct 0.8041301574 (saved field) |
-| C27 the 3D worst case settles as the grid refines, while the 4D one keeps rising (at least 1.5x per refinement) | pass | 3D visc 0.1: 0.04317, 0.04317, 0.04317, 0.04317; 3D visc 0.05: 0.157, 0.188, 0.202, 0.208; 4D 16→24: x2.02 (0.1), x2.07 (0.05); 24→32 (visc 0.05, climb stopped at 150 steps, so a lower bound): x1.71 |
-| C28 every 4D winner is genuinely 4D: it varies along every direction (no direction carries over half its spin, and none is nearly constant) | pass | largest flat share 0.33; smallest share of variation along a direction 0.16 (7 runs) |
-| C29 hidden 4th-direction motion lowers the 3D view's growth exactly in proportion to its spin, at the rate the eigenproblem gives | pass | view growth +0.2022, +0.1517, +0.1011, +0.0000, -0.1011, -0.2022, -0.6067; largest gap from the straight line 1e-10; strongest drain λ = 5.042, hidden spin to cancel 0.0401 = 0.2022/λ |
-| C30 the hidden motion does not limit anything: total 4D growth rises as the 3D view's growth falls | pass | total growth 0.2022, 0.2070, 0.2119, 0.2215, 0.2311, 0.2408, 0.2793 |
-| C31 the faster solver (hunt2.py, single precision) matches the first solver (hunt.py) on Taylor–Green, 64³ | pass | how far the grid follows it: 1.8841 vs 1.8840; spin at t = 2: 1.148636 vs 1.148637; time 10s vs 26s |
-| C32 with full push-back and no viscosity (Euler) energy is conserved in every run, while the grid follows the flow | pass | largest energy drift 1.8e-06 over 8 runs |
-| C33 pressureless dust (no push-back): the three grids close in on the exact fold time 1 within 4% | pass | threshold 1: stops at 0.804, 0.894, 0.936 on 64³/128³/256³, step ratio 0.46, closes in on 0.972; threshold 2: stops at 0.747, 0.855, 0.912 on 64³/128³/256³, step ratio 0.53, closes in on 0.975 |
-| C34 half push-back: the grids still close in on one blow-up time (step ratio below 0.7) | pass | threshold 1: step ratio 0.47, blow-up at 1.60; threshold 2: step ratio 0.55, blow-up at 1.58 |
-| C35 colliding rings as dust: both grids stop just before the exact fold time 0.1105 (within 15%) | pass | stops at 0.104 (64³), 0.097 (128³) |
-| C36 Navier–Stokes (viscosity 0.005), 128³: all three candidates stay resolved to the end, peak spin rises and falls back | pass | Taylor–Green: to t = 10, peak spin 11.1, closest singularity 3.3 grid spacings; rings: to t = 4, peak spin 16.3, closest singularity 2.5 grid spacings; tube pair: to t = 6, peak spin 10.2, closest singularity 4.5 grid spacings |
-| C37 real flow (full push-back), Taylor–Green, Euler: the grids do not close in on a blow-up time (step ratio at least 0.95) | pass | threshold 2: stops at 1.88, 2.24, 2.60 on 64³/128³/256³, step ratio 0.98; threshold 4: stops at 1.46, 1.82, 2.24 on 64³/128³/256³, step ratio 1.14 |
-| C38 the closing-in fades as push-back rises: on Taylor–Green the step ratio (threshold 2) rises from dust to real flow | pass | θ 0: 0.53, θ 0.5: 0.55, θ 0.8: 0.72, θ 0.9: 0.80, θ 0.95: 0.91, θ 1: 0.98 |
-| C39 real flow, bent tube pair, Euler: 256³ follows it much further than 128³ (no closing in), and the singularity distance shrinks more slowly over time | pass | threshold 2: stops at 0.84, 0.88, 1.18 on 64³/128³/256³; δ shrinks at rate 2.91 early and 1.13 late on 256³ |
-| C40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function | pass | largest errors 3.3e-14 (solve), 1.3e-14 (derivative), 32 × 64 grid |
-| C41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved | pass | largest change 0.004 over 5 runs |
-| C42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid | pass | largest relative gap in peak spin up to t = 0.0025: 3.5e-06 |
-| C43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3% | pass | 256: T = 3.4176 (known 3.5056), power 2.44, misfit 0.0008 vs 0.085; 384: T = 3.4360 (known 3.5056), power 2.52, misfit 0.0008 vs 0.081; 512: T = 3.4342 (known 3.5056), power 2.54, misfit 0.0006 vs 0.073 |
-| C44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8) | pass | threshold 2: stops at 2.8534, 3.0072, 3.1071 (thousandths), step ratio 0.65; threshold 4: stops at 2.6824, 2.8721, 3.0039 (thousandths), step ratio 0.70 |
-| C45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power)) | pass | predicted 3.10856, found 3.10708 (thousandths) |
-| C46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it | pass | θ 0: T = 2.324, power 1.54, misfit ratio 634, θ 0.5: T = 2.738, power 1.75, misfit ratio 186, θ 0.8: T = 3.087, power 2.09, misfit ratio 410, θ 0.9: T = 3.241, power 2.27, misfit ratio 1128, θ 0.95: T = 3.330, power 2.37, misfit ratio 653, θ 1: T = 3.429, power 2.50, misfit ratio 464 |
-| C47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at θ = 1 the two solvers agree on 512 | pass | θ 0: step ratio 0.49, closes in on 2.292, θ 0.5: step ratio 0.54, closes in on 2.691, θ 0.8: step ratio 0.59, closes in on 2.992, θ 1: step ratio 0.65, closes in on 3.293; last trusted time on 512, dial vs first solver: differ by 1.8e-10 |
-| C48 the same power-law fit in the box (real flow, 256³) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6) | pass | Taylor–Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21 |
-| C49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order) | pass | errors 1.4e-09, 3.5e-10; ratio 4.00 |
-| C50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run | pass | largest misses 3.4e-08 (spin), 5.1e-12 (slide); the 64 grid at viscosity 0.0001 with a sticky wall diverged at t = 0.0019 and is left out |
-| C51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045 | pass | viscosity 0.001: smallest width 9.9, growth ×3.3, grids agree to t = 4.83 thousandths; viscosity 0.0001: smallest width 7.3, growth ×5.0, grids agree to t = 5.98 thousandths |
-| C52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins) | pass | smallest width 8.3; peak at 0.005 → 0.006 changes by ×1.021; growth ×28.7 |
-| C53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts | pass | viscosity 0.001: growth ×3.3, ×3.3, ×4.6, ×23.5, ×28.7 (sticky → slippery); viscosity 0.0001: growth ×5.0, ×5.0, ×8.4, ×53.6, ×89.8 (sticky → slippery); thinner start layer (0.005 vs 0.02), viscosity 0.001: slip 0.01 ×9.2 vs ×4.6, slip 0.03 ×22.7 vs ×13.6 |
-| C54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis | pass | largest wall miss 3.6e-12; closest approach to the axis: 256 grid 0.0092, 384 grid 0.0102 |
-| C55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227 | pass | 64/128: 1.450, 128/256: 1.932, 256/384: 2.111 (thousandths); growth ×10.0 while 256 and 384 agree, ×229 by 0.00227 |
-| C56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in) | pass | 1%: ratio 0.57, closing in on 2.565; 3%: ratio 0.14, closing in on 2.227 (thousandths) |
-| C57 the circulation r² u1 obeys its maximum principle (never rises above its start) while the grids agree | pass | largest rise 5.6e-04 |
-| C58 the layer start is clean: each plane's flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow | pass | 2D cell flow: leftover push 9.7e-17; two fields vs one at k = 1 (48³, t ≤ 0.3): peak spin differs by 2.2e-16 |
-| C59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must) | pass | largest energy change 6.1e-07 over 8 runs on 128³ |
-| C60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap | pass | one plane ×2.02; gap 1.0: ×2.25, gap 0.5: ×2.18, gap 0.25: ×2.05 (t = 2.08) |
-| C61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5× one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts) | pass | start spin 2.73× one plane; 128/256 agree until t = 1.24; growth by t = 2: ×2.91 on 256 vs ×2.53 on 128 (one plane ×1.95 on 128) |
-| C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%) | pass | 1.0/same: k = 0 ×2.14 vs k = 1 ×2.42, k = 0 energy -11%; 0.25/same: k = 0 ×1.25 vs k = 1 ×2.05, k = 0 energy -4%; 1.0/mirror: k = 0 ×2.70 vs k = 1 ×2.68, k = 0 energy -7%; 0.25/mirror: k = 0 ×1.48 vs k = 1 ×1.37, k = 0 energy +143% |
-| C63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3× by t = 1.4 on 128³, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later | pass | 128³ twist 4.2 → 6.6 → 10.5 → 12.9 → 14.1 (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit 20.4 at t = 1.47; 64³ hits 10.2 at t = 0.77 |
-| C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles | pass | twist 9.0 to 9.6; peak spin ×2.10 |
-| C65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids | pass | largest energy change 9.6e-08 over 8 runs to t = 2.4 |
-| C66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D−1), so a fitted dimension lands within 0.1 of D at every setting | pass | D 2: fitted 2.04, D 2.25: fitted 2.28, D 2.5: fitted 2.54, D 2.75: fitted 2.79 |
-| C67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128³), with no jump bigger than the last step from 2.75 to 3 | pass | D 2: ×0.88, D 2.25: ×1.03, D 2.5: ×1.14, D 2.75: ×1.75, D 3: ×2.53 |
-| C68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (×1 or less) and the twist between neighbouring planes stays well below what 128³ can show | pass | growth ×0.88; twist at t = 2 8.1 (128³ can show up to 20.4) |
-| C69 on 128³ the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64³ is too coarse to tell (it hits its limit for every D from 2.25 up) | pass | 128³ hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64³ hits at 1.96, 1.22, 1.29, 0.77 |
-| C70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed β_n·3^((n+1)/2) (24 layers) | pass | other terms: 0; spread across a layer 0e+00; vs Miller's formula 2e-16 |
-| C71 our grid run of his flow sits on the shell equations: 64³ (4 layers, to t = 2.4) and 128³ (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6 | pass | 64³: off by 1e-09, energy 8e-10, 128³: off by 4e-11, energy 2e-11 |
-| C72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up | pass | front arrives 2.0591 (spread 0.0004); tenth of the energy: 4 layers 1.345, 5: 1.625, 6: 1.805, 7: 1.921, 8: 1.995 (each step 0.64× the last), 25–30 layers 2.1835 |
-| C73 the blow-up time respects Miller's proof: it comes before his upper bound κ/‖u0‖ (in our 2π box) | pass | blow-up ≈ 2.059; his bound 41.3 (κ = 22.77, ‖u0‖ = √12 on his unit box) |
-| C74 our grids alone cannot show it: 64³ and 128³ hold 4 and 5 layers (256³ would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go | pass | 6 layers: 1.805 vs blow-up 2.059 |
+| NS1 exact algebra (algebra.py) | pass | 13 of 13 pass |
+| NS2 a flat flow alone never grows its total spin | pass | largest peak/start over 12 flat runs = 1.000000; stays exactly flat |
+| NS3 two crossing flat flows grow total spin in all 12 runs | pass | 0.01 twisted: 1.04, 1.21, 1.26; 0.01 untwisted: 1.16, 1.23, 1.23; 0.005 twisted: 1.65, 1.75, 1.86; 0.005 untwisted: 1.88, 1.84, 1.93 |
+| NS4 most energy leaves the two planes by t = 8 | pass | off-plane share at t=8: 0.53 to 0.75 |
+| NS5 the twist does not tame the crossing (9 seeds, viscosity 0.005, peak by t = 4) | pass | twisted lower in 6 of 9; differences -0.24, -0.09, -0.07, +0.15, +0.10, -0.16, +0.00, -0.09, -0.16; means 1.90 vs 1.96 |
+| NS6 k setting on the crossing: peak spin rises with k (k = 0, 0.1, 0.25, 0.5, 1) | pass | twisted: 1.00, 1.00, 1.00, 1.06, 1.65; untwisted: 1.01, 1.02, 1.04, 1.17, 1.88 |
+| NS7 k = 0: planes stay nearly flat and spin does not grow | pass | peak/start 1.000, 1.015; off-plane share 0.035, 0.112 (the leak is the out-of-plane part fed through the shared line) |
+| NS8 grid check: 64³ and 96³ agree on total spin within 3% at every time | pass | peak 4.699 vs 4.697; largest gap 0.6%; peak spin 17.9 vs 18.0 |
+| NS9 twisted part: about a quarter of a random flow, closed under the nonlinear term | pass | share 0.275; sector -1 self-interaction lands in twisted part: 1.000 |
+| NS10 Klein pair: the flat part alone does no stretching; all of it involves the bend | pass | max \|P(flat,flat,flat)\| = 1.1e-29 vs max total 12.55; flat share of spin 0.51 -> 0.08 |
+| NS11 three-plane algebra (algebra3.py): exact split, spins add up, all stretching on crossing lines, no cyclic twist on the cube | pass | 8 of 8 pass |
+| NS12 runs: no plane stretches its own spin; all stretching sits on the three crossing lines (12 runs) | pass | largest own-plane term / total = 0.0e+00 |
+| NS13 two-plane starts: the third plane (y, no spin at start) takes at least ~0.3 of the spin gain and ends with ~1/3 of the spin | pass | gain share of plane y: 0.35, 0.33, 0.40, 0.42, 0.43, 0.40; spin share at t=4: 0.34, 0.32, 0.37, 0.33, 0.34, 0.33 |
+| NS14 two-plane starts: stretching starts on the shared line y (>0.7 at t=0.4), then spreads to all three lines | pass | line y early: 0.87, 0.82, 0.75, 0.73, 0.73, 0.74; smallest line share up to the peak: 0.21, 0.16, 0.21, 0.18, 0.15, 0.24 |
+| NS15 three planes grow more than two at the same energy (every three-plane seed above every two-plane seed) | pass | two-tw: 1.64, 1.75, 1.86; two-un: 1.88, 1.85, 1.93; three-tw: 2.30, 2.29, 2.14; three-un: 2.18, 2.20, 2.13 |
+| NS16 the twist does not lower growth with three planes counted (3 seeds) | pass | twisted minus untwisted: +0.12, +0.08, +0.01; means 2.24 vs 2.17 |
+| NS17 three-plane starts: every plane's own spin grows (no plane stays quiet), each plane ~1/3 of the gain | pass | smallest per-plane growth at the peak: 2.1x, 2.1x, 2.0x, 2.0x, 2.1x, 2.1x; gain shares within 0.03 of 1/3 |
+| NS18 fastest-growth search: its gradient matches finite differences in every class | pass | any 5e-10, two 9e-10, twod 4e-09, one 1e-09 |
+| NS19 in a two-plane flow all stretching sits on the shared line (every two-plane optimum) | pass | largest stretching off the shared line = 1.1e-16 |
+| NS20 at high viscosity no two-plane flow (shared line on a box axis) can grow its spin, while some 3D flow can | pass | 32³ visc 0.1: two -0.100, any +0.043; 32³ visc 0.07: two -0.017, any +0.086; 64³ visc 0.07: two -0.016, any +0.086 |
+| NS21 at lower viscosity two planes on a box axis come close to the fastest 3D growth, closer as viscosity drops (64³) | pass | visc 0.05: 0.76, visc 0.035: 0.93, visc 0.025: 0.94 |
+| NS22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2% | pass | smallest spin-direction share: 64³ visc 0.05 seed 0 3e-05, 64³ visc 0.025 seed 1 5e-05, 64³ visc 0.025 seed 0 4e-05, 64³ visc 0.035 seed 0 2e-06, 96³ visc 0.025 seed 0 9e-06; diagonal ÷ any: 64³ visc 0.025 0.9987, 64³ visc 0.035 1.0000, 64³ visc 0.05 0.9998, 96³ visc 0.025 0.9999 |
+| NS23 grid check at viscosity 0.025: the two-plane ÷ any comparison holds at 96³ (the rate itself is not settled) | pass | two ÷ any 0.938 (64³) vs 0.954 (96³); fastest rate itself 1.122 vs 1.412, so 64³ is too coarse for the rate at this viscosity |
+| NS24 one layered flat flow alone can stretch (a strict one cannot, NS2); best found growth is far below two planes | pass | stretching > 0 in all 19 one-plane optima; best found at visc 0.025: 0.060 vs two planes 1.053 (a search result, not a bound) |
+| NS25 any-dimension search (feedd.py): gradient matches finite differences in 3D and 4D, and in 3D it gives the same growth as feed.py on the same flow | pass | gradient error 3D 5e-10, 4D 4e-09; growth feedd -0.4682291866 vs feed -0.4682291866 |
+| NS26 in 4D the search formula equals the growth computed straight from 4D Navier–Stokes (Leray-projected advection) on the 4D winner | pass | formula 0.8041301613 vs direct 0.8041301574 (saved field) |
+| NS27 the 3D worst case settles as the grid refines, while the 4D one keeps rising (at least 1.5x per refinement) | pass | 3D visc 0.1: 0.04317, 0.04317, 0.04317, 0.04317; 3D visc 0.05: 0.157, 0.188, 0.202, 0.208; 4D 16→24: x2.02 (0.1), x2.07 (0.05); 24→32 (visc 0.05, climb stopped at 150 steps, so a lower bound): x1.71 |
+| NS28 every 4D winner is genuinely 4D: it varies along every direction (no direction carries over half its spin, and none is nearly constant) | pass | largest flat share 0.33; smallest share of variation along a direction 0.16 (7 runs) |
+| NS29 hidden 4th-direction motion lowers the 3D view's growth exactly in proportion to its spin, at the rate the eigenproblem gives | pass | view growth +0.2022, +0.1517, +0.1011, +0.0000, -0.1011, -0.2022, -0.6067; largest gap from the straight line 1e-10; strongest drain λ = 5.042, hidden spin to cancel 0.0401 = 0.2022/λ |
+| NS30 the hidden motion does not limit anything: total 4D growth rises as the 3D view's growth falls | pass | total growth 0.2022, 0.2070, 0.2119, 0.2215, 0.2311, 0.2408, 0.2793 |
+| NS31 the faster solver (hunt2.py, single precision) matches the first solver (hunt.py) on Taylor–Green, 64³ | pass | how far the grid follows it: 1.8841 vs 1.8840; spin at t = 2: 1.148636 vs 1.148637; time 10s vs 26s |
+| NS32 with full push-back and no viscosity (Euler) energy is conserved in every run, while the grid follows the flow | pass | largest energy drift 1.8e-06 over 8 runs |
+| NS33 pressureless dust (no push-back): the three grids close in on the exact fold time 1 within 4% | pass | threshold 1: stops at 0.804, 0.894, 0.936 on 64³/128³/256³, step ratio 0.46, closes in on 0.972; threshold 2: stops at 0.747, 0.855, 0.912 on 64³/128³/256³, step ratio 0.53, closes in on 0.975 |
+| NS34 half push-back: the grids still close in on one blow-up time (step ratio below 0.7) | pass | threshold 1: step ratio 0.47, blow-up at 1.60; threshold 2: step ratio 0.55, blow-up at 1.58 |
+| NS35 colliding rings as dust: both grids stop just before the exact fold time 0.1105 (within 15%) | pass | stops at 0.104 (64³), 0.097 (128³) |
+| NS36 Navier–Stokes (viscosity 0.005), 128³: all three candidates stay resolved to the end, peak spin rises and falls back | pass | Taylor–Green: to t = 10, peak spin 11.1, closest singularity 3.3 grid spacings; rings: to t = 4, peak spin 16.3, closest singularity 2.5 grid spacings; tube pair: to t = 6, peak spin 10.2, closest singularity 4.5 grid spacings |
+| NS37 real flow (full push-back), Taylor–Green, Euler: the grids do not close in on a blow-up time (step ratio at least 0.95) | pass | threshold 2: stops at 1.88, 2.24, 2.60 on 64³/128³/256³, step ratio 0.98; threshold 4: stops at 1.46, 1.82, 2.24 on 64³/128³/256³, step ratio 1.14 |
+| NS38 the closing-in fades as push-back rises: on Taylor–Green the step ratio (threshold 2) rises from dust to real flow | pass | θ 0: 0.53, θ 0.5: 0.55, θ 0.8: 0.72, θ 0.9: 0.80, θ 0.95: 0.91, θ 1: 0.98 |
+| NS39 real flow, bent tube pair, Euler: 256³ follows it much further than 128³ (no closing in), and the singularity distance shrinks more slowly over time | pass | threshold 2: stops at 0.84, 0.88, 1.18 on 64³/128³/256³; δ shrinks at rate 2.91 early and 1.13 late on 256³ |
+| NS40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function | pass | largest errors 3.3e-14 (solve), 1.3e-14 (derivative), 32 × 64 grid |
+| NS41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved | pass | largest change 0.004 over 5 runs |
+| NS42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid | pass | largest relative gap in peak spin up to t = 0.0025: 3.5e-06 |
+| NS43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3% | pass | 256: T = 3.4176 (known 3.5056), power 2.44, misfit 0.0008 vs 0.085; 384: T = 3.4360 (known 3.5056), power 2.52, misfit 0.0008 vs 0.081; 512: T = 3.4342 (known 3.5056), power 2.54, misfit 0.0006 vs 0.073 |
+| NS44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8) | pass | threshold 2: stops at 2.8534, 3.0072, 3.1071 (thousandths), step ratio 0.65; threshold 4: stops at 2.6824, 2.8721, 3.0039 (thousandths), step ratio 0.70 |
+| NS45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power)) | pass | predicted 3.10856, found 3.10708 (thousandths) |
+| NS46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it | pass | θ 0: T = 2.324, power 1.54, misfit ratio 634, θ 0.5: T = 2.738, power 1.75, misfit ratio 186, θ 0.8: T = 3.087, power 2.09, misfit ratio 410, θ 0.9: T = 3.241, power 2.27, misfit ratio 1128, θ 0.95: T = 3.330, power 2.37, misfit ratio 653, θ 1: T = 3.429, power 2.50, misfit ratio 464 |
+| NS47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at θ = 1 the two solvers agree on 512 | pass | θ 0: step ratio 0.49, closes in on 2.292, θ 0.5: step ratio 0.54, closes in on 2.691, θ 0.8: step ratio 0.59, closes in on 2.992, θ 1: step ratio 0.65, closes in on 3.293; last trusted time on 512, dial vs first solver: differ by 1.8e-10 |
+| NS48 the same power-law fit in the box (real flow, 256³) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6) | pass | Taylor–Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21 |
+| NS49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order) | pass | errors 1.4e-09, 3.5e-10; ratio 4.00 |
+| NS50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run | pass | largest misses 3.4e-08 (spin), 5.1e-12 (slide); the 64 grid at viscosity 0.0001 with a sticky wall diverged at t = 0.0019 and is left out |
+| NS51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045 | pass | viscosity 0.001: smallest width 9.9, growth ×3.3, grids agree to t = 4.83 thousandths; viscosity 0.0001: smallest width 7.3, growth ×5.0, grids agree to t = 5.98 thousandths |
+| NS52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins) | pass | smallest width 8.3; peak at 0.005 → 0.006 changes by ×1.021; growth ×28.7 |
+| NS53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts | pass | viscosity 0.001: growth ×3.3, ×3.3, ×4.6, ×23.5, ×28.7 (sticky → slippery); viscosity 0.0001: growth ×5.0, ×5.0, ×8.4, ×53.6, ×89.8 (sticky → slippery); thinner start layer (0.005 vs 0.02), viscosity 0.001: slip 0.01 ×9.2 vs ×4.6, slip 0.03 ×22.7 vs ×13.6 |
+| NS54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis | pass | largest wall miss 3.6e-12; closest approach to the axis: 256 grid 0.0092, 384 grid 0.0102 |
+| NS55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227 | pass | 64/128: 1.450, 128/256: 1.932, 256/384: 2.111 (thousandths); growth ×10.0 while 256 and 384 agree, ×229 by 0.00227 |
+| NS56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in) | pass | 1%: ratio 0.57, closing in on 2.565; 3%: ratio 0.14, closing in on 2.227 (thousandths) |
+| NS57 the circulation r² u1 obeys its maximum principle (never rises above its start) while the grids agree | pass | largest rise 5.6e-04 |
+| NS58 the layer start is clean: each plane's flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow | pass | 2D cell flow: leftover push 9.7e-17; two fields vs one at k = 1 (48³, t ≤ 0.3): peak spin differs by 2.2e-16 |
+| NS59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must) | pass | largest energy change 6.1e-07 over 8 runs on 128³ |
+| NS60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap | pass | one plane ×2.02; gap 1.0: ×2.25, gap 0.5: ×2.18, gap 0.25: ×2.05 (t = 2.08) |
+| NS61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5× one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts) | pass | start spin 2.73× one plane; 128/256 agree until t = 1.24; growth by t = 2: ×2.91 on 256 vs ×2.53 on 128 (one plane ×1.95 on 128) |
+| NS62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%) | pass | 1.0/same: k = 0 ×2.14 vs k = 1 ×2.42, k = 0 energy -11%; 0.25/same: k = 0 ×1.25 vs k = 1 ×2.05, k = 0 energy -4%; 1.0/mirror: k = 0 ×2.70 vs k = 1 ×2.68, k = 0 energy -7%; 0.25/mirror: k = 0 ×1.48 vs k = 1 ×1.37, k = 0 energy +143% |
+| NS63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3× by t = 1.4 on 128³, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later | pass | 128³ twist 4.2 → 6.6 → 10.5 → 12.9 → 14.1 (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit 20.4 at t = 1.47; 64³ hits 10.2 at t = 0.77 |
+| NS64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles | pass | twist 9.0 to 9.6; peak spin ×2.10 |
+| NS65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids | pass | largest energy change 9.6e-08 over 8 runs to t = 2.4 |
+| NS66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D−1), so a fitted dimension lands within 0.1 of D at every setting | pass | D 2: fitted 2.04, D 2.25: fitted 2.28, D 2.5: fitted 2.54, D 2.75: fitted 2.79 |
+| NS67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128³), with no jump bigger than the last step from 2.75 to 3 | pass | D 2: ×0.88, D 2.25: ×1.03, D 2.5: ×1.14, D 2.75: ×1.75, D 3: ×2.53 |
+| NS68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (×1 or less) and the twist between neighbouring planes stays well below what 128³ can show | pass | growth ×0.88; twist at t = 2 8.1 (128³ can show up to 20.4) |
+| NS69 on 128³ the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64³ is too coarse to tell (it hits its limit for every D from 2.25 up) | pass | 128³ hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64³ hits at 1.96, 1.22, 1.29, 0.77 |
+| NS70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed β_n·3^((n+1)/2) (24 layers) | pass | other terms: 0; spread across a layer 0e+00; vs Miller's formula 2e-16 |
+| NS71 our grid run of his flow sits on the shell equations: 64³ (4 layers, to t = 2.4) and 128³ (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6 | pass | 64³: off by 1e-09, energy 8e-10, 128³: off by 4e-11, energy 2e-11 |
+| NS72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up | pass | front arrives 2.0591 (spread 0.0004); tenth of the energy: 4 layers 1.345, 5: 1.625, 6: 1.805, 7: 1.921, 8: 1.995 (each step 0.64× the last), 25–30 layers 2.1835 |
+| NS73 the blow-up time respects Miller's proof: it comes before his upper bound κ/‖u0‖ (in our 2π box) | pass | blow-up ≈ 2.059; his bound 41.3 (κ = 22.77, ‖u0‖ = √12 on his unit box) |
+| NS74 our grids alone cannot show it: 64³ and 128³ hold 4 and 5 layers (256³ would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go | pass | 6 layers: 1.805 vs blow-up 2.059 |

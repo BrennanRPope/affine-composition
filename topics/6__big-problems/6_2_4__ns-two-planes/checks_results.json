@@ -1,371 +1,371 @@
 [
  {
-  "name": "C1 exact algebra (algebra.py)",
+  "name": "NS1 exact algebra (algebra.py)",
   "ok": true,
   "note": "13 of 13 pass"
  },
  {
-  "name": "C2 a flat flow alone never grows its total spin",
+  "name": "NS2 a flat flow alone never grows its total spin",
   "ok": true,
   "note": "largest peak/start over 12 flat runs = 1.000000; stays exactly flat"
  },
  {
-  "name": "C3 two crossing flat flows grow total spin in all 12 runs",
+  "name": "NS3 two crossing flat flows grow total spin in all 12 runs",
   "ok": true,
   "note": "0.01 twisted: 1.04, 1.21, 1.26; 0.01 untwisted: 1.16, 1.23, 1.23; 0.005 twisted: 1.65, 1.75, 1.86; 0.005 untwisted: 1.88, 1.84, 1.93"
  },
  {
-  "name": "C4 most energy leaves the two planes by t = 8",
+  "name": "NS4 most energy leaves the two planes by t = 8",
   "ok": true,
   "note": "off-plane share at t=8: 0.53 to 0.75"
  },
  {
-  "name": "C5 the twist does not tame the crossing (9 seeds, viscosity 0.005, peak by t = 4)",
+  "name": "NS5 the twist does not tame the crossing (9 seeds, viscosity 0.005, peak by t = 4)",
   "ok": true,
   "note": "twisted lower in 6 of 9; differences -0.24, -0.09, -0.07, +0.15, +0.10, -0.16, +0.00, -0.09, -0.16; means 1.90 vs 1.96"
  },
  {
-  "name": "C6 k setting on the crossing: peak spin rises with k (k = 0, 0.1, 0.25, 0.5, 1)",
+  "name": "NS6 k setting on the crossing: peak spin rises with k (k = 0, 0.1, 0.25, 0.5, 1)",
   "ok": true,
   "note": "twisted: 1.00, 1.00, 1.00, 1.06, 1.65; untwisted: 1.01, 1.02, 1.04, 1.17, 1.88"
  },
  {
-  "name": "C7 k = 0: planes stay nearly flat and spin does not grow",
+  "name": "NS7 k = 0: planes stay nearly flat and spin does not grow",
   "ok": true,
   "note": "peak/start 1.000, 1.015; off-plane share 0.035, 0.112 (the leak is the out-of-plane part fed through the shared line)"
  },
  {
-  "name": "C8 grid check: 64\u00b3 and 96\u00b3 agree on total spin within 3% at every time",
+  "name": "NS8 grid check: 64\u00b3 and 96\u00b3 agree on total spin within 3% at every time",
   "ok": true,
   "note": "peak 4.699 vs 4.697; largest gap 0.6%; peak spin 17.9 vs 18.0"
  },
  {
-  "name": "C9 twisted part: about a quarter of a random flow, closed under the nonlinear term",
+  "name": "NS9 twisted part: about a quarter of a random flow, closed under the nonlinear term",
   "ok": true,
   "note": "share 0.275; sector -1 self-interaction lands in twisted part: 1.000"
  },
  {
-  "name": "C10 Klein pair: the flat part alone does no stretching; all of it involves the bend",
+  "name": "NS10 Klein pair: the flat part alone does no stretching; all of it involves the bend",
   "ok": true,
   "note": "max |P(flat,flat,flat)| = 1.1e-29 vs max total 12.55; flat share of spin 0.51 -> 0.08"
  },
  {
-  "name": "C11 three-plane algebra (algebra3.py): exact split, spins add up, all stretching on crossing lines, no cyclic twist on the cube",
+  "name": "NS11 three-plane algebra (algebra3.py): exact split, spins add up, all stretching on crossing lines, no cyclic twist on the cube",
   "ok": true,
   "note": "8 of 8 pass"
  },
  {
-  "name": "C12 runs: no plane stretches its own spin; all stretching sits on the three crossing lines (12 runs)",
+  "name": "NS12 runs: no plane stretches its own spin; all stretching sits on the three crossing lines (12 runs)",
   "ok": true,
   "note": "largest own-plane term / total = 0.0e+00"
  },
  {
-  "name": "C13 two-plane starts: the third plane (y, no spin at start) takes at least ~0.3 of the spin gain and ends with ~1/3 of the spin",
+  "name": "NS13 two-plane starts: the third plane (y, no spin at start) takes at least ~0.3 of the spin gain and ends with ~1/3 of the spin",
   "ok": true,
   "note": "gain share of plane y: 0.35, 0.33, 0.40, 0.42, 0.43, 0.40; spin share at t=4: 0.34, 0.32, 0.37, 0.33, 0.34, 0.33"
  },
  {
-  "name": "C14 two-plane starts: stretching starts on the shared line y (>0.7 at t=0.4), then spreads to all three lines",
+  "name": "NS14 two-plane starts: stretching starts on the shared line y (>0.7 at t=0.4), then spreads to all three lines",
   "ok": true,
   "note": "line y early: 0.87, 0.82, 0.75, 0.73, 0.73, 0.74; smallest line share up to the peak: 0.21, 0.16, 0.21, 0.18, 0.15, 0.24"
  },
  {
-  "name": "C15 three planes grow more than two at the same energy (every three-plane seed above every two-plane seed)",
+  "name": "NS15 three planes grow more than two at the same energy (every three-plane seed above every two-plane seed)",
   "ok": true,
   "note": "two-tw: 1.64, 1.75, 1.86; two-un: 1.88, 1.85, 1.93; three-tw: 2.30, 2.29, 2.14; three-un: 2.18, 2.20, 2.13"
  },
  {
-  "name": "C16 the twist does not lower growth with three planes counted (3 seeds)",
+  "name": "NS16 the twist does not lower growth with three planes counted (3 seeds)",
   "ok": true,
   "note": "twisted minus untwisted: +0.12, +0.08, +0.01; means 2.24 vs 2.17"
  },
  {
-  "name": "C17 three-plane starts: every plane's own spin grows (no plane stays quiet), each plane ~1/3 of the gain",
+  "name": "NS17 three-plane starts: every plane's own spin grows (no plane stays quiet), each plane ~1/3 of the gain",
   "ok": true,
   "note": "smallest per-plane growth at the peak: 2.1x, 2.1x, 2.0x, 2.0x, 2.1x, 2.1x; gain shares within 0.03 of 1/3"
  },
  {
-  "name": "C18 fastest-growth search: its gradient matches finite differences in every class",
+  "name": "NS18 fastest-growth search: its gradient matches finite differences in every class",
   "ok": true,
   "note": "any 5e-10, two 9e-10, twod 4e-09, one 1e-09"
  },
  {
-  "name": "C19 in a two-plane flow all stretching sits on the shared line (every two-plane optimum)",
+  "name": "NS19 in a two-plane flow all stretching sits on the shared line (every two-plane optimum)",
   "ok": true,
   "note": "largest stretching off the shared line = 1.1e-16"
  },
  {
-  "name": "C20 at high viscosity no two-plane flow (shared line on a box axis) can grow its spin, while some 3D flow can",
+  "name": "NS20 at high viscosity no two-plane flow (shared line on a box axis) can grow its spin, while some 3D flow can",
   "ok": true,
   "note": "32\u00b3 visc 0.1: two -0.100, any +0.043; 32\u00b3 visc 0.07: two -0.017, any +0.086; 64\u00b3 visc 0.07: two -0.016, any +0.086"
  },
  {
-  "name": "C21 at lower viscosity two planes on a box axis come close to the fastest 3D growth, closer as viscosity drops (64\u00b3)",
+  "name": "NS21 at lower viscosity two planes on a box axis come close to the fastest 3D growth, closer as viscosity drops (64\u00b3)",
   "ok": true,
   "note": "visc 0.05: 0.76, visc 0.035: 0.93, visc 0.025: 0.94"
  },
  {
-  "name": "C22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2%",
+  "name": "NS22 the fastest-growing 3D flow has no spin along one fixed direction (a two-plane flow), and two planes sharing the box diagonal reach its growth within 0.2%",
   "ok": true,
   "note": "smallest spin-direction share: 64\u00b3 visc 0.05 seed 0 3e-05, 64\u00b3 visc 0.025 seed 1 5e-05, 64\u00b3 visc 0.025 seed 0 4e-05, 64\u00b3 visc 0.035 seed 0 2e-06, 96\u00b3 visc 0.025 seed 0 9e-06; diagonal \u00f7 any: 64\u00b3 visc 0.025 0.9987, 64\u00b3 visc 0.035 1.0000, 64\u00b3 visc 0.05 0.9998, 96\u00b3 visc 0.025 0.9999"
  },
  {
-  "name": "C23 grid check at viscosity 0.025: the two-plane \u00f7 any comparison holds at 96\u00b3 (the rate itself is not settled)",
+  "name": "NS23 grid check at viscosity 0.025: the two-plane \u00f7 any comparison holds at 96\u00b3 (the rate itself is not settled)",
   "ok": true,
   "note": "two \u00f7 any 0.938 (64\u00b3) vs 0.954 (96\u00b3); fastest rate itself 1.122 vs 1.412, so 64\u00b3 is too coarse for the rate at this viscosity"
  },
  {
-  "name": "C24 one layered flat flow alone can stretch (a strict one cannot, C2); best found growth is far below two planes",
+  "name": "NS24 one layered flat flow alone can stretch (a strict one cannot, NS2); best found growth is far below two planes",
   "ok": true,
   "note": "stretching > 0 in all 19 one-plane optima; best found at visc 0.025: 0.060 vs two planes 1.053 (a search result, not a bound)"
  },
  {
-  "name": "C25 any-dimension search (feedd.py): gradient matches finite differences in 3D and 4D, and in 3D it gives the same growth as feed.py on the same flow",
+  "name": "NS25 any-dimension search (feedd.py): gradient matches finite differences in 3D and 4D, and in 3D it gives the same growth as feed.py on the same flow",
   "ok": true,
   "note": "gradient error 3D 5e-10, 4D 4e-09; growth feedd -0.4682291866 vs feed -0.4682291866"
  },
  {
-  "name": "C26 in 4D the search formula equals the growth computed straight from 4D Navier\u2013Stokes (Leray-projected advection) on the 4D winner",
+  "name": "NS26 in 4D the search formula equals the growth computed straight from 4D Navier\u2013Stokes (Leray-projected advection) on the 4D winner",
   "ok": true,
   "note": "formula 0.8041301613 vs direct 0.8041301574 (saved field)"
  },
  {
-  "name": "C27 the 3D worst case settles as the grid refines, while the 4D one keeps rising (at least 1.5x per refinement)",
+  "name": "NS27 the 3D worst case settles as the grid refines, while the 4D one keeps rising (at least 1.5x per refinement)",
   "ok": true,
   "note": "3D visc 0.1: 0.04317, 0.04317, 0.04317, 0.04317; 3D visc 0.05: 0.157, 0.188, 0.202, 0.208; 4D 16\u219224: x2.02 (0.1), x2.07 (0.05); 24\u219232 (visc 0.05, climb stopped at 150 steps, so a lower bound): x1.71"
  },
  {
-  "name": "C28 every 4D winner is genuinely 4D: it varies along every direction (no direction carries over half its spin, and none is nearly constant)",
+  "name": "NS28 every 4D winner is genuinely 4D: it varies along every direction (no direction carries over half its spin, and none is nearly constant)",
   "ok": true,
   "note": "largest flat share 0.33; smallest share of variation along a direction 0.16 (7 runs)"
  },
  {
-  "name": "C29 hidden 4th-direction motion lowers the 3D view's growth exactly in proportion to its spin, at the rate the eigenproblem gives",
+  "name": "NS29 hidden 4th-direction motion lowers the 3D view's growth exactly in proportion to its spin, at the rate the eigenproblem gives",
   "ok": true,
   "note": "view growth +0.2022, +0.1517, +0.1011, +0.0000, -0.1011, -0.2022, -0.6067; largest gap from the straight line 1e-10; strongest drain \u03bb = 5.042, hidden spin to cancel 0.0401 = 0.2022/\u03bb"
  },
  {
-  "name": "C30 the hidden motion does not limit anything: total 4D growth rises as the 3D view's growth falls",
+  "name": "NS30 the hidden motion does not limit anything: total 4D growth rises as the 3D view's growth falls",
   "ok": true,
   "note": "total growth 0.2022, 0.2070, 0.2119, 0.2215, 0.2311, 0.2408, 0.2793"
  },
  {
-  "name": "C31 the faster solver (hunt2.py, single precision) matches the first solver (hunt.py) on Taylor\u2013Green, 64\u00b3",
+  "name": "NS31 the faster solver (hunt2.py, single precision) matches the first solver (hunt.py) on Taylor\u2013Green, 64\u00b3",
   "ok": true,
   "note": "how far the grid follows it: 1.8841 vs 1.8840; spin at t = 2: 1.148636 vs 1.148637; time 10s vs 26s"
  },
  {
-  "name": "C32 with full push-back and no viscosity (Euler) energy is conserved in every run, while the grid follows the flow",
+  "name": "NS32 with full push-back and no viscosity (Euler) energy is conserved in every run, while the grid follows the flow",
   "ok": true,
   "note": "largest energy drift 1.8e-06 over 8 runs"
  },
  {
-  "name": "C33 pressureless dust (no push-back): the three grids close in on the exact fold time 1 within 4%",
+  "name": "NS33 pressureless dust (no push-back): the three grids close in on the exact fold time 1 within 4%",
   "ok": true,
   "note": "threshold 1: stops at 0.804, 0.894, 0.936 on 64\u00b3/128\u00b3/256\u00b3, step ratio 0.46, closes in on 0.972; threshold 2: stops at 0.747, 0.855, 0.912 on 64\u00b3/128\u00b3/256\u00b3, step ratio 0.53, closes in on 0.975"
  },
  {
-  "name": "C34 half push-back: the grids still close in on one blow-up time (step ratio below 0.7)",
+  "name": "NS34 half push-back: the grids still close in on one blow-up time (step ratio below 0.7)",
   "ok": true,
   "note": "threshold 1: step ratio 0.47, blow-up at 1.60; threshold 2: step ratio 0.55, blow-up at 1.58"
  },
  {
-  "name": "C35 colliding rings as dust: both grids stop just before the exact fold time 0.1105 (within 15%)",
+  "name": "NS35 colliding rings as dust: both grids stop just before the exact fold time 0.1105 (within 15%)",
   "ok": true,
   "note": "stops at 0.104 (64\u00b3), 0.097 (128\u00b3)"
  },
  {
-  "name": "C36 Navier\u2013Stokes (viscosity 0.005), 128\u00b3: all three candidates stay resolved to the end, peak spin rises and falls back",
+  "name": "NS36 Navier\u2013Stokes (viscosity 0.005), 128\u00b3: all three candidates stay resolved to the end, peak spin rises and falls back",
   "ok": true,
   "note": "Taylor\u2013Green: to t = 10, peak spin 11.1, closest singularity 3.3 grid spacings; rings: to t = 4, peak spin 16.3, closest singularity 2.5 grid spacings; tube pair: to t = 6, peak spin 10.2, closest singularity 4.5 grid spacings"
  },
  {
-  "name": "C37 real flow (full push-back), Taylor\u2013Green, Euler: the grids do not close in on a blow-up time (step ratio at least 0.95)",
+  "name": "NS37 real flow (full push-back), Taylor\u2013Green, Euler: the grids do not close in on a blow-up time (step ratio at least 0.95)",
   "ok": true,
   "note": "threshold 2: stops at 1.88, 2.24, 2.60 on 64\u00b3/128\u00b3/256\u00b3, step ratio 0.98; threshold 4: stops at 1.46, 1.82, 2.24 on 64\u00b3/128\u00b3/256\u00b3, step ratio 1.14"
  },
  {
-  "name": "C38 the closing-in fades as push-back rises: on Taylor\u2013Green the step ratio (threshold 2) rises from dust to real flow",
+  "name": "NS38 the closing-in fades as push-back rises: on Taylor\u2013Green the step ratio (threshold 2) rises from dust to real flow",
   "ok": true,
   "note": "\u03b8 0: 0.53, \u03b8 0.5: 0.55, \u03b8 0.8: 0.72, \u03b8 0.9: 0.80, \u03b8 0.95: 0.91, \u03b8 1: 0.98"
  },
  {
-  "name": "C39 real flow, bent tube pair, Euler: 256\u00b3 follows it much further than 128\u00b3 (no closing in), and the singularity distance shrinks more slowly over time",
+  "name": "NS39 real flow, bent tube pair, Euler: 256\u00b3 follows it much further than 128\u00b3 (no closing in), and the singularity distance shrinks more slowly over time",
   "ok": true,
   "note": "threshold 2: stops at 0.84, 0.88, 1.18 on 64\u00b3/128\u00b3/256\u00b3; \u03b4 shrinks at rate 2.91 early and 1.13 late on 256\u00b3"
  },
  {
-  "name": "C40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function",
+  "name": "NS40 wall solver pieces: the stream-function solve and the radial derivative are exact on a test function",
   "ok": true,
   "note": "largest errors 3.3e-14 (solve), 1.3e-14 (derivative), 32 \u00d7 64 grid"
  },
  {
-  "name": "C41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved",
+  "name": "NS41 Euler carries the spin around the axis with the fluid, so its top value stays 100 in every wall run while resolved",
   "ok": true,
   "note": "largest change 0.004 over 5 runs"
  },
  {
-  "name": "C42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid",
+  "name": "NS42 the dial solver at full push-back (velocity form) matches the first wall solver (Hou-Li form), 64 grid",
   "ok": true,
   "note": "largest relative gap in peak spin up to t = 0.0025: 3.5e-06"
  },
  {
-  "name": "C43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3%",
+  "name": "NS43 Luo-Hou start, real flow: the strip width fits a power of the time left far better than a steady shrink, pointing at the known blow-up time within 3%",
   "ok": true,
   "note": "256: T = 3.4176 (known 3.5056), power 2.44, misfit 0.0008 vs 0.085; 384: T = 3.4360 (known 3.5056), power 2.52, misfit 0.0008 vs 0.081; 512: T = 3.4342 (known 3.5056), power 2.54, misfit 0.0006 vs 0.073"
  },
  {
-  "name": "C44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8)",
+  "name": "NS44 Luo-Hou start, real flow: grids 128, 256 and 512 close in on a blow-up time (step ratio below 0.8)",
   "ok": true,
   "note": "threshold 2: stops at 2.8534, 3.0072, 3.1071 (thousandths), step ratio 0.65; threshold 4: stops at 2.6824, 2.8721, 3.0039 (thousandths), step ratio 0.70"
  },
  {
-  "name": "C45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power))",
+  "name": "NS45 the 256 fit predicts where the 512 grid gives out (blow-up law: each doubling cuts the time left by 2^(-1/power))",
   "ok": true,
   "note": "predicted 3.10856, found 3.10708 (thousandths)"
  },
  {
-  "name": "C46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it",
+  "name": "NS46 with a wall, every push-back setting blows up (power law beats steady shrink at least 50 to 1, 256 grid), and push-back only delays it",
   "ok": true,
   "note": "\u03b8 0: T = 2.324, power 1.54, misfit ratio 634, \u03b8 0.5: T = 2.738, power 1.75, misfit ratio 186, \u03b8 0.8: T = 3.087, power 2.09, misfit ratio 410, \u03b8 0.9: T = 3.241, power 2.27, misfit ratio 1128, \u03b8 0.95: T = 3.330, power 2.37, misfit ratio 653, \u03b8 1: T = 3.429, power 2.50, misfit ratio 464"
  },
  {
-  "name": "C47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at \u03b8 = 1 the two solvers agree on 512",
+  "name": "NS47 with a wall, grids 128, 256 and 512 close in at every push-back setting run on 512 (step ratio below 0.75); at \u03b8 = 1 the two solvers agree on 512",
   "ok": true,
   "note": "\u03b8 0: step ratio 0.49, closes in on 2.292, \u03b8 0.5: step ratio 0.54, closes in on 2.691, \u03b8 0.8: step ratio 0.59, closes in on 2.992, \u03b8 1: step ratio 0.65, closes in on 3.293; last trusted time on 512, dial vs first solver: differ by 1.8e-10"
  },
  {
-  "name": "C48 the same power-law fit in the box (real flow, 256\u00b3) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6)",
+  "name": "NS48 the same power-law fit in the box (real flow, 256\u00b3) gives powers so large they are a steady shrink in disguise, unlike the wall (power 2.4-2.6)",
   "ok": true,
   "note": "Taylor\u2013Green: power 20, blow-up time 13; tube pair: power 38, blow-up time 21"
  },
  {
-  "name": "C49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order)",
+  "name": "NS49 viscous solver: a decaying spin mode at a sticky wall matches the exact answer, and halving the step cuts the error 4 times (second order)",
   "ok": true,
   "note": "errors 1.4e-09, 3.5e-10; ratio 4.00"
  },
  {
-  "name": "C50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run",
+  "name": "NS50 the wall conditions (no flow through; spin and slide set by the slip length) hold to round-off in every viscous run",
   "ok": true,
   "note": "largest misses 3.4e-08 (spin), 5.1e-12 (slide); the 64 grid at viscosity 0.0001 with a sticky wall diverged at t = 0.0019 and is left out"
  },
  {
-  "name": "C51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045",
+  "name": "NS51 sticky wall: on the 256 grid the flow stays resolved to t = 0.006 (well past the no-viscosity blow-up time 0.0035), peak spin grows at most 5 times, and grids 128 and 256 agree within 1% past t = 0.0045",
   "ok": true,
   "note": "viscosity 0.001: smallest width 9.9, growth \u00d73.3, grids agree to t = 4.83 thousandths; viscosity 0.0001: smallest width 7.3, growth \u00d75.0, grids agree to t = 5.98 thousandths"
  },
  {
-  "name": "C52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins)",
+  "name": "NS52 slippery wall, viscosity 0.001: resolved on 256 to t = 0.006; the peak spin grows about 30 times and then levels off (viscosity wins)",
   "ok": true,
   "note": "smallest width 8.3; peak at 0.005 \u2192 0.006 changes by \u00d71.021; growth \u00d728.7"
  },
  {
-  "name": "C53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts",
+  "name": "NS53 turning the stickiness down switches the growth on (more slip, more growth, at both viscosities); where it switches on moves with how thin the spinning layer at the wall starts",
   "ok": true,
   "note": "viscosity 0.001: growth \u00d73.3, \u00d73.3, \u00d74.6, \u00d723.5, \u00d728.7 (sticky \u2192 slippery); viscosity 0.0001: growth \u00d75.0, \u00d75.0, \u00d78.4, \u00d753.6, \u00d789.8 (sticky \u2192 slippery); thinner start layer (0.005 vs 0.02), viscosity 0.001: slip 0.01 \u00d79.2 vs \u00d74.6, slip 0.03 \u00d722.7 vs \u00d713.6"
  },
  {
-  "name": "C54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis",
+  "name": "NS54 Hou's Navier-Stokes start (sticky wall at radius 1, period 1, viscosity 0.0005): wall conditions hold to round-off, and the spin peak runs from radius 0.16 to the axis",
   "ok": true,
   "note": "largest wall miss 3.6e-12; closest approach to the axis: 256 grid 0.0092, 384 grid 0.0102"
  },
  {
-  "name": "C55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227",
+  "name": "NS55 grids 128, 256 and 384 agree within 1% until t = 0.0019 and later, and the peak spin grows 10 times while they agree and over 200 times by t = 0.00227",
   "ok": true,
   "note": "64/128: 1.450, 128/256: 1.932, 256/384: 2.111 (thousandths); growth \u00d710.0 while 256 and 384 agree, \u00d7229 by 0.00227"
  },
  {
-  "name": "C56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in)",
+  "name": "NS56 the box test flags it: finer grids close in (step ratio per doubling below 1 at both agreement levels), on times that bracket Hou's last time 0.0022868 (box Taylor-Green: 0.98, no closing in)",
   "ok": true,
   "note": "1%: ratio 0.57, closing in on 2.565; 3%: ratio 0.14, closing in on 2.227 (thousandths)"
  },
  {
-  "name": "C57 the circulation r\u00b2 u1 obeys its maximum principle (never rises above its start) while the grids agree",
+  "name": "NS57 the circulation r\u00b2 u1 obeys its maximum principle (never rises above its start) while the grids agree",
   "ok": true,
   "note": "largest rise 5.6e-04"
  },
  {
-  "name": "C58 the layer start is clean: each plane's flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow",
+  "name": "NS58 the layer start is clean: each plane's flat cell flow is steady on its own as a 2D flow (its push is all pressure), and k = 1 run as two talking fields matches the single real flow",
   "ok": true,
   "note": "2D cell flow: leftover push 9.7e-17; two fields vs one at k = 1 (48\u00b3, t \u2264 0.3): peak spin differs by 2.2e-16"
  },
  {
-  "name": "C59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must)",
+  "name": "NS59 every real-flow (k = 1) run keeps energy while trusted (no viscosity, so it must)",
   "ok": true,
   "note": "largest energy change 6.1e-07 over 8 runs on 128\u00b3"
  },
  {
-  "name": "C60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap",
+  "name": "NS60 identical planes pushed together grow like one plane: peak-spin growth at the common time within 15% of one plane alone, at every gap",
   "ok": true,
   "note": "one plane \u00d72.02; gap 1.0: \u00d72.25, gap 0.5: \u00d72.18, gap 0.25: \u00d72.05 (t = 2.08)"
  },
  {
-  "name": "C61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5\u00d7 one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts)",
+  "name": "NS61 mirror planes pushed together leave a strongly growing sheet: the zero-gap limit starts with over 2.5\u00d7 one plane's spin at the same top speed; grids 128 and 256 agree within 5% until t = 1 or later, and after that the finer grid grows more (128 under-counts)",
   "ok": true,
   "note": "start spin 2.73\u00d7 one plane; 128/256 agree until t = 1.24; growth by t = 2: \u00d72.91 on 256 vs \u00d72.53 on 128 (one plane \u00d71.95 on 128)"
  },
  {
-  "name": "C62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%)",
+  "name": "NS62 talking matters only when the planes are close: at gap 1 switching it off moves the growth by under 15%; at gap 0.25 mirror planes that ignore each other stop adding up (energy off by over 50%)",
   "ok": true,
   "note": "1.0/same: k = 0 \u00d72.14 vs k = 1 \u00d72.42, k = 0 energy -11%; 0.25/same: k = 0 \u00d71.25 vs k = 1 \u00d72.05, k = 0 energy -4%; 1.0/mirror: k = 0 \u00d72.70 vs k = 1 \u00d72.68, k = 0 energy -7%; 0.25/mirror: k = 0 \u00d71.48 vs k = 1 \u00d71.37, k = 0 energy +143%"
  },
  {
-  "name": "C63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3\u00d7 by t = 1.4 on 128\u00b3, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later",
+  "name": "NS63 in the mirror sheet, neighbouring planes keep twisting apart until the grid can no longer show it: the twist grows over 3\u00d7 by t = 1.4 on 128\u00b3, and each grid hits its limit (a full flip between neighbouring grid planes), the finer grid later",
   "ok": true,
   "note": "128\u00b3 twist 4.2 \u2192 6.6 \u2192 10.5 \u2192 12.9 \u2192 14.1 (t = 0, 0.4, 0.8, 1.2, 1.4); hits its limit 20.4 at t = 1.47; 64\u00b3 hits 10.2 at t = 0.77"
  },
  {
-  "name": "C64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles",
+  "name": "NS64 one plane alone: the twist between neighbouring planes stays level (between 8.5 and 11) until t = 2.2 while its peak spin roughly doubles",
   "ok": true,
   "note": "twist 9.0 to 9.6; peak spin \u00d72.10"
  },
  {
-  "name": "C65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids",
+  "name": "NS65 the dimension dial keeps energy: dropping modes leaves an exact flow of its own (no viscosity, so energy must stay put), at every setting below 3 on both grids",
   "ok": true,
   "note": "largest energy change 9.6e-08 over 8 runs to t = 2.4"
  },
  {
-  "name": "C66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D\u22121), so a fitted dimension lands within 0.1 of D at every setting",
+  "name": "NS66 the dial means what it says: the number of kept modes in a shell of radius k grows like k^(D\u22121), so a fitted dimension lands within 0.1 of D at every setting",
   "ok": true,
   "note": "D 2: fitted 2.04, D 2.25: fitted 2.28, D 2.5: fitted 2.54, D 2.75: fitted 2.79"
  },
  {
-  "name": "C67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128\u00b3), with no jump bigger than the last step from 2.75 to 3",
+  "name": "NS67 the sheet's spin growth by t = 2 rises steadily as the dial turns from plane to volume (128\u00b3), with no jump bigger than the last step from 2.75 to 3",
   "ok": true,
   "note": "D 2: \u00d70.88, D 2.25: \u00d71.03, D 2.5: \u00d71.14, D 2.75: \u00d71.75, D 3: \u00d72.53"
  },
  {
-  "name": "C68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (\u00d71 or less) and the twist between neighbouring planes stays well below what 128\u00b3 can show",
+  "name": "NS68 at D = 2 the sheet behaves like a flat flow: no spin growth by t = 2 (\u00d71 or less) and the twist between neighbouring planes stays well below what 128\u00b3 can show",
   "ok": true,
   "note": "growth \u00d70.88; twist at t = 2 8.1 (128\u00b3 can show up to 20.4)"
  },
  {
-  "name": "C69 on 128\u00b3 the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64\u00b3 is too coarse to tell (it hits its limit for every D from 2.25 up)",
+  "name": "NS69 on 128\u00b3 the twist outruns the grid only near full 3D (D 2.75 and 3), and later at 2.75 than at 3; 64\u00b3 is too coarse to tell (it hits its limit for every D from 2.25 up)",
   "ok": true,
   "note": "128\u00b3 hits at t = 2.30 (D 2.75), 1.47 (D 3), never below; 64\u00b3 hits at 1.96, 1.22, 1.29, 0.77"
  },
  {
-  "name": "C70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed \u03b2_n\u00b73^((n+1)/2) (24 layers)",
+  "name": "NS70 Miller's shell equations, derived here from his waves triad by triad: every layer talks only to its two neighbours, every wave in a layer gives the same equation, and the coefficients match his printed \u03b2_n\u00b73^((n+1)/2) (24 layers)",
   "ok": true,
   "note": "other terms: 0; spread across a layer 0e+00; vs Miller's formula 2e-16"
  },
  {
-  "name": "C71 our grid run of his flow sits on the shell equations: 64\u00b3 (4 layers, to t = 2.4) and 128\u00b3 (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6",
+  "name": "NS71 our grid run of his flow sits on the shell equations: 64\u00b3 (4 layers, to t = 2.4) and 128\u00b3 (5 layers, to t = 1) agree with them within 1e-6, and keep energy within 1e-6",
   "ok": true,
   "note": "64\u00b3: off by 1e-09, energy 8e-10, 128\u00b3: off by 4e-11, energy 2e-11"
  },
  {
-  "name": "C72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up",
+  "name": "NS72 closing in: with 30 layers the front (a millionth of the energy) reaches the finest layers at a settled time (layers 24 to 29 within 0.001), the blow-up; and the time a tenth of the energy reaches the last layer kept rises as layers are added, each step smaller (4 to 8 layers), settling within 0.001 from 25 to 30 layers, after the blow-up",
   "ok": true,
   "note": "front arrives 2.0591 (spread 0.0004); tenth of the energy: 4 layers 1.345, 5: 1.625, 6: 1.805, 7: 1.921, 8: 1.995 (each step 0.64\u00d7 the last), 25\u201330 layers 2.1835"
  },
  {
-  "name": "C73 the blow-up time respects Miller's proof: it comes before his upper bound \u03ba/\u2016u0\u2016 (in our 2\u03c0 box)",
+  "name": "NS73 the blow-up time respects Miller's proof: it comes before his upper bound \u03ba/\u2016u0\u2016 (in our 2\u03c0 box)",
   "ok": true,
   "note": "blow-up \u2248 2.059; his bound 41.3 (\u03ba = 22.77, \u2016u0\u2016 = \u221a12 on his unit box)"
  },
  {
-  "name": "C74 our grids alone cannot show it: 64\u00b3 and 128\u00b3 hold 4 and 5 layers (256\u00b3 would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go",
+  "name": "NS74 our grids alone cannot show it: 64\u00b3 and 128\u00b3 hold 4 and 5 layers (256\u00b3 would hold 6), and with 6 layers a tenth of the energy piles into the last layer at 1.8, well before the blow-up, because there is nowhere further to go",
   "ok": true,
   "note": "6 layers: 1.805 vs blow-up 2.059"
  }
