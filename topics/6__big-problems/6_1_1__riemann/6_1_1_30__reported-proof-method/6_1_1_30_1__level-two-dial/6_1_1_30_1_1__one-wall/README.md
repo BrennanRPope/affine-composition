@@ -24,6 +24,11 @@ divide (a field), let each element a act as the line y = m(a)·x + a. Ask only t
 Then the slope is 1 + k·a, so the rule is a + b + k·ab (`one_wall_forces_slope`), and order-freeness comes out as a
 consequence instead of going in (`one_wall_commutes`). No wall at all gives k = 0, plain addition.
 
+In the core results since Dec 2, 18:56, beside C88 (Brennan: "Keep both"), as the reason the one-number slice is
+order-free. That slice is a nice, known slice, not the whole theory (his words: "it's not everything"). It matters because quantum
+mechanics rests on order mattering: measuring position then momentum is not the same as the reverse, so the theory
+has to carry that in its ordered compositions.
+
 So on this route the operation is forced by chaining and one wall, and both conditions are needed (figure 2). Order
 still matters in the theory: once elements need more than one number, as when two dials mix or values are matrices,
 order matters (figure 3). The theorem says where the order-free slice comes from; it narrows nothing.

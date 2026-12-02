@@ -15,6 +15,20 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-02 18:56 · added: core theorem "one wall forces the operation" (C96), beside C88; C88 reworded
+
+- **Why:** Brennan, on the stronger proof: "Order is still necessary for some operations", then "Keep both and just be
+  clear that the [theory] doesn't end at order free. It's a nice and known slice, but it's not everything", and "Quantum mechanics
+  relies on order mattering."
+- **Fixed:** the order-free slice no longer rests on assuming order doesn't matter: over any field, chaining two
+  one-number elements plus at most one wall forces slope 1 + k·a, and order-freeness follows (Lean,
+  `OneWall.one_wall_forces_slope`, `one_wall_commutes`). C88 and section 2 now say plainly that order-free is a known
+  slice, not the whole theory.
+- **Broke or put at risk:** nothing known yet. C96 covers only families where each element is one number; full
+  straight-line maps, mixed dials and matrices compose in an order that matters and stay central.
+- **Affects:** AXIOMS section 2; C88 (reworded), C96 (new, uses C88, C05); [6.1.1.30.1.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/README.md).
+- **Commit:** this push (see `git log -- docs/AXIOM-CHANGELOG.md`).
+
 ### 2026-12-02 18:35 · narrowed flag: axiom 4's no-sync part is derived (C95)
 
 - **Why:** Brennan, asked "Should I try to derive axiom 4's no-sync rule from space staying 3D?": "Look for it" (18:18);

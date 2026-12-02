@@ -5,7 +5,7 @@ import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt, numpy as np
 from matplotlib.patches import Circle, Wedge
 rings=[  # (inner radius, outer radius, colour, label, items)
- (1.6,4.0,'#2a9d6f','core theorems (Lean)',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','order-free\nslice (C88)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
+ (1.6,4.0,'#2a9d6f','core theorems (Lean)',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','order-free\nslice (C88),\none wall (C96)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
  (4.0,6.0,'#3d7cc9','core results, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','space stretches\nwith clocks; light,\nMercury (C69)','price of energy\n= clock rate (C70)','graphics fluid = NS (C48)','values are\ncomplex (C82)']),
 ]
 outer=[('#e08a1e','borrowed',['two stiffnesses (8, 1/4)','width cost (w² − 1)²','loose coil with\nno own spring','turns are value\nproducts (axiom 6,\nflagged)','cells combine as\na product (axiom 7,\nflagged)','the sizes ħ and G (C53)','masses slow\nclocks alike','long threads\n(axiom 4, flagged)','log reads last\nx entries\n(axiom 5, flagged)']),

@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 7 at 0 (foundation), 22 at 1 (restates), 50 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 55 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 22 at 1 (restates), 50 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 55 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 30 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 31 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 58 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 14 known, 64 known results read through the operation, 8 not found in print, 6 unsure. 44 are bounds. Write-ups: 88 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 64 known results read through the operation, 8 not found in print, 6 unsure. 44 are bounds. Write-ups: 89 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -183,7 +183,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
-| C88 | theorem | 0 | ready | known | Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones (a then x always equals x … | C05 |
+| C88 | theorem | 0 | ready | known | Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones are exactly the operation … | C05 |
+| C96 | theorem | 0 | ready | known | Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does nothing and at most one … | C88, C05 |
 | C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | C01, C02 |
 | C48 | checked result | 2 | ready | reframing, **forced fit** | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
@@ -295,6 +296,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
         C51 [checked result, reframing] Run out and back with no viscosity, a coarse view misses its start by its drops added …   (also uses C50)
         C54 [checked result, reframing, bound] In 3D turbulence (48³, out and back with no viscosity) the 2D squares rule fails: …   (also uses C51)
         C88 [theorem, known] Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free …
+            C96 [theorem, known] Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does …   (also uses C05)
     C07 [theorem, known] The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x …   (also uses C05)
         C16 [theorem, reframing] A dial boost keeps the wave equation free of a cross term exactly when c²·d = −1, and …   (also uses C10)
     C08 [theorem, reframing] On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, …
@@ -656,14 +658,25 @@ A writer of the law's log hides its order and cost: an event's seed composed wit
 
 ### C88 · theorem · known
 
-Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones (a then x always equals x then a) are exactly the operation: the slope must be 1 + k·a with k = m(1) − 1, so the rule is a + b + k·ab, and every element holds the same point −1/k fixed. This covers only the order-free slice; the larger family where order matters sits around it and stays in the theory.
+Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones are exactly the operation (slope 1 + k·a, rule a + b + k·ab, every element fixing −1/k); a nice, known slice, not the whole theory, since full straight-line maps with their own slope and offset compose in an order that matters and stay central.
 
 - **Page:** [6.1.1.30.1-S](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md) A dial to level 2: the operation as the pinched end of an elliptic curve (write-up ready)
 - **Lean:** [`straight_comm_forces_slope`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/lean/Lean_6_1_1_30_1__StraightLines.lean) (Mathlib), [`straight_comm_is_operation`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/lean/Lean_6_1_1_30_1__StraightLines.lean) (Mathlib), `SlopeIntercept.lawMap_fixes_wall`
 - **Checks:** [`topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/checks.py`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/checks.py) (by hand)
-- **Importance 0 (foundation):** Foundation: the line picture read backwards; straight lines plus order-free force the operation. *Hinges on:* Would rise if the order-dependent version (only that chaining two elements gives another element's line) also forces it.
+- **Importance 0 (foundation):** Foundation: the line picture read backwards; straight lines plus order-free force the operation. *Hinges on:* C96 now gives why the slice is order-free; the score stays at foundation.
 - **Uses:** C05
 - **Sources and notes:** Elementary affine geometry: affine maps commute exactly when they share a fixed point (likely folklore). Ours: the Lean proof and reading it as the order-free slice.
+
+### C96 · theorem · known
+
+Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does nothing and at most one element has slope 0, the slope is 1 + k·a and order-freeness follows rather than being assumed; this is why the one-number slice (C88) is order-free, and elements needing more than one number still compose in an order that matters.
+
+- **Page:** [6.1.1.30.1.1-S](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/README.md) One wall forces the operation, with no order-free assumption (write-up ready)
+- **Lean:** [`one_wall_forces_slope`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/lean/Lean_6_1_1_30_1_1__OneWall.lean) (Mathlib), [`one_wall_commutes`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/lean/Lean_6_1_1_30_1_1__OneWall.lean) (Mathlib), [`fixed_point_is_wall`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/lean/Lean_6_1_1_30_1_1__OneWall.lean) (Mathlib), [`many_walls_counterexample`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/lean/Lean_6_1_1_30_1_1__OneWall.lean) (Mathlib)
+- **Checks:** [`topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/checks.py`](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/checks.py) (by hand)
+- **Importance 0 (foundation):** Foundation: why the line picture of the operation is order-free; chaining plus one wall force it.
+- **Uses:** C88, C05
+- **Sources and notes:** Elementary affine geometry: one-parameter subgroups of the affine group of the line are translations or fix one point (likely folklore). Ours: the one-wall form, the Lean proof, and the counterexamples (many walls; slope (-1)^a on whole numbers).
 
 ### C71 · theorem · known · bound
 

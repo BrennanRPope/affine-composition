@@ -107,6 +107,10 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
 
 ## 2. Core theorems (derived and proved in Lean)
 
+Order matters in the theory. The two order-free rows below (C88, C96) describe a nice, known slice, the one-number families; they don't end the theory there, and the core where order matters is as central as they are. Quantum
+mechanics rests on order mattering (Brennan, Dec 2, 18:58): measuring position then momentum is not the same as the
+reverse, so the ordered compositions are where the theory has to carry quantum behaviour.
+
 | What | Claim | Lean | Page |
 |---|---|---|---|
 | Identity 0, commutative and associative (commuting levels) | C01 | `CircleOp.circK_comm`, `circK_assoc`, `circK_zero` | [0.1](../topics/0__trunk/) |
@@ -114,7 +118,8 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
 | One curved dial and one flat one, up to scale | C03 | `circK_weight_zero`, `circK_scale` | 0.1 |
 | The wall −1/k absorbs everything | C04 | `circK_wall`, `no_circInv_at_wall` | 0.1 |
 | Elements are lines y = mx + b; order gap across dials | C05, C06 | `SlopeIntercept.lawMap_comp`, `order_gap_dials` | [0.7](../topics/0__trunk/0_7__slope-intercept/) |
-| **The order-free slice of straight-line maps is the operation** (core result since Dec 2, 14:39, Brennan: "Add it that way"): if every element a acts as a line y = m·x + a and a then x always equals x then a, the slope is 1 + k·a, so the rule is a + b + k·ab and every element holds −1/k fixed. Order matters in the theory: this result assumes the order-free case and says nothing against the larger family where order matters (next row), which stays fully in scope | C88 | `StraightLines.straight_comm_forces_slope`, `straight_comm_is_operation` | [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md) |
+| **The order-free slice of straight-line maps is the operation** (core result since Dec 2, 14:39, Brennan: "Add it that way"): if every element a acts as a line y = m·x + a and a then x always equals x then a, the slope is 1 + k·a, so the rule is a + b + k·ab and every element holds −1/k fixed. Order-free is a nice, known slice of the theory, not all of it (Brennan, Dec 2, 18:56: "it's not everything"): full straight-line maps, each with its own slope and offset, compose in an order that matters, and they stay central (the core where order matters, two rows down; mixed dials; quaternions; frames) | C88 | `StraightLines.straight_comm_forces_slope`, `straight_comm_is_operation` | [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md) |
+| **Why that slice is order-free: one wall forces the operation** (core result since Dec 2, 18:56, Brennan: "Keep both"): over any numbers you can divide, if chaining two one-number elements y = m(a)·x + a gives another element's line, 0 does nothing and at most one element has slope 0, then the slope is 1 + k·a; order-freeness comes out instead of going in. It covers only families where each element is one number; once elements need more (their own slope and offset, mixed dials, matrices), order matters and stays in the theory | C96 | `OneWall.one_wall_forces_slope`, `one_wall_commutes`, `fixed_point_is_wall` | [6.1.1.30.1.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/README.md) |
 | The core where order matters; the half turn on quaternions | (0.4.4) | `CircleOp.LawNonComm.*` | [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) |
 | Velocity addition is the operation | C10 | `Relativity.dop_vel` | see CLAIMS.md |
 | The operation alone gives no arrow of time | C27 | `GrownHelix.undo_comp` | [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/) |
