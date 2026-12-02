@@ -1,0 +1,35 @@
+# Form for the "Research" category in Discussions (the category's slug must be "research" for GitHub to use it).
+# Polymath's research threads, borrowed Dec 1, 2026 (Brennan: "i want to do all of those six patterns").
+title: "[idea] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the place for ideas that aren't finished. A tentative, incomplete or even wrong thought is welcome here,
+        as it was in the Polymath projects: say it as soon as someone else could pick it up from where you are.
+        Settled results go in the repo as pages; this is the workbench. See CONTRIBUTING.md, "Sharing an idea that
+        isn't finished".
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea, in a few plain sentences
+      description: One step of progress is plenty. If it's messy, give the rough plan first.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it touches the repo
+      description: Tree codes, claims (C-numbers) or pages it builds on or would change, if you know them.
+  - type: dropdown
+    id: state
+    attributes:
+      label: How sure are you?
+      options:
+        - A hunch, not tested
+        - Partly checked (a script or a worked example)
+        - I think it's proved, and I'd like it checked
+        - It might already be known, and I'd like help finding where
+    validations:
+      required: true

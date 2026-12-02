@@ -13,6 +13,7 @@ in. The [code of conduct](CODE_OF_CONDUCT.md) applies to every part of the proje
 
 - [Ways to help](#ways-to-help)
 - [How we work](#how-we-work)
+- [Sharing an idea that isn't finished](#sharing-an-idea-that-isnt-finished)
 - [Get set up](#get-set-up)
 - [Design principles](#design-principles)
 - [What every change needs](#what-every-change-needs)
@@ -28,6 +29,12 @@ in. The [code of conduct](CODE_OF_CONDUCT.md) applies to every part of the proje
 - [Getting help](#getting-help)
 
 ## Ways to help
+
+**Where to start.** [docs/OPEN-TASKS.md](docs/OPEN-TASKS.md) lists work you can pick up without knowing the whole
+theory: claims whose every dependency is already proved, claims one step away, and pages with a named gap. The
+[claims map](docs/CLAIMS-MAP.md) shows the same thing as a picture: what rests on what, coloured by how sure it is.
+Both are generated from the claims table, so they are never stale on main. (Borrowed from the PFR and Equational
+Theories projects, whose blueprints and "outstanding tasks" lists let newcomers take a single piece.)
 
 Roughly from smallest to largest:
 
@@ -54,7 +61,8 @@ help with.
 Work is tracked in [GitHub Issues](https://github.com/BrennanRPope/root-composition/issues), one issue per
 piece of work, including each lead on the README's short list.
 
-1. **Pick an issue.** Comment on it to say you're taking it, so two people don't do the same work.
+1. **Pick an issue.** Comment `/claim` on it to say you're taking it, so two people don't do the same work. A small
+   bot marks it `status: running` and assigns it to you; comment `/release` to give it back.
 2. **Open a pull request** that says `Closes #N` in its description. Merging it closes the issue.
 3. **Status labels** show where each open issue stands:
    - `status: backlog`: not started; free to pick up.
@@ -62,6 +70,25 @@ piece of work, including each lead on the README's short list.
    - `status: needs Brennan`: waiting on a decision from the maintainer.
 
 A closed issue is done. If you want to work on something with no issue yet, open one first.
+
+## Sharing an idea that isn't finished
+
+The Polymath projects found that a group thinks best when people share small steps early, and their rules work here
+too (borrowed Dec 1, 2026):
+
+- **Half-baked is welcome.** "It's OK for a mathematical thought to be tentative, incomplete, or even incorrect."
+  Post it in the **Research** category of [Discussions](https://github.com/BrennanRPope/root-composition/discussions)
+  as soon as someone else could pick it up from where you are.
+- **One step at a time.** Each post should be one small piece of progress, said as plainly as you can. If it's messy,
+  give the rough plan first.
+- **Long material goes in the repo.** A worked argument becomes a page (start it as W or O on the tree); the
+  discussion keeps a short summary and a link.
+- **Anyone can sum up.** When a discussion gets long, anyone may post a short "where this stands" summary.
+- **Criticise the argument, not the person.** Be polite and constructive; the [code of conduct](CODE_OF_CONDUCT.md)
+  applies.
+- **Say where an idea came from.** Brennan's own hunches are kept in [docs/INTUITIONS.md](docs/INTUITIONS.md) as part
+  of the story, misses included. A discussion that steers the work is linked from the page it led to, and the
+  people in it are credited there and in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## Get set up
 
@@ -73,6 +100,10 @@ python3 -m pip install -r tools/requirements-checks.txt
 python3 tools/run_checks.py --framework        # expect: 18 of 18 check scripts pass.
 bash lean-library/build.sh                     # needs Lean, see docs/SETUP.md
 ```
+
+**Before you push,** run `python3 tools/precheck.py`. It rebuilds every generated file (the tree, CLAIMS.md, the
+claims map and open tasks, the coverage map) and runs the framework checks, so CI doesn't go red over a file you
+forgot. Add `--lean` if you changed the Lean library, or `--check` to change nothing and only report.
 
 ## Design principles
 

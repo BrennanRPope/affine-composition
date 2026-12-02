@@ -71,6 +71,9 @@ jobs:
       - name: Core claims table resolves (docs/claims.csv names real Lean theorems, checks and tree pages; CLAIMS.md and headlines.csv current)
         run: python tools/claims.py --check
 
+      - name: Claims map and open-task list are current (docs/CLAIMS-MAP.md, docs/claims-map.svg, docs/OPEN-TASKS.md)
+        run: python tools/claims_map.py --check
+
       - name: Coverage map of the law is current (which pieces the worked examples exercise; docs/COVERAGE.md)
         run: python tools/law_coverage.py --check
 
