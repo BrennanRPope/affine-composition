@@ -4,6 +4,9 @@ Read this before proposing any addition, and update it in the same push as any a
 Dec 1, 2026: "a picture of the law that every new thread can refer to. So it doesn't lose track of what's all in the
 law versus what's not in the law").
 
+Every change to the axioms or the core results, with what it fixed and what it broke, is listed newest first in
+[AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md).
+
 **Words (Brennan, Dec 1, 2026, 20:55).** The repo no longer calls the theory "the law": in his words, "It's just a
 little too muddy." It uses two words instead:
 
@@ -283,6 +286,9 @@ weaken where the net is thin. Neither is tested.
 - Nothing is added to the axioms or the core results without Brennan's yes (his rule, Dec 1, 2026, 19:36: after a
   Lean proof, ask "should it be"). In the same push, move the item into section 1, 2 or 3, update the picture, and
   note the date.
+- Every change to the axioms or the core results (added, widened, flagged, unflagged, retired, swapped) also gets an
+  entry on top of [AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md) in the same push: what changed, why, what it fixed, what it
+  broke or put at risk, what it affects, and the commit (Brennan, Dec 2, 2026).
 - New borrowed pieces go in section 4 with one line on how they might be derived.
 - Test against what was observed, not against numbers another theory already inferred from it (Brennan, Dec 2, 2026,
   03:20). Where a page can only compare against a reading made with general relativity (a fitted mass, a calibrated

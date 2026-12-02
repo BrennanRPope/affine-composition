@@ -157,7 +157,8 @@ rule), page 1, and it is open. The number never changes; the mark moves:
   instead of derived. Mark it F in docs/TREE.tsv's `fit` column, add `· **forced fit**` to the tree header, and add a
   `## Forced fit` section (Tuned / Against / Where it broke). Claims use the `forced-fit` column of docs/claims.csv.
   Trying a fit is welcome; labelling it is required (Brennan, Dec 1, 2026). Before proposing any addition to the operation
-  itself, read [docs/AXIOMS.md](docs/AXIOMS.md).
+  itself, read [docs/AXIOMS.md](docs/AXIOMS.md). Any change to the axioms or the core results also adds an entry on top of
+  [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md) in the same push.
 
 These marks replace the old DRAFT label. Nothing on a W or O page is claimed as a discovery unless it is proved, and a
 negative answer is a settled page too (X). Whether a page is S or X is the maintainer's call, so a pull request may

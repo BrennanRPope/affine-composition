@@ -1,0 +1,138 @@
+# Axiom change log: every change to the axioms and the core results
+
+A running list, newest first, of each change to the axioms or the core results: what changed, why, what it fixed and
+what it broke or put at risk. Like commit messages, but for the theory's rules (Brennan, Dec 2, 2026: "now that versions
+aren't every single change... I feel like we do need the finer granularity of a change log"; on the call, "I change the
+rules and I kind of forget what rules I had... how they fixed certain things, and then I broke other things").
+
+[AXIOMS.md](AXIOMS.md) says what the axioms and core results are now; this page says how they got there.
+[CHANGELOG.md](../CHANGELOG.md) groups changes by release; any axiom change means the next release is a minor version.
+
+**Adding an entry.** Every change to the axioms or the core results (added, widened, flagged, unflagged, retired,
+swapped, renamed) gets an entry here in the same push as the change to AXIOMS.md, on top of the list. Fill in each line;
+write "none known yet" rather than leaving one out. Times are UTC. Anything not confirmed from the repo is marked
+*unconfirmed*. Results tested and not added are not entries: they live in AXIOMS.md sections 4 to 6.
+
+---
+
+### 2026-12-02 05:48 · swapped: axiom 6 "values are complex" → flagged axioms 6 and 7; complex values become a core result (C82)
+
+- **Why:** Brennan: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put
+  in place of that axiom the 2 things we found that would make it fall right out."
+- **New axioms:** 6, turns at a cell are multiplications by its values; 7, two cells combine as a product. Both flagged
+  (patches, borrowed until derived).
+- **Fixed:** complex values are no longer assumed. With axioms 1 to 3 the two readings rule out real, quaternion and
+  octonion values, and from complex values come the 1 + 3 dimensions (C47) and quantum's complex amplitudes (C61).
+- **Broke or put at risk:** two flagged patches where there was one. C82 is checked numerically only, not in Lean. The
+  derivation reads axiom 3's "tend to agree" as settling to exact agreement, which is untested (AXIOMS section 5).
+- **Affects:** AXIOMS sections 1, 3, 4; C82, C47, C61; [4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md).
+- **Commit:** `34e7f28`.
+
+### 2026-12-02 05:24 · swapped: axiom 2's bare count of three rulers → flagged axiom 6, values are complex
+
+- **Why:** Brennan: "What about holding complex numbers as an flagged axiom?", then "Make the swap". (Time from
+  AXIOMS.md; commit at 05:27.)
+- **Fixed:** the number of dimensions stopped being a bare count: complex values give the 1 + 3 (0.4.4; C47), and the
+  same axiom carries quantum's complex amplitudes (C61). One assumption now did two jobs.
+- **Broke or put at risk:** four dimensions now rested on a flagged patch. Replaced 24 minutes later (entry above).
+- **Affects:** AXIOMS sections 1 and 4; C47, C61; 4.4.29.31's list of Lovelock's assumptions (C81).
+- **Commit:** `edc588f`.
+
+### 2026-12-02 04:28 · retired: the exponential clock and rulers (C74), kept as a miss
+
+- **Why:** Brennan: "Yes" to "Should I retire the exponential patch?"
+- **What it was:** a flagged borrowed piece listed with the core results (entry of Dec 1 23:48), not an axiom.
+- **Fixed:** removed a piece that failed GW250114's ringing once spin was counted (about 15% low, fading a third too fast
+  at any mass and spin; C79). Frame sync kept fair to relabelling at every order gives general relativity's rulers and a
+  horizon with nothing added (C80).
+- **Broke or put at risk:** lost its distinctive predictions (no horizon, a shadow 4.6% wider, no echoes). Pages that
+  rest on it become results about a retired patch: 4.4.29.23's strong-field part, 4.4.29.26, 4.4.29.28's throat part,
+  C77. C80 itself is not a core result yet; that waits on Brennan.
+- **Affects:** AXIOMS sections 3, 4, 6; C74, C77, C79, C80;
+  [4.4.29.29](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/README.md),
+  [4.4.29.30](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md).
+- **Commit:** `7d915f0`.
+
+### 2026-12-02 01:05 · added, flagged: axiom 5, the log reads its last x entries
+
+- **Why:** Brennan: "Yes please add the read the last x entries as flagged axiom."
+- **Fixed:** with x = 2 (momentum), frame sync rings at light speed as Hulse–Taylor and GW170817 need (4.4.29.23),
+  prices reach Newton's 1/r behind a light-speed front (4.4.29.25), and released particles meet from 18 cells instead
+  of 11 (C78).
+- **Broke or put at risk:** not enough alone: particles still freeze once motion fades (C78). Larger x is open and may
+  bring runaway modes (Ostrogradsky 1850; Dahlquist 1956). One more patch to derive.
+- **Affects:** AXIOMS sections 1, 4, 5; C75, C78;
+  [6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md).
+- **Commit:** `894ce4c`.
+
+### 2026-12-01 23:48 · added, flagged: the exponential clock and rulers, listed with the core results (C74)
+
+- **Why:** Brennan: "Flag." (also: "It fits so well. Because curvature just falls right out of it").
+- **Fixed:** rulers composing like clocks at every order gave the whole jet (the exponential metric) with nothing tuned
+  past the lift, and derived 4.4.29.20's rate × length = 1 rule instead of adding it.
+- **Broke or put at risk:** committed the theory to no horizon, a shadow 4.6% wider and neutron stars about 1% redder.
+  The throat's ringdown came out about 4% low (4.4.29.26), then about 15% low with spin (C79). Retired Dec 2 04:28.
+- **Affects:** AXIOMS sections 3, 4, 5; C74;
+  [4.4.29.23](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_23__whole-jet/README.md) (forced fit).
+- **Commit:** `150cb01`.
+
+### 2026-12-01 23:33 · added: core result, the price of energy at a place is its clock rate (C70)
+
+- **Why:** Brennan: "Add it to core results."
+- **Fixed:** the measured gravitational redshift (Pound and Rebka, GPS) follows from local prices; neighbour-only
+  prices agree as temperature × clock rate (Tolman). The price theorems are in Lean.
+- **Broke or put at risk:** uses the borrowed coupling of energy to clocks.
+- **Affects:** AXIOMS sections 2 and 3; C70;
+  [4.4.29.25](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md).
+- **Commit:** `cbd67bf`.
+
+### 2026-12-01 23:18 · added, flagged: axiom 4, long threads (entanglement)
+
+- **Why:** Brennan: "that particular axiom sounds like a patch", then "Let's add it, but flag it."
+- **Fixed:** without it the axioms stop at Bell's 2 (C71, Lean); with it a pair reaches exactly 2√2 and sends no
+  message (C72), and the gravity results stand (C73).
+- **Broke or put at risk:** chosen to match entanglement, so every use is a forced fit. A version where long threads
+  sync or trade would change the field around a mass by up to 31%, so threads must carry nothing (ruled out, C73).
+- **Affects:** AXIOMS sections 1, 4, 5, 6; C71 to C73;
+  [3.3.3](../topics/3__quantum/3_3_3__entanglement/README.md).
+- **Commit:** `b8be64c` (pushed 23:23).
+
+### 2026-12-01 22:05 · widened: axiom 2, each point's clock becomes a whole frame; core result, space stretches as clocks slow (C69)
+
+- **Why:** asked "Should each point's clock become a whole frame?", Brennan: "Make it a frame".
+- **Fixed:** clocks alone left space flat, so light bent half as much as measured (4.4.29.18, 4.4.29.20). With frames
+  synced at the cheapest fair cost, space stretches as much as clocks slow (γ = 1): light bends 1.751″ at the Sun's
+  edge and Mercury turns 42.98″ a century, nothing tuned, without the rate × length patch.
+- **Broke or put at risk:** the derivation assumes the sync doesn't charge for sliding points around. That is a working
+  assumption, not part of the axiom; in four dimensions it is still borrowed (C81, 4.4.29.31).
+- **Affects:** AXIOMS sections 1, 2, 3, 5; C69;
+  [4.4.29.21](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md).
+- **Commit:** `2b75278`.
+
+### 2026-12-01 20:54 · renamed: "the law" → axioms and core results
+
+- **Why:** Brennan: "I don't want to use the word law anymore... It's just a little too muddy."
+- **Fixed:** clearer words. Axioms are the starting assumptions; core results are the path from them to what we
+  observe; a core result proved in Lean is a core theorem.
+- **Broke or put at risk:** no rule changed. Older pages still say "the law" or "the operation"; Lean names and folders
+  keep "law".
+- **Affects:** wording across the repo; docs/LAW.md became docs/AXIOMS.md in the same commit.
+- **Commit:** `20b9dd0`.
+
+### 2026-12-01 20:08 · added: axioms 2 and 3, local clocks with no shared clock, synced so they tend to agree
+
+- **Why:** Brennan: "let's move it to local uh, local turns. And no shared clocks. But a synchronization process
+  that... tends for them to be shared", then "it tends for them to be the same, not shared."
+- **Fixed:** a rate sync of local clocks makes clocks run slow near a mass and gives a 1/r² pull, tides and PPN β = 1
+  (4.4.29.18). A shared clock was ruled out: it screens the pull to a short range.
+- **Broke or put at risk:** clocks alone leave space flat, so light bends half as much as measured (fixed by the frame
+  widening at 22:05). Whether the sync is a rate sync or a phase sync is left open.
+- **Affects:** AXIOMS sections 1, 2, 5, 6;
+  [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md).
+- **Commit:** `e85863e` (pushed 20:35; it also made docs/LAW.md, the page now called AXIOMS.md).
+
+### 2026-11-25 · start: axiom 1, the operation a ∘ₖ b = a + b + k·ab
+
+- **What:** the operation with its dial k and the lift (slopes multiply) was the whole theory at the first public
+  release, v0.1.0. It is unchanged since; the quaternion and matrix levels were always inside it (0.4.4).
+- **Commit:** *unconfirmed* (before this repo's history; released as v0.1.0, DOI 10.5281/zenodo.24539305).
