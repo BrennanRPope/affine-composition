@@ -844,6 +844,7 @@ Folder: [topics/9__reviews/](topics/9__reviews/).
 | [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md) | Axiom change log: every change to the axioms and core results, newest first, with why, what it fixed and what it broke |
 | [docs/CLAIMS-MAP.md](docs/CLAIMS-MAP.md) | The claims map: every core claim as a box coloured by state, with lines to the claims that use it; made by `tools/claims_map.py`, which also writes [docs/OPEN-TASKS.md](docs/OPEN-TASKS.md), the work a newcomer can pick up |
 | [docs/COVERAGE.md](docs/COVERAGE.md) | Coverage map of the operation: which pieces of the operation the worked examples (gallery 0.5, jet solver 7.2.9, teachers' note) exercise, traced as they run, with a heat map, a CSV and the gaps; made by `tools/law_coverage.py` |
+| [docs/JOURNEY-GALLERY.md](docs/JOURNEY-GALLERY.md) | Journey gallery: the pictures in the repo that no page shows (earlier rounds, redrawn figures, pictures for built HTML pages), grouped by page in rough order of the work, one caption each; nothing moved or deleted |
 | [topics/6__big-problems/6_5_2__flt-tracking/lean/](topics/6__big-problems/6_5_2__flt-tracking/lean/) | FLT leads checked in Lean with Mathlib (part of 6.5.2) |
 | [topics/8__applied/8_2__biology/LEAN-HANDOFF.md](topics/8__applied/8_2__biology/LEAN-HANDOFF.md) | Biology Lean handoff notes (history: all 11 files are now in the library) |
 | [topics/9__reviews/9_4_1__names-review/THEORY-NAME.md](topics/9__reviews/9_4_1__names-review/THEORY-NAME.md) | Theory name: Root Composition Theory, built on Fused Hyperoperation Algebra |

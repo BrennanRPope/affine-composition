@@ -829,6 +829,11 @@ Bell at the heart and the cosine derived.**
 
 ## Not yet tested
 
+- **"I think we need a way for the tangles to gain and lose threads as they move"**, Dec 2, 2026, 20:04. A hunch, not
+  yet tested. It came right after the wound-turn test
+  ([4.4.29.33.3.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_3__old-and-new/4_4_29_33_3_1__wound-turn/README.md)),
+  which showed that warm kept turns get past the 12-cell freeze but always meet, so nothing lasts. *(guess)* A tangle
+  that can take on and shed threads might keep going where a fixed one runs into its partner.
 - **Gravity is quantum, with a small-scale mechanism; there may be "another level below quantum"**, Dec 1 call (background
   to the hunt above).
 - **Gravity has "no loop", so charge isn't quantized**, Dec 1 call (clue 5 of the hunt).
