@@ -15,6 +15,19 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-02 14:39 · added: core theorem "the order-free slice of straight-line maps is the operation" (C88)
+
+- **Why:** Brennan, asked whether the new Lean proof goes into the core results: "Add it". Then, "Order does matter
+  though", and to the wording "the order-free part of the straight-line maps is a + b + k·ab": "Add it that way". Also:
+  "I'm not wanting to only study systems where order matters."
+- **Fixed:** the operation is no longer only chosen: among straight-line maps y = m·x + a it is forced, as the
+  order-free slice, all holding −1/k fixed (Lean, `straight_comm_forces_slope`, `straight_comm_is_operation`).
+- **Broke or put at risk:** nothing known yet. The result assumes order doesn't matter; it narrows nothing, and systems
+  where order matters stay fully in the theory. A version without that assumption (only that chaining two elements
+  gives another element's line) is being proved next and may replace this entry, on Brennan's word.
+- **Affects:** AXIOMS section 2; C88 (uses C05); [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md).
+- **Commit:** this push (see `git log -- docs/AXIOM-CHANGELOG.md`).
+
 ### 2026-12-02 05:48 · swapped: axiom 6 "values are complex" → flagged axioms 6 and 7; complex values become a core result (C82)
 
 - **Why:** Brennan: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put

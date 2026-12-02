@@ -109,6 +109,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
 | One curved dial and one flat one, up to scale | C03 | `circK_weight_zero`, `circK_scale` | 0.1 |
 | The wall −1/k absorbs everything | C04 | `circK_wall`, `no_circInv_at_wall` | 0.1 |
 | Elements are lines y = mx + b; order gap across dials | C05, C06 | `SlopeIntercept.lawMap_comp`, `order_gap_dials` | [0.7](../topics/0__trunk/0_7__slope-intercept/) |
+| **The order-free slice of straight-line maps is the operation** (core result since Dec 2, 14:39, Brennan: "Add it that way"): if every element a acts as a line y = m·x + a and a then x always equals x then a, the slope is 1 + k·a, so the rule is a + b + k·ab and every element holds −1/k fixed. Order matters in the theory: this result assumes the order-free case and says nothing against the larger family where order matters (next row), which stays fully in scope | C88 | `StraightLines.straight_comm_forces_slope`, `straight_comm_is_operation` | [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md) |
 | The core where order matters; the half turn on quaternions | (0.4.4) | `CircleOp.LawNonComm.*` | [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) |
 | Velocity addition is the operation | C10 | `Relativity.dop_vel` | see CLAIMS.md |
 | The operation alone gives no arrow of time | C27 | `GrownHelix.undo_comp` | [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/) |
