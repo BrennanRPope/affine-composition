@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the law stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between them: … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as a law equation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 6 at 0 (foundation), 22 at 1 (restates), 42 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 46 scores hinge on open work; each says how in its entry below.
+By importance: 6 at 0 (foundation), 22 at 1 (restates), 43 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 47 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 29 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 50 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 51 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 13 known, 57 known results read through the operation, 8 not found in print, 5 unsure. 37 are bounds. Write-ups: 79 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 13 known, 58 known results read through the operation, 8 not found in print, 5 unsure. 38 are bounds. Write-ups: 80 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -159,6 +159,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C84 | checked result | 2 | ready | reframing | The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY … | C82 |
 | C85 | checked result | 1 | ready | reframing, bound, **forced fit** | The cubic cell grid does not give quark colour: straight held-quark strands run cheapest along a grid axis, where the … | C83 |
 | C86 | checked result | 2 | ready | reframing, bound, **forced fit** | Freeing the clocks' sizes gives particles no width from the axioms: with the sync cost alone the net is linear and … | C84 |
+| C87 | checked result | 2 | ready | reframing, bound | The slope's own size \|1 + k·a\|² gives the size-holding cost its shape near size 1 (the stretch cost (ln\|m\|²)², fair to … | C86, C70 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of law steps, so information is never lost away from the wall, entropy … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -325,6 +326,7 @@ C01 [theorem, known] The law a ∘ₖ b = a + b + k·ab is commutative and assoc
             C85 [checked result, reframing, bound] The cubic cell grid does not give quark colour: straight held-quark strands run cheapest …
         C84 [checked result, reframing] The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, …
             C86 [checked result, reframing, bound] Freeing the clocks' sizes gives particles no width from the axioms: with the sync cost …
+                C87 [checked result, reframing, bound] The slope's own size |1 + k·a|² gives the size-holding cost its shape near size 1 (the …   (also uses C70)
 ```
 
 **Not hanging off the operation.** These are in the repo, but they don't use the operation, so the operation doesn't explain them. They are the first place to ask whether a row belongs here:
@@ -1128,10 +1130,20 @@ Freeing the clocks' sizes gives particles no width from the axioms: with the syn
 
 - **Page:** [4.4.29.33.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_1__free-sizes/README.md) Free clock sizes: the axioms' own costs give particles no width (sizes free with the sync cost never settle; costs fair to every multiplication keep sizes uniform); a borrowed size-holding cost gives cores of radius 1.51/√λ, set by its knob, and near the critical point kept turns crowd instead of widening (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_1__free-sizes/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_1__free-sizes/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: particle width is a borrowed piece, set by a knob, not something the clock net makes). *Hinges on:* Rises if the size-holding cost's knob is derived, for instance from the slope's own size |1 + k·a|².
+- **Importance 2 (unifies):** Base 2 (a sharp edge: particle width is a borrowed piece, set by a knob, not something the clock net makes). *Hinges on:* Rises if the size-holding cost's knob is derived. The slope's own size |1 + k·a|² gives its shape near size 1 but not its knob (C87).
 - **Forced fit:** Tuned: the size-holding cost's shape (|ψ|² − 1)² and knob λ. Against: the axioms' own costs and the healing-length law. Where it broke: the width is the knob's (1.51/√λ), and near the critical point turns crowd instead of widening.
 - **Uses:** C84
 - **Sources and notes:** Linear fields never thermalise (textbook); Ginzburg and Landau 1950, Abrikosov 1957 (vortex core, healing length); Kleinert 1989 (lattice Ginzburg–Landau in the 3D XY class). Ours: these axioms give no width without the borrowed size-holding cost.
+
+### C87 · checked result · reframing · bound
+
+The slope's own size |1 + k·a|² gives the size-holding cost its shape near size 1 (the stretch cost (ln|m|²)², fair to multiplying slopes) but not its knob: a slope applied every tick lasts only at size 1 (knob infinite, cores under a cell), the dial k scales out, and if the size is the clock's rate a knob would make gravity fade within half a particle's width, so particle width stays borrowed.
+
+- **Page:** [4.4.29.33.2-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_2__size-knob/README.md) The size knob from the slope's own size: \|1 + k·a\|² gives the size-holding cost its shape near size 1 but not its knob (a lasting clock makes it infinite, the dial scales out, and read as the clock's rate it would cut gravity's reach to half a particle's width) (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_2__size-knob/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_2__size-knob/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: if the slope's size is the clock's rate, a particle's width and gravity's reach would share one knob, and gravity's reach forbids it). *Hinges on:* Rises if a reading of the operation fixes the knob while leaving the rate field free, for instance a separate field.
+- **Uses:** C86, C70
+- **Sources and notes:** Yukawa 1935 (on-site spring screens); Ginzburg and Landau 1950; Kapner et al. 2007 (inverse square to 56 μm). Ours: the three readings of the slope's size and the tie between core width and gravity's reach.
 
 ### C72 · checked result · reframing
 

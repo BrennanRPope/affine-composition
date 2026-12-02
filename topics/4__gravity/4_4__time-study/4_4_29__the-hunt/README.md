@@ -547,7 +547,9 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **06:25 (Dec 2).** Brennan, 05:52: "start over completely fresh" ([4.4.29.33](4_4_29_33__critical-point/README.md)). The clock net built only from the current axioms (unit complex clocks, 3D grid, cost 1 − cos, lossless x = 2) is the 3D XY model; it settles by itself (rate and turn temperatures agree within 5%) and its flow has one fixed point near temperature 2.23 (known 2.2017). Wide correlations there; particle cores stay one cell (unit clocks); nothing yet puts the net at that setting (C84).
 
-**08:20 (Dec 2).** Brennan, 07:53: "Yes" to letting each clock's size move ([4.4.29.33.1](4_4_29_33__critical-point/4_4_29_33_1__free-sizes/README.md), forced fit). No width from the axioms: the sync cost alone with free sizes is linear and never settles; costs fair to every shared multiplication keep sizes uniform around a kept turn. The borrowed (w² − 1)² cost gives cores of radius 1.51/√λ, the knob's; near the critical point (now about 1.1) kept turns touch most cells instead of widening (C86).
+**14:20 (Dec 2).** Brennan, 13:53: "Yes" to letting each clock's size move ([4.4.29.33.1](4_4_29_33__critical-point/4_4_29_33_1__free-sizes/README.md), forced fit). No width from the axioms: the sync cost alone with free sizes is linear and never settles; costs fair to every shared multiplication keep sizes uniform around a kept turn. The borrowed (w² − 1)² cost gives cores of radius 1.51/√λ, the knob's; near the critical point (now about 1.1) kept turns touch most cells instead of widening (C86).
+
+**14:45 (Dec 2).** Brennan, 14:24 UTC: "Try it" on getting the size knob from the slope's own size ([4.4.29.33.2](4_4_29_33__critical-point/4_4_29_33_2__size-knob/README.md)). Shape yes, knob no: a slope applied every tick lasts only at size 1 (knob infinite); the stretch cost (ln|m|²)² matches the borrowed shape near 1 but leaves the knob free, and k scales out; read as the clock's rate (gravity's lift reading), a knob would make gravity fade within half a particle's width, which inverse-square tests rule out by about 10¹⁰ (C87).
 
 ## 5. Tests to run
 

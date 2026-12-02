@@ -8,7 +8,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
 - **40 columns** in the map: 11 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (83 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 66 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **Claims (84 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 67 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the axioms down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (66):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (67):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the law is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is in its …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -86,6 +86,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C84 (branch 4): The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the …
 - C85 (branch 4): The cubic cell grid does not give quark colour: straight held-quark strands run cheapest along a grid axis, …
 - C86 (branch 4): Freeing the clocks' sizes gives particles no width from the axioms: with the sync cost alone the net is …
+- C87 (branch 4): The slope's own size |1 + k·a|² gives the size-holding cost its shape near size 1 (the stretch cost …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -244,6 +245,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C84 | beyond the core pieces | (none) |
 | C85 | beyond the core pieces | (none) |
 | C86 | beyond the core pieces | (none) |
+| C87 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 

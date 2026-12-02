@@ -152,7 +152,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   commutes with one coil and anticommutes with the other; or a coil spring's stretch from its wire's twist (4.4.29.16).
 - **The width cost's shape (w² − 1)².** Standard Ginzburg–Landau choice. The only piece found that gives a particle
   core a width, and its knob sets it (radius 1.51/√λ; the axioms' own costs give none, 4.4.29.33.1, C86).
-  *Might come from:* the lift's own size |1 + k·a|², untested.
+  The lift's own size |1 + k·a|² gives the shape near size 1 (the stretch cost (ln|m|²)², fair to multiplying
+  slopes) but not the knob; read as the clock's rate it forbids one, since gravity would fade within half a particle's
+  width (4.4.29.33.2, C87).
 - **A loose coil with no spring of its own** (needed for a long-range 1/r² pull, 4.4.29.16). The held electron's
   loose coil has one (λ = 1/4), so its pull is screened. *Might come from:* a separate, massless mode of the rope
   (untested).
