@@ -38,7 +38,8 @@ What remains is a reading, not a choice of numbers: **the update reads as few pa
 exactly. Two tensions are now in plain view. Lossy runs (μ < 1), which helped particles move off the grain (6.2.9.3.1)
 and anneal kept turns (C78), carry a time direction, so they are forced fits by this test. And axiom 7's derivation
 reads axiom 3 as settling to exact agreement (AXIOMS.md, axiom 7), which a lossless update never does; with no time
-direction, "tend to agree" has to mean "pulled toward", not "settles at". No axiom is changed.
+direction, "tend to agree" has to mean "pulled toward", not "settles at". On Brennan's yes (Dec 3, 22:05, "Yes,
+reword them"), axiom 5's note on [AXIOMS.md](../../../../../../docs/AXIOMS.md) now rests on "fewest entries"; its flag stands.
 
 ## Assumptions
 

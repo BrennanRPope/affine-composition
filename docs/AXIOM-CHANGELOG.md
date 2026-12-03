@@ -15,6 +15,26 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 22:05 · readings added, still flagged: axiom 5 rests on "fewest entries", axiom 6 on "value used once"
+
+- **Why:** asked whether axioms 5 and 6 should rest on their new readings, as axiom 7 now does, Brennan: "Yes, reword
+  them" (22:05).
+- **Fixed:** axiom 5's window and memory dial were picked because results needed them. Now, with no time direction
+  (C35), one entry can't hold a sync pull and two entries force μ = 1 (C113, Lean), so "the update reads as few past
+  entries as it can" gives x = 2 and μ = 1. Axiom 6 had no reason beyond the derivation of complex values needing it.
+  Now, axiom 7's reading (built by the operation itself) plus "a turn uses the value once" gives multiplication by
+  values on both sides, on any ring (C112, Lean), and rules out the split rung's quarter swap.
+- **Broke or put at risk:** neither flag comes off: "fewest entries" and "used once" are choices. Axiom 5's reading puts
+  every lossy run (μ < 1) on the wrong side of no time direction, including the small loss that got particles moving
+  (6.2.9.3.1) and the annealing runs (C78); and a lossless update never settles, against the derivation's reading of
+  axiom 3 as settling to exact agreement (AXIOMS.md, axiom 7). Axiom 6's reading leans on axiom 7's, so the two now
+  stand or fall together. The cube v ∘ (v ∘ v) shows "built by the operation" alone isn't enough.
+- **Pages and claims:** AXIOMS.md (axioms 5 and 6 notes), docs/axioms/axioms_map.py and its picture, 4.4.29.32.1.1
+  (C112), 6.2.9.3.1.1 (C113).
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-03 21:23 · reading swapped, still flagged: axiom 7 now rests on "built by the operation itself"
 
 - **Why:** asked whether axiom 7's note should rest on "the joint is built from a cell's entries and numbers by the

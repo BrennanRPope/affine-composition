@@ -79,12 +79,22 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   own: the momentum test still freezes once motion fades (C78). Chosen because the results needed it, not derived, so
   every use is a forced fit ([6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md)).
   What x = 3 or more would add is open and untested (section 5).
+  *Now rests on one reading (Dec 3, 22:05, Brennan: "Yes, reword them"):* **the update reads as few past entries as it
+  can.** With no time direction (C35, Lean), one entry can't hold a sync pull (only no pull or a flip) and two entries
+  can only with no loss, μ = 1; so with the reading, x = 2 exactly and μ = 1 ([6.2.9.3.1.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md),
+  C113, Lean). Still flagged: "fewest entries" is a choice. The cost: lossy runs (μ < 1) carry a time direction, and
+  a lossless update rings and never settles.
 - **Axiom 6, turns at a cell are multiplications by its values (flagged: a patch, unproven until derived).** Added
   Dec 2, 2026, 05:48, on Brennan's word, replacing the earlier axiom 6 ("values are complex", 05:24 to 05:48). His
   words: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place
   of that axiom the 2 things we found that would make it fall right out." The rule: **the ways a cell's value can turn
   are multiplication by values of the same kind.** It is one of the two readings the derivation of complex values
   needed ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md)).
+  *Now rests on one reading (Dec 3, 22:05, Brennan: "Yes, reword them"):* **a turn is built from the cell's value by
+  the operation itself (axiom 7's reading) and uses the value once.** Then a turn multiplies the value's slope by values
+  on the left and right, on any ring ([4.4.29.32.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md),
+  C112, Lean), and the split rung's quarter swap, which showed the bare laws fall short, can't be built. Still flagged:
+  "used once" is a choice; the cube v ∘ (v ∘ v) is built by the operation, keeps it, and is no multiplication.
 - **Axiom 7, two cells combine as a product (flagged: a patch, unproven until derived).** Added with axiom 6, same
   words. The rule: **the joint values of two cells are the product of their values (the real tensor product).** The
   other reading. *What axioms 6 and 7 pay for together:* with axioms 1 to 3 they pick complex values over real,
