@@ -1,0 +1,10 @@
+PASS A1 lossless write reads back: mu = 1, 32 clocks, 1000 steps there and back, worst error 6.5e-13
+PASS A2 lossy write reads back exactly: mu = 9/10, 12 cells, exact fractions, 40 steps there and back: the start returns exactly
+PASS A3 mu = 0 erases: mu = 0 (x = 1, plain sync): two pasts 1 apart in every cell write the same next
+PASS A4 the backward film is a write with dial 1/mu: read-back at mu = 0.8 equals an axiom-5 write with memory dial 1.25 and pull x 1.25
+PASS A5 each step squeezes the record by mu per clock: ln|det| of the 64x64 step = 32 ln mu for mu = 1, 0.9, 0.5 with the sine sync pull (worst miss 1.4e-14)
+PASS A6 read-back cost in bits = steps x clocks x log2(1/mu): mu 1.0: 0 bits after 10; mu 1.0: 0 bits after 40; mu 0.95: 24 bits after 10; mu 0.95: 95 bits after 40; mu 0.9: 49 bits after 10; mu 0.9: 195 bits after 40
+PASS A7 from a calm start a lossy log gets harder to read back the longer it runs; a lossless one doesn't: error 1e-12 in the present: mu = 1 reads back to 3e-11 after 25 steps and 1e-10 after 100; mu = 0.9 to 1e-10 and 4e-07
+PASS A8 a lossless scrambled net is hard to read back too, the same both ways: mu = 1, random turns: error 1e-12 in the present reads back to 3e-11 after 25 steps and 7e-07 after 100 (by A4 the backward film at mu = 1 is the same write, so the past is as hard as the future)
+
+8 of 8 checks pass

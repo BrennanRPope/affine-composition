@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520" font-family="Helvetica, Arial, sans-serif">
+<rect width="1500" height="520" fill="white"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<text x="250" y="40" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">1. Keep only the last two entries, lose nothing</text>
+<text x="250" y="64" font-size="14" fill="#888888" text-anchor="middle" font-weight="normal">axiom 5: next = cur + μ·(cur − prev) + pull(cur)</text>
+<rect x="40" y="110" width="58" height="46" rx="6" fill="#1f6fb4" fill-opacity="0.15" stroke="#1f6fb4"/>
+<text x="69.0" y="138.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">L0</text>
+<rect x="112" y="110" width="58" height="46" rx="6" fill="#1f6fb4" fill-opacity="0.15" stroke="#1f6fb4"/>
+<text x="141.0" y="138.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">L1</text>
+<rect x="184" y="110" width="58" height="46" rx="6" fill="#1f6fb4" fill-opacity="0.15" stroke="#1f6fb4"/>
+<text x="213.0" y="138.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">L2</text>
+<rect x="256" y="110" width="58" height="46" rx="6" fill="#1f6fb4" fill-opacity="0.15" stroke="#1f6fb4"/>
+<text x="285.0" y="138.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">L3</text>
+<rect x="328" y="110" width="58" height="46" rx="6" fill="#2e8b57" fill-opacity="0.45" stroke="#2e8b57"/>
+<text x="357.0" y="138.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">L4</text>
+<rect x="400" y="110" width="58" height="46" rx="6" fill="#2e8b57" fill-opacity="0.45" stroke="#2e8b57"/>
+<text x="429.0" y="138.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">L5</text>
+<path d="M429,168 C410,205 304,205 285,168" fill="none" stroke="#2e8b57" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M357,168 C338,205 232,205 213,168" fill="none" stroke="#2e8b57" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M285,168 C266,205 160,205 141,168" fill="none" stroke="#2e8b57" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M213,168 C194,205 88,205 69,168" fill="none" stroke="#2e8b57" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="250" y="232" font-size="14" fill="#2e8b57" text-anchor="middle" font-weight="normal">μ ≠ 0: the last two fix the one before, and so on back:</text>
+<text x="250" y="252" font-size="14" fill="#2e8b57" text-anchor="middle" font-weight="normal">an overwriting store keeps what an append-only log keeps</text>
+<rect x="60" y="300" width="120" height="40" rx="6" fill="#e07b00" fill-opacity="0.2" stroke="#e07b00"/>
+<text x="120.0" y="325.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">past A</text>
+<rect x="60" y="370" width="120" height="40" rx="6" fill="#e07b00" fill-opacity="0.2" stroke="#e07b00"/>
+<text x="120.0" y="395.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">past B</text>
+<rect x="330" y="335" width="120" height="40" rx="6" fill="#e07b00" fill-opacity="0.45" stroke="#e07b00"/>
+<text x="390.0" y="360.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">same next</text>
+<line x1="182" y1="320" x2="326" y2="350" stroke="#e07b00" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="182" y1="390" x2="326" y2="360" stroke="#e07b00" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="250" y="445" font-size="14" fill="#e07b00" text-anchor="middle" font-weight="normal">μ = 0 (plain sync, x = 1) is the wall:</text>
+<text x="250" y="465" font-size="14" fill="#e07b00" text-anchor="middle" font-weight="normal">two pasts write one next, and the record is lost</text>
+<text x="770.0" y="40" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">2. How hard the past is to read back</text>
+<text x="770.0" y="64" font-size="14" fill="#888888" text-anchor="middle" font-weight="normal">32 clocks; every step squeezes the record by μ per clock</text>
+<line x1="590" y1="420" x2="950" y2="420" stroke="#222222"/>
+<line x1="590" y1="420" x2="590" y2="120" stroke="#222222"/>
+<line x1="590.0" y1="420" x2="590.0" y2="425" stroke="#222222"/>
+<text x="590.0" y="442" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">0</text>
+<line x1="680.0" y1="420" x2="680.0" y2="425" stroke="#222222"/>
+<text x="680.0" y="442" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">10</text>
+<line x1="770.0" y1="420" x2="770.0" y2="425" stroke="#222222"/>
+<text x="770.0" y="442" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">20</text>
+<line x1="860.0" y1="420" x2="860.0" y2="425" stroke="#222222"/>
+<text x="860.0" y="442" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">30</text>
+<line x1="950.0" y1="420" x2="950.0" y2="425" stroke="#222222"/>
+<text x="950.0" y="442" font-size="13" fill="#222222" text-anchor="middle" font-weight="normal">40</text>
+<line x1="585" y1="420.0" x2="590" y2="420.0" stroke="#222222"/>
+<text x="581" y="424.0" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">0</text>
+<line x1="585" y1="345.0" x2="590" y2="345.0" stroke="#222222"/>
+<text x="581" y="349.0" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">50</text>
+<line x1="585" y1="270.0" x2="590" y2="270.0" stroke="#222222"/>
+<text x="581" y="274.0" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">100</text>
+<line x1="585" y1="195.0" x2="590" y2="195.0" stroke="#222222"/>
+<text x="581" y="199.0" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">150</text>
+<line x1="585" y1="120.0" x2="590" y2="120.0" stroke="#222222"/>
+<text x="581" y="124.0" font-size="13" fill="#222222" text-anchor="end" font-weight="normal">200</text>
+<text x="770.0" y="466" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">steps written</text>
+<text x="542" y="270.0" font-size="14" fill="#222222" text-anchor="middle" transform="rotate(-90 542 270.0)">bits to undo the squeeze</text>
+<polyline points="590.0,420.0 599.0,412.7 608.0,405.4 617.0,398.1 626.0,390.8 635.0,383.5 644.0,376.2 653.0,368.9 662.0,361.6 671.0,354.3 680.0,347.0 689.0,339.7 698.0,332.4 707.0,325.2 716.0,317.9 725.0,310.6 734.0,303.3 743.0,296.0 752.0,288.7 761.0,281.4 770.0,274.1 779.0,266.8 788.0,259.5 797.0,252.2 806.0,244.9 815.0,237.6 824.0,230.3 833.0,223.0 842.0,215.7 851.0,208.4 860.0,201.1 869.0,193.8 878.0,186.5 887.0,179.2 896.0,171.9 905.0,164.6 914.0,157.3 923.0,150.0 932.0,142.7 941.0,135.5 950.0,128.2" fill="none" stroke="#b0308a" stroke-width="2.5"/>
+<text x="958" y="133.15406058550388" font-size="14" fill="#b0308a" text-anchor="start" font-weight="normal">μ = 0.9</text>
+<polyline points="590.0,420.0 599.0,416.4 608.0,412.9 617.0,409.3 626.0,405.8 635.0,402.2 644.0,398.7 653.0,395.1 662.0,391.6 671.0,388.0 680.0,384.5 689.0,380.9 698.0,377.4 707.0,373.8 716.0,370.3 725.0,366.7 734.0,363.2 743.0,359.6 752.0,356.1 761.0,352.5 770.0,349.0 779.0,345.4 788.0,341.9 797.0,338.3 806.0,334.8 815.0,331.2 824.0,327.6 833.0,324.1 842.0,320.5 851.0,317.0 860.0,313.4 869.0,309.9 878.0,306.3 887.0,302.8 896.0,299.2 905.0,295.7 914.0,292.1 923.0,288.6 932.0,285.0 941.0,281.5 950.0,277.9" fill="none" stroke="#1f6fb4" stroke-width="2.5"/>
+<text x="958" y="282.9188836279486" font-size="14" fill="#1f6fb4" text-anchor="start" font-weight="normal">μ = 0.95</text>
+<polyline points="590.0,420.0 599.0,420.0 608.0,420.0 617.0,420.0 626.0,420.0 635.0,420.0 644.0,420.0 653.0,420.0 662.0,420.0 671.0,420.0 680.0,420.0 689.0,420.0 698.0,420.0 707.0,420.0 716.0,420.0 725.0,420.0 734.0,420.0 743.0,420.0 752.0,420.0 761.0,420.0 770.0,420.0 779.0,420.0 788.0,420.0 797.0,420.0 806.0,420.0 815.0,420.0 824.0,420.0 833.0,420.0 842.0,420.0 851.0,420.0 860.0,420.0 869.0,420.0 878.0,420.0 887.0,420.0 896.0,420.0 905.0,420.0 914.0,420.0 923.0,420.0 932.0,420.0 941.0,420.0 950.0,420.0" fill="none" stroke="#2e8b57" stroke-width="2.5"/>
+<text x="958" y="425.0" font-size="14" fill="#2e8b57" text-anchor="start" font-weight="normal">μ = 1</text>
+<text x="770.0" y="470" font-size="14" fill="#888888" text-anchor="middle" font-weight="normal">μ = 1 (no loss): nothing grows; μ &lt; 1: ln(1/μ) more per clock per step</text>
+<text x="1240" y="40" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">3. Run the film backward</text>
+<text x="1240" y="64" font-size="14" fill="#888888" text-anchor="middle" font-weight="normal">reading back is itself an axiom-5 write</text>
+<rect x="1060" y="120" width="150" height="50" rx="6" fill="#b0308a" fill-opacity="0.2" stroke="#b0308a"/>
+<text x="1135.0" y="150.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">dial μ &lt; 1</text>
+<rect x="1270" y="120" width="150" height="50" rx="6" fill="#1f6fb4" fill-opacity="0.2" stroke="#1f6fb4"/>
+<text x="1345.0" y="150.0" font-size="14" fill="#222222" text-anchor="middle" font-weight="normal">dial 1/μ &gt; 1</text>
+<line x1="1060" y1="200" x2="1210" y2="200" stroke="#b0308a" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="1420" y1="240" x2="1270" y2="240" stroke="#1f6fb4" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="1135" y="225" font-size="14" fill="#b0308a" text-anchor="middle" font-weight="normal">squeezes</text>
+<text x="1345" y="265" font-size="14" fill="#1f6fb4" text-anchor="middle" font-weight="normal">stretches</text>
+<text x="1240" y="320" font-size="15" fill="#222222" text-anchor="middle" font-weight="normal">Same rule, either way: which side</text>
+<text x="1240" y="342" font-size="15" fill="#222222" text-anchor="middle" font-weight="normal">has μ &lt; 1 is one bit the axioms</text>
+<text x="1240" y="364" font-size="15" fill="#222222" text-anchor="middle" font-weight="normal">don't set (as 4.4.20 found).</text>
+<text x="1240" y="410" font-size="15" fill="#e07b00" text-anchor="middle" font-weight="normal">So C25's arrow is the memory dial's</text>
+<text x="1240" y="432" font-size="15" fill="#e07b00" text-anchor="middle" font-weight="normal">side of 1: moved, not derived.</text>
+</svg>
