@@ -5,6 +5,8 @@
 > **Update, Dec 2, 2026, 19:36.** The rule this page proposes was added as flagged axiom 4 (Dec 1, 23:18) and has since
 > been retired: its no-sync part follows from 3D space and one light cone ([3.3.3.1](3_3_3_1__no-sync-threads/README.md),
 > C95), and its other two parts from flagged axioms 6 and 7 ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98).
+> Whether axiom 7's product is forced by the operation is asked in [3.3.3.3](3_3_3_3__product-forced/README.md) (Dec 3,
+> C108): it is, for finite cells, given linearity and no order between cells.
 > The page below is kept as written on Dec 1. The axioms as they stand are on [docs/AXIOMS.md](../../../docs/AXIOMS.md).
 
 Brennan, Dec 1, 2026, 22:47: "one thing we haven't really looked at that I want to investigate in detail is

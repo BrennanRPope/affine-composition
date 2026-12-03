@@ -267,7 +267,7 @@ ins.set_xlim(-1.6, 1.6)
 ins.set_ylim(-1.6, 1.6)
 ins.set_aspect("equal")
 ins.axis("off")
-b5.text(0.97, 0.03, "amplitudes: partly\nborrowed (axioms 6, 7)", transform=b5.transAxes, fontsize=7.6,
+b5.text(0.97, 0.03, "amplitudes: partly\nunproven (axioms 6, 7)", transform=b5.transAxes, fontsize=7.6,
         va="bottom", ha="right", color=GREY)
 # 6. the wall as a horizon (left middle)
 b6 = box(0.02, 0.33, 0.28, 0.24, "6. the wall is a horizon",

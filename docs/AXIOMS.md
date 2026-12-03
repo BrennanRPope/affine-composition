@@ -92,6 +92,13 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   1 + 3 (2×2 Hermitian values have determinant t² − x² − y² − z² and the operation's wall on them is the light cone;
   [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) G3, G4; C47) and quantum's complex amplitudes (C61). The
   derivation also reads axiom 3's "tend to agree" as settling to exact agreement of neighbouring quarter turns (section 5).
+  *Now rests on one reading (Dec 3):* for finite cells, the product follows once **a cell's place in the joint doesn't
+  depend on the dial**. That reading is the same as the placement adding (C105's piece). No order between cells follows
+  from local frames: B can't see A's re-zeros, which needs clock and rulers together (axioms 2 and 6). The wall staying a
+  wall rules out the side-by-side joint, and sync picks the complex half (C82). Still flagged: the dial reading is not
+  derived, and it fails for infinite cells
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108, checked, algebra in
+  Lean; [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
   and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged); turns at a cell are multiplications by its values (axiom 6, flagged); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
@@ -176,7 +183,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   replacing "values are complex"). *Might come from:* axiom 7 from the log having neighbours, not places, so a pair's
   record is the joint record of its two cells (this was axiom 4's thread; since axiom 4 is now derived from axiom 7,
   C98, that route would be circular, and axiom 7 needs a reason of its own); axiom 6 from the lift, 1 + k(a∘b) = (1 + ka)(1 + kb),
-  which already makes each step a multiplication. Neither is derived yet.
+  which already makes each step a multiplication. Neither is derived yet. Axiom 7's own reason, Dec 3: for finite cells
+  it narrows to one reading, the joint doesn't depend on the dial (3.3.3.3, C108); a size rule (Jodeit–Lam 1969) might
+  force that reading for real cells, untested.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).

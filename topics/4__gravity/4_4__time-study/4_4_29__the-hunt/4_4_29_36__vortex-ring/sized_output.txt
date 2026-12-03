@@ -1,0 +1,10 @@
+phase p=0.0  R= 8: ring still there at t = 30; radius 13.25 at t = 30 (smallest 8.00); travelled 0.3 cells (0.011 per unit time); all pierced faces at the end 111116; smallest size 1.00
+path  p=0.0  R= 8: ring gone at t = 70; radius 12.96 at t = 67.5 (smallest 6.35); travelled 13.5 cells (0.200 per unit time); all pierced faces at the end 98; smallest size 0.00; energy drift 2.1e-03
+lift  p=0.05 R= 8: ring gone at t = 77.5; radius 0.85 at t = 75 (smallest 0.85); travelled 33.0 cells (0.440 per unit time); all pierced faces at the end 0; smallest size 0.11; energy drift 3.4e-05
+lift  p=0.25 R= 8: ring gone at t = 57.5; radius 1.49 at t = 55 (smallest 1.49); travelled 38.1 cells (0.693 per unit time); all pierced faces at the end 0; smallest size 0.21; energy drift 1.1e-04
+lift  p=1.0  R= 8: ring gone at t = 17.5; radius 2.02 at t = 15 (smallest 2.02); travelled 13.0 cells (0.867 per unit time); all pierced faces at the end 0; smallest size 0.34; energy drift 7.5e-04
+width p=0.5  R= 8: ring still there at t = 100; radius 7.45 at t = 100 (smallest 7.15); travelled 41.4 cells (0.414 per unit time); all pierced faces at the end 64; smallest size 0.01; energy drift 3.5e-03
+lift  p=0.25 R=12: ring gone at t = 95; radius 3.33 at t = 92.5 (smallest 2.02); travelled 55.0 cells (0.595 per unit time); all pierced faces at the end 0; smallest size 0.19; energy drift 2.2e-04
+width p=0.5  R=12: ring still there at t = 100; radius 12.10 at t = 100 (smallest 10.95); travelled 32.1 cells (0.321 per unit time); all pierced faces at the end 150; smallest size 0.00; energy drift 3.1e-03
+width p=2.0  R= 8: ring still there at t = 100; radius 6.78 at t = 100 (smallest 6.76); travelled 51.0 cells (0.510 per unit time); all pierced faces at the end 56; smallest size 0.01; energy drift 1.5e-05
+width p=4.0  R= 8: ring gone at t = 37.5; radius 1.80 at t = 35 (smallest 1.80); travelled 24.0 cells (0.686 per unit time); all pierced faces at the end 0; smallest size 0.03; energy drift 1.0e-04

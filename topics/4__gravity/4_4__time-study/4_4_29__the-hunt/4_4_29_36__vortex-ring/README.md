@@ -18,8 +18,10 @@ that Derrick's theorem predicts? It changes no axiom. His hunch is logged in
 
 Runs: [`runs.py`](runs.py) → [`runs_results.json`](runs_results.json), [`runs_output.txt`](runs_output.txt) (about
 4 minutes on four cores), on the tools in [`ring.py`](ring.py). Checks: [`checks.py`](checks.py) →
-[`checks_output.txt`](checks_output.txt), **10 of 10 pass** (about 20 seconds). Pictures: [`figures.py`](figures.py) →
-[`figures/`](figures/).
+[`checks_output.txt`](checks_output.txt), **16 of 16 pass** (about 25 seconds). Pictures: [`figures.py`](figures.py) →
+[`figures/`](figures/). Round 2 (Dec 3): [`sized.py`](sized.py) → [`sized_results.json`](sized_results.json),
+[`sized_output.txt`](sized_output.txt), [`sized_snaps.npz`](sized_snaps.npz) (about 10 minutes on four cores), pictures
+from [`figures_sized.py`](figures_sized.py).
 
 ## Result first
 
@@ -42,6 +44,16 @@ motion can't hold a turn in a loop, any more than in a row. But it names, sharpl
 one half of it is close to the theory already: values are complex (axioms 6 and 7) and the path weight is the operation
 at k = i (C61), which is first-order motion of exactly the fluid kind, if each cell's value is allowed a size. Whether
 that can be argued from the axioms, rather than put in, is a real next question, and it is testable with the tools here.
+
+**Round 2 (Dec 3): with a size in each cell, the ring travels, but the axioms' own size cost still lets it die.** Brennan:
+"Let's check that." I gave each cell a size and moved it with the path weight's motion (C61), the sync pull turned a
+quarter turn by i. Now the ring does what a smoke ring does: it moves forward along its axis. But whether it lasts
+depends only on how thick its core can be. The size cost the lift itself gives (C87) makes an empty core infinitely
+costly, so the core stays one cell thin, and the ring shrinks as it travels and dies (by t = 17.5 to 95). The borrowed
+width cost lets the core empty and spread over a cell or more, and then the ring travels at Kelvin's speed and lasts
+(to t = 100, as long as I ran it). Even the borrowed cost, tuned to a core half a cell thick, lets the ring die. So the smoke
+ring's motion now comes from the theory, and the one missing piece is a size cost that lets a core empty and spread:
+the same borrowed width cost that gives particles a width (4.4.29.33.1, C86).
 
 ![Three panels. Left and middle: the ring seen from above at four times, shrinking from radius 12 to about 3, by t = 18 with momentum and by t = 60 with plain sync. Right: the borrowed fluid ring seen side on at t = 0, 50 and 100, the same width each time and 11 to 12 cells lower each time.](figures/1-three-rings.png)
 
@@ -149,6 +161,64 @@ moving half.
 By t = 18 it has nearly closed and its cost is leaving as waves. The faint bands at top and bottom are a small wave
 from the box's seam, where the starting field isn't quite periodic.*
 
+## Round 2: give each cell a size that moves (Dec 3)
+
+*Dec 3, 2026, 07:39 UTC.* Brennan, on round 1's lead: "Let's check that." Round 1 ended on what a lasting ring would need:
+first-order motion in which a cell's clock and its size push on each other.
+
+**12. The motion, from the theory.** A cell's value seen through the lift is z = 1 + k·a = r·e^{iθ}; round 1 held every
+size r at 1. C61 reads Feynman's path weight as the operation at the dial k = i: on a net, multiplying lifts
+1 + i·(−εH) step after step gives the motion e^{−iHt}. For H I took the sync cost written for cells of any size, the sum
+over links of |z_j − z_i|², which is 2 − 2·cos of the clock step when every size is 1. The motion is then
+i·ż = −Σ(z_j − z_i): **the sync pull, turned a quarter turn by i**. It is first order, and in it clock and size push on
+each other (a slope in the clock readings moves size, and a difference in size turns the clocks), the pair round 1 said
+was missing. Every run starts from round 1's ring with all sizes 1, radius 8 or 12, on a 48³ or 52³ net; it keeps
+energy to a few parts in 10³ or better (T13 to T16).
+
+**13. Sizes held at 1: the box scrambles (a quick miss).** With one clock per cell and sizes fixed, the turned pull leaves
+θ̇ = Σ cos(θ_j − θ_i) − 6, which has no linear part at all: every small slope steepens. Within 20 time units the whole
+box is a tangle of about 10⁵ windings (figure 7, right; T11). The i-motion needs the sizes.
+
+**14. Sizes free, nothing holding them: lost among new loops.** The bare path-weight motion. The ring starts forward,
+but with no cost on size, size piles up in some places and drains to nothing in others (figure 8, top). Loops of turn
+open and close all over the box (up to 600 pierced faces, then none at all at t = 70, then new ones), and the ring is
+not kept (T12). This is C86's finding, that free sizes with the sync cost never settle, seen in motion.
+
+**15. Sizes free, with the lift's own size cost: it travels, then dies.** 4.4.29.33.2 (C87) found that the slope's own
+size gives a cost λ·(ln|z|²)² per cell, fair to multiplying slopes, whose shape comes from the lift; only its strength λ
+is a knob. With it the ring finally does the smoke ring's trick: it moves forward steadily, 13 to 55 cells (figure 7,
+left). But it shrinks as it goes, and dies: at t = 17.5, 57.5 and 77.5 for λ = 1, 0.25 and 0.05 at radius 8, and at
+t = 95 at radius 12 (T13). The stronger the cost, the sooner it dies. I first ran these at the step used elsewhere
+(0.05) and lost a few per cent of the energy, so I reran them at a quarter of the step: energy kept to 10⁻⁴ and the
+same deaths, so the shrinking is real, not the stepping.
+
+![Left: ring radius against time. Three green lines (borrowed width cost with cores 1.4 and 0.7 cells) stay near 7 to 8; the 0.5-cell core falls to zero by t = 37.5; three red lines (the lift's own size cost) fall to zero by t = 17.5, 57.5 and 77.5; a dotted purple line wanders and is lost. Right: all pierced faces in the box on a log scale: grey shoots up to 100 000, purple swings between 0 and 600, red falls to zero near t = 57, green stays at 64.](figures/7-sizes-free.png)
+
+*Figure 7. Left: with cells free to change size, only the borrowed width cost with a core over half a cell thick keeps
+the ring. Right: the whole box. Sizes held at 1 scramble everything; free sizes with no cost make loops come and go;
+the lift's own cost lets the ring go; the borrowed cost keeps exactly the ring (64 faces).*
+
+**16. The borrowed width cost: it holds and travels.** The Ginzburg–Landau shape (g/2)(|z|² − 1)², already on the
+borrowed list in [AXIOMS.md](../../../../../docs/AXIOMS.md), is round 1's fluid row in these units. With g = 0.5 (core
+about 1.4 cells) the ring keeps at least 0.89 of its radius for 100 time units at radius 8 and 12 and travels at 0.41 and 0.32
+cells per unit time, within 4 and 7 % of Kelvin's formula for these units (T14). It even starts from round 1's coreless
+clock ring and makes its own core.
+
+**17. What decides it: the core's thickness.** The lift's cost is infinite at size zero, so a core can never empty: its
+smallest size stayed 0.1 to 0.35, and the ring's core is pinned to one cell, the size at which the grain grabs a core
+and a push leaves as ripples (C78, step 7). To test that reading I made the borrowed cost stiffer. With g = 2 (core 0.7
+cells) the ring still holds; with g = 4 (core 0.5 cells) it travels, shrinks and dies by t = 37.5, just like the lift's
+cost (T15). So it is not where a cost comes from but how thick a core it allows: over about half a cell the ring lives,
+thinner it bleeds into the grain and dies. The reading that the grain does the bleeding is inferred from this, not
+measured directly. And C87's own reading of the lift, a slope applied every tick, puts the knob at infinity, the
+thinnest core of all: the worst case for the ring.
+
+![Twelve grey squares: each cell's size on a plane through the ring's axis, at t = 0, 30, 60 and 90. Top row (no size cost): big white and dark blobs slosh across the square. Middle row (the lift's own cost): two faint grey dots at t = 30, a faint arc at t = 60, nothing at t = 90. Bottom row (borrowed width cost): two sharp black dots, the ring's crossings, at t = 30, near the top edge at t = 60 (it has wrapped round the box) and in the middle at t = 90.](figures/8-size-side-views.png)
+
+*Figure 8. Each cell's size on the plane through the ring's axis (dark is small); the ring crosses the plane twice.
+Without a size cost the sizes slosh; with the lift's cost the core never goes dark and the ring fades; with the borrowed
+cost the core goes black and the ring keeps travelling, round the box and back.*
+
 ## What it tells us
 
 - **Nothing in the axioms resists shrinking.** The clock net's cost is built from neighbour differences only, so a loop
@@ -159,10 +229,13 @@ from the box's seam, where the starting field isn't quite periodic.*
 - **The smoke ring needs two things the clock net lacks:** first-order motion in which phase and cell size push on each
   other (the fluid kind), and a cost that gives the core a thickness. With both, on a borrowed net, the ring travels and
   lasts.
-- **So the hunt's question narrows.** C61 already has the operation at k = i as the path weight, which is first-order
-  motion of the right kind, and axioms 6 and 7 make values complex, which allows a size per cell. The open question is
-  whether the theory gives each cell's value a size that can move, and a cost on it, without adding them by hand. If it
-  did, Brennan's smoke ring would last.
+- **Round 2: the motion is there.** C61's path weight, read as the sync pull turned by i, moves a ring with sized cells
+  forward, as a smoke ring moves. That half of what was missing comes from the theory.
+- **The missing piece is now one cost.** A ring lasts only if its core can empty and spread over about half a cell or
+  more. The lift's own size cost (C87) forbids an empty core and the ring dies; the borrowed width cost (w² − 1)², the
+  same piece that gives particles a width (C86), holds it. So the open question is whether the theory gives a size cost
+  that is finite at size zero, without adding it by hand. If it did, Brennan's smoke ring would last, and the same cost
+  would give particles their width.
 
 ## Negative results, kept
 
@@ -172,14 +245,21 @@ from the box's seam, where the starting field isn't quite periodic.*
 - **A link (a whole-number twist) doesn't protect it** (T6): the ring and the line pass through each other for free.
 - **Two turns wound in split** and die (T6). A thicker core isn't available on the net.
 - **The dial adds nothing** (T8).
+- **Round 2:** with sizes held at 1 the path weight's motion scrambles the box (T11); with sizes free and no cost the
+  ring is lost among new loops (T12); with the lift's own size cost it travels and still dies, at every strength tried
+  (T13); a borrowed cost tuned to a half-cell core dies too (T15).
 
 ## Forced fit
 
 - **Tuned:** axiom 5 at x = 2 with μ = 1 (no loss), a flagged patch, so every momentum run is a forced fit; it is the
   only way the axioms let anything travel. The borrowed fluid net is borrowed for contrast, not tuned to a target.
+  Round 2: the lift's size cost has a borrowed strength λ (three values tried); the width cost (g/2)(|z|² − 1)² is
+  borrowed whole, and its g was varied to find where the ring stops living, not to match anything.
 - **Against:** a lasting ring of turn, a smoke ring.
 - **Where it broke:** with the patch the ring collapses at light speed and a push can't carry it; without it, it shrinks
   by its curvature. Only the borrowed fluid net, with cells of changing size and first-order motion, holds a ring.
+  Round 2: with the path weight's motion and the lift's own size cost the ring travels but dies; only the borrowed width
+  cost, at a core over half a cell, holds it.
 
 ## Assumptions
 
@@ -195,6 +275,11 @@ from the box's seam, where the starting field isn't quite periodic.*
   of its start (it avoids counting the small loops that flicker in the splash).
 - Borrowed for comparison: the Gross–Pitaevskii net i·ψ̇ = −½∇²ψ + g(|ψ|² − 1)ψ, RK4 at Δt = 0.05, core thickness
   ξ = 1/√(2g) of 0.7, 1 and 1.5 cells.
+- Round 2: each cell holds z = 1 + k·a = r·e^{iθ}; motion i·ż = ∂H/∂z̄ with H = Σ_links |z_j − z_i|² plus a size cost
+  (none, λ(ln|z|²)², or (g/2)(|z|² − 1)²), RK4 at Δt = 0.05 (0.0125 for the lift's cost and g > 1). Reading this motion
+  as the path weight's (C61) with H the sync cost written for sized cells is our reading, not a theorem. The ring is
+  followed by its pierced faces within 3 cells of where it was last seen. Sizes held at 1 means projecting the motion
+  onto unit clocks.
 - Checked numerically. No Lean.
 
 ## Known vs new
@@ -208,4 +293,7 @@ from the box's seam, where the starting field isn't quite periodic.*
 | No static lump from neighbour differences alone in 3D | known: Derrick 1964 |
 | A whole-number twist needs a second field (vortons) or a knot of two coils (hopfions) | known: Davis and Shellard 1988; Faddeev and Niemi 1997; 4.4.29.6 |
 | The dial drops out through the lift | follows from C02 and C03 |
+| Free sizes with only neighbour costs never settle; a vortex core under about a cell is pinned and radiates on a lattice | known: linear lattice Schrödinger dispersion; lattice Peierls–Nabarro radiation of vortices; the repo's C86 and C78 |
+| The lattice NLS with a logarithmic nonlinearity (here the lift's size cost) | known as an equation: logarithmic Schrödinger (Białynicki-Birula and Mycielski 1976) |
 | Reading: on the axioms' 3D net every ring of turn dies, nothing resists shrinking, and a lasting ring needs first-order motion with a size per cell (C61's k = i is the nearest piece) | ours (a bound, claim C101) |
+| Round 2 reading: the path weight's motion carries a ring, the lift's own size cost lets it die, and what decides it is whether the core can empty and spread over half a cell, so the one missing piece is a size cost finite at zero size | ours (a bound, claim C101) |

@@ -1,0 +1,74 @@
+T1. Rule it out first: drop R3 (let order between cells matter). Is the joint still forced?
+  PASS: without R3 nothing is forced: the joint's size wanders and products don't multiply like a product
+        span of f(a)g(b) over 400 embeddings: sizes [4, 16] (4 when g lands on f's copy, 16 = 4 x 4 otherwise); median order gap |f(a)o g(b) - g(b)o f(a)| = 2.86; median |f(a)g(b)f(a')g(b') - f(aa')g(bb')| = 7.90
+
+T1b. Rule it out: drop the adding part of R1 (keep only 'the operation carries over').
+  PASS: a map that carries the operation but doesn't add slips past R3 and makes no product
+        f(a) = (det(1 + ka) - 1)/k: |f(a o b) - f(a) o f(b)| <= 9e-15 over 200 pairs, yet median |f(a + b) - f(a) - f(b)| = 0.89; its joint with any second cell is the second cell itself, size 4, not 16. So R1 needs adding (linearity), the same piece 4.4.29.32.1 found borrowed (C105)
+
+T2. Drop R2 (let a cell's wall absorb only its own cell): the side-by-side joint passes R1, R3 and R4's cousin.
+  PASS: the side-by-side joint has no cross term and its walls leak; R2 is what rules it out
+        f(a) g(b) = 0 (no k.ab term: the cells never meet); A's wall o x - A's wall = 1.38 in the sum (it absorbs only A), 0.0e+00 in the product; size 2^2 + 3^2 = 13 against 2^2 x 3^2 = 36
+
+T3. All four demands, matrix cells: is the joint forced? (double centraliser test)
+        cells of size 2 and 2: the other cell's room (commutant) has size 4 = 2^2; f(A) times it spans 16 = 4^2 = all of J; centre of J: 1
+        cells of size 2 and 3: the other cell's room (commutant) has size 9 = 3^2; f(A) times it spans 36 = 6^2 = all of J; centre of J: 1
+        cells of size 3 and 2: the other cell's room (commutant) has size 4 = 2^2; f(A) times it spans 36 = 6^2 = all of J; centre of J: 1
+        cells of size 3 and 3: the other cell's room (commutant) has size 9 = 3^2; f(A) times it spans 81 = 9^2 = all of J; centre of J: 1
+        cells of size 2 and 4: the other cell's room (commutant) has size 16 = 4^2; f(A) times it spans 64 = 8^2 = all of J; centre of J: 1
+  PASS: for matrix cells R1 to R4 force the joint to be the tensor product, dimension for dimension
+        five sizes x five random placements; this is the double centraliser theorem (Wedderburn; known)
+  PASS: the joint's products obey (a.c)(a'.c') = (aa').(cc'), and the lift joins them: (1 + k f a)(1 + k c) = 1 + k (f a o c)
+        errors 1.9e-14, 8.9e-16 (Lean: ProductForced.joint_mul, joint_lift)
+
+T4. Quaternion cells: the real product H (x) H is forced too (it is all 4 x 4 real matrices)
+  PASS: H (x) H = all 4 x 4 real matrices, centre 1: simple, so any joint obeying R1 to R4 is the whole product
+        left and right quaternion turns commute (0e+00); together they span 16 = 16; centre size 1. So C82's reason for ruling quaternions out (a pair's centre is only the reals) survives with axiom 7 derived
+
+T5. Complex cells: the one place R1 to R4 leave a choice
+  PASS: C (x)_R C splits into two halves: on one the two quarter turns are the same, on the other opposite
+        size 4, centre 4 (not simple); e+ = (1 - iA iB)/2 and e- = (1 + iA iB)/2 are idempotents adding to 1 (error 0e+00); iA = iB on e+ (0e+00), iA = -iB on e- (0e+00). (Lean: ProductForced.split_*)
+  PASS: two qubits: the real product of two M2(C) cells has real size 64 = two halves of 32; the half where the quarter turns agree is M4(C), quantum mechanics' complex tensor product
+        real size 64; the agreeing half has real size 32 = 2 x 4^2 (M4(C), the usual two-qubit algebra)
+
+T6. Joining versus entangling: the lift's product joins, the operation's sum entangles
+  PASS: every joined slope has operator Schmidt rank 1, they span the whole product (real size 32), and a turn ties a thread only when it is a sum of at least two joined slopes
+        ranks of 40 joined slopes [np.int64(1)]; their real span 32 = all of M4(C); thread of cos t (1x1) - i sin t (ZxZ) on |++>: 0 at t = 0, 1.000 at pi/4, 1e-16 at pi/2 (= |sin 2t|)
+
+T7. Rule it out: an infinite joint. (Known bound, not computed here.)
+        In infinitely many dimensions R3's commuting joint and the tensor product part ways: commuting-operator
+        correlations can't all be reached by tensor products (Tsirelson's problem, settled negatively by Ji, Natarajan,
+        Vidick, Wright and Yuen 2020, MIP* = RE). So the forcing above is a finite-size result.
+
+ROUND 2 (Dec 3): can the two readings, R3 and linearity, be derived?
+
+T8. R3 from local frames. A re-zero of cell A's frame is a turn at A (axiom 6); the frame is A's own (axiom 2), so
+    it can't change B's value: f(u) g(b) f(u)^-1 = g(b). Which joints pass, and which re-zeros does it take?
+  PASS: every joint where order between the cells matters lets a re-zero at A move B's value; the product never does
+        over T1's 100 placements a re-zero at A moves B's value by at least 2.84 (median 20.75); in the product by at most 3e-15. (Lean: ProductForced.rezero_invisible_iff)
+  PASS: re-zeros span the whole 2 x 2 complex cell only when the frame is a clock and rulers together; then B's room is exactly what commutes with all of A, which is R3
+        real span of the re-zeros: clock alone 2, rulers alone 4, clock and rulers 8 (of 8). Room for B in 16 x 16 real matrices: 128 if B need only ignore the clock, 64 for the rulers, 32 for the whole frame, the same as the room that commutes with every value of A (32). (Lean: ProductForced.order_free_from_frames)
+
+T9. Linearity: does keeping the dial do it?
+  PASS: the product's placement carries the operation on every dial; the det map, a map that keeps every value, and the log map are each tied to one dial, so keeping the dial on both sides is not enough, but not depending on it is
+        max error over dials [0.0, 0.3, 0.7, 1.5, -2.0]: product 0e+00; det map 1e-15 at 0.7 but at least 0.20 elsewhere; a o b -> diag(a, det part): 8e-16 at 0.7, wall to wall (0e+00), keeps every value, yet adds wrongly by 0.75 and spans 5 > 4; the log map turns o_0.7 into plain adding (4e-16), the flat dial, and misses o_0.7 by 0.16. (Lean: ProductForced.additive_of_flat_dial, carries_every_dial)
+
+ROUND 3 (Dec 3): does local k, a dial being units, make the joint blind to the dial?
+
+T10. Units: if a dial is only units, can the joint still see it?
+  product a -> a (x) 1                          units error  0.0e+00   best dial error  0.0e+00
+  det map, dial 0.7                             units error  5.9e-02   best dial error  6.5e-16
+  keeps every value, dial 0.7                   units error  8.5e-02   best dial error  7.8e-16
+  ray map: scales right, bends between rays     units error  0.0e+00   best dial error  2.6e-01
+  log map (numbers), dial 0.7 -> flat           units error  1.3e-01
+  local k alone (the rule may be rewritten on each dial): det 0e+00, keep 0e+00, log 0e+00: all treat every unit alike
+  PASS: local k alone does not settle it: the det, keep and log families, rewritten on each dial, treat every change of units alike and are still not the product
+        unit-change errors 0e+00, 0e+00, 0e+00; the keep map still adds wrongly by 0.75
+  PASS: asked of the values themselves (one rule on every dial, so halving a value halves its place), only the product's placement passes both tests: the det, keep and log maps fail the halving test, and the ray map, which halves correctly, carries no dial
+        product a -> a (x) 1: units 0e+00, dial 0e+00; det map, dial 0.7: units 6e-02, dial 7e-16; keeps every value, dial 0.7: units 9e-02, dial 8e-16; ray map: scales right, bends between rays: units 0e+00, dial 3e-01; log map units 0.13. (Lean: ProductForced.additive_of_units)
+
+T11. The proof's walk: a to b along the operation, and its halfway point
+  PASS: the walk lands exactly, its halfway point is (a + b)/2 for every pair tried, and a pair where 1 + k a can't be inverted is reached by a shift, so units plus one dial give adding on every pair of a finite cell
+        largest miss 1e-13 over 2000 random pairs (0 needed a shift); for a = -1/k + a nilpotent part, det(1 + k a) = 0e+00, and the shift s = 0.1 makes every step invertible
+
+ALL PASS

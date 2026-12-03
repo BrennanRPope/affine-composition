@@ -10,7 +10,7 @@
 
 *Dec 3, 2026.* On a voice call Brennan asked whether the repo covers the Fourier transform: "it's something fairly
 universal like this, we should and it's about shape and the view of things and perspectives. I definitely wanna
-include it." A check found that it didn't: "Fourier" showed up on about forty pages, always as a borrowed textbook
+include it." A check found that it didn't: "Fourier" showed up on about forty pages, always as a textbook
 tool, never derived. He said "Yes a derived page makes sense", and then, on the quantum version, "Add the section".
 
 Later that morning he added: "With the Fourier transform, we could show the various connections there as well in
@@ -44,7 +44,7 @@ assumed. Everything follows from the lift, 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + 
    off the wall form one cycle of p − 1 steps. The transform built on it is the discrete Fourier transform after
    relabelling by the discrete log, and its unitary form is the quantum Fourier transform, relabelled. As maths that
    is solid. Reading it as quantum amplitudes uses complex amplitudes, which in this repo rest on flagged axioms 6
-   and 7 ([AXIOMS.md](../../../docs/AXIOMS.md)), so that reading is partly borrowed.
+   and 7 ([AXIOMS.md](../../../docs/AXIOMS.md)), so that reading is partly unproven.
 
 **One miss on the way, kept because it is about shape.** The first test shapes didn't fade at the wall, and the
 integrals wouldn't settle. The wall is infinitely far on the log ruler, so a shape that is still nonzero there has
@@ -179,7 +179,7 @@ algorithm runs on. It adds no new power, though.
   rule for integrals (F3), the Mellin identity (F4), the k → 0 limit (F5), the horizon divergence (F6), the cycle for
   every prime below 60 (F7), and the mod-13 transform, characters and quantum version (F8 to F10).
 - **Shapes must fade at the wall** (Step 6). Every integral check uses shapes multiplied by (1 + k·a)².
-- **Borrowed:** reading Step 8 as quantum amplitudes uses complex amplitudes, which rest on flagged axioms 6 and 7.
+- **Unproven:** reading Step 8 as quantum amplitudes uses complex amplitudes, which rest on flagged axioms 6 and 7.
   The maths of Steps 1 to 8 uses complex numbers only as numbers.
 
 ## Known vs new
