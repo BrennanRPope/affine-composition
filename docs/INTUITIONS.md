@@ -32,6 +32,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Known:* knots as particles go back to Kelvin (1867), Skyrme (1961) and Faddeev and Niemi (1997); reading decay as
   knocks on a barrier is Gamow's (1928). The link to the operation's order gap is a new reading.
 
+**The Fourier transform belongs in the theory, because it's about shape and perspective (about 05:26; yes 07:29, quantum section 07:31).** "it's something fairly universal like this, we should and it's about shape and the view of things and perspectives. I definitely wanna include it."; "Yes a derived page makes sense"; "Add the section".
+- *Context:* on a voice call an assistant told him the lift 1 + k(a ∘ₖ b) = (1 + ka)(1 + kb) makes a log turn the operation into adding, so its Fourier transform should be the Mellin transform. He asked whether the repo already had it. It didn't: "Fourier" appeared only as a borrowed tool.
+- *Tried:* [7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md): waves read on the slope 1 + k·a, the even weighting, the convolution rule (Lean), the Mellin identity and the k → 0 limit (checked), and the finite cousin mod a prime with its quantum form.
+- *Came out:* **it holds, and it is the Mellin transform**, with Fourier's at k = 0 and the quantum Fourier transform (relabelled by the discrete log) mod a prime. His "view of things and perspectives" turned out literal: the operation and plain adding are one thing on two rulers, and the wall is a horizon on the log ruler. A miss on the way: shapes that don't fade at the wall have infinite weight.
+- *Known:* all known (Mellin 1896; Fourier analysis on groups; Dirichlet characters; Shor 1994). The single picture along the dial is a reframing.
+
 ## Dec 2, 2026
 
 **The smoke ring as the most stable 3D soliton (about 21:55; go-ahead 22:00).** "I was kind of wondering about the smoke ring maybe being ... the most stable sort of soliton that might exist in 3D"; "it could be any number of things you could change"; "it is just string theory"; then "Okay, well, let's go for that."

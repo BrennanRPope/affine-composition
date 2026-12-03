@@ -3327,6 +3327,22 @@ FusedAlgebra.Topics.Lean_7_1_6__LogicSets	LogicSets.xor_keeps_idem	propext, Clas
 FusedAlgebra.Topics.Lean_7_1_6__LogicSets	LogicSets.xor_self	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_1_6__LogicSets	LogicSets.xor_self_idem	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_1_6__LogicSets	LogicSets.zero_definable	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.cycle_mod13	
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.cycle_mod7	
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.lift_mod13	
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.step_stretches	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.transform_append	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.transform_conv	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.transform_conv_wave	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.transform_delta	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.transform_shiftBy	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.wall_mod13	
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.wall_mod7	
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.wave_inverse	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.wave_op	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.wave_pow	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.wave_zero	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_2_11__FourierBridge	FourierBridge.weight_kept	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_2_1__Calculus	CircleOp.Calculus.cubes_example	
 FusedAlgebra.Topics.Lean_7_2_1__Calculus	CircleOp.Calculus.dif_one	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_2_1__Calculus	CircleOp.Calculus.dif_shift	

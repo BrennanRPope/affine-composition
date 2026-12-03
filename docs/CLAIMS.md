@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 64 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 69 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 65 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 70 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 36 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 37 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 79 known results read through the operation, 8 not found in print, 6 unsure. 56 are bounds. Write-ups: 103 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 16 known, 79 known results read through the operation, 8 not found in print, 6 unsure. 56 are bounds. Write-ups: 104 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -181,7 +181,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C100 | checked result | 2 | ready | reframing, bound, **forced fit** | On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling bump keeps … | C03, C69, C75, C99 |
 | C101 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net every ring of kept turn shrinks away (at light speed with axiom 5's momentum, steadily with plain … | C03, C61, C75, C78, C86, C87, C100 |
 | C103 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom 5's momentum it collapses at … | C03, C75, C100, C101 |
-| C109 | checked result | 2 | ready | reframing, **forced fit** | Comparing neighbours through the operation gives a smooth field a stretch cost (sync) and a twist cost (the squared … | C101, C103 |
+| C110 | checked result | 2 | ready | reframing, **forced fit** | Comparing neighbours through the operation gives a smooth field a stretch cost (sync) and a twist cost (the squared … | C101, C103 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -214,6 +214,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C33 | theorem | 2 | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the operation r ∘ₖ s; the … | C01 |
 | C34 | theorem | 1 | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
+| C109 | theorem | 2 | ready | known | Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution into a … | C02, C40 |
 | C39 | checked result | 1 | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
@@ -246,7 +247,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C101 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; with sized cells and the path weight's motion the lift's own size cost (strength a knob) still lets it die; only the unproven width cost with a core over half a cell holds one. |
 | C102 | theorem | Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms. |
 | C103 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss) for the momentum runs. Against: a lasting knotted wave. Where it broke: with the patch the knot collapses at light speed and breaks up; without it it shrinks and passes through itself; the unproven Gross–Pitaevskii net keeps the line but unties the knot. |
-| C109 | checked result | Tuned: the twist cost's strength k₄ (only k₄/k₂ matters; it sets the size) and the 2-sphere target, borrowed from Faddeev and Niemi. Against: a knot with a size of its own. Where it broke: nothing in the axioms says to charge the order gap; without that reading the knot shrinks away. |
+| C110 | checked result | Tuned: the twist cost's strength k₄ (only k₄/k₂ matters; it sets the size) and the 2-sphere target, borrowed from Faddeev and Niemi. Against: a knot with a size of its own. Where it broke: nothing in the axioms says to charge the order gap; without that reading the knot shrinks away. |
 
 ## How to review a row
 
@@ -302,6 +303,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C105 [theorem, reframing, bound] Flagged axiom 7 narrows to one unproven piece: side by side two cells meet only by a …   (also uses C82)
         C106 [theorem, reframing, bound] The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's …   (also uses C104)
         C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product follows from the operation and one reading, …   (also uses C04, C82, C105)
+        C109 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -312,7 +314,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
                 C99 [checked result, reframing, bound] Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 …   (also uses C78, C82)
         C100 [checked result, reframing, bound] On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom …   (also uses C69, C75, C99)
         C101 [checked result, reframing, bound] On the 3D clock net every ring of kept turn shrinks away (at light speed with axiom 5's …   (also uses C61, C75, C78, C86, C87, C100)
-            C109 [checked result, reframing] Comparing neighbours through the operation gives a smooth field a stretch cost (sync) …   (also uses C103)
+            C110 [checked result, reframing] Comparing neighbours through the operation gives a smooth field a stretch cost (sync) …   (also uses C103)
         C103 [checked result, reframing, bound] On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom …   (also uses C75, C100, C101)
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
@@ -769,6 +771,17 @@ The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab 
 - **Importance 2 (unifies):** Base 2 (a sharp edge: order-mattering in the operation makes a turn only between stretch-valued cells, one turn per pair and flipped by a mirror, so the commutator alone can't supply axiom 6's shared i; bounds stop at 2). *Hinges on:* Rises if turns at a cell are shown to be the order gap of the operation's own boosts in different directions (Thomas-Wigner), which would read axiom 6's turn as a consequence.
 - **Uses:** C02, C104
 - **Sources and notes:** [symmetric, symmetric] ⊂ antisymmetric ([p, p] ⊂ k in a Cartan decomposition); the Thomas-Wigner turn (Thomas 1926, Wigner 1939); no finite-dimensional [x, p] = c·1 (Wintner 1947, Wielandt 1949); Stueckelberg 1960 on a shared i. Ours: the operation's order gap as k times the values' commutator, the shift (k − j)·a·b between dials, k·c·J between stretch-valued cells, and the frame-dependence of its turn read through axiom 2.
+
+### C109 · theorem · known
+
+Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution into a product of transforms; with φ(m) = m^(iω/k) this is the Mellin transform (Fourier on the log ruler ln(1 + k·a)/k), ordinary Fourier at k = 0, and at k = 1 mod a prime the quantum Fourier transform relabelled by the discrete log.
+
+- **Page:** [7.2.11-S](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md) The Fourier transform from the operation (the Mellin transform on the log ruler; mod a prime, the quantum Fourier transform relabelled) (write-up ready)
+- **Lean:** `FourierBridge.wave_op`, `FourierBridge.wave_zero`, `FourierBridge.wave_inverse`, `FourierBridge.wave_pow`, `FourierBridge.step_stretches`, `FourierBridge.weight_kept`, `FourierBridge.transform_conv`, `FourierBridge.transform_conv_wave`, `FourierBridge.transform_delta`, `FourierBridge.lift_mod13`, `FourierBridge.wall_mod7`, `FourierBridge.wall_mod13`, `FourierBridge.cycle_mod7`, `FourierBridge.cycle_mod13`
+- **Checks:** [`topics/7__pure-math/7_2_11__fourier-from-the-operation/checks.py`](../topics/7__pure-math/7_2_11__fourier-from-the-operation/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2: Fourier, Mellin, Dirichlet characters and the quantum Fourier transform as one construction read on the slope 1 + k·a; all known, and one step of the lift. *Hinges on:* Would move only if the waves explain something the operation wasn't built for; imaginary dials giving Fourier series on rotations (C45) is untested.
+- **Uses:** C02, C40
+- **Sources and notes:** Mellin 1896; Fourier analysis on locally compact abelian groups (Weil 1940); Dirichlet characters (1837); primitive roots (Gauss 1801); Shor 1994 (quantum Fourier transform and the discrete log). Lean proves the waves, the even weighting and the convolution rule for weighted points, and the cycles mod 7 and 13; the integral transform, the Mellin identity, the k → 0 limit and every prime below 60 are checked numerically. Reading the quantum form as amplitudes rests on flagged axioms 6 and 7 (partly unproven).
 
 ### C71 · theorem · known · bound
 
@@ -1437,7 +1450,7 @@ On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagge
 - **Uses:** C03, C75, C100, C101
 - **Sources and notes:** Milnor 1968 and Dennis et al. 2010 (knotted fields from u² − v³); Kleckner and Irvine 2013, Proment, Onorato and Barenghi 2012, Kleckner, Kauffman and Irvine 2016 (knotted vortices untie by reconnection); Faddeev and Niemi 1997; Derrick 1964. Ours: the axioms' own 3D net tested for a lasting knot of turn, and the reading that knotting one line adds nothing.
 
-### C109 · checked result · reframing
+### C110 · checked result · reframing
 
 Comparing neighbours through the operation gives a smooth field a stretch cost (sync) and a twist cost (the squared order gap, Skyrme's term) that vanishes for commuting values; with both a Hopf knot holds one size set by √(k₄/k₂), without the twist cost it shrinks away, as every ring and knot on the clock net did.
 

@@ -1,0 +1,12 @@
+PASS F1 the log ruler ln(1 + k*a)/k turns the operation into adding: k = -0.8, -0.3, 0.2, 0.5, 2, 1000 random pairs on the side of the wall holding 0, worst miss 1.8e-14
+PASS F2 the weighting da/(1 + k*a) is the same after sliding by any b: k = 0.5, slides b = -0.9, 0.7, 3: integrals of h(a o b) and h(a) agree to 4e-16
+PASS F3 the transform turns the operation's convolution into a product: k = 0.5, waves w = 0, 0.8, 2, 4: transform of f * g against the product of transforms, worst relative miss 2.9e-05 (the convolution is sampled at 3001 points)
+PASS F4 the transform is the Mellin transform of f read on the slope m = 1 + k*a: k = 0.5, w = 0.8: Mellin at s = -iw/k, divided by k, 1.737432-0.575598i; direct 1.737432-0.575598i
+PASS F5 at k = 0 it is the ordinary Fourier transform: Gaussian at w = 1.5: gap to the ordinary transform 7.6e-02, 7.8e-03, 7.8e-04 at k = 0.1, 0.01, 0.001
+PASS F6 the miss kept: a function that doesn't fade at the wall has infinite weight (the wall is a horizon): k = 0.5, cut-off eps = 1e-2 ... 1e-8 from the wall: the non-fading integral climbs 1.7901 -> 1.9299, slope per ln(1/eps) near the wall 0.01008 against f(wall)/k = 0.01008; the fading one stays at 2.038417
+PASS F7 at k = 1 mod a prime p the operation off the wall is a cycle of p - 1 steps: every prime below 60: the lift holds for every pair, p - 1 absorbs everything, and some element's steps visit all p - 1 others (failures: none)
+PASS F8 mod 13, the transform built on the operation turns its convolution into a product: random complex f, g on the 12 elements off the wall; waves from the discrete log of the generator 1; worst miss 2.5e-13
+PASS F9 the waves are characters (chi(a o b) = chi(a) chi(b)) and orthogonal: mod 13: worst character miss 2e-14, worst orthogonality miss 3e-14
+PASS F10 the quantum version is unitary and is the standard QFT after relabelling by the discrete log: mod 13: worst unitarity miss 2e-15; worst miss against QFT x relabelling 0e+00 (the relabelling is the discrete log, which Shor's algorithm finds)
+
+10 of 10 checks pass
