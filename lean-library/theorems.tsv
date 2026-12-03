@@ -2398,8 +2398,8 @@ FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.derrick_equal_i
 FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.four_mul_le	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.lift_order_gap_sq	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.no_twist_shrinks	propext, Classical.choice, Quot.sound
-FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.sq_eq_zero'	propext, Classical.choice, Quot.sound
-FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.sq_nonneg'	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.sq_eq_zero'	propext
+FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost	CircleOp.TwistCost.sq_nonneg'	propext
 FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.M2.det_mul	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.agree_back	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.det_stepMat	propext, Classical.choice, Quot.sound
