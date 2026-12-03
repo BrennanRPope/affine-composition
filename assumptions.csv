@@ -1856,7 +1856,7 @@ FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts,ThreadsFromProducts.trade_
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.additive_of_flat_dial,,,,
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.carries_every_dial,,,,
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.commute_add,,,,
-FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.commute_neg,,,,
+FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.commute_neg,yes,yes,yes,
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.commute_smul,,,,
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.hom_multiplies,yes,yes,yes,
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced,ProductForced.joined_slopes_commute,yes,yes,yes,
