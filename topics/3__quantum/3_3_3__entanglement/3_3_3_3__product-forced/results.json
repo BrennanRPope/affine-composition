@@ -83,5 +83,17 @@
  "the product's placement carries the operation on every dial; the det map, a map that keeps every value, and the log map are each tied to one dial, so keeping the dial on both sides is not enough, but not depending on it is": {
   "pass": true,
   "detail": "max error over dials [0.0, 0.3, 0.7, 1.5, -2.0]: product 0e+00; det map 1e-15 at 0.7 but at least 0.20 elsewhere; a o b -> diag(a, det part): 8e-16 at 0.7, wall to wall (0e+00), keeps every value, yet adds wrongly by 0.75 and spans 5 > 4; the log map turns o_0.7 into plain adding (4e-16), the flat dial, and misses o_0.7 by 0.16. (Lean: ProductForced.additive_of_flat_dial, carries_every_dial)"
+ },
+ "local k alone does not settle it: the det, keep and log families, rewritten on each dial, treat every change of units alike and are still not the product": {
+  "pass": true,
+  "detail": "unit-change errors 0e+00, 0e+00, 0e+00; the keep map still adds wrongly by 0.75"
+ },
+ "asked of the values themselves (one rule on every dial, so halving a value halves its place), only the product's placement passes both tests: the det, keep and log maps fail the halving test, and the ray map, which halves correctly, carries no dial": {
+  "pass": true,
+  "detail": "product a -> a (x) 1: units 0e+00, dial 0e+00; det map, dial 0.7: units 6e-02, dial 7e-16; keeps every value, dial 0.7: units 9e-02, dial 8e-16; ray map: scales right, bends between rays: units 0e+00, dial 3e-01; log map units 0.13. (Lean: ProductForced.additive_of_units)"
+ },
+ "the walk lands exactly, its halfway point is (a + b)/2 for every pair tried, and a pair where 1 + k a can't be inverted is reached by a shift, so units plus one dial give adding on every pair of a finite cell": {
+  "pass": true,
+  "detail": "largest miss 1e-13 over 2000 random pairs (0 needed a shift); for a = -1/k + a nilpotent part, det(1 + k a) = 0e+00, and the shift s = 0.1 makes every step invertible"
  }
 }

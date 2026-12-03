@@ -207,9 +207,9 @@ end Round2
 
 /-! ### Round 3: units make the joint blind to the dial
 
-A dial is a choice of units (C03; 4.4.29.37 cell by cell). Read "the theory assumes no unit" as: the rule that puts a
-cell's values into the joint is the same whatever units the cell writes them in, so halving a cell's values halves
-their place in the joint, `f (h * x) = hJ * f x` with h + h = 1. That alone does not make f add (a map can scale
+A dial is a choice of units (C03; 4.4.29.37 cell by cell). Unit changes alone rule nothing out: any rule written on
+each dial as φ(k·a)/k treats every unit alike (the det map is one). Ask it of the values instead: one rule on every
+dial, so halving a cell's values halves their place in the joint, `f (h * x) = hJ * f x` with h + h = 1. That alone does not make f add (a map can scale
 correctly along every ray and still bend between rays). But together with carrying the operation on one dial it does:
 `additive_of_units`. The proof walks from a to b along the operation, a ∘ c = b, and checks the halfway point
 a ∘ (h c), which lands at h (a + b); the step needs 1 + k·a to be invertible so that such a c exists. -/

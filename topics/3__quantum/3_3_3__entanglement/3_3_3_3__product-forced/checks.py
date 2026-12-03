@@ -316,6 +316,84 @@ curves["t9_dials"] = np.array(dials); curves["t9_emb"] = np.array(emb_err); curv
 curves["t9_keep"] = np.array(keep_err)
 
 P()
+P("ROUND 3 (Dec 3): does local k, a dial being units, make the joint blind to the dial?")
+P()
+P("T10. Units: if a dial is only units, can the joint still see it?")
+# A dial is units (C03). Read "no unit" as: halving a cell's values halves their place in the joint, f(h a) = h f(a).
+# Test every placement above, plus a ray map that scales right along every ray but bends between rays.
+def unit_err(F, trials=50, lam=0.5):
+    e = 0.0
+    for _ in range(trials):
+        a = 0.3 * rng.normal(size=(2, 2))
+        e = max(e, np.abs(F(lam * a) - lam * F(a)).max())
+    return e
+ray = lambda a: np.kron(a + 0.3 * (a @ a) / (np.linalg.norm(a) + 1e-300), I)
+maps = [("product a -> a (x) 1", emb, None), ("det map, dial 0.7", detm, 0.7), ("keeps every value, dial 0.7", keep, 0.7),
+        ("ray map: scales right, bends between rays", ray, None)]
+t10 = []
+for name, F, kk in maps:
+    ue = unit_err(F)
+    de = min(carry_err(F, d) for d in [0.3, 0.7, 1.5, -2.0])
+    t10.append((name, ue, de))
+    P(f"  {name:45s} units error {ue:8.1e}   best dial error {de:8.1e}")
+logu = max(abs(L(0.5 * x) - 0.5 * L(x)) for x in xs[:, 0])
+P(f"  {'log map (numbers), dial 0.7 -> flat':45s} units error {logu:8.1e}")
+# Local k alone: a rule written on each dial k as f_k(a) = phi(k a)/k treats every unit alike, f_{k/l}(l a) = l f_k(a).
+# The det family, the keep family and the log family are all of this kind, so unit changes on their own rule nothing out.
+def cov_err(Fk, k0=0.7, lam=0.5, trials=50):
+    e = 0.0
+    for _ in range(trials):
+        a = 0.3 * rng.normal(size=(2, 2))
+        e = max(e, np.abs(Fk(k0 / lam, lam * a) - lam * Fk(k0, a)).max())
+    return e
+det_k = lambda kk, a: np.array([[(np.linalg.det(np.eye(2) + kk * a) - 1) / kk]])
+keep_k = lambda kk, a: keep(a, kk)
+log_k = lambda kk, a: np.array([[np.log(abs(np.linalg.det(np.eye(2) + kk * a))) / kk]])
+cov = [cov_err(det_k), cov_err(keep_k), cov_err(log_k)]
+P(f"  local k alone (the rule may be rewritten on each dial): det {cov[0]:.0e}, keep {cov[1]:.0e}, log {cov[2]:.0e}: "
+  "all treat every unit alike")
+check("local k alone does not settle it: the det, keep and log families, rewritten on each dial, treat every change of "
+      "units alike and are still not the product",
+      max(cov) < 1e-12 and keep_add > 0.1,
+      f"unit-change errors {cov[0]:.0e}, {cov[1]:.0e}, {cov[2]:.0e}; the keep map still adds wrongly by {keep_add:.2f}")
+# Units turn one dial into all of them: a placement that commutes with halving and carries dial k carries dial k/2^n too.
+half_dials = [0.7 / 2 ** n for n in range(6)]
+emb_half = max(carry_err(emb, d) for d in half_dials)
+check("asked of the values themselves (one rule on every dial, so halving a value halves its place), only the "
+      "product's placement passes both tests: the det, keep and log maps fail the halving test, and the ray map, which "
+      "halves correctly, carries no dial",
+      t10[0][1] < 1e-12 and t10[0][2] < 1e-12 and min(t10[1][1], t10[2][1]) > 1e-3 and logu > 1e-3
+      and t10[3][1] < 1e-12 and t10[3][2] > 1e-2 and emb_half < 1e-12,
+      "; ".join(f"{n}: units {u:.0e}, dial {d:.0e}" for n, u, d in t10) + f"; log map units {logu:.2f}. "
+      "(Lean: ProductForced.additive_of_units)")
+curves["t10_unit"] = np.array([u for _, u, _ in t10]); curves["t10_dial"] = np.array([d for _, _, d in t10])
+curves["t10_log_unit"] = np.array([logu])
+
+P()
+P("T11. The proof's walk: a to b along the operation, and its halfway point")
+# For a, b and dial k, solve a o_k c = b, c = (1 + k a)^-1 (b - a); then a o_k (c/2) = (a + b)/2 for every matrix pair.
+kk = 0.7
+walk = 0.0; nsing = 0
+for _ in range(2000):
+    a, b = rng.normal(size=(2, 2)), rng.normal(size=(2, 2))
+    m = np.eye(2) + kk * a
+    if abs(np.linalg.det(m)) < 1e-9: nsing += 1; continue
+    c = np.linalg.solve(m, b - a)
+    walk = max(walk, np.abs(op(a, c, kk) - b).max(), np.abs(op(a, c / 2, kk) - (a + b) / 2).max())
+# When 1 + k a can't be inverted, shift by a number s: (a + s) + (b - s), each pair then walkable. Find s for a bad a.
+abad = -np.eye(2) / kk + np.array([[0.0, 1.0], [0.0, 0.0]])
+bad = abs(np.linalg.det(np.eye(2) + kk * abad))
+ok_s = None
+for s in np.linspace(0.1, 3, 30):
+    dets = [np.linalg.det(np.eye(2) + kk * (abad + s * np.eye(2))), 1 + kk * s, 1 - kk * s]
+    if min(abs(d) for d in dets) > 1e-3: ok_s = s; break
+check("the walk lands exactly, its halfway point is (a + b)/2 for every pair tried, and a pair where 1 + k a can't be "
+      "inverted is reached by a shift, so units plus one dial give adding on every pair of a finite cell",
+      walk < 1e-10 and nsing == 0 and bad < 1e-12 and ok_s is not None,
+      f"largest miss {walk:.0e} over 2000 random pairs ({nsing} needed a shift); for a = -1/k + a nilpotent part, "
+      f"det(1 + k a) = {bad:.0e}, and the shift s = {ok_s:.1f} makes every step invertible")
+
+P()
 P("ALL PASS" if ok_all else "SOME FAIL")
 import os
 here = os.path.dirname(os.path.abspath(__file__))
