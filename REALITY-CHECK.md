@@ -6,10 +6,9 @@
 
 | How far | Targets |
 |---|---|
-| checked, not in Lean | 5 |
-| partly shown | 17 |
-| borrowed | 7 |
-| forced fit | 3 |
+| partly shown | 18 |
+| borrowed | 10 |
+| forced fit | 4 |
 | not yet | 28 |
 
 ## Matter and particles
@@ -45,9 +44,9 @@
 |---|---|---|---|
 | G1 | Everything falls the same way, whatever it is made of. | partly shown | Gravity enters as each place's clock rate, which anything with a clock reads the same way (C69, C70). That matter is made of the net's turns isn't shown. |
 | G2 | Gravity pulls as 1/r² at long range, grows with mass and never cancels. | borrowed | Comes with Einstein's equation, which the relabelling-fair frame gives; fairness to sliding points in 4D is borrowed (C80, C81). |
-| G3 | Light grazing the Sun bends. | checked, not in Lean | 1.751 arcseconds with nothing tuned (C69), on the working assumption that relabelling points costs nothing. At this order the theory is general relativity, and the measured value is fitted through PPN's γ, so the comparison is borrowed. Lean: `SyncStretch.frame_sync_gamma_one`. Predicts 1751000 microarcseconds (measured range 1750800 to 1751500). |
-| G4 | Mercury's orbit turns faster than Newton's pull from the other planets explains. | checked, not in Lean | 42.98 arcseconds a century (C69), on the same working assumption as G3; the measured residual comes from ephemerides fitted in the PPN framework, so the comparison is borrowed. Predicts 4298 hundredths of an arcsecond per century (measured range 4290 to 4306). |
-| G5 | Clocks run slower lower down in a gravitational field. | checked, not in Lean | The price of energy at a place is its clock rate, which is the gravitational redshift (C70); compared with raw clock measurements. Lean: `BudgetPrice.shadow_price_is_potential`. |
+| G3 | Light grazing the Sun bends. | borrowed | 1.751 arcseconds with nothing tuned (C69), but on the working assumption that relabelling points costs nothing, which at this order makes the theory general relativity; and the measured value is fitted through PPN's γ. Both make it borrowed, so a Lean proof of the number would not make it count. Lean: `SyncStretch.frame_sync_gamma_one`. Predicts 1751000 microarcseconds (measured range 1750800 to 1751500). |
+| G4 | Mercury's orbit turns faster than Newton's pull from the other planets explains. | borrowed | 42.98 arcseconds a century (C69), on the same working assumption as G3, and the measured residual comes from ephemerides fitted in the PPN framework, so it is borrowed twice over. Predicts 4298 hundredths of an arcsecond per century (measured range 4290 to 4306). |
+| G5 | Clocks run slower lower down in a gravitational field. | borrowed | The price of energy at a place is its clock rate (proved), which reads as the gravitational redshift (C70), compared with raw clock measurements. But that every mass slows clocks the same way is put in, the borrowed piece of docs/AXIOMS.md section 4, so the slowing itself is borrowed. Lean: `BudgetPrice.shadow_price_is_potential`. |
 | G6 | Orbiting pairs lose energy to gravitational waves, which travel at light speed with two polarizations. | borrowed | Waves come with Einstein's equation from the relabelling-fair frame (C80), which borrows fairness to sliding points (C81). |
 | G7 | Black holes exist: they merge, ring down and cast shadows. | borrowed | The spinning hole is Kerr's and rings as GW250114 did, through the relabelling-fair frame (C80, C81). The earlier exponential patch rang about 15% low and was retired (C79). |
 | G8 | A spinning mass drags the space round it. | borrowed | Comes with the Kerr solution (C80). |
@@ -60,7 +59,7 @@
 | L1 | There is one top speed, the same for every observer. | partly shown | Velocity addition is the operation, and its walls are the light cone ±c (proved, a reframing). The dial that gives a finite top speed is chosen, not derived. Lean: `Relativity.dop_vel`, `Relativity.landscape_walls`. |
 | L2 | The laws are the same in every moving frame: there is no preferred frame. | borrowed | Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays borrowed (C81). |
 | L3 | Space has three directions and time has one. | partly shown | Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7. |
-| L4 | Nothing outruns light, and causes come before their effects. | partly shown | In the log a change spreads at most one cell per step, a light cone (proved; C56). That causes come first rests on the log being append-only (C25, a hypothesis). Lean: `GrownHelix.light_cone`. |
+| L4 | Nothing outruns light, and causes come before their effects. | partly shown | In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same axiom-5 write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open). Lean: `GrownHelix.light_cone`, `AppendOnly.readBack_is_write`. |
 | L5 | Moving clocks run slow and moving rulers shorten. | partly shown | Follows from velocity addition at the chosen dial (C10), so it shares L1's gap. |
 | L6 | Two boosts in different directions leave a rotation (Thomas precession). | partly shown | Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial. Lean: `TwistedBoosts.twist_half_angle`. |
 
@@ -71,8 +70,8 @@
 | Q1 | Order matters: measuring position then momentum is not the same as measuring them the other way round. | partly shown | Maps on different dials don't commute (proved; C06). Measurement itself isn't built from the axioms. Lean: `CircleOp.LawNonComm.order_gap`, `CircleOp.LawNonComm.quat_order_matters`. |
 | Q2 | Single particles interfere with themselves, even sent one at a time. | partly shown | Feynman's path sum is the operation at k = i (C15, C61, C65); a single particle to interfere waits on M1. Lean: `Checkerboard.circ_chain`. |
 | Q3 | Odds are the squared size of an amplitude (the Born rule). | partly shown | For a pair read at two ends, the rule is forced to the half turn (1 + cos θ)/2 (C72), on flagged axioms 6 and 7. Not shown in general. Lean: `Entanglement.half_turn_trades_nothing`. |
-| Q4 | Amplitudes need complex numbers; real ones are not enough. | checked, not in Lean | Complex values are picked out by axioms 1 to 3 together with flagged axioms 6 and 7 (C82). |
-| Q5 | Entangled pairs beat Bell's limit of 2, up to 2√2, and still send no signal. | checked, not in Lean | The axioms alone stay within Bell's 2 (proved; C71). With flagged axioms 6 and 7 a pair reaches exactly 2√2 and sends no signal (C72, C98). Lean: `Entanglement.chshFixed_pm`. |
+| Q4 | Amplitudes need complex numbers; real ones are not enough. | forced fit | Complex values are picked out by axioms 1 to 3 together with flagged axioms 6 and 7 (C82, checked numerically). FORCED FIT: axioms 6 and 7 are the two readings found to make complex values fall out, so using them to get complex values is a fit to this target, not a derivation. |
+| Q5 | Entangled pairs beat Bell's limit of 2, up to 2√2, and still send no signal. | partly shown | The axioms alone stay within Bell's 2 (proved; C71). The half-turn rule reaches exactly 2√2, never more, and sends no signal (proved Dec 2; C72). Getting the half-turn rule still needs flagged axioms 6 and 7 (C98) and the append-only log (C25, a hypothesis), so it can't count yet. Lean: `Entanglement.chshFixed_pm`, `Entanglement.half_turn_never_more`, `Entanglement.half_turn_reaches`, `Entanglement.half_turn_no_signal`. |
 | Q6 | A measurement gives one definite result. | not yet | An append-only log keeps one record (C25, a hypothesis); collapse fits it only as bookkeeping (C60). |
 | Q7 | Energy comes in quanta set by Planck's constant, and bound systems have discrete levels. | borrowed | Energy is read as a turning rate (C14, a position), so E = ħω is built in, not derived. No discrete levels yet. |
 | Q8 | The electron's magnetic moment is g/2 = 1.00115965218059(13). | not yet | Nothing yet. |
@@ -85,7 +84,7 @@
 | T1 | Time has a direction: we remember the past, not the future. | not yet | The operation gives no arrow of time (proved; C27, C35). An arrow comes only from the log being append-only (C25), a hypothesis. Lean: `GrownHelix.undo_comp`, `TwoWayDial.time_symmetric`. |
 | T2 | The entropy of a closed system never falls (the second law). | not yet | Carnot's step is a step of the operation (C18), but the second law isn't derived. |
 | T3 | Erasing a bit of information costs at least kT ln 2 of heat. | not yet | Nothing yet. |
-| T4 | Closed quantum systems lose no information: their evolution can be undone. | partly shown | Every write of the log reads back exactly (proved; C29). That the universe is such a log is a hypothesis (C25). Lean: `WrittenEdge.write_reads_back`. |
+| T4 | Closed quantum systems lose no information: their evolution can be undone. | partly shown | Every write of the log reads back exactly (proved; C29), and with axiom 5's two-entry write the last two entries fix the whole past for every pull, so overwriting loses nothing (proved; C102). Partly: that rests on flagged axiom 5, and that the universe is such a log is a hypothesis (C25). Lean: `WrittenEdge.write_reads_back`, `AppendOnly.history_from_two`. |
 
 ## What is conserved
 
