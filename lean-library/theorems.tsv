@@ -1860,6 +1860,7 @@ FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.commute_add
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.commute_neg	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.commute_smul	
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.half_through	
+FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.halving_of_additive	
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.hom_multiplies	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.joined_slopes_commute	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.joint_lift	propext, Classical.choice, Quot.sound
