@@ -205,4 +205,75 @@ theorem carries_every_dial {A : Type} [Ring A] (f : A → J) (hadd : ∀ x y : A
 
 end Round2
 
+/-! ### Round 3: units make the joint blind to the dial
+
+A dial is a choice of units (C03; 4.4.29.37 cell by cell). Read "the theory assumes no unit" as: the rule that puts a
+cell's values into the joint is the same whatever units the cell writes them in, so halving a cell's values halves
+their place in the joint, `f (h * x) = hJ * f x` with h + h = 1. That alone does not make f add (a map can scale
+correctly along every ray and still bend between rays). But together with carrying the operation on one dial it does:
+`additive_of_units`. The proof walks from a to b along the operation, a ∘ c = b, and checks the halfway point
+a ∘ (h c), which lands at h (a + b); the step needs 1 + k·a to be invertible so that such a c exists. -/
+section Round3
+variable {A J : Type} [Ring A] [Ring J]
+
+/-- Two halves make a whole: h·x + h·x = x when h + h = 1. -/
+theorem two_halves (h x : J) (hh : h + h = 1) : h * x + h * x = x := by
+  rw [← Semiring.right_distrib, hh, Semiring.one_mul]
+
+/-- (p + q) + (p + q) = (p + p) + (q + q). -/
+theorem add_shuffle (p q : J) : (p + q) + (p + q) = (p + p) + (q + q) := by
+  calc (p + q) + (p + q) = p + (q + (p + q)) := Semiring.add_assoc p q (p + q)
+    _ = p + ((q + p) + q) := by rw [Semiring.add_assoc q p q]
+    _ = p + ((p + q) + q) := by rw [Semiring.add_comm q p]
+    _ = p + (p + (q + q)) := by rw [Semiring.add_assoc p q q]
+    _ = (p + p) + (q + q) := (Semiring.add_assoc p p (q + q)).symm
+
+/-- A central half moves through a triple product: (k·a)(h·c) = h·(k·a·c). -/
+theorem half_through {R : Type} [Ring R] (h k a c : R) (hc : ∀ x : R, h * x = x * h) :
+    k * a * (h * c) = h * (k * a * c) := by
+  rw [← Semiring.mul_assoc (k * a) h c, ← hc (k * a), Semiring.mul_assoc h (k * a) c]
+
+/-- **Units plus one dial give adding.** A placement f that carries the operation on dial k (to dial kJ) and that
+halving commutes with (f (h x) = hJ f x, h and hJ central halves) adds on any pair a, b that the operation joins,
+a ∘ₖ c = b for some c (always so when 1 + k·a is invertible: c = (1 + k·a)⁻¹(b − a)). -/
+theorem additive_of_units (f : A → J) (k h : A) (kJ hJ : J)
+    (hh : h + h = 1) (hhJ : hJ + hJ = 1)
+    (hc : ∀ x : A, h * x = x * h) (hcJ : ∀ y : J, hJ * y = y * hJ)
+    (hom : ∀ x : A, f (h * x) = hJ * f x)
+    (dial : ∀ x y : A, f (circN k x y) = circN kJ (f x) (f y))
+    (a b c : A) (hab : a + (1 + k * a) * c = b) :
+    f (a + b) = f a + f b := by
+  -- the step from a to b: a ∘ c = b
+  have e1 : a + c + k * a * c = b := by
+    rw [← hab, Semiring.right_distrib, Semiring.one_mul, Semiring.add_assoc]
+  have f1 : f b = f a + f c + kJ * f a * f c := by
+    have t := dial a c
+    unfold circN at t
+    rw [e1] at t
+    exact t
+  -- the halfway step lands at h (a + b)
+  have e2 : a + h * c + k * a * (h * c) = h * (a + b) := by
+    calc a + h * c + k * a * (h * c) = (h * a + h * a) + h * c + h * (k * a * c) := by
+          rw [two_halves h a hh, half_through h k a c hc]
+      _ = h * a + ((h * a + h * c) + h * (k * a * c)) := by
+          rw [Semiring.add_assoc (h * a + h * a) (h * c) _, Semiring.add_assoc (h * a) (h * a) _,
+            Semiring.add_assoc (h * a) (h * c) _]
+      _ = h * a + h * (a + c + k * a * c) := by
+          rw [Semiring.left_distrib h (a + c) (k * a * c), Semiring.left_distrib h a c]
+      _ = h * a + h * b := by rw [e1]
+      _ = h * (a + b) := (Semiring.left_distrib h a b).symm
+  have f2 : hJ * f (a + b) = f a + hJ * (f c + kJ * f a * f c) := by
+    have t := dial a (h * c)
+    unfold circN at t
+    rw [e2, hom, hom] at t
+    rw [t, half_through hJ kJ (f a) (f c) hcJ, Semiring.left_distrib hJ (f c) _, Semiring.add_assoc]
+  calc f (a + b) = hJ * f (a + b) + hJ * f (a + b) := (two_halves hJ _ hhJ).symm
+    _ = (f a + hJ * (f c + kJ * f a * f c)) + (f a + hJ * (f c + kJ * f a * f c)) := by rw [f2]
+    _ = (f a + f a) + (hJ * (f c + kJ * f a * f c) + hJ * (f c + kJ * f a * f c)) := add_shuffle _ _
+    _ = (f a + f a) + (f c + kJ * f a * f c) := by rw [two_halves hJ _ hhJ]
+    _ = f a + f b := by
+        rw [f1, Semiring.add_assoc (f a) (f a) _, Semiring.add_assoc (f a) (f c) _]
+
+end Round3
+
 end ProductForced
