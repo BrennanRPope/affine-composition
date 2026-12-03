@@ -92,15 +92,20 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   1 + 3 (2×2 Hermitian values have determinant t² − x² − y² − z² and the operation's wall on them is the light cone;
   [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) G3, G4; C47) and quantum's complex amplitudes (C61). The
   derivation also reads axiom 3's "tend to agree" as settling to exact agreement of neighbouring quarter turns (section 5).
-  *Now rests on one reading (Dec 3, round 4):* for finite cells, the product follows once **a cell's copy in the joint
-  has no tear at the wall**: it passes smoothly through the wall, and numbers stay numbers. That forces the copy to add
-  (C105's piece; halving and adding are the same, Lean). The axioms alone don't force it: a map that keeps numbers and
-  every value still fails to add, and tears at the wall. No order between cells follows from local frames: B can't see
-  A's re-zeros, which needs clock and rulers together (axioms 2 and 6). The wall staying a wall rules out the side-by-side
-  joint, and sync picks the complex half (C82). Still flagged: smoothness at the wall is a reading, not derived; the step
-  from it to adding is known representation theory, checked for 2 × 2 cells, not in Lean; and it fails for infinite cells
-  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108, checked, algebra in
-  Lean; [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
+  *Now rests on one reading (Dec 3, 21:23, swapped from round 4's "no tear at the wall"):* for finite cells, the product
+  follows once **the joint is built from a cell's entries and numbers by the operation itself**, on its dials, with no
+  log. Dial 0 adds and dial 1 multiplies after a shift by one, so this is the same as "built by adding and multiplying"
+  (Lean, both ways), and then a copy that multiplies and keeps numbers adds, at any degree and cell size (Lean). Round 4's
+  reading, no tear at the wall, is shown independent of the operation (a Lean placement multiplies, keeps numbers and
+  every value, tears and doesn't add) and no frame or chart removes the wall
+  ([3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md),
+  C111). No order between cells follows from local frames: B can't see A's re-zeros, which needs clock and rulers
+  together (axioms 2 and 6). The wall staying a wall rules out the side-by-side joint, and sync picks the complex half
+  (C82). Still flagged: the reading is axiom 1 read literally as the only way anything is made, not derived; it needs
+  the flat dial 0 besides a curved one (one curved dial alone can't add, its wall absorbs), values that never wrap round
+  (mod 5 a polynomial impostor survives), and no log (a log lets the tear back in); and it fails for infinite cells
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108;
+  [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
   and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged); turns at a cell are multiplications by its values (axiom 6, flagged); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
@@ -154,7 +159,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | Feynman's path weight is the operation at k = i | C61 | 4.4.28 |
 | Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, quaternion and octonion values (Dec 2, on Brennan's word) | C82 | 4.4.29.32 |
 | Entanglement from flagged axioms 6 and 7: any meeting beyond local turns leaves a thread that local turns can't open or close, and a reading that keeps its entry settles the far end and sends nothing; with C95 this replaces axiom 4 (retired Dec 2, 19:36, Brennan: "Retire it"); the algebra is in Lean | C98 | 3.3.3.2 |
-| **Two cells combine as the tensor product, partly derived** (core result since Dec 3, 20:40, Brennan: "That feels like something we need to have as part of our core results"): for finite cells, the product is forced by the operation once a cell's copy in the joint has no tear at the wall; no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading, the axioms alone leave a map that doesn't halve, the step from smoothness to adding is known representation theory checked for 2 × 2 cells, and it fails for infinite cells; the algebra is in Lean | C108 | [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md) |
+| **Two cells combine as the tensor product, partly derived** (core result since Dec 3, 20:40, Brennan: "That feels like something we need to have as part of our core results"): for finite cells, the product is forced once the joint is built from a cell's entries and numbers by the operation itself (no log); no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading (it replaced "no tear at the wall", which is independent of the operation, on Dec 3, 21:23), and it fails for infinite cells; the step from the reading to adding is in Lean for every finite cell | C108, C111 | [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md) |
 | Penrose's spin-network chances from the axioms | C44 | 4.5.5 |
 | Collapse fits the log only as bookkeeping | C60 | 4.4.28 |
 | Stam's graphics fluid is Navier–Stokes with a grain | C48 | 6.2.9 |
@@ -188,8 +193,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   record is the joint record of its two cells (this was axiom 4's thread; since axiom 4 is now derived from axiom 7,
   C98, that route would be circular, and axiom 7 needs a reason of its own); axiom 6 from the lift, 1 + k(a∘b) = (1 + ka)(1 + kb),
   which already makes each step a multiplication. Neither is derived yet. Axiom 7's own reason, Dec 3: for finite cells
-  it narrows to one reading, a cell's copy in the joint has no tear at the wall (3.3.3.3, C108); the wall's one-way
-  crossing (C04) or the append-only log might supply it, untested.
+  it narrows to one reading, the joint is built from a cell's entries and numbers by the operation itself (3.3.3.3.1,
+  C111); no tear at the wall, frames, charts, the append-only log and a log on one dial were tried and don't supply it.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).

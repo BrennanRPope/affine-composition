@@ -150,7 +150,7 @@ log", then "if you could take the K from one and the K from another and equate t
 
 - **After round 3, axiom 7 rests on reading axiom 1 literally:** the joint is made from a cell's entries and numbers by
   the operation on its dials, with values that never wrap round. Then it is derived (Lean for every finite cell). Whether
-  to read axiom 1 that way is Brennan's call.
+  to read axiom 1 that way stays a choice: on Dec 3, 21:23 Brennan left the pick open ("Just pick one, and I will be happy with it"), and axiom 7's note now names this reading, flag kept (docs/AXIOM-CHANGELOG.md).
 - **Axiom 7's flag stays until then,** because "built by adding and multiplying" is a reading, not derived. But it is now an
   algebraic reading with a proved consequence for every finite cell, where round 4's was analytic with a cited one for
   2 × 2 cells.

@@ -15,6 +15,25 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 21:23 · reading swapped, still flagged: axiom 7 now rests on "built by the operation itself"
+
+- **Why:** asked whether axiom 7's note should rest on "the joint is built from a cell's entries and numbers by the
+  operation itself" instead of "no tear at the wall", Brennan: "So, axiom 7, as far as that note goes, I have no idea.
+  Just pick pick one, and I will be happy with it" (21:23). The pick was the new reading. It came out of his own
+  question at 21:06: "isn't that something we can show adding and multiplying is something we can show as a value of k".
+- **Fixed:** "no tear at the wall" is shown independent of the operation (a Lean placement multiplies, keeps numbers and
+  every value, tears and doesn't add), so it could never be derived from axiom 1. The new reading is axiom 1 read
+  literally: dial 0 adds and dial 1 multiplies after a shift, so "built by the operation" is "built by adding and
+  multiplying" (Lean, both ways), and from it a copy that multiplies and keeps numbers adds, at any degree and cell
+  size (Lean). That replaces round 4's cited representation theory, checked only for 2 × 2 cells.
+- **Broke or put at risk:** the flag stays: reading axiom 1 as the only way anything is made is a choice, not derived.
+  It needs the flat dial 0 besides a curved one (one curved dial can't add), which sits awkwardly with local k's
+  "a dial is only units" (units can't reach dial 0); values that never wrap round (mod 5 a polynomial impostor
+  survives); and no log (a log lets the tear back in). It still fails for infinite cells.
+- **Pages and claims:** docs/AXIOMS.md (axiom 7's note, the tensor product row, section 5), its picture, 3.3.3.3,
+  3.3.3.3.1, C108 (claim text), C111.
+- **Commit:** this push.
+
 ### 2026-12-03 20:52 · added, derived: the Fourier transform joins the core theorems (C109)
 
 - **Why:** Brennan, asked whether the proven Fourier part goes into the core results, marked to match what it rests on:

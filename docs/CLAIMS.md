@@ -113,7 +113,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C98 | checked result | 2 | ready | reframing | With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond local turns ties the record into … | C44, C71, C82, C95 |
 | C72 | checked result | 2 | draft | reframing, **forced fit** | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C71 |
 | C73 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C71 |
-| C108 | checked result | 2 | draft | reframing, bound | For finite cells, flagged axiom 7's product follows from the operation and one reading, that a cell's copy in the … | C02, C04, C82, C105 |
+| C108 | checked result | 2 | draft | reframing, bound | For finite cells, flagged axiom 7's product follows from the operation and one reading, now that the joint is built … | C02, C04, C82, C105 |
 | C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the operation's quantum dial: … | – |
 
 ### 4 · [Gravity, spacetime, time](../topics/4__gravity/)
@@ -1511,7 +1511,7 @@ With rulers composing like clocks at every order, the lift makes gravity's whole
 
 ### C108 · checked result · reframing · bound
 
-For finite cells, flagged axiom 7's product follows from the operation and one reading, that a cell's copy in the joint passes smoothly through the wall (the axioms alone leave a map that doesn't halve), with no order between cells from each cell's own frame, the wall ruling out the side-by-side joint and sync picking the complex half.
+For finite cells, flagged axiom 7's product follows from the operation and one reading, now that the joint is built from a cell's entries and numbers by the operation itself (until Dec 3, 21:23 no tear at the wall, shown independent in C111), with no order between cells from each cell's own frame, the wall ruling out the side-by-side joint and sync picking the complex half.
 
 - **Page:** [3.3.3.3-W](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md) Is the product forced? Axiom 7 from the operation plus two readings: linearity and no order between cells (write-up draft)
 - **Lean:** `ProductForced.hom_multiplies`, `ProductForced.wall_absorbs_iff_unit`, `ProductForced.order_free_iff`, `ProductForced.order_free_of_commute`, `ProductForced.joint_mul`, `ProductForced.joint_lift`, `ProductForced.joined_slopes_commute`, `ProductForced.split_square_one`, `ProductForced.split_idem_same`, `ProductForced.split_idem_opp`, `ProductForced.split_orth`, `ProductForced.split_same`, `ProductForced.split_opposite`, `ProductForced.rezero_invisible_iff`, `ProductForced.commute_add`, `ProductForced.commute_neg`, `ProductForced.commute_smul`, `ProductForced.order_free_from_frames`, `ProductForced.additive_of_flat_dial`, `ProductForced.carries_every_dial`, `ProductForced.additive_of_units`, `ProductForced.halving_of_additive`
