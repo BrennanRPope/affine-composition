@@ -394,6 +394,89 @@ check("the walk lands exactly, its halfway point is (a + b)/2 for every pair tri
       f"det(1 + k a) = {bad:.0e}, and the shift s = {ok_s:.1f} makes every step invertible")
 
 P()
+P("ROUND 4 (Dec 3): can the halving rule be derived from the operation and the axioms?")
+P()
+P("T12. Maps that carry the operation, tried against what the axioms ask of a joint")
+# Carrying the operation on dial k means the slope map M(m), with f(a) = (M(1 + k a) - 1)/k, is multiplicative and
+# sends 1 to 1. Tests the axioms can ask of it: numbers stay numbers (a turn z and a size r of the cell are the same
+# turn and size in the joint: sync, C82, and the frame's rulers), the joint keeps every value (no two slopes land on
+# one, walls included), and halving. One more, not an axiom: values pass smoothly through the wall.
+def phase(z): return 0.0 if abs(z) < 1e-300 else z / abs(z)
+def bd(x, y): return ds(x, y)
+I2c = np.eye(2, dtype=complex)
+cat = [
+    ("product m (x) 1", lambda m: np.kron(m, I2c)),
+    ("det", lambda m: np.array([[np.linalg.det(m)]])),
+    ("keep: m beside det m", lambda m: bd(m, np.array([[np.linalg.det(m)]]))),
+    ("m (x) m", lambda m: np.kron(m, m)),
+    ("m beside its mirror conj m", lambda m: bd(m, m.conj())),
+    ("m |det m|^1/2", lambda m: m * abs(np.linalg.det(m)) ** 0.5),
+    ("m beside m |det m|^1/2", lambda m: bd(m, m * abs(np.linalg.det(m)) ** 0.5)),
+    ("m beside conj m . phase(det m)", lambda m: bd(m, m.conj() * phase(np.linalg.det(m)))),
+]
+def rc2(): return rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2))
+kk = 0.7
+rows4 = []
+for name, M in cat:
+    N = M(I2c).shape[0]; IJ = np.eye(N)
+    mul = max(np.abs(M(a @ b) - M(a) @ M(b)).max() for a, b in [(rc2(), rc2()) for _ in range(40)])
+    one = np.abs(M(I2c) - IJ).max()
+    turn = max(np.abs(M(z * I2c) - z * IJ).max() for z in np.exp(1j * rng.uniform(0, 2 * np.pi, 30)))
+    size = max(np.abs(M(r * I2c) - r * IJ).max() for r in rng.uniform(0.1, 4, 30))
+    m3 = rc2()
+    S = [np.diag([1, 0]).astype(complex), np.diag([0, 1]).astype(complex), np.diag([2, 0]).astype(complex),
+         np.array([[0, 1], [0, 0]], complex), np.zeros((2, 2), complex), m3, -m3, 1j * m3,
+         np.diag([np.linalg.det(m3), 1])]
+    coll = sum(np.abs(M(S[i]) - M(S[j])).max() < 1e-9 for i in range(len(S)) for j in range(i + 1, len(S)))
+    w0 = np.diag([1, 0]).astype(complex)
+    jump = max(np.abs(M(np.diag([1, 1e-12 * np.exp(1j * ph)])) - M(w0)).max() for ph in np.linspace(0, 6, 7))
+    f = lambda a: (M(I2c + kk * a) - IJ) / kk
+    half = max(np.abs(f(a / 2) - f(a) / 2).max() for a in [0.4 * rc2() for _ in range(40)])
+    ok_num = turn < 1e-9 and size < 1e-9
+    rows4.append((name, mul, one, ok_num, coll, jump, half))
+    P(f"  {name:32s} carries {max(mul, one):.0e}  numbers {'keep' if ok_num else 'move'}  "
+      f"collisions {coll}  jump at wall {jump:.0e}  halving miss {half:.0e}")
+curves["t12_grid"] = np.array([[r[3], r[4] == 0, r[5] < 1e-3, r[6] < 1e-9] for r in rows4], dtype=float)
+carry_all = all(max(r[1], r[2]) < 1e-9 for r in rows4)
+pass3 = [r[0] for r in rows4 if r[3] and r[4] == 0]
+cex = [r for r in rows4 if r[3] and r[4] == 0 and r[6] > 1e-3]
+check("every map tried carries the operation; holding numbers as numbers and keeping every value leaves two, the "
+      "product and one that doesn't halve, so the operation and the axioms do not force the halving rule",
+      carry_all and len(pass3) == 2 and len(cex) == 1 and "product m (x) 1" in pass3,
+      (f"pass both tests: {', '.join(pass3)}; the second misses halving by {cex[0][6]:.1e}" if cex else "no gap found"))
+smooth = [r[0] for r in rows4 if r[3] and r[4] == 0 and r[5] < 1e-3]
+check("asking that values pass smoothly through the wall closes the gap: the map that slipped through jumps there, "
+      "and the product alone passes every test and halves exactly",
+      smooth == ["product m (x) 1"] and cex and cex[0][5] > 0.5 and rows4[0][6] < 1e-12,
+      f"the gap map jumps by {cex[0][5]:.1f} at the wall when its value turns; the product halves to {rows4[0][6]:.0e}")
+
+P()
+P("T13. Why smoothness closes it: a smooth carried map is built from known pieces, and only one passes")
+# On invertible slopes a smooth map that carries the operation is a representation of GL_2(C) (Cartan: continuous
+# means smooth). Numbers staying numbers makes the scalars act as z, so the pieces split cleanly (sl_2(C) is
+# semisimple). Each piece is V_lam (x) conj V_mu (x) |det|^c: lam = (l1 >= l2) any integers (holomorphic, det powers
+# allowed), mu = (m1 >= 0, 0) after moving conj det into |det| and det, c real. A number z acts as
+# z^|lam| conj(z)^m1 |z|^(2c), so numbers staying numbers needs |lam| - m1 = 1 and |lam| + m1 + 2c = 1, c = -m1.
+# Near the wall, at slope diag(1, t) with t = r e^(i phi), a piece's entries go as r^(w + v + 2c) e^(i (w - v) phi)
+# for weights w in [l2, l1] and v in [0, m1]; passing smoothly needs every power positive, or zero with w = v.
+keep_num = []; smooth4 = []
+for l1 in range(-6, 7):
+    for l2 in range(-6, l1 + 1):
+        for m1 in range(0, 7):
+            if l1 + l2 - m1 != 1: continue
+            c = -m1
+            keep_num.append((l1, l2, m1))
+            ok = all((w + v + 2 * c > 0) or (w + v + 2 * c == 0 and w == v)
+                     for w in range(l2, l1 + 1) for v in range(0, m1 + 1))
+            if ok: smooth4.append((l1, l2, m1))
+check("of the pieces up to weight 6 that keep numbers as numbers, only lam = (1, 0) with no conjugate part reaches "
+      "the wall smoothly: the plain cell, so a smooth carried map is copies of it and halves (known math: "
+      "the finite-dimensional representations of GL_n(C); argued for 2 x 2 cells, not in Lean)",
+      smooth4 == [(1, 0, 0)] and (1, 1, 1) in keep_num,
+      f"{len(keep_num)} pieces keep numbers as numbers, among them the gap map's conjugate piece lam = (1, 1), "
+      f"mu = (1, 0); smooth at the wall: {smooth4}")
+
+P()
 P("ALL PASS" if ok_all else "SOME FAIL")
 import os
 here = os.path.dirname(os.path.abspath(__file__))

@@ -33,7 +33,7 @@ in. The [code of conduct](CODE_OF_CONDUCT.md) applies to every part of the proje
 **Where to start.** [docs/OPEN-TASKS.md](docs/OPEN-TASKS.md) lists work you can pick up without knowing the whole
 theory: claims whose every dependency is already proved, claims one step away, and pages with a named gap. The
 [claims map](docs/CLAIMS-MAP.md) shows the same thing as a picture: what rests on what, coloured by how sure it is.
-Both are generated from the claims table, so they are never stale on main. (Borrowed from the PFR and Equational
+Both are generated from the claims table, so they are never stale on main. (Taken from the PFR and Equational
 Theories projects, whose blueprints and "outstanding tasks" lists let newcomers take a single piece.)
 
 Roughly from smallest to largest:
@@ -74,7 +74,7 @@ A closed issue is done. If you want to work on something with no issue yet, open
 ## Sharing an idea that isn't finished
 
 The Polymath projects found that a group thinks best when people share small steps early, and their rules work here
-too (borrowed Dec 1, 2026):
+too (unproven Dec 1, 2026):
 
 - **Half-baked is welcome.** "It's OK for a mathematical thought to be tentative, incomplete, or even incorrect."
   Post it in the **Research** category of [Discussions](https://github.com/BrennanRPope/root-composition/discussions)
@@ -141,7 +141,7 @@ Brennan's words: "I prefer to use existing work to try to figure this out as opp
   keep the negatives (Brennan: "It's a lot like test-driven development").
 - **Ask before anything goes into the axioms or the core results.** A proved theorem does not change them by itself.
   After each one, Brennan is asked whether and how to add it, with what that would change; pieces added by hand stay
-  marked *borrowed* until they are derived (Brennan: "I do want to be asked if it should be"). Read
+  marked *unproven* until they are derived (Brennan: "I do want to be asked if it should be"). Read
   [docs/AXIOMS.md](docs/AXIOMS.md) before proposing any addition, update it in the same push as any addition Brennan
   approves, and add an entry to [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md), the running list of every change
   to the axioms and core results, with what it fixed and what it broke.
@@ -161,7 +161,7 @@ model where that is possible. Don't compare against a number someone already inf
 relativity or another theory (a mass fitted with Einstein's waveforms, a shadow size calibrated with Kerr simulations),
 because that number already assumes the answer. Brennan, on the GW250114 ringdown: "in the future, as a design
 principal, I don't want to do that again. If we can avoid it, in general". Where the raw data or the refit is out of
-reach, say so and mark the comparison as borrowed, for example in a short "Raw or borrowed" table on the page
+reach, say so and mark the comparison as unproven, for example in a short "Raw or unproven" table on the page
 ([4.4.29.29](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_29__spin-check/README.md) has one). Prefer
 quantities the other theory's reading can't move, like a ratio that cancels the fitted mass.
 

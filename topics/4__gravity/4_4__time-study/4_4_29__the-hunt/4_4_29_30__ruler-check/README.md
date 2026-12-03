@@ -8,7 +8,7 @@
 
 - **What the sync gives (R1, panel 1).** The sync cost that charges nothing for sliding points around, the working assumption 4.4.29.21 already used at lowest order, has one field equation in four dimensions: Einstein's (Lovelock's theorem). For clock e^(−U) and rulers e^(U − cU²/2), empty space satisfies it at second order only when c = 1/2. Any other c needs an extra source of (2c − 1) times Newton's field energy.
 - **To every order (R2, panel 2).** The exact empty-space solution is Schwarzschild's. Its clock agrees with the lift's e^(−U) through second order (so Mercury's 42.98″ stands). Its rulers have c = 1/2. Clock rate times ruler length is 1 − U²/4 exactly in these coordinates: the budget leaks, and it reaches zero at the horizon. The exponential's throat is gone.
-- **The ringing (R3, panel 3).** The spinning solution is Kerr's, so no borrowed recipe is needed, and the ringing's tone and length are Kerr's at every mass and spin. GW250114's fit allows that. Stopping at the c = 1/2 term with the exponential clock above it is not enough: that gives +2.6% at zero spin and about +10% at spin 0.68.
+- **The ringing (R3, panel 3).** The spinning solution is Kerr's, so no unproven recipe is needed, and the ringing's tone and length are Kerr's at every mass and spin. GW250114's fit allows that. Stopping at the c = 1/2 term with the exponential clock above it is not enough: that gives +2.6% at zero spin and about +10% at spin 0.68.
 - **What the patch is (R4).** The exponential frame, fed into the same fair equation, needs an energy density of −(∇U)² e^(−2U)/8π with a field's stresses. That is gravity's own energy, which Einstein's equation already counts, added again with a minus sign (4.4.29.27 found the same source). Fairness alone doesn't forbid an added source, so the axioms don't rule the patch out. They just don't call for it.
 
 ![The extra source the fair sync cost needs in empty space, (2c − 1) times Newton's field energy: −1 for the exponential patch, 0 for frame sync's c = 1/2, inside GW250114's allowed c ≥ 1/3; the clock-ruler budget, held at 1 by the patch and leaking as 1 − U²/4 under frame sync down to zero at the horizon; the ringing at spin 0.68, −15% tone and 0.68 of the cycles for the patch, Kerr's exactly for frame sync](figures/rc1_ruler_check.png)
@@ -23,7 +23,7 @@ So we took the family the spin check used, clock e^(−U) and rulers e^(U − cU
 
 **3. The whole solution (R2).** In these coordinates (isotropic), the round empty-space solution of the fair equation is Schwarzschild's, and it is the only one (Birkhoff). Its clock log is −M/r − M³/12r³, so the lift's e^(−U) holds through second order, which is all Mercury needs (β = 1). Its ruler log is M/r − M²/4r² + …, so c = 1/2. The clock-ruler budget is (1 − U/2)(1 + U/2) = 1 − U²/4, exactly. It runs to zero at U = 2, the horizon, where the clock stops. The patch held that budget at 1, and that is what removed the horizon and made the ringing fail.
 
-**4. The ringing (R3).** With the fair equation the spinning hole is Kerr's (Kerr 1963), and with a horizon it is the only stationary one (Carter, Robinson). The spin check needed a borrowed recipe for spin; this doesn't. Kerr's ringing is Kerr's: tone 0% and cycles 1.00 against what was seen. GW250114's joint fit gives δf₂₂₀ = 0.02 ± 0.02 and δτ₂₂₀ = −0.01 +0.10/−0.09, and zero sits inside both.
+**4. The ringing (R3).** With the fair equation the spinning hole is Kerr's (Kerr 1963), and with a horizon it is the only stationary one (Carter, Robinson). The spin check needed an unproven recipe for spin; this doesn't. Kerr's ringing is Kerr's: tone 0% and cycles 1.00 against what was seen. GW250114's joint fit gives δf₂₂₀ = 0.02 ± 0.02 and δτ₂₂₀ = −0.01 +0.10/−0.09, and zero sits inside both.
 
 We also checked the shortcut, keeping the exponential clock but giving the rulers only the c = 1/2 term. From the spin check's curves, that rings +2.6% high at zero spin and about +10% at spin 0.68. The match needs the fair equation at every order, not one term.
 
@@ -36,11 +36,11 @@ We also checked the shortcut, keeping the exponential clock but giving the ruler
 - The cost is the throat. With Einstein's frame there is a horizon again. The pages built on the exponential's throat (4.4.29.26's tide past the throat, and 4.4.29.28's record held behind it, C77) assumed no horizon.
 - The flagged exponential patch (C74) stays where it is until Brennan decides. This page changes no axiom and no core result.
 
-## Raw or borrowed
+## Raw or unproven
 
-| Comparison | What it stands on | Raw or borrowed |
+| Comparison | What it stands on | Raw or unproven |
 |---|---|---|
-| Ringdown tone and cycles | LVK fits the signal with Einstein's equations, which are this frame's equations, so their reading is our reading | not borrowed in the testing rule's sense; the values are still taken from their paper, not refitted from the strain |
+| Ringdown tone and cycles | LVK fits the signal with Einstein's equations, which are this frame's equations, so their reading is our reading | not unproven in the testing rule's sense; the values are still taken from their paper, not refitted from the strain |
 | c ≥ 1/3 | 4.4.29.29's bound, from the same GW250114 values | as there |
 
 ## Assumptions

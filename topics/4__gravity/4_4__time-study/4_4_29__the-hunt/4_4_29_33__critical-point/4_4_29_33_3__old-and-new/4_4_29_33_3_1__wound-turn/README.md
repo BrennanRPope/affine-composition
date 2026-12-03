@@ -30,7 +30,7 @@ Followed up on [4.4.29.33.3.1.1](4_4_29_33_3_1_1__swapping-threads/README.md): t
 
 This page changes no axiom and no core result, and adds no claim row: it bounds C75 (the freeze needs a cold net) and repeats in 3D the attraction of opposite kept turns.
 
-## Raw or borrowed
+## Raw or unproven
 
 No observations are used. The yardstick 2.2018 is the 3D cubic clock net's own known critical point (Campostrini et al. 2001). Nothing is read through another physical theory.
 

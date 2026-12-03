@@ -42,7 +42,7 @@ Full printout: [checks_output.txt](checks_output.txt).
 
 ## What it means for the hunt
 
-- **Core result (Brennan, Dec 1, 23:33: "Add it to core results"):** the price of energy at a place is its clock rate (claim C70, docs/AXIOMS.md). Its exact pieces are in Lean; the full statement is checked numerically and uses the borrowed coupling of energy to clocks.
+- **Core result (Brennan, Dec 1, 23:33: "Add it to core results"):** the price of energy at a place is its clock rate (claim C70, docs/AXIOMS.md). Its exact pieces are in Lean; the full statement is checked numerically and uses the unproven coupling of energy to clocks.
 - "Price" gives one name to three things the hunt already had: the clock offset (price of supply), the redshift (price of energy), and the push inside matter (price of the frame budget). Brennan's economics view is a faithful reading of the field, not an extra piece.
 - Local prices answer his "they don't know the universal price yet": nobody ever knows it. Neighbour-only updates are enough, the news moves at one cell per tick, and the only settled agreement is on the far clock.
 - What never settles is exactly what the hunt calls matter-like: held turns. A particle, read this way, is an arbitrage the net can't trade away.
@@ -50,8 +50,8 @@ Full printout: [checks_output.txt](checks_output.txt).
 
 ## Assumptions
 
-- Weak (linear) fields on the lattices (T1, T2a, T4, T5, T6); the cost is the quadratic sync cost of 4.4.29.18 and 4.4.29.21. Energy couples to clocks the same way for every mass, the borrowed piece of docs/AXIOMS.md section 4.
-- T2b uses general relativity's exact constant-density interior (Schwarzschild 1916) to see what happens in a strong field. That is borrowed, as an outside check, not derived from the axioms.
+- Weak (linear) fields on the lattices (T1, T2a, T4, T5, T6); the cost is the quadratic sync cost of 4.4.29.18 and 4.4.29.21. Energy couples to clocks the same way for every mass, the unproven piece of docs/AXIOMS.md section 4.
+- T2b uses general relativity's exact constant-density interior (Schwarzschild 1916) to see what happens in a strong field. That is unproven, as an outside check, not derived from the axioms.
 - T3's heat model gives each cell a fixed heat capacity and lets packets redshift by the ratio of clock rates; the clock rates are put in by hand, not solved for.
 - T4's momentum version is a damped wave equation on the lattice; its speed is one cell per unit time by choice.
 - T6's players see four neighbours on a square grid; "mutual sync" means a link costs the same to both ends, which is how axiom 3 reads; one-sided sync is a foil, not a proposal.

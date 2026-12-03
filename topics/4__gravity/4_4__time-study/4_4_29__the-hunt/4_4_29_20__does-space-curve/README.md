@@ -58,7 +58,7 @@ General relativity and the added rule agree to first order and part ways after. 
 ## What it means for the hunt
 
 - The answer to Brennan's question is no, and the reason is clean: clocks and moving points can't make the extra room; only rest lengths that change can.
-- The added rule is one line and ties the stretch to the clock, so it reads naturally as "the cell is the clock's own size". If it is ever derived, the place to look is the knot: why a cell holding a slower clock would hold more rope. Until then it is borrowed.
+- The added rule is one line and ties the stretch to the clock, so it reads naturally as "the cell is the clock's own size". If it is ever derived, the place to look is the knot: why a cell holding a slower clock would hold more rope. Until then it is unproven.
 - Whether to add it to the axioms is Brennan's call (his rule, Dec 1, 19:36). [docs/AXIOMS.md](../../../../../docs/AXIOMS.md) lists it under open questions, not in the axioms.
 
 ## Assumptions

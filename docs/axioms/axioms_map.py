@@ -1,5 +1,5 @@
 """Draws docs/axioms/axioms_map.png: the operation at the centre, what is proved from it in Lean, what is derived but only
-checked numerically, and, outside, what is borrowed (added by hand), open, or ruled out. Rerun after any change
+checked numerically, and, outside, what is unproven (added by hand), open, or ruled out. Rerun after any change
 to docs/AXIOMS.md's lists."""
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt, numpy as np
@@ -8,7 +8,7 @@ rings=[  # (inner radius, outer radius, colour, label, items)
  (1.6,4.0,'#2a9d6f','core theorems (Lean)',['identity,\ngrouping (C01)','lift: slopes\nmultiply (C02)','one curved dial (C03)','y = mx + b (C05)','order-free\nslice (C88),\none wall (C96)','velocity\naddition (C10)','no arrow\nalone (C27)','quaternions,\nhalf turn (0.4.4)','link turn (local\nclocks), second\ncoil (4.4.29.15)','strains\ncompose\n(4.4.29.16)','held turns\nstay\n(4.4.29.18)']),
  (4.0,6.0,'#3d7cc9','core results, numerical only',['levels, signatures (C23)','Feynman weight\nat k = i (C61)','spin networks (C44)','one complex dial = 1 + 3 (C47)','collapse as bookkeeping (C60)','frame dragging (4.2.4)','slack pull 1/r² (4.4.29.16)','sync pull 1/r²,\ntides (4.4.29.18)','space stretches\nwith clocks; light,\nMercury (C69)','price of energy\n= clock rate (C70)','graphics fluid = NS (C48)','values are\ncomplex (C82)','entanglement from\nflagged axioms (C98)']),
 ]
-outer=[('#e08a1e','borrowed',['two stiffnesses (8, 1/4)','width cost (w² − 1)²','loose coil with\nno own spring','log reads last\nx entries\n(flagged axiom)','turns are value\nproducts\n(flagged axiom)','cells combine as\na product\n(flagged axiom)','the sizes ħ and G (C53)','masses slow\nclocks alike',"Newton's static pull\n(frame dragging)",'Riemann hypothesis,\ntreated as proved']),
+outer=[('#e08a1e','unproven',['two stiffnesses (8, 1/4)','width cost (w² − 1)²','loose coil with\nno own spring','log reads last\nx entries\n(flagged axiom)','turns are value\nproducts\n(flagged axiom)','cells combine as\na product\n(flagged axiom)','the sizes ħ and G (C53)','masses slow\nclocks alike',"Newton's static pull\n(frame dragging)",'Riemann hypothesis,\ntreated as proved']),
        ('#8a5cc2','open, asked',['frame sync gives\nEinstein, so Kerr\n(C80): core result?','why the i·a shift\ngives Kerr (C26)','sync form:\nrates or phases?','does sync settle\nexactly?','longer memory\n(x ≥ 3)?',"what sets the\nnet's heat?",'what sets\na mass?','where quark\ncolour comes from','derive the\nflagged axioms','append-only log (C25)']),
        ('#c94a4a','ruled out',['exponential clock\nand rulers (C79)','rate sync\nstretches (4.4.29.21)','slack curves\nspace (4.4.29.20)','clocks alone\nas gravity (γ = 0)','a shared clock\n(screens)','masses as squared\nturn counts (C89)','quark colour from\nrulers or grid (C83, C85)','quark binding from\ntwo coils (C92)','entanglement from\na shared start (C71)','long threads that\nsync (C73, C95)','halving by iteration (C20)','plain spring net pulls','coils on links alone','the operation braids (C67)'])]
 fig,ax=plt.subplots(figsize=(14,17.4)); ax.set_aspect('equal'); ax.axis('off'); ax.set_xlim(-9.6,9.6); ax.set_ylim(-13.4,10.0)
@@ -26,18 +26,18 @@ for r0,r1,col,lab,items in rings:
         rot=(np.degrees(a)+90)%180-90 if False else 0
         ax.text(x,y,t if '\n' in t else t.replace(' (','\n('),ha='center',va='center',fontsize=9.5,color='#1f2a36',wrap=True)
 # outer marks as three arcs of boxes
-angles={'borrowed':(165,15),'open, asked':(-12,-168),'ruled out':(-92,-186)}
+angles={'unproven':(165,15),'open, asked':(-12,-168),'ruled out':(-92,-186)}
 for col,lab,items in outer:
     a0,a1=angles[lab]; n=len(items)
     if lab!='ruled out': ax.add_patch(Wedge((0,0),6.2,min(a0,a1),max(a0,a1),width=0.12,color=col))
     for i,t in enumerate(items):
-        a=np.radians(a0+(a1-a0)*(i+0.5)/n); R=(7.3 if i%2==0 else 8.4) if lab=='borrowed' else (7.8 if i%2==0 else 8.8); x,y=R*np.cos(a),R*np.sin(a)
+        a=np.radians(a0+(a1-a0)*(i+0.5)/n); R=(7.3 if i%2==0 else 8.4) if lab=='unproven' else (7.8 if i%2==0 else 8.8); x,y=R*np.cos(a),R*np.sin(a)
         if lab=='ruled out': x,y=-7.6+3.8*(i%5),-10.0-1.15*(i//5)  # a grid below the circle: three rows of five
         ax.text(x,y,t,ha='center',va='center',fontsize=9,color='#1f2a36',bbox=dict(boxstyle='round,pad=0.35',fc='white',ec=col,lw=1.6))
-    am=np.radians((a0+a1)/2); lx,ly={'borrowed':(9.2*np.cos(am),9.2*np.sin(am)),'open, asked':(8.7,-0.75),'ruled out':(-7.6,-9.15)}[lab]
+    am=np.radians((a0+a1)/2); lx,ly={'unproven':(9.2*np.cos(am),9.2*np.sin(am)),'open, asked':(8.7,-0.75),'ruled out':(-7.6,-9.15)}[lab]
     ax.text(lx,ly,lab,ha='center',va='center',fontsize=12,color=col,weight='bold')
 for r0,r1,col,lab,items in rings:
     pass
-ax.text(0,-13.25,'Green: core theorems, proved in Lean from the axioms.   Blue: core results, checked numerically.   Orange: added by hand (borrowed).   Purple: open, waiting.   Red: tried and ruled out.',ha='center',fontsize=9.5,color='#44505c')
+ax.text(0,-13.25,'Green: core theorems, proved in Lean from the axioms.   Blue: core results, checked numerically.   Orange: added by hand (unproven).   Purple: open, waiting.   Red: tried and ruled out.',ha='center',fontsize=9.5,color='#44505c')
 ax.text(0,9.75,'What is in the axioms, and what is not (Dec 2, 2026)',ha='center',fontsize=15,weight='bold',color='#1f2a36')
 plt.savefig('axioms_map.png',dpi=110,bbox_inches='tight',facecolor='white')

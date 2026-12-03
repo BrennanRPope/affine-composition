@@ -12,11 +12,11 @@ It is not part of `build.sh` (it needs the Reality Check sources). The workflow
 `.github/workflows/reality-check.yml` hands it to Reality Check's reusable workflow, which builds the library,
 compiles Reality Check next to it, runs `main` and publishes the score page, picture and badge to the
 reality-check-results branch, on every push to main and once a day. A target counts as met only when it is
-proved in Lean; partly shown, checked, borrowed and forced-fit answers stay open. Labels follow docs/claims.csv; the claim ids are in the notes.
+proved in Lean; partly shown, checked, unproven and forced-fit answers stay open. Labels follow docs/claims.csv; the claim ids are in the notes.
 
 Each answer shows on the score page with a coloured label (Brennan, Dec 3, 2026): Derived (proved in Lean from
 the axioms, the only one that counts), Partly derived (`.partly`, `.checked`), Adapted (`.adapted`, and
-`.forcedFit`, the repo's FORCED FIT), Borrowed (`.borrowed`, the repo's borrowed), Not yet. `origin` credits where
+`.forcedFit`, the repo's FORCED FIT), Unproven (`.unproven`, the repo's unproven), Not yet. `origin` credits where
 an idea first came from; an idea from elsewhere can still be Derived once it is proved in Lean from the axioms.
 -/
 
@@ -31,7 +31,7 @@ def answers : List Answer := [
   { id := "M2", evidence := .partly, proofs := [``KeptTurns.cheapest_cannot_decay],
     note := "The cheapest kept turn cannot decay (proved). No half-lives or exponential decay yet." },
   { id := "M3", evidence := .notYet,
-    note := "The axioms fix no mass: a lone turn's cost grows without limit, and the only gap comes from a borrowed knob (C89)." },
+    note := "The axioms fix no mass: a lone turn's cost grows without limit, and the only gap comes from an unproven knob (C89)." },
   { id := "M4", evidence := .forcedFit,
     origin := "the quark model (Gell-Mann and Zweig, 1964)",
     note := "Turn counts are whole by construction; charge in thirds comes from three coils chosen to match (C94, forced fit)." },
@@ -45,9 +45,9 @@ def answers : List Answer := [
   { id := "M10", evidence := .forcedFit,
     origin := "quark confinement (the quark model and QCD)",
     note := "Quarks never alone comes out with coils chosen to match, but three quarks don't cancel and there is no string (C92, C94, C97)." },
-  { id := "M11", evidence := .borrowed,
+  { id := "M11", evidence := .unproven,
     origin := "the Ginzburg–Landau size-holding cost (1950)",
-    note := "A particle's width comes only from a borrowed size-holding knob (C86, C89); without it, about 7 cells (C91)." },
+    note := "A particle's width comes only from an unproven size-holding knob (C86, C89); without it, about 7 cells (C91)." },
   { id := "M12", evidence := .notYet, note := "Nothing yet." },
   -- Forces
   { id := "F1", evidence := .partly, proofs := [``Electromagnetism.wave_cross_zero_iff],
@@ -61,33 +61,33 @@ def answers : List Answer := [
   -- Gravity
   { id := "G1", evidence := .partly,
     note := "Gravity enters as each place's clock rate, which anything with a clock reads the same way (C69, C70). That matter is made of the net's turns isn't shown." },
-  { id := "G2", evidence := .borrowed,
+  { id := "G2", evidence := .unproven,
     origin := "Einstein's general relativity (1915)",
-    note := "Comes with Einstein's equation, which the relabelling-fair frame gives; fairness to sliding points in 4D is borrowed (C80, C81)." },
-  { id := "G3", evidence := .borrowed, value := some 1751000, proofs := [``SyncStretch.frame_sync_gamma_one],
+    note := "Comes with Einstein's equation, which the relabelling-fair frame gives; fairness to sliding points in 4D is unproven (C80, C81)." },
+  { id := "G3", evidence := .unproven, value := some 1751000, proofs := [``SyncStretch.frame_sync_gamma_one],
     origin := "Einstein's general relativity (1915)",
-    note := "1.751 arcseconds with nothing tuned (C69), but on the working assumption that relabelling points costs nothing, which at this order makes the theory general relativity; and the measured value is fitted through PPN's γ. Both make it borrowed, so a Lean proof of the number would not make it count." },
-  { id := "G4", evidence := .borrowed, value := some 4298,
+    note := "1.751 arcseconds with nothing tuned (C69), but on the working assumption that relabelling points costs nothing, which at this order makes the theory general relativity; and the measured value is fitted through PPN's γ. Both make it unproven, so a Lean proof of the number would not make it count." },
+  { id := "G4", evidence := .unproven, value := some 4298,
     origin := "Einstein's general relativity (1915)",
-    note := "42.98 arcseconds a century (C69), on the same working assumption as G3, and the measured residual comes from ephemerides fitted in the PPN framework, so it is borrowed twice over." },
-  { id := "G5", evidence := .borrowed, proofs := [``BudgetPrice.shadow_price_is_potential],
+    note := "42.98 arcseconds a century (C69), on the same working assumption as G3, and the measured residual comes from ephemerides fitted in the PPN framework, so it is unproven twice over." },
+  { id := "G5", evidence := .unproven, proofs := [``BudgetPrice.shadow_price_is_potential],
     origin := "Einstein's equivalence principle (1907–1911)",
-    note := "The price of energy at a place is its clock rate (proved), which reads as the gravitational redshift (C70), compared with raw clock measurements. But that every mass slows clocks the same way is put in, the borrowed piece of docs/AXIOMS.md section 4, so the slowing itself is borrowed." },
-  { id := "G6", evidence := .borrowed,
+    note := "The price of energy at a place is its clock rate (proved), which reads as the gravitational redshift (C70), compared with raw clock measurements. But that every mass slows clocks the same way is put in, the unproven piece of docs/AXIOMS.md section 4, so the slowing itself is unproven." },
+  { id := "G6", evidence := .unproven,
     origin := "Einstein's gravitational waves (1916)",
     note := "Waves come with Einstein's equation from the relabelling-fair frame (C80), which borrows fairness to sliding points (C81)." },
-  { id := "G7", evidence := .borrowed,
+  { id := "G7", evidence := .unproven,
     origin := "Kerr's spinning black hole (1963)",
     note := "The spinning hole is Kerr's and rings as GW250114 did, through the relabelling-fair frame (C80, C81). The earlier exponential patch rang about 15% low and was retired (C79)." },
-  { id := "G8", evidence := .borrowed, origin := "Lense and Thirring (1918) and Kerr (1963)",
+  { id := "G8", evidence := .unproven, origin := "Lense and Thirring (1918) and Kerr (1963)",
     note := "Comes with the Kerr solution (C80)." },
   { id := "G9", evidence := .notYet, note := "Nothing yet." },
   -- Light, the speed limit and moving frames
   { id := "L1", evidence := .partly, proofs := [``Relativity.dop_vel, ``Relativity.landscape_walls],
     note := "Velocity addition is the operation, and its walls are the light cone ±c (proved, a reframing). The dial that gives a finite top speed is chosen, not derived." },
-  { id := "L2", evidence := .borrowed,
+  { id := "L2", evidence := .unproven,
     origin := "Einstein's general covariance (1915)",
-    note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays borrowed (C81)." },
+    note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81)." },
   { id := "L3", evidence := .partly,
     note := "Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7." },
   { id := "L4", evidence := .partly, proofs := [``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],

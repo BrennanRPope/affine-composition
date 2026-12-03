@@ -119,7 +119,7 @@ cases:
 In empty space the enclosed mass cannot change in time: a river with v² = 2m(t)/r breaks the field equations by an
 amount proportional to dm/dt (J5). That is Birkhoff's theorem (known), here read off the Q layer.
 
-The "8πG" is not borrowed. It is Newton's G times the 4π of the sphere's area and the 2 of v²/2.
+The "8πG" is not unproven. It is Newton's G times the 4π of the sphere's area and the 2 of v²/2.
 
 ## 5. The second derivative of the jet is the tide
 
@@ -178,7 +178,7 @@ about velocity alone, not about the flat lattice.
 
 *Fig 6. Before: the velocity rule for one faller, a bridge reading Newton's t as proper time and r as areal radius,
 and Einstein's equation to confirm. Now: the rule for every cell (Q = 8πGρ), one structural sentence (flat cube
-lattice, own clocks), and Einstein's equation is not borrowed because every component of it is the Q layer.*
+lattice, own clocks), and Einstein's equation is not unproven because every component of it is the Q layer.*
 
 Count of Einstein's ten equations: the Q law is one of them (the energy constraint) and the vector law is three
 more (the momentum constraints). For the spherical river and for slow spin those four carry everything, because

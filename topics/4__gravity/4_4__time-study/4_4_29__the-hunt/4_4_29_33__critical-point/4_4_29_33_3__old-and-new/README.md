@@ -43,7 +43,7 @@
 
 This page changes no axiom and no core result.
 
-## Raw or borrowed
+## Raw or unproven
 
 No observations are used. The two critical points used as yardsticks are the models' own known numbers: 0.893 for the 2D square grid (Hasenbusch 2005) and 2.2018 for the 3D cubic grid (Campostrini et al. 2001). Nothing is read through another physical theory.
 

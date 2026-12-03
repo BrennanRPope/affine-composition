@@ -6,7 +6,7 @@
 > keeps a rate of turning, and sync pulls on that rate; "loss" is how fast the rates fade (γ); "motion" is the mean
 > squared rate per cell. See [NAMING-COLLISIONS.md](../../../../../docs/NAMING-COLLISIONS.md).
 
-**open (Dec 2, 2026).** Written as the journey, misses included. A test first; afterwards Brennan added "the log reads its last x entries" to the axioms as **axiom 5, flagged** as a patch (Dec 2, 01:05; [AXIOMS.md](../../../../../docs/AXIOMS.md)), so momentum (x = 2) is now borrowed, not derived.
+**open (Dec 2, 2026).** Written as the journey, misses included. A test first; afterwards Brennan added "the log reads its last x entries" to the axioms as **axiom 5, flagged** as a patch (Dec 2, 01:05; [AXIOMS.md](../../../../../docs/AXIOMS.md)), so momentum (x = 2) is now unproven, not derived.
 
 Asked for by Brennan (Dec 2, after 6.2.9.3 found that sync alone sticks particles to the grain): "Add momentum". Then:
 "this may be another thing we need to add to the axioms", and "before you just add it, I just was saying maybe."

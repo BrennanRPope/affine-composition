@@ -31,7 +31,7 @@ leaves as waves. Without momentum it shrinks more slowly, its area falling at a 
 tried (radius 2 to 28 cells), for a ring pushed along its axis, for a ring linked through a straight line of turn, and
 for a ring with two turns wound in. The dial k drops out.
 
-**A smoke ring lasts for a reason the axioms don't have.** I put the same ring on a borrowed fluid net (the
+**A smoke ring lasts for a reason the axioms don't have.** I put the same ring on an unproven fluid net (the
 Gross–Pitaevskii equation), and there it does what a smoke ring does: it travels at a steady speed and keeps its size for
 as long as I ran it. The difference is the kind of motion. In a fluid a ring is carried by the flow it makes, and its
 forward push (its impulse, which grows with its area) is conserved, so it can't shrink without losing push it has no way
@@ -49,16 +49,16 @@ that can be argued from the axioms, rather than put in, is a real next question,
 "Let's check that." I gave each cell a size and moved it with the path weight's motion (C61), the sync pull turned a
 quarter turn by i. Now the ring does what a smoke ring does: it moves forward along its axis. But whether it lasts
 depends only on how thick its core can be. The size cost the lift itself gives (C87) makes an empty core infinitely
-costly, so the core stays one cell thin, and the ring shrinks as it travels and dies (by t = 17.5 to 95). The borrowed
+costly, so the core stays one cell thin, and the ring shrinks as it travels and dies (by t = 17.5 to 95). The unproven
 width cost lets the core empty and spread over a cell or more, and then the ring travels at Kelvin's speed and lasts
-(to t = 100, as long as I ran it). Even the borrowed cost, tuned to a core half a cell thick, lets the ring die. So the smoke
+(to t = 100, as long as I ran it). Even the unproven cost, tuned to a core half a cell thick, lets the ring die. So the smoke
 ring's motion now comes from the theory, and the one missing piece is a size cost that lets a core empty and spread:
-the same borrowed width cost that gives particles a width (4.4.29.33.1, C86).
+the same unproven width cost that gives particles a width (4.4.29.33.1, C86).
 
-![Three panels. Left and middle: the ring seen from above at four times, shrinking from radius 12 to about 3, by t = 18 with momentum and by t = 60 with plain sync. Right: the borrowed fluid ring seen side on at t = 0, 50 and 100, the same width each time and 11 to 12 cells lower each time.](figures/1-three-rings.png)
+![Three panels. Left and middle: the ring seen from above at four times, shrinking from radius 12 to about 3, by t = 18 with momentum and by t = 60 with plain sync. Right: the unproven fluid ring seen side on at t = 0, 50 and 100, the same width each time and 11 to 12 cells lower each time.](figures/1-three-rings.png)
 
 *Figure 1. Each dot is a face of the net that the ring passes through. Left: with momentum the ring falls in at
-about light speed. Middle: with plain sync it shrinks slowly but just as surely. Right: on the borrowed fluid net the ring
+about light speed. Middle: with plain sync it shrinks slowly but just as surely. Right: on the unproven fluid net the ring
 keeps its width and travels.*
 
 ## The journey
@@ -94,7 +94,7 @@ with it (T1). At the end the core meets itself, a few small loops flicker in the
 ![Left: radius over starting radius against time over starting radius for rings from 4 to 24 cells, all close to a dashed cosine falling to zero near 1.6. Middle: radius squared against time for rings of 6 to 28 cells, each a straight falling line of the same slope. Right: the fluid ring's radius for four runs, flat near 8 and 11 to 12 cells.](figures/2-radius-over-time.png)
 
 *Figure 2. Left: with momentum every ring follows the collapsing string. Middle: with plain sync the area falls at a
-steady rate, about 2.2 cells² per time unit, whatever the size. Right: the borrowed fluid ring holds its radius
+steady rate, about 2.2 cells² per time unit, whatever the size. Right: the unproven fluid ring holds its radius
 (wobbling by about a tenth).*
 
 **5. Without momentum: it shrinks by its curvature (figure 2, middle).** Plain sync shrinks every ring too, more slowly:
@@ -108,7 +108,7 @@ big ring is weak. They don't: rings up to radius 28 shrank all the way (T3). A r
 at every angle and never sits in one dip; the straight lines of C75 lie along the grain. So the grain neither holds a
 ring nor freezes it.
 
-![Log-log plot of the time to shrink to a quarter of the radius against starting radius. Momentum points lie near a dashed line in step with the radius; plain-sync points lie on a steeper dotted line in step with the radius squared. Green arrows at radius 8 and 12 mark the borrowed fluid ring, still full size at t = 100.](figures/3-lifetimes.png)
+![Log-log plot of the time to shrink to a quarter of the radius against starting radius. Momentum points lie near a dashed line in step with the radius; plain-sync points lie on a steeper dotted line in step with the radius squared. Green arrows at radius 8 and 12 mark the unproven fluid ring, still full size at t = 100.](figures/3-lifetimes.png)
 
 *Figure 3. Bigger rings last longer, in step with their size (momentum) or its square (plain sync), but none lasts.*
 
@@ -139,12 +139,12 @@ ring. It splits into two rings that then die one after the other (gone by t = 41
 the lift, 1 − Re[(1 + k·a_j)/(1 + k·a_i)], contains no k (T8, five dials including k = i). This is C03 again: every
 nonzero dial is the same net in other units. So there was no k sweep to run, as on 4.4.29.35.
 
-**10. The borrowed fluid net: what a smoke ring has (figures 1 to 3).** To see what is missing, I put the same ring on
+**10. The unproven fluid net: what a smoke ring has (figures 1 to 3).** To see what is missing, I put the same ring on
 the Gross–Pitaevskii net, i·ψ̇ = −½∇²ψ + g(|ψ|² − 1)ψ, where each cell holds a complex value whose size can change, and
 g sets a core thickness ξ = 1/√(2g) cells. There the ring travels and holds: at R = 8 and 12 and core thickness 0.7, 1
 and 1.5 cells it kept at least 0.87 of its radius for 100 time units and moved at a steady 0.18 to 0.26 cells per unit,
 within 4 to 12 % of Kelvin's formula for such a ring, (ln(8R/ξ) − 0.615)/(2R) (T7). Thicker cores went slower, as the
-formula says. This row is borrowed for contrast and tuned to nothing; the formula is the borrowed row's own known result,
+formula says. This row is unproven for contrast and tuned to nothing; the formula is the unproven row's own known result,
 used only to check the code, not as an observation.
 
 **11. Why the fluid ring lasts and the clock ring doesn't.** In a fluid the clock reading (the phase) and the size of each
@@ -192,31 +192,31 @@ t = 95 at radius 12 (T13). The stronger the cost, the sooner it dies. I first ra
 (0.05) and lost a few per cent of the energy, so I reran them at a quarter of the step: energy kept to 10⁻⁴ and the
 same deaths, so the shrinking is real, not the stepping.
 
-![Left: ring radius against time. Three green lines (borrowed width cost with cores 1.4 and 0.7 cells) stay near 7 to 8; the 0.5-cell core falls to zero by t = 37.5; three red lines (the lift's own size cost) fall to zero by t = 17.5, 57.5 and 77.5; a dotted purple line wanders and is lost. Right: all pierced faces in the box on a log scale: grey shoots up to 100 000, purple swings between 0 and 600, red falls to zero near t = 57, green stays at 64.](figures/7-sizes-free.png)
+![Left: ring radius against time. Three green lines (unproven width cost with cores 1.4 and 0.7 cells) stay near 7 to 8; the 0.5-cell core falls to zero by t = 37.5; three red lines (the lift's own size cost) fall to zero by t = 17.5, 57.5 and 77.5; a dotted purple line wanders and is lost. Right: all pierced faces in the box on a log scale: grey shoots up to 100 000, purple swings between 0 and 600, red falls to zero near t = 57, green stays at 64.](figures/7-sizes-free.png)
 
-*Figure 7. Left: with cells free to change size, only the borrowed width cost with a core over half a cell thick keeps
+*Figure 7. Left: with cells free to change size, only the unproven width cost with a core over half a cell thick keeps
 the ring. Right: the whole box. Sizes held at 1 scramble everything; free sizes with no cost make loops come and go;
-the lift's own cost lets the ring go; the borrowed cost keeps exactly the ring (64 faces).*
+the lift's own cost lets the ring go; the unproven cost keeps exactly the ring (64 faces).*
 
-**16. The borrowed width cost: it holds and travels.** The Ginzburg–Landau shape (g/2)(|z|² − 1)², already on the
-borrowed list in [AXIOMS.md](../../../../../docs/AXIOMS.md), is round 1's fluid row in these units. With g = 0.5 (core
+**16. The unproven width cost: it holds and travels.** The Ginzburg–Landau shape (g/2)(|z|² − 1)², already on the
+unproven list in [AXIOMS.md](../../../../../docs/AXIOMS.md), is round 1's fluid row in these units. With g = 0.5 (core
 about 1.4 cells) the ring keeps at least 0.89 of its radius for 100 time units at radius 8 and 12 and travels at 0.41 and 0.32
 cells per unit time, within 4 and 7 % of Kelvin's formula for these units (T14). It even starts from round 1's coreless
 clock ring and makes its own core.
 
 **17. What decides it: the core's thickness.** The lift's cost is infinite at size zero, so a core can never empty: its
 smallest size stayed 0.1 to 0.35, and the ring's core is pinned to one cell, the size at which the grain grabs a core
-and a push leaves as ripples (C78, step 7). To test that reading I made the borrowed cost stiffer. With g = 2 (core 0.7
+and a push leaves as ripples (C78, step 7). To test that reading I made the unproven cost stiffer. With g = 2 (core 0.7
 cells) the ring still holds; with g = 4 (core 0.5 cells) it travels, shrinks and dies by t = 37.5, just like the lift's
 cost (T15). So it is not where a cost comes from but how thick a core it allows: over about half a cell the ring lives,
 thinner it bleeds into the grain and dies. The reading that the grain does the bleeding is inferred from this, not
 measured directly. And C87's own reading of the lift, a slope applied every tick, puts the knob at infinity, the
 thinnest core of all: the worst case for the ring.
 
-![Twelve grey squares: each cell's size on a plane through the ring's axis, at t = 0, 30, 60 and 90. Top row (no size cost): big white and dark blobs slosh across the square. Middle row (the lift's own cost): two faint grey dots at t = 30, a faint arc at t = 60, nothing at t = 90. Bottom row (borrowed width cost): two sharp black dots, the ring's crossings, at t = 30, near the top edge at t = 60 (it has wrapped round the box) and in the middle at t = 90.](figures/8-size-side-views.png)
+![Twelve grey squares: each cell's size on a plane through the ring's axis, at t = 0, 30, 60 and 90. Top row (no size cost): big white and dark blobs slosh across the square. Middle row (the lift's own cost): two faint grey dots at t = 30, a faint arc at t = 60, nothing at t = 90. Bottom row (unproven width cost): two sharp black dots, the ring's crossings, at t = 30, near the top edge at t = 60 (it has wrapped round the box) and in the middle at t = 90.](figures/8-size-side-views.png)
 
 *Figure 8. Each cell's size on the plane through the ring's axis (dark is small); the ring crosses the plane twice.
-Without a size cost the sizes slosh; with the lift's cost the core never goes dark and the ring fades; with the borrowed
+Without a size cost the sizes slosh; with the lift's cost the core never goes dark and the ring fades; with the unproven
 cost the core goes black and the ring keeps travelling, round the box and back.*
 
 ## What it tells us
@@ -227,12 +227,12 @@ cost the core goes black and the ring keeps travelling, round the box and back.*
 - **Axiom 5's momentum makes it worse, not better.** With momentum the ring falls in at light speed instead of creeping,
   and a push can't carry it, because the grain grabs a one-cell core (C78).
 - **The smoke ring needs two things the clock net lacks:** first-order motion in which phase and cell size push on each
-  other (the fluid kind), and a cost that gives the core a thickness. With both, on a borrowed net, the ring travels and
+  other (the fluid kind), and a cost that gives the core a thickness. With both, on an unproven net, the ring travels and
   lasts.
 - **Round 2: the motion is there.** C61's path weight, read as the sync pull turned by i, moves a ring with sized cells
   forward, as a smoke ring moves. That half of what was missing comes from the theory.
 - **The missing piece is now one cost.** A ring lasts only if its core can empty and spread over about half a cell or
-  more. The lift's own size cost (C87) forbids an empty core and the ring dies; the borrowed width cost (w² − 1)², the
+  more. The lift's own size cost (C87) forbids an empty core and the ring dies; the unproven width cost (w² − 1)², the
   same piece that gives particles a width (C86), holds it. So the open question is whether the theory gives a size cost
   that is finite at size zero, without adding it by hand. If it did, Brennan's smoke ring would last, and the same cost
   would give particles their width.
@@ -247,18 +247,18 @@ cost the core goes black and the ring keeps travelling, round the box and back.*
 - **The dial adds nothing** (T8).
 - **Round 2:** with sizes held at 1 the path weight's motion scrambles the box (T11); with sizes free and no cost the
   ring is lost among new loops (T12); with the lift's own size cost it travels and still dies, at every strength tried
-  (T13); a borrowed cost tuned to a half-cell core dies too (T15).
+  (T13); an unproven cost tuned to a half-cell core dies too (T15).
 
 ## Forced fit
 
 - **Tuned:** axiom 5 at x = 2 with μ = 1 (no loss), a flagged patch, so every momentum run is a forced fit; it is the
-  only way the axioms let anything travel. The borrowed fluid net is borrowed for contrast, not tuned to a target.
-  Round 2: the lift's size cost has a borrowed strength λ (three values tried); the width cost (g/2)(|z|² − 1)² is
-  borrowed whole, and its g was varied to find where the ring stops living, not to match anything.
+  only way the axioms let anything travel. The unproven fluid net is unproven for contrast, not tuned to a target.
+  Round 2: the lift's size cost has an unproven strength λ (three values tried); the width cost (g/2)(|z|² − 1)² is
+  unproven whole, and its g was varied to find where the ring stops living, not to match anything.
 - **Against:** a lasting ring of turn, a smoke ring.
 - **Where it broke:** with the patch the ring collapses at light speed and a push can't carry it; without it, it shrinks
-  by its curvature. Only the borrowed fluid net, with cells of changing size and first-order motion, holds a ring.
-  Round 2: with the path weight's motion and the lift's own size cost the ring travels but dies; only the borrowed width
+  by its curvature. Only the unproven fluid net, with cells of changing size and first-order motion, holds a ring.
+  Round 2: with the path weight's motion and the lift's own size cost the ring travels but dies; only the unproven width
   cost, at a core over half a cell, holds it.
 
 ## Assumptions
@@ -273,7 +273,7 @@ cost the core goes black and the ring keeps travelling, round the box and back.*
   apart from the line.
 - "Gone" is the first time no face shows the ring; "a quarter radius" is the first time its radius falls below a quarter
   of its start (it avoids counting the small loops that flicker in the splash).
-- Borrowed for comparison: the Gross–Pitaevskii net i·ψ̇ = −½∇²ψ + g(|ψ|² − 1)ψ, RK4 at Δt = 0.05, core thickness
+- Unproven for comparison: the Gross–Pitaevskii net i·ψ̇ = −½∇²ψ + g(|ψ|² − 1)ψ, RK4 at Δt = 0.05, core thickness
   ξ = 1/√(2g) of 0.7, 1 and 1.5 cells.
 - Round 2: each cell holds z = 1 + k·a = r·e^{iθ}; motion i·ż = ∂H/∂z̄ with H = Σ_links |z_j − z_i|² plus a size cost
   (none, λ(ln|z|²)², or (g/2)(|z|² − 1)²), RK4 at Δt = 0.05 (0.0125 for the lift's cost and g > 1). Reading this motion
