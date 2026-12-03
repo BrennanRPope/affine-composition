@@ -108,6 +108,7 @@
 - **Complex cells need sync on top.** For complex values the forcing leaves a choice between halves, and C82's sync makes it. So the derivation leans on axiom 3 as C82 does, no more.
 - **Not new as mathematics.** The universal property of the tensor product, the double centraliser theorem, simplicity of matrix algebras and of H ⊗ H, the splitting of C ⊗ C, and the commuting-versus-tensor gap in infinite dimensions are all known. What is new to this repo is reading them in the operation's words: R2 as "a wall stays a wall", R3 as "no shared clock", and the conclusion that axiom 7 rests on linearity and R3.
 - **Now a core result, partly derived (Dec 3, 20:40).** Brennan: "That feels like something we need to have as part of our core results." docs/AXIOMS.md lists the tensor product among the core results checked numerically, marked partly derived until the "no tear at the wall" reading is derived; axiom 7's note names that reading and its flag stays.
+- **Reading swapped (Dec 3, 21:23).** No tear at the wall turned out independent of the operation, and the joint being built from a cell's entries and numbers by the operation itself does the same job with a Lean proof for every finite cell ([3.3.3.3.1](3_3_3_3_1__algebraic-joint/README.md), C111). Brennan left the pick open ("Just pick one, and I will be happy with it"), so axiom 7's note now names that reading; the flag stays.
 
 ## Raw or unproven
 
