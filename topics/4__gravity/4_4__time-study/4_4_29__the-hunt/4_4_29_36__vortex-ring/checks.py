@@ -1,6 +1,7 @@
 """Checks for page 4.4.29.36 (vortex rings on the 3D clock net).
 
-Reads runs_results.json (from runs.py) and runs three short live checks. About 20 s.
+Reads runs_results.json (from runs.py) and sized_results.json (from sized.py, round 2) and runs
+four short live checks. About 25 s.
 """
 import json
 from pathlib import Path
@@ -127,5 +128,77 @@ check('T9 momentum run reverses exactly', err < 1e-8, f'largest clock error afte
 th = ring_phase(48, 10)
 n, c, r = ring_shape(th)
 check('T10 start ring reads right', abs(r - 10) < 0.1 and n == 80, f'{n} pierced faces, radius {r:.2f}')
+
+# ---- Round 2 (Dec 3): cells with a size that moves (sized.py -> sized_results.json) ----
+SZ = json.loads((HERE / 'sized_results.json').read_text())
+
+
+def sz(kind, p, R=8):
+    return next(r for r in SZ if r['kind'] == kind and abs(r['p'] - p) < 1e-9 and r['R'] == R)
+
+
+def sz_gone(r):
+    return next((q[0] for q in r['rows'] if q[2] == 0), None)
+
+
+def sz_drift(r):
+    return max(abs(q[6]) for q in r['rows'] if q[6] is not None)
+
+
+# T11: the path weight's motion with sizes held at 1 scrambles the whole box
+ph = sz('phase', 0.0)
+check('T11 sizes held at 1: the box scrambles', ph['rows'][-1][1] > 1000 * 64,
+      f"{ph['rows'][-1][1]} pierced faces by t = {ph['rows'][-1][0]:g} (the ring alone is 64)")
+
+# T12: sizes free with no size cost: loops open and close across the box, the ring is not kept
+pa = sz('path', 0.0)
+nall = [q[1] for q in pa['rows']]
+check('T12 sizes free, no size cost: the ring is lost among new loops',
+      max(nall) > 5 * 64 and min(nall[1:]) == 0 and min(q[5] for q in pa['rows']) < 0.05,
+      f'pierced faces from {min(nall[1:])} to {max(nall)}; smallest size {min(q[5] for q in pa["rows"]):.2f}')
+
+# T13: the lift's own size cost: the ring travels but dies, sooner for a stronger cost; energy kept
+gs = [sz_gone(sz('lift', p)) for p in (1.0, 0.25, 0.05)]
+big = sz('lift', 0.25, 12)
+travel = sz('lift', 0.25)['rows'][0][4] - [q for q in sz('lift', 0.25)['rows'] if q[2] > 0][-1][4]
+dr = max(sz_drift(sz('lift', p)) for p in (1.0, 0.25, 0.05))
+check("T13 lift's own size cost: travels, then dies (stronger dies sooner)",
+      all(g is not None for g in gs) and gs[0] < gs[1] < gs[2] and sz_gone(big) is not None and travel > 20 and dr < 1e-3,
+      f'gone at t = {gs} for strength 1, 0.25, 0.05 (R = 8), t = {sz_gone(big)} at R = 12; '
+      f'travelled {travel:.0f} cells first; energy drift {dr:.1e}')
+
+# T14: the borrowed width cost with a core over a cell thick holds the ring and carries it,
+# near Kelvin's speed in these units (motion i z' = -lap z + g(|z|^2-1)z: twice the fluid speed, core 1/sqrt(g))
+lines, ok = [], True
+for R in (8, 12):
+    r = sz('width', 0.5, R)
+    alive = [q for q in r['rows'] if q[2] > 0]
+    last = alive[-1]
+    v = (alive[0][4] - last[4]) / last[0]
+    xi = 1 / np.sqrt(0.5)
+    kel = 2 * (np.log(8 * R / xi) - 0.615) / (2 * R)
+    ok &= sz_gone(r) is None and min(q[3] for q in alive) > 0.85 * R and abs(v / kel - 1) < 0.2
+    lines.append(f'R = {R}: smallest radius {min(q[3] for q in alive):.2f}, speed {v:.3f} vs {kel:.3f}')
+check('T14 borrowed width cost, core 1.4 cells: the ring holds and travels', ok, '; '.join(lines))
+
+# T15: the same borrowed cost with a core under a cell (g = 4, 0.5 cells) lets the ring die too;
+# 0.7 cells (g = 2) still holds: what matters is the core's thickness
+g2, g4 = sz('width', 2.0), sz('width', 4.0)
+check('T15 a core under a cell thick dies even with the borrowed cost',
+      sz_gone(g4) is not None and sz_gone(g2) is None and max(sz_drift(g2), sz_drift(g4)) < 1e-3,
+      f'core 0.5 cells gone at t = {sz_gone(g4)}; core 0.7 cells still there at t = 100, radius {g2["rows"][-1][3]:.2f}')
+
+# T16 (live): the path weight's motion keeps the total size (sum |z|^2) and the energy
+from sized import rhs, rk4, energy
+L = 24
+z = np.exp(1j * ring_phase(L, 5))
+f = rhs('path', 0.0)
+n0, e0 = np.sum(np.abs(z) ** 2), energy('path', 0.0, z)
+for _ in range(100):
+    z = rk4(f, z, 0.05)
+dn = abs(np.sum(np.abs(z) ** 2) / n0 - 1)
+de = abs(energy('path', 0.0, z) / e0 - 1)
+check('T16 path-weight motion keeps total size and energy', dn < 1e-5 and de < 1e-3,
+      f'total size drift {dn:.1e}, energy drift {de:.1e} over 100 steps')
 
 print(f'{sum(results)} of {len(results)} pass')
