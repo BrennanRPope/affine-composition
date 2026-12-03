@@ -15,6 +15,24 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 22:18 · reading swapped, still flagged: axiom 6 now rests on "a turn has finite order"
+
+- **Why:** asked whether axiom 6's note should rest on a clock's turn coming home instead of "uses the value once",
+  Brennan: "Please use the plainest and most precise way to say it since it is a core axiom" (22:17), then "Swap it"
+  (22:18) to the wording "A turn has finite order: repeating it some number of times returns every value to itself
+  (Tⁿ = id). Values don't wrap round."
+- **Fixed:** "uses the value once" was a bare choice. Now it is derived: on one dial, a turn built by the operation is
+  C·(1 + v)^d on the slope, and Tⁿ = id forces d = 1 (C112, Lean). Finite order is what a clock's turn already does
+  (axiom 2), so the note leans on something the axioms already have.
+- **Broke or put at risk:** the flag stays: finite order and axiom 7's reading are choices, and axiom 6 still stands or
+  falls with axiom 7's reading. The Lean proof covers commuting values (integers); where order matters (quaternions,
+  matrices) only round 1's "used once" version is proved. Values that wrap round escape (mod p, m ↦ m^p is the
+  identity). A turn of infinite order (a boost, which never comes home) is not covered by this reading.
+- **Pages and claims:** AXIOMS.md (axiom 6 note), docs/axioms/axioms_map.py and its picture, 4.4.29.32.1.1 (C112).
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-03 22:05 · readings added, still flagged: axiom 5 rests on "fewest entries", axiom 6 on "value used once"
 
 - **Why:** asked whether axioms 5 and 6 should rest on their new readings, as axiom 7 now does, Brennan: "Yes, reword

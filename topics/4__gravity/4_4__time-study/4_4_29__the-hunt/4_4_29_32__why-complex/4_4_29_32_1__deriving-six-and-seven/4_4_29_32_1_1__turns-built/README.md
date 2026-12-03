@@ -60,7 +60,8 @@ turns are exactly the operation's own steps, on either side. This is the same sh
 leave room, and a reading of "nothing is made except by the operation" closes most of it. Whether "the value is used
 once" can itself be drawn from the axioms (for instance from a turn being the same at every size of value, or from a
 clock that ticks by one repeated step) is the open question. On Brennan's yes (Dec 3, 22:05, "Yes, reword them"),
-axiom 6's note on [AXIOMS.md](../../../../../../../docs/AXIOMS.md) now rests on this reading; its flag stands.
+axiom 6's note on [AXIOMS.md](../../../../../../../docs/AXIOMS.md) now rests on this reading; its flag stands. On his "Swap it" (22:18) it
+now rests on round 2's instead: a turn has finite order (Tⁿ = id), values don't wrap round.
 
 ## Assumptions
 
