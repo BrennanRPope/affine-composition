@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 58 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 63 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 59 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 64 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 33 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 34 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 65 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 73 known results read through the operation, 8 not found in print, 6 unsure. 51 are bounds. Write-ups: 98 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 16 known, 73 known results read through the operation, 8 not found in print, 6 unsure. 51 are bounds. Write-ups: 99 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -208,6 +208,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C33 | theorem | 2 | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the operation r ∘ₖ s; the … | C01 |
 | C34 | theorem | 1 | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
+| C103 | theorem | 2 | ready | known | Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution into a … | C02, C40 |
 | C39 | checked result | 1 | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
@@ -290,6 +291,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C74 [checked result, known, write-up draft] With rulers composing like clocks at every order, the lift makes gravity's whole jet the …   (also uses C69)
             C77 [checked result, new, bound] With the exponential clock (retired Dec 2, 2026; C79, C80) a record is held, not …
             C79 [checked result, new, bound] The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring …
+        C103 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -722,6 +724,17 @@ With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last
 - **Forced fit:** Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms.
 - **Uses:** C27, C29
 - **Sources and notes:** Verlet 1967 and Hairer, Lubich and Wanner 2006 (reversible two-step updates); Andrey 1985, Evans and Morriss 1990, Gallavotti and Cohen 1995 (phase-space contraction is entropy production); Peres 1984 (Loschmidt echo). Ours: reading axiom 5 as making C25's information half follow, and naming C25's arrow as the memory dial's side of 1. Checked: 32 clocks with the sine sync pull, ln|det| = 32 ln μ per step; a lossless scrambled net is hard to read back but the same both ways.
+
+### C103 · theorem · known
+
+Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution into a product of transforms; with φ(m) = m^(iω/k) this is the Mellin transform (Fourier on the log ruler ln(1 + k·a)/k), ordinary Fourier at k = 0, and at k = 1 mod a prime the quantum Fourier transform relabelled by the discrete log.
+
+- **Page:** [7.2.11-S](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md) The Fourier transform from the operation (the Mellin transform on the log ruler; mod a prime, the quantum Fourier transform relabelled) (write-up ready)
+- **Lean:** `FourierBridge.wave_op`, `FourierBridge.wave_zero`, `FourierBridge.wave_inverse`, `FourierBridge.wave_pow`, `FourierBridge.step_stretches`, `FourierBridge.weight_kept`, `FourierBridge.transform_conv`, `FourierBridge.transform_conv_wave`, `FourierBridge.transform_delta`, `FourierBridge.lift_mod13`, `FourierBridge.wall_mod7`, `FourierBridge.wall_mod13`, `FourierBridge.cycle_mod7`, `FourierBridge.cycle_mod13`
+- **Checks:** [`topics/7__pure-math/7_2_11__fourier-from-the-operation/checks.py`](../topics/7__pure-math/7_2_11__fourier-from-the-operation/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2: Fourier, Mellin, Dirichlet characters and the quantum Fourier transform as one construction read on the slope 1 + k·a; all known, and one step of the lift. *Hinges on:* Would move only if the waves explain something the operation wasn't built for; imaginary dials giving Fourier series on rotations (C45) is untested.
+- **Uses:** C02, C40
+- **Sources and notes:** Mellin 1896; Fourier analysis on locally compact abelian groups (Weil 1940); Dirichlet characters (1837); primitive roots (Gauss 1801); Shor 1994 (quantum Fourier transform and the discrete log). Lean proves the waves, the even weighting and the convolution rule for weighted points, and the cycles mod 7 and 13; the integral transform, the Mellin identity, the k → 0 limit and every prime below 60 are checked numerically. Reading the quantum form as amplitudes rests on flagged axioms 6 and 7 (partly borrowed).
 
 ### C71 · theorem · known · bound
 

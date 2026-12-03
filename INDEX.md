@@ -692,6 +692,7 @@ Folder: [topics/7__pure-math/](topics/7__pure-math/).
 | **7.2.8-S** | Statistics from the circle operation | [folder](topics/7__pure-math/7_2_8__statistics/) · [page](topics/7__pure-math/7_2_8__statistics/index.html) |
 | **7.2.9-S** | The jet solver: one small algebra (jets with the operation as the step) and one solver for differential equations, from exponential growth to heat, wave and contest integrals; stability is the wall | [folder](topics/7__pure-math/7_2_9__jet-solver/) · [teachers' note, draft](docs/TEACHING-NOTE.md) · [coverage map](docs/COVERAGE.md) |
 | **7.2.10-W** | The textbook side by side: 39 of Stewart's worked examples, limits to series, the textbook's method beside the operation's; the operation helps on 15 (mostly by giving a reason), same on 14, no help on 10 (existence, infinity, finding antiderivatives) | [folder](topics/7__pure-math/7_2_10__textbook-side-by-side/) · [teachers' note, draft](docs/TEACHING-NOTE.md) |
+| **7.2.11-S** | The Fourier transform from the operation: waves read on the slope 1 + k·a turn the operation's convolution into a product; it is the Mellin transform on the log ruler (Fourier at k = 0), the wall is a horizon, and mod a prime it is the quantum Fourier transform relabelled by the discrete log (Brennan, Dec 3: "about shape and the view of things and perspectives") | [folder](topics/7__pure-math/7_2_11__fourier-from-the-operation/) |
 
 ### 7.3 Topology and knots
 
