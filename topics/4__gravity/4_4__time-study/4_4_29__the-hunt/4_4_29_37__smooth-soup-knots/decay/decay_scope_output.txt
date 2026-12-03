@@ -1,0 +1,10 @@
+r0_fm 1.16
+log10_hit_rate_per_s 21.22
+rms_residual_decades 0.25
+max_residual_decades 0.87
+span_half_life_decades 30.2
+span_tear_chance_decades 30.5
+log10_tear_chance_range [-44.9, -14.4]
+outside_hits {'R_fm': 8.82, 'min_density_per_fm3': 2.28e-05, 'max_spacing_fm': 35.3}
+inside_rattle_log10_per_s 20.94
+clocks {'entanglement_birth_232as_energy_eV': 2.84, 'hit_period_s': 5.98e-22, 'hit_period_energy_MeV': np.float64(1.102)}

@@ -118,7 +118,7 @@ Nothing is fitted and nothing is compared with a measurement.
   thing every operation-respecting frame keeps; and the algebraic reading "the joint uses only the operation's own
   moves" as the replacement for smoothness, with its consequence proved for every degree and cell size. **Novelty
   unsure** for the doubling elimination as a Lean proof; the facts it proves are textbook.
-- Row C110 in [CLAIMS.md](../../../../../docs/CLAIMS.md).
+- Row C111 in [CLAIMS.md](../../../../../docs/CLAIMS.md).
 
 ## Checks
 
