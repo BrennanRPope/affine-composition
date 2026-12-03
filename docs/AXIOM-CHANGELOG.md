@@ -15,6 +15,25 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 17:32 · narrowed, flag stays: axiom 7 now rests on one reading, the joint doesn't depend on the dial (C108)
+
+- **Why:** Brennan, on the tensor product: "I feel like that was a promising one. I wanna go ahead and, um, make sure
+  we make that work" (17:08, on a call). Shown round 2 and asked whether axiom 7's line should say it now rests on that
+  one reading, with a change log entry: "Add the note" (17:32).
+- **Fixed:** axiom 7 has a proposed source again (since C98 it had none). For finite cells the product is forced by
+  four demands; round 2 derives one of them, no order between cells, from local frames (B can't see A's re-zeros, which
+  needs clock and rulers together, axioms 2 and 6), and pins the other, linearity, to exactly one reading: a cell's place
+  in the joint doesn't depend on the dial (a map that carries the flat dial adds; one that adds and multiplies carries
+  every dial). The wall staying a wall rules out the side-by-side joint, and sync (C82) picks the complex half
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), checked, algebra in Lean).
+- **Broke or put at risk:** nothing became unflagged: the dial reading is not derived, and keeping the dial on both
+  sides is not enough (a map that keeps every value and the wall still fails to add). The no-order derivation itself
+  uses linearity. Finite cells only: in infinite dimensions the step fails (Tsirelson's problem, MIP* = RE). The complex
+  half leans on sync's exact agreement, as C82 does. The new theorems are not core results.
+- **Affects:** AXIOMS sections 1 (axiom 7's note) and 4 (axiom 7's "might come from"); C108, C105, C82, C98;
+  3.3.3.3; [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md).
+- **Commit:** this push (see `git log -- docs/AXIOM-CHANGELOG.md`).
+
 ### 2026-12-02 19:36 · retired: axiom 4, long threads, because it follows from axioms 6 and 7 (C98)
 
 - **Why:** Brennan, asked to try deriving axiom 4's two still-flagged parts: "All three" (19:19). Shown the result and
