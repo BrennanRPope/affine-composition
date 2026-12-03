@@ -24,7 +24,7 @@ Each is checked by a script, and every claim it uses is already proved in Lean, 
 - **C73** ([3.3.3](TREE.md)): A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync field (gravity) around a mass, and any leftover message on it, however small, is read after about (3/ε)² pairs; so threads beyond the neighbour cone carry correlation only, and short range comes from sync that leaks at each hop (Yukawa), not from thread length. Check: `topics/3__quantum/3_3_3__entanglement/checks.py`.
 - **C76** ([4.4.29.28](TREE.md)): A cell drops below the vacuum only when a record of its own jitter is used (classical frames never can), by E_max(1 − 2^(−2I)) with I the bits about that cell; never with the record erased, always covered by the write cost, and refilled as that cost arrives with nothing erased. Check: `topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_28__negative-energy/checks.py`.
 
-## 2. One step away: 25 claims
+## 2. One step away: 26 claims
 
 Each would be unblocked once one claim it uses is proved. Proving that one first unblocks it.
 
@@ -53,6 +53,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C81** waits on **C80**: Of Lovelock's conditions for Einstein's equation, the axioms give a metric with one time direction, locality, fairness to turning each frame (no shared clock forces loop turns over a plain sync sum, which fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions follows from complex values (C82); fairness to sliding points in 4D stays borrowed.
 - **C83** waits on **C82**: Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral pair with fractional charge, which no observation has seen; with charges in thirds, colour needs a shared third of a turn on three complex slots (a Z3 centre), which SU(3) or three places with their own clock hands summing to zero supply.
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
+- **C107** waits on **C82**: For finite cells, flagged axiom 7's product is forced by the operation's own demands: if a cell's values enter the joint linearly and there is no order between cells, the joint is the real tensor product (complex cells: sync picks the complex one), the wall rules out the side-by-side joint, and without either reading nothing is forced.
 
 ## 3. Open pages: 263 pages with a named gap
 
