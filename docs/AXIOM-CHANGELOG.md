@@ -15,6 +15,24 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 20:52 · added, derived: the Fourier transform joins the core theorems (C109)
+
+- **Why:** Brennan, asked whether the proven Fourier part goes into the core results, marked to match what it rests on:
+  "I think so. I mean, I feel like the Fourier transform is pretty central to a lot of mathematics" (20:52), then
+  "Yeah, I think if it's something that's central to mathematics, then I want it to be in the core results" (20:52).
+- **Fixed:** the theory's own Fourier transform now sits on the core path. Waves χ(a) = φ(1 + k·a) turn the operation
+  into multiplication, and the transform turns the operation's convolution into a product of transforms; sliding keeps
+  the weighting da/(1 + k·a); mod a prime the elements off the wall form one cycle. Proved in Lean from axiom 1 alone
+  (through the lift, C02), so it is listed among the core theorems (section 2), labelled derived, with a credit note:
+  originally from Fourier analysis on groups (Weil 1940) and the Mellin transform (Mellin 1896)
+  ([7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md)).
+- **Broke or put at risk:** none known yet. Limits kept on the row: the Lean proofs cover weighted points (finite sums);
+  the integral form, the Mellin reading on the log ruler and ordinary Fourier at k = 0 are checked numerically only;
+  the cycle is checked for 7 and 13, not every prime. Reading the mod-p form as quantum amplitudes is not included and
+  stays unproven (flagged axioms 6 and 7).
+- **Pages and claims:** docs/AXIOMS.md (section 2 row, picture), 7.2.11, C109.
+- **Commit:** this push.
+
 ### 2026-12-03 20:40 · added, partly derived: the tensor product joins the core results (C108)
 
 - **Why:** Brennan, on a call: "I feel strongly that we should include" the tensor product (20:40), then, asked whether

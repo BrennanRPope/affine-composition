@@ -168,7 +168,7 @@ algorithm runs on. It adds no new power, though.
 - **The continuous transform in Lean.** The log ruler as an exact match between the operation and adding, the
   integral transform, its inversion and the Mellin identity need real numbers and integrals: a Mathlib build. Mathlib
   has the Mellin transform (`mellin`) and the Fourier integral, so the bridge would borrow them.
-- **Whether this becomes a core result** is Brennan's call. It is kept out of the core results for now.
+- **Now a core result, derived (Dec 3, 20:52).** Brennan: "if it's something that's central to mathematics, then I want it to be in the core results." docs/AXIOMS.md lists the Lean-proven part (waves, the convolution rule, the kept weighting, the mod-p cycle) among the core theorems, derived from axiom 1 through the lift, with a credit note to Weil and Mellin. The integral and Mellin readings stay checked numerically, and the quantum amplitude reading stays out, unproven (axioms 6 and 7).
 
 ## Assumptions
 
