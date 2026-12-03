@@ -6,6 +6,7 @@
 [![CI](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml/badge.svg)](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml)
 [![Lean axioms: standard 3](https://img.shields.io/badge/Lean%20axioms-standard%203-blue)](ASSUMPTIONS.md)
 [![sorry: 0](https://img.shields.io/badge/sorry-0-brightgreen)](ASSUMPTIONS.md)
+[![Reality Check](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBrennanRPope%2Froot-composition%2Freality-check-results%2Fbadge.json)](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md)
 
 Root Composition is an open-source mathematics project. It starts from the straight line y = mx + b that everyone meets in school, finds one simple rule inside it,
 

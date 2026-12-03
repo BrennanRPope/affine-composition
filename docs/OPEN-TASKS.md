@@ -54,7 +54,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C83** waits on **C82**: Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral pair with fractional charge, which no observation has seen; with charges in thirds, colour needs a shared third of a turn on three complex slots (a Z3 centre), which SU(3) or three places with their own clock hands summing to zero supply.
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
 
-## 3. Open pages: 260 pages with a named gap
+## 3. Open pages: 261 pages with a named gap
 
 Each page marked O on the [tree](TREE.md) says what is missing near its top. Anyone may pick one up.
 
@@ -156,7 +156,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 
 </details>
 
-<details><summary>Branch 4: 126 open pages</summary>
+<details><summary>Branch 4: 127 open pages</summary>
 
 - [4.2.3](../topics/4__gravity/4_2_3__curved-space/README.md) Curved space from the theory: counting and the river
 - [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) Gravity from the theory: frame dragging and the inverse-square law (Nov 25, 2026)
@@ -274,6 +274,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [4.4.29.34.2.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_34__masses/4_4_29_34_2__how-hot/4_4_29_34_2_1__other-nets/README.md) Other nets: the near-miss is the cubic grid's (a random 3D net lands 12% below, a sparse one 48% above); brain-like long links that sync make a small world, read as entanglement threads they keep the net 3D
 - [4.4.29.35](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_35__travelling-wave/README.md) A travelling wave on one row: from the axioms no bump keeps its shape (small ones spread, big ones tear); k drops out, the clock's wrap softens, and a lasting 1D wave needs a stiffening cost or a shared clock
 - [4.4.29.36](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/README.md) A smoke ring on the clock net: every ring of kept turn shrinks away from the axioms (at light speed with momentum, by its curvature without); a lasting ring needs first-order motion with a size per cell, which the borrowed fluid net has
+- [4.4.30](../topics/4__gravity/4_4__time-study/4_4_30__append-only-from-axioms/README.md) Does the append-only log follow from the axioms? (keeping everything does, given flagged axiom 5 with any memory; reading back costs ln(1/μ) per clock per step; the arrow only moves into the memory dial's side of 1)
 - [4.5.1](../topics/4__gravity/4_5_1__bridges-study/README.md) All the quantum–gravity bridges as one study, ours included (Nov 28, 2026)
 - [4.5.1.1](../topics/4__gravity/4_5_1__bridges-study/4_5_1_1__c2-two-body/README.md) C2 follow-up: does the river's two-body rule rebuild Kerr? (Nov 28, 2026)
 - [4.5.1.2](../topics/4__gravity/4_5_1__bridges-study/4_5_1_2__candidates/README.md) Bridges study, candidates C1 to C3 (Nov 28, 2026)

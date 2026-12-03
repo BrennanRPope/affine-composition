@@ -2336,6 +2336,15 @@ FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.loop_unchanged_by_pr
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.numeraire	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.potential_game	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.shadow_price_is_potential	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.M2.det_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.agree_back	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.det_stepMat	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.det_steps	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.history_from_two	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.readBack_is_write	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.readBack_write	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.wall_forgets	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.write_readBack	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.flip_copy4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.last_is_neg_v4	
 FusedAlgebra.Topics.Lean_4_5_4__FuzzyFrame	FuzzyFrame.moments_nonneg	

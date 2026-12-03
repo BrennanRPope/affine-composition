@@ -8,14 +8,11 @@ Reality Check (https://github.com/BrennanRPope/reality-check) is a theory-neutra
 reality. This file is Root Composition's answer sheet: one `Answer` per target id, with the evidence and the
 Lean theorems behind it. Theorem names sit in double backticks, so this file stops compiling if one is renamed.
 
-It is not part of `build.sh` (it needs the Reality Check sources). The on-demand workflow
-`.github/workflows/reality-check.yml` builds the library, compiles Reality Check's files next to it and runs
-
-    lean --run lean-library/RootCompositionRealityCheck.lean
-
-which prints every target and exits 1 while any is open. `tools/reality_check.py` writes
-docs/REALITY-CHECK.md from this file. A target counts as met only when it is proved in Lean; partly shown,
-checked, borrowed and forced-fit answers stay open. Labels follow docs/claims.csv; the claim ids are in the notes.
+It is not part of `build.sh` (it needs the Reality Check sources). The workflow
+`.github/workflows/reality-check.yml` hands it to Reality Check's reusable workflow, which builds the library,
+compiles Reality Check next to it, runs `main` and publishes the score page, picture and badge to the
+reality-check-results branch, on every push to main and once a day. A target counts as met only when it is
+proved in Lean; partly shown, checked, borrowed and forced-fit answers stay open. Labels follow docs/claims.csv; the claim ids are in the notes.
 -/
 
 namespace RootCompositionCheck

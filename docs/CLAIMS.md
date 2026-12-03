@@ -16,7 +16,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 | C28 | theorem | result | The operation's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the same rule run backward, fixes … | Base 2 (the operation's log is the discrete wave equation, reversible, with a fixed write speed; known form) + famous-problem lift (time's arrow): a specific reversible write rule with a speed limit. | Drops to 2 if the write speed as light speed stays a picture with no further use. |
 | C30 | theorem | bound | Written on whole maps y = mx + b, the self-writing log carries its own dial k = (m − 1)/b: a composite's dial is the … | Base 2 (sharp edge: the dial never feeds back, and the write is its own mirror) + famous-problem lift (time's arrow): closes the evolving-dial route to an arrow. | – |
 | C35 | theorem | bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the … | Base 2 (sharp edge: a dial that pushes back gives time no direction) + famous-problem lift (time's arrow, and gravity, since Einstein's equations do the same). | A model, not GR; the lift stands on the shared time symmetry, not on reaching Einstein's equations. |
-| C25 | open | result | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | Base 3 if it holds: it would derive time's arrow from the operation (entropy as how hard the record is to read back), which the operation wasn't built for. | Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows. |
+| C25 | open | result | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | Base 3 if it holds: it would derive time's arrow from the operation (entropy as how hard the record is to read back), which the operation wasn't built for. | Open: the information half follows from flagged axiom 5 and the read-back difficulty grows when its memory dial μ < 1 (C102), but nothing sets which side of 1 μ is on, so the arrow is not derived. |
 
 **Why 3+1**
 
@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 57 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 62 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 58 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 63 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 32 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 33 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 65 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 72 known results read through the operation, 8 not found in print, 6 unsure. 50 are bounds. Write-ups: 97 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 73 known results read through the operation, 8 not found in print, 6 unsure. 51 are bounds. Write-ups: 98 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -129,6 +129,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C35 | theorem | 3 | ready | new, bound | A dial that pushes back gives time no direction: carrying values between dials and writing value and dial by the … | C01, C30 |
 | C36 | theorem | 2 | ready | reframing | Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and … | C01 |
 | C55 | theorem | 1 | ready | reframing | A writer of the operation's log hides its order and cost: an event's seed composed with the values just below it is … | C01, C04, C27 |
+| C102 | theorem | 2 | ready | reframing, bound, **forced fit** | With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last two entries fix the whole past for any … | C27, C29 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -237,6 +238,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C97 | checked result | Tuned: round 5's three equal coils sharing one link turn; the bulge's shape. Against: a string, a cost in step with distance special to colour. Where it broke: the in-step cost comes from the legs lengthening, per length it is the flat log, and bending a neutral bunch costs as much or more. |
 | C100 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a wave travel. Against: a soliton on one row. Where it broke: even with the patch, every bump spreads or tears; the stiffening cost and the shared clock that do give solitons are borrowed. |
 | C101 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; only the borrowed Gross–Pitaevskii net, with cells of changing size, holds one. |
+| C102 | theorem | Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms. |
 
 ## How to review a row
 
@@ -325,6 +327,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C56 [checked result, reframing, bound] Of eight traces a writer of the operation's log would leave, the record shows its rules …   (also uses C28, C29, C55)
         C62 [checked result, new] On random cells (a causal-set sprinkling in 1+1) the self-writing log undoes exactly …   (also uses C52, C53)
             C63 [checked result, new, bound] On random cells the log's local rules fail and its waves are lost: making every small …
+        C102 [theorem, reframing, bound] With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last two …   (also uses C29)
     C28 [theorem, reframing] The operation's self-writing log L_i(t+1) ∘ₖ L_i(t−1) = L_{i−1}(t) ∘ₖ L_{i+1}(t) is the …
         C52 [checked result, reframing] One cell of the self-writing log is a unit of spacetime, not space: in 1+1 no wave can …   (also uses C46)
         C53 [checked result, known, bound] The log's cell is not a whole length unit alone: it fixes only cell/tick = c, so its …   (also uses C46, C52)
@@ -707,6 +710,18 @@ Over any field, if one-number elements y = m(a)·x + a are closed under chaining
 - **Importance 0 (foundation):** Foundation: why the line picture of the operation is order-free; chaining plus one wall force it.
 - **Uses:** C88, C05
 - **Sources and notes:** Elementary affine geometry: one-parameter subgroups of the affine group of the line are translations or fix one point (likely folklore). Ours: the one-wall form, the Lean proof, and the counterexamples (many walls; slope (-1)^a on whole numbers).
+
+### C102 · theorem · reframing · bound
+
+With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last two entries fix the whole past for any pull when μ ≠ 0 (μ = 0 erases), each step squeezes the record by μ so reading back costs ln(1/μ) per clock per step, and reading back is the same write with dial 1/μ, so the arrow is the dial's side of 1, which the axioms don't set.
+
+- **Page:** [4.4.30-O](../topics/4__gravity/4_4__time-study/4_4_30__append-only-from-axioms/README.md) Does the append-only log follow from the axioms? (keeping everything does, given flagged axiom 5 with any memory; reading back costs ln(1/μ) per clock per step; the arrow only moves into the memory dial's side of 1) (write-up ready)
+- **Lean:** `AppendOnly.readBack_write`, `AppendOnly.write_readBack`, `AppendOnly.history_from_two`, `AppendOnly.wall_forgets`, `AppendOnly.readBack_is_write`, `AppendOnly.det_steps`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_30__append-only-from-axioms/checks.py`](../topics/4__gravity/4_4__time-study/4_4_30__append-only-from-axioms/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: C25's information half follows once axiom 5 holds, but its arrow does not; it only moves into one bit, the memory dial's side of 1; bounds stop at 2). *Hinges on:* Rises if axiom 5 is derived (the information half then follows from the axioms alone), or if something in the axioms sets μ < 1 on one side, which would derive time's arrow (C25).
+- **Forced fit:** Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms.
+- **Uses:** C27, C29
+- **Sources and notes:** Verlet 1967 and Hairer, Lubich and Wanner 2006 (reversible two-step updates); Andrey 1985, Evans and Morriss 1990, Gallavotti and Cohen 1995 (phase-space contraction is entropy production); Peres 1984 (Loschmidt echo). Ours: reading axiom 5 as making C25's information half follow, and naming C25's arrow as the memory dial's side of 1. Checked: 32 clocks with the sine sync pull, ln|det| = 32 ln μ per step; a lossless scrambled net is hard to read back but the same both ways.
 
 ### C71 · theorem · known · bound
 
@@ -1436,9 +1451,9 @@ Hypothesis: the universe is an append-only log of steps of the operation, so inf
 
 - **Page:** [4.4.19-O](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/README.md) Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading (write-up ready)
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py`](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/checks.py) (by hand)
-- **Importance 3 (core):** Base 3 if it holds: it would derive time's arrow from the operation (entropy as how hard the record is to read back), which the operation wasn't built for. *Hinges on:* Open: rests on C27–C29, which only rule routes out; nothing yet shows the read-back difficulty grows.
+- **Importance 3 (core):** Base 3 if it holds: it would derive time's arrow from the operation (entropy as how hard the record is to read back), which the operation wasn't built for. *Hinges on:* Open: the information half follows from flagged axiom 5 and the read-back difficulty grows when its memory dial μ < 1 (C102), but nothing sets which side of 1 μ is on, so the arrow is not derived.
 - **Uses:** C04, C05, C27, C28, C29
-- **Sources and notes:** The checks pass on the pieces the operation can test. The operation alone gives no arrow, now proved (C27); the self-writing log and uneven memory are proved in C28 and C29. The hypothesis itself is about the universe and stays open. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
+- **Sources and notes:** The checks pass on the pieces the operation can test. The operation alone gives no arrow, now proved (C27); the self-writing log and uneven memory are proved in C28 and C29. With flagged axiom 5 the information half follows and reading back costs ln(1/μ) per clock per step, but the arrow only moves into the memory dial's side of 1 (C102). The hypothesis itself is about the universe and stays open. Related: Landauer, Kolmogorov–Sinai entropy, Bennett's logical depth, Barbour's Janus point
 
 ### C26 · open · unsure
 
