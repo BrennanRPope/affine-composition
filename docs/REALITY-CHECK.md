@@ -4,13 +4,27 @@
 
 Reality Check is a public, theory-neutral list of things we know about reality, from particles to the whole universe, kept in its own repo so any theory of everything can be run against it: [github.com/BrennanRPope/reality-check](https://github.com/BrennanRPope/reality-check) (Brennan, Dec 2, 2026: "anything we know about reality that we're trying to match to this theory of everything"). A target counts as met only when it is proved in Lean from the theory's own starting points.
 
-**The live score** is on the [score page](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md): every target with Root Composition's answer, a tally and this picture. On Dec 2, 2026 it was 0 of 60 met (5 checked but not in Lean, 17 partly shown, 7 borrowed, 3 forced fits, 28 not started).
+**The live score** is on the [score page](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md): every target with Root Composition's answer and its coloured label, a progress bar split by label, and this picture. On Dec 3, 2026 it is 0 of 60 derived: 18 partly derived, 5 adapted, 9 borrowed, 28 not yet.
+
+## The labels
+
+Brennan, Dec 3, 2026: "I'm wanting to be able to see at a glance ... where we're at on a particular journey", "how much a theory or ... the whole theory fits with reality", with "labels that help us picture those things, and then maybe different colors". Each target's answer carries one label; the score counts only Derived, and the progress bar beside it shows the rest (no weighted score). The labels and colours belong to Reality Check, so any theory gets them; the colours stay distinct with colour blindness.
+
+| Label | Colour | What it means here | Repo words it matches |
+|---|---|---|---|
+| **Derived** | blue | proved in Lean from the axioms, with a typed proof of the target's goal; the only one that counts | a theorem row in [claims.csv](claims.csv) whose chain uses no flagged axiom or borrowed piece |
+| **Partly derived** | sky blue | some steps are proved in Lean or checked by script; the rest is open, or rests on a flagged axiom | proven or checked claims that don't reach the target, or rest on flagged axioms 5 to 7 |
+| **Adapted** | yellow | made to fit: an outside idea reworked into the theory's terms, or a piece chosen to match | FORCED FIT (the `forced-fit` column), and readings like C14 that rework a known rule |
+| **Borrowed** | orange | taken from another theory as it stands | borrowed (docs/AXIOMS.md section 4, the testing rule's borrowed comparisons) |
+| **Not yet** | grey | nothing yet | open |
+
+"Already known" and "new here" are a different question (is the mathematics in print?) and stay as they are: a derived answer can be a reframing of known mathematics. Brennan, Dec 3: an idea that came from another theory, once "incorporated into our theory ... we've proved it all in lean as one set of things", counts as Derived and keeps a credit note, like a citation; in the answer sheet that is `origin`, shown as "Originally from …". It stays Borrowed while it is added by hand or rests on outside results.
 
 ![Root Composition against Reality Check: one square per target, coloured by how far the theory gets](https://raw.githubusercontent.com/BrennanRPope/root-composition/reality-check-results/reality-check.svg)
 
 ## How it runs
 
-- **The answers** are in [`lean-library/RootCompositionRealityCheck.lean`](../lean-library/RootCompositionRealityCheck.lean), one per target, with the evidence and the Lean theorems behind it. Theorem names are written so the file stops compiling if one is renamed. Labels follow [docs/claims.csv](claims.csv), and the claim ids are in the notes.
+- **The answers** are in [`lean-library/RootCompositionRealityCheck.lean`](../lean-library/RootCompositionRealityCheck.lean), one per target, with the evidence, the Lean theorems behind it and, where an idea came from elsewhere, its origin. Theorem names are written so the file stops compiling if one is renamed. Labels follow [docs/claims.csv](claims.csv), and the claim ids are in the notes.
 - **The run** is [`.github/workflows/reality-check.yml`](../.github/workflows/reality-check.yml), which hands the answers to Reality Check's reusable workflow. It runs on every push to main, once a day (skipped when neither this repo nor the target list has changed) and by hand from the Actions tab. It builds the library, compiles the latest targets next to it, runs the answer sheet and publishes the score page, picture and badge to the `reality-check-results` branch.
 - **It reports without blocking.** The job passes while targets are open; it fails only if the answer sheet stops building. Normal CI doesn't run it.
 - **Generic pieces live in Reality Check** (Brennan, Dec 2, 2026: "if we find something that might be generic, let's push that to the reality check repo"). The workflow, the score-page writer and the badge are there for any theory; only the answer sheet is Root Composition's.
@@ -23,12 +37,14 @@ Reality Check is a public, theory-neutral list of things we know about reality, 
 
 - **The five quick wins (Dec 2, 2026).** Brennan: "Quick wins first". Five targets were checked by script and seemed to need only Lean. None could be made to count: light bending (G3) and Mercury (G4) rest on the relabelling-fair frame, which at this order is general relativity, and their measured values are fitted through PPN, so both are borrowed; clocks slowing lower down (G5) rests on the hand-added "every mass slows its clock the same way", borrowed; complex amplitudes (Q4) come from axioms 6 and 7, which were found to make complex values fall out, a forced fit; Bell's limit beaten up to 2√2 (Q5) is now proved in Lean (cap, reached, no signal) but rests on flagged axioms 6 and 7, so partly.
 - **The append-only log (Dec 3, 2026).** Brennan: "Append-only log", the gap behind "causes before effects" (L4) and "information is preserved" (T4). With flagged axiom 5 the last two entries fix the whole past, so nothing is erased off the wall, and reading back costs ln(1/μ) per clock per step when the memory dial μ < 1 (proved; C102, [4.4.30](../topics/4__gravity/4_4__time-study/4_4_30__append-only-from-axioms/README.md)). But reading back is the same write with dial 1/μ, so which way is the future stays one bit outside the axioms. Both targets stay partly: the proofs rest on flagged axiom 5, and the arrow isn't derived.
+- **The labels (Dec 3, 2026).** Every answer got a coloured label and, where the idea came from elsewhere, a credit note. Energy as a turning rate (Q7) moved from borrowed to adapted: E = ħω is Planck's and Einstein's rule reworked into the operation's quantum dial (C14, a reading we hold), not taken over as it stands. The four forced fits (M4, M10, F3, Q4) show as adapted. Nothing else moved.
 
-After both rounds the score is still 0 of 60 (18 partly shown, 10 borrowed, 4 forced fits, 28 not started).
+After these rounds the score is still 0 of 60 derived (18 partly derived, 5 adapted, 9 borrowed, 28 not yet).
 
 ## Assumptions
 
-- An answer is labelled by the claims it cites in docs/claims.csv; where a claim rests on flagged axioms or a working assumption, the note says so.
+- An answer is labelled by the claims it cites in docs/claims.csv; where a claim rests on flagged axioms or a working assumption, the note says so. Anything resting on a flagged axiom is at most partly derived, since flagged axioms are borrowed until derived.
+- Credit notes (`origin`) name where an idea first appeared, from general knowledge of the history; they are citations for readers, not evidence.
 - Proved means a named Lean theorem exists in the library. The run checks the names, not that each theorem means what the note says; that is for a reader to judge.
 - The target list is not finished and lives in the Reality Check repo, where ids are permanent. The score page always uses its latest version.
 
