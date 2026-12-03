@@ -9,6 +9,29 @@ them, what led to it as far as we can tell, what we tried, and how it came out, 
 the idea was already in print, so that nobody reads a match with the literature as a discovery. Context marked
 *(guess)* is our reconstruction, not something he said. Newest first; add an entry whenever a hunch steers the work.
 
+## Dec 3, 2026
+
+### Particles as knots in a smooth "quantum soup"
+
+- *His words (call, 19:50 to 20:23 UTC):* "let's go with this approach. for now. and leave the other approach with the
+  lattice on its, on the shelf for a little while"; the soup's grains grab a knot where it is frayed, like enzymes, so
+  weakly built particles fall apart; "the soup itself needs to have the spring tensions"; the grains "are moving around a
+  lot... they're hot... like a temperature that has pressure"; and could decay be soup hits that tear off a piece, so
+  that the hit rate tells us how much soup is around and how thick its threads are, perhaps on the same attosecond clock
+  as entanglement forming.
+- *Context:* every ring and knot of turn on the clock net had shrunk away (4.4.29.36, 4.4.29.36.1), and those pages
+  ended on the need for two values per cell and something that sets a size. *(guess)* The soup picture moves the knot off
+  the grid so its size can come from the field's own tensions.
+- *Tried:* [4.4.29.37](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__smooth-soup-knots/README.md).
+- *Came out:* **his "spring tensions" are there, two of them, if the operation's order gap is charged.** The stretch
+  cost is sync; the twist cost is the order gap squared, the Skyrme term. With both a Hopf knot holds one size; without
+  the twist cost it shrinks. The heat-and-pressure idea **misses**: pressure squeezes. The decay-as-hits idea **fits**,
+  with one hit rate of about 10²¹ per second, but that is the same number as the textbook picture, so the data don't
+  yet prefer it, and they fix only density × target size × speed, not the thread size alone. Entanglement and decay
+  share the rule ħ/energy, not one clock.
+- *Known:* knots as particles go back to Kelvin (1867), Skyrme (1961) and Faddeev and Niemi (1997); reading decay as
+  knocks on a barrier is Gamow's (1928). The link to the operation's order gap is a new reading.
+
 ## Dec 2, 2026
 
 **The smoke ring as the most stable 3D soliton (about 21:55; go-ahead 22:00).** "I was kind of wondering about the smoke ring maybe being ... the most stable sort of soliton that might exist in 3D"; "it could be any number of things you could change"; "it is just string theory"; then "Okay, well, let's go for that."

@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 63 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 68 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 64 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 69 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -60,11 +60,11 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
 | **theorem** | 36 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 67 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 78 known results read through the operation, 8 not found in print, 6 unsure. 56 are bounds. Write-ups: 102 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 79 known results read through the operation, 8 not found in print, 6 unsure. 56 are bounds. Write-ups: 103 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -181,6 +181,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C100 | checked result | 2 | ready | reframing, bound, **forced fit** | On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling bump keeps … | C03, C69, C75, C99 |
 | C101 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net every ring of kept turn shrinks away (at light speed with axiom 5's momentum, steadily with plain … | C03, C61, C75, C78, C86, C87, C100 |
 | C103 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom 5's momentum it collapses at … | C03, C75, C100, C101 |
+| C109 | checked result | 2 | ready | reframing, **forced fit** | Comparing neighbours through the operation gives a smooth field a stretch cost (sync) and a twist cost (the squared … | C101, C103 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -245,6 +246,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C101 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; with sized cells and the path weight's motion the lift's own size cost (strength a knob) still lets it die; only the unproven width cost with a core over half a cell holds one. |
 | C102 | theorem | Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms. |
 | C103 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss) for the momentum runs. Against: a lasting knotted wave. Where it broke: with the patch the knot collapses at light speed and breaks up; without it it shrinks and passes through itself; the unproven Gross–Pitaevskii net keeps the line but unties the knot. |
+| C109 | checked result | Tuned: the twist cost's strength k₄ (only k₄/k₂ matters; it sets the size) and the 2-sphere target, borrowed from Faddeev and Niemi. Against: a knot with a size of its own. Where it broke: nothing in the axioms says to charge the order gap; without that reading the knot shrinks away. |
 
 ## How to review a row
 
@@ -310,6 +312,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
                 C99 [checked result, reframing, bound] Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 …   (also uses C78, C82)
         C100 [checked result, reframing, bound] On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom …   (also uses C69, C75, C99)
         C101 [checked result, reframing, bound] On the 3D clock net every ring of kept turn shrinks away (at light speed with axiom 5's …   (also uses C61, C75, C78, C86, C87, C100)
+            C109 [checked result, reframing] Comparing neighbours through the operation gives a smooth field a stretch cost (sync) …   (also uses C103)
         C103 [checked result, reframing, bound] On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom …   (also uses C75, C100, C101)
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
@@ -1433,6 +1436,18 @@ On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagge
 - **Forced fit:** Tuned: flagged axiom 5 at x = 2 (no loss) for the momentum runs. Against: a lasting knotted wave. Where it broke: with the patch the knot collapses at light speed and breaks up; without it it shrinks and passes through itself; the unproven Gross–Pitaevskii net keeps the line but unties the knot.
 - **Uses:** C03, C75, C100, C101
 - **Sources and notes:** Milnor 1968 and Dennis et al. 2010 (knotted fields from u² − v³); Kleckner and Irvine 2013, Proment, Onorato and Barenghi 2012, Kleckner, Kauffman and Irvine 2016 (knotted vortices untie by reconnection); Faddeev and Niemi 1997; Derrick 1964. Ours: the axioms' own 3D net tested for a lasting knot of turn, and the reading that knotting one line adds nothing.
+
+### C109 · checked result · reframing
+
+Comparing neighbours through the operation gives a smooth field a stretch cost (sync) and a twist cost (the squared order gap, Skyrme's term) that vanishes for commuting values; with both a Hopf knot holds one size set by √(k₄/k₂), without the twist cost it shrinks away, as every ring and knot on the clock net did.
+
+- **Page:** [4.4.29.37-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__smooth-soup-knots/README.md) Knots in a smooth soup: comparing neighbours through the operation gives a stretch cost (sync) and a twist cost (the order gap squared, the Skyrme term); with both a Hopf knot holds one size, without the twist cost it shrinks; pressure can't hold it; decay as soup hits fits one hit rate but can't be told from the standard picture (write-up ready)
+- **Lean:** [`lift_order_gap_sq`](../lean-library/FusedAlgebra/Topics/Lean_4_4_29_37__TwistCost.lean) (Mathlib), [`commuting_no_twist`](../lean-library/FusedAlgebra/Topics/Lean_4_4_29_37__TwistCost.lean) (Mathlib), [`derrick_balance`](../lean-library/FusedAlgebra/Topics/Lean_4_4_29_37__TwistCost.lean) (Mathlib), [`derrick_equal_iff`](../lean-library/FusedAlgebra/Topics/Lean_4_4_29_37__TwistCost.lean) (Mathlib), [`no_twist_shrinks`](../lean-library/FusedAlgebra/Topics/Lean_4_4_29_37__TwistCost.lean) (Mathlib)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__smooth-soup-knots/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__smooth-soup-knots/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies: the clock net's collapses and the Skyrme term turn out to be one fact, the order gap's square, absent where values commute and present where they don't). *Hinges on:* Would reach 3 if the axioms themselves said to charge the order gap and fixed k₄/k₂, so the knot's size in metres came out of the theory.
+- **Forced fit:** Tuned: the twist cost's strength k₄ (only k₄/k₂ matters; it sets the size) and the 2-sphere target, borrowed from Faddeev and Niemi. Against: a knot with a size of its own. Where it broke: nothing in the axioms says to charge the order gap; without that reading the knot shrinks away.
+- **Uses:** C101, C103
+- **Sources and notes:** Skyrme 1961; Faddeev and Niemi 1997 (hep-th/9610193); Battye and Sutcliffe 1998 (hep-th/9808129); Sutcliffe 2007 (arXiv:0705.1468) and 2010 (arXiv:1003.0023, the commutator form); Derrick 1964; Berg and Lüscher 1981 (lattice charge). Ours: the stretch cost read as sync and the twist cost as the operation's order gap, and the relaxed knot with and without it.
 
 ### C72 · checked result · reframing
 

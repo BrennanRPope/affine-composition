@@ -6,6 +6,10 @@
 > are what we know or suspect; the suspects were logged because they resemble a link, not because they fit, and none
 > has been tested yet. Each clue and suspect says who brought it, as part of the story, not as a score.
 
+> **The lattice line is on hold (Dec 3, 2026).** Brennan: "let's go with this approach. for now. and leave the other
+> approach with the lattice on its, on the shelf for a little while." The clock-net pages stay as they are; the work
+> continues in a smooth soup, starting at [4.4.29.37](4_4_29_37__smooth-soup-knots/README.md).
+
 ## Where we are now (Dec 1, 2026, 20:55; rewrite each session)
 
 ![The hunt at a glance: the chain from the axioms to particles, the open branches, and the board](figures/ob2_hunt_map.png)
@@ -566,6 +570,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 **08:15 (Dec 3).** Brennan: "Let's check that" (round 2 of [4.4.29.36](4_4_29_36__vortex-ring/README.md)). With each cell given a size and moved by the path weight's motion (C61, the sync pull turned by i), the ring travels forward like a smoke ring. But the lift's own size cost (C87) never lets the core empty, so it stays one cell thin and the ring shrinks as it goes and dies; an unproven width cost that lets the core spread over half a cell or more holds it, and one tuned to a thinner core lets it die too. The one missing piece is a size cost that is finite at zero size, the same piece particles need for a width (C86).
 
 **08:30 (Dec 3).** Brennan, 07:41 UTC: "Yes" to testing whether anything in the axioms stops a 3D knot from shrinking away ([4.4.29.36.1](4_4_29_36__vortex-ring/4_4_29_36_1__trefoil/README.md)). A trefoil of kept turn on the 3D clock net shrinks away under both motions, like the ring, and passes through itself at no cost on the way. The unproven fluid net keeps the line but unties the knot. Knotting one line of turn adds nothing; a protected knot needs two values per cell (4.4.29.6) and something that sets its size (C103, a bound).
+
+**20:55 (Dec 3).** Brennan, 19:56 UTC: the lattice "on the shelf", particles as knots in a smooth "quantum soup" that "needs to have the spring tensions" ([4.4.29.37](4_4_29_37__smooth-soup-knots/README.md)). Comparing neighbours through the operation gives a smooth field a stretch cost (sync) and a twist cost (the order gap squared, which is Skyrme's term and is zero for commuting values, so it explains why every ring and knot on the clock net shrank). With both, a Hopf knot holds one size; without the twist cost it shrinks away. Pressure from a hot soup squeezes and can't hold it. Decay as soup hits fits one hit rate but can't yet be told from the textbook picture. The twist cost's strength is a free knob, and charging the order gap is a new reading, not in the axioms (C109).
 
 ## 5. Tests to run
 
