@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 24 at 1 (restates), 66 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 72 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 24 at 1 (restates), 67 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 73 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 39 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 40 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 16 known, 81 known results read through the operation, 8 not found in print, 6 unsure. 58 are bounds. Write-ups: 106 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 16 known, 82 known results read through the operation, 8 not found in print, 6 unsure. 59 are bounds. Write-ups: 107 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -136,6 +136,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C105 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 narrows to one unproven piece: side by side two cells meet only by a plain sum, and since each cell's … | C02, C82 |
 | C106 | theorem | 2 | ready | reframing, bound | The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials … | C02, C104 |
 | C107 | theorem | 1 | ready | reframing, bound | A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round … | C02, C03 |
+| C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once a turn uses the cell's value once: … | C02, C104, C111 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -308,6 +309,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product follows from the operation and one reading, …   (also uses C04, C82, C105)
         C109 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
         C111 [theorem, reframing, bound] No tear at the wall, C108's one reading, is independent of the operation, no frame or …   (also uses C04, C104, C108)
+        C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once a turn …   (also uses C104, C111)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -808,6 +810,17 @@ No tear at the wall, C108's one reading, is independent of the operation, no fra
 - **Importance 2 (unifies):** Base 2 (a sharp edge: the tensor product's last reading is shown independent of the operation, frames and charts are ruled out as routes, and it is swapped for an algebraic reading whose consequence, adding, is proved in Lean for every finite cell; bounds stop at 2). *Hinges on:* Rises if Brennan reads axiom 1 literally, as 'nothing is made except by the operation on its dials', which would derive this reading (round 3) and plausibly axiom 6's closure (C104), taking axiom 7's flag off. The append-only log doesn't supply it (round 2), and values that wrap round break it.
 - **Uses:** C02, C04, C104, C108
 - **Sources and notes:** The projective line's two charts (standard); absorbing elements unique and kept by onto homomorphisms (standard semigroup theory); continuity is chart-independent; a polynomial map homogeneous of degree one is linear (split by degree, Vandermonde); multiplicative maps of matrices (Jodeit and Lam 1969). Ours: the sign-of-determinant placement as a Lean witness that no tear is independent, the second chart read as the operation's inverse, and the joint read as built only by the operation's own moves, with its consequence proved for every degree and cell size.
+
+### C112 · theorem · reframing · bound
+
+Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once a turn uses the cell's value once: then it multiplies the slope by values on both sides, on any ring; the reading rules out the split rung's quarter swap, while the cube v∘(v∘v) keeps the operation yet is no step, so 'used once' is needed.
+
+- **Page:** [4.4.29.32.1.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md) Turns built by the operation: axiom 7's reading gives axiom 6 once a turn uses the value once (write-up ready)
+- **Lean:** `TurnsBuilt.slope_circ`, `TurnsBuilt.once_is_mult`, `TurnsBuilt.place_by_place`, `TurnsBuilt.swap_not_built`, `TurnsBuilt.cube_slope`, `TurnsBuilt.cube_keeps_op`, `TurnsBuilt.cube_not_mult`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: narrows axiom 6 to one plain reading, a turn uses the value once, and shows the operation-only reading of axiom 7 removes the known counterexample; bounds stop at 2). *Hinges on:* Rises if 'a turn uses the value once' follows from the axioms (a turn the same at every size, or a clock ticking by one repeated step), which would take axiom 6's flag off together with axiom 7's reading.
+- **Uses:** C02, C104, C111
+- **Sources and notes:** The lift 1 + k(a∘b) = (1 + ka)(1 + kb) (multiplicative formal group law; Lazard 1955); polynomial maps act place by place on a product of rings, and power maps are endomorphisms of a commutative group (standard). Ours: axiom 6 read as 'built by the operation, value used once', proved to give its form on any ring, with the cube as the witness that 'used once' is needed.
 
 ### C71 · theorem · known · bound
 

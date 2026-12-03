@@ -1,0 +1,73 @@
+**Tree [4.4.29.32.1.1-O](../../../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../../../README.md) › [4.4.29.32 why complex](../../README.md) › [4.4.29.32.1 deriving axioms 6 and 7](../README.md)
+
+# Turns built by the operation: does axiom 7's reading also give axiom 6?
+
+> Brennan, Dec 3, 2026, 20:38 UTC: "Let's keep hammering away at the law from a purely mathematical approach. No
+> picture". At 20:53: "if we've identified something as central and not proven, I think we can just keep working on it
+> until we run into an answer." At 21:23, on axiom 7's note: "Just pick one, and I will be happy with it."
+
+**Result. Not on its own, but nearly. Axiom 7's reading, "made only by the operation itself", applied to a cell's own
+value gives axiom 6 exactly when a turn uses the value once: then, in Lean and for any ring, the turn multiplies the
+value's slope by values on the left and right. The reading also rules out the one known counterexample (the split
+rung's quarter swap). What it doesn't rule out is using the value several times: the cube v ∘ (v ∘ v) is built by the
+operation and even carries the operation to itself, but it multiplies by no fixed value.** So axiom 6's flag stays, and
+it now comes down to one plain reading: a turn uses the cell's value once.
+
+## The question
+
+[Axiom 6](../../../../../../../docs/AXIOMS.md) says a cell's value turns only by multiplication by values of the same
+kind. [4.4.29.32.1](../README.md) showed this is "closure" (a cell changes only by the operation's own steps, C104) and
+that the operation's laws alone can't give it: on the split rung, pairs multiplied place by place, the map
+(x, y) ↦ (−y, x) is a quarter turn of the plane but no value multiplies like it (`split_turn_not_step`). Axiom 7 now
+rests on the joint being built from entries and numbers by the operation itself ([3.3.3.3.1](../../../../../../3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md), C111).
+Does the same reading, applied to the value itself, give axiom 6?
+
+## What was found
+
+1. **Value used once: axiom 6's form, in Lean** (`once_is_mult`). Build a change from the value v by the operation on
+   one dial, putting any values c on the left or right of what you have, v entering once. Then
+   1 + T(v) = L·(1 + v)·R, with L and R products of slopes 1 + c. That is "multiplication by values", on both sides,
+   and it holds where order matters (any ring, quaternions and matrices included). It is the lift
+   1 + (a ∘ b) = (1 + a)(1 + b) used over and over.
+2. **The counterexample is gone** (`place_by_place`, `swap_not_built`). On the split rung, whatever the operation
+   builds from the value, numbers and dials acts place by place: the first place depends only on the first place. The
+   quarter swap moves y into the first place, so the operation can't build it. The one map that showed the bare laws
+   fall short is not something the operation makes.
+3. **Using the value more than once escapes** (`cube_keeps_op`, `cube_not_mult`). v ∘ (v ∘ v) cubes the slope:
+   1 + T(v) = (1 + v)³. On a commuting rung it carries the operation to itself, T(a ∘ b) = T(a) ∘ T(b), and on the
+   real line it is one to one (checks.py), yet no fixed values L, R give (1 + v)³ = L·(1 + v)·R. On complex values it
+   triples a slope's angle instead of adding a fixed one. So the reading "built by the operation", taken as is, allows
+   power maps, and these are not multiplications.
+
+## What it means
+
+Axiom 6 follows from axiom 7's reading plus one more plain reading: **a turn uses the cell's value once**. With both,
+turns are exactly the operation's own steps, on either side. This is the same shape as axiom 7's story: the bare laws
+leave room, and a reading of "nothing is made except by the operation" closes most of it. Whether "the value is used
+once" can itself be drawn from the axioms (for instance from a turn being the same at every size of value, or from a
+clock that ticks by one repeated step) is the open question. Axiom 6 is not changed; its flag stands.
+
+## Assumptions
+
+- Section A: one dial (scaled to dial 1), values in any ring, values on either side free. A dial-0 step (adding c)
+  is a shift, which moves the wall, and is not counted as a turn.
+- Section B: the split rung over any commutative ring with 0 ≠ −1; numbers and dials sit as (c, c).
+- Section C: integers in Lean; the one-to-one property and the angle tripling are checked numerically only.
+
+## Known vs new
+
+- Known: the lift 1 + k(a ∘ b) = (1 + ka)(1 + kb) (the multiplicative formal group law, C01, C02); polynomial maps act
+  place by place on a product of rings (standard); power maps are endomorphisms of a commutative multiplicative group
+  (standard).
+- Ours (reframing): reading axiom 6 as "built by the operation, value used once", the Lean proof that this gives
+  axiom 6's form on any ring, and the cube as the witness that "used once" is needed.
+
+## Checks
+
+`python3 tools/run_checks.py` runs [checks.py](checks.py); saved output in [checks_output.txt](checks_output.txt).
+Lean: [Lean_4_4_29_32_1_1__TurnsBuilt.lean](../../../../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_29_32_1_1__TurnsBuilt.lean).
+
+## Sources
+
+- M. Lazard, "Sur les groupes de Lie formels à un paramètre", Bull. SMF 83 (1955), for the formal group law.
+- 4.4.29.32.1 (closure reading, `split_turn_not_step`) and 3.3.3.3.1 (axiom 7's reading) in this repo.

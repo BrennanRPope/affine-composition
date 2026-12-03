@@ -1,0 +1,16 @@
+A. Value used once: the slope is multiplied on both sides
+  PASS: 1 + T(v) = L (1 + v) R for 200 random 6-step changes
+        largest error 5.0e-14
+B. Split pairs: built terms act place by place; the quarter swap doesn't
+  PASS: the built term gives (f(x), f(y))
+        first place depends only on x: -0.503 = f(-0.874)
+  PASS: the swap (x, y) -> (-y, x) puts y in the first place
+        -y = 0.707, f(x) = -0.503
+C. The cube keeps the operation but is no step
+  PASS: cube(a∘b) = cube(a)∘cube(b) on complex values
+        a = 0.063-0.399j, b = 1.356+1.177j
+  PASS: one to one on the real line (strictly increasing)
+        2001 points on [-5, 5]
+  PASS: it triples a slope's angle, so (1 + cube v)/(1 + v) is not fixed
+        ratios 0.825+0.565j, 0.170+0.985j
+ALL PASS

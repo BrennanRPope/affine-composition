@@ -8,6 +8,8 @@
 
 ![Six panels. 1: a clock made of one repeated step, on the unit circle: slope i comes home in four ticks, e^(2πi/6) in six; real slopes either shrink along the line or flip between 1 and −1. 2: on split pairs, a quarter turn J turns an F-shaped patch, but no split value does that. 3: two cells side by side (no rectangle, the dial drops out) against the product (the rectangle a⊗b holding k·ab). 4: how many of the four products a record reads: a straight line in the side-by-side record 0, x·y alone 2, x·y and x·ȳ 4, after sync 2. 5: the log view ln(1 + ka) adds while the slope view 1 + ka multiplies. 6: where each flag stands.](figures/ds1_deriving_six_and_seven.png)
 
+**Next round:** [4.4.29.32.1.1](4_4_29_32_1_1__turns-built/README.md) asks whether axiom 7's reading (made only by the operation) also gives axiom 6: yes once a turn uses the value once (C112).
+
 ## The journey
 
 **1. What would count.** A flag comes off when the axiom follows from axioms 1 to 3 with no hand-added rule. So the test, axiom by axiom: write the axiom as a Lean target, try to prove it from the operation and the frames, and when it won't go, find the exact extra piece and try to show, with a countermodel, that the piece really is extra. Rule-it-out first: a countermodel that keeps every core axiom and breaks the target means the target can't be derived, full stop.

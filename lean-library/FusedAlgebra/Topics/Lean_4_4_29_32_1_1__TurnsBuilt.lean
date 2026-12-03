@@ -1,0 +1,124 @@
+/-
+  4.4.29.32.1.1 Turns built by the operation: does axiom 7's reading also give axiom 6?
+  =====================================================================================
+
+  Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/
+  4_4_29_32_1_1__turns-built/README.md and its checks.py. Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`, no imports.
+
+  Axiom 6 says a cell's value turns only by multiplication by values. Axiom 7 now rests on one reading (3.3.3.3.1): the
+  joint is built from entries and numbers by the operation itself. This file asks whether that reading, applied to a
+  cell's own value, also gives axiom 6.
+
+  A. `once_is_mult`: a change built from the value v by the operation on one dial, v used once and any values on either
+     side, multiplies v's slope by values on the left and right: 1 + T(v) = L·(1 + v)·R. That is axiom 6's form, also
+     where order matters (any ring).
+  B. `place_by_place`, `swap_not_built`: on the split rung (pairs multiplied place by place) whatever the operation
+     builds from the value, numbers and dials acts place by place, so the quarter turn (x, y) ↦ (−y, x), which showed
+     that the bare laws can't make turns into steps (`split_turn_not_step`, 4.4.29.32.1), is not built by the operation.
+  C. `cube_keeps_op`, `cube_not_mult`: using the value three times, v ∘ (v ∘ v), is built by the operation and carries
+     the operation to itself, yet multiplies the slope by no fixed value. So "built by the operation" alone does not
+     give axiom 6; it does once a turn uses the value once.
+-/
+open Lean.Grind
+namespace TurnsBuilt
+
+/-! ## A. A change built from the value by the operation, value used once, multiplies its slope -/
+section Once
+inductive Step (R : Type) where
+  | here : Step R
+  | left : R → Step R → Step R
+  | right : Step R → R → Step R
+
+variable {R : Type} [Ring R]
+def circ (a b : R) : R := a + b + a * b
+
+theorem slope_circ (a b : R) : 1 + circ a b = (1 + a) * (1 + b) := by
+  simp only [circ, Semiring.left_distrib, Semiring.right_distrib, Semiring.one_mul, Semiring.mul_one]
+  simp only [Semiring.add_assoc]
+
+def Step.eval (v : R) : Step R → R
+  | .here => v
+  | .left c t => circ c (t.eval v)
+  | .right t c => circ (t.eval v) c
+def Step.lslope : Step R → R
+  | .here => 1
+  | .left c t => (1 + c) * t.lslope
+  | .right t _ => t.lslope
+def Step.rslope : Step R → R
+  | .here => 1
+  | .left _ t => t.rslope
+  | .right t c => t.rslope * (1 + c)
+
+theorem once_is_mult (v : R) : ∀ t : Step R, 1 + t.eval v = t.lslope * (1 + v) * t.rslope
+  | .here => by simp only [Step.eval, Step.lslope, Step.rslope, Semiring.one_mul, Semiring.mul_one]
+  | .left c t => by
+      simp only [Step.eval, Step.lslope, Step.rslope, slope_circ, once_is_mult v t, Semiring.mul_assoc]
+  | .right t c => by
+      simp only [Step.eval, Step.lslope, Step.rslope, slope_circ, once_is_mult v t, Semiring.mul_assoc]
+end Once
+
+/-! ## B. On the split rung, what the operation builds from the value acts place by place -/
+section Split
+variable {R : Type} [CommRing R]
+inductive Term (R : Type) where
+  | var : Term R
+  | num : R → Term R
+  | op : R → Term R → Term R → Term R
+
+/-- The operation on any dial k, on any commutative rung. -/
+def circK (k a b : R) : R := a + b + k * a * b
+def Term.eval (v : R) : Term R → R
+  | .var => v
+  | .num c => c
+  | .op k s t => circK k (s.eval v) (t.eval v)
+
+/-- Split pairs, multiplied place by place; a number or dial c sits as (c, c). -/
+def sCirc (k : R) (a b : R × R) : R × R := (circK k a.1 b.1, circK k a.2 b.2)
+def Term.evalS (v : R × R) : Term R → R × R
+  | .var => v
+  | .num c => (c, c)
+  | .op k s t => sCirc k (s.evalS v) (t.evalS v)
+
+theorem place_by_place (x y : R) : ∀ t : Term R, t.evalS (x, y) = (t.eval x, t.eval y)
+  | .var => rfl
+  | .num _ => rfl
+  | .op k s t => by
+      simp only [Term.evalS, Term.eval, place_by_place x y s, place_by_place x y t, sCirc]
+
+/-- The quarter turn (x, y) ↦ (−y, x), which broke the bare readings, is not built by the operation. -/
+theorem swap_not_built (h : (0 : R) ≠ -1) :
+    ¬ ∃ t : Term R, ∀ x y : R, t.evalS (x, y) = (-y, x) := by
+  intro ⟨t, ht⟩
+  have a := ht 1 0
+  have b := ht 1 1
+  rw [place_by_place] at a b
+  have a1 := congrArg Prod.fst a
+  have b1 := congrArg Prod.fst b
+  simp only at a1 b1
+  have z : (-0 : R) = 0 := by grind
+  apply h; rw [← z, ← a1]; exact b1
+end Split
+
+/-! ## C. Using the value more than once: a power keeps the operation but is no step -/
+section Power
+def cube (v : Int) : Int := circ v (circ v v)
+
+theorem cube_slope (v : Int) : 1 + cube v = (1 + v) * (1 + v) * (1 + v) := by
+  unfold cube circ; grind
+
+/-- The cube carries the operation to itself (a symmetry of it on a commutative rung). -/
+theorem cube_keeps_op (a b : Int) : cube (circ a b) = circ (cube a) (cube b) := by
+  unfold cube circ; grind
+
+/-- But it multiplies the slope by no fixed value, on either side. -/
+theorem cube_not_mult : ¬ ∃ p q : Int, ∀ v : Int, 1 + cube v = p * (1 + v) * q := by
+  intro ⟨p, q, h⟩
+  have h0 := h 0
+  have h1 := h 1
+  have e0 : p * (1 + 0) * q = p * q := by grind
+  have e1 : p * (1 + 1) * q = 2 * (p * q) := by grind
+  rw [e0] at h0; rw [e1, ← h0] at h1
+  simp only [cube, circ] at h1
+  omega
+end Power
+end TurnsBuilt
