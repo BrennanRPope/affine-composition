@@ -162,6 +162,7 @@ A strict list of what is usable now: two sharp open questions, five tools (a mac
 - **Proofs:** every theorem in the [Lean library](lean-library/README.md) is checked by computer, with no gaps (`sorry`) and only Lean's three standard axioms ([ASSUMPTIONS.md](ASSUMPTIONS.md)). A proof is the strongest evidence here.
 - **Checks:** each page's scripts test its claims numerically or symbolically and save their output. A passing check shows a claim held on the cases tried; it is evidence, not proof.
 - **Labels:** every claim says whether it is known (with its source) or new, and anything chosen to match a target rather than derived is labelled as a fit, with where it broke. [docs/CLAIMS.md](docs/CLAIMS.md) lists the claims the theory stands on, one sentence each, strongest first.
+- **Against reality:** the [Reality Check](docs/REALITY-CHECK.md) badge above counts only targets **derived**, proved in Lean from the axioms. Every other target carries a coloured label for how far its journey has got, partly derived, adapted (the repo's forced fits), borrowed or not yet, shown as a progress bar beside the score. An idea from elsewhere counts as derived once it is proved from the axioms, with a credit note saying where it came from.
 
 On every push, [CI](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml) rebuilds the proofs and runs the checks of the framework itself; a red badge at the top means something new broke it.
 
