@@ -276,4 +276,19 @@ theorem additive_of_units (f : A → J) (k h : A) (kJ hJ : J)
 
 end Round3
 
+/-! ### Round 4: halving and adding are the same thing
+
+Halving (`f (h * x) = hJ * f x`, with `h + h = 1`) gives adding on a carried map (`additive_of_units`); adding gives
+halving back with no dial at all. So the reading axiom 7 rests on is exactly adding. Whether the operation and the
+other axioms force it is a separate question; the page's checks find a map that carries the operation, keeps every
+value and keeps numbers as numbers, yet does not halve (it jumps at the wall), so they do not, unless values pass
+smoothly through the wall. -/
+section Round4
+variable {A J : Type} [Ring A] [Ring J]
+theorem halving_of_additive (f : A → J) (h : A) (hJ : J) (hh : h + h = 1) (hhJ : hJ + hJ = 1)
+    (add : ∀ x y : A, f (x + y) = f x + f y) (x : A) : f (h * x) = hJ * f x := by
+  have e : f x = f (h * x) + f (h * x) := by rw [← add, two_halves h x hh]
+  rw [e, Semiring.left_distrib, ← Semiring.right_distrib, hhJ, Semiring.one_mul]
+end Round4
+
 end ProductForced

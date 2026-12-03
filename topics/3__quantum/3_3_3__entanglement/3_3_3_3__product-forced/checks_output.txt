@@ -71,4 +71,24 @@ T11. The proof's walk: a to b along the operation, and its halfway point
   PASS: the walk lands exactly, its halfway point is (a + b)/2 for every pair tried, and a pair where 1 + k a can't be inverted is reached by a shift, so units plus one dial give adding on every pair of a finite cell
         largest miss 1e-13 over 2000 random pairs (0 needed a shift); for a = -1/k + a nilpotent part, det(1 + k a) = 0e+00, and the shift s = 0.1 makes every step invertible
 
+ROUND 4 (Dec 3): can the halving rule be derived from the operation and the axioms?
+
+T12. Maps that carry the operation, tried against what the axioms ask of a joint
+  product m (x) 1                  carries 2e-15  numbers keep  collisions 0  jump at wall 1e-12  halving miss 2e-16
+  det                              carries 8e-15  numbers move  collisions 13  jump at wall 1e-12  halving miss 2e-01
+  keep: m beside det m             carries 8e-15  numbers move  collisions 0  jump at wall 1e-12  halving miss 2e-01
+  m (x) m                          carries 1e-14  numbers move  collisions 1  jump at wall 1e-12  halving miss 3e-01
+  m beside its mirror conj m       carries 1e-15  numbers move  collisions 0  jump at wall 1e-12  halving miss 2e-16
+  m |det m|^1/2                    carries 8e-15  numbers move  collisions 10  jump at wall 1e-06  halving miss 2e-01
+  m beside m |det m|^1/2           carries 8e-15  numbers move  collisions 0  jump at wall 1e-06  halving miss 2e-01
+  m beside conj m . phase(det m)   carries 9e-15  numbers keep  collisions 0  jump at wall 1e+00  halving miss 4e-01
+  PASS: every map tried carries the operation; holding numbers as numbers and keeping every value leaves two, the product and one that doesn't halve, so the operation and the axioms do not force the halving rule
+        pass both tests: product m (x) 1, m beside conj m . phase(det m); the second misses halving by 3.9e-01
+  PASS: asking that values pass smoothly through the wall closes the gap: the map that slipped through jumps there, and the product alone passes every test and halves exactly
+        the gap map jumps by 1.0 at the wall when its value turns; the product halves to 2e-16
+
+T13. Why smoothness closes it: a smooth carried map is a sum of known pieces, and the numbers test leaves one
+  PASS: among pieces up to degree 4, those that keep numbers as numbers are p = q + 1 with |det|^-q; only q = 0 reaches the wall smoothly, the plain cell (known math: Zhelobenko's classification of GL_n(C) pieces)
+        pieces keeping numbers: [(1, 0, 0.0), (2, 1, -1.0), (3, 2, -2.0), (4, 3, -3.0)]; smooth at the wall: [(1, 0)]
+
 ALL PASS
