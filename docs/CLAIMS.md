@@ -112,7 +112,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C98 | checked result | 2 | ready | reframing | With flagged axiom 7 (a pair has one product record) and axiom 6, any meeting beyond local turns ties the record into … | C44, C71, C82, C95 |
 | C72 | checked result | 2 | draft | reframing, **forced fit** | If a pair is one cell in two places (reading either end settles both) and no account may carry trade, the reading rule … | C44, C71 |
 | C73 | checked result | 2 | draft | reframing, bound | A long thread that syncs or trades like a short one sends messages faster than neighbour sync and reshapes the sync … | C71 |
-| C108 | checked result | 2 | draft | reframing, bound | For finite cells, flagged axiom 7's product is forced by the operation's own demands: if a cell's values enter the … | C02, C04, C82, C105 |
+| C108 | checked result | 2 | draft | reframing, bound | For finite cells, flagged axiom 7's product follows from the operation and one reading: no order between cells follows … | C02, C04, C82, C105 |
 | C14 | position | 1 | ready | unsure | One shared quarter turn J does the job of i for every Hamiltonian, and we read that J as the operation's quantum dial: … | – |
 
 ### 4 · [Gravity, spacetime, time](../topics/4__gravity/)
@@ -299,7 +299,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C104 [theorem, reframing, bound] Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, …   (also uses C82)
         C105 [theorem, reframing, bound] Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a …   (also uses C82)
         C106 [theorem, reframing, bound] The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's …   (also uses C104)
-        C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product is forced by the operation's own demands: if …   (also uses C04, C82, C105)
+        C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product follows from the operation and one reading: …   (also uses C04, C82, C105)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -1470,14 +1470,14 @@ With rulers composing like clocks at every order, the lift makes gravity's whole
 
 ### C108 · checked result · reframing · bound
 
-For finite cells, flagged axiom 7's product is forced by the operation's own demands: if a cell's values enter the joint linearly and there is no order between cells, the joint is the real tensor product (complex cells: sync picks the complex one), the wall rules out the side-by-side joint, and without either reading nothing is forced.
+For finite cells, flagged axiom 7's product follows from the operation and one reading: no order between cells follows from each cell's frame (clock and rulers) being its own, linearity is equivalent to the joint placing a cell the same way on every dial, which is not derived, the wall rules out the side-by-side joint, and sync picks the complex half.
 
 - **Page:** [3.3.3.3-W](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md) Is the product forced? Axiom 7 from the operation plus two readings: linearity and no order between cells (write-up draft)
-- **Lean:** `ProductForced.hom_multiplies`, `ProductForced.wall_absorbs_iff_unit`, `ProductForced.order_free_iff`, `ProductForced.order_free_of_commute`, `ProductForced.joint_mul`, `ProductForced.joint_lift`, `ProductForced.joined_slopes_commute`, `ProductForced.split_square_one`, `ProductForced.split_idem_same`, `ProductForced.split_idem_opp`, `ProductForced.split_orth`, `ProductForced.split_same`, `ProductForced.split_opposite`
+- **Lean:** `ProductForced.hom_multiplies`, `ProductForced.wall_absorbs_iff_unit`, `ProductForced.order_free_iff`, `ProductForced.order_free_of_commute`, `ProductForced.joint_mul`, `ProductForced.joint_lift`, `ProductForced.joined_slopes_commute`, `ProductForced.split_square_one`, `ProductForced.split_idem_same`, `ProductForced.split_idem_opp`, `ProductForced.split_orth`, `ProductForced.split_same`, `ProductForced.split_opposite`, `ProductForced.rezero_invisible_iff`, `ProductForced.commute_add`, `ProductForced.commute_neg`, `ProductForced.commute_smul`, `ProductForced.order_free_from_frames`, `ProductForced.additive_of_flat_dial`, `ProductForced.carries_every_dial`
 - **Checks:** [`topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/checks.py`](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: axiom 7's product is forced once linearity and no order between cells are granted, and drops away without either; a second road to C105 that widens it to matrix and quaternion cells; bounds stop at 2). *Hinges on:* Rises if no order between cells is derived from the clock axioms and linearity from the log, which would take axiom 7's flag off.
+- **Importance 2 (unifies):** Base 2 (a sharp edge: axiom 7's product is forced once a cell's place in the joint doesn't depend on the dial, with no order between cells derived from local frames and failing for a clock-only frame; a second road to C105 that widens it to matrix and quaternion cells; bounds stop at 2). *Hinges on:* Rises if dial-independence of the joint is derived (or a size rule replaces it), which would take axiom 7's flag off.
 - **Uses:** C02, C04, C82, C105
-- **Sources and notes:** The tensor product's universal property (Bourbaki, Algebra ch. III); Wedderburn's double centraliser theorem (Lam 2001); C ⊗_R C ≅ C × C in real versus complex quantum theory (Stueckelberg 1960; Baez 2012); microcausality (Haag and Kastler 1964); commuting versus tensor joints in infinite dimensions (Ji, Natarajan, Vidick, Wright and Yuen 2020). Ours: the four demands read in the operation's words, the wall as what rules out the side-by-side joint, and axiom 7 reduced to linearity (shared with C105) plus no order between cells.
+- **Sources and notes:** The tensor product's universal property (Bourbaki, Algebra ch. III); Wedderburn's double centraliser theorem (Lam 2001); C ⊗_R C ≅ C × C in real versus complex quantum theory (Stueckelberg 1960; Baez 2012); microcausality (Haag and Kastler 1964); local gauge invariance (Wilson 1974); multiplicative maps of matrices (Jodeit and Lam 1969); commuting versus tensor joints in infinite dimensions (Ji, Natarajan, Vidick, Wright and Yuen 2020). Ours: the four demands read in the operation's words, the wall as what rules out the side-by-side joint, no order between cells from local frames, and linearity read as dial-independence.
 
 ## Positions
 

@@ -138,4 +138,71 @@ theorem split_opposite (iA iB : J) (hA : iA * iA = -1) (hB : iB * iB = -1) :
 
 end Complex
 
+/-! ## Round 2 (Dec 3, 2026): deriving the two readings
+
+  6. rezero_invisible_iff, commute_add, commute_neg, commute_smul, order_free_from_frames: R3 from local frames. A re-zero
+     of cell A's frame is a turn at A (axiom 6: multiplication by a value u with an inverse). Axiom 2 says the frame is
+     A's own, so the re-zero can't change B's value: u · gb · u⁻¹ = gb. That holds exactly when u and gb commute, and
+     commuting passes to sums and real multiples, so once the re-zeros span A's values (they do when the frame is a clock
+     and rulers, checked T8), every value of A commutes with every value of B: R3.
+  7. additive_of_flat_dial, carries_every_dial: linearity is the same as keeping the dial. A map that carries the
+     operation on the flat dial (k = 0, plain adding) adds; a map that adds and multiplies carries the operation on every
+     dial. So "the joint places a cell the same way whatever the dial" is exactly linearity (given the rest of R1).
+-/
+section Round2
+variable {J : Type} [Ring J]
+
+/-- 6. A re-zero at cell A by a turn u (inverse ui) leaves B's value gb unchanged exactly when u and gb commute. -/
+theorem rezero_invisible_iff (u ui gb : J) (h1 : u * ui = 1) (h2 : ui * u = 1) :
+    u * gb * ui = gb ↔ u * gb = gb * u := by
+  constructor
+  · intro h
+    calc u * gb = (u * gb * ui) * u := by rw [Semiring.mul_assoc (u * gb) ui u, h2, Semiring.mul_one]
+      _ = gb * u := by rw [h]
+  · intro h
+    rw [h, Semiring.mul_assoc gb u ui, h1, Semiring.mul_one]
+
+/-- 6a. Commuting with B's value passes to sums. -/
+theorem commute_add (x y gb : J) (hx : x * gb = gb * x) (hy : y * gb = gb * y) :
+    (x + y) * gb = gb * (x + y) := by
+  rw [Semiring.right_distrib, Semiring.left_distrib, hx, hy]
+
+/-- 6b. ... to negatives. -/
+theorem commute_neg (x gb : J) (hx : x * gb = gb * x) : (-x) * gb = gb * (-x) := by
+  rw [Ring.neg_mul, Ring.mul_neg, hx]
+
+/-- 6c. ... and to multiples by a number that commutes with everything. -/
+theorem commute_smul (c x gb : J) (hc : c * gb = gb * c) (hx : x * gb = gb * x) :
+    (c * x) * gb = gb * (c * x) := by
+  rw [Semiring.mul_assoc, hx, ← Semiring.mul_assoc, hc, Semiring.mul_assoc]
+
+/-- 6d. R3 from local frames: if a = c·u + d·v with re-zeros u, v that B can't see, and the placement f adds and
+    sends the numbers c, d to numbers, then B's value commutes with f a. (Longer sums go the same way, a term at a time.) -/
+theorem order_free_from_frames {A : Type} [Ring A] (f : A → J) (hadd : ∀ x y : A, f (x + y) = f x + f y)
+    (c d u v : A) (cJ dJ gb : J) (hc : f (c * u) = cJ * f u) (hd : f (d * v) = dJ * f v)
+    (hcc : cJ * gb = gb * cJ) (hdc : dJ * gb = gb * dJ)
+    (hu : f u * gb = gb * f u) (hv : f v * gb = gb * f v) :
+    f (c * u + d * v) * gb = gb * f (c * u + d * v) := by
+  rw [hadd, hc, hd]
+  exact commute_add _ _ gb (commute_smul _ _ gb hcc hu) (commute_smul _ _ gb hdc hv)
+
+/-- 7. A map that carries the operation on the flat dial (k = 0, plain adding) adds. -/
+theorem additive_of_flat_dial {A : Type} [Ring A] (f : A → J)
+    (h : ∀ a b : A, f (circN 0 a b) = circN 0 (f a) (f b)) (a b : A) : f (a + b) = f a + f b := by
+  have e := h a b
+  unfold circN at e
+  rw [Semiring.zero_mul, Semiring.zero_mul, Semiring.zero_mul, Semiring.zero_mul, Semiring.add_zero,
+    Semiring.add_zero] at e
+  exact e
+
+/-- 7a. A map that adds, multiplies and takes the dial to the dial carries the operation on every dial: so for a map
+    that carries the operation, adding is the same as not depending on the dial. -/
+theorem carries_every_dial {A : Type} [Ring A] (f : A → J) (hadd : ∀ x y : A, f (x + y) = f x + f y)
+    (hmul : ∀ x y : A, f (x * y) = f x * f y) (k : A) (kJ : J) (hs : ∀ x : A, f (k * x) = kJ * f x) (a b : A) :
+    f (circN k a b) = circN kJ (f a) (f b) := by
+  unfold circN
+  rw [hadd, hadd, hmul, hs]
+
+end Round2
+
 end ProductForced

@@ -81,3 +81,41 @@ fig.tight_layout(rect=[0, 0, 1, 0.97])
 os.makedirs(os.path.join(here, "figures"), exist_ok=True)
 fig.savefig(os.path.join(here, "figures", "pf1_product_forced.png"), dpi=110)
 print("wrote figures/pf1_product_forced.png")
+
+# ---------------------------------------------------------------------------------------------------------------
+# Round 2: deriving the two readings
+fig2, bx = plt.subplots(1, 2, figsize=(12.5, 4.8))
+a = bx[0]
+sp = cv["t8_span"]; room = cv["t8_room"]
+names = ["clock alone\n(phases)", "rulers alone\n(SU(2) turns)", "clock and rulers\n(the frame)"]
+x = np.arange(3)
+a.bar(x - 0.2, sp, width=0.4, color=["#999", "#999", "#2a7a3b"], label="share of A's values the re-zeros reach (of 8)")
+a2 = a.twinx()
+a2.bar(x + 0.2, room[:3], width=0.4, color=["#e8c7a0", "#e8c7a0", "#9fcca9"], edgecolor="#555",
+       label="room left for B (real dimension)")
+a2.axhline(room[3], color="#2a7a3b", ls="--", lw=1)
+a2.text(-0.45, room[3] + 3, f"room that commutes with all of A: {int(room[3])}", fontsize=8, ha="left", color="#2a7a3b")
+for i in range(3):
+    a.text(i - 0.2, sp[i] + 0.15, str(int(sp[i])), ha="center", fontsize=10)
+    a2.text(i + 0.2, room[i] + 2, str(int(room[i])), ha="center", fontsize=10)
+a.set_xticks(x); a.set_xticklabels(names, fontsize=9); a.set_ylim(0, 10); a2.set_ylim(0, 150)
+a.set_ylabel("re-zeros' reach in A (solid bars)"); a2.set_ylabel("room left for B (pale bars)")
+a.set_title("5. No order between cells, from local frames: B can't see A's re-zeros.\n"
+            "Only the whole frame (clock and rulers) reaches every value of A, so only\n"
+            "then is B's room exactly what commutes with A", fontsize=10)
+
+a = bx[1]
+d = cv["t9_dials"]
+floor = 1e-16
+a.semilogy(d, np.maximum(cv["t9_emb"], floor), "o-", color="#2a7a3b", lw=2.5, label="the product's placement a -> a (x) 1")
+a.semilogy(d, np.maximum(cv["t9_det"], floor), "s--", color="#a33", label="det map, set for dial 0.7")
+a.semilogy(d, np.maximum(cv["t9_keep"], floor), "^:", color="#d9822b", label="a -> diag(a, det part): keeps every value")
+a.axvline(0.7, color="grey", lw=0.8)
+a.set_xlabel("dial k"); a.set_ylabel("how badly the map carries the operation on dial k")
+a.legend(fontsize=8.5, loc="center left")
+a.set_title("6. Linearity is the same as not depending on the dial: the maps that\n"
+            "carry the operation but don't add each work on one dial only", fontsize=10)
+fig2.suptitle("3.3.3.3, round 2: where the two readings come from", fontsize=12)
+fig2.tight_layout(rect=[0, 0, 1, 0.94])
+fig2.savefig(os.path.join(here, "figures", "pf2_readings.png"), dpi=110)
+print("wrote figures/pf2_readings.png")

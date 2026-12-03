@@ -40,4 +40,17 @@ T7. Rule it out: an infinite joint. (Known bound, not computed here.)
         correlations can't all be reached by tensor products (Tsirelson's problem, settled negatively by Ji, Natarajan,
         Vidick, Wright and Yuen 2020, MIP* = RE). So the forcing above is a finite-size result.
 
+ROUND 2 (Dec 3): can the two readings, R3 and linearity, be derived?
+
+T8. R3 from local frames. A re-zero of cell A's frame is a turn at A (axiom 6); the frame is A's own (axiom 2), so
+    it can't change B's value: f(u) g(b) f(u)^-1 = g(b). Which joints pass, and which re-zeros does it take?
+  PASS: every joint where order between the cells matters lets a re-zero at A move B's value; the product never does
+        over T1's 100 placements a re-zero at A moves B's value by at least 2.84 (median 20.75); in the product by at most 3e-15. (Lean: ProductForced.rezero_invisible_iff)
+  PASS: re-zeros span the whole 2 x 2 complex cell only when the frame is a clock and rulers together; then B's room is exactly what commutes with all of A, which is R3
+        real span of the re-zeros: clock alone 2, rulers alone 4, clock and rulers 8 (of 8). Room for B in 16 x 16 real matrices: 128 if B need only ignore the clock, 64 for the rulers, 32 for the whole frame, the same as the room that commutes with every value of A (32). (Lean: ProductForced.order_free_from_frames)
+
+T9. Linearity: does keeping the dial do it?
+  PASS: the product's placement carries the operation on every dial; the det map, a map that keeps every value, and the log map are each tied to one dial, so keeping the dial on both sides is not enough, but not depending on it is
+        max error over dials [0.0, 0.3, 0.7, 1.5, -2.0]: product 0e+00; det map 1e-15 at 0.7 but at least 0.20 elsewhere; a o b -> diag(a, det part): 8e-16 at 0.7, wall to wall (0e+00), keeps every value, yet adds wrongly by 0.75 and spans 5 > 4; the log map turns o_0.7 into plain adding (4e-16), the flat dial, and misses o_0.7 by 0.16. (Lean: ProductForced.additive_of_flat_dial, carries_every_dial)
+
 ALL PASS

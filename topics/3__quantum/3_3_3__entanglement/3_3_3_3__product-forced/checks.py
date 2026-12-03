@@ -230,6 +230,91 @@ P("        In infinitely many dimensions R3's commuting joint and the tensor pro
 P("        correlations can't all be reached by tensor products (Tsirelson's problem, settled negatively by Ji, Natarajan,")
 P("        Vidick, Wright and Yuen 2020, MIP* = RE). So the forcing above is a finite-size result.")
 
+# ===============================================================================================================
+P()
+P("ROUND 2 (Dec 3): can the two readings, R3 and linearity, be derived?")
+P()
+P("T8. R3 from local frames. A re-zero of cell A's frame is a turn at A (axiom 6); the frame is A's own (axiom 2), so")
+P("    it can't change B's value: f(u) g(b) f(u)^-1 = g(b). Which joints pass, and which re-zeros does it take?")
+# (a) the joints of T1, where order between the cells matters, against the product
+def rezero_move(f, g, trials=60):
+    worst = 0.0
+    for _ in range(trials):
+        u = rand_inv(2); b = rng.normal(size=(2, 2))
+        worst = max(worst, np.abs(f(u) @ g(b) @ np.linalg.inv(f(u)) - g(b)).max())
+    return worst
+moves = []
+for t in range(100):
+    S = rand_inv(4); Si = np.linalg.inv(S)
+    if t % 4 == 0: S = np.eye(4); Si = S
+    moves.append(rezero_move(lambda a: np.kron(a, I), lambda b, S=S, Si=Si: S @ np.kron(b, I) @ Si, 10))
+prod_move = rezero_move(lambda a: np.kron(a, I), lambda b: np.kron(I, b))
+check("every joint where order between the cells matters lets a re-zero at A move B's value; the product never does",
+      min(moves) > 0.1 and prod_move < 1e-12,
+      f"over T1's 100 placements a re-zero at A moves B's value by at least {min(moves):.2f} (median {np.median(moves):.2f}); "
+      f"in the product by at most {prod_move:.0e}. (Lean: ProductForced.rezero_invisible_iff)")
+# (b) which re-zeros: a 2 x 2 complex cell (real size 8). Clock = phases e^{i th}; rulers = turns of SU(2); frame = both.
+def su2():
+    q = rng.normal(size=4); q /= np.linalg.norm(q)
+    return np.array([[q[0] + 1j * q[3], q[2] + 1j * q[1]], [-q[2] + 1j * q[1], q[0] - 1j * q[3]]])
+clock = [creal(np.exp(1j * th) * np.eye(2)) for th in rng.uniform(0, 2 * np.pi, 20)]
+rulers = [creal(su2()) for _ in range(40)]
+frame = [creal(np.exp(1j * th) * su2()) for th in rng.uniform(0, 2 * np.pi, 60)]
+sp = [span_dim(clock), span_dim(rulers), span_dim(frame)]
+# room left for B inside 16 x 16 real matrices once B can't see A's re-zeros: the commutant of each family
+room = [len(commutant([np.kron(x, np.eye(4)) for x in fam[:12]], 16)) for fam in (clock, rulers, frame)]
+roomA = len(commutant([np.kron(x, np.eye(4)) for x in M2C], 16))
+check("re-zeros span the whole 2 x 2 complex cell only when the frame is a clock and rulers together; then B's room is "
+      "exactly what commutes with all of A, which is R3",
+      sp == [2, 4, 8] and room[2] == roomA and room[0] > room[2],
+      f"real span of the re-zeros: clock alone {sp[0]}, rulers alone {sp[1]}, clock and rulers {sp[2]} (of 8). Room for B in "
+      f"16 x 16 real matrices: {room[0]} if B need only ignore the clock, {room[1]} for the rulers, {room[2]} for the whole "
+      f"frame, the same as the room that commutes with every value of A ({roomA}). (Lean: ProductForced.order_free_from_frames)")
+curves["t8_moves"] = np.array(moves); curves["t8_span"] = np.array(sp); curves["t8_room"] = np.array(room + [roomA])
+
+P()
+P("T9. Linearity: does keeping the dial do it?")
+# the product's placement f(a) = a (x) I works on every dial; the det map and the log map are tied to one dial
+dials = [0.0, 0.3, 0.7, 1.5, -2.0]
+def carry_err(F, kk, trials=50):
+    e = 0.0
+    for _ in range(trials):
+        a, b = 0.3 * rng.normal(size=(2, 2)), 0.3 * rng.normal(size=(2, 2))
+        Fa, Fb = F(a), F(b)
+        e = max(e, np.abs(F(op(a, b, kk)) - (Fa + Fb + kk * Fa @ Fb)).max())
+    return e
+emb = lambda a: np.kron(a, I)
+emb_err = [carry_err(emb, kk) for kk in dials]
+# det map tied to dial 0.7, as a 1 x 1 matrix
+detm = lambda a: np.array([[(np.linalg.det(np.eye(2) + 0.7 * a) - 1) / 0.7]])
+det_err = [carry_err(detm, kk) for kk in dials]
+# keeps everything: f(a) = a (+) det part, slope map m -> diag(m, det m). Carries dial 0.7, keeps every value, wall to wall.
+def keep(a, kk=0.7):
+    return np.block([[a, np.zeros((2, 1))], [np.zeros((1, 2)), np.array([[(np.linalg.det(np.eye(2) + kk * a) - 1) / kk]])]])
+keep_err = [carry_err(keep, kk) for kk in dials]
+wall = keep(-np.eye(2) / 0.7)
+keep_wall = np.abs(wall + np.eye(3) / 0.7).max()
+a, b = rng.normal(size=(2, 2)), rng.normal(size=(2, 2))
+keep_add = np.abs(keep(a + b) - keep(a) - keep(b)).max()
+keep_size = span_dim([keep(rng.normal(size=(2, 2))) for _ in range(20)])
+# the log map straightens the curved dial into the flat one: on numbers, L(a) = ln(1 + k a)/k turns o_k into +
+L = lambda x: np.log1p(0.7 * x) / 0.7
+xs = rng.uniform(-0.5, 2, (200, 2))
+log_flat = max(abs(L(x + y + 0.7 * x * y) - L(x) - L(y)) for x, y in xs)
+log_keep = np.median([abs(L(x + y + 0.7 * x * y) - (L(x) + L(y) + 0.7 * L(x) * L(y))) for x, y in xs])
+check("the product's placement carries the operation on every dial; the det map, a map that keeps every value, and the "
+      "log map are each tied to one dial, so keeping the dial on both sides is not enough, but not depending on it is",
+      max(emb_err) < 1e-12 and det_err[2] < 1e-12 and min(det_err[:2] + det_err[3:]) > 1e-3 and keep_err[2] < 1e-12
+      and min(keep_err[:2] + keep_err[3:]) > 1e-3 and keep_wall < 1e-12 and keep_add > 0.1 and log_flat < 1e-12
+      and log_keep > 0.05,
+      f"max error over dials {dials}: product {max(emb_err):.0e}; det map {det_err[2]:.0e} at 0.7 but at least "
+      f"{min(det_err[:2] + det_err[3:]):.2f} elsewhere; a o b -> diag(a, det part): {keep_err[2]:.0e} at 0.7, wall to wall "
+      f"({keep_wall:.0e}), keeps every value, yet adds wrongly by {keep_add:.2f} and spans {keep_size} > 4; the log map "
+      f"turns o_0.7 into plain adding ({log_flat:.0e}), the flat dial, and misses o_0.7 by {log_keep:.2f}. "
+      f"(Lean: ProductForced.additive_of_flat_dial, carries_every_dial)")
+curves["t9_dials"] = np.array(dials); curves["t9_emb"] = np.array(emb_err); curves["t9_det"] = np.array(det_err)
+curves["t9_keep"] = np.array(keep_err)
+
 P()
 P("ALL PASS" if ok_all else "SOME FAIL")
 import os
