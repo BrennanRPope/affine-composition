@@ -18,8 +18,8 @@ whether radioactive decay could be soup hits tearing a knot, with the hit rate t
 thick its threads are. His hunches are logged in [INTUITIONS.md](../../../../../docs/INTUITIONS.md). Nothing here
 changes an axiom.
 
-Tools: [`knots.py`](knots.py). Runs: [`runs.py`](runs.py) → `runs_*.txt`, `runs_*.json` (four runs, tens of minutes
-each on one core; the final fields are large and stay out of git, [`slices.py`](slices.py) cuts them to
+Tools: [`knots.py`](knots.py). Runs: [`runs.py`](runs.py) → `runs_*.txt`, `runs_*.json` (four runs, 5 to 35 minutes
+each on one core; the saved logs come from an earlier copy of the script with the same columns, so they have no header line; the final fields are large and stay out of git, [`slices.py`](slices.py) cuts them to
 [`knot_slices.npz`](knot_slices.npz)). Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt),
 **6 of 6 pass** (under a second). Decay scoping: [`decay/decay_scope.py`](decay/decay_scope.py) →
 [`decay/decay_scope_output.txt`](decay/decay_scope_output.txt). Pictures: [`figures.py`](figures.py) →
@@ -97,12 +97,12 @@ scratch logs of the round:
   area form is for smooth fields.
 
 **5. What came out.** With the twist cost on, two different starts (core radius 1.15 and 1.54) both settled to the same
-knot: energy 279.6, core radius about 1.21, charge −0.998 throughout. With it off, the same start shrank to a few grid
-cells in 400 steps and the charge drained away once the core was smaller than the grid. At the end the stretch and
-twist costs were 129.9 and 149.7, within 15% of equal; rescaling to make them exactly equal would save only 0.25% of
-the energy, less than the grid's own error. Doubling the twist cost should make the knot about √2 larger and its
-energy about √2 higher (279.6·√2 ≈ 395); that run was still settling when this page was written (energy 403.7 and
-falling, core 1.52; see `runs_96_0.1_2.0_2.2.txt`).
+knot: energy 279.6, core radius 1.21 to 1.22, charge −0.998 throughout, unchanged over the last thousand steps. With it
+off, the same start shrank to a few grid cells in 400 steps and the charge drained away once the core was smaller than
+the grid. At the end the stretch and twist costs were 129.9 and 149.7, within 15% of equal; rescaling to make them
+exactly equal would save only 0.25% of the energy, less than the grid's own error. Doubling the twist cost should make
+the knot √2 larger and its energy √2 higher. It came out 1.35 times larger (core 1.63) and 1.43 times higher (energy
+400.9, still falling slowly when stopped at 800 steps): close to √2, with the larger knot pressed by the box.
 
 ![Core size and knot count over the relaxation for each run](figures/fig2_size.png)
 

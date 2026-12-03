@@ -27,7 +27,7 @@ for key, col, lab in [("loop_south", BLUE, "where the field points south"), ("lo
 ax.set_title("The knot: two lines of the field,\nlinked once (Hopf charge 1)", fontsize=10)
 ax.set_xlim(-2.5, 2.5); ax.set_ylim(-2.5, 2.5); ax.set_zlim(-2.5, 2.5); ax.set_box_aspect((1, 1, 1))
 ax.legend(loc="lower left", fontsize=8, frameon=False); ax.set_xticks([]); ax.set_yticks([]); ax.set_zticks([])
-for i, (key, title) in enumerate([("knot", "With the twist cost: held at a fixed size\n(after 700+ steps)"),
+for i, (key, title) in enumerate([("knot", "With the twist cost: held at a fixed size\n(after 1,900 steps)"),
                                    ("bare", "Without it: shrunk to a few cells\n(after 400 steps)")]):
     a = fig.add_subplot(1, 3, i + 2); N = int(S[key + "_N"]); L = N*0.1/2
     im = a.imshow(S[key + "_n3_xz"].T, origin="lower", extent=[-L, L, -L, L], cmap="RdBu", vmin=-1, vmax=1)
@@ -42,7 +42,7 @@ for path, lab, col in RUNS:
     except FileNotFoundError: continue
     a1.plot(d[:, 0], d[:, 4], color=col, label=lab, marker="o", ms=3)
     a2.plot(d[:, 0], -d[:, 7], color=col, label=lab, marker="o", ms=3)
-a1.set_xlabel("relaxation step"); a1.set_ylabel("core radius (√(k4/k2) = 1)")
+a1.set_xlabel("relaxation step"); a1.set_ylabel("core radius (length unit √(k₄/k₂) at k₄ = 1)")
 a1.set_title("Core size: settles with the twist cost, collapses without", fontsize=10); a1.legend(frameon=False, fontsize=8)
 a2.set_xlabel("relaxation step"); a2.set_ylabel("knot count |Q|"); a2.set_ylim(-0.05, 1.1)
 a2.set_title("Without the twist cost the knot shrinks below\nthe grid and the count drains away", fontsize=10)
