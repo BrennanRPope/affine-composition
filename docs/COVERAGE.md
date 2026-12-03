@@ -109,7 +109,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C104 (branch 4): Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, which are the …
 - C105 (branch 4): Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a plain sum, and since …
 - C106 (branch 4): The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, …
-- C107 (branch 3): For finite cells, flagged axiom 7's product is forced by the operation's own demands: if a cell's values …
+- C108 (branch 3): For finite cells, flagged axiom 7's product is forced by the operation's own demands: if a cell's values …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -291,7 +291,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C104 | beyond the core pieces | (none) |
 | C105 | beyond the core pieces | (none) |
 | C106 | beyond the core pieces | (none) |
-| C107 | beyond the core pieces | (none) |
+| C108 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 

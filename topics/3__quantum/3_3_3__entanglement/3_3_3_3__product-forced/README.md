@@ -61,7 +61,7 @@ Nothing is fitted and no measurement is compared. All numbers are dimensions and
 
 - **Known:** the universal property of the tensor product of algebras (Bourbaki, *Algebra*, ch. III); the double centraliser theorem (Wedderburn; see Lam, *A First Course in Noncommutative Rings*); M_n ⊗ M_m = M_nm and H ⊗ H ≅ M₄(R); C ⊗_R C ≅ C × C, and its role in real versus complex quantum theory (Stueckelberg 1960; Baez 2012); microcausality, commuting observables at spacelike separation (Haag and Kastler 1964); commuting-operator correlations exceed tensor-product ones in infinite dimensions (Tsirelson; Ji, Natarajan, Vidick, Wright and Yuen 2020).
 - **Ours (reframing):** within these axioms, flagged axiom 7 follows from the operation plus two readings (linearity, the piece C105 names, and no fact of order between cells), with "a cell's wall stays a wall" (C04) ruling out the side-by-side joint, and C82's sync turning the real product into quantum mechanics' complex one; the lift joins and the operation's sum entangles.
-- Row C107 in [CLAIMS.md](../../../../docs/CLAIMS.md).
+- Row C108 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## Checks
 
