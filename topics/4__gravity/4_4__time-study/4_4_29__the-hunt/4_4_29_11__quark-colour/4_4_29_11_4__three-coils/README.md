@@ -64,7 +64,7 @@ a quark's rate (T6), heading for 2π, three times a quark's.
   quark into a green one, so there are no colour-changing gluons. Round 2 found that a scheme like this one differs from
   SU(3) first in states of two quarks and two antiquarks.
 - **The choice that makes it work.** Equal coils let the colours swap. Round 1's crowd had two unequal coils (8 and 1/4),
-  and the operation gives one stiffness (4.4.29.15). Three equal coils are a new borrowed piece, not derived.
+  and the operation gives one stiffness (4.4.29.15). Three equal coils are a new unproven piece, not derived.
 
 ## Forced fit
 
@@ -96,7 +96,7 @@ a quark's rate (T6), heading for 2π, three times a quark's.
   flat world (2D Coulomb gas).
 - **Ours (reframing known physics):** reading the three-coil crowd as the hunt's quark colour, and finding that it gives
   round 2's surviving scheme with flux in thirds, neutral baryons and mesons, and nothing else neutral, at the price of
-  one borrowed piece (three equal coils) and no string.
+  one unproven piece (three equal coils) and no string.
 
 ## Files
 

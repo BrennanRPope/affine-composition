@@ -155,7 +155,7 @@ outgrow everything the straight gluing allows. Subharmonic (period-doubling) ins
   the energy-loss density, the same kind of number as the flux exponent s; whether that match is more than a likeness is
   untested here. No new dial is proposed.
 - **Mathlib.** `Matrix.det_diagonal`, `Matrix.mulVec_diagonal` and `Fin.prod_univ_three` carry the Lean file. Mathlib
-  has no Navier–Stokes, so nothing deeper can be borrowed there yet.
+  has no Navier–Stokes, so nothing deeper can be unproven there yet.
 
 ## 6. Method and checks
 

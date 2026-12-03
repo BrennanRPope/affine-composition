@@ -61,7 +61,7 @@ This table covers particles only. The full list of what any theory of everything
 
 - **Tuned:** The second coil, the link turns and the two stiffness values, chosen, not derived from the axioms.
 - **Against:** One woven object that gives the held electron, its charges and its stability.
-- **Where it broke:** The woven background isn't built yet, and the page lists the open tests; 4.4.29.15 later derived the link turn and second coil, but the stiffness pair stays borrowed.
+- **Where it broke:** The woven background isn't built yet, and the page lists the open tests; 4.4.29.15 later derived the link turn and second coil, but the stiffness pair stays unproven.
 
 ## Assumptions
 

@@ -101,7 +101,7 @@ amplitudes (no phase) pile up at the edges, the arcsine law.*
 the moment map of complex projective space onto the simplex; Lévy 1939. **New here:** nothing new; this section is the
 bridge that lets us compare the simplex with the hypersphere page.
 
-## 4. Constants: e lives here, π is borrowed, i is absent
+## 4. Constants: e lives here, π is unproven, i is absent
 
 ![e and pi](figures/fig5-where-e-and-pi-live.png)
 

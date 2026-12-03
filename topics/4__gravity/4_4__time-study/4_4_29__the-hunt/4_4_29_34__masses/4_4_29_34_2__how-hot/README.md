@@ -29,7 +29,7 @@
 - So the open question on the axioms page, what puts the net at its critical point, stays open, and with it every mass (C89, C90).
 - This page changes no axiom and no core result.
 
-## Raw or borrowed
+## Raw or unproven
 
 Nothing is fitted and no measured number is compared. The critical points used as references are literature values for these grids (3D from Campostrini et al. 2001, 2D from Hasenbusch 2005); they are the model's own numbers, not inferred through another theory.
 

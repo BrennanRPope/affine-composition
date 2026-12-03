@@ -104,7 +104,7 @@ Lean: `WholeJet.power_not_assoc`, `tower_grouping`, `jets_agree_first_two`, `jet
 
 ## Forced fit
 
-- **Tuned:** no number. One rule is added by hand: past first order the rulers compose like clocks, so rate × length = 1 at every order (4.4.29.20's patch, carried all the way up). On Dec 1, 23:48 Brennan chose to flag it ("Flag."): it is listed with the core results as a patch and kept as borrowed in [AXIOMS.md](../../../../../docs/AXIOMS.md) (C74) until it is checked against observation.
+- **Tuned:** no number. One rule is added by hand: past first order the rulers compose like clocks, so rate × length = 1 at every order (4.4.29.20's patch, carried all the way up). On Dec 1, 23:48 Brennan chose to flag it ("Flag."): it is listed with the core results as a patch and kept as unproven in [AXIOMS.md](../../../../../docs/AXIOMS.md) (C74) until it is checked against observation.
 - **Against:** light bending, Mercury's turn and the binary pulsars, all passed with nothing chosen.
 - **Where it broke:** nowhere yet. Its cost is the horizon: no horizon, a black hole shadow 4.6% wider, neutron stars about 1% redder. The tests that can break it are the Event Horizon Telescope shadows, LIGO–Virgo ringdowns and echo searches, and the missing surface glow from Sgr A*.
 

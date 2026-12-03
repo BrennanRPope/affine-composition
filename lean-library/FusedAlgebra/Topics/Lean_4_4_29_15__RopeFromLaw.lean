@@ -5,7 +5,7 @@
   Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md and its
   checks.py. Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. Imports Base only.
 
-  The suspect rope (4.4.29.13) borrowed three pieces: a second coil, a turn on every link, and two stiffness
+  The suspect rope (4.4.29.13) unproven three pieces: a second coil, a turn on every link, and two stiffness
   values. What is proved here about where the first two come from:
 
     1. The link turn (the gauge principle, Weyl 1929). The operation composes by multiplying 1 + k·a (`circK_lift`,
@@ -20,7 +20,7 @@
        labelling. The width |z₁|² + |z₂|² is kept by a shared turn (`shared_turn_keeps_width`) and by the
        swap q ↦ q·j that exchanges the coils (`right_j_swaps`, `swap_keeps_width`): so a width cost made
        from the quaternion gives both coils the same stiffness. The rope's two different stiffness values are
-       therefore not given by the operation; they stay borrowed.
+       therefore not given by the operation; they stay unproven.
 -/
 import FusedAlgebra.Lean_0_1__Base
 

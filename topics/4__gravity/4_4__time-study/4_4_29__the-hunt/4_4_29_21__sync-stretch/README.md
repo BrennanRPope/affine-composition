@@ -51,7 +51,7 @@ Brennan asked for a way to say it that hints at what's underneath. Three, tied t
 
 ## Assumptions
 
-- Linear (weak) fields for T2 and T4; a static point mass that pushes only on the clock part (no pressure). Couplings to energy follow the borrowed piece "every mass slows its clock the same way" (docs/AXIOMS.md, section 4).
+- Linear (weak) fields for T2 and T4; a static point mass that pushes only on the clock part (no pressure). Couplings to energy follow the unproven piece "every mass slows its clock the same way" (docs/AXIOMS.md, section 4).
 - T1's spring and sync costs are one simple choice; the U² scaling follows from the shift symmetry for any cost built from differences.
 - T2's "same for every moving observer" uses the dial's boosts (velocity addition is the operation, C10) and one complex dial = 1 + 3 (C47, checked numerically only).
 - T2 is exact computer algebra (sympy); T3 is exact geodesics to 40 digits; T4 is a 25³ lattice solved directly.

@@ -34,7 +34,7 @@ Three readings of our net, then:
 
 So the objection doesn't settle us. **Derived (in the toy model):** a crowd force can act as one coherent bulk operation and entangle, exactly when its shared modes ring and stay coherent. **Open:** whether the net's do. Brennan made no prediction either way, and neither does this page.
 
-**4. Free fall and the speed of gravity (K4).** Every body reads the clock and rulers of the point it is at, so all bodies fall alike: no violation in the model (MICROSCOPE finds η = (−1.5 ± 2.3 ± 1.5) × 10⁻¹⁵, consistent with none; Touboul et al. 2022). Does gravity's own energy fall alike (Nordtvedt)? 4β − γ − 3 = 0 for β = γ = 1, as in GR. The source side, that every kind of mass slows clocks alike, is borrowed (4.4.29.18, forced fit), so this passes on borrowed ground. Gravity and light from GW170817 arrived 1.7 s apart after 130 million years, holding their speeds equal to between −3 × 10⁻¹⁵ and +7 × 10⁻¹⁶ (Abbott et al. 2017): a relaxing sync carries no wave at all, a ringing sync at the speed of light passes. **Misses us**, given the ringing sync and the borrowed source rule.
+**4. Free fall and the speed of gravity (K4).** Every body reads the clock and rulers of the point it is at, so all bodies fall alike: no violation in the model (MICROSCOPE finds η = (−1.5 ± 2.3 ± 1.5) × 10⁻¹⁵, consistent with none; Touboul et al. 2022). Does gravity's own energy fall alike (Nordtvedt)? 4β − γ − 3 = 0 for β = γ = 1, as in GR. The source side, that every kind of mass slows clocks alike, is unproven (4.4.29.18, forced fit), so this passes on unproven ground. Gravity and light from GW170817 arrived 1.7 s apart after 130 million years, holding their speeds equal to between −3 × 10⁻¹⁵ and +7 × 10⁻¹⁶ (Abbott et al. 2017): a relaxing sync carries no wave at all, a ringing sync at the speed of light passes. **Misses us**, given the ringing sync and the unproven source rule.
 
 **5. The grain of the net (K5).** A net of points has a grain, and waves on a grain slow down at short wavelengths. A symmetric net has no linear term, so the slowdown goes as (kℓ)²/8 and the gamma-ray-burst bound on linear Lorentz violation (above 1.2 Planck energies; Abdo et al. 2009, GRB 090510) doesn't touch it, and the same paper says quadratic effects are not significantly constrained. With a Planck-length grain a 31 GeV photon arrives 2 × 10⁻¹⁹ s late after 7 billion years, far below the burst's millisecond spikes; a grain a thousand Planck lengths wide is still 2 × 10⁻¹³ s. A grain as big as a proton would make it 5 × 10²⁰ s late: **ruled out**. The Weinberg–Witten theorem (1980), often aimed at emergent gravitons, assumes a Lorentz-covariant conserved stress tensor at the bottom; a net with a grain doesn't have one, so the theorem's hypothesis fails here, as it does for every emergent spacetime. That is a way out, not a test passed.
 
@@ -47,7 +47,7 @@ So the objection doesn't settle us. **Derived (in the toy model):** a crowd forc
 | K1 | neutron levels and COW phase under our clock; Verlinde's entropy per micrometre | misses us (if the sync is noiseless) |
 | K2 | rotation curve from baryons alone: ours, MOND, Verlinde | misses us; dark matter gap kept |
 | K3 | BMV phase; two qubits on one shared lossy mode (concurrence) | open; mean field would hurt |
-| K4 | free fall, Nordtvedt, GW170817 | misses us (ringing sync, borrowed source rule) |
+| K4 | free fall, Nordtvedt, GW170817 | misses us (ringing sync, unproven source rule) |
 | K5 | lattice dispersion against GRB 090510 | misses us at Planck grain; proton grain ruled out |
 
 ## What it means
@@ -61,7 +61,7 @@ So the objection doesn't settle us. **Derived (in the toy model):** a crowd forc
 - The neutron's equation takes our clock as a potential energy, m c² (e^(gz/c²) − 1); the sync adds no noise (K1).
 - The galaxy is a Hernquist bulge (0.9 × 10¹⁰ suns, a = 0.6 kpc) and a Freeman disk (5 × 10¹⁰ suns, scale 2.6 kpc), a rough Milky Way; Verlinde's prediction is used in its point-mass limit (K2).
 - The bulk test is a toy: two qubits, one harmonic mode with coupling g = 0.25 × its frequency, Lindblad loss at rate κ, 14 levels kept, solved numerically (RK4). That the real net acts like one such mode is a modeling assumption (K3).
-- The ringing sync (4.4.29.23) and the borrowed source rule (4.4.29.18) are assumed in K4.
+- The ringing sync (4.4.29.23) and the unproven source rule (4.4.29.18) are assumed in K4.
 - A symmetric nearest-neighbour net for the grain (K5).
 - Everything here is checked numerically, nothing new in Lean.
 

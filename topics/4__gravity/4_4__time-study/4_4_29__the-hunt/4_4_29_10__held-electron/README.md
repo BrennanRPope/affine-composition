@@ -85,7 +85,7 @@ stretchy rope. H1's controls show the other two cases: both stiff fly apart, bot
 
 - **Tuned:** Two stiffness values, λ₁ = 8 (stiff) and λ₂ = ¼ (stretchy), and the link turns, all put in by hand.
 - **Against:** An electron of three tangles that holds one size from any start.
-- **Where it broke:** With equal stiffness (λ = 1) the tangles don't hold (H4); 4.4.29.15 found the operation gives only one stiffness, so the pair stays borrowed.
+- **Where it broke:** With equal stiffness (λ = 1) the tangles don't hold (H4); 4.4.29.15 found the operation gives only one stiffness, so the pair stays unproven.
 
 ## Assumptions
 
