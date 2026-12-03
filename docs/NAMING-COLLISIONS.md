@@ -127,6 +127,7 @@ The rows below describe the v0.1.0 names.
 | claim, `/claim` | a row of docs/claims.csv (a core claim, C01, C02, ...); also the `/claim` comment that takes a GitHub issue | in open source, to claim an issue is to take a task; in mathematics, a claim is an unproved assertion | Dec 1, 2026 |
 | unblocked | on the claims map, a checked claim whose every dependency is proved in Lean | in project tools, a task with nothing in its way; here it does not mean Lean can state it | Dec 1, 2026 |
 | ring (vortex ring); collapse | On `topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/`: a closed loop of kept turn in the 3D clock net (walk once round its tube and the clocks turn once); it collapses when it shrinks to nothing and leaves as waves. | A ring in algebra is a set with + and × (ring theory, mathlib `Ring`), which the Lean library also uses; in cosmology a collapsing string loop is a related but different object. | Dec 2, 2026 |
+| local k (dial field); rate reading; price reading | On `topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__local-k/`: every cell of the clock net carries its own dial k; read as k = iκ, κ is the cell's clock rate; read as a price, κ is the shadow price of one more unit of a kept amount at that cell (C70). | In physics a field that only rescales units is a pure gauge (Weyl); "local" in gauge theory means a symmetry applied point by point; in economics a price is money. | Dec 3, 2026 |
 
 ## Not collisions, but private names for known things
 

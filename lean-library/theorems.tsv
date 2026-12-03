@@ -2367,6 +2367,20 @@ FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.side_by_
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.split_turn_not_step	propext
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.stretch_commutator_is_turn	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.turn_not_symmetry	
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.carry_loop	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.carry_slope	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.loop_trivial	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.mixed_lift	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.mixed_same_dial	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.mixed_unique	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.rate_dial_is_axiom5	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.rate_is_last_step	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.relative_slope_regauge	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.transport_back	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.transport_compose	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.transport_hom	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.transport_keeps_slope	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_37__LocalK	LocalK.transport_unique	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.M2.det_mul	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.agree_back	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_30__AppendOnly	AppendOnly.det_stepMat	propext, Classical.choice, Quot.sound

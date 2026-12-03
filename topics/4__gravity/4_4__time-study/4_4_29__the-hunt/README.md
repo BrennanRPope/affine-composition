@@ -567,6 +567,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **08:30 (Dec 3).** Brennan, 07:41 UTC: "Yes" to testing whether anything in the axioms stops a 3D knot from shrinking away ([4.4.29.36.1](4_4_29_36__vortex-ring/4_4_29_36_1__trefoil/README.md)). A trefoil of kept turn on the 3D clock net shrinks away under both motions, like the ring, and passes through itself at no cost on the way. The borrowed fluid net keeps the line but unties the knot. Knotting one line of turn adds nothing; a protected knot needs two values per cell (4.4.29.6) and something that sets its size (C103, a bound).
 
+**Dec 3.** Brennan: "Try local k" ([4.4.29.37](4_4_29_37__local-k/README.md)). Each cell carries its own dial. The lift forces how two dials combine (multiply slopes), so a dial field is only units: nothing is held round a loop, no curve, and every run matches one fixed dial (Lean). A fixed field of clock rates doesn't save the ring; a rate that moves with the sync pull is exactly axiom 5's momentum (Lean). Read as the price of a kept amount (C70) and moved by C61's k = i weight, local k gives the fluid net, with the cost per cell left open: with none nothing lasts, with the borrowed cost the ring lasts, with the lift's own cost (ln n)² an empty core is infinitely dear and the ring shrinks. That is the same motion and outcome as the ring's round 2 (C101), reached from C70 instead, so local k adds no new freedom; the question stays C101's, a size cost finite at zero size (C107, a bound).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

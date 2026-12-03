@@ -1,0 +1,11 @@
+PASS T1 moving a value keeps its slope and carries the operation: slope error 0.0e+00, operation error 4.4e-16
+PASS T2 pull through the lift ignores a random dial field: largest difference 1.8e-15
+PASS T3 no turn held around any loop of dials: largest |factor - 1| 1.7e-15
+PASS T4 rate dial moving with the sync pull = axiom 5: largest clock difference 0.0e+00
+PASS T5 price motion keeps energy and amount; kappa = -clock rate: none: energy 8e-08, amount 3e-09, gp: energy 2e-07, amount 5e-09, lift: energy 5e-07, amount 3e-09; kappa vs rate 5e-05
+PASS T6 jumping dials leave rings exactly as they were: largest clock difference 1.6e-14
+PASS T7 rate fields: every ring dies: none R10: gone t = 44.0, random 0.1 R10: gone t = 44.0, random 0.3 R10: gone t = 42.0, random 1.0 R10: gone t = 60.0, wave 0.05 R10: gone t = 32.0, wave 0.2 R10: gone t = 22.0
+PASS T8 price reading, ring: needs a cost per cell; the lift cost shrinks it: none gone at t = 70.0; gp radius >= 0.869 R0, moved -23.0 cells; lift R=8 down to 0.102 R0, R=12 to 0.331 R0 by t = 100; lift R=12 core never below n = 0.0788, borrowed core down to 0.0002
+PASS T9 price reading, row: grey dips hold with a cost per cell: none speed 0.0288; gp 0.3479 (start 0.354); lift 0.6884 (sound 0.707), depth band 0.041
+PASS T10 grey soliton start reads right: smallest |psi| 0.4950 vs v/c 0.4950
+10 of 10 pass

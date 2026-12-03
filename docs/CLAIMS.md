@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 62 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 67 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 24 at 1 (restates), 62 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 68 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 36 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 37 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 66 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 77 known results read through the operation, 8 not found in print, 6 unsure. 55 are bounds. Write-ups: 102 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 78 known results read through the operation, 8 not found in print, 6 unsure. 56 are bounds. Write-ups: 103 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -133,6 +133,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C104 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, which are the multiplications by … | C02, C82 |
 | C105 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a plain sum, and since each cell's … | C02, C82 |
 | C106 | theorem | 2 | ready | reframing, bound | The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials … | C02, C104 |
+| C107 | theorem | 1 | ready | reframing, bound | A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round … | C02, C03 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -298,6 +299,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C104 [theorem, reframing, bound] Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, …   (also uses C82)
         C105 [theorem, reframing, bound] Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a …   (also uses C82)
         C106 [theorem, reframing, bound] The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's …   (also uses C104)
+        C107 [theorem, reframing, bound] A dial chosen cell by cell is units: the lift forces dials to combine by multiplying …   (also uses C03)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -764,6 +766,17 @@ The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab 
 - **Importance 2 (unifies):** Base 2 (a sharp edge: order-mattering in the operation makes a turn only between stretch-valued cells, one turn per pair and flipped by a mirror, so the commutator alone can't supply axiom 6's shared i; bounds stop at 2). *Hinges on:* Rises if turns at a cell are shown to be the order gap of the operation's own boosts in different directions (Thomas-Wigner), which would read axiom 6's turn as a consequence.
 - **Uses:** C02, C104
 - **Sources and notes:** [symmetric, symmetric] ⊂ antisymmetric ([p, p] ⊂ k in a Cartan decomposition); the Thomas-Wigner turn (Thomas 1926, Wigner 1939); no finite-dimensional [x, p] = c·1 (Wintner 1947, Wielandt 1949); Stueckelberg 1960 on a shared i. Ours: the operation's order gap as k times the values' commutator, the shift (k − j)·a·b between dials, k·c·J between stretch-valued cells, and the frame-dependence of its turn read through axiom 2.
+
+### C107 · theorem · reframing · bound
+
+A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round any loop of dials comes back unchanged (no curvature, no motion changes), and a clock-rate dial (k = iκ) that moves with the sync pull is exactly flagged axiom 5's two-entry write.
+
+- **Page:** [4.4.29.37-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__local-k/README.md) Local k, each cell its own dial: the lift forces how dials combine, so a dial field is units and holds no curve; a dial moving with the sync pull is axiom 5; read as a price (C70) it gives the same sized-cell motion as 4.4.29.36's round 2, with the same outcome (the lift's own cost forbids an empty core, the ring shrinks); local k adds no new freedom (write-up ready)
+- **Lean:** `LocalK.transport_keeps_slope`, `LocalK.transport_unique`, `LocalK.transport_hom`, `LocalK.transport_compose`, `LocalK.loop_trivial`, `LocalK.carry_slope`, `LocalK.carry_loop`, `LocalK.mixed_lift`, `LocalK.mixed_unique`, `LocalK.relative_slope_regauge`, `LocalK.rate_dial_is_axiom5`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__local-k/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__local-k/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (restates C03 cell by cell: a local dial is units, so it can't be where curvature or a lasting particle comes from; the rate reading of axiom 5 is a reframing, not a derivation). *Hinges on:* Would rise if the choice to let the rate move with the pull, with memory μ, were forced by the axioms; that would derive flagged axiom 5.
+- **Uses:** C02, C03
+- **Sources and notes:** Pure gauge: a scale connection d ln k has zero curvature (Weyl 1918; the repo's 4.2.2 S7 and C13); Kuramoto 1975 (fixed natural frequencies). Ours: the Lean statement that the lift forces the combining rule, and the reading of axiom 5's rate as a dial each cell carries. Checked: rings with every dial redrawn every tick match one dial to 1.6e-14; fixed rate fields don't save a ring; read as a price (C70) the dial gives C101's sized-cell motion, with the same outcome.
 
 ### C71 · theorem · known · bound
 

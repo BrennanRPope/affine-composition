@@ -1,0 +1,26 @@
+A  k as a relabelling (dial of every cell redrawn every tick, values carried by slope):
+   ring R = 6.0: largest clock difference from one fixed dial = 1.6e-14; radius at t = 2,4,6,8: [5.495, 4.547, 3.198, 1.379]
+   ring R = 10.0: largest clock difference from one fixed dial = 1.6e-14; radius at t = 2,4,6,8: [9.724, 9.063, 8.341, 7.28]
+   value carried round a loop of 3 random dials comes back x(1 + 2.3e-16)
+   value carried round a loop of 4 random dials comes back x(1 + 5.6e-17)
+   value carried round a loop of 8 random dials comes back x(1 + 5.2e-16)
+   value carried round a loop of 50 random dials comes back x(1 + 5.6e-16)
+B2 kappa moving with the sync current vs axiom 5 momentum: clock diff 0.0e+00, rate diff 0.0e+00
+B1 k = i kappa, a fixed field of clock rates, plain sync, ring R = 10:
+   B1 none R10          quarter radius at t = 42.0, gone at t = 44.0
+   B1 random 0.1 R10    quarter radius at t = 40.0, gone at t = 44.0
+   B1 random 0.3 R10    quarter radius at t = 40.0, gone at t = 42.0
+   B1 random 1.0 R10    quarter radius at t = 56.0, gone at t = 60.0
+   B1 wave 0.05 R10     quarter radius at t = 30.0, gone at t = 32.0
+   B1 wave 0.2 R10      quarter radius at t = 20.0, gone at t = 22.0
+C  kappa as the price of a conserved amount, ring in 3D (t up to 100):
+   C ring none        r_min/r0 = 0.869, r_end/r0 = 1.284, moved -11.18 cells by t = 65.0 (speed -0.172), gone = True, energy drift -3.0e-06, amount drift -1.8e-08
+   C ring gp          r_min/r0 = 0.869, r_end/r0 = 0.961, moved -23.0 cells by t = 100.0 (speed -0.23), gone = False, energy drift -1.9e-05, amount drift -9.5e-08
+   C ring lift        r_min/r0 = 0.102, r_end/r0 = 0.102, moved -27.0 cells by t = 65.0 (speed -0.4154), gone = True, energy drift -1.9e-05, amount drift 5.3e-09
+   C ring lift R12    r_min/r0 = 0.331, r_end/r0 = 0.331, moved -29.91 cells by t = 100.0 (speed -0.2991), gone = False, energy drift -2.3e-06, amount drift 1.0e-09
+C  grey soliton on one row of 1024 cells (speed fitted to t = 250):
+   C row none       started at 0.354 (sound 0.707); measured 0.0288; dip depth 0.25 -> 0.1353 at t = 250
+   C row gp         started at 0.354 (sound 0.707); measured 0.3479; dip depth 0.25 -> 0.2411 at t = 250
+   C row lift       started at 0.354 (sound 0.707); measured 0.6884; dip depth 0.25 -> 0.5582 at t = 250
+   C row lift fast  started at 0.566 (sound 0.707); measured 0.7194; dip depth 0.64 -> 0.8163 at t = 250
+done in 346 s
