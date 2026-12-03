@@ -53,17 +53,17 @@ As logs, Einstein's clock is −2U − U³/6 and the exponential's −2U: they a
 - That points at axiom 2's widening to frames: the rulers may need a sync that isn't a copy of the clock's. Keep deriving; change nothing yet.
 - The throat page's unbounded tide past the throat, and now a too-short ringing, both come from the same place: no horizon, and orbits near the throat that peel off too fast.
 
-## Raw or borrowed: what each comparison stands on
+## Raw or unproven: what each comparison stands on
 
 Brennan's rule (Dec 2, 2026, 03:20): compare against observations, not against numbers another theory already inferred, and say so where we can't.
 
-| Comparison | What it stands on | Raw or borrowed |
+| Comparison | What it stands on | Raw or unproven |
 |---|---|---|
-| Tone, δf₂₂₀ | Kerr's prediction at the mass and spin LVK's Einstein-based fit reads from the whole signal | borrowed |
+| Tone, δf₂₂₀ | Kerr's prediction at the mass and spin LVK's Einstein-based fit reads from the whole signal | unproven |
 | Cycles, Q = π f τ | the ringing's own pitch and fading, as LVK's fit reports them; mass cancels, and every spin is scanned, so the inferred mass and spin aren't used | nearly raw (still read through LVK's fit, not from the strain) |
-| Remnant mass needed | the two holes' masses from the inspiral, read with Einstein's equations, which match ours through the first correction | borrowed, likely safe |
-| Remnant spin 0.68 | LVK's Einstein-based reading; used for the tone, not for the cycles test | borrowed |
-| Sgr A* shadow δ | the EHT's ring-to-shadow calibration, built from Kerr simulations | borrowed |
+| Remnant mass needed | the two holes' masses from the inspiral, read with Einstein's equations, which match ours through the first correction | unproven, likely safe |
+| Remnant spin 0.68 | LVK's Einstein-based reading; used for the tone, not for the cycles test | unproven |
+| Sgr A* shadow δ | the EHT's ring-to-shadow calibration, built from Kerr simulations | unproven |
 
 The raw version is a fit of the public GW250114 strain itself: damped sinusoids after the peak, with no theory assumed, giving f and τ directly. That is a larger job and waits on Brennan's yes.
 
@@ -78,7 +78,7 @@ The raw version is a fit of the public GW250114 strain itself: damped sinusoids 
 
 ## Forced fit
 
-- **Tuned:** the spinning extension is a borrowed recipe chosen because it gives Kerr from Schwarzschild, not derived. The page also stands on the flagged exponential clock and rulers (C74). The scaling to ℓ = 2 borrows the throat page's zero-spin ratio.
+- **Tuned:** the spinning extension is an unproven recipe chosen because it gives Kerr from Schwarzschild, not derived. The page also stands on the flagged exponential clock and rulers (C74). The scaling to ℓ = 2 borrows the throat page's zero-spin ratio.
 - **Against:** GW250114's ringdown (δf₂₂₀, δτ₂₂₀, and the cycles they imply) and the EHT's Sgr A* shadow.
 - **Where it broke:** the ringdown. Spin widens the tone gap to about 15%, and the ringing's length misses by about a third at any spin, so no reading of mass and spin repairs it. The shadow passes. The miss sits in the rulers' second-order term (c = 0 against c ≥ 1/3 needed).
 

@@ -29,7 +29,7 @@ big a wave is turns out to be the clock's wrap (the cost 1 − cos of the clock 
 *slower*. Both effects push the same way, so nothing balances. The dial k gives no help: through the lift it is only a
 change of units, and it drops out exactly.
 
-**Two borrowed rows show what a lasting wave would need.** A stiffening spring (a cost that grows faster than the
+**Two unproven rows show what a lasting wave would need.** A stiffening spring (a cost that grows faster than the
 square) makes true solitons at once. A shared clock (axiom 2 swapped out, as in 0.8's knock-out) makes the classic 1D
 soliton, a whole-turn kink that travels intact. The axioms forbid the second and don't give the first.
 
@@ -38,10 +38,10 @@ lasting wave needs: something that stiffens, or a turn the wave can't shed. In o
 there is no loop for it to be held around. In 2D and 3D there are loops, and that is where Brennan's knotted wave would
 live. So the lead isn't closed. The next step has a sharp question, set out at the end.
 
-![Four rows of snapshots. Small bump: travels 400 cells and loses about a tenth of its height, with a small ripple behind. Middle bump: leans back, sheds a long train of ripples and is about half as tall. Big bump: one link at the start spikes off the scale (a whole-turn slip) and the rest leaves as a smaller leaning pulse with ripples. Borrowed stiffening spring: the bump breaks into a row of sharp pulses, tallest in front, that each keep their shape.](figures/1-bump-along-the-row.png)
+![Four rows of snapshots. Small bump: travels 400 cells and loses about a tenth of its height, with a small ripple behind. Middle bump: leans back, sheds a long train of ripples and is about half as tall. Big bump: one link at the start spikes off the scale (a whole-turn slip) and the rest leaves as a smaller leaning pulse with ripples. Unproven stiffening spring: the bump breaks into a row of sharp pulses, tallest in front, that each keep their shape.](figures/1-bump-along-the-row.png)
 
 *Figure 1. One bump sent along the row at the sound speed, heights scaled to the start. Grey t = 0, blue t = 200, red
-t = 400. The three clock rows lose shape; only the borrowed stiffening spring makes pulses that hold.*
+t = 400. The three clock rows lose shape; only the unproven stiffening spring makes pulses that hold.*
 
 ## The journey
 
@@ -85,12 +85,12 @@ matches the end profile anywhere on the row (1 = unchanged).
 **5. The lasting test (figure 2).** A soliton might take a while to form, shedding ripples first. So I followed the
 leading bump to t = 1200. On the clock row it never stops shrinking (T4): between t = 600 and 1200 it loses 10 %, 15 %
 and 19 % of its height at A = 0.05, 0.3 and 0.8, and the A = 0.8 bump falls as t^(−1/3), the textbook rate for a wave
-spreading on a grain. On the borrowed stiffening spring the A = 0.3 bump settles by t = 200 into a narrow soliton whose
+spreading on a grain. On the unproven stiffening spring the A = 0.3 bump settles by t = 200 into a narrow soliton whose
 height then holds to 0.2 % (T6).
 
 ![Height of the leading bump against time on log axes. The straight spring and the small clock bump fall slowly together; the A = 0.3 and A = 0.8 clock bumps fall faster, the last one along a t^(-1/3) line. The two stiffening-spring bumps rise to about 1.4 and 1.2 and stay there, wobbling as they cross cells.](figures/2-height-over-time.png)
 
-*Figure 2. Only the borrowed stiffening spring keeps a bump's height. The wobble is the soliton passing from cell to
+*Figure 2. Only the unproven stiffening spring keeps a bump's height. The wobble is the soliton passing from cell to
 cell.*
 
 **6. A miss, kept: the wide gentle bump.** Widen the bump to 20 cells and keep it small, and it keeps 99.9 % of its
@@ -111,7 +111,7 @@ leans back, sheds its short parts as ripples and spreads. In the language of the
 Fermi–Pasta–Ulam–Tsingou chain with a softening link, whose long-wave limit is the defocusing modified KdV equation,
 which has no bright solitons.
 
-![Left: speed against how short the wave is, falling from 1 to 0. Right: speed against clock step. The clock row's curve falls below 1 as the step grows; the borrowed stiffening spring's curve rises above 1.](figures/4-why-nothing-balances.png)
+![Left: speed against how short the wave is, falling from 1 to 0. Right: speed against clock step. The clock row's curve falls below 1 as the step grows; the unproven stiffening spring's curve rises above 1.](figures/4-why-nothing-balances.png)
 
 *Figure 4. Left, the grain slows short waves. Right, the clock row slows big ones too (blue). A soliton needs the
 red curve.*
@@ -167,7 +167,7 @@ stop), but then the knot is pinned. Whether a knotted wave can move freely is th
 
 - **Tuned:** axiom 5 at x = 2 with μ = 1 (no loss), a flagged patch, so every use is a forced fit; it is the only way
   the axioms let a wave travel at all. The two comparison rows, the stiffening spring and the shared clock, are
-  borrowed for contrast, not tuned to a target.
+  unproven for contrast, not tuned to a target.
 - **Against:** a soliton, a travelling bump that keeps its shape.
 - **Where it broke:** even with the patch, no bump holds its shape; the patch makes waves travel but supplies no size
   effect, and the clock's wrap pulls the wrong way.
@@ -179,7 +179,7 @@ stop), but then the knot is pinned. Whether a knotted wave can move freely is th
 - Motion from flagged axiom 5 at x = 2, μ = 1: θ̈ equals the sync pull, stepped by velocity Verlet at Δt = 0.05
   (energy kept to 3.4 × 10⁻⁴ or better, T10). x = 1 for the no-memory run.
 - Start: a sech² bump in the clock step with the rates of a sound wave of speed v. Other starting shapes weren't tried.
-- Borrowed for comparison: the cost ½r² + ¼r⁴ (stiffening, FPU-β), and a pull h(1 − cos θ) to one shared zero (h = 0.01,
+- Unproven for comparison: the cost ½r² + ¼r⁴ (stiffening, FPU-β), and a pull h(1 − cos θ) to one shared zero (h = 0.01,
   0.04), the knock-out of axiom 2.
 - The k sweep writes both the cost and the motion through the lift u = ln(1 + k·a)/k; a cost written another way in a
   would be a different, hand-chosen rule.

@@ -81,7 +81,7 @@ all three slots by a third at once and leaves them where they are.
 - Frozen edge at radius 15 (in units where the cell is 0.5); energy measured within 16.5. Twelve starting angles, each
   relaxed; the pinned angles are where the relaxations settle, energies to five decimals.
 - The cell grid is taken to be cubic. The axioms give local frames, not a cubic grid, so the grid itself is a modeling
-  assumption borrowed from the earlier lattice runs.
+  assumption taken from the earlier lattice runs.
 - Everything is numerical (`checks.py`, K1–K5, about 75 s); nothing here is in Lean. The clock-hand step (6) is a hand
   calculation.
 

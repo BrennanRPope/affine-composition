@@ -15,17 +15,20 @@ little too muddy." It uses two words instead:
   rulers), their tendency to agree, and three flagged patches (the log reading its last x entries, axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7). A fourth patch, long threads (axiom 4), was retired on Dec 2: it follows
   from axioms 6 and 7 (C95, C98).
 - **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
-  is a **core theorem**. Borrowed pieces and forced fits stay labelled as such (section 4).
+  is a **core theorem**. Unproven pieces and forced fits stay labelled as such (section 4).
 
 Older quotes keep their own words. Physics keeps its names (Newton's laws, Hooke's law, a power law), and so does
 mathematics (a formal group law, a composition law, a plane law).
 
-![The axioms at the centre; core theorems proved in Lean; core results checked numerically; borrowed, open and ruled out outside](axioms/axioms_map.png)
+<p align="center"><img src="axioms/axioms_map.png" width="49%" alt="From above: the axioms at the centre, core theorems and core results in rings, the limits as the outer ring; unproven, open and ruled out outside"> <img src="axioms/axioms_tree.png" width="49%" alt="From the side: the axioms as the root, each core result above what it rests on, the limits branching off"></p>
 
-*The picture: the axioms sit at the centre. The green ring is the core theorems, proved from them in Lean. The blue
-ring is core results derived from them but only checked numerically. Outside the rings: orange is added by hand
-(borrowed), purple is open and waiting on Brennan, red was tried and ruled out. Redraw with
-`python3 docs/axioms/axioms_map.py`.*
+*Two pictures of the same lists (Brennan, Dec 3, 2026, 21:21: "maybe we have 'em both... one would show one thing
+and one would show the other"). From above: the axioms sit at the centre. The green ring is the core theorems, proved
+from them in Lean. The blue ring is core results derived from them but only checked numerically. The grey outer ring is
+the limits, where the theory stops. Outside the rings: orange is added by hand (unproven), purple is open and waiting
+on Brennan, red was tried and ruled out. From the side: the axioms are the root and each core result with a claim id
+sits one level above the highest result it rests on (claims.csv's depends column), with the limits branching off.
+Redraw with `python3 docs/axioms/axioms_map.py` and `python3 docs/axioms/axioms_tree.py`.*
 
 ## 1. The axioms
 
@@ -63,7 +66,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   that local turns can't open or close, and such a reading settles the far end and sends nothing (C98,
   [3.3.3.2](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md), Lean for the algebra).
   So entanglement no longer has a patch of its own: it stands on axioms 6 and 7, and their flag now carries it.
-- **Axiom 5, the log reads its last x entries (flagged: a patch, borrowed until derived).** Added Dec 2, 2026, 01:05,
+- **Axiom 5, the log reads its last x entries (flagged: a patch, unproven until derived).** Added Dec 2, 2026, 01:05,
   on Brennan's yes, in his words: "Yes please add the read the last x entries as flagged axiom" (after "Add momentum",
   then "this may be another thing we need to add to the to the axioms", then "before you just add it, I just was saying
   maybe"). The rule: **each point's next entry is written from its last x entries, not only its last one.** x = 1 is
@@ -76,13 +79,13 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   own: the momentum test still freezes once motion fades (C78). Chosen because the results needed it, not derived, so
   every use is a forced fit ([6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md)).
   What x = 3 or more would add is open and untested (section 5).
-- **Axiom 6, turns at a cell are multiplications by its values (flagged: a patch, borrowed until derived).** Added
+- **Axiom 6, turns at a cell are multiplications by its values (flagged: a patch, unproven until derived).** Added
   Dec 2, 2026, 05:48, on Brennan's word, replacing the earlier axiom 6 ("values are complex", 05:24 to 05:48). His
   words: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place
   of that axiom the 2 things we found that would make it fall right out." The rule: **the ways a cell's value can turn
   are multiplication by values of the same kind.** It is one of the two readings the derivation of complex values
   needed ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md)).
-- **Axiom 7, two cells combine as a product (flagged: a patch, borrowed until derived).** Added with axiom 6, same
+- **Axiom 7, two cells combine as a product (flagged: a patch, unproven until derived).** Added with axiom 6, same
   words. The rule: **the joint values of two cells are the product of their values (the real tensor product).** The
   other reading. *What axioms 6 and 7 pay for together:* with axioms 1 to 3 they pick complex values over real,
   quaternion and octonion ones (C82, checked numerically, not in Lean): octonions break the operation's grouping
@@ -92,6 +95,15 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   1 + 3 (2×2 Hermitian values have determinant t² − x² − y² − z² and the operation's wall on them is the light cone;
   [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) G3, G4; C47) and quantum's complex amplitudes (C61). The
   derivation also reads axiom 3's "tend to agree" as settling to exact agreement of neighbouring quarter turns (section 5).
+  *Now rests on one reading (Dec 3, round 4):* for finite cells, the product follows once **a cell's copy in the joint
+  has no tear at the wall**: it passes smoothly through the wall, and numbers stay numbers. That forces the copy to add
+  (C105's piece; halving and adding are the same, Lean). The axioms alone don't force it: a map that keeps numbers and
+  every value still fails to add, and tears at the wall. No order between cells follows from local frames: B can't see
+  A's re-zeros, which needs clock and rulers together (axioms 2 and 6). The wall staying a wall rules out the side-by-side
+  joint, and sync picks the complex half (C82). Still flagged: smoothness at the wall is a reading, not derived; the step
+  from it to adding is known representation theory, checked for 2 × 2 cells, not in Lean; and it fails for infinite cells
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108, checked, algebra in
+  Lean; [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
   and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged); turns at a cell are multiplications by its values (axiom 6, flagged); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
@@ -125,6 +137,7 @@ reverse, so the ordered compositions are where the theory has to carry quantum b
 | The operation alone gives no arrow of time | C27 | `GrownHelix.undo_comp` | [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/) |
 | The self-writing log reads back, erases nothing | C28, C29 | `GrownHelix.writes_mirror`, `WrittenEdge.write_reads_back` | 4.4.20, 4.4.21 |
 | The jet: rates on one step combine by the operation | C33 | `JetSolver.sample_hom` | 7.2.9 |
+| **The Fourier transform: waves turn the operation into a product, and its convolution into a product of transforms** (core result since Dec 3, 20:52, Brennan: "if it's something that's central to mathematics, then I want it to be in the core results"). Derived from axiom 1 alone, through the lift: for any map φ that turns multiplying into multiplying, χ(a) = φ(1 + k·a) gives χ(a ∘ₖ b) = χ(a)·χ(b); against such a wave the transform of the operation's convolution is the product of the two transforms; sliding by a keeps the weighting da/(1 + k·a); and at k = 1 mod a prime the elements off the wall form one cycle (checked for 7 and 13). *Originally from* Fourier analysis on groups (Weil 1940) and the Mellin transform (Mellin 1896). In Lean for weighted points; the integral form, its reading as the Mellin transform on the log ruler and ordinary Fourier at k = 0 are checked numerically (core Lean has no integrals). Not included: reading the mod-p form as quantum amplitudes, which stays unproven (flagged axioms 6 and 7) | C109 | `FourierBridge.wave_op`, `transform_conv`, `transform_conv_wave`, `weight_kept`, `cycle_mod13` | [7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md) |
 | The link turn (from local clocks, now an axiom) and the second coil (quaternion level) | (4.4.29.15) | `RopeFromLaw.link_covariant`, `ClockSync.relink_covariant`, `left_turn_shared`, `shared_turn_keeps_width` | [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md) |
 | Syncing removes every clock offset except turns held around a loop; free links make sync springs in series, K·s/(K + s) | (4.4.29.18) | `ClockSync.loop_invariant`, `link_syncs_away`, `series_springs` | [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md) |
 | A 1/r field's slope of the slope is tidal (trace zero; stretch 2, squeeze 1) | (4.4.29.18) | `ClockSync.tidal_trace`, `tidal_axis_along`, `tidal_axis_across` | 4.4.29.18 |
@@ -144,6 +157,7 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | Feynman's path weight is the operation at k = i | C61 | 4.4.28 |
 | Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, quaternion and octonion values (Dec 2, on Brennan's word) | C82 | 4.4.29.32 |
 | Entanglement from flagged axioms 6 and 7: any meeting beyond local turns leaves a thread that local turns can't open or close, and a reading that keeps its entry settles the far end and sends nothing; with C95 this replaces axiom 4 (retired Dec 2, 19:36, Brennan: "Retire it"); the algebra is in Lean | C98 | 3.3.3.2 |
+| **Two cells combine as the tensor product, partly derived** (core result since Dec 3, 20:40, Brennan: "That feels like something we need to have as part of our core results"): for finite cells, the product is forced by the operation once a cell's copy in the joint has no tear at the wall; no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading, the axioms alone leave a map that doesn't halve, the step from smoothness to adding is known representation theory checked for 2 × 2 cells, and it fails for infinite cells; the algebra is in Lean | C108 | [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md) |
 | Penrose's spin-network chances from the axioms | C44 | 4.5.5 |
 | Collapse fits the log only as bookkeeping | C60 | 4.4.28 |
 | Stam's graphics fluid is Navier–Stokes with a grain | C48 | 6.2.9 |
@@ -151,9 +165,25 @@ The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](.
 | A 1/r² pull from the loose coil's width, if it has no spring of its own; a dragging pattern matching Lense–Thirring | (4.4.29.16) | [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md) |
 | The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
 | **Space stretches as much as clocks slow (γ = 1)**, from frame sync (core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned; the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars | C69 | 4.4.29.21 |
-| **The price of energy at a place is its clock rate** (core result since Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the borrowed coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter | C70 | 4.4.29.25 |
+| **The price of energy at a place is its clock rate** (core result since Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the unproven coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter | C70 | 4.4.29.25 |
 
-## 4. Borrowed (added by hand), with how each might be derived
+## Limits: where the theory stops
+
+Results that mark what the axioms can't do, however they are used (Dec 3, 2026, 21:19, Brennan: "M'kay. Sounds
+good.", to a limits section next to the core results). Section 6 keeps the models built on top of the axioms that
+were tried and failed; this section is for the edges of the axioms themselves. It has no number so that the section
+numbers other pages cite stay put. Nothing here is a core result; each row keeps its own label.
+
+| What | Claim | Evidence | Page |
+|---|---|---|---|
+| **A dial chosen cell by cell is only units.** Dials meet by multiplying slopes (the lift forces it), so a value carried round any loop of dials comes back unchanged: a local k gives no curvature and changes no motion. A clock-rate dial (k = iκ) that moves with the sync pull is exactly flagged axiom 5's two-entry write, and read as the price of energy it is the sized cells of C101, whose rings shrink | C107 | proved in Lean (the price reading's runs checked numerically) | [4.4.29.38](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_38__local-k/README.md) |
+| A dial varying only by place can't give non-constant curvature in 3D or 4D (Schur's theorem) | C13 | checked numerically | see CLAIMS.md |
+| The operation cannot braid three strands | C67 | checked numerically | see CLAIMS.md |
+| No derivative rung composes by a power law under boosts | C31 | proved in Lean | see CLAIMS.md |
+| The operation halves the power set by joining, never by iteration | C20 | proved in Lean | see CLAIMS.md |
+| A dial that pushes back gives time no direction | C35 | proved in Lean | see CLAIMS.md |
+
+## 4. Unproven (added by hand), with how each might be derived
 
 Every piece here is a **forced fit** wherever it is used: chosen to make a model match a target, not derived. Pages that
 use one are flagged on the tree ([TREE.md](TREE.md), the forced-fit flag), each saying what was tuned, against what, and
@@ -176,7 +206,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   replacing "values are complex"). *Might come from:* axiom 7 from the log having neighbours, not places, so a pair's
   record is the joint record of its two cells (this was axiom 4's thread; since axiom 4 is now derived from axiom 7,
   C98, that route would be circular, and axiom 7 needs a reason of its own); axiom 6 from the lift, 1 + k(a∘b) = (1 + ka)(1 + kb),
-  which already makes each step a multiplication. Neither is derived yet.
+  which already makes each step a multiplication. Neither is derived yet. Axiom 7's own reason, Dec 3: for finite cells
+  it narrows to one reading, a cell's copy in the joint has no tear at the wall (3.3.3.3, C108); the wall's one-way
+  crossing (C04) or the append-only log might supply it, untested.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
@@ -192,7 +224,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 - **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as
-  proved" and "The findings may still be useful, but not leads on the Riemann hypothesis"). A result borrowed from
+  proved" and "The findings may still be useful, but not leads on the Riemann hypothesis"). A result taken from
   outside the theory, not a piece of the model, so not a forced fit, and no core result uses it. It is treated as proved
   by choice for this work. The proof as reported: *The Alpöge–Claude proof of the Riemann hypothesis explained for the
   Riemann zeta function*, working draft, 21 November 2026,
@@ -223,13 +255,13 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   Brennan. **What C80 leans on** (4.4.29.31, C81, Dec 2): of Lovelock's conditions, the axioms give a metric with one
   time direction, locality, and fairness to turning each frame (no shared clock forces loop turns; a plain sync sum
   fails) and to renaming cells; smoothness and second order hold only far above the cell; four dimensions follows from complex
-  values, derived (C82) from flagged axioms 6 and 7. One piece stays borrowed and is the hardest: fairness to sliding points smoothly in four dimensions, which a
+  values, derived (C82) from flagged axioms 6 and 7. One piece stays unproven and is the hardest: fairness to sliding points smoothly in four dimensions, which a
   lattice of cells gets only approximately (Regge; Bahr and Dittrich 2009). Lovelock also leaves a cosmological
   constant free.
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
-  giving momentum (section 1); kept in section 4 as borrowed until derived.
+  giving momentum (section 1); kept in section 4 as unproven until derived.
 - **What puts the clock net at its critical point?** The net the axioms build is the 3D XY model, with one fixed
   point of its flow near temperature 2.23 (4.4.29.33, C84), where agreement spans many cells. It needs one cost per
   cell, which the axioms don't set. A lossless net doesn't drive itself there: it keeps its starting cost (4.4.29.34.2,
@@ -251,7 +283,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   (motivated by the log erasing nothing, C25, but not proved from it) (3.3.3.2).
 - **What sets a mass?** Nothing in the axioms yet (4.4.29.34, C89). A lone charge's cost grows as π·ln(box) without
   limit, a charge and its opposite cost 2π·ln(distance) for any distance, and the clock's turn waves are massless; the
-  only wave gap and particle width come from the borrowed size-holding knob. Something would have to set a scale
+  only wave gap and particle width come from the unproven size-holding knob. Something would have to set a scale
   between the cell and the box. The only knob-free numbers, squared turn counts, miss the lepton ratios by about 5%.
   The only such scale found in the axioms' own net is closeness to the critical point (4.4.29.34.1, C90): just above it
   clock waves get a mass that runs to zero there, but how close is a cost per cell the axioms don't set; the dial k and
@@ -270,13 +302,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   m e^(−U), which reads as C70's energy price applied to sources (4.4.29.27). Not added; Brennan's call.
 - Open claims, not folding questions: the append-only log (C25), Kerr from a shift (C26).
 
-## 6. Ruled out (results that bound the theory)
+## 6. Ruled out (models tried on top of the axioms that failed)
 
-- The operation cannot braid three strands (C67).
-- A dial varying only by place can't give non-constant curvature in 3D or 4D (C13).
-- No derivative rung composes by a power law under boosts (C31).
-- The operation halves the power set by joining, never by iteration (C20).
-- A dial that pushes back gives time no direction (C35).
+Limits the axioms set by themselves are in [Limits](#limits-where-the-theory-stops), next to the core results.
+
 - Coils on links alone can't hold a tangle; one stiffness gives the electron no size (4.4.29.15).
 - Heavier particles as more turns in one place: masses would go as squared counts, and the muon/electron (206.77)
   and tau/muon (16.82) ratios miss the nearest squares by about 5% (C89).
@@ -297,7 +326,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   itself, 13 times PSR B1913+16's spin-down (4.4.29.27).
 - Negative energy as information waiting to be erased, read literally: in a log that erases nothing every low would be
   permanent, yet a low made by using a record refills as the record's write cost arrives (C76; 4.4.29.28). Classical
-  frames can't go below the agreed state at all; lows need the quantum level (ħ, borrowed).
+  frames can't go below the agreed state at all; lows need the quantum level (ħ, unproven).
 - The exponential clock and rulers (rulers composing like clocks at every order, C74; Papapetrou and Yilmaz's metric).
   Flagged Dec 1, 23:48 (Brennan: "Flag." and "It fits so well. Because curvature just falls right out of it"); retired
   Dec 2, 04:28 (Brennan: "Yes"). Why: spun, it rings about 15% low at GW250114's spin and fades about a third too fast at
@@ -346,12 +375,14 @@ weaken where the net is thin. Neither is tested.
 - Before proposing that something be added to the axioms or the core results, find it here. If it is already in
   sections 1 to 3, it follows from the axioms as they stand: say so, don't offer an addition.
 - Nothing is added to the axioms or the core results without Brennan's yes (his rule, Dec 1, 2026, 19:36: after a
-  Lean proof, ask "should it be"). In the same push, move the item into section 1, 2 or 3, update the picture, and
+  Lean proof, ask "should it be"). In the same push, move the item into section 1, 2 or 3, update both pictures, and
   note the date.
 - Every change to the axioms or the core results (added, widened, flagged, unflagged, retired, swapped) also gets an
   entry on top of [AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md) in the same push: what changed, why, what it fixed, what it
   broke or put at risk, what it affects, and the commit (Brennan, Dec 2, 2026).
-- New borrowed pieces go in section 4 with one line on how they might be derived.
+- New unproven pieces go in section 4 with one line on how they might be derived.
+- A result that marks what the axioms themselves can't do goes in Limits, with its own label; a model built on top
+  that was tried and failed goes in section 6.
 - Test against what was observed, not against numbers another theory already inferred from it (Brennan, Dec 2, 2026,
   03:20). Where a page can only compare against a reading made with general relativity (a fitted mass, a calibrated
-  shadow size), it marks that comparison as borrowed. CONTRIBUTING.md has the rule.
+  shadow size), it marks that comparison as unproven. CONTRIBUTING.md has the rule.

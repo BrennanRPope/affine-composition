@@ -12,7 +12,7 @@
 
 ## The journey
 
-**1. Can frames go below the vacuum at all? (T1, rule-it-out first.)** Frame sync's cost is a sum of squares: each frame's own motion, and each sync spring's stretch. So no classical state of the frames puts any cell below the agreed state; 20,000 random states agree, and the smallest eigenvalue of the local energy is exactly 0. A low needs the quantum level, where ħ is borrowed (AXIOMS section 4). This is the known fact that classical fields obey the energy conditions; it bounds where Brennan's low can live.
+**1. Can frames go below the vacuum at all? (T1, rule-it-out first.)** Frame sync's cost is a sum of squares: each frame's own motion, and each sync spring's stretch. So no classical state of the frames puts any cell below the agreed state; 20,000 random states agree, and the smallest eigenvalue of the local energy is exactly 0. A low needs the quantum level, where ħ is unproven (AXIOMS section 4). This is the known fact that classical fields obey the energy conditions; it bounds where Brennan's low can live.
 
 **2. A low needs a record (T2, panel 1).** Quantise the sync springs (a chain of coupled oscillators, the simplest quantum field). Alice reads her cell, which writes a record. Bob, six cells away, kicks his own cell by an amount set by the record. Bob's cell then sits below the vacuum. With the record erased first, Bob kicking blind with the same spread, his cell only ever goes up (every one of six runs). So the low is made by using information. How much? Exactly
 
@@ -55,7 +55,7 @@ Rerun: `python3 tools/run_checks.py` on this folder, or `python3 checks.py` here
 
 ## Assumptions
 
-- ħ is borrowed (AXIOMS section 4). The quantum chain is the sync springs of T1 with ħ = 1; that quantising them is right is an assumption, not derived.
+- ħ is unproven (AXIOMS section 4). The quantum chain is the sync springs of T1 with ħ = 1; that quantising them is right is an assumption, not derived.
 - The chain is one space dimension (256 cells, periodic, a tiny mass 0.01 to remove the zero mode). T4's 3+1 bound is cited, not checked.
 - Alice's reading is an ideal Gaussian measurement; Bob's kick is linear in the record with the best gain.
 - T5 to T10 use the flagged exponential clock (C74), a patch, not a core result. T8 and T9 use the 1+1 formulas for flux and entropy of an outflow, an approximation for a star; T9's partner return (absorbed and re-sent within the star) and the shape of the fall are toy choices, labelled so.

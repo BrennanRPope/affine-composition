@@ -53,7 +53,7 @@ flag sits beside the status mark, not in place of it: a page can be O and a forc
 
 `python3 tools/tree.py` checks all three. Textbook inputs that known physics also puts in by hand, written up as
 background, are not our forced fits. The claims table has the same flag in its `forced-fit` column
-([CLAIMS.md](CLAIMS.md)), and the borrowed pieces of the operation itself are listed in [AXIOMS.md](AXIOMS.md).
+([CLAIMS.md](CLAIMS.md)), and the unproven pieces of the operation itself are listed in [AXIOMS.md](AXIOMS.md).
 
 The work runs W → O, S or X, and an S or X can go back to O when a lead reopens. Whether a result is known math or new
 is a separate question, answered in each page's "Known vs new" section: a page can be S and wholly known (the gallery,

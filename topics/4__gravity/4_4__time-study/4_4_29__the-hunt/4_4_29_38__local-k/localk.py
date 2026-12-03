@@ -1,4 +1,4 @@
-"""Local k on the clock net (page 4.4.29.37): the tools.
+"""Local k on the clock net (page 4.4.29.38): the tools.
 
 Every earlier particle test used one dial k for the whole net. Here each cell i carries
 its own dial k_i. Three readings of "its own k" are tried, each on the nets of 4.4.29.35
@@ -8,7 +8,7 @@ A. Static or jumping k, values read through the lift. A cell's value a_i on dial
    slope m_i = 1 + k_i a_i (axiom 1). Two cells compare by their slopes, m_j / m_i, which
    is the only rule that keeps the lift on both sides. Then k is a relabelling: moving a
    value from dial k to dial k' keeps its slope, a' = (k / k') a, and nothing the net does
-   can see it (Lean: Lean_4_4_29_37__LocalK).
+   can see it (Lean: Lean_4_4_29_38__LocalK).
 
 B. k = i*kappa sets the turn per entry: every cell writes the same entry each tick, so
    the cell's clock turns kappa_i per unit time. kappa is the cell's own clock rate.

@@ -9,6 +9,59 @@ them, what led to it as far as we can tell, what we tried, and how it came out, 
 the idea was already in print, so that nobody reads a match with the literature as a discovery. Context marked
 *(guess)* is our reconstruction, not something he said. Newest first; add an entry whenever a hunch steers the work.
 
+## Dec 3, 2026
+
+### Particles as knots in a smooth "quantum soup"
+
+- *His words (call, 19:50 to 20:23 UTC):* "let's go with this approach. for now. and leave the other approach with the
+  lattice on its, on the shelf for a little while"; the soup's grains grab a knot where it is frayed, like enzymes, so
+  weakly built particles fall apart; "the soup itself needs to have the spring tensions"; the grains "are moving around a
+  lot... they're hot... like a temperature that has pressure"; and could decay be soup hits that tear off a piece, so
+  that the hit rate tells us how much soup is around and how thick its threads are, perhaps on the same attosecond clock
+  as entanglement forming.
+- *Context:* every ring and knot of turn on the clock net had shrunk away (4.4.29.36, 4.4.29.36.1), and those pages
+  ended on the need for two values per cell and something that sets a size. *(guess)* The soup picture moves the knot off
+  the grid so its size can come from the field's own tensions.
+- *Tried:* [4.4.29.37](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__smooth-soup-knots/README.md).
+- *Came out:* **his "spring tensions" are there, two of them, if the operation's order gap is charged.** The stretch
+  cost is sync; the twist cost is the order gap squared, the Skyrme term. With both a Hopf knot holds one size; without
+  the twist cost it shrinks. The heat-and-pressure idea **misses**: pressure squeezes. The decay-as-hits idea **fits**,
+  with one hit rate of about 10²¹ per second, but that is the same number as the textbook picture, so the data don't
+  yet prefer it, and they fix only density × target size × speed, not the thread size alone. Entanglement and decay
+  share the rule ħ/energy, not one clock.
+- *Known:* knots as particles go back to Kelvin (1867), Skyrme (1961) and Faddeev and Niemi (1997); reading decay as
+  knocks on a barrier is Gamow's (1928). The link to the operation's order gap is a new reading.
+
+### One dial plus a log; equating two frames' k
+
+**"Check k=1 plus log" (21:09) and "if you could take the K from one and the K from another and equate them" (21:10).**
+- *Context:* the round on dials had just found one fixed dial can't add; on the call an assistant suggested a log could carry both moves on dial 1.
+- *Tried:* [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md) step 7.
+- *Came out:* **half and half.** Dial 1 plus a log does give adding and multiplying, but the log isn't built from the operation, breaks at the wall and lets the tear back in, so it can't stand in for the flat dial. Equating frames works: logs translate any curved dial to any other (powers on slopes) with the walls lining up, but no map reaches the flat dial, which has no wall (Lean).
+- *Known:* the logarithm of a formal group and power maps are known; the use here is ours.
+
+### Adding and multiplying are values of k
+
+**"isn't that something we can show adding and multiplying is something we can show as a value of k, correct?" (21:06).**
+- *Context:* the joint's last reading had just been put as "built by adding and multiplying only", and he heard it on a call.
+- *Tried:* [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md) step 6.
+- *Came out:* **a hit.** Dial 0 adds, and dial 1 multiplies after a shift by one, so "built by adding and multiplying" is exactly "built by the operation itself" (Lean, both ways). The catch: it takes the flat dial plus a curved one, and plain numbers; one fixed dial can't add, because its wall absorbs.
+- *Known:* the identities are elementary; reading the joint's last gap as axiom 1 taken literally is ours.
+
+### Two coordinate systems, each vortex its own
+
+**Two coordinate systems, each vortex its own, and picking a frame might remove the wall (20:44 to 20:48).** "this was one we solved partially with having 2 coordinate systems"; "each vortices would have its own coordinate system, and then there's not like a global one"; yes to testing whether a frame change moves the wall.
+- *Context:* the tensor product had just become a core result resting on one reading, no tear at the wall, and he was asked how that wall might be handled. The earlier two-chart work is 2.1.1's toric charts (my identification; he didn't name the page).
+- *Tried:* [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md): the second chart, local charts agreeing on overlaps, frame changes and units, each against the impostor that tears at the wall.
+- *Came out:* **a miss as a route, a hit as a reason.** The second chart is the operation's own inverse, and it is why the operation needs more than one chart (inverting the wall adds a point at infinity, a loop no single chart covers). But no chart or frame moves or removes the wall (Lean: every operation-respecting frame keeps the one absorbing element), and the impostor tears in every chart. What closed the gap instead was algebra: the joint built by adding and multiplying.
+- *Known:* the two charts of the projective line, unique absorbing elements, and chart-independence of continuity are all known; the use against the impostor is ours.
+
+**The Fourier transform belongs in the theory, because it's about shape and perspective (about 05:26; yes 07:29, quantum section 07:31).** "it's something fairly universal like this, we should and it's about shape and the view of things and perspectives. I definitely wanna include it."; "Yes a derived page makes sense"; "Add the section".
+- *Context:* on a voice call an assistant told him the lift 1 + k(a ∘ₖ b) = (1 + ka)(1 + kb) makes a log turn the operation into adding, so its Fourier transform should be the Mellin transform. He asked whether the repo already had it. It didn't: "Fourier" appeared only as a borrowed tool.
+- *Tried:* [7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md): waves read on the slope 1 + k·a, the even weighting, the convolution rule (Lean), the Mellin identity and the k → 0 limit (checked), and the finite cousin mod a prime with its quantum form.
+- *Came out:* **it holds, and it is the Mellin transform**, with Fourier's at k = 0 and the quantum Fourier transform (relabelled by the discrete log) mod a prime. His "view of things and perspectives" turned out literal: the operation and plain adding are one thing on two rulers, and the wall is a horizon on the log ruler. A miss on the way: shapes that don't fade at the wall have infinite weight.
+- *Known:* all known (Mellin 1896; Fourier analysis on groups; Dirichlet characters; Shor 1994). The single picture along the dial is a reframing.
+
 ## Dec 2, 2026
 
 **The smoke ring as the most stable 3D soliton (about 21:55; go-ahead 22:00).** "I was kind of wondering about the smoke ring maybe being ... the most stable sort of soliton that might exist in 3D"; "it could be any number of things you could change"; "it is just string theory"; then "Okay, well, let's go for that."
@@ -26,7 +79,7 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Came out (plain solitons, 21:50):* **no plain soliton on one row** ([4.4.29.35](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_35__travelling-wave/README.md), C100). A bump travels (with axiom 5's momentum) but spreads, bigger ones spread faster, and big ones tear a link by a whole turn. The reason: the only size effect on the row is the clock's wrap, and it slows big waves, the same way the grain slows short ones, so nothing balances; k drops out through the lift. A lasting 1D wave needed a borrowed stiffening cost or a shared clock. That points back at his knot: a wave can only keep a turn by holding it around a loop, which needs 2D or 3D. The knotted wave itself is still **untested**; its known hurdle is Derrick's theorem (a 3D lump built from neighbour differences can shrink away).
 - *Came out (smoke ring, Dec 2, 22:25):* every ring of turn shrinks away in 3D ([4.4.29.36](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/README.md), C101).
 - *Came out (knotted wave, Dec 3, after his "Yes" at 07:41):* **a trefoil of turn shrinks away too** ([4.4.29.36.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/4_4_29_36_1__trefoil/README.md), C103). With momentum it collapses at about light speed and breaks up; without, it shrinks as one loop and passes through itself, which costs nothing on the net. Knotting one line of turn adds nothing. The knot in his picture would need two values per cell, which give a count a crossing can't change ([4.4.29.6](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_6__tangles-in-3d/)), and something that sets its size; the axioms give neither yet. The hunch itself isn't ruled out, only its simplest form.
-- *Came out (local k, Dec 3, after his "Try local k"):* letting each cell carry its own dial gives no curve and doesn't hold a ring on its own ([4.4.29.37](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__local-k/README.md), C107). Read as the price of a kept amount it gives cells a size that moves, the same motion as the ring's round 2 (C101): rings last only with a borrowed cost per cell; the lift's own cost keeps a core from emptying and the ring shrinks.
+- *Came out (local k, Dec 3, after his "Try local k"):* letting each cell carry its own dial gives no curve and doesn't hold a ring on its own ([4.4.29.38](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_38__local-k/README.md), C107). Read as the price of a kept amount it gives cells a size that moves, the same motion as the ring's round 2 (C101): rings last only with a borrowed cost per cell; the lift's own cost keeps a core from emptying and the ring shrinks.
 - *Known:* borrowed context, not ours: Kelvin's knotted-vortex atoms (1867), each knot type an element; knotted solitons in field theory (Faddeev and Niemi 1997), called hopfions, where more complicated knots carry more energy. The knot as the shape of a travelling wave on the operation's lattice would be ours.
 
 **Tangles that gain and lose threads as they move, and "they can roll" (20:04).** "I think we need a way for the tangles to gain and lose threads as they move", then "Test it now", then "And they can roll".

@@ -129,7 +129,7 @@ of least action gives 95% of the whole, and the width shrinks exactly as √ħ; 
 
 ## What's open
 
-- A weighting of the log's cells by the slope mismatch, from the axioms itself rather than borrowed from E_G.
+- A weighting of the log's cells by the slope mismatch, from the axioms itself rather than taken from E_G.
 - What sets the smear width R₀ ≳ 0.5 Å: no candidate in the axioms yet.
 - Whether the tight coil's crossings count bits (left for Brennan's pick on 4.4.29).
 

@@ -1,4 +1,4 @@
-"""Checks for page 4.4.29.37 (local k: each cell carries its own dial).
+"""Checks for page 4.4.29.38 (local k: each cell carries its own dial).
 
 Five short live checks of the tools, then checks on runs_results.json (from runs.py).
 About 15 s.

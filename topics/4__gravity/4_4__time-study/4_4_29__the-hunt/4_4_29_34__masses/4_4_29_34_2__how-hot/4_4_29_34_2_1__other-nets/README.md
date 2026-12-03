@@ -45,7 +45,7 @@ The random net with no knob lands well below its point, on the agreeing side. Tw
 - Brennan's two new hunches came out cleanly. A brain-like net with long links that sync is not a 3D space; it is a small world, where everything is a few links from everything. Reading the long links as entanglement, as axiom 4 does, keeps the net 3D and keeps the clocks' heat unchanged, which is what entanglement should do: link two places without sending anything.
 - This page changes no axiom and no core result.
 
-## Raw or borrowed
+## Raw or unproven
 
 Nothing is fitted and no measurement of nature is compared. The cubic grid's critical point 2.2018 is the literature's number for the same model (Campostrini et al. 2001) and is used only to check the measuring tool; every other critical point here is measured on this page.
 

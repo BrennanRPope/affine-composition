@@ -33,7 +33,7 @@
 - It ties the two jobs "values are complex" was holding, 3 + 1 and quantum's i, to the same cause: the shared quarter turn.
 - **What changed (Dec 2, 05:48).** Brennan: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place of that axiom the 2 things we found that would make it fall right out." So "values are complex" left the axioms, and the two readings went in as flagged axioms 6 (turns at a cell are multiplications by its values) and 7 (two cells combine as a product). Complex values, and with them the 1 + 3, are now a core result checked numerically (C82; docs/AXIOMS.md section 3). The next release is a minor version.
 
-## Raw or borrowed
+## Raw or unproven
 
 No observations are fitted. The experimental verdict against real quantum mechanics (step 4) is cited as others' published reading of their own data, not refitted here.
 

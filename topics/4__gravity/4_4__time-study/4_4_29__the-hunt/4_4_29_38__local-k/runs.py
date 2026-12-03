@@ -1,4 +1,4 @@
-"""Runs for page 4.4.29.37 (local k). Writes runs_results.json; print goes to runs_output.txt.
+"""Runs for page 4.4.29.38 (local k). Writes runs_results.json; print goes to runs_output.txt.
 
   A  k as a relabelling: rings with every cell's dial redrawn each tick (vs one fixed dial).
   B1 k = i kappa, kappa a fixed field of clock rates (random, or a smooth wave in z), plain sync.

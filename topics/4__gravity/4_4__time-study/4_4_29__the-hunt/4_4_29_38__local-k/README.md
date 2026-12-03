@@ -1,6 +1,6 @@
 # Local k: what if each cell carries its own dial?
 
-**Tree [4.4.29.37-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · follows [4.4.29.36](../4_4_29_36__vortex-ring/README.md) · also at 4.2 (gravity bridges) and 5.4 (waves and solitons)
+**Tree [4.4.29.38-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · follows [4.4.29.36](../4_4_29_36__vortex-ring/README.md) · also at 4.2 (gravity bridges) and 5.4 (waves and solitons)
 
 > **Names:** "local k" means a **dial field**: every cell of the clock net has its own k instead of one k for the whole
 > net. The **slope** of a value a on dial k is m = 1 + k·a (axiom 1's lift). A **rate reading** takes k = iκ, so κ is the
@@ -8,6 +8,9 @@
 > that cell, as C70 found for energy; "price" is the shadow price of optimisation, not money. In physics a dial field
 > that only changes units is a **pure gauge**. The "borrowed fluid net" is the Gross–Pitaevskii equation, put in by hand
 > for contrast, as on 4.4.29.36. See [NAMING-COLLISIONS.md](../../../../../docs/NAMING-COLLISIONS.md).
+
+*Where it sits:* C107 is listed in [docs/AXIOMS.md](../../../../../docs/AXIOMS.md)'s Limits section, next to the core results
+and not among them (Brennan, Dec 3, 2026, 21:19: "M'kay. Sounds good.").
 
 *Dec 3, 2026.* After the smoke ring died on the clock net (4.4.29.36), the next idea on the table was to let k vary from
 place to place, each cell carrying its own k, and see whether that gives the net a curve and gives particles something
@@ -20,7 +23,7 @@ Runs: [`runs.py`](runs.py) → [`runs_results.json`](runs_results.json), [`runs_
 5 minutes on four cores), on the tools in [`localk.py`](localk.py), which reuses 4.4.29.36's
 [`ring.py`](../4_4_29_36__vortex-ring/ring.py) unchanged. Checks: [`checks.py`](checks.py) →
 [`checks_output.txt`](checks_output.txt), **10 of 10 pass** (about 20 seconds). Pictures: [`figures.py`](figures.py) →
-[`figures/`](figures/). Lean: [`Lean_4_4_29_37__LocalK.lean`](../../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_29_37__LocalK.lean),
+[`figures/`](figures/). Lean: [`Lean_4_4_29_38__LocalK.lean`](../../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_29_38__LocalK.lean),
 14 theorems, no `sorry`. Claim [C107](../../../../../docs/CLAIMS.md), a bound.
 
 ## Result first

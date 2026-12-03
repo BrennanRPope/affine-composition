@@ -36,7 +36,7 @@ when a write happens, and energy balances at a write only if something pays for 
   heats the system by the same amount while the partner loses it, to 10⁻¹⁵. And an exactly energy-balanced write needs
   a reservoir: it fails with chance 1/M for a flat reservoir of M levels, about 1/M² at best, and always with none
   (the Wigner–Araki–Yanase theorem).
-- **"Popping in and out" is not energy being borrowed (C0).** In the model, the "virtual" level is never more than
+- **"Popping in and out" is not energy being unproven (C0).** In the model, the "virtual" level is never more than
   about 1% full, total energy never moves (to 4×10⁻¹⁵), and the system only gets to the end state when start and end
   energies match.
 - **The future still leans only in hindsight (C8).** Sorted by a later outcome, the odds of a middle write can move by
@@ -74,7 +74,7 @@ not the energy.
 C0 shows this in the smallest model: a start level, an end level, and a far-off middle level (the "virtual" one) that
 links them. The middle level is never more than 1.3% full (the textbook estimate is (g/Δ)² ≈ 1%), the total energy
 doesn't move, and the transfer from start to end is complete when their energies match and stalls at 10% when they are
-0.3 apart. So the books balance all the time, and the end state has to match the start. Nothing is borrowed.
+0.3 apart. So the books balance all the time, and the end state has to match the start. Nothing is unproven.
 
 Collapse is a different question: the measurement problem. Nobody agrees on what it is yet.
 

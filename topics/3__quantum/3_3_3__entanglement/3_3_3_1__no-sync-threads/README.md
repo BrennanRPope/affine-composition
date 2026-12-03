@@ -23,9 +23,9 @@
 - **Derived, on conditions:** axiom 4's part (b), no trade or sync along a thread, follows from part (a) plus two things the theory already has: space 3D at large scales (observed) and one light cone (C47, through the flagged axioms 6 and 7 via C82). So part (b) need not be assumed separately.
 - **Still a patch:** part (a), that meetings leave threads at all, and part (c), that reading one end settles both. These are what make entanglement work (C72), and they are chosen to match it. The flag on axiom 4 should stay on for them. *Later (Dec 2, 19:19 UTC onward):* both follow from flagged axioms 6 and 7 ([3.3.3.2](../3_3_3_2__threads-from-products/README.md), C98).
 - **Not new as physics:** a link that carries nothing is exactly what no-signalling demands, and C73 already showed the light-cone half. What this page adds is the second, independent reason (3D space), and the step that the two together leave no room for partial sync.
-- **A proposal, not a change:** narrow axiom 4's flag so that only parts (a) and (c) are borrowed. That waits for Brennan's yes; this page changes no axiom and no core result.
+- **A proposal, not a change:** narrow axiom 4's flag so that only parts (a) and (c) are unproven. That waits for Brennan's yes; this page changes no axiom and no core result.
 
-## Raw or borrowed
+## Raw or unproven
 
 Nothing is fitted and no measurement is compared. The cosmic average of one particle per cubic metre and the Planck length in step 4 are rough round numbers used only to show the scale; neither is inferred through another theory for this page, and the conclusion doesn't depend on them (any nonzero share breaks 3D somewhere, and step 3 needs no density at all).
 
@@ -40,7 +40,7 @@ Nothing is fitted and no measurement is compared. The cosmic average of one part
 ## Known vs new
 
 - **Known:** small-world crossover, where a share p of random shortcuts makes distances logarithmic beyond about 1/p sites (Watts and Strogatz 1998; Newman and Watts 1999); distances in long-range percolation (Benjamini and Berger 2001; Biskup 2004); no-signalling for entanglement (Ghirardi, Rimini and Weber 1980); that a syncing long thread signals (ours, C73).
-- **Ours (reframing, a bound):** that within these axioms the no-sync part of axiom 4 follows from its thread part plus 3D space and one light cone, with no room for partial or weak sync, while the thread part and the one-cell reading stay borrowed.
+- **Ours (reframing, a bound):** that within these axioms the no-sync part of axiom 4 follows from its thread part plus 3D space and one light cone, with no room for partial or weak sync, while the thread part and the one-cell reading stay unproven.
 - Row C95 in [CLAIMS.md](../../../../docs/CLAIMS.md).
 
 ## Checks

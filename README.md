@@ -74,27 +74,30 @@ An **axiom** is a starting assumption, taken as true without proof. Root Composi
 
 The axioms and their status are kept in one place, [docs/AXIOMS.md](docs/AXIOMS.md), so this page doesn't number or count them.
 
-The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. That page puts the whole picture in one place: the axioms, the core results, what is borrowed from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
+The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. That page puts the whole picture in one place: the axioms, the core results, the **limits** (results that mark where the theory stops), what is taken from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
 
-![The axioms at the centre; core results proved in Lean and checked numerically in rings around them; borrowed, open and ruled-out pieces outside](docs/axioms/axioms_map.png)
+The same results are drawn two ways, side by side: from above as rings, and from the side as a tree.
 
-*The axioms sit at the centre, with the flagged patches among the borrowed pieces. The green ring is results proved from them in Lean; the blue ring is results derived from them but only checked numerically. Outside the rings, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.*
+<p align="center"><img src="docs/axioms/axioms_map.png" width="49%" alt="From above: the axioms at the centre, core results proved in Lean and checked numerically in rings around them, the limits as the outer ring; unproven, open and ruled-out pieces outside"> <img src="docs/axioms/axioms_tree.png" width="49%" alt="From the side: the axioms as the root, each core result above the results it rests on, and the limits branching off to the side"></p>
+
+- *From above (rings):* the axioms at the centre; green is proved from them in Lean, blue is checked numerically, and the grey outer ring is the limits, where the theory stops. Outside, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.
+- *From the side (tree):* the axioms are the root, and each core result sits above the ones it rests on, so going up the tree shows what depends on what; the limits branch off to the right. Drawn by `docs/axioms/axioms_tree.py`.
 
 ## What the axioms give, and what they don't
 
 ### Derived
 
-- **Space stretches as much as clocks slow.** With frames that tend to agree, light grazing the Sun bends by 1.751 arcseconds and Mercury's orbit turns by 42.98 arcseconds a century, matching the measured values (about 1.75 and 43) with nothing tuned. The derivation rests on one working assumption, stated on its page: syncing frames charges nothing for merely relabelling points. Kept fair at every order, that assumption gives Einstein's equation (C80), and both measured values are fitted through general relativity's PPN framework, so by the testing rule these comparisons count as borrowed ([Reality Check](docs/REALITY-CHECK.md)) ([sync and stretch](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md)).
-- **The price of energy at a place is its clock rate.** One more unit of energy is worth more where clocks run fast, which is the gravitational redshift measured by Pound and Rebka and corrected for in every GPS satellite. It uses one borrowed piece: that energy couples to clocks ([price](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)).
+- **Space stretches as much as clocks slow.** With frames that tend to agree, light grazing the Sun bends by 1.751 arcseconds and Mercury's orbit turns by 42.98 arcseconds a century, matching the measured values (about 1.75 and 43) with nothing tuned. The derivation rests on one working assumption, stated on its page: syncing frames charges nothing for merely relabelling points. Kept fair at every order, that assumption gives Einstein's equation (C80), and both measured values are fitted through general relativity's PPN framework, so by the testing rule these comparisons count as unproven ([Reality Check](docs/REALITY-CHECK.md)) ([sync and stretch](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md)).
+- **The price of energy at a place is its clock rate.** One more unit of energy is worth more where clocks run fast, which is the gravitational redshift measured by Pound and Rebka and corrected for in every GPS satellite. It uses one unproven piece: that energy couples to clocks ([price](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)).
 - **Relativity's velocity addition is the operation,** and the half turn of spin ½ falls out when the values are quaternions or 2 × 2 matrices. Both are proved in Lean.
-- **Frames kept fair at every order give Einstein's equation,** so a spinning black hole is Kerr's and rings as the GW250114 signal did, with no recipe added for spin. This is checked by script, not yet in Lean, and leans on one borrowed piece: fairness to smooth relabelling, which a grid of cells has only approximately. Whether it joins the core results is still to be decided ([ruler check](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md)).
+- **Frames kept fair at every order give Einstein's equation,** so a spinning black hole is Kerr's and rings as the GW250114 signal did, with no recipe added for spin. This is checked by script, not yet in Lean, and leans on one unproven piece: fairness to smooth relabelling, which a grid of cells has only approximately. Whether it joins the core results is still to be decided ([ruler check](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md)).
 - **Entanglement follows from the flagged rules that make values complex.** A pair that has met holds one shared record that local turns can't undo, and reading one end settles the other without sending anything ([threads from products](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md)).
 - **The operation alone gives time no direction,** and a record that writes itself can always be read back and erases nothing (proved in Lean; [grown helix](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/)).
 
-### Borrowed
+### Unproven
 
 - **The flagged axioms** named above.
-- **A particle's width.** The axioms' own costs give particles no width at all; only a borrowed cost from superconductivity theory (Ginzburg and Landau's) does.
+- **A particle's width.** The axioms' own costs give particles no width at all; only an unproven cost from superconductivity theory (Ginzburg and Landau's) does.
 - **The sizes of Planck's constant ħ, Newton's G and the particle masses.** The axioms fix only one ratio, the smallest step in space over the smallest step in time, which is the speed of light.
 
 ### Ruled out, and kept on purpose
@@ -137,7 +140,7 @@ Settled results, with no more work planned, that became easy to see once the pie
 - **One plane holds the composition laws.** Every law (a + b + k·ab)/(1 − d·ab) is a point (k, d) on one plane, which is Coleman and McGuinness's 1991 classification of rational formal group laws; more than 44 known laws are placed on it, from velocity addition to Hirzebruch's genera. 65 checks, 27 Lean theorems. ([landscape](topics/0__trunk/0_4_1__landscape/))
 - **One roundness dial reaches every angular shape.** Aimed at a polytope's faces, the ℓp dial gives a ball at p = 2 and the exact shape at p = ∞, for every regular polytope in 2D to 6D, permutohedra, associahedra and more. Checked, with Lean against Mathlib. ([shape-dials](topics/2__shapes/2_2_4__shape-dials/README.md))
 - **The hyperoperation ladder's laws, for every rung.** Read through x ↦ 1 + x, Goodstein's 1947 ladder gets a fused twin at every rung, and which laws each rung keeps is proved in Lean. ([hyperoperation-ladder](topics/0__trunk/0_2_1__hyperoperation-ladder/))
-- **Riemann's zeros under heat flow are shock waves.** They are the poles of a Burgers gas, through Cole's and Hopf's 1950–51 transform, and a pair of zeros landing on the line is a shock forming. Classical; kept as a finding about how the zeros move, not as a lead on the Riemann hypothesis, which this work treats as proved (borrowed). 13 checks. ([physical-model](topics/6__big-problems/6_1_1__riemann/6_1_1_11__physical-model/README.md))
+- **Riemann's zeros under heat flow are shock waves.** They are the poles of a Burgers gas, through Cole's and Hopf's 1950–51 transform, and a pair of zeros landing on the line is a shock forming. Classical; kept as a finding about how the zeros move, not as a lead on the Riemann hypothesis, which this work treats as proved (unproven). 13 checks. ([physical-model](topics/6__big-problems/6_1_1__riemann/6_1_1_11__physical-model/README.md))
 
 ## Leads worth a first look
 
@@ -162,6 +165,7 @@ A strict list of what is usable now: two sharp open questions, five tools (a mac
 - **Proofs:** every theorem in the [Lean library](lean-library/README.md) is checked by computer, with no gaps (`sorry`) and only Lean's three standard axioms ([ASSUMPTIONS.md](ASSUMPTIONS.md)). A proof is the strongest evidence here.
 - **Checks:** each page's scripts test its claims numerically or symbolically and save their output. A passing check shows a claim held on the cases tried; it is evidence, not proof.
 - **Labels:** every claim says whether it is known (with its source) or new, and anything chosen to match a target rather than derived is labelled as a fit, with where it broke. [docs/CLAIMS.md](docs/CLAIMS.md) lists the claims the theory stands on, one sentence each, strongest first.
+- **Against reality:** the [Reality Check](docs/REALITY-CHECK.md) badge above counts only targets **derived**, proved in Lean from the axioms. Every other target carries a coloured label for how far its journey has got, partly derived, adapted (the repo's forced fits), unproven or not yet, shown as a progress bar beside the score. An idea from elsewhere counts as derived once it is proved from the axioms, with a credit note saying where it came from.
 
 On every push, [CI](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml) rebuilds the proofs and runs the checks of the framework itself; a red badge at the top means something new broke it.
 

@@ -13,7 +13,7 @@ Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), *
 **Partly, and further than before. The operation supplies every structural piece of the full Born rule: amplitudes multiply along a
 path (the lift is a homomorphism), alternatives add (k = 0), the turn that mixes outcomes is the operation at the dial i, and those
 three together force chance = |amplitude|² for complex amplitudes, any number of outcomes and any basis a turn reaches. Nothing
-from quantum mechanics is borrowed. What is still assumed is one plain-sounding rule: an outcome's chance depends only on that
+from quantum mechanics is unproven. What is still assumed is one plain-sounding rule: an outcome's chance depends only on that
 outcome's own amplitude. That rule can be weakened to "no signalling through the shared rotation", which today's Bell page
 already has. The half turn falls out too, once "opposite settings exclude each other" is given, which is a fact about spin, not
 about the operation.**
@@ -135,7 +135,7 @@ The vortex Bell page's two quantum inputs become:
 - A3, the Born square → the operation's composition + plain probability + "own amplitude, up to normalisation" + no-signalling.
 - A2, the half turn → "opposite settings exclude each other".
 
-Neither replacement is borrowed from quantum mechanics, but neither comes from the axioms either.
+Neither replacement is taken from quantum mechanics, but neither comes from the axioms either.
 
 ## What's still open
 

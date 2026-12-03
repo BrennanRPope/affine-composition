@@ -28,9 +28,9 @@
 
 Taking threads on and shedding them, by the simplest local rule, changes how fast a kept turn moves but not whether its partner reaches it. Rolling is the only version that matters, and it acts as friction. The pull between opposite kept turns comes from the whole net's turns between them, far from the cores, and a rule that only touches the links next to a core can't switch it off. So the warm net still has no lasting kept turn. A tangle that lasts would need something that acts on the far field, or a pair that isn't opposite.
 
-This page changes no axiom and no core result and adds no claim row. The rule is hand-added (borrowed until derived), not tuned to any target, so it isn't a forced fit.
+This page changes no axiom and no core result and adds no claim row. The rule is hand-added (unproven until derived), not tuned to any target, so it isn't a forced fit.
 
-## Raw or borrowed
+## Raw or unproven
 
 No observations are used. The thread rule is hand-added: the axioms give threads and their no-sync property, not which links of a classical net are threads at a given moment.
 

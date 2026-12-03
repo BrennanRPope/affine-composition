@@ -1,8 +1,8 @@
 /-
-  4.4.29.37 Local k: each cell carries its own dial. Proved pieces
+  4.4.29.38 Local k: each cell carries its own dial. Proved pieces
   ===============================================================
 
-  Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_37__local-k/README.md
+  Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_38__local-k/README.md
   and its checks.py, which checked these on numbers first. Core Lean only (no mathlib),
   no `sorry`.
 

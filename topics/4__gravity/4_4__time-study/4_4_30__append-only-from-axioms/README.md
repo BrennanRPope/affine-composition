@@ -97,7 +97,7 @@ which is "really" forward from the rule: they can only see which way the record 
 ## What's open
 
 1. **Why μ < 1, and on which side?** The single missing bit. A lead: if μ comes from the other cells (a clock losing
-   its momentum to the waves it sends out, as the borrowed loss of C78 does by hand), then μ < 1 forward might follow
+   its momentum to the waves it sends out, as the unproven loss of C78 does by hand), then μ < 1 forward might follow
    from waves leaving and not arriving, which is the radiation arrow; but that needs its own boundary condition.
 2. **Can axiom 5 be dropped here?** Part 1 needs only that some write fixes the past from a finite window. Whether the
    operation alone (C29's writes) can drive the net without axiom 5 is the same question as deriving axiom 5.
@@ -115,7 +115,7 @@ which is "really" forward from the rule: they can only see which way the record 
 ## Assumptions
 
 - **Axioms used:** axiom 1 only through C29 (background); axioms 2 and 3 for the sync pull in the checks; **axiom 5
-  (flagged, borrowed until derived)** for every result here, with x = 2.
+  (flagged, unproven until derived)** for every result here, with x = 2.
 - **Lean theorems** (`FusedAlgebra/Topics/Lean_4_4_30__AppendOnly.lean`) hold over any commutative ring, for any net
   (any index type) and any pull that reads the current step. Read-back needs ν with ν·μ = 1. The volume theorems are
   for one cell with a straight-line pull; the many-cell, nonlinear-pull volume is checked numerically only (A5, A6).

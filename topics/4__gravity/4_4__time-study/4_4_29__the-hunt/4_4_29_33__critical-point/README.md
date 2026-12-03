@@ -31,7 +31,7 @@
 - This page changes no axiom and no core result.
 - Set beside the earlier 2D runs on [4.4.29.33.3](4_4_29_33_3__old-and-new/README.md): their boil and freeze were the two sides of this kind of critical point.
 
-## Raw or borrowed
+## Raw or unproven
 
 No observations are used. The comparison is with known lattice mathematics (the 3D XY critical point and its ratio), not with data read through another theory.
 

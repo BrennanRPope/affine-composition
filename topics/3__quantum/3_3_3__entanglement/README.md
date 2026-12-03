@@ -5,6 +5,8 @@
 > **Update, Dec 2, 2026, 19:36.** The rule this page proposes was added as flagged axiom 4 (Dec 1, 23:18) and has since
 > been retired: its no-sync part follows from 3D space and one light cone ([3.3.3.1](3_3_3_1__no-sync-threads/README.md),
 > C95), and its other two parts from flagged axioms 6 and 7 ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98).
+> Whether axiom 7's product is forced by the operation is asked in [3.3.3.3](3_3_3_3__product-forced/README.md) (Dec 3,
+> C108): it is, for finite cells, given linearity and no order between cells.
 > The page below is kept as written on Dec 1. The axioms as they stand are on [docs/AXIOMS.md](../../../docs/AXIOMS.md).
 
 Brennan, Dec 1, 2026, 22:47: "one thing we haven't really looked at that I want to investigate in detail is
@@ -152,7 +154,7 @@ say it would treat them as next-door neighbors ... unless they became next-door 
 
 The one-cell picture needs a rule the axioms didn't have. Brennan, 23:18: "Let's add it, but then let's continue to try
 to derive it... flag it. Let's add it, but flag it." It is now **axiom 4, flagged as a patch** in
-[docs/AXIOMS.md](../../../docs/AXIOMS.md), borrowed until derived:
+[docs/AXIOMS.md](../../../docs/AXIOMS.md), unproven until derived:
 
 > A neighbour is a thread in the log, not a place. A meeting can leave a thread whose two ends move apart. Such a thread
 > carries no trade or sync, so nothing is sent along it and gravity doesn't see it, but its two ends are one cell:
@@ -171,7 +173,7 @@ thread, E7; what's left is why sync can't run along it once the ends part, and w
 > record; any meeting beyond local turns ties it, the ends' own turns can't untie it, and a reading that keeps its entry with
 > half-turn chances is a projection that settles the far end ([3.3.3.2](3_3_3_2__threads-from-products/README.md), C98). So
 > axiom 4 adds nothing to axioms 6 and 7. Brennan retired axiom 4 at 19:36 ("Retire it"); its flag now rests on axioms 6 and 7,
-> and this page keeps its forced-fit label because those two are still borrowed.
+> and this page keeps its forced-fit label because those two are still unproven.
 
 ## Forced fit
 

@@ -32,7 +32,7 @@ Runs: [`runs.py`](runs.py) → [`runs_results.json`](runs_results.json), [`runs_
 - **The knot can't vanish without crossing itself, so it crosses.** With plain sync the size-10 line stays one loop
   the whole way down, so it never split: pieces of the line passed through each other, which costs nothing on the net
   (the zero-cost slip seen on [4.4.29.35](../../4_4_29_35__travelling-wave/README.md) and 4.4.29.36).
-- **The borrowed fluid net keeps the line but not the knot.** Its line stays and even grows, but it breaks and rejoins
+- **The unproven fluid net keeps the line but not the knot.** Its line stays and even grows, but it breaks and rejoins
   into several loops, so the trefoil is gone there too. That matches what is known: knotted vortices in fluids untie
   themselves (Kleckner and Irvine 2013).
 
@@ -43,7 +43,7 @@ set its size.
 ![The knot over time](figures/1-the-knot-over-time.png)
 
 *Figure 1. The knot's line (the faces the turn passes through) at four times. Top: with momentum, it pulls in and
-breaks up. Middle: plain sync, it shrinks as one loop and is gone. Bottom: borrowed fluid net, the line stays but
+breaks up. Middle: plain sync, it shrinks as one loop and is gone. Bottom: unproven fluid net, the line stays but
 breaks into pieces, so it is no longer a trefoil.*
 
 ## The journey
@@ -67,7 +67,7 @@ two strands passed through each other. The loop counter can't see a crossing cha
 why the line reads as one loop throughout. Figure 1 shows when: by t = 80 the three lobes already lie flat, with no strand over another, so the knot was undone early and what remained was a plain ring, which then shrank like the ones on 4.4.29.36. On the net a crossing costs nothing: where two strands meet, the clocks
 between them just slip by a whole turn, the same slip that broke the bumps on the row.
 
-**The borrowed fluid net.** For contrast, the same knot was put on the Gross–Pitaevskii net, where each cell's value
+**The unproven fluid net.** For contrast, the same knot was put on the Gross–Pitaevskii net, where each cell's value
 has a size that can dip to zero at the line's core and recover. There the line didn't shrink; it grew, as the knot
 stretched, and it broke and rejoined into several loops. The line of turn lasts in a fluid, but the knot doesn't: it
 unties by reconnection, as in experiments with knotted vortices in water.
@@ -96,15 +96,15 @@ it is in. The axioms' net loses the whole line; the fluid net keeps the line and
 
 - The knot of one line doesn't last under either motion, at either size.
 - The loop counter can't see a strand passage; it was read from the line staying one loop while a knot must cross.
-- The borrowed fluid net doesn't keep the trefoil either, so it isn't a model of a lasting knot, only of a lasting line.
+- The unproven fluid net doesn't keep the trefoil either, so it isn't a model of a lasting knot, only of a lasting line.
 
 ## Forced fit
 
 - **Tuned:** axiom 5 at x = 2 with μ = 1 (no loss), a flagged patch, so the momentum runs are a forced fit; the
-  borrowed fluid net is borrowed for contrast, not tuned to a target.
+  unproven fluid net is unproven for contrast, not tuned to a target.
 - **Against:** a lasting knotted wave.
 - **Where it broke:** with the patch the knot collapses at light speed and breaks up; without it, it shrinks by its
-  curvature and passes through itself; the borrowed fluid net keeps a line but unties the knot.
+  curvature and passes through itself; the unproven fluid net keeps a line but unties the knot.
 
 ## Assumptions
 
@@ -116,7 +116,7 @@ it is in. The axioms' net loses the whole line; the fluid net keeps the line and
   not a relaxed knot. The box seam is not exactly periodic.
 - The line is the set of pierced faces; loops are faces within one cell of each other, joined. "Gone" is the first
   sample with no pierced face. Strand passage is inferred, not seen directly.
-- Borrowed for comparison: the Gross–Pitaevskii net i·ψ̇ = −½∇²ψ + g(|ψ|² − 1)ψ, RK4 at Δt = 0.05, core thickness
+- Unproven for comparison: the Gross–Pitaevskii net i·ψ̇ = −½∇²ψ + g(|ψ|² − 1)ψ, RK4 at Δt = 0.05, core thickness
   ξ = 1, started from the same knot with a tanh core, not relaxed first.
 - Checked numerically. No Lean.
 

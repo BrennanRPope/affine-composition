@@ -1063,7 +1063,7 @@ real-zero function is an old route to the Riemann hypothesis (Pólya; Csordas, N
 necessary inequalities for Ξ's coefficients in 1986). What our case adds is a worked instance where the rescaling is
 exactly 1/Γ. A concrete test on Riemann's kernel: take the ratio of Φ's moments to Φ*'s and check it against the
 necessary conditions for a safe rescaling (Turán and higher Laguerre inequalities). Since Dec 2, 2026 the Riemann
-hypothesis is treated as proved and borrowed ([AXIOMS.md](../../../docs/AXIOMS.md), section 4), so this would be a
+hypothesis is taken as given without proof here (unproven) ([AXIOMS.md](../../../docs/AXIOMS.md), section 4), so this would be a
 check on how close the p-ball family sits to Φ, not a lead on the hypothesis.
 
 **The wobble, in plain words.** Far out, each zero of G sits near a rung of an evenly spaced ladder (spacing π) set by

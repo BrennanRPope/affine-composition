@@ -49,4 +49,4 @@ same thing drawn: imaginary time goes round once, and the frame climbs by tanh u
 
 The river's Part 8 rules handle moving and spinning bodies through light-speed lag and clock multiplication. The natural test is
 whether one mass moved by α, plus the helical gluing of imaginary time, is what those rules produce for a single spinning body. That
-would make the helix the river's own account of spin rather than a feature borrowed from Gibbons–Hawking.
+would make the helix the river's own account of spin rather than a feature taken from Gibbons–Hawking.

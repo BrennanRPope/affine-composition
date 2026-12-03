@@ -23,7 +23,7 @@ A **whirl** is a circular wave: each bit of rope moves in a small circle around 
 | W1 | **Rule-it-out:** is the charge the twist or the linking count? | A ring with two turns of ribbon twist, then whirled (6 whirl turns around the ring, size 0 to 0.3 of the radius). Writhe goes 0 → −0.84 → −2.16 → −3.09, twist goes −2.00 → −1.16 → +0.16 → +1.09, and twist + writhe stays −2.000; the Gauss linking integral gives −2.000 at every size. The whirl moves turns freely between twist and writhe. A charge that a whirl can change isn't a charge, so it can't be the twist. |
 | W2 | Does a whirl carry spin, and how much? | A string with 256 points, whirled, leapfrog stepping (energy kept to 1.5×10⁻⁹). Turning × frequency / energy = 1.0000 for either hand (opposite signs) and 0 for a flat wave. So one quantum (E = ħω) carries spin exactly 1. **Miss for spin ½, kept:** the whirl never gives a half. |
 | W3 | **Rule-it-out:** can a knot tied into the net have a half spin? | On the unit quaternions (the operation's quaternion level): a full 2π turn moves no vector, but its lift ends at −1. 200 random wiggles of that loop all still end at −1 (largest end −1.0000): it can't be undone. The 4π loop shrinks to a point through loops that never pass the centre. So a 2π turn of a tied-in knot is a different state from no turn, and a 4π turn is the same: the 720° return spin ½ needs. |
-| W4 | Does the sorting match the particle list? | Matter (electron, quarks, neutrinos): knots, may be spin ½. Photon, gluons: whirls, spin 1, two hands (W2). W and Z: spin 1 with three states, which a whirl gets only if the rope has a spring of its own there (untested). Higgs: spin 0, the width's breathing (in form only; it rests on the borrowed width cost). Graviton: spin 2 as a stretch wave of the net (a reading, untested). |
+| W4 | Does the sorting match the particle list? | Matter (electron, quarks, neutrinos): knots, may be spin ½. Photon, gluons: whirls, spin 1, two hands (W2). W and Z: spin 1 with three states, which a whirl gets only if the rope has a spring of its own there (untested). Higgs: spin 0, the width's breathing (in form only; it rests on the unproven width cost). Graviton: spin 2 as a stretch wave of the net (a reading, untested). |
 
 ## The sign the knot holds, from the loop theorem
 
@@ -55,9 +55,9 @@ strings are quaternion-valued in nature: the axioms allow it (the operation runs
 
 - The rope is a ribbon with a centre line and a frame (4.4.29.15); the linking count is defined for a closed rope or one held at its ends.
 - W2's rope is a linear string (tension and mass per length, small whirls). A real rope with its own springs (4.4.29.16) adds a third, flat state; that case isn't run.
-- "One quantum carries E = ħω" is borrowed from quantum mechanics, not derived from the axioms (ħ is a borrowed size, docs/AXIOMS.md section 4).
+- "One quantum carries E = ħω" is taken from quantum mechanics, not derived from the axioms (ħ is an unproven size, docs/AXIOMS.md section 4).
 - W3 shows the half spin is *allowed*: a knot's turn space has the two-sheeted structure of the quaternions. It doesn't show that the electron's knot takes it.
-- W4 is a sorting, not a derivation; the Higgs line rests on the borrowed width cost (w² − 1)².
+- W4 is a sorting, not a derivation; the Higgs line rests on the unproven width cost (w² − 1)².
 - Numerical only: W1, W2, W3's random wiggles. Exact (Lean): ω·L = E for a whirl, flat waves carry none, hands are opposite, the quaternion lifts, and a held −1 around a loop surviving every re-zeroing.
 - The strings' clocks are taken to be quaternion-valued for the sign to be held; the axioms allow that, they don't force it.
 

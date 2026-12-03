@@ -15,6 +15,96 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 21:19 · added: a Limits section next to the core results; local k (C107) goes there, two pictures
+
+- **Why:** asked whether "we need a bounds section", the answer offered was a limits section next to the core results,
+  shown as an outer ring around them, with the local k results there and kept out of the core results; Brennan: "M'kay.
+  Sounds good." (21:19). On the picture: "you could see which things depended on other things. From just how it goes
+  up. The up the tree." (21:20), then "Maybe we just look at the 2 pictures together, and maybe we have 'em both...
+  one would show one thing and one would show the other" (21:21).
+- **Fixed:** results that mark what the axioms themselves can't do now sit in one place next to the core results,
+  apart from the models that were tried on top of the axioms and failed (section 6). The section holds C107 (a dial
+  chosen cell by cell is only units: no curvature, no change to motion; a clock-rate dial moving with the sync pull is
+  flagged axiom 5's write; read as a price it is C101's sized cells), proved in Lean
+  ([4.4.29.38](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_38__local-k/README.md)), and the five bounds
+  on the operation that section 6 used to open with (C13, C20, C31, C35, C67), moved, not changed. The README and
+  AXIOMS.md show the same lists two ways side by side: the ring from above (limits as the grey outer ring) and a new
+  side-view tree drawn from claims.csv's depends column (`docs/axioms/axioms_tree.py`).
+- **Broke or put at risk:** nothing in the axioms or the core results changed. The section has no number, so section
+  numbers other pages cite stay put. The tree draws only rows with a claim id and only links between drawn rows; eight
+  core rows named by page instead of a claim id are on the ring but not on the tree.
+- **Pages and claims:** docs/AXIOMS.md (Limits section, section 6 heading, pictures, how to use), README.md,
+  docs/axioms/axioms_map.py and .png, docs/axioms/axioms_tree.py and .png, 4.4.29.38, C107, C13, C20, C31, C35, C67.
+- **Commit:** this push.
+
+### 2026-12-03 20:52 · added, derived: the Fourier transform joins the core theorems (C109)
+
+- **Why:** Brennan, asked whether the proven Fourier part goes into the core results, marked to match what it rests on:
+  "I think so. I mean, I feel like the Fourier transform is pretty central to a lot of mathematics" (20:52), then
+  "Yeah, I think if it's something that's central to mathematics, then I want it to be in the core results" (20:52).
+- **Fixed:** the theory's own Fourier transform now sits on the core path. Waves χ(a) = φ(1 + k·a) turn the operation
+  into multiplication, and the transform turns the operation's convolution into a product of transforms; sliding keeps
+  the weighting da/(1 + k·a); mod a prime the elements off the wall form one cycle. Proved in Lean from axiom 1 alone
+  (through the lift, C02), so it is listed among the core theorems (section 2), labelled derived, with a credit note:
+  originally from Fourier analysis on groups (Weil 1940) and the Mellin transform (Mellin 1896)
+  ([7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md)).
+- **Broke or put at risk:** none known yet. Limits kept on the row: the Lean proofs cover weighted points (finite sums);
+  the integral form, the Mellin reading on the log ruler and ordinary Fourier at k = 0 are checked numerically only;
+  the cycle is checked for 7 and 13, not every prime. Reading the mod-p form as quantum amplitudes is not included and
+  stays unproven (flagged axioms 6 and 7).
+- **Pages and claims:** docs/AXIOMS.md (section 2 row, picture), 7.2.11, C109.
+- **Commit:** this push.
+
+### 2026-12-03 20:40 · added, partly derived: the tensor product joins the core results (C108)
+
+- **Why:** Brennan, on a call: "I feel strongly that we should include" the tensor product (20:40), then, asked whether
+  to list it in the core results marked partly derived until the wall gap closes: "That feels like something we need to
+  have as part of our core results" (20:40).
+- **Fixed:** the path from the axioms to how two systems combine, and so to entanglement (C98), now has its own core
+  result: for finite cells the product is forced by the operation given one reading, a cell's copy in the joint has no
+  tear at the wall ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), rounds 1 to 4).
+  Listed under results checked numerically only (section 3), since the forcing step is checked, not proved in Lean.
+- **Broke or put at risk:** it is partly derived. It rests on axiom 7's "no tear at the wall" reading, which is not
+  derived, and the axioms alone leave a map that doesn't halve; the step from smoothness to adding is cited and checked
+  for 2 × 2 complex cells only; it fails for infinite cells. Axiom 7 stays flagged; a separate pure-math thread is
+  trying to derive the reading.
+- **Pages and claims:** docs/AXIOMS.md (section 3 row, picture), 3.3.3.3, C108.
+- **Commit:** this push.
+
+### 2026-12-03 20:13 · narrowed, flag stays: axiom 7 now rests on smoothness at the wall, not on the dial (C108)
+
+- **Why:** Brennan, "Ah, I want to start deriving the halving rule" (19:49), then, asked whether round 4 goes on main:
+  "In general, I want all, almost all of the work we do to go on main, so I'll just say yes" (20:13). The note on axiom
+  7's line was updated to the reading round 4 found; wording only, no axiom added or removed.
+- **Fixed:** the reading axiom 7 rests on is now geometric. Rounds 3 and 4 showed the dial reading comes down to halving,
+  and halving is the same as adding (Lean, both ways). Round 4 found that a cell's copy passing smoothly through the
+  wall, with numbers staying numbers, forces adding by known representation theory
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), steps 21 to 27).
+- **Broke or put at risk:** nothing became unflagged. The axioms alone don't force halving: a map that keeps numbers and
+  every value still fails it, tearing at the wall. Smoothness at the wall is a reading, not derived; the step from it
+  to adding is cited and checked for 2 × 2 complex cells, not in Lean; larger cells untested.
+- **Pages and claims:** docs/AXIOMS.md (axiom 7's note, section 4 line), 3.3.3.3, C108.
+- **Commit:** this push (merge of claude/project-thread-sdvlr5 into main).
+
+### 2026-12-03 17:32 · narrowed, flag stays: axiom 7 now rests on one reading, the joint doesn't depend on the dial (C108)
+
+- **Why:** Brennan, on the tensor product: "I feel like that was a promising one. I wanna go ahead and, um, make sure
+  we make that work" (17:08, on a call). Shown round 2 and asked whether axiom 7's line should say it now rests on that
+  one reading, with a change log entry: "Add the note" (17:32).
+- **Fixed:** axiom 7 has a proposed source again (since C98 it had none). For finite cells the product is forced by
+  four demands; round 2 derives one of them, no order between cells, from local frames (B can't see A's re-zeros, which
+  needs clock and rulers together, axioms 2 and 6), and pins the other, linearity, to exactly one reading: a cell's place
+  in the joint doesn't depend on the dial (a map that carries the flat dial adds; one that adds and multiplies carries
+  every dial). The wall staying a wall rules out the side-by-side joint, and sync (C82) picks the complex half
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), checked, algebra in Lean).
+- **Broke or put at risk:** nothing became unflagged: the dial reading is not derived, and keeping the dial on both
+  sides is not enough (a map that keeps every value and the wall still fails to add). The no-order derivation itself
+  uses linearity. Finite cells only: in infinite dimensions the step fails (Tsirelson's problem, MIP* = RE). The complex
+  half leans on sync's exact agreement, as C82 does. The new theorems are not core results.
+- **Affects:** AXIOMS sections 1 (axiom 7's note) and 4 (axiom 7's "might come from"); C108, C105, C82, C98;
+  3.3.3.3; [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md).
+- **Commit:** this push (see `git log -- docs/AXIOM-CHANGELOG.md`).
+
 ### 2026-12-02 19:36 · retired: axiom 4, long threads, because it follows from axioms 6 and 7 (C98)
 
 - **Why:** Brennan, asked to try deriving axiom 4's two still-flagged parts: "All three" (19:19). Shown the result and

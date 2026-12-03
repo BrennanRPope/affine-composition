@@ -52,7 +52,7 @@ Each point of the net keeps its own clock, its own zero of turn (the local-turn 
 - The pull is read as the drop in the sync cost when a knot moves (a static, quasi-steady reading). For Kuramoto this cost is the Lyapunov function of the phase dynamics, not a mechanical energy.
 - Z6's soft rate sync is the linear diffusion of rates; its steady state is the same Laplace problem as Z2, read as a rate. Kuramoto uses sin coupling with K = 1 on a 20³ box.
 - Z7 uses the standard PPN formulas (light bending ∝ (1 + γ)/2, perihelion ∝ (2 + 2γ − β)/3) and the measured bounds from 4.4.29.17. It does not run orbits or light rays.
-- Strength: the pull's size is set by the offset q against K_eff; the ratio of gravity to the charge force is not fixed by the net and stays borrowed.
+- Strength: the pull's size is set by the offset q against K_eff; the ratio of gravity to the charge force is not fixed by the net and stays unproven.
 
 ## Lean
 

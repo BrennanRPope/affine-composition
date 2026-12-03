@@ -1,0 +1,45 @@
+A. The real tear map: everything but adding and smoothness holds
+  PASS: the twisted copy multiplies (200 random real pairs)
+        largest error 0.0e+00
+  PASS: numbers stay numbers: t goes to t
+        t = [-3.0, -0.5, 0.7, 2.0]
+  PASS: it doesn't add: I and diag(1, -1)
+        |P(I + F) - P(I) - P(F)| = 2.0
+  PASS: the tear: copies of diag(1, e) and diag(1, -e) differ by 2 however small e
+        e = [0.1, 0.0001, 1e-08, 1e-12]: jumps [2.0, 2.0, 2.0, 2.0]
+
+B. The complex impostor under the second chart and up to scale
+  PASS: it multiplies (200 random complex pairs)
+        largest error 5.0e-14
+  PASS: the second chart y = 1/m sees the same map: M(1/m) = 1/M(m)
+        largest error 8.9e-15; so it tears at both walls, m = 0 and m = infinity, the same way
+  PASS: up to scale (any frame or units) the copy near the wall still depends on the direction of approach
+        distance between the classes for phase 0 and phase pi/2 at t = 0.1, 1e-4, 1e-8: [0.707, 0.707, 0.707]; the product's copy m ⊕ m gives 0 at every t
+
+C. Units move the wall's value, not its slope
+  PASS: the wall's value is -1/k, its slope 1 + k·(-1/k) is 0 on every dial
+        k = [0.5, 1.0, 2.0, -3.0]: values [-2.0, -1.0, -0.5, 0.3333333333333333]
+
+D. The append-only log: a log whose entries wrap round (mod 5) breaks the algebraic reading
+  PASS: mod 5, m -> det(m)^2 m is a polynomial that multiplies and keeps numbers, yet doesn't add
+        multiplies on 400 random pairs: True; keeps all 5 numbers: True; adds wrongly on 345 of 400 pairs; 2 - 2^5 mod 5 = 0
+  PASS: over the reals the same map moves numbers, so the reading still rules it out there
+        det(2I)^2 . 2I - 2I = 30 per diagonal entry
+
+E. Adding and multiplying are the operation's own dials
+  PASS: dial 0 adds, and ((a o0 -1) o1 (b o0 -1)) o0 1 = a.b
+        largest miss over 1000 integer pairs: 0
+  PASS: on one dial the wall absorbs every term that touches it, so no one-dial term adds
+        3192 dial-1 terms: every term with x is -1 at x = -1, every term with y is -1 at y = -1; terms equal to x + y: 0
+
+F. One dial plus a log; equating two frames' dials
+  PASS: the log turns dial 1 into adding, so dial 1 with the log and its inverse gives plain adding too
+        log(1 + a o1 b) - log(1 + a) - log(1 + b): 8e-16; log(1 + (e^a - 1) o1 (e^b - 1)) - (a + b): 9e-16
+  PASS: with the log the impostor's ingredient is buildable: sign(x), which jumps by 2 at the wall
+        sign(e) - sign(-e) for e = 1e-1, 1e-2, 1e-3 (rounding in log(x^2) grows closer in): [2.0, 2.0, 1.999999999971]; undefined at x = 0, where log(x^2) blows up
+  PASS: the log equates dial 0.7 with dial 1.3: it carries one operation to the other, and on slopes it is m -> m^(k'/k)
+        carry error 1e-14; slope power error 3e-15; near the wall the copy's slope is 1.4e-06, 3.7e-12, so the walls line up (a negative ratio would send the wall to infinity instead)
+  PASS: to the flat dial the wall goes to minus infinity: the flat dial has no wall to receive it
+        log(1 + k a)/k at 1e-3 and 1e-9 from the wall: -10.4, -30.1
+
+ALL PASS

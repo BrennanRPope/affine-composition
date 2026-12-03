@@ -94,7 +94,7 @@ shared clock ends the stall (the line stops when the pair meets); real and quate
 would be a much bigger job, so for the rest I read off what each derivation uses, from its page and the claims table's
 `depends` column. Figure 3 is that map. Three things stand out:
 - **The gravity results all need axioms 1, 2 and 3 and nothing else of the axioms**, except 3D, which now comes through
-  axioms 6 and 7 (C47 via C82) and would be borrowed again without them. Gravity's waves alone also need axiom 5: a
+  axioms 6 and 7 (C47 via C82) and would be unproven again without them. Gravity's waves alone also need axiom 5: a
   sync that only relaxes never rings (4.4.29.23).
 - **Entanglement is the one result that needs axiom 4**, and needs nothing from 2, 3 or 5 for the 2√2 itself (C71
   shows the rest stop at Bell's 2). Axiom 3 comes in only through C95, which derives axiom 4's no-sync part. A page
