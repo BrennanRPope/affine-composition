@@ -8,7 +8,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
 - **40 columns** in the map: 11 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (103 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 86 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **Claims (104 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 87 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the axioms down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (86):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (87):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the operation is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -105,7 +105,8 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C100 (branch 4): On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling …
 - C101 (branch 4): On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5's momentum it collapses at …
 - C102 (branch 4): With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last two entries fix the whole past …
-- C103 (branch 7): Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution …
+- C103 (branch 4): On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom 5's momentum it …
+- C104 (branch 7): Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -284,6 +285,7 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C101 | beyond the core pieces | (none) |
 | C102 | beyond the core pieces | (none) |
 | C103 | beyond the core pieces | (none) |
+| C104 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 

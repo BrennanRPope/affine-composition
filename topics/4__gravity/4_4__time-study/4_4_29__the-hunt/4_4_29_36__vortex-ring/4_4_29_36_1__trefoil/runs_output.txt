@@ -1,0 +1,5 @@
+x2 s=8: length 254 faces, 1 loop at start; most loops at once 4; gone at t = 43.0; energy drift 3.7e-04 (18 s)
+x2 s=10: length 324 faces, 1 loop at start; most loops at once 5; gone at t = 48.0; energy drift 3.9e-04 (21 s)
+x1 s=8: length 254 faces, 1 loop at start; most loops at once 2; gone at t = 124.0; energy drift 9.8e-01 (34 s)
+x1 s=10: length 324 faces, 1 loop at start; most loops at once 1; gone at t = 192.0; energy drift 9.9e-01 (50 s)
+gp s=10 xi=1: loops over time [1, 1, 1, 2, 2, 1, 2, 4, 5, 4, 1, 2, 3]; length 324 -> 526 (133 s)

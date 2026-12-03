@@ -1,0 +1,7 @@
+K1 start: size 8 254 faces in 1 loop, size 10 324 faces in 1 loop  PASS
+K2 momentum: gone at t = 43.0 (size 8) and 48.0 (size 10); energy drift 5.0e-04  PASS
+K3 plain sync: gone at t = 124.0 and 192.0; ratio 1.55 against size squared 1.56  PASS
+K4 momentum: most separate loops at once 4 (size 8), 5 (size 10)  PASS
+K5 plain sync, size 10: one loop at every sample until gone  PASS
+K6 fluid net: length 324 -> 526 at t = 120.0; most loops at once 6  PASS
+6 of 6 pass
