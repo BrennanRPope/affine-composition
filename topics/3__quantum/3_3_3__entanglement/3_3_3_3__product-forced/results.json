@@ -1,0 +1,75 @@
+{
+ "without R3 nothing is forced: the joint's size wanders and products don't multiply like a product": {
+  "pass": true,
+  "detail": "span of f(a)g(b) over 400 embeddings: sizes [4, 16] (4 when g lands on f's copy, 16 = 4 x 4 otherwise); median order gap |f(a)o g(b) - g(b)o f(a)| = 2.86; median |f(a)g(b)f(a')g(b') - f(aa')g(bb')| = 7.90"
+ },
+ "a map that carries the operation but doesn't add slips past R3 and makes no product": {
+  "pass": true,
+  "detail": "f(a) = (det(1 + ka) - 1)/k: |f(a o b) - f(a) o f(b)| <= 9e-15 over 200 pairs, yet median |f(a + b) - f(a) - f(b)| = 0.89; its joint with any second cell is the second cell itself, size 4, not 16. So R1 needs adding (linearity), the same piece 4.4.29.32.1 found borrowed (C105)"
+ },
+ "the side-by-side joint has no cross term and its walls leak; R2 is what rules it out": {
+  "pass": true,
+  "detail": "f(a) g(b) = 0 (no k.ab term: the cells never meet); A's wall o x - A's wall = 1.38 in the sum (it absorbs only A), 0.0e+00 in the product; size 2^2 + 3^2 = 13 against 2^2 x 3^2 = 36"
+ },
+ "for matrix cells R1 to R4 force the joint to be the tensor product, dimension for dimension": {
+  "pass": true,
+  "detail": "five sizes x five random placements; this is the double centraliser theorem (Wedderburn; known)"
+ },
+ "T3_rows": [
+  [
+   2,
+   2,
+   4,
+   16,
+   1
+  ],
+  [
+   2,
+   3,
+   9,
+   36,
+   1
+  ],
+  [
+   3,
+   2,
+   4,
+   36,
+   1
+  ],
+  [
+   3,
+   3,
+   9,
+   81,
+   1
+  ],
+  [
+   2,
+   4,
+   16,
+   64,
+   1
+  ]
+ ],
+ "the joint's products obey (a.c)(a'.c') = (aa').(cc'), and the lift joins them: (1 + k f a)(1 + k c) = 1 + k (f a o c)": {
+  "pass": true,
+  "detail": "errors 1.9e-14, 8.9e-16 (Lean: ProductForced.joint_mul, joint_lift)"
+ },
+ "H (x) H = all 4 x 4 real matrices, centre 1: simple, so any joint obeying R1 to R4 is the whole product": {
+  "pass": true,
+  "detail": "left and right quaternion turns commute (0e+00); together they span 16 = 16; centre size 1. So C82's reason for ruling quaternions out (a pair's centre is only the reals) survives with axiom 7 derived"
+ },
+ "C (x)_R C splits into two halves: on one the two quarter turns are the same, on the other opposite": {
+  "pass": true,
+  "detail": "size 4, centre 4 (not simple); e+ = (1 - iA iB)/2 and e- = (1 + iA iB)/2 are idempotents adding to 1 (error 0e+00); iA = iB on e+ (0e+00), iA = -iB on e- (0e+00). (Lean: ProductForced.split_*)"
+ },
+ "two qubits: the real product of two M2(C) cells has real size 64 = two halves of 32; the half where the quarter turns agree is M4(C), quantum mechanics' complex tensor product": {
+  "pass": true,
+  "detail": "real size 64; the agreeing half has real size 32 = 2 x 4^2 (M4(C), the usual two-qubit algebra)"
+ },
+ "every joined slope has operator Schmidt rank 1, they span the whole product (real size 32), and a turn ties a thread only when it is a sum of at least two joined slopes": {
+  "pass": true,
+  "detail": "ranks of 40 joined slopes [np.int64(1)]; their real span 32 = all of M4(C); thread of cos t (1x1) - i sin t (ZxZ) on |++>: 0 at t = 0, 1.000 at pi/4, 1e-16 at pi/2 (= |sin 2t|)"
+ }
+}

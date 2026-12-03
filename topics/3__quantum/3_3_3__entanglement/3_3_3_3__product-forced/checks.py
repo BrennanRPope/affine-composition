@@ -70,6 +70,23 @@ curves["t1_dims"] = np.array(dims); curves["t1_gaps"] = np.array(gaps)
 
 # ---------------------------------------------------------------------------------------------------------------
 P()
+P("T1b. Rule it out: drop the adding part of R1 (keep only 'the operation carries over').")
+# f(a) = (det(1 + k a) - 1)/k sends a 2 x 2 cell to plain numbers. Its slope map is m -> det m, which multiplies, so f
+# carries the operation; numbers commute with everything, so R3 holds. But f doesn't add, and the joint is not a product.
+fdet = lambda a: (np.linalg.det(np.eye(2) + k * a) - 1) / k
+carry, adds = [], []
+for _ in range(200):
+    a, b = rng.normal(size=(2, 2)), rng.normal(size=(2, 2))
+    carry.append(abs(fdet(op(a, b, k)) - (fdet(a) + fdet(b) + k * fdet(a) * fdet(b))))
+    adds.append(abs(fdet(a + b) - fdet(a) - fdet(b)))
+check("a map that carries the operation but doesn't add slips past R3 and makes no product",
+      max(carry) < 1e-9 and np.median(adds) > 0.1,
+      f"f(a) = (det(1 + ka) - 1)/k: |f(a o b) - f(a) o f(b)| <= {max(carry):.0e} over 200 pairs, yet median "
+      f"|f(a + b) - f(a) - f(b)| = {np.median(adds):.2f}; its joint with any second cell is the second cell itself, size 4, "
+      f"not 16. So R1 needs adding (linearity), the same piece 4.4.29.32.1 found borrowed (C105)")
+
+# ---------------------------------------------------------------------------------------------------------------
+P()
 P("T2. Drop R2 (let a cell's wall absorb only its own cell): the side-by-side joint passes R1, R3 and R4's cousin.")
 # J = A (+) B, f(a) = (a, 0), g(b) = (0, b). Images commute (their products vanish): the cells never meet.
 def ds(x, y): Z = np.zeros((x.shape[0], y.shape[1])); return np.block([[x, np.zeros((x.shape[0], y.shape[0]))], [np.zeros((y.shape[0], x.shape[0])), y]])
