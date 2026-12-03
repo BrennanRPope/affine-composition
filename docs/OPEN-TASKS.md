@@ -54,7 +54,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C83** waits on **C82**: Quark colour can't be the frame's three rulers: SO(3) makes two quarks a colour-neutral pair with fractional charge, which no observation has seen; with charges in thirds, colour needs a shared third of a turn on three complex slots (a Z3 centre), which SU(3) or three places with their own clock hands summing to zero supply.
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
 
-## 3. Open pages: 261 pages with a named gap
+## 3. Open pages: 262 pages with a named gap
 
 Each page marked O on the [tree](TREE.md) says what is missing near its top. Anyone may pick one up.
 
@@ -156,7 +156,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 
 </details>
 
-<details><summary>Branch 4: 127 open pages</summary>
+<details><summary>Branch 4: 128 open pages</summary>
 
 - [4.2.3](../topics/4__gravity/4_2_3__curved-space/README.md) Curved space from the theory: counting and the river
 - [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) Gravity from the theory: frame dragging and the inverse-square law (Nov 25, 2026)
@@ -262,6 +262,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [4.4.29.30](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md) The ruler check: whole-frame sync, kept fair to relabelling at every order (4.4.29.21's own assumption), gives the near-hole ruler stretch with nothing added, and gives Einstein's (c = 1/2, Lovelock); that frame is Kerr and rings as GW250114 did; the exponential patch is the same frame plus gravity's own energy counted again as a negative source; the throat gives way to a horizon
 - [4.4.29.31](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_31__lovelock-assumptions/README.md) Lovelock's assumptions, one at a time: the axioms give a metric with one time direction, locality, and fairness to turning frames (no shared clock forces loop turns; a plain sync sum fails) and to renaming cells; smoothness and second order hold far above the cell; four dimensions follows from complex values (flagged axioms 6 and 7, C82); fairness to sliding points smoothly in four dimensions stays borrowed, the hardest
 - [4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md) Why complex: with two readings (now flagged axioms 6 and 7), the other axioms pick complex values; octonions break the operation's grouping (axiom 1), reals and quaternions can't hold the one quarter turn that the clock axioms and sync ask every cell to share; local tomography comes out
+- [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md) Deriving axioms 6 and 7: axiom 6 is exactly closure (a cell changes only by the operation's own steps), which the laws don't imply (split-rung no-go) and under which reals can't turn; axiom 7 follows from meetings through k·ab, unshared turning directions and records that add slopes, the last borrowed
 - [4.4.29.33](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/README.md) The clock net's critical point, fresh from the axioms: the net they build is the 3D XY model, settles by itself with no heat bath, and has one fixed point of its coarse-graining flow near temperature 2.23 (known 2.2017); it gives wide correlations, not wide particle cores, and needs a setting nothing yet supplies
 - [4.4.29.33.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_1__free-sizes/README.md) Free clock sizes: the axioms' own costs give particles no width (sizes free with the sync cost never settle; costs fair to every multiplication keep sizes uniform); a borrowed size-holding cost gives cores of radius 1.51/√λ, set by its knob, and near the critical point kept turns crowd instead of widening
 - [4.4.29.33.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_33__critical-point/4_4_29_33_2__size-knob/README.md) The size knob from the slope's own size: |1 + k·a|² gives the size-holding cost its shape near size 1 but not its knob (a lasting clock makes it infinite, the dial scales out, and read as the clock's rate it would cut gravity's reach to half a particle's width)

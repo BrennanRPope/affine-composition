@@ -1,0 +1,31 @@
+D1 real      : compose with b = (m - 1)/k, on the right or the left, vs multiply the slope by m: largest gap 3.6e-15
+D1 complex   : compose with b = (m - 1)/k, on the right or the left, vs multiply the slope by m: largest gap 1.9e-15
+D1 quaternion: compose with b = (m - 1)/k, on the right or the left, vs multiply the slope by m: largest gap 3.6e-15
+   the operation's own steps are exactly the multiplications by slopes (where order matters, both kinds)
+D2 real rung: slopes u with u^n = 1 for n = 1..12 that are real: n=2: [-1.0, 1.0]; n=3: [1.0]; n=4: [-1.0, 1.0]; n=6: [-1.0, 1.0]; n=12: [-1.0, 1.0]
+   on a line a repeated step only stands still (u = 1) or flips (u = -1, across the wall -1/k): no clock of 3 or more ticks
+D3 complex rung: u = exp(2 pi i/n) comes home after exactly n ticks for n = 3, 4, 6, 12 (largest miss 1e-15); u = i is the quarter turn
+   continuous clock exp(t X): real X = 0.3 never comes back after t = 5 (closest 3.50); X = 0.3 i comes back (closest 0.001 on the grid)
+D4 split rung: grouping and order-freeness hold to 4e-15; J = (x, y) -> (-y, x) has J^2 = -1, but the best split
+   multiplier misses it by 0.99 of its size: the operation's laws can't tell a step from a turn laid on top
+D5 complex rung: composing with (i - 1)/k turns every slope by i (gap 1e-15), while i(a∘b) vs (ia)∘(ib) differ by up to 15.1:
+   a turn moves a value along the operation; it isn't a symmetry of it
+D6 side by side: (a, 0) ∘ (0, b) = (a, b) for every dial k (largest gap 0e+00): the cells can't meet through k·ab
+D7 Re(x·y) fitted by a straight line in (1, x1, x2, y1, y2): misses 1.00 of it; by the four products xi·yj: misses 7e-16
+D8 the meeting x·y alone reads rank 2 of the 4 products; with x·ȳ (B's clock turned the other way) rank 4:
+   unsynced clocks need the full 4 = C ⊗_R C (axiom 7's real tensor product); once sync agrees the turning direction,
+   x·y alone is the record, rank 2 = C ⊗_C C, the complex pair 4.4.29.32 W3 lands on
+D9 log view: ln(1 + k(a∘b)) = ln(1 + ka) + ln(1 + kb) (gap 9e-15): in logs the meeting is a plain sum, so side by
+   side is enough there. Which way records add (logs or slopes) decides between the direct sum and the product.
+D10 order gap on random 3×3 maps: a∘b − b∘a = k·(ab − ba) (gap 4e-15). The operation adds nothing to the
+   commutator but the dial: order matters for the operation exactly where it matters for the values
+D11 line maps x -> (1 + k·a)x + a: one dial commutes (gap 4e-15, all fix -1/k); dials k and j differ in order
+   by the same shift (k - j)·a·b at every x (gap 4e-15). A shift has slope 1: on a line, order never turns
+D12 two stretches (symmetric maps) in opposite orders differ by c·J in 2D (gap 0e+00) and by an antisymmetric
+   map, a turn generator, in 3D (gap 0e+00). Stretch ×2 along 0° then along 45°: the result hides a turn of
+   19.80°, and the other order turns -19.80°. Same picture as two boosts in different directions
+   (the Thomas-Wigner turn); known as [p, p] ⊂ k in a Cartan decomposition
+D13 trace of ab - ba is 0 for n = 2, 3, 5, 8 (worst 2e-15), so ab - ba = c·1 forces c = 0: [x, p] = iħ·1 needs
+   infinitely many dimensions (Wintner 1947, Wielandt 1949). A mirror turns J into -J: which way the gap turns
+   belongs to a frame
+all 31 checks pass
