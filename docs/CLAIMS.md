@@ -136,7 +136,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C105 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 narrows to one unproven piece: side by side two cells meet only by a plain sum, and since each cell's … | C02, C82 |
 | C106 | theorem | 2 | ready | reframing, bound | The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials … | C02, C104 |
 | C107 | theorem | 1 | ready | reframing, bound | A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round … | C02, C03 |
-| C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once a turn uses the cell's value once: … | C02, C104, C111 |
+| C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial per cell and a clock that comes … | C02, C104, C111 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -310,7 +310,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product follows from the operation and one reading, …   (also uses C04, C82, C105)
         C109 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
         C111 [theorem, reframing, bound] No tear at the wall, C108's one reading, is independent of the operation, no frame or …   (also uses C04, C104, C108)
-        C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once a turn …   (also uses C104, C111)
+        C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial …   (also uses C104, C111)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -815,12 +815,12 @@ No tear at the wall, C108's one reading, is independent of the operation, no fra
 
 ### C112 · theorem · reframing · bound
 
-Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once a turn uses the cell's value once: then it multiplies the slope by values on both sides, on any ring; the reading rules out the split rung's quarter swap, while the cube v∘(v∘v) keeps the operation yet is no step, so 'used once' is needed.
+Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial per cell and a clock that comes home, for values that never wrap: a turn built on one dial is C·(slope)^d, coming home forces d = 1, a multiplication; the reading also rules out the split swap, and the cube, built but never home, is no step.
 
 - **Page:** [4.4.29.32.1.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md) Turns built by the operation: axiom 7's reading gives axiom 6 once a turn uses the value once (write-up ready)
-- **Lean:** `TurnsBuilt.slope_circ`, `TurnsBuilt.once_is_mult`, `TurnsBuilt.place_by_place`, `TurnsBuilt.swap_not_built`, `TurnsBuilt.cube_slope`, `TurnsBuilt.cube_keeps_op`, `TurnsBuilt.cube_not_mult`
+- **Lean:** `TurnsBuilt.slope_circ`, `TurnsBuilt.once_is_mult`, `TurnsBuilt.place_by_place`, `TurnsBuilt.swap_not_built`, `TurnsBuilt.cube_slope`, `TurnsBuilt.cube_keeps_op`, `TurnsBuilt.cube_not_mult`, `TurnsBuilt.Clock.one_dial_form`, `TurnsBuilt.Clock.home_forces_degree_one`, `TurnsBuilt.Clock.subst_deg`, `TurnsBuilt.Clock.ticks_deg`, `TurnsBuilt.Clock.home_turn_is_mult`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: narrows axiom 6 to one plain reading, a turn uses the value once, and shows the operation-only reading of axiom 7 removes the known counterexample; bounds stop at 2). *Hinges on:* Rises if 'a turn uses the value once' follows from the axioms (a turn the same at every size, or a clock ticking by one repeated step), which would take axiom 6's flag off together with axiom 7's reading.
+- **Importance 2 (unifies):** Base 2 (a sharp edge: narrows axiom 6 to one plain reading, a turn uses the value once, and shows the operation-only reading of axiom 7 removes the known counterexample; bounds stop at 2). *Hinges on:* Rises if axiom 7's reading is folded into axiom 1 (nothing is made except by the operation), which with axiom 2's clock would take axiom 6's flag off. Values that wrap round (mod p) escape.
 - **Uses:** C02, C104, C111
 - **Sources and notes:** The lift 1 + k(a∘b) = (1 + ka)(1 + kb) (multiplicative formal group law; Lazard 1955); polynomial maps act place by place on a product of rings, and power maps are endomorphisms of a commutative group (standard). Ours: axiom 6 read as 'built by the operation, value used once', proved to give its form on any ring, with the cube as the witness that 'used once' is needed.
 

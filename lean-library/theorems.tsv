@@ -2403,6 +2403,15 @@ FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.loop_unchanged_by_pr
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.numeraire	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.potential_game	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.shadow_price_is_potential	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.home_forces_degree_one	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.home_turn_is_mult	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.one_dial_form	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.pow_eq_one'	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.pw_add	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.pw_two_ge	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.subst_deg	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.subst_eval	propext
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.ticks_deg	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.cube_keeps_op	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.cube_not_mult	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.cube_slope	propext, Classical.choice, Quot.sound

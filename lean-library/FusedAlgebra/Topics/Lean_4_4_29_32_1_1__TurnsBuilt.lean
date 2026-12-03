@@ -18,6 +18,11 @@
   C. `cube_keeps_op`, `cube_not_mult`: using the value three times, v ∘ (v ∘ v), is built by the operation and carries
      the operation to itself, yet multiplies the slope by no fixed value. So "built by the operation" alone does not
      give axiom 6; it does once a turn uses the value once.
+  D. (namespace TurnsBuilt.Clock) `one_dial_form`, `home_forces_degree_one`, `home_turn_is_mult`: on one dial, whatever the
+     operation builds from the value multiplies a fixed value by a power of the slope, C·(1 + v)^d; if some number of
+     ticks brings every value home, as a clock's must, then d = 1, so the turn uses the value once and is a
+     multiplication 1 + t(v) = c·(1 + v). Integers (values that never wrap round); mod p the map m ↦ m^p comes home
+     too, so wrapping values escape.
 -/
 open Lean.Grind
 namespace TurnsBuilt
@@ -122,3 +127,122 @@ theorem cube_not_mult : ¬ ∃ p q : Int, ∀ v : Int, 1 + cube v = p * (1 + v) 
   omega
 end Power
 end TurnsBuilt
+
+/-! ## D. A clock that comes home uses the value once (round 2) -/
+namespace TurnsBuilt.Clock
+/-- A change built on one dial (dial 1) from the value and any fixed values, the value used any number of times. -/
+inductive T1 where
+  | var : T1
+  | val : Int → T1
+  | op : T1 → T1 → T1
+
+def circ (a b : Int) : Int := a + b + a * b
+def T1.eval (v : Int) : T1 → Int
+  | .var => v
+  | .val c => c
+  | .op s t => circ (s.eval v) (t.eval v)
+def T1.deg : T1 → Nat
+  | .var => 1
+  | .val _ => 0
+  | .op s t => s.deg + t.deg
+def T1.coef : T1 → Int
+  | .var => 1
+  | .val c => 1 + c
+  | .op s t => s.coef * t.coef
+
+def pw (x : Int) : Nat → Int
+  | 0 => 1
+  | n + 1 => pw x n * x
+
+theorem pw_add (x : Int) (a : Nat) : ∀ b, pw x (a + b) = pw x a * pw x b
+  | 0 => by simp only [pw, Nat.add_zero]; grind
+  | b + 1 => by rw [← Nat.add_assoc]; simp only [pw]; rw [pw_add x a b]; grind
+
+/-- On one dial, whatever the operation builds from the value v multiplies a fixed value by a power of v's slope. -/
+theorem one_dial_form (v : Int) : ∀ t : T1, 1 + t.eval v = t.coef * pw (1 + v) t.deg
+  | .var => by simp only [T1.eval, T1.coef, T1.deg, pw]; grind
+  | .val c => by simp only [T1.eval, T1.coef, T1.deg, pw]; grind
+  | .op s t => by
+      have hs := one_dial_form v s
+      have ht := one_dial_form v t
+      simp only [T1.eval, T1.coef, T1.deg, circ, pw_add]
+      have : 1 + (s.eval v + t.eval v + s.eval v * t.eval v) = (1 + s.eval v) * (1 + t.eval v) := by grind
+      rw [this, hs, ht]; grind
+
+theorem pw_two_ge (d : Nat) (hd : 2 ≤ d) : 4 ≤ pw 2 d := by
+  induction d with
+  | zero => omega
+  | succ n ih =>
+    simp only [pw]
+    rcases Nat.lt_or_ge n 2 with h | h
+    · have : n = 1 := by omega
+      subst this; simp only [pw]; omega
+    · have := ih h; omega
+
+/-- A map of slopes m ↦ C·m^d that comes back to every slope (as a clock that comes home must, after its ticks)
+has d = 1 and C = 1. -/
+theorem home_forces_degree_one (C : Int) (d : Nat) (h : ∀ m : Int, C * pw m d = m) : d = 1 ∧ C = 1 := by
+  have h1 := h 1
+  have p1 : ∀ n, pw 1 n = 1 := by intro n; induction n with
+    | zero => rfl
+    | succ n ih => simp only [pw, ih]; grind
+  rw [p1] at h1
+  have hC : C = 1 := by grind
+  subst hC
+  have h2 := h 2
+  have h0 := h 0
+  refine ⟨?_, rfl⟩
+  rcases d with _ | _ | d
+  · simp only [pw] at h2; omega
+  · rfl
+  · have e : pw 2 (d + 2) = 2 := by grind
+    have := pw_two_ge (d + 2) (by omega); omega
+
+/-- The ticks of a clock: n repeats of one built change. -/
+def T1.subst (s : T1) : T1 → T1
+  | .var => s
+  | .val c => .val c
+  | .op a b => .op (s.subst a) (s.subst b)
+
+theorem subst_eval (s : T1) (v : Int) : ∀ t : T1, (s.subst t).eval v = t.eval (s.eval v)
+  | .var => rfl
+  | .val _ => rfl
+  | .op a b => by simp only [T1.subst, T1.eval, subst_eval s v a, subst_eval s v b]
+
+def T1.ticks (t : T1) : Nat → T1
+  | 0 => .var
+  | n + 1 => t.subst (t.ticks n)
+
+theorem subst_deg (s : T1) : ∀ t : T1, (s.subst t).deg = t.deg * s.deg
+  | .var => by simp only [T1.subst, T1.deg]; omega
+  | .val _ => by simp only [T1.subst, T1.deg]; omega
+  | .op a b => by simp only [T1.subst, T1.deg, subst_deg s a, subst_deg s b, Nat.add_mul]
+
+theorem ticks_deg (t : T1) : ∀ n, (t.ticks n).deg = t.deg ^ n
+  | 0 => rfl
+  | n + 1 => by simp only [T1.ticks, subst_deg, ticks_deg t n, Nat.pow_succ]
+
+theorem pow_eq_one' (a n : Nat) (hn : 1 ≤ n) (h : a ^ n = 1) : a = 1 := by
+  rcases Nat.lt_or_ge a 2 with ha | ha
+  · rcases (by omega : a = 0 ∨ a = 1) with h0 | h1
+    · subst h0; rw [Nat.zero_pow (by omega)] at h; omega
+    · exact h1
+  · have : 2 ^ n ≤ a ^ n := Nat.pow_le_pow_left ha n
+    have : 2 ≤ 2 ^ n := by
+      have := Nat.pow_le_pow_right (by omega : 1 ≤ 2) hn; simpa using this
+    omega
+
+/-- **A turn built on one dial that comes home after some ticks uses the value once**, so it multiplies the slope by
+a fixed value: 1 + t(v) = c·(1 + v). (The operation on one dial, values that never wrap round.) -/
+theorem home_turn_is_mult (t : T1) (n : Nat) (hn : 1 ≤ n)
+    (home : ∀ v, (t.ticks n).eval v = v) : t.deg = 1 ∧ ∀ v, 1 + t.eval v = t.coef * (1 + v) := by
+  have h := home_forces_degree_one (t.ticks n).coef (t.ticks n).deg (fun m => by
+    have := one_dial_form (m - 1) (t.ticks n)
+    rw [home] at this
+    have e : 1 + (m - 1) = m := by grind
+    rw [e] at this; exact this.symm)
+  rw [ticks_deg] at h
+  have hd := pow_eq_one' _ _ hn h.1
+  refine ⟨hd, fun v => ?_⟩
+  rw [one_dial_form v t, hd]; simp only [pw]; grind
+end TurnsBuilt.Clock

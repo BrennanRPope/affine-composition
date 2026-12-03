@@ -226,7 +226,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   C111); no tear at the wall, frames, charts, the append-only log and a log on one dial were tried and don't supply it.
   Axiom 6's, Dec 3: the same reading gives it once a turn uses the cell's value once (then a turn multiplies the slope
   by values on both sides, on any ring; 4.4.29.32.1.1, C112); the reading removes the split rung's quarter swap, but
-  the cube v ∘ (v ∘ v) keeps the operation and is no step, so "used once" is still a reading.
+  the cube v ∘ (v ∘ v) keeps the operation and is no step. Round 2 (22:08): "used once" follows if a turn is a clock's
+  tick that comes home, on one dial, for values that never wrap (C112, Lean); the cube's ticks never come home.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).

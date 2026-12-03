@@ -13,4 +13,11 @@ C. The cube keeps the operation but is no step
         2001 points on [-5, 5]
   PASS: it triples a slope's angle, so (1 + cube v)/(1 + v) is not fixed
         ratios 0.825+0.565j, 0.170+0.985j
+D. Round 2: ticks of a one-dial change come home only when it uses the value once
+  PASS: a flip (value used once) comes home after two ticks
+        50 values
+  PASS: the cube's ticks give powers 3, 9, 27 and don't come home
+        slope 2 after three ticks: 1.342e+08
+  PASS: mod 7 the power m -> m^7 is the identity (wrapping values escape)
+        m = 0..6
 ALL PASS

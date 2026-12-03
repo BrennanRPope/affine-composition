@@ -6,7 +6,10 @@
 > picture". At 20:53: "if we've identified something as central and not proven, I think we can just keep working on it
 > until we run into an answer." At 21:23, on axiom 7's note: "Just pick one, and I will be happy with it."
 
-**Result. Not on its own, but nearly. Axiom 7's reading, "made only by the operation itself", applied to a cell's own
+**Round 2 (Dec 3, 22:08): a clock's turn that comes home uses the value once (Lean), so axiom 6 follows from axiom 7's
+reading, a clock that comes home and one dial per cell, for values that never wrap round.**
+
+**Result (round 1). Not on its own, but nearly. Axiom 7's reading, "made only by the operation itself", applied to a cell's own
 value gives axiom 6 exactly when a turn uses the value once: then, in Lean and for any ring, the turn multiplies the
 value's slope by values on the left and right. The reading also rules out the one known counterexample (the split
 rung's quarter swap). What it doesn't rule out is using the value several times: the cube v ∘ (v ∘ v) is built by the
@@ -38,6 +41,17 @@ Does the same reading, applied to the value itself, give axiom 6?
    real line it is one to one (checks.py), yet no fixed values L, R give (1 + v)³ = L·(1 + v)·R. On complex values it
    triples a slope's angle instead of adding a fixed one. So the reading "built by the operation", taken as is, allows
    power maps, and these are not multiplications.
+4. **Round 2: a clock that comes home uses the value once** (`one_dial_form`, `home_forces_degree_one`,
+   `home_turn_is_mult`; Dec 3, 22:08, on the standing direction to keep going). On one dial, whatever the operation
+   builds from the value, using it any number of times, comes out as a fixed value times a power of the slope:
+   1 + T(v) = C·(1 + v)^d. A clock's tick, repeated, comes back home. If some number of ticks brings every value home,
+   then C·m^(d^n) = m for every slope m, so d = 1: the tick uses the value once and multiplies the slope by a fixed
+   value. The cube fails exactly here: its ticks give powers 3, 9, 27 and never come home. This needs values that never
+   wrap round: on integers mod p the map m ↦ m^p is the identity, so a power can come home there.
+
+So "used once" is no longer a separate reading: **axiom 6 follows from axiom 7's reading, a clock that comes home and
+one dial per cell**, for values that never wrap round (Lean, commuting values; the version where order matters is
+round 1's, with "used once" assumed).
 
 ## What it means
 

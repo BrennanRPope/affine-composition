@@ -53,4 +53,18 @@ ratio = (1 + cube(s - 1)) / s
 check("it triples a slope's angle, so (1 + cube v)/(1 + v) is not fixed", not np.isclose(ratio[0], ratio[1]),
       f"ratios {ratio[0]:.3f}, {ratio[1]:.3f}")
 
+print("D. Round 2: ticks of a one-dial change come home only when it uses the value once")
+v = np.linspace(-0.9, 3, 50)
+flip = lambda x: -(1 + x) - 1                       # slope times -1, value used once
+tick2 = flip(flip(v))
+check("a flip (value used once) comes home after two ticks", np.allclose(tick2, v), "50 values")
+cubed = v.copy()
+for _ in range(3):
+    cubed = (1 + cubed) ** 3 - 1
+check("the cube's ticks give powers 3, 9, 27 and don't come home", not np.allclose(cubed, v),
+      f"slope 2 after three ticks: {(2.0) ** 27:.3e}")
+p = 7
+check("mod 7 the power m -> m^7 is the identity (wrapping values escape)", all(pow(m, p, p) == m % p for m in range(p)),
+      "m = 0..6")
+
 print("ALL PASS" if ok_all else "SOME FAILED")
