@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 58 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 63 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 62 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 67 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 33 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
-| **checked result** | 65 | checked by a runnable script (numeric or exact), not proved | evidence checked |
+| **theorem** | 36 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **checked result** | 66 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 15 known, 73 known results read through the operation, 8 not found in print, 6 unsure. 51 are bounds. Write-ups: 98 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 15 known, 77 known results read through the operation, 8 not found in print, 6 unsure. 55 are bounds. Write-ups: 102 ready, 4 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -130,6 +130,9 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C36 | theorem | 2 | ready | reframing | Counting the down-sets of a causal set with weights, pieces side by side multiply and two points of weights k·a and … | C01 |
 | C55 | theorem | 1 | ready | reframing | A writer of the operation's log hides its order and cost: an event's seed composed with the values just below it is … | C01, C04, C27 |
 | C102 | theorem | 2 | ready | reframing, bound, **forced fit** | With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last two entries fix the whole past for any … | C27, C29 |
+| C104 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, which are the multiplications by … | C02, C82 |
+| C105 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a plain sum, and since each cell's … | C02, C82 |
+| C106 | theorem | 2 | ready | reframing, bound | The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials … | C02, C104 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -176,6 +179,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C97 | checked result | 2 | ready | reframing, bound, **forced fit** | In full 3D the three-coil crowd makes no colour string: pulling a red strand out of its bunch costs about in step with … | C94 |
 | C100 | checked result | 2 | ready | reframing, bound, **forced fit** | On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom 5), no travelling bump keeps … | C03, C69, C75, C99 |
 | C101 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5's momentum it collapses at about light … | C03, C75, C78, C100 |
+| C103 | checked result | 2 | ready | reframing, bound, **forced fit** | On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom 5's momentum it collapses at … | C03, C75, C100, C101 |
 | C74 | checked result | 2 | draft | known, **forced fit** | With rulers composing like clocks at every order, the lift makes gravity's whole jet the exponential metric, equal to … | C02, C69 |
 | C25 | open | 3 | ready | unsure | Hypothesis: the universe is an append-only log of steps of the operation, so information is never lost away from the … | C04, C05, C27, C28, C29 |
 | C26 | open | 3 | ready | unsure | Open: shifting a non-spinning black hole's source along its axis by i·a (the Newman–Janis shift) gives Kerr in the … | C12 |
@@ -239,6 +243,7 @@ A forced fit (Brennan, Dec 1, 2026: "we're just trying to see how things fit, no
 | C100 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a wave travel. Against: a soliton on one row. Where it broke: even with the patch, every bump spreads or tears; the stiffening cost and the shared clock that do give solitons are borrowed. |
 | C101 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; only the borrowed Gross–Pitaevskii net, with cells of changing size, holds one. |
 | C102 | theorem | Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms. |
+| C103 | checked result | Tuned: flagged axiom 5 at x = 2 (no loss) for the momentum runs. Against: a lasting knotted wave. Where it broke: with the patch the knot collapses at light speed and breaks up; without it it shrinks and passes through itself; the borrowed Gross–Pitaevskii net keeps the line but unties the knot. |
 
 ## How to review a row
 
@@ -290,6 +295,9 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C74 [checked result, known, write-up draft] With rulers composing like clocks at every order, the lift makes gravity's whole jet the …   (also uses C69)
             C77 [checked result, new, bound] With the exponential clock (retired Dec 2, 2026; C79, C80) a record is held, not …
             C79 [checked result, new, bound] The flagged exponential clock and rulers, spun with a borrowed Newman–Janis recipe, ring …
+        C104 [theorem, reframing, bound] Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, …   (also uses C82)
+        C105 [theorem, reframing, bound] Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a …   (also uses C82)
+        C106 [theorem, reframing, bound] The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's …   (also uses C104)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -300,6 +308,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
                 C99 [checked result, reframing, bound] Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 …   (also uses C78, C82)
         C100 [checked result, reframing, bound] On one row of the clock net (own clocks, sync at cost 1 − cos, motion from flagged axiom …   (also uses C69, C75, C99)
         C101 [checked result, reframing, bound] On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5's …   (also uses C75, C78, C100)
+        C103 [checked result, reframing, bound] On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom …   (also uses C75, C100, C101)
     C04 [theorem, known] Over a field with k ≠ 0, the wall −1/k absorbs everything (a ∘ₖ (−1/k) = −1/k); at k = 1 …   (also uses C02)
         C12 [theorem, reframing] In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) …   (also uses C10)
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
@@ -722,6 +731,39 @@ With flagged axiom 5's write next = cur + μ(cur − prev) + pull(cur), the last
 - **Forced fit:** Tuned: flagged axiom 5 at x = 2, chosen for other results (C78, 4.4.29.23, 4.4.29.25), not derived, so every use is a forced fit. Against: C25's three parts. Where it broke: the arrow; reading back is the same write with dial 1/μ, so which side is the future stays one bit outside the axioms.
 - **Uses:** C27, C29
 - **Sources and notes:** Verlet 1967 and Hairer, Lubich and Wanner 2006 (reversible two-step updates); Andrey 1985, Evans and Morriss 1990, Gallavotti and Cohen 1995 (phase-space contraction is entropy production); Peres 1984 (Loschmidt echo). Ours: reading axiom 5 as making C25's information half follow, and naming C25's arrow as the memory dial's side of 1. Checked: 32 clocks with the sine sync pull, ln|det| = 32 ln μ per step; a lossless scrambled net is hard to read back but the same both ways.
+
+### C104 · theorem · reframing · bound
+
+Flagged axiom 6 is exactly closure (a cell changes only by the operation's own steps, which are the multiplications by slopes on either side); the split rung keeps every law yet has a quarter turn that is no step, so the laws don't imply closure, and under closure no rung where sums of squares vanish only trivially can turn.
+
+- **Page:** [4.4.29.32.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md) Deriving axioms 6 and 7: axiom 6 is exactly closure (a cell changes only by the operation's own steps), which the laws don't imply (split-rung no-go) and under which reals can't turn; axiom 7 follows from meetings through k·ab, unshared turning directions and records that add slopes, the last borrowed (write-up ready)
+- **Lean:** `ReadingsFromCore.right_mult_is_step`, `ReadingsFromCore.left_mult_is_step`, `ReadingsFromCore.quarter_needs_value`, `ReadingsFromCore.dial_on_rung`, `ReadingsFromCore.no_quarter_on_line`, `ReadingsFromCore.no_four_clock`, `ReadingsFromCore.no_three_clock`, `ReadingsFromCore.split_turn_not_step`, `ReadingsFromCore.i_step_turns`, `ReadingsFromCore.turn_not_symmetry`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: axiom 6 reduces to one reading, closure, and a no-go shows the operation's laws can't supply it; bounds stop at 2). *Hinges on:* Rises if Brennan reads 'built on one operation' as closure, which would take axiom 6's flag off and with it part of what C82, C98 and the 2√2 cap borrow.
+- **Uses:** C02, C82
+- **Sources and notes:** Perlis 1942, Jacobson 1945 (the circle operation's group); Artin and Schreier 1927 (formally real fields have no square root of −1 and only ±1 as roots of unity). Ours: axiom 6 read as closure under the operation's own steps, a countermodel showing the laws don't give it, and reals failing at one cell under it.
+
+### C105 · theorem · reframing · bound
+
+Flagged axiom 7 narrows to one borrowed piece: side by side two cells meet only by a plain sum, and since each cell's clock has its own turning direction (axiom 2) a linear record of a meeting must hold x·y and x·ȳ, giving all four products, C ⊗ C over the reals; only linearity in slopes (records add slopes, not logs) stays borrowed.
+
+- **Page:** [4.4.29.32.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md) Deriving axioms 6 and 7: axiom 6 is exactly closure (a cell changes only by the operation's own steps), which the laws don't imply (split-rung no-go) and under which reals can't turn; axiom 7 follows from meetings through k·ab, unshared turning directions and records that add slopes, the last borrowed (write-up ready)
+- **Lean:** `ReadingsFromCore.side_by_side_flat`, `ReadingsFromCore.meeting_not_side_by_side`, `ReadingsFromCore.flip_swaps_meetings`, `ReadingsFromCore.products_from_two_meetings`, `ReadingsFromCore.one_meeting_misses`, `ReadingsFromCore.products_independent`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: axiom 7's product and its 'real' come from axioms 1 and 2, leaving one named borrowed piece, linearity in slopes; bounds stop at 2). *Hinges on:* Rises if linearity in slopes (superposition) is derived from the log, which would take axiom 7's flag off.
+- **Uses:** C02, C82
+- **Sources and notes:** The tensor product's universal property; the exponential law turning direct sums into tensor products (Guichardet 1972); Stueckelberg 1960, Hardy 2001, Masanes and Müller 2011 (complex quantum theory and composites). Ours: axiom 7's 'real' read as axiom 2's unshared turning direction, the orientation swap forcing C ⊗ C over ℝ for one complex value per cell, and the log-or-slope fork naming linearity in slopes as the borrowed piece.
+
+### C106 · theorem · reframing · bound
+
+The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials differ in order by the shift (k − j)·a·b, and two stretches differ by c·J with J·J = −1, but c varies, a mirror turns J into −J, and a commutator's trace is 0.
+
+- **Page:** [4.4.29.32.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md) Deriving axioms 6 and 7: axiom 6 is exactly closure (a cell changes only by the operation's own steps), which the laws don't imply (split-rung no-go) and under which reals can't turn; axiom 7 follows from meetings through k·ab, unshared turning directions and records that add slopes, the last borrowed (write-up ready)
+- **Lean:** `ReadingsFromCore.circ_order_gap`, `ReadingsFromCore.same_dial_fixed`, `ReadingsFromCore.same_dial_commute`, `ReadingsFromCore.cross_dial_gap`, `ReadingsFromCore.stretch_commutator_is_turn`, `ReadingsFromCore.J_sq`, `ReadingsFromCore.circ_stretch_gap`, `ReadingsFromCore.commutator_trace_zero`, `ReadingsFromCore.no_scalar_commutator`, `ReadingsFromCore.commutes_with_J`, `ReadingsFromCore.mirror_flips_turn`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: order-mattering in the operation makes a turn only between stretch-valued cells, one turn per pair and flipped by a mirror, so the commutator alone can't supply axiom 6's shared i; bounds stop at 2). *Hinges on:* Rises if turns at a cell are shown to be the order gap of the operation's own boosts in different directions (Thomas-Wigner), which would read axiom 6's turn as a consequence.
+- **Uses:** C02, C104
+- **Sources and notes:** [symmetric, symmetric] ⊂ antisymmetric ([p, p] ⊂ k in a Cartan decomposition); the Thomas-Wigner turn (Thomas 1926, Wigner 1939); no finite-dimensional [x, p] = c·1 (Wintner 1947, Wielandt 1949); Stueckelberg 1960 on a shared i. Ours: the operation's order gap as k times the values' commutator, the shift (k − j)·a·b between dials, k·c·J between stretch-valued cells, and the frame-dependence of its turn read through axiom 2.
 
 ### C71 · theorem · known · bound
 
@@ -1378,6 +1420,17 @@ On the 3D clock net, every ring of kept turn shrinks away: with flagged axiom 5'
 - **Forced fit:** Tuned: flagged axiom 5 at x = 2 (no loss), the only way the axioms let a ring travel. Against: a lasting smoke ring. Where it broke: with the patch the ring collapses at light speed and a push can't carry it; only the borrowed Gross–Pitaevskii net, with cells of changing size, holds one.
 - **Uses:** C03, C75, C78, C100
 - **Sources and notes:** Curve-shortening flow; Nambu–Goto loops (Kibble 1976; Vilenkin and Shellard 1994); Kelvin 1867, Roberts and Grant 1971 and Jones and Roberts 1982 (superfluid vortex rings); Lobb, Abraham and Tinkham 1983 (lattice vortex barrier); Derrick 1964. Ours: the axioms' own 3D net tested for a lasting ring, and the reading of what it lacks.
+
+### C103 · checked result · reframing · bound
+
+On the 3D clock net a trefoil of kept turn shrinks away like a ring: with flagged axiom 5's momentum it collapses at about light speed and breaks up, with plain sync it shrinks by curvature as one loop and so passes through itself at no cost; knotting a single line of turn adds nothing, and a protected knot needs two values per cell and a size.
+
+- **Page:** [4.4.29.36.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/4_4_29_36_1__trefoil/README.md) A knotted wave on the clock net: a trefoil of kept turn shrinks away like the ring under both motions, passing through itself at no cost; knotting one line of turn adds nothing, and the borrowed fluid net keeps the line but unties the knot (write-up ready)
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/4_4_29_36_1__trefoil/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_36__vortex-ring/4_4_29_36_1__trefoil/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: a knot of one line of turn doesn't last on the axioms' net under either motion, which rules out the simplest knotted-wave particle and points to two values per cell and a size; bounds stop at 2). *Hinges on:* Would matter more if the axioms gave two values per cell with a size-setting term, and a knot of that pair then lasted.
+- **Forced fit:** Tuned: flagged axiom 5 at x = 2 (no loss) for the momentum runs. Against: a lasting knotted wave. Where it broke: with the patch the knot collapses at light speed and breaks up; without it it shrinks and passes through itself; the borrowed Gross–Pitaevskii net keeps the line but unties the knot.
+- **Uses:** C03, C75, C100, C101
+- **Sources and notes:** Milnor 1968 and Dennis et al. 2010 (knotted fields from u² − v³); Kleckner and Irvine 2013, Proment, Onorato and Barenghi 2012, Kleckner, Kauffman and Irvine 2016 (knotted vortices untie by reconnection); Faddeev and Niemi 1997; Derrick 1964. Ours: the axioms' own 3D net tested for a lasting knot of turn, and the reading that knotting one line adds nothing.
 
 ### C72 · checked result · reframing
 
