@@ -1852,6 +1852,29 @@ FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.settin
 FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.settledness_is_thread	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.trade_det	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_3_3_3_2__ThreadsFromProducts	ThreadsFromProducts.trade_up_down	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.S_shift	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.S_sub	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.S_zero_of	
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.absorbing_unique	
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.chart_swaps_walls	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.det_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.pieces_vanish	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.polynomial_adds	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.polynomial_is_linear_piece	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.pw_add	propext
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.pw_comm	propext
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.scale_of_mul	
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.smul_mul_smul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_carries	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_injective	
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_jump	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_not_additive	
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_number	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_scale	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.tear_wall	propext
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.units_move_wall	
+FusedAlgebra.Topics.Lean_3_3_3_3_1__AlgebraicJoint	AlgebraicJoint.wall_to_wall	
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.add_shuffle	
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.additive_of_flat_dial	
 FusedAlgebra.Topics.Lean_3_3_3_3__ProductForced	ProductForced.additive_of_units	

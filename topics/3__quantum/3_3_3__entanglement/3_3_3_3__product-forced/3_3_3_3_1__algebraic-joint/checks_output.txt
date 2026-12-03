@@ -1,0 +1,23 @@
+A. The real tear map: everything but adding and smoothness holds
+  PASS: the twisted copy multiplies (200 random real pairs)
+        largest error 0.0e+00
+  PASS: numbers stay numbers: t goes to t
+        t = [-3.0, -0.5, 0.7, 2.0]
+  PASS: it doesn't add: I and diag(1, -1)
+        |P(I + F) - P(I) - P(F)| = 2.0
+  PASS: the tear: copies of diag(1, e) and diag(1, -e) differ by 2 however small e
+        e = [0.1, 0.0001, 1e-08, 1e-12]: jumps [2.0, 2.0, 2.0, 2.0]
+
+B. The complex impostor under the second chart and up to scale
+  PASS: it multiplies (200 random complex pairs)
+        largest error 5.0e-14
+  PASS: the second chart y = 1/m sees the same map: M(1/m) = 1/M(m)
+        largest error 8.9e-15; so it tears at both walls, m = 0 and m = infinity, the same way
+  PASS: up to scale (any frame or units) the copy near the wall still depends on the direction of approach
+        distance between the classes for phase 0 and phase pi/2 at t = 0.1, 1e-4, 1e-8: [0.707, 0.707, 0.707]; the product's copy m ⊕ m gives 0 at every t
+
+C. Units move the wall's value, not its slope
+  PASS: the wall's value is -1/k, its slope 1 + k·(-1/k) is 0 on every dial
+        k = [0.5, 1.0, 2.0, -3.0]: values [-2.0, -1.0, -0.5, 0.3333333333333333]
+
+ALL PASS

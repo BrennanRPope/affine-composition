@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 23 at 1 (restates), 64 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 69 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 23 at 1 (restates), 65 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 70 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 37 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 38 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 67 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 16 known, 78 known results read through the operation, 8 not found in print, 6 unsure. 56 are bounds. Write-ups: 103 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 16 known, 79 known results read through the operation, 8 not found in print, 6 unsure. 57 are bounds. Write-ups: 104 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -106,6 +106,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 
 | Id | Rung | Importance | Write-up | Novelty | Claim | Uses |
 |---|---|---|---|---|---|---|
+| C110 | theorem | 2 | ready | reframing, bound | No tear at the wall, C108's one reading, is independent of the operation (P(m) = (m, sign(det m)·m) multiplies, keeps … | C02, C04, C104, C108 |
 | C71 | theorem | 2 | draft | known, bound | With only the axioms as they stand (local frames, neighbour sync, anything shared fixed when a pair splits), Bell's … | – |
 | C15 | checked result | 2 | ready | reframing | One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk … | C02 |
 | C95 | checked result | 2 | ready | reframing, bound | Given that meetings leave threads that outlive them (axiom 4), any share of threads that sync ends 3D at large scales … | C73, C82, C93 |
@@ -302,6 +303,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C106 [theorem, reframing, bound] The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's …   (also uses C104)
         C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product follows from the operation and one reading, …   (also uses C04, C82, C105)
         C109 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
+        C110 [theorem, reframing, bound] No tear at the wall, C108's one reading, is independent of the operation (P(m) = (m, …   (also uses C04, C104, C108)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -779,6 +781,17 @@ Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a
 - **Importance 2 (unifies):** Base 2: Fourier, Mellin, Dirichlet characters and the quantum Fourier transform as one construction read on the slope 1 + k·a; all known, and one step of the lift. *Hinges on:* Would move only if the waves explain something the operation wasn't built for; imaginary dials giving Fourier series on rotations (C45) is untested.
 - **Uses:** C02, C40
 - **Sources and notes:** Mellin 1896; Fourier analysis on locally compact abelian groups (Weil 1940); Dirichlet characters (1837); primitive roots (Gauss 1801); Shor 1994 (quantum Fourier transform and the discrete log). Lean proves the waves, the even weighting and the convolution rule for weighted points, and the cycles mod 7 and 13; the integral transform, the Mellin identity, the k → 0 limit and every prime below 60 are checked numerically. Reading the quantum form as amplitudes rests on flagged axioms 6 and 7 (partly unproven).
+
+### C110 · theorem · reframing · bound
+
+No tear at the wall, C108's one reading, is independent of the operation (P(m) = (m, sign(det m)·m) multiplies, keeps numbers and values, tears and doesn't add), no frame or chart moves the wall, and the reading that the joint is built by adding and multiplying replaces it: then the placement adds, at any degree and cell size.
+
+- **Page:** [3.3.3.3.1-O](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md) No tear at the wall in pure algebra: independent of the operation, untouched by frames and charts, replaced by 'the joint is built by adding and multiplying' (write-up ready)
+- **Lean:** `AlgebraicJoint.tear_mul`, `AlgebraicJoint.tear_carries`, `AlgebraicJoint.tear_number`, `AlgebraicJoint.tear_injective`, `AlgebraicJoint.tear_scale`, `AlgebraicJoint.tear_wall`, `AlgebraicJoint.tear_not_additive`, `AlgebraicJoint.tear_jump`, `AlgebraicJoint.scale_of_mul`, `AlgebraicJoint.pieces_vanish`, `AlgebraicJoint.polynomial_is_linear_piece`, `AlgebraicJoint.polynomial_adds`, `AlgebraicJoint.wall_to_wall`, `AlgebraicJoint.absorbing_unique`, `AlgebraicJoint.units_move_wall`, `AlgebraicJoint.chart_swaps_walls`
+- **Checks:** [`topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/checks.py`](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: the tensor product's last reading is shown independent of the operation, frames and charts are ruled out as routes, and it is swapped for an algebraic reading whose consequence, adding, is proved in Lean for every finite cell; bounds stop at 2). *Hinges on:* Rises if 'built on one operation' is read as 'nothing acts except by adding and multiplying', which would derive both this reading and axiom 6's closure (C104) and take axiom 7's flag off.
+- **Uses:** C02, C04, C104, C108
+- **Sources and notes:** The projective line's two charts (standard); absorbing elements unique and kept by onto homomorphisms (standard semigroup theory); continuity is chart-independent; a polynomial map homogeneous of degree one is linear (split by degree, Vandermonde); multiplicative maps of matrices (Jodeit and Lam 1969). Ours: the sign-of-determinant placement as a Lean witness that no tear is independent, the second chart read as the operation's inverse, and the joint read as built only by the operation's own moves, with its consequence proved for every degree and cell size.
 
 ### C71 · theorem · known · bound
 

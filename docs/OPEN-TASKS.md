@@ -55,7 +55,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
 - **C108** waits on **C82**: For finite cells, flagged axiom 7's product follows from the operation and one reading, that a cell's copy in the joint passes smoothly through the wall (the axioms alone leave a map that doesn't halve), with no order between cells from each cell's own frame, the wall ruling out the side-by-side joint and sync picking the complex half.
 
-## 3. Open pages: 263 pages with a named gap
+## 3. Open pages: 264 pages with a named gap
 
 Each page marked O on the [tree](TREE.md) says what is missing near its top. Anyone may pick one up.
 
@@ -125,7 +125,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 
 </details>
 
-<details><summary>Branch 3: 27 open pages</summary>
+<details><summary>Branch 3: 28 open pages</summary>
 
 - [3.1.10](../topics/3__quantum/3_1__why-i/3_1_10__bridge-paper/README.md) Why quantum needs i, and a small bridge toward gravity (Nov 28, 2026)
 - [3.1.11](../topics/3__quantum/3_1__why-i/3_1_11__unimodular/README.md) Unimodular gravity and why quantum needs i (Nov 28, 2026)
@@ -150,6 +150,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [3.3.2](../topics/3__quantum/3_3_2__probability-entanglement/README.md) Is probability entanglement? Time, small loops, the helix, and our union rule
 - [3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md) Why long threads can't sync: axiom 4's no-sync part follows from its thread part plus 3D space and one light cone
 - [3.3.3.2](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md) Why meetings leave threads and reading one end settles both: axiom 4's last two parts from axioms 6 and 7
+- [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md) No tear at the wall in pure algebra: independent of the operation, untouched by frames and charts, replaced by 'the joint is built by adding and multiplying'
 - [3.4.1](../topics/3__quantum/3_4_1__quantum-to-classical/README.md) How quantum paths add up to everyday laws, and path sums as database aggregates
 - [3.4.2](../topics/3__quantum/3_4_2__quantum-action/README.md) Quantum action: what action really is, seen through our shapes, dials and swap rule
 - [3.4.2.1](../topics/3__quantum/3_4_2__quantum-action/3_4_2_1__cut-independence/README.md) Cut-independence from the swap rule's q weights (Nov 26 2026)

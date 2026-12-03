@@ -11,6 +11,12 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 3, 2026
 
+**Two coordinate systems, each vortex its own, and picking a frame might remove the wall (20:44 to 20:48).** "this was one we solved partially with having 2 coordinate systems"; "each vortices would have its own coordinate system, and then there's not like a global one"; yes to testing whether a frame change moves the wall.
+- *Context:* the tensor product had just become a core result resting on one reading, no tear at the wall, and he was asked how that wall might be handled. The earlier two-chart work is 2.1.1's toric charts (my identification; he didn't name the page).
+- *Tried:* [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md): the second chart, local charts agreeing on overlaps, frame changes and units, each against the impostor that tears at the wall.
+- *Came out:* **a miss as a route, a hit as a reason.** The second chart is the operation's own inverse, and it is why the operation needs more than one chart (inverting the wall adds a point at infinity, a loop no single chart covers). But no chart or frame moves or removes the wall (Lean: every operation-respecting frame keeps the one absorbing element), and the impostor tears in every chart. What closed the gap instead was algebra: the joint built by adding and multiplying.
+- *Known:* the two charts of the projective line, unique absorbing elements, and chart-independence of continuity are all known; the use against the impostor is ours.
+
 **The Fourier transform belongs in the theory, because it's about shape and perspective (about 05:26; yes 07:29, quantum section 07:31).** "it's something fairly universal like this, we should and it's about shape and the view of things and perspectives. I definitely wanna include it."; "Yes a derived page makes sense"; "Add the section".
 - *Context:* on a voice call an assistant told him the lift 1 + k(a ∘ₖ b) = (1 + ka)(1 + kb) makes a log turn the operation into adding, so its Fourier transform should be the Mellin transform. He asked whether the repo already had it. It didn't: "Fourier" appeared only as a borrowed tool.
 - *Tried:* [7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md): waves read on the slope 1 + k·a, the even weighting, the convolution rule (Lean), the Mellin identity and the k → 0 limit (checked), and the finite cousin mod a prime with its quantum form.
