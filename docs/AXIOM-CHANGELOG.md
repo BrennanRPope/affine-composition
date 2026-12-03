@@ -15,6 +15,22 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 23:57 · reading swapped, still flagged: axiom 5 now rests on "every motion is set by the pull"
+
+- **Why:** asked whether axiom 5's note should rest on "every motion of a frame is set by the pull" instead of "the
+  update reads as few past entries as it can", Brennan: "Swap it" (23:57). Earlier the same evening, on axiom 6's
+  wording: "Please use the plainest and most precise way to say it since it is a core axiom" (22:17).
+- **Fixed:** "fewest entries" was a bare choice of number. The new reading says why two: with no time direction, three
+  entries always allow a motion the pull doesn't set, a value that stays put or flips each tick (C113, Lean), and more
+  entries add more such motions (standard linear algebra); two entries with μ = 1 have none.
+- **Broke or put at risk:** the flag stays: the reading is a choice. Windows past three rest on linear algebra, not
+  Lean, and only linear rules are covered. Lossy runs (μ < 1), including the small loss that got particles moving
+  (6.2.9.3.1) and the annealing runs (C78), still carry a time direction; a lossless update never settles.
+- **Pages and claims:** AXIOMS.md (axiom 5 note), docs/axioms/axioms_map.py and its picture, 6.2.9.3.1.1 (C113).
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-03 22:18 · reading swapped, still flagged: axiom 6 now rests on "a turn has finite order"
 
 - **Why:** asked whether axiom 6's note should rest on a clock's turn coming home instead of "uses the value once",

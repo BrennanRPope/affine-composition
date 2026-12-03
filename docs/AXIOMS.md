@@ -79,11 +79,13 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   own: the momentum test still freezes once motion fades (C78). Chosen because the results needed it, not derived, so
   every use is a forced fit ([6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md)).
   What x = 3 or more would add is open and untested (section 5).
-  *Now rests on one reading (Dec 3, 22:05, Brennan: "Yes, reword them"):* **the update reads as few past entries as it
-  can.** With no time direction (C35, Lean), one entry can't hold a sync pull (only no pull or a flip) and two entries
-  can only with no loss, μ = 1; so with the reading, x = 2 exactly and μ = 1 ([6.2.9.3.1.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md),
-  C113, Lean). Still flagged: "fewest entries" is a choice. The cost: lossy runs (μ < 1) carry a time direction, and
-  a lossless update rings and never settles.
+  *Now rests on one reading (Dec 3, 23:57, Brennan: "Swap it"):* **every motion a frame's update allows is set by the
+  pull.** With no time direction (C35, Lean): one entry can't hold a pull at all (only no pull or a flip); two entries
+  can, only with no loss, μ = 1, and then every motion is set by the pull; three entries always allow a motion the pull
+  doesn't set, a value that stays put or flips each tick ([6.2.9.3.1.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md), C113, Lean); more entries
+  add more such motions (standard linear algebra, not Lean). So x = 2 exactly and μ = 1. Still flagged: the reading is a
+  choice. The cost: lossy runs (μ < 1) carry a time direction, and a lossless update rings and never settles. Replaces
+  22:05's "the update reads as few past entries as it can", which this now gives.
 - **Axiom 6, turns at a cell are multiplications by its values (flagged: a patch, unproven until derived).** Added
   Dec 2, 2026, 05:48, on Brennan's word, replacing the earlier axiom 6 ("values are complex", 05:24 to 05:48). His
   words: "remove the axiom of use complex numbers because it doesn't really read like an axiom, and then put in place
