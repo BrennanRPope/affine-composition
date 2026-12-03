@@ -162,3 +162,48 @@ fig3.suptitle("3.3.3.3, round 3: a dial is units, so the joint can't see it", fo
 fig3.tight_layout(rect=[0, 0, 1, 0.94])
 fig3.savefig(os.path.join(here, "figures", "pf3_units.png"), dpi=110)
 print("wrote figures/pf3_units.png")
+
+# ---------------------------------------------------------------------------------------------------------------
+# Round 4: is halving forced? A grid of tests, and the one map that slips through
+fig4, dx = plt.subplots(1, 2, figsize=(12.5, 5.2), gridspec_kw={"width_ratios": [1.45, 1]})
+a = dx[0]
+grid = cv["t12_grid"]
+names4 = ["product m (x) 1", "det", "m beside det m", "m (x) m", "m beside its mirror",
+          "m |det m|^1/2", "m beside m |det m|^1/2", "m beside mirror . phase(det m)"]
+cols4 = ["carries the\noperation", "numbers stay\nnumbers", "keeps every\nvalue", "smooth at\nthe wall", "halves"]
+full = np.column_stack([np.ones(len(grid)), grid])
+for i in range(full.shape[0]):
+    for j in range(full.shape[1]):
+        ok = full[i, j] > 0.5
+        dashed = (j == 3)
+        a.add_patch(plt.Rectangle((j, -i - 1), 0.94, 0.9, color="#2a7a3b" if ok else "#c9c9c9",
+                                  alpha=0.85 if ok else 0.6, ls="--" if dashed else "-"))
+        a.text(j + 0.47, -i - 0.55, "yes" if ok else "no", ha="center", va="center",
+               color="white" if ok else "#555", fontsize=9)
+a.add_patch(plt.Rectangle((-0.05, -8.05), 5.05, 1.0, fill=False, ec="#a33", lw=2))
+a.set_xlim(-0.1, 5.05); a.set_ylim(-8.2, 0.1)
+a.set_xticks(np.arange(5) + 0.47); a.set_xticklabels(cols4, fontsize=8.5)
+a.xaxis.tick_top()
+a.set_yticks(-np.arange(8) - 0.55); a.set_yticklabels(names4, fontsize=9)
+for s in a.spines.values(): s.set_visible(False)
+a.tick_params(length=0)
+a.set_title("9. Eight maps that carry the operation. The axioms ask the middle two columns;\n"
+            "two maps pass them, and the one boxed in red doesn't halve. Smoothness (not an axiom) splits them",
+            fontsize=10, pad=34)
+
+b = dx[1]
+phs = np.linspace(0, 2 * np.pi, 200)
+for t, al in [(1e-1, 0.35), (1e-3, 0.65), (1e-6, 1.0)]:
+    b.plot(np.cos(phs), np.sin(phs), color="#a33", alpha=al, lw=2.5 if t == 1e-6 else 1.2)
+b.plot([], [], color="#a33", lw=2.5, label="gap map, slope diag(1, t e^(i phi)) as phi goes round\n(t = 0.1, 0.001, 0.000001: same circle)")
+b.scatter([0], [0], s=90, color="black", zorder=3, label="its value on the wall itself (t = 0)")
+b.scatter([0], [0], s=30, color="#2a7a3b", zorder=4, marker="s",
+          label="product: every phi near the wall lands here")
+b.set_aspect("equal"); b.set_xlim(-1.9, 1.9); b.set_ylim(-2.75, 1.4)
+b.legend(fontsize=8, loc="lower center")
+b.set_xlabel("real part"); b.set_ylabel("imaginary part")
+b.set_title("10. Where the gap map breaks: one entry of its copy\nnear the wall goes round a circle and never settles", fontsize=10)
+fig4.suptitle("3.3.3.3, round 4: halving isn't forced by the axioms; smoothness at the wall forces it", fontsize=12)
+fig4.tight_layout(rect=[0, 0, 1, 0.94])
+fig4.savefig(os.path.join(here, "figures", "pf4_halving.png"), dpi=110)
+print("wrote figures/pf4_halving.png")

@@ -87,8 +87,8 @@ T12. Maps that carry the operation, tried against what the axioms ask of a joint
   PASS: asking that values pass smoothly through the wall closes the gap: the map that slipped through jumps there, and the product alone passes every test and halves exactly
         the gap map jumps by 1.0 at the wall when its value turns; the product halves to 2e-16
 
-T13. Why smoothness closes it: a smooth carried map is a sum of known pieces, and the numbers test leaves one
-  PASS: among pieces up to degree 4, those that keep numbers as numbers are p = q + 1 with |det|^-q; only q = 0 reaches the wall smoothly, the plain cell (known math: Zhelobenko's classification of GL_n(C) pieces)
-        pieces keeping numbers: [(1, 0, 0.0), (2, 1, -1.0), (3, 2, -2.0), (4, 3, -3.0)]; smooth at the wall: [(1, 0)]
+T13. Why smoothness closes it: a smooth carried map is built from known pieces, and only one passes
+  PASS: of the pieces up to weight 6 that keep numbers as numbers, only lam = (1, 0) with no conjugate part reaches the wall smoothly: the plain cell, so a smooth carried map is copies of it and halves (known math: the finite-dimensional representations of GL_n(C); argued for 2 x 2 cells, not in Lean)
+        33 pieces keep numbers as numbers, among them the gap map's conjugate piece lam = (1, 1), mu = (1, 0); smooth at the wall: [(1, 0, 0)]
 
 ALL PASS

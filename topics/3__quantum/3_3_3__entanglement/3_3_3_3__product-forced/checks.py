@@ -451,23 +451,30 @@ check("asking that values pass smoothly through the wall closes the gap: the map
       f"the gap map jumps by {cex[0][5]:.1f} at the wall when its value turns; the product halves to {rows4[0][6]:.0e}")
 
 P()
-P("T13. Why smoothness closes it: a smooth carried map is a sum of known pieces, and the numbers test leaves one")
-# A smooth map that carries the operation is, on invertible slopes, a representation of GL_2(C); its pieces are
-# holomorphic of degree p, conjugate of degree q, times |det|^c, and a number z acts as z^p conj(z)^q |z|^(2c).
-# Numbers staying numbers needs p - q = 1 and p + q + 2c = 1, so c = -q. Reaching the wall smoothly needs c >= 0
-# (|det|^c blows up there otherwise), so q = 0, p = 1, c = 0: the plain cell, copied. Check the count on small pieces.
-sols = []
-for p in range(0, 5):
-    for q in range(0, 5):
-        for c2 in range(-8, 9):  # c in half steps
-            c = c2 / 2
-            if p - q == 1 and abs(p + q + 2 * c - 1) < 1e-12:
-                sols.append((p, q, c, c >= 0))
-smooth_sols = [s for s in sols if s[3]]
-check("among pieces up to degree 4, those that keep numbers as numbers are p = q + 1 with |det|^-q; only q = 0 "
-      "reaches the wall smoothly, the plain cell (known math: Zhelobenko's classification of GL_n(C) pieces)",
-      smooth_sols == [(1, 0, 0.0, True)] and len(sols) == 4,
-      f"pieces keeping numbers: {[(s[0], s[1], s[2]) for s in sols]}; smooth at the wall: {[(s[0], s[1]) for s in smooth_sols]}")
+P("T13. Why smoothness closes it: a smooth carried map is built from known pieces, and only one passes")
+# On invertible slopes a smooth map that carries the operation is a representation of GL_2(C) (Cartan: continuous
+# means smooth). Numbers staying numbers makes the scalars act as z, so the pieces split cleanly (sl_2(C) is
+# semisimple). Each piece is V_lam (x) conj V_mu (x) |det|^c: lam = (l1 >= l2) any integers (holomorphic, det powers
+# allowed), mu = (m1 >= 0, 0) after moving conj det into |det| and det, c real. A number z acts as
+# z^|lam| conj(z)^m1 |z|^(2c), so numbers staying numbers needs |lam| - m1 = 1 and |lam| + m1 + 2c = 1, c = -m1.
+# Near the wall, at slope diag(1, t) with t = r e^(i phi), a piece's entries go as r^(w + v + 2c) e^(i (w - v) phi)
+# for weights w in [l2, l1] and v in [0, m1]; passing smoothly needs every power positive, or zero with w = v.
+keep_num = []; smooth4 = []
+for l1 in range(-6, 7):
+    for l2 in range(-6, l1 + 1):
+        for m1 in range(0, 7):
+            if l1 + l2 - m1 != 1: continue
+            c = -m1
+            keep_num.append((l1, l2, m1))
+            ok = all((w + v + 2 * c > 0) or (w + v + 2 * c == 0 and w == v)
+                     for w in range(l2, l1 + 1) for v in range(0, m1 + 1))
+            if ok: smooth4.append((l1, l2, m1))
+check("of the pieces up to weight 6 that keep numbers as numbers, only lam = (1, 0) with no conjugate part reaches "
+      "the wall smoothly: the plain cell, so a smooth carried map is copies of it and halves (known math: "
+      "the finite-dimensional representations of GL_n(C); argued for 2 x 2 cells, not in Lean)",
+      smooth4 == [(1, 0, 0)] and (1, 1, 1) in keep_num,
+      f"{len(keep_num)} pieces keep numbers as numbers, among them the gap map's conjugate piece lam = (1, 1), "
+      f"mu = (1, 0); smooth at the wall: {smooth4}")
 
 P()
 P("ALL PASS" if ok_all else "SOME FAIL")
