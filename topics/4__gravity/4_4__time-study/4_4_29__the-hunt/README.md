@@ -563,6 +563,8 @@ patch of 4.4.29.20 is no longer needed for light or Mercury.
 
 **22:25 (Dec 2).** Brennan, on a call: the smoke ring as "the most stable sort of soliton that might exist in 3D", then "Okay, well, let's go for that" ([4.4.29.36](4_4_29_36__vortex-ring/README.md)). In the 3D clock net, from the axioms, every ring of kept turn shrinks away: with axiom 5's momentum it collapses at about light speed like a loop of string, without it its area falls at a steady rate. The grain doesn't pin it, a push leaves as ripples, a link or a second turn doesn't help, and k drops out. On a borrowed fluid net the same ring travels and keeps its size, because phase and cell size push on each other; that first-order motion with a size per cell is what a lasting ring would need (C101, a bound).
 
+**08:15 (Dec 3).** Brennan: "Let's check that" (round 2 of [4.4.29.36](4_4_29_36__vortex-ring/README.md)). With each cell given a size and moved by the path weight's motion (C61, the sync pull turned by i), the ring travels forward like a smoke ring. But the lift's own size cost (C87) never lets the core empty, so it stays one cell thin and the ring shrinks as it goes and dies; a borrowed width cost that lets the core spread over half a cell or more holds it, and one tuned to a thinner core lets it die too. The one missing piece is a size cost that is finite at zero size, the same piece particles need for a width (C86).
+
 ## 5. Tests to run
 
 Brennan picked the triple helix; the first run of the test below is on [4.4.29.1](4_4_29_1__triple-helix/README.md) (step 8).

@@ -8,4 +8,10 @@ PASS T7 borrowed fluid ring holds and travels: R=12, xi=1.0: smallest radius 0.8
 PASS T8 the dial drops out of the net: largest cost difference over five dials 8.9e-16
 PASS T9 momentum run reverses exactly: largest clock error after 10 forward and 10 back 4.9e-15
 PASS T10 start ring reads right: 80 pierced faces, radius 10.00
-10 of 10 pass
+PASS T11 sizes held at 1: the box scrambles: 111116 pierced faces by t = 30 (the ring alone is 64)
+PASS T12 sizes free, no size cost: the ring is lost among new loops: pierced faces from 0 to 616; smallest size 0.00
+PASS T13 lift's own size cost: travels, then dies (stronger dies sooner): gone at t = [17.5, 57.5, 77.5] for strength 1, 0.25, 0.05 (R = 8), t = 95.0 at R = 12; travelled 38 cells first; energy drift 7.5e-04
+PASS T14 borrowed width cost, core 1.4 cells: the ring holds and travels: R = 8: smallest radius 7.15, speed 0.414 vs 0.400; R = 12: smallest radius 10.95, speed 0.321 vs 0.300
+PASS T15 a core under a cell thick dies even with the borrowed cost: core 0.5 cells gone at t = 37.5; core 0.7 cells still there at t = 100, radius 6.78
+PASS T16 path-weight motion keeps total size and energy: total size drift 1.9e-06, energy drift 1.6e-04 over 100 steps
+16 of 16 pass
