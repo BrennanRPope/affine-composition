@@ -229,6 +229,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   missing is why an update should read the last two and not one, or three. A start: a frame's pair of last entries is
   its rate, and the clock axiom already makes the rate a physical thing (the price of energy is the clock rate, C70);
   if the sync pull acts on that price, a second entry is forced. Untested.
+  Dec 3: no time direction (C35) does most of it. One entry can't hold a sync pull with no time direction, and two can
+  only with no loss, μ = 1 (6.2.9.3.1.1, C113, Lean); what's left is why not three (read: fewest entries), and lossy
+  runs (μ < 1) carry a time direction.
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 - **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as

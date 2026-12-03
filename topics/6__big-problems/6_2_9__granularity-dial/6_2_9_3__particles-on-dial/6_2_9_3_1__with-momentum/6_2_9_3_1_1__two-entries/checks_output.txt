@@ -1,0 +1,12 @@
+A. One entry: a relaxing pull has a time direction
+  PASS: reading backwards breaks the rule (th0 != th1 + pull(th1))
+        miss 1.365
+B. Two entries: the Verlet step undoes itself, a lossy one doesn't
+  PASS: mu = 1.0: run back returns to the start: True
+        miss 4.7e-12
+  PASS: mu = 0.95: run back returns to the start: False
+        miss 4.1e+00
+C. No loss means no settling
+  PASS: the spread of angles keeps its size (late / early within 0.5 to 2)
+        early 3.784, late 3.788
+ALL PASS

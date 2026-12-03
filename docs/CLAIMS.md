@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 24 at 1 (restates), 67 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 73 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 24 at 1 (restates), 68 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 74 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 40 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 41 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 16 known, 82 known results read through the operation, 8 not found in print, 6 unsure. 59 are bounds. Write-ups: 107 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 16 known, 83 known results read through the operation, 8 not found in print, 6 unsure. 60 are bounds. Write-ups: 108 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -203,6 +203,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C88 | theorem | 0 | ready | known | Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones are exactly the operation … | C05 |
 | C96 | theorem | 0 | ready | known | Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does nothing and at most one … | C88, C05 |
+| C113 | theorem | 2 | ready | reframing, bound | With no time direction (a run read backwards obeys the same rule, as C35 makes time), a frame reading one past entry … | C35, C78 |
 | C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | C01, C02 |
 | C48 | checked result | 2 | ready | reframing, **forced fit** | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
@@ -364,6 +365,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C39 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
+        C113 [theorem, reframing, bound] With no time direction (a run read backwards obeys the same rule, as C35 makes time), a …   (also uses C78)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
             C42 [checked result, reframing, bound] The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential …
@@ -821,6 +823,17 @@ Flagged axiom 6 follows from axiom 7's reading (made only by the operation) once
 - **Importance 2 (unifies):** Base 2 (a sharp edge: narrows axiom 6 to one plain reading, a turn uses the value once, and shows the operation-only reading of axiom 7 removes the known counterexample; bounds stop at 2). *Hinges on:* Rises if 'a turn uses the value once' follows from the axioms (a turn the same at every size, or a clock ticking by one repeated step), which would take axiom 6's flag off together with axiom 7's reading.
 - **Uses:** C02, C104, C111
 - **Sources and notes:** The lift 1 + k(a∘b) = (1 + ka)(1 + kb) (multiplicative formal group law; Lazard 1955); polynomial maps act place by place on a product of rings, and power maps are endomorphisms of a commutative group (standard). Ours: axiom 6 read as 'built by the operation, value used once', proved to give its form on any ring, with the cube as the witness that 'used once' is needed.
+
+### C113 · theorem · reframing · bound
+
+With no time direction (a run read backwards obeys the same rule, as C35 makes time), a frame reading one past entry can't hold a sync pull (only no pull or a flip), and one reading two can only with no loss (μ = 1, Verlet), so flagged axiom 5's form follows with x = 2 as the smallest window; why not more stays a reading.
+
+- **Page:** [6.2.9.3.1.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md) Two entries from no time direction: one entry can't hold a pull, two force no loss (write-up ready)
+- **Lean:** `TwoEntries.one_entry_undoes`, `TwoEntries.one_entry_no_pull`, `TwoEntries.two_entry_undoes`, `TwoEntries.verlet_undoes`, `TwoEntries.undoing_forces_no_loss`
+- **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 5's chosen window and memory dial into consequences of time having no direction, up to one reading, fewest entries; and shows the lossy runs carry a time direction; bounds stop at 2). *Hinges on:* Rises if 'fewest entries' follows from the axioms, taking axiom 5's flag off; falls if the particle results that needed a small loss can't be redone without it.
+- **Uses:** C35, C78
+- **Sources and notes:** Time-reversible (symmetric) integrators, the Verlet step, one-step reversible maps as involutions (Verlet 1967; Hairer, Lubich and Wanner 2006, ch. V). Ours: axiom 5 read through C35's no time direction, with Lean proofs that one entry can't hold a pull and two force no loss.
 
 ### C71 · theorem · known · bound
 

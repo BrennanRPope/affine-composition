@@ -3037,6 +3037,11 @@ FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_refl
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_symm	
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_trans	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.planar_stretching_zero	propext
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.one_entry_no_pull	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.one_entry_undoes	
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.two_entry_undoes	propext
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.undoing_forces_no_loss	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.verlet_undoes	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9__GranularityDial	GranularityDial.interp_line	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9__GranularityDial	GranularityDial.interp_parabola	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9__GranularityDial	GranularityDial.kernel_mean	propext, Classical.choice, Quot.sound

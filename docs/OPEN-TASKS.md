@@ -55,7 +55,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
 - **C108** waits on **C82**: For finite cells, flagged axiom 7's product follows from the operation and one reading, now that the joint is built from a cell's entries and numbers by the operation itself (until Dec 3, 21:23 no tear at the wall, shown independent in C111), with no order between cells from each cell's own frame, the wall ruling out the side-by-side joint and sync picking the complex half.
 
-## 3. Open pages: 267 pages with a named gap
+## 3. Open pages: 268 pages with a named gap
 
 Each page marked O on the [tree](TREE.md) says what is missing near its top. Anyone may pick one up.
 
@@ -303,7 +303,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 
 </details>
 
-<details><summary>Branch 6: 39 open pages</summary>
+<details><summary>Branch 6: 40 open pages</summary>
 
 - [6.1.1](../topics/6__big-problems/6_1_1__riemann/README.md) The Riemann hypothesis through Root Composition Theory
 - [6.1.1.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_1__elliptic-object/README.md) Is there an elliptic object for zeta? (Riemann, second look)
@@ -338,6 +338,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [6.2.9.2](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_2__refine-to-ns/README.md) How far the graphics fluid refines smoothly toward Navier–Stokes
 - [6.2.9.3](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/README.md) Particles on the granularity dial: kept turns at every grain
 - [6.2.9.3.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/README.md) With momentum: particles move only while the net is warm
+- [6.2.9.3.1.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md) Two entries from no time direction: one entry can't hold a pull, two force no loss
 - [6.3](../topics/6__big-problems/6_3__yang-mills-gap/README.md) The Yang–Mills mass gap through Root Composition Theory
 - [6.4.1](../topics/6__big-problems/6_4_1__three-body/README.md) Three bodies on the 3-sphere: which orbits keep it, and finding orbits as minimums
 - [6.4.2](../topics/6__big-problems/6_4_2__three-body-word-formula/README.md) From an orbit's word to its start

@@ -84,6 +84,8 @@ open question this check leaves.
 
 ## Can momentum come out of what is already there?
 
+**Dec 3:** [6.2.9.3.1.1](6_2_9_3_1_1__two-entries/README.md) finds that no time direction (C35) forces two entries and no loss (μ = 1), in Lean (C113).
+
 Partly, as a reading, not a derivation. Written out step by step, the momentum rule is
 
 > θ_next = θ + μ·(θ − θ_prev) + Δt²·pull(θ), with μ = e^{−γΔt}
