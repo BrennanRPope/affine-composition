@@ -15,6 +15,21 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 20:13 · narrowed, flag stays: axiom 7 now rests on smoothness at the wall, not on the dial (C108)
+
+- **Why:** Brennan, "Ah, I want to start deriving the halving rule" (19:49), then, asked whether round 4 goes on main:
+  "In general, I want all, almost all of the work we do to go on main, so I'll just say yes" (20:13). The note on axiom
+  7's line was updated to the reading round 4 found; wording only, no axiom added or removed.
+- **Fixed:** the reading axiom 7 rests on is now geometric. Rounds 3 and 4 showed the dial reading comes down to halving,
+  and halving is the same as adding (Lean, both ways). Round 4 found that a cell's copy passing smoothly through the
+  wall, with numbers staying numbers, forces adding by known representation theory
+  ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), steps 21 to 27).
+- **Broke or put at risk:** nothing became unflagged. The axioms alone don't force halving: a map that keeps numbers and
+  every value still fails it, tearing at the wall. Smoothness at the wall is a reading, not derived; the step from it
+  to adding is cited and checked for 2 × 2 complex cells, not in Lean; larger cells untested.
+- **Pages and claims:** docs/AXIOMS.md (axiom 7's note, section 4 line), 3.3.3.3, C108.
+- **Commit:** this push (merge of claude/project-thread-sdvlr5 into main).
+
 ### 2026-12-03 17:32 · narrowed, flag stays: axiom 7 now rests on one reading, the joint doesn't depend on the dial (C108)
 
 - **Why:** Brennan, on the tensor product: "I feel like that was a promising one. I wanna go ahead and, um, make sure
