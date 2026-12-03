@@ -9,4 +9,11 @@ B. Two entries: the Verlet step undoes itself, a lossy one doesn't
 C. No loss means no settling
   PASS: the spread of angles keeps its size (late / early within 0.5 to 2)
         early 3.784, late 3.788
+D. Round 2: three entries with no time direction carry a motion no pull sets
+  PASS: with c = 1, a value that starts still stays still whatever the pull
+        pull b = 0.5
+  PASS: and it has no time direction (read backwards, it obeys itself)
+        50 steps
+  PASS: the two-entry rule with the same pull doesn't keep a still value
+        w = 0.5
 ALL PASS

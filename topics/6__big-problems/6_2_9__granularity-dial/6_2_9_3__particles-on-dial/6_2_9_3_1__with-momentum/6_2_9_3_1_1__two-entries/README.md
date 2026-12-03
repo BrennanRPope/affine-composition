@@ -6,7 +6,10 @@
 > picture". At 20:53: "if we've identified something as central and not proven, I think we can just keep working on it
 > until we run into an answer." At 21:23: "the guideline is both central and low."
 
-**Result. Mostly yes. If a frame's update has no time direction (a run read backwards obeys the same rule, as C35 makes
+**Round 2 (Dec 3, 22:20): "fewest entries" comes down to "every motion of a frame is set by the pull": a three-entry
+rule with no time direction always carries a motion the pull doesn't set (Lean).**
+
+**Result (round 1). Mostly yes. If a frame's update has no time direction (a run read backwards obeys the same rule, as C35 makes
 time directionless), then reading only the last entry can't hold a sync pull at all, and reading the last two entries
 can, but only with the memory dial at μ = 1, no loss (Verlet). All of this is in Lean. So "no time direction" gives
 axiom 5's form with x = 2 as the smallest window, and fixes μ = 1.** Two things stay open: why the window isn't three or
@@ -30,6 +33,17 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
    checks.py runs a ring of 20 frames 500 steps forward and back: μ = 1 returns to the start, μ = 0.95 doesn't.
 3. **The price: no settling** (checks.py C). With μ = 1 the spread of the frames' angles keeps its size over 4000
    steps. Agreement shows up as ringing about the shared value, not as settling into it.
+4. **Round 2: three entries are allowed, but carry a motion no pull sets** (`three_entry_conditions`,
+   `three_entry_exists`, `three_entry_ghost`, `verlet_still`, `verlet_flip`; Dec 3, 22:20, on the standing direction to
+   keep going). No time direction alone doesn't stop at two: a three-entry linear rule a·θ + b·θ_prev + c·θ_prev2 has
+   no time direction exactly when c² = 1 and a = −c·b, and such rules exist for any pull b. But every one of them
+   carries the motion θ_n = cⁿ whatever its pull: a value that stays put (c = 1) or flips every tick (c = −1). The
+   two-entry rule with a pull w has neither, unless w = 0 (no pull) or w = 4 (the flip at the edge of stability).
+   Beyond three, standard linear algebra gives the same picture: a rule reading x entries has x independent motions,
+   one pull sets one frequency (two motions), and the other x − 2 are motions the pull doesn't set.
+
+So "fewest entries" has a plainer reason behind it: **every motion of a frame is set by the pull.** With no time
+direction, that gives exactly two entries (Lean for three; linear algebra beyond).
 
 ## What it means
 

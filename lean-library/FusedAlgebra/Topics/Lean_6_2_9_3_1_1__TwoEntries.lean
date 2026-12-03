@@ -14,6 +14,11 @@
   B. `two_entry_undoes`, `verlet_undoes`, `undoing_forces_no_loss`: a two-entry rule with no time direction satisfies
      G a (G a b) = b; the momentum rule a + μ·(a − b) + F(a) does for every pull F when μ = 1 (Verlet), and for no
      other μ once F is not zero.
+  C. (round 2) `three_entry_conditions`, `three_entry_exists`, `three_entry_ghost`, `verlet_still`, `verlet_flip`:
+     no time direction alone doesn't stop at two entries (three-entry rules with any pull b exist), but every linear
+     three-entry rule with no time direction carries a motion its pull doesn't set: a value that stays put (c = 1) or
+     flips each tick (c = −1). The two-entry rule with a pull w has neither, unless w = 0 (no pull) or w = 4 (the flip
+     at the edge of stability).
 -/
 open Lean.Grind
 namespace TwoEntries
@@ -77,3 +82,36 @@ theorem undoing_forces_no_loss {R : Type} [CommRing R] (hdom : ∀ x y : R, x * 
   · grind
   · exact absurd h ha
 end TwoEntries
+
+/-! ## C. Three entries: allowed, but with a motion no pull sets (round 2) -/
+namespace TwoEntries.Three
+def step3 {R : Type} [CommRing R] (a b c : R) (x y z : R) : R := a * x + b * y + c * z
+
+/-- A three-entry linear rule (x newest) with no time direction: read backwards, it obeys the same rule. -/
+theorem three_entry_conditions {R : Type} [CommRing R] (a b c : R)
+    (h : ∀ x y z : R, z = step3 a b c y x (step3 a b c x y z)) :
+    c * c = 1 ∧ a + c * b = 0 ∧ b + c * a = 0 := by
+  have h1 := h 0 0 1
+  have h2 := h 0 1 0
+  have h3 := h 1 0 0
+  unfold step3 at h1 h2 h3
+  exact ⟨by grind, by grind, by grind⟩
+
+/-- Such rules exist with any pull b (c = 1, a = −b), so no time direction alone doesn't stop at two entries. -/
+theorem three_entry_exists {R : Type} [CommRing R] (b : R) :
+    ∀ x y z : R, z = step3 (-b) b 1 y x (step3 (-b) b 1 x y z) := by
+  intro x y z; unfold step3; grind
+
+/-- But each carries the motion s n = cⁿ, whatever its pull: it stays put (c = 1) or flips each tick (c = −1). -/
+theorem three_entry_ghost {R : Type} [CommRing R] (a b c : R) (hc : c * c = 1) (hab : a + c * b = 0) :
+    c * c * c = step3 a b c (c * c) c 1 := by
+  unfold step3; grind
+
+/-- The two-entry rule with pull w stays put only with no pull ... -/
+theorem verlet_still {R : Type} [CommRing R] (w : R) (h : momentum 1 (fun a => -(w * a)) 1 1 = 1) : w = 0 := by
+  unfold momentum at h; grind
+
+/-- ... and flips each tick only at w = 4, the edge of stability. -/
+theorem verlet_flip {R : Type} [CommRing R] (w : R) (h : momentum 1 (fun a => -(w * a)) (-1) 1 = 1) : w = 4 := by
+  unfold momentum at h; grind
+end TwoEntries.Three

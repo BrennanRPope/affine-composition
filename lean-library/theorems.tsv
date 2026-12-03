@@ -3046,6 +3046,11 @@ FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_refl
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_symm	
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_trans	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.planar_stretching_zero	propext
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.three_entry_conditions	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.three_entry_exists	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.three_entry_ghost	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.verlet_flip	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.verlet_still	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.one_entry_no_pull	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.one_entry_undoes	
 FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.two_entry_undoes	propext

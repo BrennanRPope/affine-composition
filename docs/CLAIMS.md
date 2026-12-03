@@ -203,7 +203,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C88 | theorem | 0 | ready | known | Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones are exactly the operation … | C05 |
 | C96 | theorem | 0 | ready | known | Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does nothing and at most one … | C88, C05 |
-| C113 | theorem | 2 | ready | reframing, bound | With no time direction (a run read backwards obeys the same rule, as C35 makes time), a frame reading one past entry … | C35, C78 |
+| C113 | theorem | 2 | ready | reframing, bound | With no time direction (as C35 makes time), one past entry can't hold a sync pull, two can only with no loss (μ = 1, … | C35, C78 |
 | C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | C01, C02 |
 | C48 | checked result | 2 | ready | reframing, **forced fit** | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
@@ -365,7 +365,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C39 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
-        C113 [theorem, reframing, bound] With no time direction (a run read backwards obeys the same rule, as C35 makes time), a …   (also uses C78)
+        C113 [theorem, reframing, bound] With no time direction (as C35 makes time), one past entry can't hold a sync pull, two …   (also uses C78)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
             C42 [checked result, reframing, bound] The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential …
@@ -826,12 +826,12 @@ Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one
 
 ### C113 · theorem · reframing · bound
 
-With no time direction (a run read backwards obeys the same rule, as C35 makes time), a frame reading one past entry can't hold a sync pull (only no pull or a flip), and one reading two can only with no loss (μ = 1, Verlet), so flagged axiom 5's form follows with x = 2 as the smallest window; why not more stays a reading.
+With no time direction (as C35 makes time), one past entry can't hold a sync pull, two can only with no loss (μ = 1, Verlet), and three can but always carry a motion no pull sets (stay put or flip), so flagged axiom 5's form follows with x = 2 once every motion of a frame is set by the pull.
 
 - **Page:** [6.2.9.3.1.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md) Two entries from no time direction: one entry can't hold a pull, two force no loss (write-up ready)
-- **Lean:** `TwoEntries.one_entry_undoes`, `TwoEntries.one_entry_no_pull`, `TwoEntries.two_entry_undoes`, `TwoEntries.verlet_undoes`, `TwoEntries.undoing_forces_no_loss`
+- **Lean:** `TwoEntries.one_entry_undoes`, `TwoEntries.one_entry_no_pull`, `TwoEntries.two_entry_undoes`, `TwoEntries.verlet_undoes`, `TwoEntries.undoing_forces_no_loss`, `TwoEntries.Three.three_entry_conditions`, `TwoEntries.Three.three_entry_exists`, `TwoEntries.Three.three_entry_ghost`, `TwoEntries.Three.verlet_still`, `TwoEntries.Three.verlet_flip`
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 5's chosen window and memory dial into consequences of time having no direction, up to one reading, fewest entries; and shows the lossy runs carry a time direction; bounds stop at 2). *Hinges on:* Rises if 'fewest entries' follows from the axioms, taking axiom 5's flag off; falls if the particle results that needed a small loss can't be redone without it.
+- **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 5's chosen window and memory dial into consequences of time having no direction, up to one reading, fewest entries; and shows the lossy runs carry a time direction; bounds stop at 2). *Hinges on:* Rises if 'every motion of a frame is set by the pull' follows from the axioms (for instance from a clock's state being its reading and its rate), taking axiom 5's flag off; falls if the particle results that needed a small loss can't be redone without it. Windows beyond three rest on standard linear algebra, not Lean.
 - **Uses:** C35, C78
 - **Sources and notes:** Time-reversible (symmetric) integrators, the Verlet step, one-step reversible maps as involutions (Verlet 1967; Hairer, Lubich and Wanner 2006, ch. V). Ours: axiom 5 read through C35's no time direction, with Lean proofs that one entry can't hold a pull and two force no loss.
 
