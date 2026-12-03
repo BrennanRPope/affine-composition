@@ -32,6 +32,22 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Known:* knots as particles go back to Kelvin (1867), Skyrme (1961) and Faddeev and Niemi (1997); reading decay as
   knocks on a barrier is Gamow's (1928). The link to the operation's order gap is a new reading.
 
+### One dial plus a log; equating two frames' k
+
+**"Check k=1 plus log" (21:09) and "if you could take the K from one and the K from another and equate them" (21:10).**
+- *Context:* the round on dials had just found one fixed dial can't add; on the call an assistant suggested a log could carry both moves on dial 1.
+- *Tried:* [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md) step 7.
+- *Came out:* **half and half.** Dial 1 plus a log does give adding and multiplying, but the log isn't built from the operation, breaks at the wall and lets the tear back in, so it can't stand in for the flat dial. Equating frames works: logs translate any curved dial to any other (powers on slopes) with the walls lining up, but no map reaches the flat dial, which has no wall (Lean).
+- *Known:* the logarithm of a formal group and power maps are known; the use here is ours.
+
+### Adding and multiplying are values of k
+
+**"isn't that something we can show adding and multiplying is something we can show as a value of k, correct?" (21:06).**
+- *Context:* the joint's last reading had just been put as "built by adding and multiplying only", and he heard it on a call.
+- *Tried:* [3.3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/3_3_3_3_1__algebraic-joint/README.md) step 6.
+- *Came out:* **a hit.** Dial 0 adds, and dial 1 multiplies after a shift by one, so "built by adding and multiplying" is exactly "built by the operation itself" (Lean, both ways). The catch: it takes the flat dial plus a curved one, and plain numbers; one fixed dial can't add, because its wall absorbs.
+- *Known:* the identities are elementary; reading the joint's last gap as axiom 1 taken literally is ours.
+
 ### Two coordinate systems, each vortex its own
 
 **Two coordinate systems, each vortex its own, and picking a frame might remove the wall (20:44 to 20:48).** "this was one we solved partially with having 2 coordinate systems"; "each vortices would have its own coordinate system, and then there's not like a global one"; yes to testing whether a frame change moves the wall.

@@ -325,4 +325,284 @@ theorem chart_swaps_walls {F : Type} [Field F] (m n : F) (hm : m ≠ 0) (hn : n 
   refine ⟨?_, fun y => Semiring.zero_mul y⟩
   grind
 
+/-! ## D. The append-only log (round 2)
+
+A log's writes may use any pull (axiom 5), so the log does not by itself make the joint
+polynomial; and reading back does not help, since the tear map's first block already reads
+it back (`tear_readBack`). The one thing the log could change is the kind of value it holds.
+If its entries wrap round (finitely many values, arithmetic mod 5 here), every map is a
+polynomial, and the algebraic reading no longer forces adding: m ↦ det(m)² · m is built by
+adding and multiplying, multiplies on any commutative ring, keeps every number mod 5 (t⁵ = t),
+and doesn't add. Over the integers the same map moves numbers. The step in section B fails
+mod 5 exactly where it should: 2 − 2⁵ = 0 there, so the cancelling hypothesis is false. -/
+
+theorem tear_readBack (x : M2) : (tear x).1 = x := rfl
+
+/-- 2 × 2 cells over any commutative ring. -/
+structure MR (R : Type) where
+  a : R
+  b : R
+  c : R
+  d : R
+deriving DecidableEq, Repr
+
+namespace MR
+variable {R : Type} [CommRing R]
+def mul (x y : MR R) : MR R :=
+  ⟨x.a*y.a + x.b*y.c, x.a*y.b + x.b*y.d, x.c*y.a + x.d*y.c, x.c*y.b + x.d*y.d⟩
+def add (x y : MR R) : MR R := ⟨x.a+y.a, x.b+y.b, x.c+y.c, x.d+y.d⟩
+def smul (t : R) (x : MR R) : MR R := ⟨t*x.a, t*x.b, t*x.c, t*x.d⟩
+def det (x : MR R) : R := x.a*x.d - x.b*x.c
+def num (t : R) : MR R := ⟨t, 0, 0, t⟩
+theorem det_mul (x y : MR R) : det (mul x y) = det x * det y := by
+  cases x; cases y; simp only [det, mul]; grind
+theorem smul_mul_smul (s t : R) (x y : MR R) :
+    mul (smul s x) (smul t y) = smul (s*t) (mul x y) := by
+  cases x; cases y; simp only [smul, mul, MR.mk.injEq]; refine ⟨?_,?_,?_,?_⟩ <;> grind
+end MR
+
+theorem pw_mul {R : Type} [CommRing R] (s t : R) : ∀ n, pw (s*t) n = pw s n * pw t n
+  | 0 => by simp only [pw]; grind
+  | n+1 => by simp only [pw]; rw [pw_mul s t n]; grind
+
+/-- The polynomial impostor: scale a cell by a power of its determinant. -/
+def detTwist {R : Type} [CommRing R] (n : Nat) (x : MR R) : MR R := MR.smul (pw x.det n) x
+
+/-- It multiplies on every commutative ring, for every power. -/
+theorem detTwist_mul {R : Type} [CommRing R] (n : Nat) (x y : MR R) :
+    detTwist n (MR.mul x y) = MR.mul (detTwist n x) (detTwist n y) := by
+  simp only [detTwist, MR.det_mul, MR.smul_mul_smul, pw_mul]
+
+/-- Mod 5 it keeps every number. -/
+theorem mod5_keeps_numbers : ∀ t : Fin 5, detTwist 2 (MR.num t) = MR.num t := by decide
+
+/-- Mod 5 it doesn't add. -/
+theorem mod5_not_additive :
+    detTwist 2 (MR.add (MR.num (1 : Fin 5)) ⟨1, 0, 0, 4⟩)
+      ≠ MR.add (detTwist 2 (MR.num (1 : Fin 5))) (detTwist 2 ⟨1, 0, 0, 4⟩) := by decide
+
+/-- Over the integers it moves numbers, so "numbers stay numbers" rules it out there. -/
+theorem int_moves_numbers : detTwist 2 (MR.num (2 : Int)) ≠ MR.num 2 := by decide
+
+/-- Mod 5 the cancelling hypothesis of section B fails: 2¹ − 2⁵ = 0. -/
+theorem mod5_cancel_fails : pw (2 : Fin 5) 1 - pw 2 5 = 0 := by decide
+
+/-! ## E. Adding and multiplying are the operation's own dials (round 3)
+
+Brennan, Dec 3, 21:06: "isn't that something we can show adding and multiplying is ... a value of k?"
+Yes. A term built from a cell's entries and numbers by the operation, on any dials, is a term built by
+adding and multiplying (`OpTerm.toPoly_eval`), and back: adding is dial 0, and
+a·b = ((a ∘₀ −1) ∘₁ (b ∘₀ −1)) ∘₀ 1, so every polynomial is an operation term on dials 0 and 1 with the
+numbers 1 and −1 (`PolyTerm.toOp_eval`, `PolyTerm.toOp_dials`). So section B's reading is exactly "the
+joint is built from the cell's entries and numbers by the operation". One fixed dial is not enough: on
+dial 1 the wall −1 absorbs, so any term that touches a wall entry is the wall, and x₀ + x₁ is not a
+one-dial term (`one_dial_cannot_add`). -/
+
+section Dials
+
+/-- Terms built from a cell's entries (variables) and numbers with the operation on any dial. -/
+inductive OpTerm (R : Type) where
+  | var : Nat → OpTerm R
+  | num : R → OpTerm R
+  | op : R → OpTerm R → OpTerm R → OpTerm R
+
+/-- Terms built by adding and multiplying. -/
+inductive PolyTerm (R : Type) where
+  | var : Nat → PolyTerm R
+  | num : R → PolyTerm R
+  | add : PolyTerm R → PolyTerm R → PolyTerm R
+  | mul : PolyTerm R → PolyTerm R → PolyTerm R
+
+variable {R : Type} [CommRing R]
+
+def circ (k a b : R) : R := a + b + k * a * b
+
+def OpTerm.eval (ρ : Nat → R) : OpTerm R → R
+  | .var i => ρ i
+  | .num c => c
+  | .op k s t => circ k (s.eval ρ) (t.eval ρ)
+
+def PolyTerm.eval (ρ : Nat → R) : PolyTerm R → R
+  | .var i => ρ i
+  | .num c => c
+  | .add s t => s.eval ρ + t.eval ρ
+  | .mul s t => s.eval ρ * t.eval ρ
+
+/-- Every operation term is a polynomial term. -/
+def OpTerm.toPoly : OpTerm R → PolyTerm R
+  | .var i => .var i
+  | .num c => .num c
+  | .op k s t => .add (.add s.toPoly t.toPoly) (.mul (.num k) (.mul s.toPoly t.toPoly))
+
+theorem OpTerm.toPoly_eval (ρ : Nat → R) : ∀ t : OpTerm R, t.toPoly.eval ρ = t.eval ρ
+  | .var _ => rfl
+  | .num _ => rfl
+  | .op k s t => by
+      simp only [OpTerm.toPoly, PolyTerm.eval, OpTerm.eval, circ, toPoly_eval ρ s, toPoly_eval ρ t]
+      grind
+
+/-- Every polynomial term is an operation term on dials 0 and 1 with the numbers 1 and −1:
+adding is dial 0, and a·b = ((a ∘₀ −1) ∘₁ (b ∘₀ −1)) ∘₀ 1. -/
+def PolyTerm.toOp : PolyTerm R → OpTerm R
+  | .var i => .var i
+  | .num c => .num c
+  | .add s t => .op 0 s.toOp t.toOp
+  | .mul s t => .op 0 (.op 1 (.op 0 s.toOp (.num (-1))) (.op 0 t.toOp (.num (-1)))) (.num 1)
+
+theorem PolyTerm.toOp_eval (ρ : Nat → R) : ∀ p : PolyTerm R, p.toOp.eval ρ = p.eval ρ
+  | .var _ => rfl
+  | .num _ => rfl
+  | .add s t => by
+      simp only [PolyTerm.toOp, OpTerm.eval, PolyTerm.eval, circ, toOp_eval ρ s, toOp_eval ρ t]
+      grind
+  | .mul s t => by
+      simp only [PolyTerm.toOp, OpTerm.eval, PolyTerm.eval, circ, toOp_eval ρ s, toOp_eval ρ t]
+      grind
+
+/-- Uses only dials 0 and 1. -/
+def OpTerm.dials : OpTerm R → List R
+  | .var _ => []
+  | .num _ => []
+  | .op k s t => k :: (s.dials ++ t.dials)
+
+theorem PolyTerm.toOp_dials : ∀ p : PolyTerm R, ∀ k ∈ p.toOp.dials, k = 0 ∨ k = 1
+  | .var _ => by simp [PolyTerm.toOp, OpTerm.dials]
+  | .num _ => by simp [PolyTerm.toOp, OpTerm.dials]
+  | .add s t => by
+      intro k hk
+      simp only [PolyTerm.toOp, OpTerm.dials, List.mem_cons, List.mem_append] at hk
+      rcases hk with h | h | h
+      · exact Or.inl h
+      · exact toOp_dials s k h
+      · exact toOp_dials t k h
+  | .mul s t => by
+      intro k hk
+      have hs := toOp_dials s k
+      have ht := toOp_dials t k
+      simp only [PolyTerm.toOp, OpTerm.dials, List.mem_cons, List.mem_append, List.append_nil] at hk
+      grind
+
+end Dials
+
+section OneDial
+/-! One dial is not enough: on dial 1 the wall −1 absorbs, so a term touching a wall entry
+is the wall, and x₀ + x₁ is no such term. -/
+
+def occurs (i : Nat) : OpTerm Int → Bool
+  | .var j => i == j
+  | .num _ => false
+  | .op _ s t => occurs i s || occurs i t
+
+def oneDial : OpTerm Int → Bool
+  | .var _ => true
+  | .num _ => true
+  | .op k s t => k == 1 && oneDial s && oneDial t
+
+theorem wall_absorbs_term (ρ : Nat → Int) (i : Nat) (hi : ρ i = -1) :
+    ∀ t : OpTerm Int, oneDial t = true → occurs i t = true → t.eval ρ = -1
+  | .var j, _, h => by
+      simp only [occurs, beq_iff_eq] at h; subst h; exact hi
+  | .num _, _, h => by simp [occurs] at h
+  | .op k s t, h1, h2 => by
+      simp only [oneDial, Bool.and_eq_true, beq_iff_eq] at h1
+      obtain ⟨⟨hk, hs⟩, ht⟩ := h1
+      subst hk
+      simp only [occurs, Bool.or_eq_true] at h2
+      simp only [OpTerm.eval, circ]
+      rcases h2 with h | h
+      · rw [wall_absorbs_term ρ i hi s hs h]; grind
+      · rw [wall_absorbs_term ρ i hi t ht h]; grind
+
+def env (a b : Int) : Nat → Int := fun i => if i = 0 then a else if i = 1 then b else 0
+
+theorem eval_free (a b : Int) : ∀ t : OpTerm Int, occurs 0 t = false → occurs 1 t = false →
+    t.eval (env a b) = t.eval (env 0 0)
+  | .var j, h0, h1 => by
+      simp only [occurs, beq_eq_false_iff_ne, ne_eq] at h0 h1
+      simp only [OpTerm.eval, env]
+      have : j ≠ 0 := fun h => h0 h.symm
+      have : j ≠ 1 := fun h => h1 h.symm
+      simp [*]
+  | .num _, _, _ => rfl
+  | .op k s t, h0, h1 => by
+      simp only [occurs, Bool.or_eq_false_iff] at h0 h1
+      simp only [OpTerm.eval, eval_free a b s h0.1 h1.1, eval_free a b t h0.2 h1.2]
+
+theorem one_dial_cannot_add :
+    ¬ ∃ t : OpTerm Int, oneDial t = true ∧ ∀ a b : Int, t.eval (env a b) = a + b := by
+  rintro ⟨t, h1, h⟩
+  cases h0 : occurs 0 t with
+  | true =>
+      have := wall_absorbs_term (env (-1) 1) 0 (by simp [env]) t h1 h0
+      have := h (-1) 1; omega
+  | false =>
+    cases h1' : occurs 1 t with
+    | true =>
+        have := wall_absorbs_term (env 1 (-1)) 1 (by simp [env]) t h1 h1'
+        have := h 1 (-1); omega
+    | false =>
+        have e1 := eval_free 1 0 t h0 h1'
+        have e0 := eval_free 0 0 t h0 h1'
+        have := h 1 0; have := h 0 0; omega
+end OneDial
+
+/-! ## F. One dial plus a log, and equating two frames' dials (round 3b)
+
+Brennan, Dec 3, 21:09: "Check k=1 plus log", and 21:10: could "the K from one and the K from another" be equated.
+The log L_k(a) = log(1 + k·a)/k turns dial k into plain adding, so with it and its inverse one dial gives
+both moves; but the log is not built from the operation (it is not a polynomial), it blows up at the wall,
+and it lets the tear back in (checked numerically; core Lean has no real log). What Lean checks here is
+the algebra: two such logs make a translator between frames (`translator_of_logs`); between two curved
+dials the translators include m ↦ mⁿ on slopes (`power_translator`), which send wall to wall
+(`power_translator_wall`); and no onto map carries a curved dial onto the flat one, because the flat dial
+has no wall (`no_onto_flat`), so the log's translation to plain adding must fail at the wall. -/
+
+section LogFrames
+/-- Any two maps that turn the operations into adding give a translator between the frames. -/
+theorem translator_of_logs {A B : Type} (opA : A → A → A) (L : A → Int) (L' : B → Int)
+    (E' : Int → B) (opB' : B → B → B)
+    (hL : ∀ a b, L (opA a b) = L a + L b) (hL' : ∀ x y, L' (opB' x y) = L' x + L' y)
+    (hE : ∀ y, L' (E' y) = y) (hE' : ∀ x, E' (L' x) = x) :
+    ∀ a b, E' (L (opA a b)) = opB' (E' (L a)) (E' (L b)) := by
+  intro a b
+  rw [hL]
+  have := hL' (E' (L a)) (E' (L b))
+  rw [hE, hE] at this
+  rw [← this, hE']
+
+/-- A whole-power translator between two curved dials: a ↦ ((1 + k·a)^n − 1)/k′ carries
+dial k to dial k′ (on slopes it is m ↦ mⁿ). -/
+theorem power_translator {F : Type} [Field F] (k k' : F) (hk' : k' ≠ 0) (n : Nat) (a b : F) :
+    let T : F → F := fun x => (pw (1 + k*x) n - 1) / k'
+    1 + k' * T (a + b + k*a*b) = (1 + k' * T a) * (1 + k' * T b) := by
+  intro T
+  have h : ∀ x, 1 + k' * T x = pw (1 + k*x) n := by
+    intro x; simp only [T]
+    rw [show k' * ((pw (1 + k*x) n - 1) / k') = pw (1 + k*x) n - 1 from by
+      rw [Field.div_eq_mul_inv]; grind]
+    grind
+  rw [h, h, h, ← pw_mul]
+  congr 1; grind
+
+/-- It sends the wall to the wall when n ≥ 1: the copy's slope is 0. -/
+theorem power_translator_wall {F : Type} [Field F] (k k' : F) (hk : k ≠ 0) (hk' : k' ≠ 0) (n : Nat) :
+    1 + k' * ((pw (1 + k*(-1/k)) (n+1) - 1) / k') = 0 := by
+  have : 1 + k * (-1/k) = 0 := by rw [Field.div_eq_mul_inv]; grind
+  rw [this]; simp only [pw]
+  rw [show k' * ((pw (0:F) n * 0 - 1) / k') = pw (0:F) n * 0 - 1 from by
+    rw [Field.div_eq_mul_inv]; grind]
+  grind
+
+/-- The flat dial has no wall, so no onto map carries a curved dial onto it. -/
+theorem no_onto_flat {F : Type} [Field F] (k : F) (hk : k ≠ 0) (φ : F → F)
+    (carry : ∀ a b, φ (a + b + k*a*b) = φ a + φ b) (onto : ∀ y, ∃ x, φ x = y) : False := by
+  have hw : ∀ y, (-1/k) + y + k*(-1/k)*y = -1/k := by
+    intro y; rw [Field.div_eq_mul_inv]; grind
+  obtain ⟨x, hx⟩ := onto 1
+  have := carry (-1/k) x
+  rw [hw, hx] at this
+  grind
+
+end LogFrames
+
 end AlgebraicJoint

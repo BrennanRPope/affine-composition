@@ -17,7 +17,11 @@ checked on real and complex ones). (2) Frames and charts don't help: any change 
 sends the wall to the wall, and there is only one wall (Lean); the second chart Brennan remembers (2.1.1) is glued by the
 operation's own inverse and sees the impostor unchanged, tear and all. (3) The algebraic version works: if the joint is
 built from a cell's entries by adding and multiplying only, the operation's own two moves, then multiplying and keeping
-numbers force the placement to add, at any degree and any cell size (Lean). So axiom 7's flag stays, but the one reading
+numbers force the placement to add, at any degree and any cell size (Lean). (4) Round 3, on Brennan's question: adding and multiplying
+are the operation's own dials 0 and 1, so that reading is exactly "the joint is built from a cell's entries and numbers
+by the operation", axiom 1 read literally (Lean); one fixed dial can't do it, because its wall absorbs. (5) A log gives one dial both moves but is not
+built from the operation and lets the tear back in; logs equate any two curved frames, walls lined up, but never reach
+the flat one (Lean). So axiom 7's flag stays, but the one reading
 it rests on can now be said in algebra, and the step from it to adding is proved, where round 4's step was cited
 representation theory checked only for 2 × 2 cells. **Lead: worth following.** It turns the last gap in the tensor
 product into an algebraic statement about how the joint is built, the same kind of statement ("only the operation's own
@@ -77,9 +81,77 @@ polynomial map, the same two moves the operation itself is made of. Two steps in
 The impostor fails exactly here: the sign or phase of a determinant is not a polynomial. With adding, round 3's Lean
 (`halving_of_additive`, `additive_of_units`) and round 2's no order between cells give the rest of 3.3.3.3's chain.
 
+**5. Round 2: the append-only log (Dec 3, 21:05, on the standing direction to keep going).** Can the log, where nothing
+is erased (C25, 4.4.30), supply the algebraic reading? Three looks, all misses, one with a sharp lesson.
+
+- *The writes.* Axiom 5 writes each entry from the last ones plus a pull, and the pull may be any function of the net. So
+  the log's entries are built by adding and multiplying only if the pull is. That is the same reading again, moved from
+  the joint to the pull.
+- *The read-back.* The log can be read backward whenever its memory dial has an inverse (4.4.30, `history_from_two`). That doesn't rule out the impostor:
+  its first block already reads it back, by a projection that is adding and multiplying (`tear_readBack`). What has to be
+  built from the operation is the write, not the read.
+- *The kind of value.* This is the one place the log could matter, and it cuts the wrong way. If a log's entries wrap
+  round, with finitely many values like a clock face (arithmetic mod a prime, the setting of C109's finite Fourier
+  transform), then every map is built by adding and multiplying, and the reading stops forcing adding. Lean, mod 5: the map
+  m ↦ det(m)²·m multiplies on any commutative ring (`detTwist_mul`), keeps every number because t⁵ = t
+  (`mod5_keeps_numbers`), paired with m itself as in step 1 it keeps every value too, and it doesn't add (`mod5_not_additive`; checked, 345 of 400 random pairs add wrongly). The step of
+  section 4 breaks exactly where it should: 2 − 2⁵ = 0 mod 5 (`mod5_cancel_fails`). Over the integers or reals the same map
+  moves numbers (`int_moves_numbers`), so it is ruled out there.
+
+**So the log doesn't derive the reading, and it adds a condition to it:** "built by adding and multiplying" forces adding
+only when values never wrap round (an unending number line, the integers, rationals, reals or complex numbers). A
+finite-valued log would need something more.
+
+**6. Round 3: adding and multiplying are the operation's own dials (Dec 3, 21:06).** Brennan: "isn't that something we
+can show adding and multiplying is something we can show as a value of k, correct?" Correct, and it closes the loop.
+Dial 0 is adding: a ∘₀ b = a + b. Multiplying is dial 1 after a shift by one: (a − 1) ∘₁ (b − 1) = ab − 1, so
+a·b = ((a ∘₀ −1) ∘₁ (b ∘₀ −1)) ∘₀ 1. Lean, over any commutative ring and any number of entries:
+
+- every term built from a cell's entries and numbers by the operation, on any dials, is a polynomial
+  (`OpTerm.toPoly_eval`), since a ∘ₖ b = a + b + k·a·b;
+- every polynomial is such a term, using only dials 0 and 1 and the numbers 1 and −1 (`PolyTerm.toOp_eval`,
+  `PolyTerm.toOp_dials`).
+
+So step 4's reading, "the joint is built by adding and multiplying", is exactly **"the joint is built from the cell's
+entries and numbers by the operation"**: the theory's first axiom, read literally as the only way anything is made.
+
+What is needed beyond the operation, said exactly:
+
+- **Numbers.** The terms use plain numbers as inputs: 1 and −1 for the shift, and any number as a coefficient. −1 is the
+  wall's value on dial 1, so the shift is a step to the wall and back.
+- **Two dials, one of them flat.** One fixed dial is not enough (`one_dial_cannot_add`; checked on 3192 terms): on dial 1
+  the wall absorbs, so any term that touches an entry at the wall is the wall, and x₀ + x₁ is not. That is the wall
+  again, this time as the reason adding needs the flat dial. It sits awkwardly with local k (4.4.29.37), which reads a
+  change of dial as a change of units: units can't reach dial 0, so "dials are only units" and "the operation builds
+  everything" can't both be the whole story.
+- **Values that never wrap round** (round 2).
+
+**7. Round 3b: one dial plus a log, and equating two frames' dials (Dec 3, 21:09 to 21:10).** Brennan: "Check k=1 plus
+log", then "if you could take the K from one and the K from another and equate them."
+
+- *One dial plus a log does give both moves.* The log L(a) = log(1 + a) turns dial 1 into plain adding, so
+  a + b = L(L⁻¹(a) ∘₁ L⁻¹(b)) (checked, error 10⁻¹⁵), and multiplying follows as in step 6. **But the log is an extra
+  ingredient, not built from the operation:** it is not a polynomial, it is defined only on one side of the wall
+  (1 + a > 0 for real values; for complex values it needs a choice of branch), and it blows up at the wall. Worse for
+  axiom 7, it lets the tear back in: with dial 1, the log, its inverse, numbers and the operation's own inverse you can
+  build |x| = exp(log(x²)/2) and then sign(x) = x/|x|, the impostor's ingredient, which jumps by 2 at x = 0 (checked).
+  So step 6's reading has to exclude the log: the operation and numbers, no log.
+- *Equating two frames' dials works, and the walls line up.* Two logs, one per dial, make a translator that carries one
+  operation to the other (`translator_of_logs`): from dial k to dial k′ it is m ↦ m^(k′/k) on slopes (checked from 0.7 to
+  1.3, error 10⁻¹⁴). Lean proves the whole-power cases, m ↦ mⁿ, carry the operation (`power_translator`) and send wall to
+  wall (`power_translator_wall`). So between two curved frames the walls match (when k′/k is positive; a negative ratio
+  sends the wall to infinity). The plain change of units, m ↦ m (step 3), is the power 1. Translators are not unique:
+  every power is one.
+- *Except the flat frame.* Translating to dial 0 sends the wall to minus infinity, and Lean shows it must fail
+  somewhere: no onto map carries a curved dial onto the flat one, because the flat dial has no wall to receive it
+  (`no_onto_flat`). The curved dials can all be equated with each other; the flat one only away from the wall.
+
 ## What it means
 
-- **Axiom 7's flag stays,** because "built by adding and multiplying" is a reading, not derived. But it is now an
+- **After round 3, axiom 7 rests on reading axiom 1 literally:** the joint is made from a cell's entries and numbers by
+  the operation on its dials, with values that never wrap round. Then it is derived (Lean for every finite cell). Whether
+  to read axiom 1 that way is Brennan's call.
+- **Axiom 7's flag stays until then,** because "built by adding and multiplying" is a reading, not derived. But it is now an
   algebraic reading with a proved consequence for every finite cell, where round 4's was analytic with a cited one for
   2 × 2 cells.
 - **The two flagged patches 6 and 7 now lean on the same kind of reading.** C104 found axiom 6 is exactly closure: a
@@ -87,6 +159,7 @@ The impostor fails exactly here: the sign or phase of a determinant is not a pol
   operation's own moves. If "the theory is built on one operation" is read as "nothing acts except by adding and
   multiplying", both would follow. Reading it that way would change the axioms page, so it is a question for Brennan, not
   a change made here.
+- **The append-only log is settled as a route too,** and it shows the reading needs values that never wrap round.
 - **Frames, charts and units are settled as routes:** none of them moves or removes the wall, and none makes the
   impostor smooth. The two-chart structure does explain why the wall needs a partner at infinity.
 
@@ -103,6 +176,7 @@ Nothing is fitted and nothing is compared with a measurement.
 - Section B assumes the placement is given as a finite sum of pieces, each scaling as a power of the number, and that
   the first-degree piece adds. That every polynomial map splits this way, and that a first-degree polynomial piece is
   linear, is known algebra, not proved here. The scale is tested only at powers of 2, and 2^a − 2^b must cancel.
+- Section D's mod-5 map is checked by `decide` on its numbers and one failed sum; that it multiplies is proved on every commutative ring.
 - Section C's frame changes are maps that carry the operation and reach every value; units are k ↦ k′ with k′ ≠ 0.
 - Labels (docs/REALITY-CHECK.md): the step from "built by adding and multiplying" to adding is **derived** (Lean); the
   reading itself is **unproven**; axiom 7 as a whole is **partly derived**.
@@ -112,11 +186,11 @@ Nothing is fitted and nothing is compared with a measurement.
 - **Known:** the projective line as two charts glued by x ↦ 1/x; absorbing elements are unique and preserved by onto
   homomorphisms; continuity at a point doesn't depend on the chart; a polynomial map that is homogeneous of degree one
   is linear (split by degree; the Vandermonde determinant); multiplicative maps of matrices built from det (Jodeit and
-  Lam 1969).
+  Lam 1969); over a finite field every function is a polynomial (Lagrange interpolation) and t^p = t (Fermat); writing a·b with a shifted circle operation is elementary.
 - **Ours (reframing):** the sign-of-determinant placement as a Lean witness that no tear is independent of the operation;
   the observation that the second chart is the operation's inverse and sees the impostor unchanged; the wall as the one
   thing every operation-respecting frame keeps; and the algebraic reading "the joint uses only the operation's own
-  moves" as the replacement for smoothness, with its consequence proved for every degree and cell size. **Novelty
+  moves" as the replacement for smoothness, with its consequence proved for every degree and cell size; and the mod-5 witness that the reading needs values that never wrap round. **Novelty
   unsure** for the doubling elimination as a Lean proof; the facts it proves are textbook.
 - Row C111 in [CLAIMS.md](../../../../../docs/CLAIMS.md).
 
