@@ -30,7 +30,7 @@ Rules for sorting:
 - **New here:** a real search found nothing, or the audit found the pieces but not the link. Say exactly what's new.
 - **Unsure:** the search was thin or not done. These are the next literature checks.
 
-## Known (82)
+## Known (83)
 
 | # | Item | What's known, or exactly what's new here | Where | Added |
 |---|---|---|---|---|
@@ -118,6 +118,7 @@ Rules for sorting:
 | K44 | Closed subsemigroups of a compact group are groups (no one-way road on a circle of turns); invariant cones and causal orders on Lie groups; c invariant under velocity composition, its value a unit choice; local update rules give light cones; reversible second-order automata; the leapfrog wave equation is exact at Courant number 1; causal sets grow by adding elements to the future, a regular lattice breaks Lorentz invariance and sprinkling keeps it; causal order fixes geometry up to scale | Hilgert-Hofmann-Lawson 1989; Einstein 1905; Lieb-Robinson 1972; Toffoli-Margolus 1987; Courant-Friedrichs-Lewy 1928; Bombelli et al. 1987; Rideout-Sorkin 2000; Dowker-Henson-Sorkin 2004; Hawking-King-McCarthy 1976; Malament 1977 | `time-study/grown-helix` | 2026-11-30 |
 | K45 | A linear recurrence run backward has the reciprocal polynomial, and is conjugate to its reverse only if its spectrum is closed under inversion (invertible is not reversible); the number of expanding directions is a conjugacy invariant; Narayana's cows grow by the supergolden (Pisot) ratio; causal sets: order + number = geometry, sequential growth with label invariance and Bell causality, Λ ~ 1/√V, sprinkling keeps Lorentz invariance, Kleitman–Rothschild dominance, no quantum dynamics yet | Lamb-Roberts 1998; Devaney 1976; Katok-Hasselblatt 1995; OEIS A000930; Bombelli et al. 1987; Rideout-Sorkin 2000; Sorkin 1991; Ahmed et al. 2004; Dowker-Henson-Sorkin 2004; Kleitman-Rothschild 1975; Surya 2019 | `time-study/written-edge` | 2026-11-30 |
 | K46 | Newton's forward differences and falling factorials; dual numbers with ε² = kε and the time-scale product rule; Taylor-mode automatic differentiation; forward Euler's stability disc and backward Euler; symmetric (adjoint) one-step methods and Crank–Nicolson; the explicit heat-step limit; Kovalevskaya's divergent heat series; leapfrog and upwind exact at Courant 1; related rates; Gaussian integral by polar coordinates. New is only the reading: the time step is the operation, backward Euler's slope is the operation's inverse, the stability disc is centred on the wall | Boole 1860; Jordan 1939; Hilger 1988; Moore 1966; Dahlquist 1963; Hairer-Lubich-Wanner 2006; Crank-Nicolson 1947; Courant-Friedrichs-Lewy 1928; Kovalevskaya 1875; Stewart, Calculus | `7_2_9__jet-solver` | 2026-12-01 |
+| K47 | The twist cost of a smooth field is the squared commutator of its currents (Skyrme 1961), on a 2-sphere the Faddeev–Niemi term (1997); with it Hopf knots are stable at a size set by the two strengths (Battye–Sutcliffe 1998), without it Derrick's scaling (1964) shrinks them; pressure scales as volume and only squeezes; decay rate = assault frequency × Gamow factor (1928) | new framing: the stretch cost as sync and the twist cost as the operation's order gap, so the clock net's collapses and the Skyrme term are one fact; decay read as soup hits | `4_4_29_37__smooth-soup-knots` | 2026-12-03 |
 
 ## New here (33)
 

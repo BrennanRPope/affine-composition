@@ -1,0 +1,7 @@
+PASS stretch gradient matches finite differences -2.657482 vs -2.657482
+PASS twist gradient matches finite differences 6087.064745 vs 6087.075328
+PASS a complex-phase (commuting) field has zero twist cost E4 = 0.0e+00, E2 = 38.4
+PASS solid angle of a big triangle is large where the cross-product area is not 2.802 vs 0.500
+PASS start knot has Hopf charge -1 Q = -0.995
+PASS E2 grows with size, E4 shrinks with it (ratio 1.5) E2 ratio 1.531, E4 ratio 1.499
+6 of 6 pass
