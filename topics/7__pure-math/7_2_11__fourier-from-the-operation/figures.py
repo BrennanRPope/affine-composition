@@ -1,5 +1,8 @@
 """Pictures for page 7.2.11: the Fourier transform from the operation. Run: python3 figures.py (numpy, matplotlib).
 
+f0: the connections map, drawn round the operation's own shape: every element is a line y = m·x + b through the one
+    point (−1/k, −1/k); the lift, the log ruler, waves, the convolution rule, the wall as a horizon, the mod-p cousin
+    and the k = 0 limit sit round that fan of lines.
 f1: the log ruler: equal log-ruler steps on the a line crowd toward the wall -1/k, which is a horizon.
 f2: one wave, two views: against a it chirps faster and faster toward the wall; against the log ruler it is a plain wave.
 f3: the convolution rule: f, g and their operation-convolution, and the transform of the convolution on top of the
@@ -160,4 +163,128 @@ ax[2].set_xlabel("discrete log of a")
 fig.tight_layout()
 fig.savefig("figures/f5-finite-cousin-mod13.png", dpi=110)
 plt.close(fig)
-print("wrote 5 figures")
+
+
+# f0: the connections map, drawn around the operation's own shape. Every element a is the line y = m·x + b with
+# m = 1 + k·a and b = a (page 0.7), and every one of those lines passes through the one point (−1/k, −1/k): the
+# operation is the scalings about that point. Its slopes multiply (the lift), the flat line is the wall, and the
+# views of the page sit round the fan, each tied to the fan by what it reads off a line.
+from matplotlib.patches import FancyArrowPatch
+
+fig = plt.figure(figsize=(13, 9.2))
+fig.text(0.5, 0.975, "One operation, seven views: how the Fourier transform hangs off the shape of a ∘ₖ b",
+         ha="center", va="top", fontsize=15, weight="bold")
+fig.text(0.5, 0.94, "each element a is the line y = m·x + b with slope m = 1 + k·a and intercept b = a; at k = 0.5 they "
+         "all turn about one point, (−1/k, −1/k)", ha="center", va="top", fontsize=10.5, color="#444444")
+
+# the centre: the fan of lines
+axc = fig.add_axes([0.34, 0.30, 0.32, 0.50])
+xs = np.linspace(-6, 4, 2)
+cmap = matplotlib.colormaps["viridis"]
+els = [-1.9, -1.75, -1.5, -1.0, -0.5, 0.0, 1.0, 2.5, 5.0, 9.0]
+for a_ in els:
+    m_ = 1 + k * a_
+    t = 0.08 + 0.84 * (math.log(m_) / k + 6) / 11
+    axc.plot(xs, m_ * xs + a_, color=cmap(min(max(t, 0), 1)), lw=1.6)
+axc.plot(xs, 0 * xs + wall, color=RED, lw=3)                        # a = −1/k: slope 0, the wall
+axc.plot([wall], [wall], "o", color="black", ms=8, zorder=5)
+axc.plot(xs, xs, color="black", lw=2.4)                               # a = 0: y = x, does nothing
+axc.text(2.5, 0.5, "a = 0\n(y = x)", fontsize=9, bbox=dict(fc="white", ec="none", pad=1))
+axc.text(0.2, -3.0, "the wall a = −1/k:\nthe flat line, slope 0", color=RED, fontsize=9)
+axc.text(wall - 0.2, wall + 0.45, "the pivot\n(−1/k, −1/k)", ha="right", fontsize=9)
+axc.text(-5.8, 5.0, "steep: big a,\nlog ruler far right", fontsize=8.5, color=cmap(0.62))
+axc.text(0.2, -5.4, "nearly flat: a near the wall,\nlog ruler far left", fontsize=8.5, color=cmap(0.1))
+axc.set_xlim(-6, 4)
+axc.set_ylim(-6, 6)
+axc.set_xticks([])
+axc.set_yticks([])
+axc.set_title("the operation's shape: a fan of lines", fontsize=11)
+for s in ["left", "bottom"]:
+    axc.spines[s].set_color("#bbbbbb")
+
+
+def box(x, y, w, h, title, body, colour):
+    ax_ = fig.add_axes([x, y, w, h])
+    ax_.set_xticks([])
+    ax_.set_yticks([])
+    for s in ax_.spines.values():
+        s.set_visible(True)
+        s.set_color(colour)
+        s.set_linewidth(1.6)
+    ax_.text(0.04, 0.95, title, transform=ax_.transAxes, va="top", fontsize=10.5, weight="bold", color=colour)
+    ax_.text(0.04, 0.80, body, transform=ax_.transAxes, va="top", fontsize=8.8, linespacing=1.35)
+    return ax_
+
+
+def link(p, q, label, colour, rad=0.0):
+    fig.patches.append(FancyArrowPatch(p, q, transform=fig.transFigure, arrowstyle="-|>", mutation_scale=16,
+                                       lw=1.6, color=colour, connectionstyle=f"arc3,rad={rad}"))
+    fig.text((p[0] + q[0]) / 2, (p[1] + q[1]) / 2 + 0.012, label, ha="center", fontsize=8.5, color=colour,
+             style="italic", bbox=dict(fc="white", ec="none", pad=1))
+
+
+# 1. the lift (top left)
+b1 = box(0.02, 0.62, 0.28, 0.24, "1. the lift (C02, proved)",
+         "following one line with another multiplies\nthe slopes: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b)\n\n"
+         "so the operation is multiplication,\nread on the slope m", BLUE)
+# 2. the log ruler (top right): tau against a
+b2 = box(0.70, 0.62, 0.28, 0.24, "2. the log ruler (log and exp)",
+         "τ = ln m / k turns multiplying into adding:\nτ(a ∘ₖ b) = τ(a) + τ(b); exp turns it back", GREEN)
+ins = b2.inset_axes([0.12, 0.08, 0.80, 0.42])
+aa = np.linspace(wall + 1e-3, 8, 400)
+ins.plot(aa, tau(aa), color=GREEN)
+ins.axvline(wall, color=RED, lw=1.5)
+ins.set_xticks([])
+ins.set_yticks([])
+ins.set_ylim(-8, 5)
+ins.text(wall + 0.25, -7, "τ → −∞", color=RED, fontsize=8)
+# 3. waves and the transform (right middle)
+b3 = box(0.70, 0.33, 0.28, 0.24, "3. waves → Fourier / Mellin",
+         "χ(a) = m^(iω/k) = e^(iω·τ): a plain wave on the\nlog ruler, a chirp on a (wave_op, proved)", ORANGE)
+ins = b3.inset_axes([0.06, 0.06, 0.88, 0.42])
+aa = np.linspace(wall + 2e-3, 6, 3000)
+ins.plot(aa, np.cos(3 * tau(aa)), color=ORANGE, lw=0.8)
+ins.axvline(wall, color=RED, lw=1.5)
+ins.set_xticks([])
+ins.set_yticks([])
+# 4. the convolution rule (bottom right)
+b4 = box(0.70, 0.04, 0.28, 0.24, "4. convolution → product (proved)",
+         "combine two shapes point by point with ∘ₖ:\nthe transform of the result is the product\nof the "
+         "two transforms (transform_conv)\n\nweighted by da/(1 + k·a), which every\nline keeps (weight_kept)", ORANGE)
+# 5. the finite cousin (bottom left): the mod-13 cycle
+b5 = box(0.02, 0.04, 0.28, 0.24, "5. mod a prime: the quantum version",
+         "k = 1 mod 13: the twelve\nelements off the wall go\nround one cycle; the wall\n12 sits outside\n"
+         "the transform is the quantum\nFourier transform, reordered\nby the discrete log", "#7d3c98")
+ins = b5.inset_axes([0.60, 0.26, 0.38, 0.58])
+cyc = [0, 1, 3, 7, 2, 5, 11, 10, 8, 4, 9, 6]
+for i, e in enumerate(cyc):
+    th = math.pi / 2 - 2 * math.pi * i / 12
+    ins.plot(math.cos(th), math.sin(th), "o", color="#7d3c98", ms=4)
+    ins.text(1.32 * math.cos(th), 1.32 * math.sin(th), str(e), ha="center", va="center", fontsize=6.5)
+ins.plot(0, 0, "s", color=RED, ms=5)
+ins.text(0, -0.35, "12", ha="center", fontsize=6.5, color=RED)
+ins.set_xlim(-1.6, 1.6)
+ins.set_ylim(-1.6, 1.6)
+ins.set_aspect("equal")
+ins.axis("off")
+b5.text(0.97, 0.03, "amplitudes: partly\nborrowed (axioms 6, 7)", transform=b5.transAxes, fontsize=7.6,
+        va="bottom", ha="right", color=GREY)
+# 6. the wall as a horizon (left middle)
+b6 = box(0.02, 0.33, 0.28, 0.24, "6. the wall is a horizon",
+         "the flat line (slope 0) swallows everything;\non the log ruler it is infinitely far away\n\n"
+         "a shape that doesn't fade there has\ninfinite weight: the first try missed\nby 10% here (kept as F6)", RED)
+# 7. k → 0 (bottom centre)
+b7 = box(0.36, 0.04, 0.28, 0.17, "7. turn the dial to k = 0",
+         "the pivot runs off to infinity, every slope is 1,\nthe lines are shifts, τ = a, and the transform\n"
+         "is the ordinary Fourier transform", GREY)
+
+link((0.30, 0.74), (0.40, 0.70), "read the slope", BLUE)
+link((0.62, 0.70), (0.70, 0.74), "take the log", GREEN)
+link((0.84, 0.62), (0.84, 0.57), "waves on τ", ORANGE)
+link((0.84, 0.33), (0.84, 0.28), "integrate", ORANGE)
+link((0.37, 0.40), (0.30, 0.45), "slope 0", RED)
+link((0.38, 0.33), (0.25, 0.28), "count mod p", "#7d3c98")
+link((0.50, 0.30), (0.50, 0.21), "k → 0", GREY)
+fig.savefig("figures/f0-connections-map.png", dpi=110)
+plt.close(fig)
+print("wrote 6 figures")

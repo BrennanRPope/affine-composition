@@ -13,7 +13,15 @@ universal like this, we should and it's about shape and the view of things and p
 include it." A check found that it didn't: "Fourier" showed up on about forty pages, always as a borrowed textbook
 tool, never derived. He said "Yes a derived page makes sense", and then, on the quantum version, "Add the section".
 
-![The a line at k = 0.5, with ticks one log-ruler step apart crowding toward the wall, and the same ticks evenly spaced on the log ruler](figures/f1-log-ruler.png)
+Later that morning he added: "With the Fourier transform, we could show the various connections there as well in
+the shape of our operation". The picture below does that. Every element a is a line y = m·x + b with slope
+m = 1 + k·a and intercept b = a ([0.7](../../0__trunk/0_7__slope-intercept/README.md)), and all of them turn about the
+one point (−1/k, −1/k). That fan of lines is the operation's shape, and each view on this page reads something off it:
+the slope (the lift), the log of the slope (the log ruler), a wave on that log (the transform), the flat line (the
+wall, a horizon), the slopes counted mod a prime (the quantum version), and the fan opening into parallel lines as
+k → 0 (ordinary Fourier).
+
+![A fan of lines through one point, the operation's elements, with the flat red line as the wall; round it seven boxes linked by arrows: the lift, the log ruler, waves and the Fourier or Mellin transform, convolution to product, the wall as a horizon, the mod-13 cycle and the quantum Fourier transform, and the k = 0 limit](figures/f0-connections-map.png)
 
 ## The result first
 
@@ -22,7 +30,7 @@ assumed. Everything follows from the lift, 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + 
 
 1. **The view that makes it plain (the log ruler).** Read every element by τ(a) = ln(1 + k·a)/k. Then
    τ(a ∘ₖ b) = τ(a) + τ(b): the operation is plain adding, on the side of the wall that holds 0. The wall itself is
-   infinitely far away on that ruler, a horizon (picture above).
+   infinitely far away on that ruler, a horizon (Step 1's picture).
 2. **Waves (proved in Lean).** For any map φ that turns multiplication into multiplication, χ(a) = φ(1 + k·a) turns
    the operation into multiplication: χ(a ∘ₖ b) = χ(a)·χ(b). With φ(m) = m^(iω/k) the waves are
    χ_ω(a) = e^(iω·τ(a)), plain waves on the log ruler.
@@ -53,7 +61,9 @@ at once:
 - **Only one side of the wall.** ln needs 1 + k·a > 0, the side holding 0. That side is closed under the operation
   (two positive slopes multiply to a positive slope). The other side isn't: two negative slopes give a positive one.
 - **The wall is a horizon.** As a approaches −1/k, τ runs off to −∞. Equal steps on the log ruler crowd toward the
-  wall on the a line, like ticks on a slide rule (picture above).
+  wall on the a line, like ticks on a slide rule (picture below).
+
+![The a line at k = 0.5, with ticks one log-ruler step apart crowding toward the wall, and the same ticks evenly spaced on the log ruler](figures/f1-log-ruler.png)
 
 F1 checks τ(a ∘ₖ b) = τ(a) + τ(b) for k = −0.8, −0.3, 0.2, 0.5 and 2, worst miss 1.8e-14. Brennan's "view of things
 and perspectives" is meant literally here: the operation and plain adding are the same thing seen on two rulers.
@@ -204,6 +214,6 @@ is not the transform built from the q-sum's characters (added to the naming coll
 
 - [`checks.py`](checks.py) and [`checks_output.txt`](checks_output.txt): F1 to F10, about 20 s (numpy, scipy).
   Run through `python3 tools/run_checks.py topics/7__pure-math/7_2_11__fourier-from-the-operation/checks.py`.
-- [`figures.py`](figures.py) and [`figures/`](figures/): the five pictures (numpy, matplotlib).
+- [`figures.py`](figures.py) and [`figures/`](figures/): the six pictures (numpy, matplotlib).
 - Lean: [`Lean_7_2_11__FourierBridge.lean`](../../../lean-library/FusedAlgebra/Topics/Lean_7_2_11__FourierBridge.lean),
   sixteen theorems in core Lean, in the library build.
