@@ -15,6 +15,22 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-03 20:40 · added, partly derived: the tensor product joins the core results (C108)
+
+- **Why:** Brennan, on a call: "I feel strongly that we should include" the tensor product (20:40), then, asked whether
+  to list it in the core results marked partly derived until the wall gap closes: "That feels like something we need to
+  have as part of our core results" (20:40).
+- **Fixed:** the path from the axioms to how two systems combine, and so to entanglement (C98), now has its own core
+  result: for finite cells the product is forced by the operation given one reading, a cell's copy in the joint has no
+  tear at the wall ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), rounds 1 to 4).
+  Listed under results checked numerically only (section 3), since the forcing step is checked, not proved in Lean.
+- **Broke or put at risk:** it is partly derived. It rests on axiom 7's "no tear at the wall" reading, which is not
+  derived, and the axioms alone leave a map that doesn't halve; the step from smoothness to adding is cited and checked
+  for 2 × 2 complex cells only; it fails for infinite cells. Axiom 7 stays flagged; a separate pure-math thread is
+  trying to derive the reading.
+- **Pages and claims:** docs/AXIOMS.md (section 3 row, picture), 3.3.3.3, C108.
+- **Commit:** this push.
+
 ### 2026-12-03 20:13 · narrowed, flag stays: axiom 7 now rests on smoothness at the wall, not on the dial (C108)
 
 - **Why:** Brennan, "Ah, I want to start deriving the halving rule" (19:49), then, asked whether round 4 goes on main:
