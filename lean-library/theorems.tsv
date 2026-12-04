@@ -2631,6 +2631,19 @@ FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.once_is_mult	prope
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.place_by_place	propext
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.slope_circ	propext
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.swap_not_built	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.circK_zero	propext
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.conj_not_mult	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.conj_real_rezero	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.cube_moves_zero	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.dial_rezero_slope	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.mult_rezero	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.normscale_moves_zero	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.normscale_not_mult	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.normscale_phase_rezero	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.rezero_iff	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.rezero_is_mult	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.rezero_undone	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.square_moves_zero	
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.J_sq	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.circ_order_gap	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.circ_stretch_gap	propext, Classical.choice, Quot.sound

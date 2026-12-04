@@ -1,0 +1,12 @@
+PASS units mod 5 (order 4): zero moved by every value -> 4 maps, all 4 multiplications
+PASS units mod 5: zero moved only by +-1 -> 16 maps (|G|^(|G|/2) = 16), only 4 multiplications
+PASS units mod 7 (order 6): zero moved by every value -> 6 maps, all 6 multiplications
+PASS units mod 7: zero moved only by +-1 -> 216 maps (|G|^(|G|/2) = 216), only 6 multiplications
+PASS units mod 9 (order 6): zero moved by every value -> 6 maps, all 6 multiplications
+PASS units mod 9: zero moved only by +-1 -> 216 maps (|G|^(|G|/2) = 216), only 6 multiplications
+PASS power 2: moving the zero then turning differs from turning then moving (|gap| = 0.578)
+PASS power 3: moving the zero then turning differs from turning then moving (|gap| = 1.244)
+PASS multiplication by t commutes with every move of the zero (worst gap 2.0e-15)
+PASS conjugation: commutes with real moves (worst 0.0e+00), not with i (gap 2.24)
+PASS Kerr turn z*exp(i g|z|^2): commutes with phase moves (worst 6.0e-15), not with a size move (gap 3.08)
+ALL PASS

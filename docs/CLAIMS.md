@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 25 at 1 (restates), 72 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 78 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 25 at 1 (restates), 73 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 79 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -62,12 +62,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 46 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 47 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 17 known, 87 known results read through the operation, 8 not found in print, 6 unsure. 61 are bounds. Write-ups: 111 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 17 known, 88 known results read through the operation, 8 not found in print, 6 unsure. 62 are bounds. Write-ups: 112 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -143,6 +143,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C107 | theorem | 1 | ready | reframing, bound | A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round … | C02, C03 |
 | C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, once a built turn can be undone … | C02, C104, C111 |
 | C114 | theorem | 2 | ready | reframing | Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the … | C04, C10 |
+| C119 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose rule can't tell where the zero … | C02, C112 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -323,6 +324,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
             C116 [theorem, known, bound] No grouped home holds the octonions: the operation at k = 1 fails to group on the …
         C117 [theorem, reframing, write-up draft] The Cartesian product is the operation's cross term: picking from A, from B or from both …   (also uses C03)
             C118 [theorem, reframing, write-up draft] Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of …   (also uses C02)
+        C119 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose …   (also uses C112)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -879,6 +881,17 @@ No grouped home holds the octonions: the operation at k = 1 fails to group on th
 - **Importance 1 (restates):** Base 1 (bound, known): the edge of the hybrid; everything up to the quaternions and Grassmann fits one home, the octonions cannot.
 - **Uses:** C115
 - **Sources and notes:** Octonions are not associative (Graves 1843, Cayley 1845); a faithful copy inside an associative algebra would be associative. Ours: stated for the operation and used as the edge of the number-system workflow (moves that fail to group leave the operation).
+
+### C119 · theorem · reframing · bound
+
+Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose rule can't tell where the zero sits is composition with one fixed value, so it multiplies the slope and is undone for free, on any set, grainy or finite, with no smoothness and no 'built by the operation'; if the zero moves only by turns, not sizes, size-dependent (Kerr-type) turns and conjugation escape.
+
+- **Page:** [4.4.29.32.1.2-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_2__no-shared-zero/README.md) No shared zero: a turn that can't tell where a cell's zero sits is a multiplication, so axiom 2's own zeros give axiom 6 with no smoothness; moves by turn alone let size-dependent turns through (write-up ready)
+- **Lean:** `NoSharedZero.rezero_is_mult`, `NoSharedZero.mult_rezero`, `NoSharedZero.rezero_iff`, `NoSharedZero.rezero_undone`, `NoSharedZero.dial_rezero_slope`, `NoSharedZero.cube_moves_zero`, `NoSharedZero.square_moves_zero`, `NoSharedZero.conj_real_rezero`, `NoSharedZero.conj_not_mult`, `NoSharedZero.normscale_phase_rezero`, `NoSharedZero.normscale_not_mult`, `NoSharedZero.normscale_moves_zero`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_2__no-shared-zero/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_2__no-shared-zero/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: replaces axiom 6's two readings, built by the operation and undoing, with a reading of axiom 2 already in place, needs no smoothness, and names exactly what escapes without moves by size; bounds stop at 2). *Hinges on:* Rises if Brennan reads a frame's own rulers as a cell's own unit of size, which would take axiom 6's flag off but for the tick reading. Falls if a cell's zero can be moved only by turns, since then Kerr-type turns stand.
+- **Uses:** C02, C112
+- **Sources and notes:** Maps of a group commuting with every left shift are the right shifts (standard; Cayley); antiunitary conjugation (Wigner 1931); phase-equivariant nonlinear turns (Kerr; Weinberg 1989) and their signalling (Gisin 1990; Polchinski 1991). Ours: axiom 2's own zero read as a symmetry of turns, giving axiom 6 on any set, and the bound that moves by size are needed.
 
 ### C71 · theorem · known · bound
 
