@@ -60,11 +60,11 @@ Mostly it re-reads things that are known:
 - **Inclusion–exclusion.** The negative-dial union is inclusion–exclusion for independent sets; the cross term is the intersection.
 - **Fractional power sets.** Pages 1.4.5 and 1.4.6 asked for P^{1/2}. The dials halve the power set by joining (√2 − 1, claim C19) but never by iteration (C20); with choice there is no dyadic dial, and without choice it is open. This page adds nothing to that; it is where the earlier work stopped.
 
-What looks new, if anything, is small: the product read as the dial gap, negative dials as unions in a universe with the wall at the universe, and division as the operation's undo by grouping. Round 2 (next) asks the bigger question Brennan raised: start from properties, not elements.
+What looks new, if anything, is small: the product read as the dial gap, negative dials as unions in a universe with the wall at the universe, and division as the operation's undo by grouping. Round 2, below, takes the bigger question Brennan raised: start from properties, not elements.
 
-## Next: properties first (round 2, not started)
+## Round 2: properties first
 
-Brennan's words: "the sets with properties actually might be a really important idea", "property theory... a set of elements, but those elements have properties", "we just need to handle the slipperiness... go to the work and actually handle it", and "relational algebra might have fixed a lot of it". The plan: take relational algebra (typed tuples; product, join, projection, selection, division) as the model to match; test whether the append-only ordered log, where a property may refer only to things already built, gives a stratification that blocks Russell's paradox the way type theory does, and prove what holds in Lean; and handle intensional versus extensional equality. Literature to check first: type theory, NF and stratification, Codd, intensional logic, property theory.
+Brennan's words: "the sets with properties actually might be a really important idea", "we just need to handle the slipperiness... go to the work and actually handle it", and "relational algebra might have fixed a lot of it". Page [7.1.5.1.1](7_1_5_1_1__properties-log/README.md) does it: in the append-only log a property may only test entries already written, and then Russell's paradox goes away (nothing contains itself, no set of everything), extensional equality divides entries into sets, and relational division returns a product's factor, all in Lean. Known math (the iterative picture, type theory, Codd), read through the log. Its miss matches this page's: a whole-number log builds only finite sets.
 
 ## Assumptions
 

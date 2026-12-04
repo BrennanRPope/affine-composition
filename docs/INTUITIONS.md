@@ -25,8 +25,9 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Came out:* **mostly holds for finite sets, stops at two places.** The product is the gap between dial 1 and dial 0,
   power sets compose by ∘₁, unions of independent sets inside a universe are negative dials with the wall at the
   universe, and division is the operation's undo by grouping. Misses: the union of freely overlapping sets is not a
-  function of the sizes, and for infinite sets the dial drops out (a ∘ₖ b = max(a, b), with choice). The properties
-  idea is round 2, not started.
+  function of the sizes, and for infinite sets the dial drops out (a ∘ₖ b = max(a, b), with choice). Round 2 (properties first, [7.1.5.1.1](../topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/7_1_5_1_1__properties-log/README.md)):
+  his hunch that relational algebra already handled the slipperiness holds; it and the append-only log both build only
+  from what is already there, which removes Russell's paradox; the log builds only finite sets.
 - *Known:* the counts and bijections are known (pointed sets, inclusion–exclusion, Codd's division, cardinal arithmetic);
   the readings through one operation are ours.
 

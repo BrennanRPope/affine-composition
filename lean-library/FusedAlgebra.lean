@@ -220,5 +220,6 @@ import FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries
 import FusedAlgebra.Topics.Lean_4_4_29_37__TwistCost
 import FusedAlgebra.Topics.Lean_7_2_11__FourierBridge
 import FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation
+import FusedAlgebra.Topics.Lean_7_1_5_1_1__PropertiesLog
 import FusedAlgebra.Topics.Lean_4_4_29_38__LocalK
 import FusedAlgebra.Lean_9_4_1__Deprecated
