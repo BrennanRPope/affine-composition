@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 24 at 1 (restates), 69 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 75 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 25 at 1 (restates), 70 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 76 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -52,6 +52,7 @@ The few theorems to read first, all proved in Lean. The same list is [headlines.
 - **C05** (importance 0) The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a; composing two such lines gives the line of a ∘ₖ b, every one keeps the centre −1/k fixed, and the slope is 0 exactly at a = −1/k.
 - **C10** (importance 2) Velocity addition (u + v)/(1 + uv) is the operation in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
 - **C12** (importance 1) In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = M/r, and full light bending forces γ = 1.
+- **C115** (importance 2) The problem's moves pick the number system: a move with u² = p·u + q carries the operation in a plane that is complex if p² + 4q < 0, dual if it is 0 and split if it is a non-zero square; and the built four-part join holds every associative system the theory uses as a slice along one move: split, complex, dual, the quaternions and a Grassmann pair.
 
 ## The ladder
 
@@ -59,12 +60,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 42 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 44 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 16 known, 84 known results read through the operation, 8 not found in print, 6 unsure. 60 are bounds. Write-ups: 109 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 17 known, 85 known results read through the operation, 8 not found in print, 6 unsure. 61 are bounds. Write-ups: 111 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -82,6 +83,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C06 | theorem | 0 | ready | known | Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in the two orders, so for … | C05 |
 | C07 | theorem | 2 | ready | known | The two-dial law (a + b + k·ab)/(1 − d·ab) is associative, is the map x ↦ (m·x + b)/(c·x + 1) with m = 1 + k·a, b = a … | C01, C05 |
 | C08 | theorem | 1 | ready | reframing | On the fused hyperoperation ladder, rung n is commutative exactly at n = 1, 2, associative exactly at n = 1, 2, has an … | C01 |
+| C115 | theorem | 2 | ready | reframing | The problem's moves pick the number system: a move with u² = p·u + q carries the operation in a plane that is complex … | C02, C07, C10, C33, C114 |
+| C116 | theorem | 1 | ready | known, bound | No grouped home holds the octonions: the operation at k = 1 fails to group on the octonion units e1, e2, e4, so no … | C115 |
 | C23 | checked result | 3 | ready | unsure, bound | The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; … | C05, C06, C07 |
 | C99 | checked result | 2 | ready | reframing, bound | Knocking out one axiom at a time, the frozen particles of C75 need axioms 2, 3, 6 and 7 on a grain (square, cubic or … | C75, C78, C82 |
 
@@ -312,6 +315,8 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C109 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
         C111 [theorem, reframing, bound] No tear at the wall, C108's one reading, is independent of the operation, no frame or …   (also uses C04, C104, C108)
         C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, …   (also uses C104, C111)
+        C115 [theorem, reframing] The problem's moves pick the number system: a move with u² = p·u + q carries the …   (also uses C07, C10, C33, C114)
+            C116 [theorem, known, bound] No grouped home holds the octonions: the operation at k = 1 fails to group on the …
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -842,10 +847,32 @@ Flagged axiom 5's form follows with x = 2 once every motion of a frame is set by
 Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the wall and below it only on its near side, the moving clock stops there and nowhere before, the lean is hyperbolic and no real squeeze keeps a circle; the wall is light one way only (the other sits at infinity), past it speeds pass light, and c's value is units.
 
 - **Page:** [4.4.20.1-S](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md) A leaning helix: is a particle's speed the tilt of its clock? (write-up ready)
-- **Lean:** `LeaningHelix.Wall.light_iff_wall`, `LeaningHelix.Wall.below_light_iff`, `LeaningHelix.Wall.past_wall`, `LeaningHelix.Wall.lean_hyperbola`, `LeaningHelix.Wall.clock_stops_near_wall`, `LeaningHelix.Wall.undo_flips`, `LeaningHelix.Wall.forced_hyperbola`, `Relativity.dop_lift`, `Relativity.dop_vel`
+- **Lean:** `LeaningHelix.Wall.light_iff_wall`, `LeaningHelix.Wall.below_light_iff`, `LeaningHelix.Wall.past_wall`, `LeaningHelix.Wall.lean_hyperbola`, `LeaningHelix.Wall.clock_stops_near_wall`, `LeaningHelix.Wall.undo_flips`, `LeaningHelix.Wall.forced_hyperbola`, `Relativity.dop_lift`, `Relativity.dop_vel`, `LeaningHelix.Doppler.below_iff`, `LeaningHelix.Doppler.light_iff_wall`, `LeaningHelix.Doppler.rate_sq`, `LeaningHelix.Doppler.compose_is_operation`
 - **Importance 2 (unifies):** Base 2: the operation's wall, the light-speed limit and time dilation as one picture, the leaning clock; known physics, with a sharp edge (one-sided, faster than light past the wall). *Hinges on:* Rises if the operation says why a particle needs both circular turns (complex, axiom 7) and this hyperbolic lean (real).
 - **Uses:** C04, C10
 - **Sources and notes:** Minkowski 1908 (speed as hyperbolic tilt); Bondi's k-calculus 1964 (Doppler factors multiply); a real squeeze keeps only hyperbolas (linear algebra). Ours: the wall as the leaning clock's light speed, one-sided, read through the lift as Doppler factor squared.
+
+### C115 · theorem · reframing
+
+The problem's moves pick the number system: a move with u² = p·u + q carries the operation in a plane that is complex if p² + 4q < 0, dual if it is 0 and split if it is a non-zero square; and the built four-part join holds every associative system the theory uses as a slice along one move: split, complex, dual, the quaternions and a Grassmann pair.
+
+- **Page:** [0.4.4.1-S](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md) Number jobs: the problem's moves pick the number system (Dec 4, 2026) (write-up ready)
+- **Lean:** `NumberJobs.plane_assoc`, `NumberJobs.plane_lift`, `NumberJobs.move_square`, `NumberJobs.psize_mul`, `NumberJobs.move_complex`, `NumberJobs.move_dual`, `NumberJobs.move_split`, `NumberJobs.split_in_join`, `NumberJobs.complex_in_join`, `NumberJobs.dual_in_join`, `NumberJobs.quaternions_in_join`, `NumberJobs.space_i`, `NumberJobs.grassmann_in_join`
+- **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (unifies): one rule picks complex, dual or split from the moves, and one built home holds every associative system the theory uses, which also answers why it has both circular turns and a hyperbolic lean. *Hinges on:* Would rise if the join were derived from the tensor product (3.3.3.3) in Lean and a tropical slice proved, so every system's job came from the axioms.
+- **Uses:** C02, C07, C10, C33, C114
+- **Sources and notes:** Classical sorting of 2D real algebras by a discriminant (Kantor and Solodovnikov 1989); Cl(3,1) ≅ M4(R) (Lounesto 2001); Frobenius 1878, Hurwitz 1898. The join is 4.4.20.1's (findings 15 to 19), whose pieces rest on flagged axiom 6's reading and a hand-written join: in the join the systems are partly derived. Ours: the operation's lift running through each plane, the tie to C07's wall split, and the reading of 'which number system' as a workflow step picked by the moves. Core result since Dec 4, 15:30 (Brennan: "Number systems are extremely core"); Grassmann is new here and not yet core (his call).
+
+### C116 · theorem · known · bound
+
+No grouped home holds the octonions: the operation at k = 1 fails to group on the octonion units e1, e2, e4, so no faithful map that keeps the operation sends them into any associative structure, maps under composition included.
+
+- **Page:** [0.4.4.1-S](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md) Number jobs: the problem's moves pick the number system (Dec 4, 2026) (write-up ready)
+- **Lean:** `NumberJobs.oct_not_grouped`, `NumberJobs.no_grouped_home`, `NumberJobs.no_octonions_among_maps`
+- **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py) (by hand)
+- **Importance 1 (restates):** Base 1 (bound, known): the edge of the hybrid; everything up to the quaternions and Grassmann fits one home, the octonions cannot.
+- **Uses:** C115
+- **Sources and notes:** Octonions are not associative (Graves 1843, Cayley 1845); a faithful copy inside an associative algebra would be associative. Ours: stated for the operation and used as the edge of the number-system workflow (moves that fail to group leave the operation).
 
 ### C71 · theorem · known · bound
 

@@ -104,6 +104,12 @@
      coordinates. `emb_injective`: that map loses nothing. `holds_standard` puts the three together; `built_works`:
      finding 16's join is a working system. That the faithful copy fills all four parts (an injective linear map of
      four numbers is onto) is rank–nullity, cited, not in core Lean.
+  Q. `Doppler`: a velocity named by its Doppler factor D ≥ 0 (Bondi's k), lift D², so every quantity stays rational.
+     `speed D` is the size of `Wall.speed (D²)`. `below_iff`: speed < 1 exactly when D > 0; `light_iff_wall`: speed = 1
+     exactly at the wall D = 0; `speed_pos`: off rest the speed is positive. `rate D = 2D/(D² + 1)` is the clock rate:
+     `rate_pos`, and `rate_sq`: rate² = 1 − speed². `compose_is_operation`: multiplying Doppler factors is the
+     operation on the elements (D² − 1)/k. These answer Reality Check's L1 (light speed) and L5 (clock rate) in
+     lean-library/RootCompositionRealityCheck.lean.
 -/
 namespace LeaningHelix
 
@@ -1341,5 +1347,163 @@ theorem holds_standard {E1 E2 E3 E4 : Pair → Pair} (h : Works E1 E2 E3 E4) :
   exact ⟨w, hw, emb_intertwines h w hw1 hw4, emb_injective h w hw1 hw4 hw⟩
 
 end Zigzag
+
+/-! ## Q. Doppler: speeds named by the Doppler factor, for Reality Check (Dec 4) -/
+
+namespace Doppler
+
+/-- Size of a number. -/
+def mag (x : Rat) : Rat := if x < 0 then -x else x
+
+/-- A velocity named by its Doppler factor D ≥ 0 (Bondi's k): its lift is D², and its speed, in units of light, is
+the size of the wall speed `Wall.speed (D²)`. -/
+def speed (D : Rat) : Rat := mag (Wall.speed (D * D))
+
+/-- The moving clock's rate against a resting one: 2D/(D² + 1), the 1/a of the lean (a² = (s + 1)²/(4s), s = D²). -/
+def rate (D : Rat) : Rat := 2 * D / (D * D + 1)
+
+theorem sq_nn (r : Rat) : 0 ≤ r * r := by
+  rcases (@Rat.le_total 0 r) with h | h
+  · exact Rat.mul_nonneg h h
+  · have h1 : 0 ≤ -r := by grind
+    have := Rat.mul_nonneg h1 h1
+    grind
+
+theorem den_pos (D : Rat) : 0 < D * D + 1 := by have := sq_nn D; grind
+
+theorem mag_sq (x : Rat) : mag x * mag x = x * x := by unfold mag; split <;> grind
+
+theorem speed_eq (D : Rat) : speed D = mag ((D * D - 1) / (D * D + 1)) := by
+  unfold speed Wall.speed; rfl
+
+theorem cancel (x y d : Rat) (hd : d ≠ 0) (h : x * d = y * d) : x = y := Front.cancel' x y d hd h
+
+/-- The speed squared, times (D² + 1)², is (D² − 1)². -/
+theorem speed_sq (D : Rat) :
+    speed D * speed D * ((D * D + 1) * (D * D + 1)) = (D * D - 1) * (D * D - 1) := by
+  rw [speed_eq, mag_sq]
+  have := den_pos D
+  have hm : (D * D - 1) / (D * D + 1) * (D * D + 1) = D * D - 1 := Rat.div_mul_cancel (by grind)
+  generalize (D * D - 1) / (D * D + 1) = q at hm ⊢
+  calc q * q * ((D * D + 1) * (D * D + 1)) = (q * (D * D + 1)) * (q * (D * D + 1)) := by grind
+    _ = (D * D - 1) * (D * D - 1) := by rw [hm]
+
+theorem lt_one_iff (n p q : Rat) (hp : 0 < p) (h : q * p = n) : q < 1 ↔ n < p := by
+  constructor
+  · intro hq; have := Rat.mul_lt_mul_of_pos_right hq hp; grind
+  · intro hn
+    by_cases hq1 : q = 1
+    · subst hq1; grind
+    · rcases (@Rat.le_total q 1) with h1 | h1
+      · grind
+      · have := Rat.mul_le_mul_of_nonneg_right h1 (Rat.le_of_lt hp); grind
+
+theorem neg_one_lt_iff (n p q : Rat) (hp : 0 < p) (h : q * p = n) : -1 < q ↔ -p < n := by
+  have := lt_one_iff (-n) p (-q) hp (by grind)
+  constructor
+  · intro hq; have := this.mp (by grind); grind
+  · intro hn; have := this.mpr (by grind); grind
+
+theorem frac_mul (D : Rat) : (D * D - 1) / (D * D + 1) * (D * D + 1) = D * D - 1 := by
+  have := den_pos D
+  exact Rat.div_mul_cancel (by grind)
+
+theorem sq_pos_iff (D : Rat) (h : 0 ≤ D) : 0 < D * D ↔ 0 < D := by
+  constructor
+  · intro h2
+    rcases (@Rat.le_total D 0) with h3 | h3
+    · have : D = 0 := by grind
+      subst this; grind
+    · rcases (@Rat.le_total D 0) with h4 | h4
+      · have : D = 0 := by grind
+        subst this; grind
+      · have : D ≠ 0 := by intro e; subst e; grind
+        grind
+  · intro h2; exact Rat.mul_pos h2 h2
+
+/-- Below light exactly on the wall's near side (core result C114, `Wall.below_light_iff`). -/
+theorem below_iff (D : Rat) (h : 0 ≤ D) : speed D < 1 ↔ 0 < D := by
+  have hp := den_pos D
+  have hm := frac_mul D
+  have a := lt_one_iff _ _ _ hp hm
+  have b := neg_one_lt_iff _ _ _ hp hm
+  have c := sq_pos_iff D h
+  rw [speed_eq]; unfold mag
+  split
+  · constructor
+    · intro e; have := b.mp (by grind); exact c.mp (by grind)
+    · intro e; have := b.mpr (by have := c.mpr e; grind); grind
+  · constructor
+    · intro e; have := a.mp e; exact c.mp (by grind)
+    · intro e; exact a.mpr (by grind)
+
+/-- Light speed exactly at the wall D = 0 (core result C114, `Wall.light_iff_wall`). -/
+theorem light_iff_wall (D : Rat) (h : 0 ≤ D) : speed D = 1 ↔ D = 0 := by
+  have hp := den_pos D
+  have hm := frac_mul D
+  have bl := below_iff D h
+  constructor
+  · intro e
+    rcases (@Rat.le_total D 0) with h1 | h1
+    · grind
+    · rcases (@Rat.le_total 0 D) with h2 | h2
+      · by_cases hz : D = 0
+        · exact hz
+        · have : 0 < D := by grind
+          have := bl.mpr this; grind
+      · grind
+  · intro e; subst e
+    rw [speed_eq]; unfold mag
+    have : ((0:Rat) * 0 - 1) / (0 * 0 + 1) = -1 := by
+      have := frac_mul 0; grind
+    rw [this]; grind
+
+/-- A moving clock below light runs at a positive rate. -/
+theorem rate_pos (D : Rat) (h : 0 < D) : 0 < rate D := by
+  unfold rate
+  have hp := den_pos D
+  have hm : 2 * D / (D * D + 1) * (D * D + 1) = 2 * D := Rat.div_mul_cancel (by grind)
+  rcases (@Rat.le_total (2 * D / (D * D + 1)) 0) with h1 | h1
+  · have := Rat.mul_le_mul_of_nonneg_right h1 (Rat.le_of_lt hp); grind
+  · rcases (@Rat.le_total (2 * D / (D * D + 1)) 0) with h2 | h2
+    · have : 2 * D / (D * D + 1) = 0 := by grind
+      rw [this] at hm; grind
+    · by_cases hz : 2 * D / (D * D + 1) = 0
+      · rw [hz] at hm; grind
+      · grind
+
+/-- The rate is slowed by γ: rate² = 1 − speed² (core result C114, `Wall.lean_hyperbola`). -/
+theorem rate_sq (D : Rat) : rate D * rate D = 1 - speed D * speed D := by
+  have hp := den_pos D
+  have hne : (D * D + 1) * (D * D + 1) ≠ 0 := by have := Rat.mul_pos hp hp; grind
+  apply cancel _ _ _ hne
+  have hs := speed_sq D
+  have hr : rate D * (D * D + 1) = 2 * D := by unfold rate; exact Rat.div_mul_cancel (by grind)
+  grind
+
+/-- Composing two velocities multiplies their Doppler factors, which is the operation on dial k: the elements
+(D² − 1)/k and (E² − 1)/k compose by a + b + k·ab to ((DE)² − 1)/k (the lift, `CircleOp.circK_lift`; written out here, `a + b + k·ab` is `CircleOp.circK k a b`). -/
+theorem compose_is_operation (k D E : Rat) (hk : k ≠ 0) :
+    let a := (D * D - 1) / k
+    let b := (E * E - 1) / k
+    a + b + k * a * b = ((D * E) * (D * E) - 1) / k := by
+  grind
+
+theorem mag_nn (x : Rat) : 0 ≤ mag x := by unfold mag; split <;> grind
+
+/-- Every speed off rest is positive: D² ≠ 1 gives speed D > 0. -/
+theorem speed_pos (D : Rat) (h : D * D ≠ 1) : 0 < speed D := by
+  have hs := speed_sq D
+  have hn : 0 ≤ speed D := by unfold speed; exact mag_nn _
+  cases Classical.em (speed D = 0) with
+  | inl h0 =>
+    rw [h0] at hs
+    have : (D * D - 1) * (D * D - 1) = 0 := by grind
+    cases Rat.mul_eq_zero.mp this with
+    | inl a => exact absurd (by grind) h
+    | inr a => exact absurd (by grind) h
+  | inr h0 => grind
+
+end Doppler
 
 end LeaningHelix

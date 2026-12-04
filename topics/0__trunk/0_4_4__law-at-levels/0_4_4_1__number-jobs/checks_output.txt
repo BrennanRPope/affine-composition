@@ -1,0 +1,16 @@
+PASS Delta < 0 gives no zero divisors, Delta = 0 a square-zero element, Delta = t^2 > 0 zero divisors but none square to zero (81 planes, p, q in -4..4)
+PASS all three kinds occur in that range: {'complex': 22, 'dual': 5, 'split': 20}
+PASS the shifted move w = 2u - p squares to Delta: (p,q) = (0,-1) -> -4, (0,0) -> 0, (0,1) -> 4
+PASS the size x^2 + pxy - qy^2 multiplies in every plane tried (the readout a plane carries)
+PASS the operation with a real dial groups and lifts to the plane's product in each plane
+PASS speed flips s1, s2, s3 square to +1 (split units)
+PASS the mass turn squares to -1 (the complex unit)
+PASS the four anticommute in pairs
+PASS their 16 products are independent: the join is all real 4x4 matrices, Cl(3,1)
+PASS the light ray s1 + mt squares to zero and is nonzero (the dual unit)
+PASS qi = s3 s2, qj = s1 s3, qk = s2 s1 are the quaternions: squares -1, ij = k, jk = i, ki = j
+PASS the space unit s1 s2 s3 squares to -1, commutes with the flips, anticommutes with the mass turn
+PASS Grassmann pair th1 = s1 + mt, th2 = s2 + s1 s2 s3 mt: each squares to 0, they anticommute, product nonzero
+PASS octonion witness: (e1 e2) e4 = -(e1 (e2 e4))
+PASS the operation at k = 1 on octonions fails to group on e1, e2, e4
+15 of 15 checks pass

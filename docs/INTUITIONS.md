@@ -11,6 +11,24 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 4, 2026
 
+### Picking the number system as part of the work: "we're trying to get the best view"
+
+- *His words (15:23 to 15:30 UTC, on a call; recorded by the voice assistant, so wording may be off):* "this should be
+  very fundamental to this framework because ... we're trying to get the best view of a particular problem. And so
+  picking the right number system ... needs to be ... something that falls out of doing the work ... part of the main
+  workflow." Then: "Number systems are extremely core."
+- *Context:* he had asked what quaternions, octonions and the rest are good for, given that the systems already fall
+  out of the theory. *(guess)* It ties to his reason for the whole project, that things get simpler when looked at in
+  a different way (Dec 3, 20:56).
+- *Tried:* [0.4.4.1](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md): a rule in Lean that
+  reads the system off the problem's moves (the sign of p² + 4q), and a check that the theory's built four-part join
+  holds every associative system as a slice.
+- *Came out:* **holds.** The moves pick complex, dual or split; one home holds them all with the quaternions and a
+  Grassmann pair, so switching is looking along another move. Miss: the octonions can't come in (no grouped home).
+  Tropical, p-adic and surreal numbers do jobs in our pages but aren't proved from the axioms.
+- *Known math:* the sorting and the home are known (two-dimensional algebras by discriminant; Cl(3,1) ≅ M₄(ℝ)); using
+  them as a workflow step picked by the moves is our reading.
+
 ### A spin axis that can point any way: "like a propeller ... like a rolling wheel or a Frisbee"
 
 - *His words (06:24 UTC, on a call; recorded by the voice assistant, so wording may be off):* a particle spins around

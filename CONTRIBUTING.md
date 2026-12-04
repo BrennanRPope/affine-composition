@@ -139,6 +139,12 @@ Brennan's words: "I prefer to use existing work to try to figure this out as opp
   which stayed numerical.
 - **Write the rule-it-out test first.** Before a run, write down what result would kill the idea, then run it, and
   keep the negatives (Brennan: "It's a lot like test-driven development").
+- **Let the moves pick the number system.** Before calculating, write the moves the problem makes, square each, and
+  read the sign: a move that squares to −1 (or Δ = p² + 4q < 0) wants complex numbers, +1 (Δ > 0) split, 0 dual;
+  moves that stop commuting but still group want the quaternions or the four-part join; moves that fail to group are
+  octonion territory, outside the operation. Read results back as reals. The rule, the job of each system and worked
+  examples are on [0.4.4.1](topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md) (Brennan, Dec 4,
+  2026: picking the right number system should be "part of the main workflow").
 - **Ask before anything goes into the axioms or the core results.** A proved theorem does not change them by itself.
   After each one, Brennan is asked whether and how to add it, with what that would change; pieces added by hand stay
   marked *unproven* until they are derived (Brennan: "I do want to be asked if it should be"). Read

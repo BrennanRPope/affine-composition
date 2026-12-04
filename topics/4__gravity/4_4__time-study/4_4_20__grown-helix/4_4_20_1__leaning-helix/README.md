@@ -451,6 +451,13 @@ swaps, placed faithfully. That this copy fills all four parts is rank–nullity,
       parts the same seed argument finds a copy; that the rest splits into copies too is cited (finding 17).
     - **Built from the operation?** Every piece of the standard system is a signed swap, and finding 16's join is the
       operation's own flips and quarter turns; so the hand-written join was already the only one there is.
+20. **Speeds named by the Doppler factor, for Reality Check** (Lean, Dec 4; section Q, `Doppler`). Name a velocity by its Doppler factor
+    D ≥ 0, the element with lift D². Then everything stays rational: the speed is the size of (D² − 1)/(D² + 1), and
+    the clock rate is 2D/(D² + 1). Below light exactly when D > 0 (`Doppler.below_iff`); light exactly at the wall
+    D = 0 (`Doppler.light_iff_wall`); rate² = 1 − speed² (`Doppler.rate_sq`); and multiplying Doppler factors is the
+    operation on the elements (D² − 1)/k (`Doppler.compose_is_operation`). This is the velocity kit Root Composition
+    hands to Reality Check, where it meets light's speed limit (L1) and moving clocks (L5); see
+    [docs/REALITY-CHECK.md](../../../../../docs/REALITY-CHECK.md).
 
 ## What it means
 

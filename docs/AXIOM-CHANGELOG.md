@@ -15,6 +15,28 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 15:30 · core result added: the problem's moves pick the number system (C115)
+
+- **Why:** on a call, Brennan asked what each number system is good for and whether to switch between them; picking one
+  "should be very fundamental to this framework ... part of the main workflow"; "I think numbering systems should be
+  very much ... right at the most fundamental core results." Asked whether to make the change: "Mm, I think they should
+  because I mean, they are pretty core. Number systems are extremely core." (15:30)
+- **Fixed:** which number system to use is now a rule, not a taste: a move with u² = p·u + q puts the operation in the
+  complex, dual or split plane by the sign of p² + 4q (Lean, `NumberJobs.move_*`), and the built four-part join of
+  4.4.20.1 holds split, complex, dual and the quaternions as slices along one move each (Lean, `NumberJobs.*_in_join`),
+  so "switching systems" is looking along another move in one home. It answers the open question left by C114: circular
+  turns and a hyperbolic lean are two moves in the same join (the mass turn and a speed flip).
+- **Broke or put at risk:** the join's part is only partly derived: it rests on flagged axiom 6's reading (the undo
+  applied to every value) and on finding 16's join written by hand, not derived from the tensor product. The octonions
+  have no grouped home (C116, Limits), so the workflow stops before them. Tropical, p-adic and surreal numbers do jobs
+  in our pages but stay unproven; p-adic values wrap round, which axiom 6 rules out. The Grassmann pair proved in the
+  same file is not added; it waits on Brennan's yes.
+- **Pages and claims:** AXIOMS.md (section 2 and Limits; section 1 untouched), C115 (new, uses C02, C07, C10, C33,
+  C114), C116 (new, a bound), 0.4.4.1 (new page), README core section, CONTRIBUTING.md workflow step.
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-04 05:01 · core result added: the wall is light speed (C114)
 
 - **Why:** asked whether "the wall is light speed" should go into the core results, Brennan: "Add to core" (05:01). It
