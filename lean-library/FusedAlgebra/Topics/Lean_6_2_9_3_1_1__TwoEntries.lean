@@ -37,6 +37,10 @@
   F. (round 4) `moving_squares`, `tick_keeps_area`: the two-entry step with a linear pull w keeps area, and its moving
      part squares to w(w − 4): dual numbers with no pull (and at the grain's edge w = 4), complex for 0 < w < 4,
      split outside. The pull picks the number system.
+  G. (round 5, Dec 4) `two_entry_is_move`, `three_entry_not_move`, `four_entry_not_move`, `speedup_not_move`,
+     `pull_sign`: the number-systems rule (C115) asks of a move that doing it twice is p·(once) + q. Every two-entry
+     tick passes; a three- or four-entry tick passes only if it ignores every entry past the second. So a frame's tick
+     that is a two-part turn (axiom 6's kind) reads two entries, and the speed-up rule is no turn of any plane.
 -/
 open Lean.Grind
 namespace TwoEntries
@@ -373,3 +377,56 @@ theorem tick_keeps_area {R : Type} [CommRing R] (w a b c d : R) :
   simp only [tick]; grind
 
 end TwoEntries.PullSystem
+
+/-! ## G. (round 5) Two-part turns read two entries -/
+namespace TwoEntries.TwoPart
+
+/-- A two-entry tick (newest, last) ↦ (a·newest + b·last, newest). -/
+def tick2 {R : Type} [CommRing R] (a b : R) (v : R × R) : R × R := (a * v.1 + b * v.2, v.1)
+
+/-- **Every two-entry tick is a move of the number-systems rule:** doing it twice is p·(once) + q with p = a, q = b,
+so it runs in one of the operation's planes (C115). -/
+theorem two_entry_is_move {R : Type} [CommRing R] (a b : R) (v : R × R) :
+    tick2 a b (tick2 a b v) = (a * (tick2 a b v).1 + b * v.1, a * (tick2 a b v).2 + b * v.2) := by
+  simp only [tick2]
+
+/-- A three-entry tick (newest, last, the one before) ↦ (a·x + b·y + c·z, x, y). -/
+def tick3 {R : Type} [CommRing R] (a b c : R) (v : R × R × R) : R × R × R :=
+  (a * v.1 + b * v.2.1 + c * v.2.2, v.1, v.2.1)
+
+/-- **No three-entry tick is such a move unless it ignores its oldest entry:** if doing it twice is always
+p·(once) + q, then c = 0. -/
+theorem three_entry_not_move {R : Type} [CommRing R] (a b c p q : R)
+    (h : ∀ v : R × R × R, tick3 a b c (tick3 a b c v)
+      = (p * (tick3 a b c v).1 + q * v.1, p * (tick3 a b c v).2.1 + q * v.2.1,
+         p * (tick3 a b c v).2.2 + q * v.2.2)) : c = 0 := by
+  have h1 := congrArg (fun w => w.2.1) (h (0, 0, 1))
+  simp only [tick3] at h1; grind
+
+/-- A four-entry tick. -/
+def tick4 {R : Type} [CommRing R] (a b c d : R) (v : R × R × R × R) : R × R × R × R :=
+  (a * v.1 + b * v.2.1 + c * v.2.2.1 + d * v.2.2.2, v.1, v.2.1, v.2.2.1)
+
+/-- Four entries: a move of the rule reads none past the second (c = 0 and d = 0). -/
+theorem four_entry_not_move {R : Type} [CommRing R] (a b c d p q : R)
+    (h : ∀ v : R × R × R × R, tick4 a b c d (tick4 a b c d v)
+      = (p * (tick4 a b c d v).1 + q * v.1, p * (tick4 a b c d v).2.1 + q * v.2.1,
+         p * (tick4 a b c d v).2.2.1 + q * v.2.2.1, p * (tick4 a b c d v).2.2.2 + q * v.2.2.2)) :
+    c = 0 ∧ d = 0 := by
+  have h1 := congrArg (fun w => w.2.1) (h (0, 0, 0, 1))
+  have h2 := congrArg (fun w => w.2.1) (h (0, 0, 1, 0))
+  have h3 := congrArg (fun w => w.2.2.1) (h (0, 0, 0, 1))
+  simp only [tick4] at h1 h2 h3
+  constructor <;> grind
+
+/-- The round-4 speed-up rule (3, −3, 1) is not a move of any plane. -/
+theorem speedup_not_move {R : Type} [CommRing R] (p q : R) (hne : (1 : R) ≠ 0)
+    (h : ∀ v : R × R × R, tick3 3 (-3) 1 (tick3 3 (-3) 1 v)
+      = (p * (tick3 3 (-3) 1 v).1 + q * v.1, p * (tick3 3 (-3) 1 v).2.1 + q * v.2.1,
+         p * (tick3 3 (-3) 1 v).2.2 + q * v.2.2)) : False :=
+  hne (three_entry_not_move 3 (-3) 1 p q h)
+
+/-- With a pull w the steady tick is (2 − w, −1), and the rule's sign p² + 4q is w(w − 4): the plane round 4 found. -/
+theorem pull_sign {R : Type} [CommRing R] (w : R) : (2 - w) * (2 - w) + 4 * (-1) = w * w - 4 * w := by grind
+
+end TwoEntries.TwoPart

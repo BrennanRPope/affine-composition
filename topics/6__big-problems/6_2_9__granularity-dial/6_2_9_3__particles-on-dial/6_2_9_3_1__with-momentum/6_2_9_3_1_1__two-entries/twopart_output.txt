@@ -1,0 +1,5 @@
+two entries, steady (2, -1)              largest miss of 'twice = p·once + q·start' over 200 starts: 7.16e-15
+two entries, pull w = 1 (1, -1)          largest miss of 'twice = p·once + q·start' over 200 starts: 2.51e-15
+two entries, any (0.3, 0.7)              largest miss of 'twice = p·once + q·start' over 200 starts: 9.93e-16
+three entries, speed-up (3, -3, 1)       largest miss of 'twice = p·once + q·start' over 200 starts: 1.13e+01
+three entries, flip ghost (0, 1, -1)     largest miss of 'twice = p·once + q·start' over 200 starts: 3.95e+00

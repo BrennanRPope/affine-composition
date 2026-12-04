@@ -6,6 +6,11 @@
 > picture". At 20:53: "if we've identified something as central and not proven, I think we can just keep working on it
 > until we run into an answer." At 21:23: "the guideline is both central and low."
 
+**Round 5 (Dec 4, 22:30): yes, if a frame's tick counts as a turn of the kind axiom 6 names. A turn by a two-part
+value, done twice, is a mix of once and not at all; every two-entry tick does that and no tick reading three or more
+entries does (Lean). So "two entries" is axiom 6 applied to the clock, and with round 3 that is all of axiom 5.
+Counting the tick as such a turn is a reading, so the flag stays until Brennan decides.**
+
 **Round 4 (Dec 4, 22:18): the operation alone doesn't force axiom 5, but it forces all of it except one choice: that a
 frame reads two entries, its reading and its last step. A three-entry rule built by the operation alone passes every
 other test and lets a free frame speed up (Lean). On the way: the pull picks the number system, dual numbers with no
@@ -97,6 +102,34 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
    turns are multiplications by values of the same kind; a value has two parts, so a frame's turn acts on two
    entries) is the next thing to try; it is a lead, not a proof.
 
+7. **Round 5: do two-part values force two entries?** (`TwoEntries.TwoPart`; Dec 4, 22:27, Brennan: "Yes, test
+   that"). The number-systems rule ([0.4.4.1](../../../../../0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md),
+   C115) asks one thing of a move u: doing it twice is p·u + q, a mix of once and not at all. That is what makes u a
+   value of one of the operation's two-part planes, and the sign of p² + 4q picks the plane. So test each tick.
+
+   ![Round 5: doing a two-entry tick twice stays in its plane; a three-entry tick leaves it](figures/twopart.png)
+
+   *Left: for a two-entry tick, twice is always a mix of once and the start. Right: for the three-entry speed-up,
+   starting from the oldest entry, start and once are both 0 in the middle entry but twice isn't, so no mix of them
+   can give it.*
+
+   - **Every two-entry tick is a move** (`two_entry_is_move`): (a, b) gives p = a, q = b. With a pull w that is
+     p² + 4q = w(w − 4) (`pull_sign`), round 4's plane again.
+   - **No tick reading three or four entries is** (`three_entry_not_move`, `four_entry_not_move`,
+     `speedup_not_move`), unless it ignores every entry past the second. Start from the oldest entry alone and tick
+     twice: the second-newest slot fills, which no mix of once and the start can do. The same start works for any
+     window, so this holds beyond four by the same argument (not in Lean). [twopart.py](twopart.py) checks it on 200
+     random starts (saved output [twopart_output.txt](twopart_output.txt)).
+   - **So the remaining choice is axiom 6's.** Rounds 3 and 4 showed axiom 5 is "a frame reads two entries" plus
+     steady free clocks, and that the operation alone doesn't pick two. If a frame's tick is itself a turn of the kind
+     axiom 6 names (multiplication by a value of a two-part plane), the tick reads two entries, and round 3 then gives
+     the Verlet step with no loss. The steady tick sits in the dual plane, so the frame's turns can't all be complex:
+     the pull picks the plane, as in round 4.
+
+   What it leaves: counting a frame's tick as one of axiom 6's turns is a reading, not something axiom 6's words
+   already say. If Brennan takes it, axiom 5 stops being an axiom of its own and becomes axiom 6 applied to the clock;
+   that is an axiom change and his call.
+
 So "fewest entries" has a plainer reason behind it: **every motion of a frame is set by the pull.** With no time
 direction, that gives exactly two entries (Lean for three; linear algebra beyond).
 
@@ -123,6 +156,8 @@ Brennan's call.
 - Round 4: the operation is used only through grouping, commuting, a do-nothing value and an undo, so it holds on any
   dial where 1 + k·a isn't 0; "fair to zeros" reads axiom 2's own zero of turn as relabelling by composition; part F's
   pull is linear in the reading with a fixed tick; pullsystem.py's dial-1 runs are numerical.
+- Round 5: ticks are linear on the window; "a two-part turn" means doing it twice is p·(once) + q, as in C115; windows
+  of five or more rest on the same one-start argument, not Lean.
 
 ## Known vs new
 
@@ -132,6 +167,9 @@ Brennan's call.
 - Ours (round 4): that the operation and the other axioms leave axiom 5 open (the three-entry rule built by the
   operation, in Lean), that for any rule "every steady rate" pins the two-entry step, and reading the pull's strength
   as the choice of number system.
+- Known: a linear recurrence's step (its companion matrix) satisfies no polynomial of lower degree than its window
+  (standard linear algebra). Ours (round 5): reading this through C115's rule, so that axiom 5's two entries are axiom
+  6's two-part turns applied to the clock.
 - Known: time-reversible integrators and the Verlet (leapfrog) step are reversible; one-step reversible maps are
   involutions (standard; Hairer, Lubich and Wanner, *Geometric Numerical Integration*, 2006, ch. V).
 - Ours (reframing): reading axiom 5 through C35's "no time direction", the Lean proofs that one entry can't hold a pull
