@@ -15,6 +15,21 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 21:19 · core result added: power sets compose by the operation at dial 1 (C118)
+
+- **Why:** asked whether "power sets compose by the operation at dial 1" should join the core results, Brennan:
+  "Yes let's!" (21:19). The next set item after the product (C117), asked one at a time.
+- **Fixed:** set theory's power set now comes from axiom 1 at the product's dial: subsets of A ⊔ B are pairs of subsets
+  (`SetsFromOperation.powIso`), so 2^(a+b) − 1 = (2^a − 1) ∘₁ (2^b − 1) (`SetsFromOperation.nonempty_subsets`), and n
+  single items compose to 2^n − 1 (`ones_compose`, `Combinatorics.nonempty_subsets_lift`). Derived from axiom 1 alone,
+  in core Lean; the Mathlib build has the cardinal form for any sizes (`SetsFromOperation.card_pow_sum`).
+- **Broke or put at risk:** none known yet. It counts subsets; Cantor's theorem (a set is always smaller than its power
+  set) is not derived. Unions in a universe, division and the Russell's-paradox page (7.1.5.1.1) are still not core;
+  each waits on his yes.
+- **Pages and claims:** AXIOMS.md (section 2, new row), C118 (new, uses C117, C02), 7.1.5.1, 7.5.1, README core
+  section, docs/axioms pictures.
+- **Commit:** the push that adds this entry.
+
 ### 2026-12-04 19:59 · core result added: the Cartesian product is the operation's cross term (C117)
 
 - **Why:** asked whether "the Cartesian product is dial 1 minus dial 0" should join the core results, Brennan: "yes"
