@@ -11,6 +11,25 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 4, 2026
 
+### Sets should fall out of the operation: "extremely central to mathematics"
+
+- *His words (Dec 4, about 15:11–15:21 UTC, on a call; recorded by the voice assistant, so wording may be off):* "I would
+  love for sets to fall out of our theory", with all set operations considered, infinite sets included, "because it's
+  extremely central to mathematics. Anything in set theory." Then: can the operation add to set theory; set division
+  ("I think so because it just makes sense"); and "the sets with properties actually might be a really important idea",
+  with relational algebra as a model and Russell's paradox to be handled head on.
+- *Context:* the tensor product had just become a core result (3.3.3.3), and the k = 1 reading of the operation,
+  (1+a)(1+b) − 1, is a product count. *(guess)* Seeing the product inside the operation suggested the rest of set theory
+  might be inside it too.
+- *Tried:* page [7.1.5.1](../topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md), all in Lean.
+- *Came out:* **mostly holds for finite sets, stops at two places.** The product is the gap between dial 1 and dial 0,
+  power sets compose by ∘₁, unions of independent sets inside a universe are negative dials with the wall at the
+  universe, and division is the operation's undo by grouping. Misses: the union of freely overlapping sets is not a
+  function of the sizes, and for infinite sets the dial drops out (a ∘ₖ b = max(a, b), with choice). The properties
+  idea is round 2, not started.
+- *Known:* the counts and bijections are known (pointed sets, inclusion–exclusion, Codd's division, cardinal arithmetic);
+  the readings through one operation are ours.
+
 ### A spin axis that can point any way: "like a propeller ... like a rolling wheel or a Frisbee"
 
 - *His words (06:24 UTC, on a call; recorded by the voice assistant, so wording may be off):* a particle spins around

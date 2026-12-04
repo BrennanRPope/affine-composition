@@ -3477,6 +3477,25 @@ FusedAlgebra.Topics.Lean_7_1_4__Clifford	CliffordW.tconj_mul	propext, Classical.
 FusedAlgebra.Topics.Lean_7_1_4__Clifford	CliffordW.tconj_tconj	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_1_4__Clifford	CliffordW.theta_idem	
 FusedAlgebra.Topics.Lean_7_1_4__Clifford	CliffordW.wall_zero_divisor	
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.allTheseK_complete	propext, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.allTheseK_length	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.allTheseK_nodup	propext, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.bothKL_length	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.flatMap_map_length	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.mem_bothKL	propext, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.nodup_bothKL	propext, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.nodup_map_of_inj	propext, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.nodup_row	propext, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.nonempty_subsets	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.ones_compose	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.pickLabel_both	
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.pickLabel_this	
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.product_is_dial_gap	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.undoK	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.undo_exists_iff	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.undo_iff	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.undo_miss	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_7_1_5_1__SetsFromOperation	SetsFromOperation.undo_unique	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_7_1_5__CategoryTheory	CategoryTheory.Iso.left	
 FusedAlgebra.Topics.Lean_7_1_5__CategoryTheory	CategoryTheory.Iso.right	
 FusedAlgebra.Topics.Lean_7_1_5__CategoryTheory	CategoryTheory.align_fst	propext, Quot.sound

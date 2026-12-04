@@ -685,6 +685,7 @@ Folder: [topics/7__pure-math/](topics/7__pure-math/).
 | **7.1.3-S** | Groups and Lie theory | [folder](topics/7__pure-math/7_1_3__groups-lie/) |
 | **7.1.4-S** | Clifford's work, piece by piece, through the circle operation | [folder](topics/7__pure-math/7_1_4__clifford/) · [page](topics/7__pure-math/7_1_4__clifford/index.html) |
 | **7.1.5-S** | Category theory | [folder](topics/7__pure-math/7_1_5__category-theory/) |
+| **7.1.5.1-W** | [Sets from the operation](topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md) (Brennan, Dec 4, by voice, "I would love for sets to fall out of our theory"). The Cartesian product is the cross term, the gap between dial 1 and dial 0; dial k is a change of units on sets; power sets compose by ∘₁ (2ⁿ − 1, the cube's corners); inside a universe of N cells, unions, intersections and symmetric differences of independent sets are dials −1/N and −2/N, with the wall at the universe; division is the operation's undo by grouping by label. Misses kept: union of freely overlapping sets is not a function of sizes, 1 ∘ x = 2 has no whole answer, and for infinite sets a ∘ₖ b = max(a, b). All Lean (core and Mathlib); known math, reframed. | [folder](topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/) |
 | **7.1.6-S** | Logic and sets | [folder](topics/7__pure-math/7_1_6__logic-sets/) |
 
 ### 7.2 Analysis and probability
