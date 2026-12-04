@@ -49,6 +49,11 @@ the idea was already in print, so that nobody reads a match with the literature 
   only for a light-speed ring. The offset comes in half steps of each particle's own Compton length because spin does.
   Run backwards on the soup knot, it puts a weak floor under the twist strength (Lean plus the saved run). Half steps
   from closing a knot are allowed, not forced (Finkelstein and Rubinstein, known).
+- *Then (06:41, on the call):* "Yes" to trying to prove why the writer always moves at light speed (three steps, laid
+  out for him). Checked as finding 10: the log's front moves exactly one cell per tick, mass or not, and is exactly
+  the wall's light speed once lifts are read off the log's two signal directions (Lean). Nothing gets ahead of it,
+  but with mass the log leaves content behind the front, so the writer stays on the front only as a light-speed
+  zigzag (Feynman's checkerboard): consistent, not forced. Missing: a proof that the log's mass rule is such a zigzag.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 

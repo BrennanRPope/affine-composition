@@ -47,6 +47,15 @@
      `edge_iff`: the writer sits on the edge only for a ring, all its mass at the rim, rim at light speed.
      `mass_times_size`: a knot held by a stretch cost A·L and a twist cost B/L has mass times size 2B, set by the
      twist strength alone. `twist_floor`: so the spin disc fitting inside puts a floor S·c ≤ 2B on the twist strength.
+  H. `Front`: why would the writer always move at light speed? (Brennan, Dec 4). Step 1, `cone_and_edge`: in the
+     operation's self-writing log (in logarithms, with or without a mass term μ) a one-cell change is zero beyond n
+     cells after n rows and exactly its full size at both edges: the front moves exactly one cell per row.
+     `mass_stays_behind`: with mass the change also leaves content at its centre, behind the front. Step 2,
+     `same_units`, `front_is_wall`: reading a lift as the ratio of the log's two signal coordinates, the wall's speed
+     formula gives cells per row, and the wall is the log's front. `swap_is_neg`, `swap_fixes_only_wall`: swapping
+     space and time is s ↦ −s on lifts, and only the wall is left alone. Step 3 as a zigzag, `zigzag_speed`,
+     `zigzag_clock`: a writer moving only at light speed, R rows right and L left, has lift R/L, mean speed
+     (R − L)/(R + L) and clock rate squared 4RL/(R + L)².
 -/
 namespace LeaningHelix
 
@@ -413,5 +422,150 @@ theorem twist_floor (A B L E S c : Rat) (hL : L ≠ 0) (bal : A * L = B / L)
   exact inside
 
 end Shape
+
+/-! ## H. The writer and the log's front -/
+
+namespace Front
+
+/-- The operation's self-writing log in logarithms of the lifts (4.4.20, H11, H12): a cell's next entry is its two
+neighbours' entries minus its own entry one row back, minus `μ` times its own current entry (the mass term; `μ = 0`
+is the massless log). Rows 0 and 1 are given. -/
+def lg (μ : Int) (r0 r1 : Int → Int) : Nat → Int → Int
+  | 0, i => r0 i
+  | 1, i => r1 i
+  | n + 2, i => lg μ r0 r1 (n + 1) (i - 1) + lg μ r0 r1 (n + 1) (i + 1) - μ * lg μ r0 r1 (n + 1) i - lg μ r0 r1 n i
+
+/-- The rule is additive, so the difference of two runs is the run of the differences. -/
+theorem lg_add (μ : Int) (a0 a1 b0 b1 : Int → Int) :
+    ∀ n i, lg μ (fun j => a0 j + b0 j) (fun j => a1 j + b1 j) n i = lg μ a0 a1 n i + lg μ b0 b1 n i
+  | 0, _ => rfl
+  | 1, _ => rfl
+  | n + 2, i => by
+    simp only [lg]
+    rw [lg_add μ a0 a1 b0 b1 (n + 1) (i - 1), lg_add μ a0 a1 b0 b1 (n + 1) (i + 1),
+      lg_add μ a0 a1 b0 b1 (n + 1) i, lg_add μ a0 a1 b0 b1 n i]
+    grind
+
+/-- A change of size `d` at cell 0 in row 1, nothing else. -/
+def bump (d : Int) (j : Int) : Int := if j = 0 then d else 0
+
+/-- Massless, a change leaves nothing at its centre two rows on; with mass it leaves `−μ d` there: content at rest,
+inside the cone, behind the front. -/
+theorem mass_stays_behind (μ d : Int) : lg μ (fun _ => 0) (bump d) 2 0 = -(μ * d) := by
+  simp [lg, bump]
+
+/-- Inside the cone and outside it: at row n + 1 the change is zero beyond n cells, and it is exactly `d` at
+both edges, n cells left and right. So the front moves exactly one cell per row and carries the change whole. -/
+theorem cone_and_edge (μ d : Int) :
+    ∀ n : Nat, (∀ i : Int, (n : Int) < i ∨ i < -(n : Int) → lg μ (fun _ => 0) (bump d) (n + 1) i = 0) ∧
+      lg μ (fun _ => 0) (bump d) (n + 1) n = d ∧ lg μ (fun _ => 0) (bump d) (n + 1) (-(n : Int)) = d
+  | 0 => by
+    refine ⟨?_, ?_, ?_⟩
+    · intro i hi; simp only [lg, bump]; split <;> omega
+    · simp [lg, bump]
+    · simp [lg, bump]
+  | n + 1 => by
+    obtain ⟨out, eR, eL⟩ := cone_and_edge μ d n
+    have out2 : ∀ i : Int, (n : Int) < i ∨ i < -(n : Int) → lg μ (fun _ => 0) (bump d) (n + 1) i = 0 := out
+    -- row n: zero beyond n - 1 cells (for n ≥ 1), all of row 0 is zero
+    have prev : ∀ i : Int, (n : Int) - 1 < i ∨ i < -((n : Int) - 1) → lg μ (fun _ => 0) (bump d) n i = 0 := by
+      intro i hi
+      cases n with
+      | zero => simp [lg]
+      | succ m =>
+        obtain ⟨outm, _, _⟩ := cone_and_edge μ d m
+        exact outm i (by push_cast at hi ⊢; omega)
+    refine ⟨?_, ?_, ?_⟩
+    · intro i hi
+      show lg μ (fun _ => 0) (bump d) (n + 1) (i - 1) + lg μ (fun _ => 0) (bump d) (n + 1) (i + 1)
+          - μ * lg μ (fun _ => 0) (bump d) (n + 1) i - lg μ (fun _ => 0) (bump d) n i = 0
+      rw [out2 (i - 1) (by push_cast at hi; omega), out2 (i + 1) (by push_cast at hi; omega),
+        out2 i (by push_cast at hi; omega), prev i (by push_cast at hi; omega)]
+      simp
+    · show lg μ (fun _ => 0) (bump d) (n + 1) ((n + 1 : Nat) - 1) + lg μ (fun _ => 0) (bump d) (n + 1) ((n + 1 : Nat) + 1)
+          - μ * lg μ (fun _ => 0) (bump d) (n + 1) ((n + 1 : Nat) : Int)
+          - lg μ (fun _ => 0) (bump d) n ((n + 1 : Nat) : Int) = d
+      have a : (((n + 1 : Nat) : Int) - 1) = (n : Int) := by push_cast; omega
+      rw [a, eR, out2 (((n + 1 : Nat) : Int) + 1) (by push_cast; omega),
+        out2 ((n + 1 : Nat) : Int) (by push_cast; omega), prev _ (by push_cast; omega)]
+      simp
+    · show lg μ (fun _ => 0) (bump d) (n + 1) (-((n + 1 : Nat) : Int) - 1)
+          + lg μ (fun _ => 0) (bump d) (n + 1) (-((n + 1 : Nat) : Int) + 1)
+          - μ * lg μ (fun _ => 0) (bump d) (n + 1) (-((n + 1 : Nat) : Int))
+          - lg μ (fun _ => 0) (bump d) n (-((n + 1 : Nat) : Int)) = d
+      have a : -((n + 1 : Nat) : Int) + 1 = -(n : Int) := by push_cast; omega
+      rw [a, eL, out2 (-((n + 1 : Nat) : Int) - 1) (by push_cast; omega),
+        out2 (-((n + 1 : Nat) : Int)) (by push_cast; omega), prev _ (by push_cast; omega)]
+      simp
+
+theorem div_eq' (a b c : Rat) (hb : b ≠ 0) (h : a = c * b) : a / b = c := by
+  rw [h]; exact Rat.mul_div_cancel hb
+
+theorem cancel' (x y d : Rat) (hd : d ≠ 0) (h : x * d = y * d) : x = y := by
+  have z : (x - y) * d = 0 := by grind
+  rcases Rat.mul_eq_zero.mp z with z | z
+  · grind
+  · exact absurd z hd
+
+/-- Step 2, same units: read a lift as the ratio of the log's two signal coordinates, s = (t + i)/(t − i) for a
+path reaching cell i at row t; then the wall's speed formula gives exactly i / t, cells per row. -/
+theorem same_units (t i : Rat) (ht : t ≠ 0) (hti : t - i ≠ 0) : Wall.speed ((t + i) / (t - i)) = i / t := by
+  unfold Wall.speed
+  have hs : (t + i) / (t - i) * (t - i) = t + i := Rat.div_mul_cancel hti
+  have hq : i / t * t = i := Rat.div_mul_cancel ht
+  have hp : (t + i) / (t - i) + 1 ≠ 0 := by
+    intro z
+    have : ((t + i) / (t - i) + 1) * (t - i) = 2 * t := by grind
+    rw [z, Rat.zero_mul] at this; grind
+  apply div_eq' _ _ _ hp
+  apply cancel' _ _ (t - i) hti
+  apply cancel' _ _ t ht
+  grind
+
+/-- The wall s = 0 is the log's left front, i = −t. -/
+theorem front_is_wall (t i : Rat) (hti : t - i ≠ 0) : (t + i) / (t - i) = 0 ↔ i = -t := by
+  constructor
+  · intro h
+    have := Rat.div_mul_cancel (a := t + i) hti
+    rw [h, Rat.zero_mul] at this; grind
+  · intro h; subst h
+    have : -t + t = 0 := by grind
+    rw [Rat.add_comm, this, Rat.div_def, Rat.zero_mul]
+
+/-- Swapping space and time turns a speed v into 1/v; on lifts it is s ↦ −s. -/
+theorem swap_is_neg (s : Rat) (h1 : s - 1 ≠ 0) (h2 : s + 1 ≠ 0) : Wall.speed (-s) * Wall.speed s = 1 := by
+  unfold Wall.speed
+  have a : (-s - 1) / (-s + 1) * (-s + 1) = -s - 1 := Rat.div_mul_cancel (by grind)
+  have b : (s - 1) / (s + 1) * (s + 1) = s - 1 := Rat.div_mul_cancel h2
+  apply cancel' _ _ ((-s + 1) * (s + 1)) (by
+    intro z; rcases Rat.mul_eq_zero.mp z with z | z <;> grind)
+  grind
+
+/-- The only lift the swap leaves alone is the wall. -/
+theorem swap_fixes_only_wall (s : Rat) : -s = s ↔ s = 0 := by grind
+
+/-- Step 3 read as a zigzag: a writer that only ever moves at light speed, R rows to the right and L to the left,
+has lift R / L and mean speed (R − L)/(R + L) by the wall's own formula. -/
+theorem zigzag_speed (R L : Rat) (hL : L ≠ 0) (hRL : R + L ≠ 0) :
+    Wall.speed (R / L) = (R - L) / (R + L) := by
+  have := same_units (R + L) (R - L) hRL (by grind)
+  have e1 : (R + L + (R - L)) / (R + L - (R - L)) = R / L := by
+    have hL2 : R + L - (R - L) ≠ 0 := by grind
+    apply div_eq' _ _ _ hL2
+    have : R / L * L = R := Rat.div_mul_cancel hL
+    grind
+  rw [e1] at this; exact this
+
+/-- Its clock rate squared, 1 − v², is 4RL/(R + L)²: the product of the shares it spends in the two light channels. -/
+theorem zigzag_clock (R L : Rat) (h : R + L ≠ 0) :
+    1 - ((R - L) / (R + L)) * ((R - L) / (R + L)) = 4 * R * L / ((R + L) * (R + L)) := by
+  have hh : (R + L) * (R + L) ≠ 0 := by
+    intro z; rcases Rat.mul_eq_zero.mp z with z | z <;> exact h z
+  have a : (R - L) / (R + L) * (R + L) = R - L := Rat.div_mul_cancel h
+  have b : 4 * R * L / ((R + L) * (R + L)) * ((R + L) * (R + L)) = 4 * R * L := Rat.div_mul_cancel hh
+  apply cancel' _ _ ((R + L) * (R + L)) hh
+  grind
+
+end Front
 
 end LeaningHelix

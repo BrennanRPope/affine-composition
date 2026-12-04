@@ -310,7 +310,8 @@ commutative ring and any dial, and proved in core Lean? What came out, and what 
    So the cone bound is a fact about locality, not about the operation, as the page already said for Lieb–Robinson. What the operation
    adds is the exact wave solutions in 4.
 6. **Not proved, kept as bounds on this round:** that the products in 4 are *all* the solutions (the grid splits into two
-   parity classes, more bookkeeping than this round spent), that a change actually reaches the cone's edge, and the
+   parity classes, more bookkeeping than this round spent), that a change actually reaches the cone's edge (since
+   proved, mass or not, in [4.4.20.1](4_4_20_1__leaning-helix/README.md), `Front.cone_and_edge`), and the
    physical reading that light *is* the writing. Those stay checked results or readings.
 
 **Does it open a lead?** Not a new one. It firms up the floor under the arrow question: the operation alone provably carries no

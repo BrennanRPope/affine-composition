@@ -11,7 +11,9 @@
 > center." At 06:30: "It might be a center of mass, perhaps." At 06:33, on light: "the little loops can't go faster
 > than light. So then it just becomes a propeller. So that's why light is light", and "Yes" to checking it. At 06:34:
 > "I'd be interested to see if... the off-centeredness might be due to the shape... the underlying shape of
-> particles. And if those are quantized in any way."
+> particles. And if those are quantized in any way." At 06:41, "Yes" to trying to prove why the writer always moves at
+> light speed, in three steps: the log's front moves one cell per tick, that is the wall's speed in the same units, and
+> a writer can't get ahead of the front or fall behind it.
 
 ## The result first
 
@@ -62,6 +64,13 @@ metres it doesn't, since masses aren't in steps. For the soup knot (4.4.29.37) t
 times its size is set by the twist strength alone, so the spin disc fitting inside puts a floor under that free knob.
 Closing the shape gives the steps: a whole turn of the field gives whole spins, and a knot with an odd count is
 allowed to take the half step, though nothing here forces it to.
+
+**Why the writer moves at light speed: two of three steps hold** (finding 10). The operation's self-writing log has a
+front that moves exactly one cell per tick, with or without mass, and that front is exactly the wall's light speed
+once a lift is read off the log's own two signal directions. Nothing can get ahead of the front. But with mass, the
+log leaves content behind the front, so "the writer never falls behind" holds only if the writer is read as a zigzag
+that always moves at light speed and turns back and forth (Feynman's checkerboard). That reading fits everything
+(its lift is the ratio of its right and left times, its clock is their product), but the operation doesn't force it.
 
 ## What was found
 
@@ -191,6 +200,34 @@ allowed to take the half step, though nothing here forces it to.
    - **Caught:** if the writer had to sit on the knot's edge, the offset would fix the twist strength in units of ħ,
      removing the forced fit. It can't: the knot isn't a thin light-speed ring, so the edge rule gives only the floor.
 
+10. **Why the writer always moves at light speed** (Brennan, 06:41; section H, `Front`). Three steps.
+    - **Step 1, the front: proved.** In the operation's self-writing log (4.4.20, H11 and H12), written in logarithms
+      of the lifts, with or without a mass term, a change in one cell is zero more than n cells away after n rows and
+      exactly its full size at both edges (`cone_and_edge`). So the front moves exactly one cell per row, never
+      slower, and carries the change whole. This closes a gap 4.4.20 kept open (that a change actually reaches the
+      cone's edge), and the mass term doesn't touch the front.
+    - **Step 2, same units: proved, with one reading.** Read a lift as the ratio of the log's two signal coordinates,
+      s = (t + i)/(t − i) for a path that reaches cell i at row t: the wall's own speed formula then gives exactly
+      i / t, cells per row (`same_units`), and the wall s = 0 is the log's front i = −t (`front_is_wall`). That
+      reading isn't a free choice of units: the log's solutions are one signal each way along those two coordinates
+      (4.4.20, `waves_solve`), and the operation's lifts act by stretching one and shrinking the other (finding 5's
+      `forced_hyperbola`). Swapping space and time is s ↦ −s on lifts (`swap_is_neg`), and the only lift it leaves
+      alone is the wall (`swap_fixes_only_wall`): the wall is the one speed space and time agree on, as the front is
+      in the log, whose rule reads the same with space and time swapped.
+    - **Step 3, the writer on the front: half proved.** Nothing gets ahead of the front (step 1; 4.4.20's
+      `light_cone`). But the log with mass leaves content behind the front: two rows on, a change leaves −μ times
+      itself at its centre, where the massless log leaves nothing (`mass_stays_behind`). So "a particle's writer can
+      never fall behind" isn't true of what the log writes. It holds if the writer is read as a zigzag that only ever
+      moves at light speed, R rows right and L rows left: then its lift is R/L, its mean speed is (R − L)/(R + L) by
+      the wall's own formula (`zigzag_speed`), and its clock rate squared is 4RL/(R + L)², the product of its shares
+      in the two light directions (`zigzag_clock`). That is Feynman's checkerboard, already on main as
+      [3.1.2](../../../../3__quantum/3_1__why-i/3_1_2__checkerboard/README.md), where such paths give the Dirac
+      equation and the mass is the rate of turning back.
+    - **What's missing:** a proof that the log's mass rule *is* a zigzag of light-speed hops. It isn't exactly: the
+      checkerboard's grid equation weights the neighbours by the chance of not turning, while the log subtracts the
+      cell's own entry, so they are two grid versions of the same wave equation that agree only without mass. Closing
+      that gap (or finding a log rule that is a checkerboard exactly) is what would turn the reading into a proof.
+
 ## What it means
 
 His picture holds with one correction (lean the helix, not only its circle) and one requirement (the lean must be
@@ -224,6 +261,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 10 uses the self-writing log of 4.4.20 in logarithms of the lifts, with the mass term of H12; its step 2
+  reads a lift as the ratio of the log's two signal coordinates; step 3's zigzag is a reading.
 - Everything is proved in Lean on rationals or whole numbers; "a closed circle returns to its start" (finding 1) is
   stated, not proved.
 
@@ -245,6 +284,12 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   that a body with positive energy must be at least that wide (Møller's minimum size).
 - **Known:** spin ½ allowed for a soliton with an odd count (Finkelstein and Rubinstein 1968; Hopf knots, Krusch and
   Speight 2006); Derrick's scaling balance.
+- **Known:** a light cone from a local rule (Lieb–Robinson); a particle as a zigzag at light speed whose turning rate
+  is its mass (Feynman and Hibbs 1965, the checkerboard; Penrose's zig-zag picture); the two light-cone coordinates
+  and the Doppler factor as their stretch (Bondi).
+- **New (small, ours):** in the operation's self-writing log the front carries a change whole at exactly one cell per
+  row, with or without mass, and reading lifts off the log's two signal directions makes that front the wall; the
+  wall as the one lift the space–time swap leaves alone.
 - **New (small, ours):** the soup knot's mass times size set by the twist strength alone, so spin's disc puts a floor
   under the twist strength's free knob (about ħc/700 for the charge-one knot, rough).
 - **Known:** massless particles have only two helicity states, the spin along or against the motion (Wigner 1939);
@@ -269,6 +314,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - C. Møller, "On the definition of the centre of gravity of an arbitrary closed system in the theory of relativity",
   Communications of the Dublin Institute for Advanced Studies A5 (1949).
 - L. H. Thomas, "The motion of the spinning electron", Nature 117 (1926) 514.
+- R. P. Feynman and A. R. Hibbs, *Quantum Mechanics and Path Integrals*, McGraw-Hill (1965), problem 2-6.
+- R. Penrose, *The Road to Reality*, Jonathan Cape (2004), section 25.2.
 - D. Finkelstein and J. Rubinstein, "Connection between spin, statistics, and kinks", Journal of Mathematical Physics
   9 (1968) 1762–1779.
 - S. Krusch and J. M. Speight, "Fermionic quantization of Hopf solitons", Communications in Mathematical Physics 264
