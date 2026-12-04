@@ -14,8 +14,9 @@ little too muddy." It uses two words instead:
   a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
   rulers), their tendency to agree, and three flagged patches (the log reading its last x entries, axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7). A fourth patch, long threads (axiom 4), was retired on Dec 2: it follows
   from axioms 6 and 7 (C95, C98).
-- **Core results:** the main path from the axioms to what we observe (sections 2 and 3). A core result proved in Lean
-  is a **core theorem**. Unproven pieces and forced fits stay labelled as such (section 4).
+- **Core results:** the main path from the axioms to what we observe (section 2). A core result proved in Lean
+  is a **core theorem**. Each core result is a heading, and the quicker follow-ons that lean on it sit under it as
+  **corollaries** (Dec 4, 2026). Unproven pieces and forced fits stay labelled as such (section 4).
 
 Older quotes keep their own words. Physics keeps its names (Newton's laws, Hooke's law, a power law), and so does
 mathematics (a formal group law, a composition law, a plane law).
@@ -23,11 +24,12 @@ mathematics (a formal group law, a composition law, a plane law).
 <p align="center"><img src="axioms/axioms_map.png" width="49%" alt="From above: the axioms at the centre, core theorems and core results in rings, the limits as the outer ring; unproven, open and ruled out outside"> <img src="axioms/axioms_tree.png" width="49%" alt="From the side: the axioms as the root, each core result above what it rests on, the limits branching off"></p>
 
 *Two pictures of the same lists (Brennan, Dec 3, 2026, 21:21: "maybe we have 'em both... one would show one thing
-and one would show the other"). From above: the axioms sit at the centre. The green ring is the core theorems, proved
-from them in Lean. The blue ring is core results derived from them but only checked numerically. The grey outer ring is
+and one would show the other"). From above: the axioms sit at the centre. The green ring is what is proved from them in
+Lean, the blue ring what is derived but only checked numerically; core result headings are bold, corollaries plain. The grey outer ring is
 the limits, where the theory stops. Outside the rings: orange is added by hand (unproven), purple is open and waiting
 on Brennan, red was tried and ruled out. From the side: the axioms are the root and each core result with a claim id
-sits one level above the highest result it rests on (claims.csv's depends column), with the limits branching off.
+sits one level above the highest result it rests on (claims.csv's depends column), with the limits branching off;
+thick boxes are core result headings, thin ones corollaries.
 Redraw with `python3 docs/axioms/axioms_map.py` and `python3 docs/axioms/axioms_tree.py`.*
 
 ## 1. The axioms
@@ -143,57 +145,97 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   `order_gap`, `half_turn`, `full_turn_home`, and on actual quaternions `quat_half_turn`, `quat_full_turn`,
   `quat_order_matters`.
 
-## 2. Core theorems (derived and proved in Lean)
+## 2. Core results: the story from the axioms up
 
-Order matters in the theory. The two order-free rows below (C88, C96) describe a nice, known slice, the one-number families; they don't end the theory there, and the core where order matters is as central as they are. Quantum
-mechanics rests on order mattering (Brennan, Dec 2, 18:58): measuring position then momentum is not the same as the
-reverse, so the ordered compositions are where the theory has to carry quantum behaviour.
+Each numbered heading below is a **core result**: something many other results build on, or a piece of mathematics or
+physics rebuilt from the axioms in a new way. Quicker follow-ons sit under it as **corollaries**, each under the core
+result it leans on (Brennan, Dec 4, 2026, 21:31, on a call: "Corollaries. That sounds pretty good", with "the
+corollaries ... headed up by things ... that they lean on ... and then having like sub bullets ... underneath"; he left
+the sort itself to us: "I'm actually fine with you just managing it ... What I'm wanting to do is just tell a good
+story"). The headings run from the lowest, most central result up: first the operation itself (2.1, 2.2), then the
+mathematics it rebuilds (2.3 to 2.5), then the physics (2.6 to 2.10). A corollary is as much in the theory as a
+heading; it just isn't one of the load-bearing steps. Every item keeps its claim id and says how it stands: **Lean**
+(proved in Lean) or **checked** (checked numerically only). Until Dec 4, 2026 this section held the Lean results and
+section 3 the numerical ones; the sort is logged in [AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md).
 
-| What | Claim | Lean | Page |
-|---|---|---|---|
-| Identity 0, commutative and associative (commuting levels) | C01 | `CircleOp.circK_comm`, `circK_assoc`, `circK_zero` | [0.1](../topics/0__trunk/) |
-| The lift: slopes multiply | C02 | `CircleOp.circK_lift` | 0.1 |
-| One curved dial and one flat one, up to scale | C03 | `circK_weight_zero`, `circK_scale` | 0.1 |
-| The wall −1/k absorbs everything | C04 | `circK_wall`, `no_circInv_at_wall` | 0.1 |
-| Elements are lines y = mx + b; order gap across dials | C05, C06 | `SlopeIntercept.lawMap_comp`, `order_gap_dials` | [0.7](../topics/0__trunk/0_7__slope-intercept/) |
-| **The order-free slice of straight-line maps is the operation** (core result since Dec 2, 14:39, Brennan: "Add it that way"): if every element a acts as a line y = m·x + a and a then x always equals x then a, the slope is 1 + k·a, so the rule is a + b + k·ab and every element holds −1/k fixed. Order-free is a nice, known slice of the theory, not all of it (Brennan, Dec 2, 18:56: "it's not everything"): full straight-line maps, each with its own slope and offset, compose in an order that matters, and they stay central (the core where order matters, two rows down; mixed dials; quaternions; frames) | C88 | `StraightLines.straight_comm_forces_slope`, `straight_comm_is_operation` | [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md) |
-| **Why that slice is order-free: one wall forces the operation** (core result since Dec 2, 18:56, Brennan: "Keep both"): over any numbers you can divide, if chaining two one-number elements y = m(a)·x + a gives another element's line, 0 does nothing and at most one element has slope 0, then the slope is 1 + k·a; order-freeness comes out instead of going in. It covers only families where each element is one number; once elements need more (their own slope and offset, mixed dials, matrices), order matters and stays in the theory | C96 | `OneWall.one_wall_forces_slope`, `one_wall_commutes`, `fixed_point_is_wall` | [6.1.1.30.1.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/README.md) |
-| The core where order matters; the half turn on quaternions | (0.4.4) | `CircleOp.LawNonComm.*` | [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) |
-| Velocity addition is the operation | C10 | `Relativity.dop_vel` | see CLAIMS.md |
-| **The wall is light speed** (core result since Dec 4, 05:01, Brennan: "Add to core"): read the lift as the Doppler factor squared, and speed is light exactly at the wall, below it only on the wall's near side; a moving clock stops there and nowhere before; the lean between time and space is hyperbolic, and on real values no lean keeps a circle (so axiom 6's circular turns need axiom 7's complex values). Two catches kept: the wall is light going one way only (the other way sits at infinity, which the operation never reaches either), and past the wall speeds pass light. The reading "lift = Doppler factor squared" is a choice of ruler, and c's value stays a choice of units (4.4.20, H9). *Originally from* Minkowski (1908) and Bondi's k-calculus (1964) | C114 | `LeaningHelix.Wall.light_iff_wall`, `below_light_iff`, `clock_stops_near_wall`, `lean_hyperbola`, `undo_flips`, `forced_hyperbola` | [4.4.20.1](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md) |
-| The operation alone gives no arrow of time | C27 | `GrownHelix.undo_comp` | [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/) |
-| The self-writing log reads back, erases nothing | C28, C29 | `GrownHelix.writes_mirror`, `WrittenEdge.write_reads_back` | 4.4.20, 4.4.21 |
-| The jet: rates on one step combine by the operation | C33 | `JetSolver.sample_hom` | 7.2.9 |
-| **The Fourier transform: waves turn the operation into a product, and its convolution into a product of transforms** (core result since Dec 3, 20:52, Brennan: "if it's something that's central to mathematics, then I want it to be in the core results"). Derived from axiom 1 alone, through the lift: for any map φ that turns multiplying into multiplying, χ(a) = φ(1 + k·a) gives χ(a ∘ₖ b) = χ(a)·χ(b); against such a wave the transform of the operation's convolution is the product of the two transforms; sliding by a keeps the weighting da/(1 + k·a); and at k = 1 mod a prime the elements off the wall form one cycle (checked for 7 and 13). *Originally from* Fourier analysis on groups (Weil 1940) and the Mellin transform (Mellin 1896). In Lean for weighted points; the integral form, its reading as the Mellin transform on the log ruler and ordinary Fourier at k = 0 are checked numerically (core Lean has no integrals). Not included: reading the mod-p form as quantum amplitudes, which stays unproven (flagged axioms 6 and 7) | C109 | `FourierBridge.wave_op`, `transform_conv`, `transform_conv_wave`, `weight_kept`, `cycle_mod13` | [7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md) |
-| **The problem's moves pick the number system, and one built home holds them all** (core result since Dec 4, 15:30, Brennan: "Number systems are extremely core"): a move with u² = p·u + q puts the operation in the complex plane if p² + 4q < 0, the dual plane if it is 0, the split plane if it is positive; the built four-part join holds split, complex, dual and the quaternions as slices along one move each, and the Grassmann numbers as two anticommuting rays that each square to zero (added Dec 4, 16:04, Brennan: "Add Grassmann"). Derived for the planes; partly derived in the join (it rests on flagged axiom 6's reading and a hand-written join). | C115 | `NumberJobs.move_complex`, `move_dual`, `move_split`, `plane_lift`, `split_in_join`, `complex_in_join`, `dual_in_join`, `quaternions_in_join`, `grassmann_in_join` | [0.4.4.1](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md) |
-| The link turn (from local clocks, now an axiom) and the second coil (quaternion level) | (4.4.29.15) | `RopeFromLaw.link_covariant`, `ClockSync.relink_covariant`, `left_turn_shared`, `shared_turn_keeps_width` | [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md) |
-| Syncing removes every clock offset except turns held around a loop; free links make sync springs in series, K·s/(K + s) | (4.4.29.18) | `ClockSync.loop_invariant`, `link_syncs_away`, `series_springs` | [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md) |
-| A 1/r field's slope of the slope is tidal (trace zero; stretch 2, squeeze 1) | (4.4.29.18) | `ClockSync.tidal_trace`, `tidal_axis_along`, `tidal_axis_across` | 4.4.29.18 |
-| Kept turn counts; the cheapest state with its counts can't decay | (4.4.29.14) | `KeptTurns.total_append`, `cheapest_cannot_decay` | 4.4.29.14 |
-| Strains compose by the operation (stretch ratios multiply) | (4.4.29.16) | `Springs.stretches_compose` | 4.4.29.16 |
-| Sync of rates sees only differences, so it can't stretch space at first order; frame sync's fair cost forces ruler part = clock part (γ = 1) | C69 | `SyncStretch.shift_blind`, `frame_sync_gamma_one`, `cheapest_ratio` | [4.4.29.21](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md) |
-| The shadow price of the supply budget is the clock-offset difference (one more unit raises the best cost by exactly the price); with frame sync's fair cost the frame budget's price is the push on the rulers, zero with none; only relative prices are real | C70 | `BudgetPrice.shadow_price_is_potential`, `frame_budget_price`, `frame_budget_free`, `numeraire` | [4.4.29.25](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md) |
+### 2.1 The lift: the operation is multiplication in disguise (C01, C02 · Lean)
+
+The operation has identity 0 and is commutative and associative over commuting values (`CircleOp.circK_comm`, `circK_assoc`, `circK_zero`), and the lift 1 + k·a turns it into plain multiplication: 1 + k·(a ∘ₖ b) = (1 + k·a)(1 + k·b) (`CircleOp.circK_lift`). Nearly everything below goes through the lift. Page: [0.1](../topics/0__trunk/).
+
+- **One curved dial and one flat one, up to scale** (C03 · Lean): `circK_weight_zero`, `circK_scale`. Page: 0.1.
+- **The wall −1/k absorbs everything** (C04 · Lean): `circK_wall`, `no_circInv_at_wall`. Page: 0.1. Heading 2.6 reads the wall as light speed.
+- **Strains compose by the operation (stretch ratios multiply)** (4.4.29.16 · Lean): `Springs.stretches_compose`. Page: 4.4.29.16.
+- **The jet: rates on one step combine by the operation** (C33 · Lean): `JetSolver.sample_hom`. Page: 7.2.9.
+- **Feynman's path weight is the operation at k = i** (C61 · checked). Page: 4.4.28.
+- **Stam's graphics fluid is Navier–Stokes with a grain** (C48 · checked). Page: 6.2.9.
+
+### 2.2 Elements are lines y = mx + b, and order matters (C05, C06 · Lean)
+
+The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = a, and lines on different dials compose with an order gap (`SlopeIntercept.lawMap_comp`, `order_gap_dials`; page [0.7](../topics/0__trunk/0_7__slope-intercept/)). The core runs unchanged where order matters (`CircleOp.LawNonComm.*`; page [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md)). Order matters in the theory: the two order-free corollaries below describe a nice, known slice, the one-number families; they don't end the theory there, and the core where order matters is as central as they are. Quantum mechanics rests on order mattering (Brennan, Dec 2, 18:58): measuring position then momentum is not the same as the reverse, so the ordered compositions are where the theory has to carry quantum behaviour.
+
+- **The order-free slice of straight-line maps is the operation** (C88 · Lean; a core result from Dec 2, 14:39, Brennan: "Add it that way"): if every element a acts as a line y = m·x + a and a then x always equals x then a, the slope is 1 + k·a, so the rule is a + b + k·ab and every element holds −1/k fixed. Order-free is a nice, known slice of the theory, not all of it (Brennan, Dec 2, 18:56: "it's not everything"): full straight-line maps, each with its own slope and offset, compose in an order that matters, and they stay central (the core where order matters, heading 2.2; mixed dials; quaternions; frames). Lean: `StraightLines.straight_comm_forces_slope`, `straight_comm_is_operation`. Page: [6.1.1.30.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/README.md).
+- **Why that slice is order-free: one wall forces the operation** (C96 · Lean; a core result from Dec 2, 18:56, Brennan: "Keep both"): over any numbers you can divide, if chaining two one-number elements y = m(a)·x + a gives another element's line, 0 does nothing and at most one element has slope 0, then the slope is 1 + k·a; order-freeness comes out instead of going in. It covers only families where each element is one number; once elements need more (their own slope and offset, mixed dials, matrices), order matters and stays in the theory. Lean: `OneWall.one_wall_forces_slope`, `one_wall_commutes`, `fixed_point_is_wall`. Page: [6.1.1.30.1.1](../topics/6__big-problems/6_1_1__riemann/6_1_1_30__reported-proof-method/6_1_1_30_1__level-two-dial/6_1_1_30_1_1__one-wall/README.md).
+
+### 2.3 The problem's moves pick the number system (C115 · Lean; the join is partly derived)
+
+The problem's moves pick the number system, and one built home holds them all (a core result since Dec 4, 15:30, Brennan: "Number systems are extremely core"). A move with u² = p·u + q puts the operation in the complex plane if p² + 4q < 0, the dual plane if it is 0, the split plane if it is positive; the built four-part join holds split, complex, dual and the quaternions as slices along one move each, and the Grassmann numbers as two anticommuting rays that each square to zero (added Dec 4, 16:04, Brennan: "Add Grassmann"). Derived for the planes; partly derived in the join (it rests on flagged axiom 6's reading and a hand-written join). Lean: `NumberJobs.move_complex`, `move_dual`, `move_split`, `plane_lift`, `split_in_join`, `complex_in_join`, `dual_in_join`, `quaternions_in_join`, `grassmann_in_join`. Page: [0.4.4.1](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md).
+
+- **Runs unchanged on matrices, number systems, tensors; every signature allowed** (C23 · checked). Page: 0.4.4.
+- **The half turn on quaternions** (0.4.4 · Lean): the spin-½ half turn falls out when the values are quaternions (`CircleOp.LawNonComm.*`). Page: 0.4.4.
+- **Penrose's spin-network chances from the axioms** (C44 · checked). Page: 4.5.5.
+- *Where it stops:* no grouped home holds the octonions (C116, in Limits).
+
+### 2.4 Sets: the Cartesian product is the operation's cross term (C117 · Lean)
+
+A core result since Dec 4, 19:59 (Brennan, asked whether to add it: "yes"). Picking from A, from B or from both counts (1+a)(1+b) − 1 = a ∘₁ b, so |A × B| is dial 1 minus dial 0; dial k is k labelled kinds of "both", k(a ∘ₖ b) = (ka) ∘₁ (kb). Derived from axiom 1 alone. *Originally from* pointed sets and the smash product (Haskell's `These`, the category Par). Not included: unions of freely overlapping sets (not a function of the sizes) and infinite sets (a ∘ₖ b = max(a, b)), both kept as bounds on the page. Lean: `SetsFromOperation.product_is_dial_gap`, `allTheseK_length`, `allTheseK_complete`, `allTheseK_nodup`, `CategoryTheory.allThese_length`. Page: [7.1.5.1](../topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md).
+
+- **Power sets compose by the operation at dial 1** (C118 · Lean; a core result from Dec 4, 21:19, Brennan, asked whether to add it: "Yes let's!"): the subsets of A ⊔ B are pairs of subsets, so the nonempty-subset counts give 2^(a+b) − 1 = (2^a − 1) ∘₁ (2^b − 1), and n single items compose to 2^n − 1, the nonempty corners of the n-cube. Derived from axiom 1 alone, at the same dial as the product (C117). *Originally from* the power set of a disjoint union (2^(a+b) = 2^a·2^b); first read through the operation on 7.5.1. Not included: Cantor's theorem (no set maps onto its power set) is not attempted. Lean: `SetsFromOperation.nonempty_subsets`, `ones_compose`, `Combinatorics.nonempty_subsets_lift`. Page: same.
+- **Unions inside a universe are negative dials** (no claim id yet · Lean, Mathlib build): inside a universe of N cells, independent (product-shaped) sets have |X ∪ Y| = x ∘ y at dial −1/N, the intersection is the cross term xy/N alone, the symmetric difference is dial −2/N, and the wall −1/k is N, the whole universe (`SetsFromOperation.card_union_cyl`, `card_inter_cyl`, `card_symmDiff_cyl`, `wall_is_universe`, in lean-library-mathlib). Placed here in the Dec 4 sort. *Originally from* inclusion–exclusion for independent events; the dial reading is ours. Not included: unions of freely overlapping sets, which no rule on sizes gives (`union_not_of_sizes`). Page: 7.1.5.1.
+
+### 2.5 Fourier: waves turn the operation into a product (C109 · Lean; the integral form checked)
+
+The Fourier transform: waves turn the operation into a product, and its convolution into a product of transforms (a core result since Dec 3, 20:52, Brennan: "if it's something that's central to mathematics, then I want it to be in the core results"). Derived from axiom 1 alone, through the lift: for any map φ that turns multiplying into multiplying, χ(a) = φ(1 + k·a) gives χ(a ∘ₖ b) = χ(a)·χ(b); against such a wave the transform of the operation's convolution is the product of the two transforms; sliding by a keeps the weighting da/(1 + k·a); and at k = 1 mod a prime the elements off the wall form one cycle (checked for 7 and 13). *Originally from* Fourier analysis on groups (Weil 1940) and the Mellin transform (Mellin 1896). In Lean for weighted points; the integral form, its reading as the Mellin transform on the log ruler and ordinary Fourier at k = 0 are checked numerically (core Lean has no integrals). Not included: reading the mod-p form as quantum amplitudes, which stays unproven (flagged axioms 6 and 7). Lean: `FourierBridge.wave_op`, `transform_conv`, `transform_conv_wave`, `weight_kept`, `cycle_mod13`. Page: [7.2.11](../topics/7__pure-math/7_2_11__fourier-from-the-operation/README.md).
+
+### 2.6 Speeds compose by the operation, and its wall is light speed (C10, C114 · Lean)
+
+Velocity addition is the operation (C10, `Relativity.dop_vel`). The wall is light speed (a core result since Dec 4, 05:01, Brennan: "Add to core"): read the lift as the Doppler factor squared, and speed is light exactly at the wall, below it only on the wall's near side; a moving clock stops there and nowhere before; the lean between time and space is hyperbolic, and on real values no lean keeps a circle (so axiom 6's circular turns need axiom 7's complex values). Two catches kept: the wall is light going one way only (the other way sits at infinity, which the operation never reaches either), and past the wall speeds pass light. The reading "lift = Doppler factor squared" is a choice of ruler, and c's value stays a choice of units (4.4.20, H9). *Originally from* Minkowski (1908) and Bondi's k-calculus (1964). Lean: `LeaningHelix.Wall.light_iff_wall`, `below_light_iff`, `clock_stops_near_wall`, `lean_hyperbola`, `undo_flips`, `forced_hyperbola`. Page: [4.4.20.1](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md).
+
+### 2.7 The self-writing log reads back and erases nothing (C28, C29 · Lean)
+
+`GrownHelix.writes_mirror`, `WrittenEdge.write_reads_back`. Pages: [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/), 4.4.21.
+
+- **The operation alone gives no arrow of time** (C27 · Lean): `GrownHelix.undo_comp`. Page: 4.4.20. A dial that pushes back gives none either (C35, in Limits).
+- **Collapse fits the log only as bookkeeping** (C60 · checked). Page: 4.4.28.
+
+### 2.8 Frames that sync: space stretches as much as clocks slow (γ = 1) (C69 · Lean for γ = 1; light and Mercury checked)
+
+Sync of rates sees only differences, so it can't stretch space at first order; frame sync's fair cost forces ruler part = clock part (γ = 1) (`SyncStretch.shift_blind`, `frame_sync_gamma_one`, `cheapest_ratio`). So space stretches as much as clocks slow, from frame sync (a core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned (checked numerically); the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars. Page: [4.4.29.21](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md).
+
+- **The price of energy at a place is its clock rate** (C70 · Lean for the shadow price, the redshift checked; a core result from Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the unproven coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter. In Lean, the shadow price of the supply budget is the clock-offset difference (one more unit raises the best cost by exactly the price); with frame sync's fair cost the frame budget's price is the push on the rulers, zero with none; only relative prices are real (`BudgetPrice.shadow_price_is_potential`, `frame_budget_price`, `frame_budget_free`, `numeraire`). Page: [4.4.29.25](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md).
+- **Syncing removes every clock offset except turns held around a loop; free links make sync springs in series, K·s/(K + s)** (4.4.29.18 · Lean): `ClockSync.loop_invariant`, `link_syncs_away`, `series_springs`. Page: [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md).
+- **A 1/r field's slope of the slope is tidal (trace zero; stretch 2, squeeze 1)** (4.4.29.18 · Lean): `ClockSync.tidal_trace`, `tidal_axis_along`, `tidal_axis_across`. Page: 4.4.29.18.
+- **The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U))** (4.4.29.18 · checked). Page: 4.4.29.18.
+- **A 1/r² pull from the loose coil's width, if it has no spring of its own; a dragging pattern matching Lense–Thirring** (4.4.29.16 · checked). Page: [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md).
+- **Frame dragging from the dial's boost of a static pull (Lense–Thirring, Gravity Probe B)** (4.2.4 · checked, draft). Page: [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md).
+- **The link turn (from local clocks, now an axiom) and the second coil (quaternion level)** (4.4.29.15 · Lean): `RopeFromLaw.link_covariant`, `ClockSync.relink_covariant`, `left_turn_shared`, `shared_turn_keeps_width`. Page: [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md).
+- **Kept turn counts; the cheapest state with its counts can't decay** (4.4.29.14 · Lean): `KeptTurns.total_append`, `cheapest_cannot_decay`. Page: 4.4.29.14.
+
+### 2.9 Values are complex, and one complex dial is one time and three space directions (C82, C47 · checked; rests on flagged axioms 6 and 7)
+
+Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, quaternion and octonion values (Dec 2, on Brennan's word). One complex dial is exactly one time and three space directions (C47). Pages: 4.4.29.32, 4.5.5.1.
+
+### 2.10 Two cells combine as the tensor product, partly derived (C108, C111 · checked; the step to adding in Lean)
+
+A core result since Dec 3, 20:40 (Brennan: "That feels like something we need to have as part of our core results"). For finite cells, the product is forced once the joint is built from a cell's entries and numbers by the operation itself (no log); no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading (it replaced "no tear at the wall", which is independent of the operation, on Dec 3, 21:23), and it fails for infinite cells; the step from the reading to adding is in Lean for every finite cell. Page: [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md).
+
+- **Entanglement from flagged axioms 6 and 7** (C98 · checked; the algebra in Lean): any meeting beyond local turns leaves a thread that local turns can't open or close, and a reading that keeps its entry settles the far end and sends nothing; with C95 this replaces axiom 4 (retired Dec 2, 19:36, Brennan: "Retire it"); the algebra is in Lean. Page: 3.3.3.2.
 
 The full list, with every theorem, is [CLAIMS.md](CLAIMS.md) and [THEOREMS.md](../lean-library/THEOREMS.md).
 
-## 3. Core results checked numerically only
+## 3. Merged into section 2
 
-| What | Claim | Page |
-|---|---|---|
-| Runs unchanged on matrices, number systems, tensors; every signature allowed | C23 | 0.4.4 |
-| One complex dial is exactly one time and three space directions | C47 | 4.5.5.1 |
-| Feynman's path weight is the operation at k = i | C61 | 4.4.28 |
-| Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, quaternion and octonion values (Dec 2, on Brennan's word) | C82 | 4.4.29.32 |
-| Entanglement from flagged axioms 6 and 7: any meeting beyond local turns leaves a thread that local turns can't open or close, and a reading that keeps its entry settles the far end and sends nothing; with C95 this replaces axiom 4 (retired Dec 2, 19:36, Brennan: "Retire it"); the algebra is in Lean | C98 | 3.3.3.2 |
-| **Two cells combine as the tensor product, partly derived** (core result since Dec 3, 20:40, Brennan: "That feels like something we need to have as part of our core results"): for finite cells, the product is forced once the joint is built from a cell's entries and numbers by the operation itself (no log); no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading (it replaced "no tear at the wall", which is independent of the operation, on Dec 3, 21:23), and it fails for infinite cells; the step from the reading to adding is in Lean for every finite cell | C108, C111 | [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md) |
-| Penrose's spin-network chances from the axioms | C44 | 4.5.5 |
-| Collapse fits the log only as bookkeeping | C60 | 4.4.28 |
-| Stam's graphics fluid is Navier–Stokes with a grain | C48 | 6.2.9 |
-| Frame dragging from the dial's boost of a static pull (Lense–Thirring, Gravity Probe B) | (4.2.4, draft) | [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) |
-| A 1/r² pull from the loose coil's width, if it has no spring of its own; a dragging pattern matching Lense–Thirring | (4.4.29.16) | [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md) |
-| The sync pull: 1/r², like clock offsets attract in proportion to the product, a crowd adds up, tides at rung 2, PPN β = 1 from the lift (rate = exp(−U)) | (4.4.29.18) | 4.4.29.18 |
-| **Space stretches as much as clocks slow (γ = 1)**, from frame sync (core result since Dec 1, 22:05); with the lift's e^(−U), light bends 1.751″ at the Sun's edge and Mercury turns 42.98″ a century, nothing tuned; the fixed spacetime budget per cell follows where nothing pushes on the rulers and fails inside stars | C69 | 4.4.29.21 |
-| **The price of energy at a place is its clock rate** (core result since Dec 1, 23:33, Brennan: "Add it to core results"): one more unit of energy is worth 1 + Φ there, e^Φ with the lift, which is the measured gravitational redshift (Pound and Rebka, GPS); uses the unproven coupling of energy to clocks; the frame budget costs nothing in empty space and ρ + p = Ts + μn inside matter | C70 | 4.4.29.25 |
+Until Dec 4, 2026 this section listed the core results checked only numerically. They now sit in section 2's story,
+under the heading they lean on, each marked **checked**. The number stays so that links to it still land.
 
 ## Limits: where the theory stops
 
@@ -256,7 +298,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
 - **Axiom 4, long threads: retired Dec 2, 2026** (Brennan, 19:36: "Retire it"). Now derived from axioms 6 and 7
-  (C95, C98; section 1 and section 3).
+  (C95, C98; section 1 and section 2.10).
 - **The exponential clock and rulers: retired Dec 2, 2026** (Brennan, 04:28: "Yes" to "Should I retire the exponential
   patch?"). Now in section 6.
 - **Axiom 5, the log reads its last x entries** (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
@@ -295,7 +337,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   clock to one rate, so no clock runs slow; rate sync gives time dilation. Not decided.
 - **Space stretching with the clocks (γ = 1): decided** (Dec 1, 22:05). The axioms as they stood left space flat
   (4.4.29.20, Lean). Brennan called the added rule rate × length = 1 "a patch", then widened axiom 2 to frames ("Make it
-  a frame"), and the stretch now follows (section 3, C69). The patch is no longer needed for light or Mercury; its exact
+  a frame"), and the stretch now follows (section 2.8, C69). The patch is no longer needed for light or Mercury; its exact
   form past first order (no horizon, a shadow 4.6% wider) stays a forced fit, not in the axioms.
 - **Frame sync past first order:** does the frames' own self-sync (Deser's completion, which is full general
   relativity) agree with the lift's e^(−U) clock at second order and beyond? General relativity's does to the order
@@ -425,10 +467,14 @@ weaken where the net is thin. Neither is tested.
 ## How to use this page
 
 - Before proposing that something be added to the axioms or the core results, find it here. If it is already in
-  sections 1 to 3, it follows from the axioms as they stand: say so, don't offer an addition.
+  sections 1 and 2, it follows from the axioms as they stand: say so, don't offer an addition.
 - Nothing is added to the axioms or the core results without Brennan's yes (his rule, Dec 1, 2026, 19:36: after a
-  Lean proof, ask "should it be"). In the same push, move the item into section 1, 2 or 3, update both pictures, and
+  Lean proof, ask "should it be"). In the same push, move the item into section 1 or 2 (a new heading, or a
+  corollary under the heading it leans on), update both pictures, and
   note the date.
+- Heading or corollary: a result becomes a new heading only if many results build on it or it rebuilds a major piece of
+  mathematics or physics in a new way; otherwise it is a corollary under the heading it leans on, and it is just as
+  much in the theory (Dec 4, 2026; Brennan left the sort to us). Keep the headings in story order, lowest first.
 - Every change to the axioms or the core results (added, widened, flagged, unflagged, retired, swapped) also gets an
   entry on top of [AXIOM-CHANGELOG.md](AXIOM-CHANGELOG.md) in the same push: what changed, why, what it fixed, what it
   broke or put at risk, what it affects, and the commit (Brennan, Dec 2, 2026).

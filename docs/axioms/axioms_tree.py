@@ -16,11 +16,13 @@ CORE = {
     'C01': 'identity,\ngrouping', 'C02': 'lift: slopes\nmultiply', 'C03': 'one curved\ndial', 'C04': 'the wall\nabsorbs',
     'C05': 'y = mx + b', 'C06': 'order gap\nacross dials', 'C88': 'order-free\nslice', 'C96': 'one wall',
     'C10': 'velocity\naddition', 'C114': 'wall =\nlight speed', 'C27': 'no arrow\nalone', 'C28': 'log reads\nback', 'C29': 'log erases\nnothing',
-    'C33': 'the jet', 'C109': 'Fourier', 'C115': 'moves pick the\nnumber system', 'C69': 'space stretches\nwith clocks', 'C70': 'price of energy\n= clock rate',
+    'C33': 'the jet', 'C109': 'Fourier', 'C115': 'moves pick the\nnumber system', 'C117': 'set product =\ncross term', 'C118': 'power sets\ncompose', 'C69': 'space stretches\nwith clocks', 'C70': 'price of energy\n= clock rate',
     'C23': 'levels,\nsignatures', 'C47': 'one complex\ndial = 1 + 3', 'C61': 'Feynman\nweight', 'C82': 'values are\ncomplex',
     'C98': 'entanglement', 'C108': 'tensor product\n(partly derived)', 'C44': 'spin\nnetworks', 'C60': 'collapse as\nbookkeeping',
     'C48': 'graphics fluid\n= NS',
 }
+# The headings of docs/AXIOMS.md section 2 (Dec 4, 2026 sort); every other core row is a corollary under one of them.
+HEADINGS = {'C01', 'C02', 'C05', 'C06', 'C115', 'C117', 'C109', 'C10', 'C114', 'C28', 'C29', 'C69', 'C82', 'C47', 'C108'}
 LIMITS = {
     'C107': 'local k is\nonly units', 'C13': 'no curvature from\na dial by place', 'C67': 'no braids',
     'C31': 'no rung composes\nunder boosts', 'C20': 'halving by join,\nnot iteration', 'C35': 'a dial that pushes\nback: no arrow', 'C116': 'no grouped home\nfor octonions',
@@ -63,14 +65,17 @@ for i in drawn:
     x, y = pos[i]
     if i in LIMITS: col, txt = '#5b6573', LIMITS[i]
     else: col, txt = ('#2a9d6f' if rows[i]['evidence'] == 'proven' else '#3d7cc9'), CORE[i]
-    ax.text(x, y, f'{txt}\n({i})', ha='center', va='center', fontsize=8.6, color='#1f2a36', zorder=3,
-            bbox=dict(boxstyle='round,pad=0.3', fc='white', ec=col, lw=1.6))
+    head = i in HEADINGS
+    ax.text(x, y, f'{txt}\n({i})', ha='center', va='center', fontsize=9.2 if head else 8.2, color='#1f2a36', zorder=3,
+            weight='bold' if head else 'normal',
+            bbox=dict(boxstyle='round,pad=0.3', fc='#eef7f2' if head and col == '#2a9d6f' else '#eef3fb' if head else 'white',
+                      ec=col, lw=3.0 if head else 1.1))
 ax.text(0, 0, 'AXIOMS   a ∘ₖ b = a + b + k·ab   (with local frames that tend to agree, and the flagged patches)',
         ha='center', va='center', fontsize=10.5, color='white', weight='bold', zorder=3,
         bbox=dict(boxstyle='round,pad=0.5', fc='#1f2a36', ec='#1f2a36'))
 ax.text(3.5, -0.5, 'Each box sits one level above the highest result it rests on (claims.csv, depends). Green: proved in Lean.   '
-        'Blue: checked numerically.   Grey, dashed: limits.', ha='center', fontsize=9.5, color='#44505c')
-ax.text(3.5, top + 1.15, 'What rests on what: the axioms and the core results from the side (Dec 3, 2026)', ha='center',
+        'Blue: checked numerically.   Thick, bold: a core result heading; thin: a corollary.   Grey, dashed: limits.', ha='center', fontsize=9.5, color='#44505c')
+ax.text(3.5, top + 1.15, 'What rests on what: the axioms and the core results from the side (Dec 4, 2026)', ha='center',
         fontsize=15, weight='bold', color='#1f2a36')
 plt.savefig(os.path.join(HERE, 'axioms_tree.png'), dpi=100, bbox_inches='tight', facecolor='white')
 print('levels', top, 'drawn', len(drawn))

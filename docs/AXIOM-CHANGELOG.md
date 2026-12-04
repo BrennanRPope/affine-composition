@@ -15,6 +15,63 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 21:40 · core results sorted into headings and corollaries; one story in section 2
+
+- **What changed:** section 2 of AXIOMS.md now tells the core results as one story, lowest first: ten headings (2.1 the
+  lift C01/C02; 2.2 lines and order C05/C06; 2.3 number systems C115; 2.4 sets C117; 2.5 Fourier C109; 2.6 speeds and
+  light C10/C114; 2.7 the log C28/C29; 2.8 frames, γ = 1 C69; 2.9 complex values C82/C47; 2.10 tensor product
+  C108/C111), each with its corollaries as sub-bullets. Moved under a heading as corollaries: C03, C04, C33, C61, C48,
+  strains (4.4.29.16) under 2.1; C88, C96 under 2.2; C23, the quaternion half turn (0.4.4), C44 under 2.3; C118 under
+  2.4; C27, C60 under 2.7; C70 and the sync, tidal, slack-pull, frame-dragging, link-turn and kept-turn rows under 2.8;
+  C98 under 2.10. Section 3 (checked numerically only) merged into section 2; each item now says Lean or checked.
+  Added as a corollary under 2.4: unions inside a universe are negative dials (no claim id yet; Lean in the Mathlib
+  build), from the set-operations thread.
+- **Why:** Brennan, Dec 4, 2026, 21:31 (call): he wanted a plan for what goes in the core results without
+  overcrowding them; "Corollaries. That sounds pretty good", grouped under "things ... that they lean on ... and then
+  having like sub bullets". Then: "I'm actually fine with you just managing it ... What I'm wanting to do is just tell a
+  good story." The sort and the order are ours, on that word.
+- **Fixed:** the core list had grown to about 30 rows in two tables split by evidence, not by what rests on what. It
+  now reads from the operation up, with ten load-bearing steps and the rest hung under the step they use.
+- **Broke or put at risk:** nothing left the theory and every claim id is kept; C88, C96, C70 and C118, each added as
+  its own core result on Brennan's word, are now corollaries (their dates and quotes kept). Pages that cited "AXIOMS.md
+  section 3" now cite 2.8, 2.9 or 2.10; any page that still says "section 3" for a checked core result is stale.
+  Unions in a universe rest on independent (product-shaped) sets only; freely overlapping unions stay a miss.
+- **Pages and claims:** AXIOMS.md (sections 2 and 3, words, pictures' caption, how-to-use), docs/axioms pictures
+  (headings drawn bold or thick), README core section, CLAUDE.md words line, 4.4.29.32. No claims.csv row changed.
+- **Commit:** the push that adds this entry.
+
+### 2026-12-04 21:19 · core result added: power sets compose by the operation at dial 1 (C118)
+
+- **Why:** asked whether "power sets compose by the operation at dial 1" should join the core results, Brennan:
+  "Yes let's!" (21:19). The next set item after the product (C117), asked one at a time.
+- **Fixed:** set theory's power set now comes from axiom 1 at the product's dial: subsets of A ⊔ B are pairs of subsets
+  (`SetsFromOperation.powIso`), so 2^(a+b) − 1 = (2^a − 1) ∘₁ (2^b − 1) (`SetsFromOperation.nonempty_subsets`), and n
+  single items compose to 2^n − 1 (`ones_compose`, `Combinatorics.nonempty_subsets_lift`). Derived from axiom 1 alone,
+  in core Lean; the Mathlib build has the cardinal form for any sizes (`SetsFromOperation.card_pow_sum`).
+- **Broke or put at risk:** none known yet. It counts subsets; Cantor's theorem (a set is always smaller than its power
+  set) is not derived. Unions in a universe, division and the Russell's-paradox page (7.1.5.1.1) are still not core;
+  each waits on his yes.
+- **Pages and claims:** AXIOMS.md (section 2, new row), C118 (new, uses C117, C02), 7.1.5.1, 7.5.1, README core
+  section, docs/axioms pictures.
+- **Commit:** the push that adds this entry.
+
+### 2026-12-04 19:59 · core result added: the Cartesian product is the operation's cross term (C117)
+
+- **Why:** asked whether "the Cartesian product is dial 1 minus dial 0" should join the core results, Brennan: "yes"
+  (19:59). Earlier that day he called set theory "extremely central to mathematics" and asked for sets to fall out of
+  the theory.
+- **Fixed:** set theory's product now comes from axiom 1: picking from A, from B or from both counts (1+a)(1+b) − 1 =
+  a ∘₁ b, so |A × B| is the gap between dial 1 and dial 0 (`SetsFromOperation.product_is_dial_gap`), and dial k is k
+  labelled kinds of "both", a change of units on sets (`allTheseK_length`, `allTheseK_nodup`, `unitsIso`). Derived
+  from axiom 1 alone, in core Lean.
+- **Broke or put at risk:** none known yet. It does not cover unions of freely overlapping sets (their size is not a
+  function of the sizes) or infinite sets (a ∘ₖ b = max(a, b), the dial drops out); both are kept as bounds on 7.1.5.1.
+  Power sets, unions in a universe, division and the Russell's-paradox page (7.1.5.1.1) are not core; each waits on
+  his yes.
+- **Pages and claims:** AXIOMS.md (section 2, new row), C117 (new, uses C02, C03), 7.1.5.1, README core section,
+  docs/axioms pictures.
+- **Commit:** the push that adds this entry.
+
 ### 2026-12-04 19:57 · axiom 6's note: grainy steps, smooth average (pointer only)
 
 - **Why:** on a call Brennan said "I think space is grainy underneath, so we definitely don't wanna assume that it's

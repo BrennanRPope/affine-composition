@@ -8,7 +8,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 - **16 of 16 pieces** are exercised by at least one worked example (16 seen by the tracer, 0 only declared).
 - **40 columns** in the map: 11 gallery entries, 12 jet-solver steps, 39 Stewart side-by-side examples grouped into 7 chapters, 10 side-by-side rows in the teachers' note (98 checks traced in all).
-- **Claims (116 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 99 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
+- **Claims (118 rows in docs/claims.csv):** 17 worked (every core piece they rest on has an example; 0 of them only through a declared piece), 0 partly, 0 with no worked example, and 101 that rest on more than the core pieces (bridges, shapes, time) and have no worked example among these.
 
 ![Heat map: pieces of the axioms down the side, worked examples across](coverage.svg)
 
@@ -18,7 +18,7 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 
 **Teachers' note rows with no runnable check behind them:** none; every row points to checks that run.
 
-**Claims no worked example reaches (99):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
+**Claims no worked example reaches (101):** they rest on more than the core pieces (a bridge to physics, a shape, the time study), and none of the worked examples here runs through them. The biggest gap.
 
 - C09 (branch 9): At k = 1 the operation is Mathlib's PreQuasiregular multiplication, and an element of a commutative ring is …
 - C11 (branch 4): Two boosts in different directions leave a twist with tan(ω/2) = q(u × v)/(1 − q(u·v)), both parts coming …
@@ -119,6 +119,8 @@ Brennan asked for this on Dec 1, 2026, as "another trick from software ... obser
 - C114 (branch 4): Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly …
 - C115 (branch 0): The problem's moves pick the number system: a move with u² = p·u + q carries the operation in a plane that …
 - C116 (branch 0): No grouped home holds the octonions: the operation at k = 1 fails to group on the octonion units e1, e2, e4, …
+- C117 (branch 7): The Cartesian product is the operation's cross term: picking from A, from B or from both counts (1+a)(1+b) − …
+- C118 (branch 7): Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of subsets, so the …
 
 A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that only proofs and unit tests touch, with nothing a reader can run through and watch.
 
@@ -310,6 +312,8 @@ A gap is not a fault in the law. It says where a worked example would add the mo
 | C114 | beyond the core pieces | (none) |
 | C115 | beyond the core pieces | (none) |
 | C116 | beyond the core pieces | (none) |
+| C117 | beyond the core pieces | (none) |
+| C118 | beyond the core pieces | (none) |
 
 ## How it reads the examples
 

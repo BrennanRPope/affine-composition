@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 25 at 1 (restates), 70 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 76 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 25 at 1 (restates), 72 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 78 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -53,6 +53,8 @@ The few theorems to read first, all proved in Lean. The same list is [headlines.
 - **C10** (importance 2) Velocity addition (u + v)/(1 + uv) is the operation in disguise, d(u ⊕ v) = d(u) ∘₁ d(v) with d(u) = 2u/(1 − u), and as the two-dial point k = 0, d = −1/c² its walls are the light cone ±c.
 - **C12** (importance 1) In Schwarzschild's metric the clock and radial-ruler deficits are circle inverses, (−2x) ∘₁ (2x/(1 − 2x)) = 0 with x = M/r, and full light bending forces γ = 1.
 - **C115** (importance 2) The problem's moves pick the number system: a move with u² = p·u + q carries the operation in a plane that is complex if p² + 4q < 0, dual if it is 0 and split if it is a non-zero square; and the built four-part join holds every associative system the theory uses as a slice along one move: split, complex, dual, the quaternions and a Grassmann pair.
+- **C117** (importance 2) The Cartesian product is the operation's cross term: picking from A, from B or from both counts (1+a)(1+b) − 1 = a ∘₁ b, so |A × B| is dial 1 minus dial 0, and dial k is k labelled kinds of 'both', with k(a ∘ₖ b) = (ka) ∘₁ (kb).
+- **C118** (importance 2) Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of subsets, so the nonempty-subset counts 2^(a+b) − 1 = (2^a − 1) ∘₁ (2^b − 1), and n single items compose to 2^n − 1, the nonempty corners of the n-cube.
 
 ## The ladder
 
@@ -60,12 +62,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 44 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 46 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 17 known, 85 known results read through the operation, 8 not found in print, 6 unsure. 61 are bounds. Write-ups: 111 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 17 known, 87 known results read through the operation, 8 not found in print, 6 unsure. 61 are bounds. Write-ups: 111 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -223,6 +225,8 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C33 | theorem | 2 | ready | reframing | On a jet with step k (ε² = k·ε, two samples k apart), relative rates on one step combine by the operation r ∘ₖ s; the … | C01 |
 | C34 | theorem | 1 | ready | reframing, bound | An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither grows nor flips past −1 … | C01, C33 |
 | C109 | theorem | 2 | ready | known | Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and its convolution into a … | C02, C40 |
+| C117 | theorem | 2 | draft | reframing | The Cartesian product is the operation's cross term: picking from A, from B or from both counts (1+a)(1+b) − 1 = a ∘₁ … | C02, C03 |
+| C118 | theorem | 2 | draft | reframing | Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of subsets, so the nonempty-subset … | C117, C02 |
 | C39 | checked result | 1 | ready | reframing, bound | At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, 0) = 1/(1 + x²)), so the … | C33, C34 |
 
 ### 9 · [Tools, maps, reviews](../topics/9__reviews/)
@@ -317,6 +321,8 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, …   (also uses C104, C111)
         C115 [theorem, reframing] The problem's moves pick the number system: a move with u² = p·u + q carries the …   (also uses C07, C10, C33, C114)
             C116 [theorem, known, bound] No grouped home holds the octonions: the operation at k = 1 fails to group on the …
+        C117 [theorem, reframing, write-up draft] The Cartesian product is the operation's cross term: picking from A, from B or from both …   (also uses C03)
+            C118 [theorem, reframing, write-up draft] Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of …   (also uses C02)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -883,6 +889,26 @@ With only the axioms as they stand (local frames, neighbour sync, anything share
 - **Checks:** [`topics/3__quantum/3_3_3__entanglement/checks.py`](../topics/3__quantum/3_3_3__entanglement/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (a sharp edge: it says exactly where the axioms stop, known Bell bound applied to them).
 - **Sources and notes:** Bell 1964; Clauser, Horne, Shimony and Holt 1969; Mermin 1990; Hensen et al. 2015; Giustina et al. 2015; Shalm et al. 2015; Rauch et al. 2018.
+
+### C117 · theorem · reframing
+
+The Cartesian product is the operation's cross term: picking from A, from B or from both counts (1+a)(1+b) − 1 = a ∘₁ b, so |A × B| is dial 1 minus dial 0, and dial k is k labelled kinds of 'both', with k(a ∘ₖ b) = (ka) ∘₁ (kb).
+
+- **Page:** [7.1.5.1-W](../topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md) Sets from the operation: product as the dial gap, power sets, unions in a universe, division as undo; misses at free overlap and infinity (write-up draft)
+- **Lean:** `SetsFromOperation.product_is_dial_gap`, `SetsFromOperation.allTheseK_length`, `SetsFromOperation.allTheseK_complete`, `SetsFromOperation.allTheseK_nodup`, `CategoryTheory.allThese_length`
+- **Importance 2 (unifies):** Base 2 (unifies): the Cartesian product, the base of counting and of set theory's products, is the operation's own cross term, and dial k is units on sets. *Hinges on:* Would rise if unions of freely overlapping sets or infinite sets came out of the operation; on 7.1.5.1 they don't (Lean).
+- **Uses:** C02, C03
+- **Sources and notes:** Pointed sets and the smash product: Option(A ∘₁ B) ≅ Option A × Option B (Haskell's These; the category Par of sets and partial functions; page 7.1.5). Ours: the product read as the gap between dial 1 and dial 0, and dial k as a change of units on sets. Bounds kept on the same page: unions of freely overlapping sets are not a function of the sizes, and for infinite sets a ∘ₖ b = max(a, b). Core result since Dec 4, 19:59 (Brennan, asked whether to add it: "yes").
+
+### C118 · theorem · reframing
+
+Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of subsets, so the nonempty-subset counts 2^(a+b) − 1 = (2^a − 1) ∘₁ (2^b − 1), and n single items compose to 2^n − 1, the nonempty corners of the n-cube.
+
+- **Page:** [7.1.5.1-W](../topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md) Sets from the operation: product as the dial gap, power sets, unions in a universe, division as undo; misses at free overlap and infinity (write-up draft)
+- **Lean:** `SetsFromOperation.nonempty_subsets`, `SetsFromOperation.ones_compose`, `Combinatorics.nonempty_subsets_lift`
+- **Importance 2 (unifies):** Base 2 (unifies): the power set, set theory's other building move after the product, composes by the operation's own cross term, at the same dial as the product. *Hinges on:* Would rise if Cantor's theorem (no set maps onto its power set) came out of the operation; not attempted.
+- **Uses:** C117, C02
+- **Sources and notes:** Known: the power set of a disjoint union is the product of the power sets (2^(a+b) = 2^a·2^b). Ours: the nonempty counts read as the operation at dial 1, first seen on 7.5.1 (Combinatorics.nonempty_subsets, Nov 25) and tied to set products on 7.1.5.1; the Mathlib build proves the cardinal form for any sizes (SetsFromOperation.card_pow_sum). Core result since Dec 4, 21:19 (Brennan, asked whether to add it: "Yes let's!").
 
 ## Checked results
 
