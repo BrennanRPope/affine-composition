@@ -24,7 +24,11 @@ the idea was already in print, so that nobody reads a match with the literature 
   below one limit, moving clocks run slow, and the leaning clock read from the frame is de Broglie's matter wave on the
   mass shell. A circular lean, the way axiom 6's turns turn, has no speed limit and makes moving clocks run fast. The
   "limit where it lies flat" holds for the hyperbolic lean only as an asymptote, never reached.
-- *Known math:* yes (Minkowski 1908, de Broglie 1924, the zitterbewegung helix of Schrödinger 1930 and Hestenes
+- *Then (04:52, "Check the wall"):* the operation's own wall is that lean's light speed: reading its lift as the
+  Doppler factor squared, the speed is light exactly at the wall, the moving clock stops there, and on the real line
+  the operation can only lean hyperbolically, never circularly (Lean). Catch: the wall is light going one way; the
+  other way is at infinity.
+- *Known math:* yes (Minkowski 1908, Bondi's k-calculus 1964, de Broglie 1924, the zitterbewegung helix of Schrödinger 1930 and Hestenes
   1990). The reading as the time helix leaning is his.
 
 ## Dec 3, 2026

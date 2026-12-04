@@ -2297,6 +2297,13 @@ FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.tphi_bloc
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.two_pn_miss	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.two_velocity_spin_factor	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.velocity_addition	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.below_light_iff	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.clock_stops_near_wall	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.forced_hyperbola	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.lean_hyperbola	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.light_iff_wall	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.past_wall	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Wall.undo_flips	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.circ_clock_fast	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.circ_speed_unbounded	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.hyper_clock_slow	propext, Classical.choice, Quot.sound

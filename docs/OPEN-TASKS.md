@@ -55,7 +55,7 @@ Each would be unblocked once one claim it uses is proved. Proving that one first
 - **C84** waits on **C82**: The clock net the axioms build (unit complex clocks on a 3D grid, link cost 1 − cos, lossless x = 2) is the 3D XY model: it settles to its own temperature with no heat bath and has one fixed point of its coarse-graining flow, near temperature 2.23 (known 2.2017), where agreement spans the whole net; its kept turns are lines with one-cell cores.
 - **C108** waits on **C82**: For finite cells, flagged axiom 7's product follows from the operation and one reading, now that the joint is built from a cell's entries and numbers by the operation itself (until Dec 3, 21:23 no tear at the wall, shown independent in C111), with no order between cells from each cell's own frame, the wall ruling out the side-by-side joint and sync picking the complex half.
 
-## 3. Open pages: 269 pages with a named gap
+## 3. Open pages: 268 pages with a named gap
 
 Each page marked O on the [tree](TREE.md) says what is missing near its top. Anyone may pick one up.
 
@@ -158,7 +158,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 
 </details>
 
-<details><summary>Branch 4: 133 open pages</summary>
+<details><summary>Branch 4: 132 open pages</summary>
 
 - [4.2.3](../topics/4__gravity/4_2_3__curved-space/README.md) Curved space from the theory: counting and the river
 - [4.2.4](../topics/4__gravity/4_2_4__gravity-from-theory/README.md) Gravity from the theory: frame dragging and the inverse-square law (Nov 25, 2026)
@@ -220,7 +220,6 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [4.4.15](../topics/4__gravity/4_4__time-study/4_4_15__edge-pieces/README.md) Do the gauge edge pieces at a horizon change the count of 2?
 - [4.4.19](../topics/4__gravity/4_4__time-study/4_4_19__append-only-log/README.md) Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading
 - [4.4.20](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/README.md) Does the time helix have to grow one way? And is the speed of light how long it takes to write the log?
-- [4.4.20.1](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md) A leaning helix: is a particle's speed the tilt of its clock?
 - [4.4.21](../topics/4__gravity/4_4__time-study/4_4_21__written-edge/README.md) Can the operation give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers)
 - [4.4.22](../topics/4__gravity/4_4__time-study/4_4_22__written-dial/README.md) Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way)
 - [4.4.23](../topics/4__gravity/4_4__time-study/4_4_23__two-way-dial/README.md) Does a dial that pushes back give time a direction? (no, as in general relativity; and the operation's two-way rule does not clump)
