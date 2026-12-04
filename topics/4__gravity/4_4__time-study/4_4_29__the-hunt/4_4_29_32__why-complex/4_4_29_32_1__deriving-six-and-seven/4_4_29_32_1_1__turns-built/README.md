@@ -58,6 +58,26 @@ Does the same reading, applied to the value itself, give axiom 6?
    source that gives axiom 5 two entries; the undoing must itself be built by the operation, which is axiom 7's reading
    again.
 
+6. **Round 4: can the undoing itself be derived?** (Dec 4, 03:22, Brennan: "Stay on six"). Not from what's proved.
+   No time direction (C35) shows one two-way rule that undoes exactly; it doesn't say every turn must be undoable. The
+   nearest weaker reading, "a turn loses no information", is not enough on whole numbers: squaring loses it (v and
+   −2 − v square alike, `square_loses`), but cubing keeps it (`cube_keeps`) and still no built turn undoes the cube
+   (`cube_not_undone`): the undoing would be a cube root. On complex values keeping information would be enough (a
+   polynomial that sends no two complex values to one has degree 1, known), but complex values come from axioms 6 and
+   7, so that route is circular. What's missing is a statement about time: every step can be run backward by a step
+   the operation builds.
+
+7. **Round 5: smooth both ways, the wall included** (`steep_at_wall`, `no_smooth_undo`, `one_power_undo`; Dec 4,
+   03:26, Brennan: "Yes, let's just look at that", after saying squaring and cubing are so simple there should be a way
+   around them). Ask instead that a turn and its undo both be smooth at every value. A built turn is C·s^d on the slope
+   s = 1 + v. For d ≥ 2 it is flat at the wall s = 0 (v = −1), so near the wall it climbs C·s^d over a run of s and its
+   undo is steeper than any bound: on rationals no undo has a bounded slope there (Lean), while a smooth undo would
+   (its slope at the wall). For d = 1 the undo y ↦ y / C has slope 1 / C everywhere. So smooth both ways forces d = 1
+   with no wrap-round and no complex values. Two limits: it rests entirely on the wall (away from it the cube's undo
+   s^(1/3) is smooth), which makes it a cousin of "no tear at the wall", already shown independent of the operation
+   (C111); and the step "smooth means a bounded slope at the point" is calculus, not Lean. On built turns it says the
+   same as "can be undone by the operation": it asks less of the undo (any smooth map) and more at the wall.
+
 So "used once" is no longer a separate reading: **axiom 6 follows from axiom 7's reading, a clock that comes home and
 one dial per cell**, for values that never wrap round (Lean, commuting values; the version where order matters is
 round 1's, with "used once" assumed).

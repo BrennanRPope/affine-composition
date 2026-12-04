@@ -42,6 +42,18 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
    Beyond three, standard linear algebra gives the same picture: a rule reading x entries has x independent motions,
    one pull sets one frequency (two motions), and the other x − 2 are motions the pull doesn't set.
 
+5. **Round 3: a steady clock with no pull** (`one_entry_not_steady`, `steady_two_entry`, `steady_forces_no_loss`,
+   `verlet_free_steady`, `second_difference_is_pull`, `three_steady_geometric`, `geometric_steady`,
+   `three_steady_squares`; Dec 4, 03:25, Brennan: "Yeah, that's what I want"). Ask only this of a frame: with no pull,
+   its clock runs steady, its reading changing by the same amount each tick, and any steady rate is allowed (Newton's
+   first law, in ticks). One entry can't do it, since the reading alone doesn't tell the rate. A two-entry linear rule
+   that does it must be θ + (θ − θ_prev), the Verlet step, so μ = 1 comes out with no other reading, and no time
+   direction (C35) comes free (Verlet undoes itself). With a pull, the second difference θ_next − 2θ + θ_prev is the
+   pull exactly, so every departure from steady is the pull's. A three-entry rule that keeps steady clocks also runs
+   1, c, c², … (steady only if c = 1) or, when c = 1, the squares 0, 1, 4, 9, …: motions no pull set, unless it ignores
+   its oldest entry (c = 0, two entries after all). So "every motion is set by the pull" and "a free clock runs steady"
+   say the same thing, and the second is about axiom 2's clock alone.
+
 So "fewest entries" has a plainer reason behind it: **every motion of a frame is set by the pull.** With no time
 direction, that gives exactly two entries (Lean for three; linear algebra beyond).
 
@@ -54,7 +66,9 @@ and anneal kept turns (C78), carry a time direction, so they are forced fits by 
 reads axiom 3 as settling to exact agreement (AXIOMS.md, axiom 7), which a lossless update never does; with no time
 direction, "tend to agree" has to mean "pulled toward", not "settles at". On Brennan's yes (Dec 3, 22:05, "Yes,
 reword them"), axiom 5's note on [AXIOMS.md](../../../../../../docs/AXIOMS.md) now rests on "fewest entries"; its flag stands. On his "Swap it" (23:57) it now rests on round 2's
-reading instead: every motion a frame's update allows is set by the pull.
+reading instead: every motion a frame's update allows is set by the pull. Round 3 shows that reading is the same as
+"with no pull, a frame's clock runs steady", a statement about axiom 2's clock; whether axiom 2 already says it is
+Brennan's call.
 
 ## Assumptions
 

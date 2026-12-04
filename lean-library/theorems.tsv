@@ -2403,16 +2403,27 @@ FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.loop_unchanged_by_pr
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.numeraire	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.potential_game	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_25__BudgetPrice	BudgetPrice.shadow_price_is_potential	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.cube_keeps	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.cube_not_undone	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.home_forces_degree_one	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.home_turn_is_mult	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.one_dial_form	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.pow_eq_one'	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.pw_add	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.pw_two_ge	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.sq_add_pos	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.sq_nonneg'	propext
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.square_loses	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.subst_deg	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.subst_eval	propext
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.ticks_deg	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Clock.undone_turn_is_mult	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Smooth.no_smooth_undo	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Smooth.one_power_undo	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Smooth.pwQ_le_sq	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Smooth.pwQ_nonneg	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Smooth.pwQ_pos	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.Smooth.steep_at_wall	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.cube_keeps_op	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.cube_not_mult	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt	TurnsBuilt.cube_slope	propext, Classical.choice, Quot.sound
@@ -3047,6 +3058,14 @@ FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_refl
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_symm	
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.onRay_trans	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_3__NSContinuum	CircleOp.NSContinuum.planar_stretching_zero	propext
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.geometric_steady	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.one_entry_not_steady	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.second_difference_is_pull	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.steady_forces_no_loss	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.steady_two_entry	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.three_steady_geometric	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.three_steady_squares	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Steady.verlet_free_steady	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.three_entry_conditions	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.three_entry_exists	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_6_2_9_3_1_1__TwoEntries	TwoEntries.Three.three_entry_ghost	propext, Classical.choice, Quot.sound

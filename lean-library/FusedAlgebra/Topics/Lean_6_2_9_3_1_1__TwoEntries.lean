@@ -19,6 +19,13 @@
      three-entry rule with no time direction carries a motion its pull doesn't set: a value that stays put (c = 1) or
      flips each tick (c = −1). The two-entry rule with a pull w has neither, unless w = 0 (no pull) or w = 4 (the flip
      at the edge of stability).
+  D. (round 3) `one_entry_not_steady`, `steady_two_entry`, `steady_forces_no_loss`, `verlet_free_steady`,
+     `second_difference_is_pull`, `three_steady_geometric`, `geometric_steady`, `three_steady_squares`: ask only that
+     with no pull a frame's clock runs steady (its reading changes by the same amount each tick, any rate allowed).
+     One entry can't; a two-entry linear rule must be the Verlet step x + (x − y), so μ = 1 with no further reading,
+     and then whatever departs from steady is the pull. A three-entry rule that keeps steady clocks also runs
+     1, c, c², … (steady only if c = 1) or, when c = 1, the squares: a motion no pull set, unless it ignores its oldest
+     entry (c = 0).
 -/
 open Lean.Grind
 namespace TwoEntries
@@ -115,3 +122,52 @@ theorem verlet_still {R : Type} [CommRing R] (w : R) (h : momentum 1 (fun a => -
 theorem verlet_flip {R : Type} [CommRing R] (w : R) (h : momentum 1 (fun a => -(w * a)) (-1) 1 = 1) : w = 4 := by
   unfold momentum at h; grind
 end TwoEntries.Three
+
+/-! ## D. (round 3) A steady clock with no pull: two entries and no loss, nothing else -/
+namespace TwoEntries.Steady
+open TwoEntries TwoEntries.Three
+
+/-- One entry can't keep every steady clock: from the reading alone it can't tell the rate. -/
+theorem one_entry_not_steady (g : Int → Int) : ¬ ∀ r m : Int, g r = r + m := by
+  intro h; have h0 := h 0 0; have h1 := h 0 1; omega
+
+/-- A two-entry linear rule (newest x, older y) that keeps every steady clock is x + (x − y): the Verlet step. -/
+theorem steady_two_entry (a b : Int) (h : ∀ r m : Int, a * (r + m) + b * r = r + 2 * m) : a = 2 ∧ b = -1 := by
+  have h1 := h 0 1; have h2 := h 1 0; constructor <;> grind
+
+/-- The momentum rule with no pull keeps every steady clock only with no loss, μ = 1. -/
+theorem steady_forces_no_loss (μ : Int) (h : ∀ r m : Int, momentum μ (fun _ => 0) (r + m) r = r + 2 * m) : μ = 1 := by
+  have h1 := h 0 1; simp only [momentum] at h1; grind
+
+/-- With no loss and no pull, every run is a steady clock: each step repeats the last change. -/
+theorem verlet_free_steady (a b : Int) : momentum 1 (fun _ => 0) a b - a = a - b := by
+  simp only [momentum]; grind
+
+/-- With no loss, whatever departs from a steady clock is the pull: the second difference is F. -/
+theorem second_difference_is_pull (F : Int → Int) (a b : Int) : momentum 1 F a b - 2 * a + b = F a := by
+  simp only [momentum]; grind
+
+/-- A three-entry linear rule that keeps every steady clock also runs the geometric run 1, c, c², c³, … -/
+theorem three_steady_geometric (a b c : Int)
+    (h : ∀ r m : Int, step3 a b c (r + 2 * m) (r + m) r = r + 3 * m) (n : Int) :
+    step3 a b c (n * c * c) (n * c) n = n * c * c * c := by
+  have h1 := h 0 1; have h2 := h 1 0; simp only [step3] at h1 h2 ⊢
+  have ea : a = c + 2 := by grind
+  have eb : b = -1 - 2 * c := by grind
+  subst ea; subst eb; grind
+
+/-- That geometric run is a steady clock only if c = 1. -/
+theorem geometric_steady (c : Int) (h : c - 1 = c * c - c) : c = 1 := by
+  have e : (c - 1) * (c - 1) = 0 := by grind
+  rcases Int.mul_eq_zero.mp e with h | h <;> omega
+
+/-- When c = 1 the rule also runs the squares 0, 1, 4, 9, …, which is no steady clock (its change grows by 2). -/
+theorem three_steady_squares (a b : Int)
+    (h : ∀ r m : Int, step3 a b 1 (r + 2 * m) (r + m) r = r + 3 * m) (k : Int) :
+    step3 a b 1 ((k + 2) * (k + 2)) ((k + 1) * (k + 1)) (k * k) = (k + 3) * (k + 3) := by
+  have h1 := h 0 1; have h2 := h 1 0; simp only [step3] at h1 h2 ⊢
+  have ea : a = 3 := by grind
+  have eb : b = -3 := by grind
+  subst ea; subst eb; grind
+
+end TwoEntries.Steady

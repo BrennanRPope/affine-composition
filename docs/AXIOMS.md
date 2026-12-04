@@ -237,6 +237,13 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   Round 3 (Dec 3, 23:59): undoing is enough, any turn that a built change undoes is a multiplication (C112, Lean), and
   no time direction (C35) gives undoing; a clock alone doesn't give finite order (a step that isn't a whole fraction of
   a turn never comes home).
+  Round 4 (Dec 4, 03:22): the undoing itself isn't derived. C35 shows one two-way rule, not that every turn must undo;
+  "loses no information" isn't enough on whole numbers (the cube keeps it, yet no built turn undoes it; C112, Lean),
+  and on complex values it would be circular. Missing: every step can be run backward by a step the operation builds.
+  Round 5 (Dec 4, 03:26): "a turn and its undo are both smooth, the wall included" also forces a multiplication, with
+  no wrap-round or complex values (C112, Lean on rationals): a power is flat at the wall, so its undo is infinitely
+  steep there. It rests on the wall, a cousin of "no tear at the wall" (independent, C111), so it is a new reading, not
+  a derivation; on built turns it says the same as undoing.
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
@@ -254,6 +261,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   runs (μ < 1) carry a time direction.
   Round 2 (22:20): three entries with no time direction exist but always carry a motion the pull doesn't set (stay put
   or flip; C113, Lean), so "fewest entries" comes down to "every motion of a frame is set by the pull".
+  Round 3 (Dec 4, 03:25): that reading is the same as "with no pull, a frame's clock runs steady" (its reading changes
+  by the same amount each tick, any rate allowed). That alone forces the two-entry Verlet step with no loss, makes the
+  pull the second difference, and gives three entries a motion no pull set (C113, Lean). It is a statement about axiom
+  2's clock; whether axiom 2 already says it is Brennan's call.
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 - **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as

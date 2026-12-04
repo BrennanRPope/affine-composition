@@ -136,7 +136,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C105 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 narrows to one unproven piece: side by side two cells meet only by a plain sum, and since each cell's … | C02, C82 |
 | C106 | theorem | 2 | ready | reframing, bound | The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials … | C02, C104 |
 | C107 | theorem | 1 | ready | reframing, bound | A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round … | C02, C03 |
-| C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial per cell and values that never … | C02, C104, C111 |
+| C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, once a built turn can be undone … | C02, C104, C111 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -203,7 +203,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 |---|---|---|---|---|---|---|
 | C88 | theorem | 0 | ready | known | Among maps where each element a acts as a straight line y = m(a)·x + a, the order-free ones are exactly the operation … | C05 |
 | C96 | theorem | 0 | ready | known | Over any field, if one-number elements y = m(a)·x + a are closed under chaining, 0 does nothing and at most one … | C88, C05 |
-| C113 | theorem | 2 | ready | reframing, bound | With no time direction (as C35 makes time), one past entry can't hold a sync pull, two can only with no loss (μ = 1, … | C35, C78 |
+| C113 | theorem | 2 | ready | reframing, bound | Flagged axiom 5's form follows with x = 2 once every motion of a frame is set by the pull, equivalently once a frame … | C35, C78 |
 | C38 | checked result | 3 | ready | reframing, bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | C01, C02 |
 | C48 | checked result | 2 | ready | reframing, **forced fit** | Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every coarse run is exact Cole–Hopf … | C03, C04 |
 | C49 | checked result | 1 | ready | known, bound, **forced fit** | The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes at a larger ν 3 to 5 times … | C48 |
@@ -310,7 +310,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C108 [checked result, reframing, bound, write-up draft] For finite cells, flagged axiom 7's product follows from the operation and one reading, …   (also uses C04, C82, C105)
         C109 [theorem, known] Waves χ(a) = φ(1 + k·a), for any multiplicative φ, turn the operation into a product and …   (also uses C40)
         C111 [theorem, reframing, bound] No tear at the wall, C108's one reading, is independent of the operation, no frame or …   (also uses C04, C104, C108)
-        C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial …   (also uses C104, C111)
+        C112 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, …   (also uses C104, C111)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -365,7 +365,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C39 [checked result, reframing, bound] At k = 0 the heat equation's own time series can diverge (Kovalevskaya's example, u(x, …   (also uses C34)
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
-        C113 [theorem, reframing, bound] With no time direction (as C35 makes time), one past entry can't hold a sync pull, two …   (also uses C78)
+        C113 [theorem, reframing, bound] Flagged axiom 5's form follows with x = 2 once every motion of a frame is set by the …   (also uses C78)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
             C42 [checked result, reframing, bound] The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential …
@@ -815,10 +815,10 @@ No tear at the wall, C108's one reading, is independent of the operation, no fra
 
 ### C112 · theorem · reframing · bound
 
-Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial per cell and values that never wrap, once a turn can be undone by a turn built by the operation (finite order is one case): a built turn is C·(slope)^d, and undoing forces d = 1, a multiplication; the reading rules out the split swap, and the cube is no step.
+Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, once a built turn can be undone by a built turn, or is smooth both ways at the wall: a built turn is C·(slope)^d and either forces d = 1, a multiplication; keeping information alone isn't enough (the cube keeps it, yet nothing built undoes it).
 
 - **Page:** [4.4.29.32.1.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md) Turns built by the operation: axiom 7's reading gives axiom 6 once a turn uses the value once (write-up ready)
-- **Lean:** `TurnsBuilt.slope_circ`, `TurnsBuilt.once_is_mult`, `TurnsBuilt.place_by_place`, `TurnsBuilt.swap_not_built`, `TurnsBuilt.cube_slope`, `TurnsBuilt.cube_keeps_op`, `TurnsBuilt.cube_not_mult`, `TurnsBuilt.Clock.one_dial_form`, `TurnsBuilt.Clock.home_forces_degree_one`, `TurnsBuilt.Clock.subst_deg`, `TurnsBuilt.Clock.ticks_deg`, `TurnsBuilt.Clock.home_turn_is_mult`, `TurnsBuilt.Clock.undone_turn_is_mult`
+- **Lean:** `TurnsBuilt.slope_circ`, `TurnsBuilt.once_is_mult`, `TurnsBuilt.place_by_place`, `TurnsBuilt.swap_not_built`, `TurnsBuilt.cube_slope`, `TurnsBuilt.cube_keeps_op`, `TurnsBuilt.cube_not_mult`, `TurnsBuilt.Clock.one_dial_form`, `TurnsBuilt.Clock.home_forces_degree_one`, `TurnsBuilt.Clock.subst_deg`, `TurnsBuilt.Clock.ticks_deg`, `TurnsBuilt.Clock.home_turn_is_mult`, `TurnsBuilt.Clock.undone_turn_is_mult`, `TurnsBuilt.Clock.square_loses`, `TurnsBuilt.Clock.cube_keeps`, `TurnsBuilt.Clock.cube_not_undone`, `TurnsBuilt.Smooth.steep_at_wall`, `TurnsBuilt.Smooth.no_smooth_undo`, `TurnsBuilt.Smooth.one_power_undo`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (a sharp edge: narrows axiom 6 to one plain reading, a turn uses the value once, and shows the operation-only reading of axiom 7 removes the known counterexample; bounds stop at 2). *Hinges on:* Rises if axiom 7's reading is folded into axiom 1 (nothing is made except by the operation), which with axiom 2's clock would take axiom 6's flag off. Values that wrap round (mod p) escape.
 - **Uses:** C02, C104, C111
@@ -826,10 +826,10 @@ Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one
 
 ### C113 · theorem · reframing · bound
 
-With no time direction (as C35 makes time), one past entry can't hold a sync pull, two can only with no loss (μ = 1, Verlet), and three can but always carry a motion no pull sets (stay put or flip), so flagged axiom 5's form follows with x = 2 once every motion of a frame is set by the pull.
+Flagged axiom 5's form follows with x = 2 once every motion of a frame is set by the pull, equivalently once a frame with no pull runs at a steady rate: one entry can't, a two-entry rule must be the Verlet step (μ = 1, no time direction), the pull is the second difference, and every three-entry rule carries a motion no pull set.
 
 - **Page:** [6.2.9.3.1.1-O](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md) Two entries from no time direction: one entry can't hold a pull, two force no loss (write-up ready)
-- **Lean:** `TwoEntries.one_entry_undoes`, `TwoEntries.one_entry_no_pull`, `TwoEntries.two_entry_undoes`, `TwoEntries.verlet_undoes`, `TwoEntries.undoing_forces_no_loss`, `TwoEntries.Three.three_entry_conditions`, `TwoEntries.Three.three_entry_exists`, `TwoEntries.Three.three_entry_ghost`, `TwoEntries.Three.verlet_still`, `TwoEntries.Three.verlet_flip`
+- **Lean:** `TwoEntries.one_entry_undoes`, `TwoEntries.one_entry_no_pull`, `TwoEntries.two_entry_undoes`, `TwoEntries.verlet_undoes`, `TwoEntries.undoing_forces_no_loss`, `TwoEntries.Three.three_entry_conditions`, `TwoEntries.Three.three_entry_exists`, `TwoEntries.Three.three_entry_ghost`, `TwoEntries.Three.verlet_still`, `TwoEntries.Three.verlet_flip`, `TwoEntries.Steady.one_entry_not_steady`, `TwoEntries.Steady.steady_two_entry`, `TwoEntries.Steady.steady_forces_no_loss`, `TwoEntries.Steady.verlet_free_steady`, `TwoEntries.Steady.second_difference_is_pull`, `TwoEntries.Steady.three_steady_geometric`, `TwoEntries.Steady.geometric_steady`, `TwoEntries.Steady.three_steady_squares`
 - **Checks:** [`topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/checks.py`](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 5's chosen window and memory dial into consequences of time having no direction, up to one reading, fewest entries; and shows the lossy runs carry a time direction; bounds stop at 2). *Hinges on:* Rises if 'every motion of a frame is set by the pull' follows from the axioms (for instance from a clock's state being its reading and its rate), taking axiom 5's flag off; falls if the particle results that needed a small loss can't be redone without it. Windows beyond three rest on standard linear algebra, not Lean.
 - **Uses:** C35, C78

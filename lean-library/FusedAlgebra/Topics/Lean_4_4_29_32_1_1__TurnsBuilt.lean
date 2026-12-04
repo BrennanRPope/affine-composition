@@ -24,6 +24,11 @@
      multiplication 1 + t(v) = c·(1 + v). Integers (values that never wrap round); mod p the map m ↦ m^p comes home
      too, so wrapping values escape.
      Round 3: `undone_turn_is_mult`: it is enough that some built change undoes the turn (finite order is one case).
+     Round 4: `square_loses`, `cube_keeps`, `cube_not_undone`: keeping information is not enough on whole numbers; the
+     cube keeps it, yet no built turn undoes it.
+  E. (namespace TurnsBuilt.Smooth) `steep_at_wall`, `no_smooth_undo`, `one_power_undo`: asking instead that a turn
+     and its undo both be smooth at every value, the wall s = 0 included, also forces d = 1, on rationals: C·s^d with
+     d ≥ 2 is flat at the wall, so its undo's slope there is unbounded. Away from the wall the cube's undo is smooth.
 -/
 open Lean.Grind
 namespace TurnsBuilt
@@ -260,4 +265,123 @@ theorem undone_turn_is_mult (t s : T1) (undo : ∀ v, (s.subst t).eval v = v) :
   have hd : t.deg = 1 := Nat.eq_one_of_mul_eq_one_right h.1
   refine ⟨hd, fun v => ?_⟩
   rw [one_dial_form v t, hd]; simp only [pw]; grind
+
+/-- Squaring loses information: v and −2 − v give the same square. -/
+theorem square_loses (v : Int) : circ v v = circ (-2 - v) (-2 - v) := by
+  simp only [circ]; grind
+
+theorem sq_nonneg' (x : Int) : 0 ≤ x * x := by
+  rcases Int.le_total 0 x with h | h
+  · exact Int.mul_nonneg h h
+  · have := Int.mul_nonneg (Int.neg_nonneg_of_nonpos h) (Int.neg_nonneg_of_nonpos h)
+    rw [Int.neg_mul_neg] at this; exact this
+
+theorem sq_add_pos (x y : Int) (h : x * x + x * y + y * y = 0) : x = 0 ∧ y = 0 := by
+  have h1 : 0 ≤ (2 * x + y) * (2 * x + y) := sq_nonneg' _
+  have h2 : 0 ≤ y * y := sq_nonneg' _
+  have e : (2 * x + y) * (2 * x + y) + 3 * (y * y) = 4 * (x * x + x * y + y * y) := by grind
+  have hy : y * y = 0 := by omega
+  have hy0 : y = 0 := by
+    rcases Int.mul_eq_zero.mp hy with h | h <;> exact h
+  subst hy0
+  have hx : x * x = 0 := by grind
+  exact ⟨by rcases Int.mul_eq_zero.mp hx with h | h <;> exact h, rfl⟩
+
+/-- Cubing keeps information on whole numbers: equal cubes come from equal values. -/
+theorem cube_keeps (x y : Int) (h : x * x * x = y * y * y) : x = y := by
+  have e : (x - y) * (x * x + x * y + y * y) = 0 := by grind
+  rcases Int.mul_eq_zero.mp e with h1 | h1
+  · omega
+  · have := sq_add_pos x y h1; omega
+
+/-- The cube turn v ∘ (v ∘ v). -/
+def cubeT : T1 := .op .var (.op .var .var)
+
+/-- The cube keeps information, but no turn built by the operation undoes it. -/
+theorem cube_not_undone (s : T1) : ¬ ∀ v, (s.subst cubeT).eval v = v := by
+  intro h
+  have := (undone_turn_is_mult cubeT s h).1
+  simp [cubeT, T1.deg] at this
+
 end TurnsBuilt.Clock
+
+/-! ## E. (round 5) Smooth both ways, the wall included: on rationals, a power turn C·s^d with d ≥ 2 has no undo with
+    a bounded slope at the wall s = 0 (v = −1); with d = 1 the undo y ↦ y / C has slope 1 / C. -/
+namespace TurnsBuilt.Smooth
+def pwQ (x : Rat) : Nat → Rat
+  | 0 => 1
+  | n + 1 => pwQ x n * x
+
+theorem pwQ_nonneg (s : Rat) (h0 : 0 ≤ s) : ∀ d, 0 ≤ pwQ s d
+  | 0 => by show (0 : Rat) ≤ 1; grind
+  | d + 1 => by show 0 ≤ pwQ s d * s; exact Rat.mul_nonneg (pwQ_nonneg s h0 d) h0
+
+theorem pwQ_le_sq (s : Rat) (h0 : 0 ≤ s) (h1 : s ≤ 1) : ∀ d, 2 ≤ d → pwQ s d ≤ s * s
+  | 0, h => by omega
+  | 1, h => by omega
+  | 2, _ => by show 1 * s * s ≤ s * s; grind
+  | d + 3, _ => by
+      have ih := pwQ_le_sq s h0 h1 (d + 2) (by omega)
+      have m := Rat.mul_le_mul_of_nonneg_left h1 (pwQ_nonneg s h0 (d + 2))
+      show pwQ s (d + 2) * s ≤ s * s
+      grind
+
+/-- Near the wall (slope 0) a power turn C·s^d with d ≥ 2 climbs so slowly that its undo is steeper than any bound N:
+    some s > 0 has N · (C·s^d) < s. -/
+theorem steep_at_wall (C N : Rat) (hC : 0 < C) (hN : 0 ≤ N) (d : Nat) (hd : 2 ≤ d) :
+    ∃ s : Rat, 0 < s ∧ N * (C * pwQ s d) < s := by
+  have hu : 0 ≤ N * C := Rat.mul_nonneg hN (by grind)
+  have hpos : 0 < N * C + 1 := by grind
+  refine ⟨(N * C + 1)⁻¹, Rat.inv_pos.mpr hpos, ?_⟩
+  generalize hs : (N * C + 1)⁻¹ = s
+  have hs0 : 0 < s := hs ▸ Rat.inv_pos.mpr hpos
+  have hsu : s * (N * C + 1) = 1 := by rw [← hs]; exact Rat.inv_mul_cancel _ (by grind)
+  have hsnc : 0 ≤ s * (N * C) := Rat.mul_nonneg (by grind) hu
+  have hs1 : s ≤ 1 := by grind
+  have hq := pwQ_le_sq s (by grind) hs1 d hd
+  have m := Rat.mul_le_mul_of_nonneg_left hq hu
+  have sq : 0 < s * s := Rat.mul_pos hs0 hs0
+  have e : N * (C * pwQ s d) = (N * C) * pwQ s d := by grind
+  have e2 : (N * C) * (s * s) = s - s * s := by grind
+  grind
+
+/-- With d = 1 the undo y ↦ y / C has the fixed slope 1 / C everywhere, the wall included. -/
+theorem one_power_undo (C : Rat) (hC : C ≠ 0) (s : Rat) : (C * s) * C⁻¹ = s := by
+  rw [Rat.mul_comm C s, Rat.mul_assoc, Rat.mul_inv_cancel C hC, Rat.mul_one]
+
+theorem pwQ_pos (s : Rat) (h0 : 0 < s) : ∀ d, 0 < pwQ s d
+  | 0 => by show (0 : Rat) < 1; grind
+  | d + 1 => by show 0 < pwQ s d * s; exact Rat.mul_pos (pwQ_pos s h0 d) h0
+
+/-- So no undo of C·s^d (d ≥ 2) has a bounded slope at the wall: whatever bound N and however near the wall (δ),
+    some small s breaks it. A smooth undo would have one (its slope there), so the turn has no smooth undo. -/
+theorem no_smooth_undo (C N δ : Rat) (hC : 0 < C) (hN : 0 ≤ N) (hδ : 0 < δ) (d : Nat) (hd : 2 ≤ d)
+    (g : Rat → Rat) (undo : ∀ s, 0 < s → g (C * pwQ s d) = s)
+    (slope : ∀ y, 0 < y → y ≤ δ → g y ≤ N * y) : False := by
+  have hu : 0 ≤ N * C := Rat.mul_nonneg hN (by grind)
+  have hcd : 0 < C * δ⁻¹ := Rat.mul_pos hC (Rat.inv_pos.mpr hδ)
+  have hpos : 0 < N * C + C * δ⁻¹ + 1 := by grind
+  generalize hs : (N * C + C * δ⁻¹ + 1)⁻¹ = s
+  have hs0 : 0 < s := hs ▸ Rat.inv_pos.mpr hpos
+  have hsu : s * (N * C + C * δ⁻¹ + 1) = 1 := by rw [← hs]; exact Rat.inv_mul_cancel _ (by grind)
+  have hsnc : 0 ≤ s * (N * C) := Rat.mul_nonneg (by grind) hu
+  have hscd : 0 ≤ s * (C * δ⁻¹) := Rat.mul_nonneg (by grind) (by grind)
+  have hs1 : s ≤ 1 := by grind
+  have hq := pwQ_le_sq s (by grind) hs1 d hd
+  have hss : s * s ≤ s * 1 := Rat.mul_le_mul_of_nonneg_left hs1 (by grind)
+  have hcq : C * pwQ s d ≤ C * s := Rat.mul_le_mul_of_nonneg_left (by grind) (by grind)
+  have hcs1 : s * (C * δ⁻¹) ≤ 1 := by grind
+  have hcsδ : s * (C * δ⁻¹) * δ ≤ 1 * δ := Rat.mul_le_mul_of_nonneg_right hcs1 (by grind)
+  have ed : s * (C * δ⁻¹) * δ = C * s := by
+    rw [Rat.mul_assoc, Rat.mul_assoc, Rat.inv_mul_cancel δ (by grind)]; grind
+  have hy0 : 0 < C * pwQ s d := Rat.mul_pos hC (pwQ_pos s hs0 d)
+  have b := slope (C * pwQ s d) hy0 (by grind)
+  rw [undo s hs0] at b
+  have m := Rat.mul_le_mul_of_nonneg_left hq hu
+  have sq : 0 < s * s := Rat.mul_pos hs0 hs0
+  have e : N * (C * pwQ s d) = (N * C) * pwQ s d := by grind
+  have e2 : (N * C) * (s * s) = s * (N * C) * s := by grind
+  have hsl : s * (N * C) ≤ 1 - s := by grind
+  have m2 : s * (N * C) * s ≤ (1 - s) * s := Rat.mul_le_mul_of_nonneg_right hsl (by grind)
+  grind
+end TurnsBuilt.Smooth
