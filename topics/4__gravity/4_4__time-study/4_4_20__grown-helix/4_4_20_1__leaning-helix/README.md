@@ -91,6 +91,10 @@ itself five times. The operation builds that, but undoing it needs fifth roots, 
 14). In open space, in any direction, a measured speed is always light speed, and asking for that forces the turn mass
 makes to be a circle. On a line there is no room to circle, so the same turn shows as the sharp flips of the zigzag.
 
+**In the plane the turning arrays can be built from the operation's own turns and their undo** (finding 15). A speed
+is a flip, a turn done after an undo; mass is the quarter turn, which is two flips in a row. With those pieces alone the
+rule comes out as the wave rule with a mass gap. Full space would need two copies, which is not built.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -331,6 +335,26 @@ makes to be a circle. On a line there is no room to circle, so the same turn sho
     - **Not shown:** that the operation itself builds these matrices (the plane case uses the complex numbers of axiom
       6's reading and two-by-two arrays), and the circle as a path in space rather than a turning of the speed
       (Schrödinger's zitterbewegung reading). Both are open.
+15. **The turning arrays built from the operation** (Brennan, 08:08: "Yes" to trying it; section M, in `Zigzag`).
+    - **The pieces.** A value is a point z of the plane, the complex numbers of axiom 6's reading. A turn multiplies by
+      a unit w (axiom 6: a turn the operation can undo is plain multiplication). Its undo, on the circle, is the
+      mirror image across the real line: w times its mirror is 1 (`undo_is_inverse`).
+    - **A speed is a flip.** Flip along w = undo, then turn by w. Done twice it is nothing, along every direction of the
+      circle (`flip_twice`), so the measured speed is ±1 every way, with no grid. The speed along (c, s) is the flip
+      along c + i·s (`speed_is_flip`). Flips along perpendicular directions anticommute (`flips_anticommute`).
+    - **Mass is two flips.** Flip along x after flip along y is the quarter turn (`two_flips_turn`): two mirrors make a
+      rotation. The quarter turn anticommutes with every flip (`quarter_flip`) and done twice is −1 (`quarter_twice`):
+      a turn, so the mass makes the components circle.
+    - **The rule comes out right.** With a, b the rates of change along x and y, the first-order rule G = a·flip_x +
+      b·flip_y + m·quarter done twice is a² + b² − m² (`built_wave`), which is the wave rule ∂ₜ² = ∂ₓ² + ∂ᵧ² − m²
+      (Klein–Gordon), a mass gap. (The minus sign is the gap here because a and b stand for rates of change, not
+      wavenumbers; in finding 14's momentum form the same thing reads p² + q² + m².) Every piece is real: no second
+      i is needed. This is the known two-component real (Majorana) form of Dirac's rule in the plane.
+    - **What it uses:** axiom 6's reading (turns are complex multiplication, flagged) and one step: the undo, which is
+      the inverse for turns on the circle, is applied to every value as the mirror (its only real-linear extension).
+    - **Not built:** full space. Three directions plus a mass need four real components, two copies of the plane; the
+      tensor product (3.3.3.3, C107) might give them, not tried. Whether the log should run on this rule is the open
+      swap question.
 
 ## What it means
 
@@ -365,6 +389,7 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 15 rests on axiom 6's flagged reading and applies the undo to every value as the mirror.
 - Finding 14 is in the plane (2+1) with Pauli matrices, which are brought in, not built from the operation; the step
   to full space with four components is the known Dirac algebra, not in Lean here. The random-cells side check is
   numerical and seeded.
@@ -409,6 +434,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   (Schrödinger 1930, zitterbewegung); the Clifford relations as the condition for the mass shell (Dirac 1928); the
   zigzag as Dirac in 1+1 (Feynman–Hibbs; Gaveau, Jacobson, Kac and Schulman 1984); links in a sprinkling hugging the
   light cone (Bombelli, Henson and Sorkin 2009). Hestenes reads the turn as a circle.
+- **Known:** two mirrors make a rotation; the real Majorana form of Dirac's equation in 2+1 dimensions.
+- **Reframing (ours):** the plane's speed and mass arrays as turns and their undo from the operation.
 - **Reframing (ours):** the log's zigzag as the line's shadow of that circle, and light speed in every direction as
   what forces the circle.
 - **Known:** additive maps of the whole numbers and rationals are scalings; a formal group's "multiplication by n" map

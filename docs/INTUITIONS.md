@@ -66,6 +66,8 @@ the idea was already in print, so that nobody reads a match with the literature 
   in every direction and the mass turn is forced to be a circle; the zigzag is its shadow on a line (Lean). Random
   cells: hops just under light speed, turns at every angle in 2+1 (numbers). Known math (Dirac, Breit,
   zitterbewegung), reframed.
+  08:08 "Yes" to building the arrays from the operation: in the plane a speed is a flip (undo, then turn) and mass is two
+  flips, the quarter turn; the wave rule with a mass gap comes out (Lean). Full space (two copies) not built.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 

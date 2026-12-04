@@ -81,6 +81,13 @@
      `mass_turn_is_circle`: the turn carries the x speed to the speed along the direction turned by the double angle,
      still light speed: a circle. `plane_is_full`: with three space directions and a mass, two components can't hold
      it (anything anticommuting with σx, σy, σz is zero), so space needs four (Dirac).
+  M. In `Zigzag`, the turning arrays built from turns and their undo (Brennan, Dec 4: "Yes" to building them). A value
+     is a point of the plane z; a turn multiplies by a unit w; its undo is `undo` (the inverse on the circle,
+     `undo_is_inverse`). `flip w` = turn by w after undo. `flip_twice`: along every direction the flip done twice is
+     nothing (light speed every way). `flips_anticommute`: perpendicular flips anticommute. `two_flips_turn`: two flips
+     make the quarter turn. `quarter_flip`, `quarter_twice`: the quarter turn anticommutes with every flip and squares
+     to −1. `built_wave`: G = a·flip_x + b·flip_y + m·quarter done twice is a² + b² − m², the wave rule with mass m.
+     `speed_is_flip`: the speed along (c, s) is the flip along c + i·s.
 -/
 namespace LeaningHelix
 
@@ -970,6 +977,57 @@ theorem plane_is_full (B : M2) (hx : B * sx + sx * B = zero2) (hy : B * sy + sy 
   have hzdim := congrArg (fun x => x.d.im) hz
   simp [sx, sy, sz, zero2] at hxare hxaim hxbre hxbim hxcre hxcim hxdre hxdim hyare hyaim hybre hybim hycre hycim hydre hydim hzare hzaim hzbre hzbim hzcre hzcim hzdre hzdim
   ext <;> simp [zero2] <;> grind
+
+/-! ### M. The turning arrays built from turns and their undo -/
+
+/-- The undo of a turn: on the circle it is the inverse (`undo_is_inverse`); here it is applied to any value. -/
+def undo (z : GQ) : GQ := ⟨z.re, -z.im⟩
+
+/-- Turn by the unit w, then undo: the speed flip along direction w. -/
+def flip (w z : GQ) : GQ := w * undo z
+
+/-- The quarter turn, multiplying by i. -/
+def quarter (z : GQ) : GQ := ⟨0, 1⟩ * z
+
+/-- On the circle the undo is the inverse turn: w · undo w = 1. -/
+theorem undo_is_inverse (w : GQ) (h : w.re * w.re + w.im * w.im = 1) : w * undo w = 1 := by
+  simp only [undo]; ext <;> simp <;> grind
+
+/-- Light speed every way, built: along every direction w of the circle, the flip done twice is nothing. -/
+theorem flip_twice (w z : GQ) (h : w.re * w.re + w.im * w.im = 1) : flip w (flip w z) = z := by
+  simp only [flip, undo]; ext <;> simp <;> grind
+
+/-- Two flips along directions w and u sum to twice their alignment: flips along perpendicular directions
+anticommute. -/
+theorem flips_anticommute (w u z : GQ) :
+    flip w (flip u z) + flip u (flip w z) = ⟨2 * (w.re * u.re + w.im * u.im), 0⟩ * z := by
+  simp only [flip, undo]; ext <;> simp <;> grind
+
+/-- Two flips compose to a turn: flip along x then along y is the quarter turn back, z ↦ −i·z. So the mass turn is
+the product of the two speed flips. -/
+theorem two_flips_turn (z : GQ) : flip 1 (flip ⟨0, 1⟩ z) = ⟨0, -1⟩ * z := by
+  simp only [flip, undo]; ext <;> simp <;> grind
+
+/-- The quarter turn anticommutes with every flip. -/
+theorem quarter_flip (w z : GQ) : flip w (quarter z) + quarter (flip w z) = 0 := by
+  simp only [flip, undo, quarter]; ext <;> simp <;> grind
+
+/-- The quarter turn done twice is −1: a mass that turns. -/
+theorem quarter_twice (z : GQ) : quarter (quarter z) = ⟨-1, 0⟩ * z := by
+  simp only [quarter]; ext <;> simp <;> grind
+
+/-- The first-order rule in the plane with mass m, built from flips and the quarter turn: G = a·flip_x + b·flip_y +
+m·quarter, where a, b stand for the rates of change along x and y. Done twice it is (a² + b² − m²): the wave rule
+∂ₜ² = ∂ₓ² + ∂ᵧ² − m², Klein–Gordon with mass m, a mass gap. -/
+theorem built_wave (a b m : Rat) (z : GQ) :
+    let G : GQ → GQ := fun v => ⟨a, 0⟩ * flip 1 v + ⟨b, 0⟩ * flip ⟨0, 1⟩ v + ⟨m, 0⟩ * quarter v
+    G (G z) = ⟨a * a + b * b - m * m, 0⟩ * z := by
+  intro G; simp only [G, flip, undo, quarter]; ext <;> simp <;> grind
+
+/-- The speed part along any direction (c, s) is the flip along c + i·s: built, with no grid. -/
+theorem speed_is_flip (c s : Rat) (z : GQ) :
+    ⟨c, 0⟩ * flip 1 z + ⟨s, 0⟩ * flip ⟨0, 1⟩ z = flip ⟨c, s⟩ z := by
+  simp only [flip, undo]; ext <;> simp <;> grind
 
 end Zigzag
 
