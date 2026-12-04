@@ -74,14 +74,14 @@ An **axiom** is a starting assumption, taken as true without proof. Root Composi
 
 The axioms and their status are kept in one place, [docs/AXIOMS.md](docs/AXIOMS.md), so this page doesn't number or count them.
 
-The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. That page puts the whole picture in one place: the axioms, the core results, the **limits** (results that mark where the theory stops), what is taken from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
+The **core results** are the main path from the axioms to what we observe. Each is either proved in Lean or checked by a script. They are told there as one story, from the operation itself up through the mathematics it rebuilds to the physics, and each core result has its quicker follow-ons, the **corollaries**, listed underneath it. That page puts the whole picture in one place: the axioms, the core results, the **limits** (results that mark where the theory stops), what is taken from outside, what is still open and what is ruled out. Every change to the axioms is logged, with what it fixed and what it broke, in [docs/AXIOM-CHANGELOG.md](docs/AXIOM-CHANGELOG.md).
 
 The same results are drawn two ways, side by side: from above as rings, and from the side as a tree.
 
 <p align="center"><img src="docs/axioms/axioms_map.png" width="49%" alt="From above: the axioms at the centre, core results proved in Lean and checked numerically in rings around them, the limits as the outer ring; unproven, open and ruled-out pieces outside"> <img src="docs/axioms/axioms_tree.png" width="49%" alt="From the side: the axioms as the root, each core result above the results it rests on, and the limits branching off to the side"></p>
 
-- *From above (rings):* the axioms at the centre; green is proved from them in Lean, blue is checked numerically, and the grey outer ring is the limits, where the theory stops. Outside, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.
-- *From the side (tree):* the axioms are the root, and each core result sits above the ones it rests on, so going up the tree shows what depends on what; the limits branch off to the right. Drawn by `docs/axioms/axioms_tree.py`.
+- *From above (rings):* the axioms at the centre; green is proved from them in Lean, blue is checked numerically (core results bold, corollaries plain), and the grey outer ring is the limits, where the theory stops. Outside, orange is added by hand, purple is open and red was tried and ruled out. Drawn by `docs/axioms/axioms_map.py`.
+- *From the side (tree):* the axioms are the root, and each core result sits above the ones it rests on (thick boxes are core results, thin ones corollaries), so going up the tree shows what depends on what; the limits branch off to the right. Drawn by `docs/axioms/axioms_tree.py`.
 
 ## What the axioms give, and what they don't
 
