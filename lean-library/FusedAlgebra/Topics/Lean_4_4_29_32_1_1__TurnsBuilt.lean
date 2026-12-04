@@ -23,6 +23,7 @@
      ticks brings every value home, as a clock's must, then d = 1, so the turn uses the value once and is a
      multiplication 1 + t(v) = c·(1 + v). Integers (values that never wrap round); mod p the map m ↦ m^p comes home
      too, so wrapping values escape.
+     Round 3: `undone_turn_is_mult`: it is enough that some built change undoes the turn (finite order is one case).
 -/
 open Lean.Grind
 namespace TurnsBuilt
@@ -243,6 +244,20 @@ theorem home_turn_is_mult (t : T1) (n : Nat) (hn : 1 ≤ n)
     rw [e] at this; exact this.symm)
   rw [ticks_deg] at h
   have hd := pow_eq_one' _ _ hn h.1
+  refine ⟨hd, fun v => ?_⟩
+  rw [one_dial_form v t, hd]; simp only [pw]; grind
+/-- **Round 3: a turn the operation can undo is a multiplication.** If t is built on one dial and some built s undoes
+it (t after s brings every value back), then t uses the value once. Finite order is one case (s = n − 1 more ticks);
+no time direction (C35) gives an undoing in general. -/
+theorem undone_turn_is_mult (t s : T1) (undo : ∀ v, (s.subst t).eval v = v) :
+    t.deg = 1 ∧ ∀ v, 1 + t.eval v = t.coef * (1 + v) := by
+  have h := home_forces_degree_one (s.subst t).coef (s.subst t).deg (fun m => by
+    have := one_dial_form (m - 1) (s.subst t)
+    rw [undo] at this
+    have e : 1 + (m - 1) = m := by grind
+    rw [e] at this; exact this.symm)
+  rw [subst_deg] at h
+  have hd : t.deg = 1 := Nat.eq_one_of_mul_eq_one_right h.1
   refine ⟨hd, fun v => ?_⟩
   rw [one_dial_form v t, hd]; simp only [pw]; grind
 end TurnsBuilt.Clock

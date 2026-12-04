@@ -233,6 +233,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   by values on both sides, on any ring; 4.4.29.32.1.1, C112); the reading removes the split rung's quarter swap, but
   the cube v ∘ (v ∘ v) keeps the operation and is no step. Round 2 (22:08): "used once" follows if a turn is a clock's
   tick that comes home, on one dial, for values that never wrap (C112, Lean); the cube's ticks never come home.
+  Round 3 (Dec 3, 23:59): undoing is enough, any turn that a built change undoes is a multiplication (C112, Lean), and
+  no time direction (C35) gives undoing; a clock alone doesn't give finite order (a step that isn't a whole fraction of
+  a turn never comes home).
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).

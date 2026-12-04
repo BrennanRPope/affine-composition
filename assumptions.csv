@@ -2413,6 +2413,7 @@ FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.Clock.pw_two_ge,ye
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.Clock.subst_deg,yes,yes,yes,
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.Clock.subst_eval,yes,,,
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.Clock.ticks_deg,yes,yes,yes,
+FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.Clock.undone_turn_is_mult,yes,yes,yes,
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.cube_keeps_op,yes,yes,yes,
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.cube_not_mult,yes,yes,yes,
 FusedAlgebra.Topics.Lean_4_4_29_32_1_1__TurnsBuilt,TurnsBuilt.cube_slope,yes,yes,yes,

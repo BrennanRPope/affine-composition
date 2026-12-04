@@ -49,6 +49,15 @@ Does the same reading, applied to the value itself, give axiom 6?
    value. The cube fails exactly here: its ticks give powers 3, 9, 27 and never come home. This needs values that never
    wrap round: on integers mod p the map m ↦ m^p is the identity, so a power can come home there.
 
+5. **Round 3: undoing is enough, and no time direction gives it** (`undone_turn_is_mult`; Dec 3, 23:59, Brennan: "let's
+   look at that and see which piece of that is harder to show"). Does axiom 2's clock give finite order? Not quite: a
+   clock that ticks by a step that isn't a whole fraction of a turn never comes home exactly. But Lean shows finite
+   order is more than needed: if some change built by the operation undoes the turn, the turn uses the value once
+   (degrees multiply, d·d′ = 1). A turn of finite order is undone by its remaining ticks, and with no time direction
+   (C35, proved) every step can be undone. So axiom 6 follows from axiom 7's reading and no time direction, the same
+   source that gives axiom 5 two entries; the undoing must itself be built by the operation, which is axiom 7's reading
+   again.
+
 So "used once" is no longer a separate reading: **axiom 6 follows from axiom 7's reading, a clock that comes home and
 one dial per cell**, for values that never wrap round (Lean, commuting values; the version where order matters is
 round 1's, with "used once" assumed).
