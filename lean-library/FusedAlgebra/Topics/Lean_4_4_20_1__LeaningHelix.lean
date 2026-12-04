@@ -67,6 +67,11 @@
      `channel_rule_any`: next + (a² − b²)·(two back) = a·(neighbours) for any weights. `pythagorean_rule`: keep 3,
      turn 4i gives next + 25·(two back) = 3·(neighbours), whole numbers. `divide_growth`: dividing out the steady
      growth 5 per tick leaves the time-symmetric zigzag with cos θ = 3/5. `back_needs_roots`: run back, it divides by 25.
+  K. In `Zigzag`, is the growth only a change of units? `additive_is_scaling`: in the log, where the operation is
+     adding, the only change of units is scaling. `selfPow_lift`, `selfPow_hom`: scaling by a whole n is composing every
+     value with itself n times, and that respects the operation. `same_tick_ratio`: a factor shared by every cell drops
+     out of every comparison within one tick. `no_fifth_root`: in whole numbers the ×5 can't be undone (no y with
+     y⁵ = 2). So the growth is a change of units, one tick to the next, that the operation builds forward only.
 -/
 namespace LeaningHelix
 
@@ -777,6 +782,59 @@ theorem divide_growth (a h H p0 p1l p1r p2 : Rat) (hh : h ≠ 0) (hH : H ≠ 0)
 "1 at cell 0" and "all zero", the row before needs 25·x = 3 at cells ±1, which no whole number solves. -/
 theorem back_needs_roots : ∀ m : Int, 25 * m ≠ 3 * (1 + 0) - 0 := by
   intro m; omega
+
+/-! ### K. Is the growth only a change of units? -/
+
+/-- The operation on dial k. -/
+def compK (k a b : Rat) : Rat := a + b + k * a * b
+
+/-- n-fold self-composition: a ∘ a ∘ … ∘ a (n copies), 0 for n = 0. -/
+def selfPow (k : Rat) : Nat → Rat → Rat
+  | 0, _ => 0
+  | n + 1, a => compK k (selfPow k n a) a
+
+
+theorem selfPow_hom (k a b : Rat) : ∀ n : Nat,
+    selfPow k n (compK k a b) = compK k (selfPow k n a) (selfPow k n b)
+  | 0 => by simp only [selfPow, compK]; grind
+  | n + 1 => by
+    simp only [selfPow]
+    rw [selfPow_hom k a b n]
+    unfold compK; grind
+
+theorem selfPow_lift (k a : Rat) : ∀ n : Nat,
+    1 + k * selfPow k (n + 1) a = (1 + k * selfPow k n a) * (1 + k * a)
+  | n => by simp only [selfPow, compK]; grind
+
+/-- The only units change of adding (in whole numbers) is scaling: an adding-respecting map is f n = n · f 1. -/
+theorem additive_is_scaling (f : Int → Int) (hf : ∀ a b, f (a + b) = f a + f b) :
+    ∀ n : Int, f n = n * f 1 := by
+  have h0 : f 0 = 0 := by have := hf 0 0; simp at this; omega
+  have hnat : ∀ m : Nat, f m = m * f 1 := by
+    intro m; induction m with
+    | zero => simp [h0]
+    | succ m ih =>
+      have := hf m 1; push_cast; rw [this, ih]; grind
+  intro n
+  rcases Int.eq_nat_or_neg n with ⟨m, rfl | rfl⟩
+  · exact hnat m
+  · have := hf m (-m); rw [Int.add_right_neg, h0, hnat m] at this; grind
+
+/-- With dial 1 and whole numbers, composing a value with itself five times can't be undone at lift 2: no whole y has
+y⁵ = 2, so there is no fifth root. -/
+theorem no_fifth_root (y : Int) : y * (y * y * y * y) ≠ 2 := by
+  intro h
+  have hd : y ∣ 2 := ⟨_, h.symm⟩
+  have h1 : y ≤ 2 := Int.le_of_dvd (by decide) hd
+  have h2 : -y ≤ 2 := Int.le_of_dvd (by decide) (Int.neg_dvd.mpr hd)
+  have : y = -2 ∨ y = -1 ∨ y = 0 ∨ y = 1 ∨ y = 2 := by omega
+  rcases this with rfl | rfl | rfl | rfl | rfl <;> simp at h
+
+theorem same_tick_ratio (H x y : Rat) (hH : H ≠ 0) (hy : y ≠ 0) : (H * x) / (H * y) = x / y := by
+  rw [Rat.div_def, Rat.div_def]
+  have : (H * y)⁻¹ = H⁻¹ * y⁻¹ := by grind
+  rw [this]; have := Rat.mul_inv_cancel H hH; grind
+
 
 end Zigzag
 

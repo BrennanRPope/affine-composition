@@ -2342,6 +2342,7 @@ FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.GQ.ext
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.GQ.ext_iff	
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.add_im	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.add_re	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.additive_is_scaling	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.always_turning_still	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.back_needs_roots	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.channel_rule	propext, Classical.choice, Quot.sound
@@ -2352,11 +2353,15 @@ FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.divide_growt
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.log_mass_not_zigzag	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.mul_im	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.mul_re	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.no_fifth_root	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.one_im	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.one_re	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.parity	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.pythagorean_rule	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.real_turn_grows	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.same_tick_ratio	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.selfPow_hom	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.selfPow_lift	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.sub_im	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.sub_re	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.Zigzag.whole_circle_turns	propext, Classical.choice, Quot.sound

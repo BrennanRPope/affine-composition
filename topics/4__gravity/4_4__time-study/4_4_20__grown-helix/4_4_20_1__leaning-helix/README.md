@@ -83,6 +83,10 @@ log may grow by a steady whole factor each tick, a mass is possible in whole num
 give a zigzag with cos θ = 3/5 once the growth of 5 per tick is divided out. That rule runs forward in whole numbers
 but needs roots to run back, so it has a direction in time built in.
 
+**The growth is only a change of units, one the operation makes forward only** (finding 13). Nothing compared within a
+tick sees the growth; it is the log's own change of units, scaling by 5, which on values is composing each value with
+itself five times. The operation builds that, but undoing it needs fifth roots, so the units drift one way.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -279,6 +283,22 @@ but needs roots to run back, so it has a direction in time built in.
       is a reading: the growth is a steady change of scale shared by every cell, and whether that is physical (a
       change of units, as the local k work suggests) is open.
     - **Not changed:** no axiom or core result; 4.4.20's log keeps its rule. Both zigzag rules are on this page.
+13. **Is the growth only a change of units?** (asked on, 07:01; section K, in `Zigzag`).
+    - **Yes, at each tick.** In the log the operation is plain adding, and the only changes of units that respect
+      adding are scalings (`additive_is_scaling`, whole numbers; over the rationals it is the same known fact). The
+      growth of finding 12 is exactly such a scaling, by 5 each tick, and a factor shared by every cell drops out of
+      every comparison made within one tick (`same_tick_ratio`). So no reading taken at a single tick can tell the
+      growing rule from the time-symmetric one.
+    - **The units change is the operation's own.** Scaling a log by a whole n is, on values, composing every value
+      with itself n times: its slope is multiplied by the value's slope at each step (`selfPow_lift`), and doing that
+      respects the operation (`selfPow_hom`). On a dial this is the known "multiplication by n" map; changing the
+      units of the values themselves is a change of dial (4.4.29.38, `transport_hom`).
+    - **But only forward.** Going back a tick needs the units shrunk by 5: a fifth root. In whole numbers that fails
+      already at slope 2 (`no_fifth_root`: no whole y with y⁵ = 2). So the arrow of finding 12 is the one-way drift of
+      the units: the clock-to-clock comparison is the only place the growth shows, and it shows as a direction.
+    - **Where this leaves the writer-at-light-speed line:** step 3 holds as a zigzag (findings 10–11); in whole-number
+      powers it needs a units drift that runs one way (findings 12–13). What stays open is whether 4.4.20's log
+      should take this rule, which is a change to a core page and waits for Brennan.
 
 ## What it means
 
@@ -313,6 +333,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 13 reads a shared scale factor as a change of units; the whole-number fifth-root check is one value, the
+  general fact (most whole slopes have no fifth root) is known and not in Lean here.
 - Finding 12's no-growth bound is in Lean for the one-step circle turn only; the general case is an argument on the
   page. Its growth factor is read as a steady change of scale.
 - Finding 11 works with values in the Gaussian rationals (a stand-in for complex numbers with rational parts); its
@@ -348,6 +370,9 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   (Kac 1974), the circle's turn gives Feynman's checkerboard.
 - **Known:** cyclotomic and Kronecker-type facts (a whole-number trace on the unit circle takes few values);
   Pythagorean angles as rational rotations.
+- **Known:** additive maps of the whole numbers and rationals are scalings; a formal group's "multiplication by n" map
+  is a homomorphism; most whole numbers have no whole fifth root.
+- **New (small, ours):** the growth that whole-number mass needs is a change of units the operation makes forward only.
 - **New (small, ours):** a whole-number zigzag with mass exists only with a steady growth per tick, and that growth
   makes it run one way (forward with powers, back with roots).
 - **New (small, ours):** the log's mass term is a step that stays put, so the log with mass is no zigzag (parity), and

@@ -59,6 +59,8 @@ the idea was already in print, so that nobody reads a match with the literature 
   Lean). Price: that rule needs a power the operation doesn't build and complex entries.
   Whole-number powers only (06:55): with no growth, only massless or standing still (Lean); with a steady whole growth
   per tick, a Pythagorean zigzag (3, 4i, 5) has mass in whole numbers, but runs back only with roots: an arrow (Lean).
+  Is the growth only units? (07:01): yes at each tick, the log's own scaling by 5 = composing each value with itself 5
+  times; undoing it needs fifth roots, so the units drift one way (Lean).
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 
