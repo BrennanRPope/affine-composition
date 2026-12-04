@@ -16,7 +16,7 @@ CORE = {
     'C01': 'identity,\ngrouping', 'C02': 'lift: slopes\nmultiply', 'C03': 'one curved\ndial', 'C04': 'the wall\nabsorbs',
     'C05': 'y = mx + b', 'C06': 'order gap\nacross dials', 'C88': 'order-free\nslice', 'C96': 'one wall',
     'C10': 'velocity\naddition', 'C114': 'wall =\nlight speed', 'C27': 'no arrow\nalone', 'C28': 'log reads\nback', 'C29': 'log erases\nnothing',
-    'C33': 'the jet', 'C109': 'Fourier', 'C115': 'moves pick the\nnumber system', 'C69': 'space stretches\nwith clocks', 'C70': 'price of energy\n= clock rate',
+    'C33': 'the jet', 'C109': 'Fourier', 'C115': 'moves pick the\nnumber system', 'C117': 'set product =\ncross term', 'C69': 'space stretches\nwith clocks', 'C70': 'price of energy\n= clock rate',
     'C23': 'levels,\nsignatures', 'C47': 'one complex\ndial = 1 + 3', 'C61': 'Feynman\nweight', 'C82': 'values are\ncomplex',
     'C98': 'entanglement', 'C108': 'tensor product\n(partly derived)', 'C44': 'spin\nnetworks', 'C60': 'collapse as\nbookkeeping',
     'C48': 'graphics fluid\n= NS',

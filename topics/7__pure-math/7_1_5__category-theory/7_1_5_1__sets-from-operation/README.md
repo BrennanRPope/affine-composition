@@ -6,6 +6,8 @@
 
 **The result.** Counting finite sets is the operation: give each set a "nothing", take the product, drop the one corner where both are nothing, and you have a ∘₁ b things; the Cartesian product is exactly what dial 1 adds over dial 0. From there power sets, unions inside a universe (negative dials) and division (the operation's undo) come out too, all proved in Lean. Two things do not: the size of a union of freely overlapping sets is not a function of the sizes, and for infinite sets the dial drops out (a ∘ₖ b = max(a, b)).
 
+**Core result C117** (Brennan, Dec 4, 19:59: "yes"): the Cartesian product is the operation's cross term, dial 1 minus dial 0 ([docs/AXIOMS.md](../../../../docs/AXIOMS.md)). The rest of this page is not in the core results.
+
 Brennan's ask (Dec 4, 2026, by voice): "I would love for sets to fall out of our theory", with every set operation considered, infinite sets included, then whether the operation can sensibly add to set theory, and set division ("I think so because it just makes sense"). Axiom 1 is in [docs/AXIOMS.md](../../../../docs/AXIOMS.md).
 
 ## What comes out, and what doesn't

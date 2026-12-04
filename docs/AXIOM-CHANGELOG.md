@@ -15,6 +15,23 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 19:59 · core result added: the Cartesian product is the operation's cross term (C117)
+
+- **Why:** asked whether "the Cartesian product is dial 1 minus dial 0" should join the core results, Brennan: "yes"
+  (19:59). Earlier that day he called set theory "extremely central to mathematics" and asked for sets to fall out of
+  the theory.
+- **Fixed:** set theory's product now comes from axiom 1: picking from A, from B or from both counts (1+a)(1+b) − 1 =
+  a ∘₁ b, so |A × B| is the gap between dial 1 and dial 0 (`SetsFromOperation.product_is_dial_gap`), and dial k is k
+  labelled kinds of "both", a change of units on sets (`allTheseK_length`, `allTheseK_nodup`, `unitsIso`). Derived
+  from axiom 1 alone, in core Lean.
+- **Broke or put at risk:** none known yet. It does not cover unions of freely overlapping sets (their size is not a
+  function of the sizes) or infinite sets (a ∘ₖ b = max(a, b), the dial drops out); both are kept as bounds on 7.1.5.1.
+  Power sets, unions in a universe, division and the Russell's-paradox page (7.1.5.1.1) are not core; each waits on
+  his yes.
+- **Pages and claims:** AXIOMS.md (section 2, new row), C117 (new, uses C02, C03), 7.1.5.1, README core section,
+  docs/axioms pictures.
+- **Commit:** the push that adds this entry.
+
 ### 2026-12-04 19:57 · axiom 6's note: grainy steps, smooth average (pointer only)
 
 - **Why:** on a call Brennan said "I think space is grainy underneath, so we definitely don't wanna assume that it's
