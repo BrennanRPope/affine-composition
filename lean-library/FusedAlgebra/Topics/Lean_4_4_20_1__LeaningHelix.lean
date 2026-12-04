@@ -97,7 +97,14 @@
   O. In `Zigzag`, is the join forced? (Brennan, Dec 4: "Check it"). `no_turn_one`, `no_turn_three`: on one or three
      real parts nothing squares to −1 (`det_sq`: a 3 × 3 determinant of a square is a square), so no mass turn fits an
      odd count. With `one_plane_too_small`, four real parts, two planes, is the smallest that works.
-  P. `Doppler`: a velocity named by its Doppler factor D ≥ 0 (Bondi's k), lift D², so every quantity stays rational.
+  P. In `Zigzag`, the join is the only one (Brennan, Dec 4: "let's prove that"). `Works`: four maps of pairs that
+     respect sums and scaling, three flips squaring to 1, a mass turn squaring to −1, every two anticommuting.
+     `works_has_seed`: every working system has a nonzero w with E1 w = w and E4 w = E2 w. `emb_intertwines`: from
+     that seed, coordinates map to values so that each Eᵢ acts as the standard Sᵢ, a fixed signed swap of four
+     coordinates. `emb_injective`: that map loses nothing. `holds_standard` puts the three together; `built_works`:
+     finding 16's join is a working system. That the faithful copy fills all four parts (an injective linear map of
+     four numbers is onto) is rank–nullity, cited, not in core Lean.
+  Q. `Doppler`: a velocity named by its Doppler factor D ≥ 0 (Bondi's k), lift D², so every quantity stays rational.
      `speed D` is the size of `Wall.speed (D²)`. `below_iff`: speed < 1 exactly when D > 0; `light_iff_wall`: speed = 1
      exactly at the wall D = 0; `speed_pos`: off rest the speed is positive. `rate D = 2D/(D² + 1)` is the clock rate:
      `rate_pos`, and `rate_sq`: rate² = 1 − speed². `compose_is_operation`: multiplying Doppler factors is the
@@ -1150,10 +1157,198 @@ theorem no_turn_three (B : M3) : B * B ≠ negI := by
 theorem no_turn_one (b : Rat) : b * b ≠ -1 := by
   have := sq_nn3 b; grind
 
+/-! ### P. Every working four-part system holds the built one -/
+
+@[simp] theorem psc_p (r : Rat) (x : Pair) : (psc r x).p = ⟨r, 0⟩ * x.p := rfl
+@[simp] theorem psc_q (r : Rat) (x : Pair) : (psc r x).q = ⟨r, 0⟩ * x.q := rfl
+theorem psc_psc (r s : Rat) (x : Pair) : psc r (psc s x) = psc (r * s) x := by
+  ext <;> simp <;> grind
+theorem psc_add (r : Rat) (x y : Pair) : psc r (x + y) = psc r x + psc r y := by
+  ext <;> simp <;> grind
+theorem psc_one (x : Pair) : psc 1 x = x := by
+  ext <;> simp <;> grind
+theorem psc_neg_neg (x : Pair) : psc (-1) (psc (-1) x) = x := by
+  ext <;> simp <;> grind
+
+/-- A map of pairs that respects sums and rational scaling. -/
+def Lin (E : Pair → Pair) : Prop := (∀ x y, E (x + y) = E x + E y) ∧ ∀ r x, E (psc r x) = psc r (E x)
+
+/-- Four maps that work as three light-speed flips and a mass turn: each flip done twice is nothing, the mass turn
+done twice is −1, and every two of them anticommute. -/
+structure Works (E1 E2 E3 E4 : Pair → Pair) : Prop where
+  l1 : Lin E1
+  l2 : Lin E2
+  l3 : Lin E3
+  l4 : Lin E4
+  q1 : ∀ x, E1 (E1 x) = x
+  q2 : ∀ x, E2 (E2 x) = x
+  q3 : ∀ x, E3 (E3 x) = x
+  q4 : ∀ x, E4 (E4 x) = psc (-1) x
+  a12 : ∀ x, E1 (E2 x) = psc (-1) (E2 (E1 x))
+  a13 : ∀ x, E1 (E3 x) = psc (-1) (E3 (E1 x))
+  a14 : ∀ x, E1 (E4 x) = psc (-1) (E4 (E1 x))
+  a23 : ∀ x, E2 (E3 x) = psc (-1) (E3 (E2 x))
+  a24 : ∀ x, E2 (E4 x) = psc (-1) (E4 (E2 x))
+  a34 : ∀ x, E3 (E4 x) = psc (-1) (E4 (E3 x))
+
+/-- The one standard system, on the four coordinates (p.re, p.im, q.re, q.im): signed swaps of coordinates. -/
+def S1 (c : Pair) : Pair := ⟨⟨c.p.re, -c.p.im⟩, ⟨-c.q.re, c.q.im⟩⟩
+def S2 (c : Pair) : Pair := ⟨⟨c.p.im, c.p.re⟩, ⟨c.q.im, c.q.re⟩⟩
+def S3 (c : Pair) : Pair := ⟨⟨c.q.re, -c.q.im⟩, ⟨c.p.re, -c.p.im⟩⟩
+def S4 (c : Pair) : Pair := ⟨⟨-c.p.im, c.p.re⟩, ⟨-c.q.im, c.q.re⟩⟩
+
+/-- Coordinates to values: c goes to c₀·w + c₁·E2 w + c₂·E3 w + c₃·E2 E3 w. -/
+def emb (E2 E3 : Pair → Pair) (w c : Pair) : Pair :=
+  psc c.p.re w + psc c.p.im (E2 w) + psc c.q.re (E3 w) + psc c.q.im (E2 (E3 w))
+
+theorem works_sorted {E1 E2 E3 E4 : Pair → Pair} (h : Works E1 E2 E3 E4) (x : Pair) :
+    E2 (E1 x) = psc (-1) (E1 (E2 x)) ∧ E3 (E1 x) = psc (-1) (E1 (E3 x)) ∧ E3 (E2 x) = psc (-1) (E2 (E3 x)) ∧
+    E4 (E1 x) = psc (-1) (E1 (E4 x)) ∧ E4 (E2 x) = psc (-1) (E2 (E4 x)) ∧ E4 (E3 x) = psc (-1) (E3 (E4 x)) := by
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+  first
+  | rw [h.a12, psc_neg_neg] | rw [h.a13, psc_neg_neg] | rw [h.a23, psc_neg_neg]
+  | rw [h.a14, psc_neg_neg] | rw [h.a24, psc_neg_neg] | rw [h.a34, psc_neg_neg]
+
+set_option linter.unusedSimpArgs false in
+/-- Every working system, on its piece where E1 w = w and E4 w = E2 w, acts on coordinates exactly as the standard
+system does. -/
+theorem emb_intertwines {E1 E2 E3 E4 : Pair → Pair} (h : Works E1 E2 E3 E4) (w : Pair)
+    (hw1 : E1 w = w) (hw4 : E4 w = E2 w) (c : Pair) :
+    E1 (emb E2 E3 w c) = emb E2 E3 w (S1 c) ∧ E2 (emb E2 E3 w c) = emb E2 E3 w (S2 c) ∧
+    E3 (emb E2 E3 w c) = emb E2 E3 w (S3 c) ∧ E4 (emb E2 E3 w c) = emb E2 E3 w (S4 c) := by
+  have m1 := psc_neg_neg
+  have f11 : E1 (E2 w) = psc (-1) (E2 w) := by rw [h.a12, hw1]
+  have f12 : E1 (E3 w) = psc (-1) (E3 w) := by rw [h.a13, hw1]
+  have f13 : E1 (E2 (E3 w)) = E2 (E3 w) := by rw [h.a12, f12, h.l2.2, m1]
+  have f32 : E3 (E2 w) = psc (-1) (E2 (E3 w)) := (works_sorted h w).2.2.1
+  have f33 : E3 (E2 (E3 w)) = psc (-1) (E2 w) := by rw [(works_sorted h _).2.2.1, h.q3]
+  have f41 : E4 (E2 w) = psc (-1) w := by rw [(works_sorted h _).2.2.2.2.1, hw4, h.q2]
+  have f42 : E4 (E3 w) = E2 (E3 w) := by
+    rw [(works_sorted h _).2.2.2.2.2, hw4, f32, m1]
+  have f43 : E4 (E2 (E3 w)) = psc (-1) (E3 w) := by
+    rw [(works_sorted h _).2.2.2.2.1, f42, h.q2]
+  obtain ⟨a1, s1'⟩ := h.l1
+  obtain ⟨a2, s2'⟩ := h.l2
+  obtain ⟨a3, s3'⟩ := h.l3
+  obtain ⟨a4, s4'⟩ := h.l4
+  refine ⟨?_, ?_, ?_, ?_⟩ <;>
+  simp only [emb, a1, a2, a3, a4, s1', s2', s3', s4', hw1, hw4, h.q2, h.q3, f11, f12, f13, f32, f33, f41, f42, f43,
+    psc_psc] <;>
+  ext <;> simp [S1, S2, S3, S4] <;> grind
+
+theorem lin_zero {E : Pair → Pair} (hl : Lin E) : E ⟨0, 0⟩ = ⟨0, 0⟩ := by
+  have e : (⟨0, 0⟩ : Pair) = psc 0 ⟨0, 0⟩ := by ext <;> simp <;> grind
+  rw [e, hl.2]; ext <;> simp <;> grind
+
+theorem emb_add (E2 E3 : Pair → Pair) (w c d : Pair) :
+    emb E2 E3 w (c + d) = emb E2 E3 w c + emb E2 E3 w d := by
+  ext <;> simp [emb] <;> grind
+
+theorem emb_unit (E2 E3 : Pair → Pair) (w : Pair) (r : Rat) :
+    emb E2 E3 w ⟨⟨r, 0⟩, ⟨0, 0⟩⟩ = psc r w := by
+  ext <;> simp [emb] <;> grind
+
+theorem psc_eq_zero (r : Rat) (w : Pair) (h : psc r w = ⟨0, 0⟩) (hw : w ≠ ⟨0, 0⟩) : r = 0 := by
+  have h1 := congrArg (fun x => x.p.re) h
+  have h2 := congrArg (fun x => x.p.im) h
+  have h3 := congrArg (fun x => x.q.re) h
+  have h4 := congrArg (fun x => x.q.im) h
+  simp at h1 h2 h3 h4
+  apply Classical.byContradiction
+  intro hr
+  apply hw
+  ext <;> simp <;> grind
+
+/-- The built piece sits faithfully: different coordinates give different values. -/
+theorem emb_injective {E1 E2 E3 E4 : Pair → Pair} (h : Works E1 E2 E3 E4) (w : Pair)
+    (hw1 : E1 w = w) (hw4 : E4 w = E2 w) (hw : w ≠ ⟨0, 0⟩) (c : Pair)
+    (hc : emb E2 E3 w c = ⟨0, 0⟩) : c = ⟨0, 0⟩ := by
+  have I := emb_intertwines h w hw1 hw4
+  have z1 : ∀ c, emb E2 E3 w c = ⟨0, 0⟩ → emb E2 E3 w (S1 c) = ⟨0, 0⟩ := fun c hc => by
+    rw [← (I c).1, hc, lin_zero h.l1]
+  have z2 : ∀ c, emb E2 E3 w c = ⟨0, 0⟩ → emb E2 E3 w (S2 c) = ⟨0, 0⟩ := fun c hc => by
+    rw [← (I c).2.1, hc, lin_zero h.l2]
+  have z3 : ∀ c, emb E2 E3 w c = ⟨0, 0⟩ → emb E2 E3 w (S3 c) = ⟨0, 0⟩ := fun c hc => by
+    rw [← (I c).2.2.1, hc, lin_zero h.l3]
+  have z4 : ∀ c, emb E2 E3 w c = ⟨0, 0⟩ → emb E2 E3 w (S4 c) = ⟨0, 0⟩ := fun c hc => by
+    rw [← (I c).2.2.2, hc, lin_zero h.l4]
+  have za : ∀ c d, emb E2 E3 w c = ⟨0, 0⟩ → emb E2 E3 w d = ⟨0, 0⟩ → emb E2 E3 w (c + d) = ⟨0, 0⟩ :=
+    fun c d hc hd => by rw [emb_add, hc, hd]; ext <;> simp <;> grind
+  have key : ∀ c, emb E2 E3 w c = ⟨0, 0⟩ → c.p.re = 0 := by
+    intro c hc
+    have h4 := za _ _ (za _ _ hc (z1 _ hc)) (z2 _ (z4 _ (za _ _ hc (z1 _ hc))))
+    have e : c + S1 c + S2 (S4 (c + S1 c)) = ⟨⟨4 * c.p.re, 0⟩, ⟨0, 0⟩⟩ := by
+      ext <;> simp [S1, S2, S4] <;> grind
+    rw [e, emb_unit] at h4
+    have := psc_eq_zero _ _ h4 hw
+    grind
+  have k0 := key c hc
+  have k1 := key _ (z2 _ hc)
+  have k2 := key _ (z3 _ hc)
+  have k3 := key _ (z2 _ (z3 _ hc))
+  simp [S2, S3] at k1 k2 k3
+  ext <;> simp <;> grind
+
+set_option linter.unusedSimpArgs false in
+/-- Every working system has a nonzero value with E1 w = w and E4 w = E2 w: the seed of its built piece. -/
+theorem works_has_seed {E1 E2 E3 E4 : Pair → Pair} (h : Works E1 E2 E3 E4) :
+    ∃ w : Pair, w ≠ ⟨0, 0⟩ ∧ E1 w = w ∧ E4 w = E2 w := by
+  obtain ⟨a1, s1'⟩ := h.l1
+  obtain ⟨a2, s2'⟩ := h.l2
+  obtain ⟨a3, s3'⟩ := h.l3
+  obtain ⟨a4, s4'⟩ := h.l4
+  let v : Pair := ⟨1, 0⟩
+  let y := v + E1 v
+  let y' := v + psc (-1) (E1 v)
+  let A := y + E2 (E4 y)
+  let B := E2 (y' + psc (-1) (E2 (E4 y')))
+  let C := E3 (y' + E2 (E4 y'))
+  let D := E2 (E3 (y + psc (-1) (E2 (E4 y))))
+  have sum : psc 4 v = A + E2 B + E3 C + E3 (E2 D) := by
+    simp only [A, B, C, D, y, y', a1, a2, a3, a4, s1', s2', s3', s4', h.q1, h.q2, h.q3, h.q4, h.a12, h.a13, h.a14,
+      h.a23, h.a24, h.a34, psc_psc, psc_add]
+    ext <;> simp <;> grind
+  have good : ∀ X : Pair, X = A ∨ X = B ∨ X = C ∨ X = D → E1 X = X ∧ E4 X = E2 X := by
+    intro X hX
+    rcases hX with rfl | rfl | rfl | rfl <;>
+    refine ⟨?_, ?_⟩ <;>
+    simp only [A, B, C, D, y, y', a1, a2, a3, a4, s1', s2', s3', s4', h.q1, h.q2, h.q3, h.q4, h.a12, h.a13, h.a14,
+      h.a23, h.a24, h.a34, psc_psc, psc_add] <;>
+    ext <;> simp <;> grind
+  by_cases hA : A = ⟨0, 0⟩
+  · by_cases hB : B = ⟨0, 0⟩
+    · by_cases hC : C = ⟨0, 0⟩
+      · by_cases hD : D = ⟨0, 0⟩
+        · exfalso
+          rw [hA, hB, hC, hD, lin_zero h.l2, lin_zero h.l3] at sum
+          have := congrArg (fun x => x.p.re) sum
+          simp [v] at this
+          grind
+        · exact ⟨D, hD, good D (by simp)⟩
+      · exact ⟨C, hC, good C (by simp)⟩
+    · exact ⟨B, hB, good B (by simp)⟩
+  · exact ⟨A, hA, good A (by simp)⟩
+
+/-- Finding 16's built join is a working system. -/
+theorem built_works : Works s1 s2 s3 mt := by
+  refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨?_, ?_⟩, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+  intros <;> ext <;> simp [s1, s2, s3, mt, flip, undo] <;> grind
+
+/-- **Every working system holds the standard one.** Any four maps of pairs that work as three light-speed flips and
+a mass turn carry a copy of the one standard system S1, S2, S3, S4 (signed swaps of four coordinates), placed
+faithfully: a nonzero seed w, and the map from coordinates to values turns each Sᵢ into Eᵢ and loses nothing. The
+built join is one such system, so it too is the standard one on its copy. -/
+theorem holds_standard {E1 E2 E3 E4 : Pair → Pair} (h : Works E1 E2 E3 E4) :
+    ∃ w : Pair, w ≠ ⟨0, 0⟩ ∧
+      (∀ c, E1 (emb E2 E3 w c) = emb E2 E3 w (S1 c) ∧ E2 (emb E2 E3 w c) = emb E2 E3 w (S2 c) ∧
+        E3 (emb E2 E3 w c) = emb E2 E3 w (S3 c) ∧ E4 (emb E2 E3 w c) = emb E2 E3 w (S4 c)) ∧
+      (∀ c, emb E2 E3 w c = ⟨0, 0⟩ → c = ⟨0, 0⟩) := by
+  obtain ⟨w, hw, hw1, hw4⟩ := works_has_seed h
+  exact ⟨w, hw, emb_intertwines h w hw1 hw4, emb_injective h w hw1 hw4 hw⟩
 
 end Zigzag
 
-/-! ## P. Doppler: speeds named by the Doppler factor, for Reality Check (Dec 4) -/
+/-! ## Q. Doppler: speeds named by the Doppler factor, for Reality Check (Dec 4) -/
 
 namespace Doppler
 

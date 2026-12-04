@@ -104,6 +104,17 @@ mass turn with light speed every way (Lean), so four, two planes, is the smalles
 working system is that four-part block, relabeled, or several copies of it. On Dec 4 this became 4.4.20's mass rule
 (Brennan: "Swap it"), the old one kept there as a miss.
 
+**Grainy steps can give an average that is smooth all the way down, but only if where the grains fall is averaged
+too** (finding 18). On the built light-speed writer in 1+1, a fixed grid's average over paths stays half empty below
+its grain and is smooth only as the grain shrinks. If the mass turns happen only at random ticks, the average over
+where the ticks fall is exactly the smooth rule at every grain size (known: Kac's random-clock picture of Dirac's rule).
+Grains fixed in space get there only as they shrink. What comes out smooth is the averaged amplitude; each single
+placement's probabilities stay lumpy. A proposed note for axiom 6, not applied.
+
+**The join is the only one: every working system holds the standard one** (finding 19, Lean). Any four maps of four
+real parts that work as three light-speed flips and a mass turn carry the same standard system, a fixed set of signed
+swaps, placed faithfully. That this copy fills all four parts is rank–nullity, cited.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -396,13 +407,57 @@ working system is that four-part block, relabeled, or several copies of it. On D
       extra kinds of particle). Proving uniqueness in core Lean would need the structure theory of these algebras,
       not attempted.
 
-- **Speeds named by the Doppler factor, for Reality Check (Lean, Dec 4).** Name a velocity by its Doppler factor
-  D ≥ 0, the element with lift D². Then everything stays rational: the speed is the size of (D² − 1)/(D² + 1), and
-  the clock rate is 2D/(D² + 1). Below light exactly when D > 0 (`Doppler.below_iff`); light exactly at the wall
-  D = 0 (`Doppler.light_iff_wall`); rate² = 1 − speed² (`Doppler.rate_sq`); and multiplying Doppler factors is the
-  operation on the elements (D² − 1)/k (`Doppler.compose_is_operation`). This is the velocity kit Root Composition
-  hands to Reality Check, where it meets light's speed limit (L1) and moving clocks (L5); see
-  [docs/REALITY-CHECK.md](../../../../../docs/REALITY-CHECK.md).
+18. **Grainy steps, smooth average** (Brennan, call, 15:02, relayed: "I think space is grainy underneath, so we
+    definitely don't wanna assume that it's smooth"; "What we might say is that the average is smooth all the way
+    down", meaning "the probability idea"; 15:04: "borrow ideas from quantum"). Checked in
+    [`grainy.py`](grainy.py) → [`grainy_output.txt`](grainy_output.txt), on the built writer of finding 15 in 1+1: two
+    parts, each step a light-speed hop, mass a turn mixing them. Light speed 1, m = 1, T = 3.
+    - **A fixed grid: a miss, kept.** Summing over all paths on a regular grid of size ε (Feynman's checkerboard)
+      matches the smooth kernel with an error that halves as ε halves (0.46, 0.21, 0.10, 0.05 for ε = 0.1 to 0.0125),
+      but half the cells inside the cone stay empty at every ε: below its grain the average is as grainy as the grain.
+      Smooth only in the limit, not all the way down.
+    - **Grains in time: exact.** Let the mass turn happen only at random ticks (on average one per ε), shared by every
+      path, with weight m·ε. Averaged over where the ticks fall, each step's turn is on average the smooth one, and
+      the ticks are independent, so the whole average is exactly the smooth rule, at every grain size. The numbers
+      agree: the error falls only as samples grow (ε = 0.2: 0.25 to 0.08 from 2,000 to 8,000 samples; ε = 0.05: 0.11 to 0.04; ε = 0.0125: 0.023 to 0.009).
+      Known: Kac's random-clock (Poisson) picture of Dirac's rule in 1+1 (Gaveau, Jacobson, Kac and Schulman 1984).
+    - **Grains in space: only in the limit.** Fix the grains at random places instead. Now a path can turn twice at
+      the same grain, the steps aren't independent, and the average carries a bias that more samples barely move
+      (ε = 0.2: 0.64 to 0.57) but finer grain does (ε = 0.05: 0.22 to 0.16; ε = 0.0125: 0.021 to 0.014).
+    - **The probabilities stay lumpy.** What is exactly smooth is the averaged amplitude. The spread of probabilities
+      from one tick placement to the next, relative to the smooth one, is 58 at ε = 0.2, 9.5 at 0.05 and 0.56 at 0.0125; it shrinks as the grain does but is
+      never zero. So the smooth picture needs the placements summed the quantum way, as amplitudes, not one
+      placement picked. That is the quantum borrowing (summing over histories, here including where the grains
+      fall, as causal set theory does for its sprinklings), unproven here.
+    - **Does it follow from what's proved?** No. Findings 15 to 17 are smooth-space rules; this is a reading laid
+      on them. It needs: grains in time independent from tick to tick, the mass weight set to m times the grain, and
+      the average taken over amplitudes. It breaks for grains fixed in space (only a limit), for a fixed grid (half
+      empty), and for anything read off one placement.
+    - **Proposed note for axiom 6 (not applied; Brennan's call):** "This doesn't assume smooth space: steps may be
+      grainy. Smoothness, if any, belongs to the average over possibilities, including where the grains fall; taken
+      that way the built light-speed rule comes out exactly smooth at every scale (4.4.20.1, finding 18)." Axiom 6
+      itself doesn't use smoothness, so the note is a pointer, not a change to the rule.
+19. **The join is the only one** (Brennan, 15:07: "let's prove that"; section P, in `Zigzag`).
+    - **The rules as a definition.** `Works`: four maps of pairs (four real parts) that respect sums and rational
+      scaling, three flips that square to 1, a mass turn that squares to −1, every two anticommuting.
+    - **A seed always exists.** `works_has_seed`: every working system has a nonzero value w that E1 leaves alone and
+      on which E4 acts as E2. The proof splits any value into four pieces, one of which, moved by a flip, is a seed.
+    - **The seed fixes everything.** From the seed, coordinates go to values as c₀·w + c₁·E2 w + c₂·E3 w +
+      c₃·E2 E3 w, and each Eᵢ then acts on coordinates as the standard Sᵢ, a fixed signed swap of the four coordinates,
+      the same for every working system (`emb_intertwines`). Nothing is lost (`emb_injective`). `holds_standard`
+      puts the three together, and `built_works` checks finding 16's join is one such system.
+    - **What's cited:** that a faithful copy inside four real parts fills all four (an injective linear map of four
+      numbers is onto, rank–nullity), so every working system on four parts is the standard one relabeled. In more
+      parts the same seed argument finds a copy; that the rest splits into copies too is cited (finding 17).
+    - **Built from the operation?** Every piece of the standard system is a signed swap, and finding 16's join is the
+      operation's own flips and quarter turns; so the hand-written join was already the only one there is.
+20. **Speeds named by the Doppler factor, for Reality Check** (Lean, Dec 4; section Q, `Doppler`). Name a velocity by its Doppler factor
+    D ≥ 0, the element with lift D². Then everything stays rational: the speed is the size of (D² − 1)/(D² + 1), and
+    the clock rate is 2D/(D² + 1). Below light exactly when D > 0 (`Doppler.below_iff`); light exactly at the wall
+    D = 0 (`Doppler.light_iff_wall`); rate² = 1 − speed² (`Doppler.rate_sq`); and multiplying Doppler factors is the
+    operation on the elements (D² − 1)/k (`Doppler.compose_is_operation`). This is the velocity kit Root Composition
+    hands to Reality Check, where it meets light's speed limit (L1) and moving clocks (L5); see
+    [docs/REALITY-CHECK.md](../../../../../docs/REALITY-CHECK.md).
 
 ## What it means
 
@@ -437,6 +492,12 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 19 works with four real parts (pairs of Gaussian rationals); that a faithful copy fills them is rank–nullity,
+  cited. The flips and mass turn are assumed linear over the rationals.
+- Finding 18 is numerical (numpy, fixed seed), in 1+1 with the fine step h = 0.01 standing in for smooth; grains in
+  time are independent from tick to tick with the mass weight m·ε, a modeling choice; the exactness for grains in
+  time is the independence argument (known), checked, not in Lean; summing placements as amplitudes is borrowed from
+  quantum (unproven here).
 - Finding 17's form part (one block up to relabeling) is known algebra cited, not in Lean; the size part is in Lean for
   one, two and three parts.
 - Finding 16 adds the join of two copies, written out by hand; it is not derived from 3.3.3.3's tensor product in Lean.
@@ -490,6 +551,13 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   algebra with one irreducible module; Lawson and Michelsohn 1989, Porteous 1995); a complex structure needs an even
   dimension.
 - **Reframing (ours):** the plane's speed and mass arrays as turns and their undo from the operation.
+- **Known:** Feynman's checkerboard converges to Dirac's kernel as the grid shrinks; a random (Poisson) clock gives
+  Dirac's rule exactly in expectation (Kac; Gaveau, Jacobson, Kac and Schulman 1984); random sprinklings keep
+  symmetry in distribution that a lattice breaks (Bombelli, Henson and Sorkin 2009). **Reframing (ours):** Brennan's
+  "grainy, but the average smooth all the way down" as exactly the random-clock case, with the fixed-grid and
+  fixed-space-grain cases as the misses.
+- **Known:** a real Clifford algebra's module is unique up to relabeling and copies (Lawson and Michelsohn 1989).
+  **New in form, small:** the seed-and-intertwiner proof for Cl(3,1) on four real parts written out in core Lean.
 - **Reframing (ours):** the log's zigzag as the line's shadow of that circle, and light speed in every direction as
   what forces the circle.
 - **Known:** additive maps of the whole numbers and rationals are scalings; a formal group's "multiplication by n" map
@@ -538,4 +606,9 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   (2006) 391–410.
 - T. D. Newton and E. P. Wigner, "Localized states for elementary systems", Reviews of Modern Physics 21 (1949) 400–406.
 - E. Wigner, "On unitary representations of the inhomogeneous Lorentz group", Annals of Mathematics 40 (1939) 149–204.
+- B. Gaveau, T. Jacobson, M. Kac and L. S. Schulman, "Relativistic extension of the analogy between quantum mechanics
+  and Brownian motion", Physical Review Letters 53 (1984) 419–422.
+- L. Bombelli, J. Henson and R. D. Sorkin, "Discreteness without symmetry breaking: a theorem", Modern Physics Letters
+  A 24 (2009) 2579–2587.
+- H. B. Lawson and M.-L. Michelsohn, *Spin Geometry*, Princeton (1989), chapter I.
 - D. Hestenes, "The zitterbewegung interpretation of quantum mechanics", Foundations of Physics 20 (1990) 1213–1232.
