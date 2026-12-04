@@ -110,6 +110,14 @@
      `rate_pos`, and `rate_sq`: rate² = 1 − speed². `compose_is_operation`: multiplying Doppler factors is the
      operation on the elements (D² − 1)/k. These answer Reality Check's L1 (light speed) and L5 (clock rate) in
      lean-library/RootCompositionRealityCheck.lean.
+  R. In `Zigzag`, the off-centre writer in the built rule (finding 21; Brennan, Dec 4: tie the off-centre spin into
+     quantum, through the grainy average). `off1`–`off3`: the offset directions mt∘sᵢ; `off_twice`: each done twice
+     is nothing, so `offset_size`: the offset R = off/(2m) has R² = 1/(4m²), the radius ħ/(2mc). `speed_turns` and
+     `offset_turns_back`: under the rest rule G = m·mt the speed and the offset turn into each other at rate 2m, in
+     every direction: a circle gone round at light speed. `spinZ` = ½·mt∘s1∘s2: `spin_half` (readings ±½),
+     `spin_kept` (kept at rest), `spin_turns_flips`. `loop_twice_spin`: m·(R_x s_y − R_y s_x) = 2·spinZ, which read
+     as a current loop is g = 2 (reading borrowed). `dot`, `flips_mirror`, `mass_skew`, `mass_keeps_size`: the
+     flips are mirrors and the mass turn is skew, so the rest rule keeps the sum of squares.
 -/
 namespace LeaningHelix
 
@@ -1505,5 +1513,96 @@ theorem speed_pos (D : Rat) (h : D * D ≠ 1) : 0 < speed D := by
   | inr h0 => grind
 
 end Doppler
+
+/-! ## R. The off-centre writer in the built rule: offset, spin and the loop (Dec 4) -/
+
+namespace Zigzag
+
+/-- The writer's offset directions: the mass turn after a speed flip (finding 21). The offset itself is
+`psc (1 / (2 * m))` of these: ħ/(2mc) in units where the light speed and ħ are 1. -/
+def off1 (x : Pair) : Pair := mt (s1 x)
+def off2 (x : Pair) : Pair := mt (s2 x)
+def off3 (x : Pair) : Pair := mt (s3 x)
+
+set_option linter.unusedSimpArgs false in
+/-- Each offset direction done twice is nothing: the offset has one fixed size every way. -/
+theorem off_twice (x : Pair) : off1 (off1 x) = x ∧ off2 (off2 x) = x ∧ off3 (off3 x) = x := by
+  refine ⟨?_, ?_, ?_⟩ <;> simp only [off1, off2, off3, mt, s1, s2, s3, flip, undo] <;> ext <;> simp <;> grind
+
+set_option linter.unusedSimpArgs false in
+theorem off1_psc (r : Rat) (x : Pair) : off1 (psc r x) = psc r (off1 x) := by
+  simp only [off1, mt, s1, flip, undo, psc]; ext <;> simp <;> grind
+
+/-- **The offset's size.** With the offset R = off1 / (2m), R done twice is 1/(4m²): the writer sits ħ/(2mc) off
+its centre, in every state. -/
+theorem offset_size (m : Rat) (hm : m ≠ 0) (x : Pair) :
+    psc (1 / (2 * m)) (off1 (psc (1 / (2 * m)) (off1 x))) = psc (1 / (4 * (m * m))) x := by
+  rw [off1_psc, psc_psc, (off_twice x).1]
+  have : 1 / (2 * m) * (1 / (2 * m)) = 1 / (4 * (m * m)) := by grind
+  rw [this]
+
+set_option linter.unusedSimpArgs false in
+/-- **The speed turns into the offset at rate 2m**, along every direction (a, b, c): the speed flip's change under
+the rest rule G = m·mt is G-commutator [sp, G] = 2m·(sp after mt). -/
+theorem speed_turns (a b c m : Rat) (x : Pair) :
+    sp a b c (psc m (mt x)) + psc (-1) (psc m (mt (sp a b c x))) = psc (2 * m) (sp a b c (mt x)) := by
+  simp only [sp, psc, mt, s1, s2, s3, flip, undo]; ext <;> simp <;> grind
+
+set_option linter.unusedSimpArgs false in
+/-- **And the offset turns back into the speed**, with the sign that closes the circle: [sp∘mt, G] = −2m·sp. With
+`speed_turns`, the speed and the offset turn into each other at rate 2m: a circle of radius 1/(2m) gone round at
+light speed. -/
+theorem offset_turns_back (a b c m : Rat) (x : Pair) :
+    sp a b c (mt (psc m (mt x))) + psc (-1) (psc m (mt (sp a b c (mt x)))) = psc (-2 * m) (sp a b c x) := by
+  simp only [sp, psc, mt, s1, s2, s3, flip, undo]; ext <;> simp <;> grind
+
+/-- The spin along z: half the mass turn after the x and y flips. -/
+def spinZ (x : Pair) : Pair := psc (1 / 2) (mt (s1 (s2 x)))
+
+set_option linter.unusedSimpArgs false in
+/-- **Spin ½.** The spin done twice is 1/4: its readings are ±1/2. -/
+theorem spin_half (x : Pair) : spinZ (spinZ x) = psc (1 / 4) x := by
+  simp only [spinZ, psc, mt, s1, s2, flip, undo]; ext <;> simp <;> grind
+
+set_option linter.unusedSimpArgs false in
+/-- The spin is kept at rest: it commutes with the mass turn. -/
+theorem spin_kept (x : Pair) : mt (spinZ x) = spinZ (mt x) := by
+  simp only [spinZ, psc, mt, s1, s2, flip, undo]; ext <;> simp <;> grind
+
+set_option linter.unusedSimpArgs false in
+/-- The spin's turn s1∘s2 turns the x flip into the y flip: [s1∘s2, s1] = −2·s2. -/
+theorem spin_turns_flips (x : Pair) : s1 (s2 (s1 x)) + psc (-1) (s1 (s1 (s2 x))) = psc (-2) (s2 x) := by
+  simp only [psc, s1, s2, flip, undo]; ext <;> simp <;> grind
+
+set_option linter.unusedSimpArgs false in
+/-- **The loop is twice the spin.** The offset crossed with the momentum, m·(R_x·s_y − R_y·s_x) with R = off/(2m),
+is exactly 2·spinZ. Read as a current loop, its moment is twice what the spin alone would give: Dirac's g = 2
+(the loop-current reading is borrowed; known, Huang 1952). -/
+theorem loop_twice_spin (m : Rat) (hm : m ≠ 0) (x : Pair) :
+    psc m (psc (1 / (2 * m)) (off1 (s2 x)) + psc (-1) (psc (1 / (2 * m)) (off2 (s1 x)))) = psc 2 (spinZ x) := by
+  have h : m * (1 / (2 * m)) = 1 / 2 := by grind
+  simp only [spinZ, off1, off2, psc, mt, s1, s2, flip, undo]; ext <;> simp <;> grind
+
+/-- The size squared of a four-part value. -/
+def dot (x y : Pair) : Rat := x.p.re * y.p.re + x.p.im * y.p.im + x.q.re * y.q.re + x.q.im * y.q.im
+
+set_option linter.unusedSimpArgs false in
+/-- The speed flips are mirrors: dot (sp x) y = dot x (sp y). -/
+theorem flips_mirror (a b c : Rat) (x y : Pair) : dot (sp a b c x) y = dot x (sp a b c y) := by
+  simp only [dot, sp, psc, s1, s2, s3, flip, undo]; simp; grind
+
+set_option linter.unusedSimpArgs false in
+/-- **The mass turn keeps the size squared.** It is skew, dot (mt x) y = −dot x (mt y), so dot (mt x) x = 0: under
+the rest rule the sum of squares never changes. A plain reversal walk (rule m·(F − 1)) keeps the plain sum instead;
+that is the line between quantum and classical averages (finding 21). -/
+theorem mass_skew (x y : Pair) : dot (mt x) y = -dot x (mt y) := by
+  simp only [dot, mt, flip, undo]; simp; grind
+
+theorem mass_keeps_size (x : Pair) : dot (mt x) x = 0 := by
+  have := mass_skew x x
+  have e : dot x (mt x) = dot (mt x) x := by simp only [dot]; grind
+  grind
+
+end Zigzag
 
 end LeaningHelix

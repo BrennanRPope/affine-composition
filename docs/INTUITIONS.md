@@ -122,6 +122,17 @@ the idea was already in print, so that nobody reads a match with the literature 
   to it, the rule unchanged.
   "let's prove that" (15:07, the join's uniqueness): every working four-part system holds the standard one,
   faithfully (Lean); that it fills all four parts is rank-nullity, cited.
+  The off-centre spin and quantum (call, 21:34-21:37, relayed): "can we take a look at that and see if we can figure
+  out how to do that?"; then the grainy average, "that's kind of how it works in the quantum world as far as
+  predictions"; then the propeller, "the edges of the spinning thing should not move faster than light". Context
+  *(guess)*: finding 7 took the off-centre offset from Schrödinger and Hestenes, and he wanted it tied in. Came out:
+  the built four-part rule holds the offset ħ/(2mc), going round at light speed at twice the clock rate, with spin ½
+  and a loop twice the spin (g = 2 as a current loop, borrowed reading) (Lean). His grainy average is the switch:
+  the same grainy ticks with the operation's quarter turn keep the circle and sums of squares (quantum); with plain
+  reversals the average coasts ħ/(2mc) and stops (classical). Reading each grain placement and then averaging gives
+  a closing spiral, a kept miss. His propeller: the light-speed budget splits, travel² + turning² = 1, so it shrinks
+  and stops turning at the wall (checked). Known math (zitterbewegung, Huang, Barut-Zanghi, Kac), reached from the
+  operation.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 

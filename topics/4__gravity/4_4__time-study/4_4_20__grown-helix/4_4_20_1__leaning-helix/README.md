@@ -115,6 +115,14 @@ placement's probabilities stay lumpy. Axiom 6's note now points here (Brennan: "
 real parts that work as three light-speed flips and a mass turn carry the same standard system, a fixed set of signed
 swaps, placed faithfully. That this copy fills all four parts is rank–nullity, cited.
 
+**The off-centre spin is where the quantum shows, and averaging grainy steps is what makes it quantum** (finding 21).
+Inside the built four-part rule the writer always moves at light speed and sits a fixed ħ/(2mc) off its centre,
+going round it at twice the clock rate; that circle carries spin ½, and read as a current loop it gives the
+electron's g = 2 (proved in Lean; the loop reading is borrowed). Average the same grainy light-speed steps two ways:
+with the operation's quarter turn at each grain, the average keeps the circle and keeps sums of squares, the quantum
+pattern; with plain reversals it coasts ħ/(2mc) and stops, ordinary spreading. In motion the light-speed budget
+splits, (travel)² + (turning)² = 1, so the propeller shrinks and stops turning as it nears the wall.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -196,7 +204,8 @@ swaps, placed faithfully. That this copy fills all four parts is rank–nullity,
      energy too), so its points alone don't follow the rule; the exact result comes from the body's total angular
      momentum, which Lean checks.
    - **What it doesn't settle:** why the rim is at light speed, why the spin is ħ/2, and whether the writer of the
-     operation's log (4.4.19, 4.4.20) is this point. Those are readings, not proved.
+     operation's log (4.4.19, 4.4.20) is this point. Those are readings, not proved. (Finding 21
+     derives the rim at light speed, the spin ½ and the doubled rate from the built rule; the log question stays.)
 
    ![A point on a spinning, moving particle. Top: axis along the motion gives a helix, a tilted or crosswise axis gives looping paths. Bottom: a crosswise axis with the writer set off the centre: at the centre a straight line, inside the rolling radius waves, at it cusps, beyond it loops](figures/la1_spin_axis.png)
 
@@ -458,6 +467,70 @@ swaps, placed faithfully. That this copy fills all four parts is rank–nullity,
     operation on the elements (D² − 1)/k (`Doppler.compose_is_operation`). This is the velocity kit Root Composition
     hands to Reality Check, where it meets light's speed limit (L1) and moving clocks (L5); see
     [docs/REALITY-CHECK.md](../../../../../docs/REALITY-CHECK.md).
+21. **The off-centre spin and the quantum, from the built rule and the grainy average** (Brennan, call, 21:34,
+    relayed: "can we take a look at that and see if we can figure out how to do that?", on tying finding 7's off-centre
+    writer into quantum; 21:35: "it's supposed to be smooth all the way down, but then on, on average it would get
+    there... that's kind of how it works in the quantum world as far as predictions. So I'd be interested to see what
+    might come of that approach"; 21:37: "the edges of the spinning thing should not move faster than light... how the
+    propellers behave, when you get closer to light speed"). Section R, in `Zigzag`; checked in
+    [`offcentre.py`](offcentre.py) → [`offcentre_output.txt`](offcentre_output.txt). Units: light speed 1, ħ 1.
+    - **The offset is in the built rule** (`off_twice`, `offset_size`). Finding 16's rule moves a four-part value by
+      ψ' = Gψ, G = s1∂ₓ + s2∂ᵧ + s3∂_z + m·mt. The writer's offset along each direction is Rᵢ = mt∘sᵢ/(2m), and
+      Rᵢ∘Rᵢ = 1/(4m²) exactly, in every state: the writer sits ħ/(2mc) off its centre, always, along each direction.
+      This is finding 7's offset, now derived instead of taken from Schrödinger and Hestenes.
+    - **It goes round at light speed, twice the clock rate** (`speed_turns`, `offset_turns_back`). At rest the speed
+      flip turns into the offset at rate 2m and the offset back into the speed with the opposite sign: a circle of
+      radius 1/(2m) gone round at rate 2m, so the rim moves at exactly light speed (every speed flip squares to 1,
+      finding 16). The doubled rate, which finding 7 left unexplained, is because the flip and the mass turn
+      anticommute: the clock turns the value at m, and the speed, seen from both sides of the turn, turns at 2m.
+      Numerically the averaged offset stays on radius 0.5000 and turns at rate ±2.0000, with nothing along the
+      spin; figure, panel A.
+    - **The circle carries spin ½, and twice that as a loop** (`spin_half`, `spin_kept`, `spin_turns_flips`,
+      `loop_twice_spin`). The spin along z, ½·mt∘s1∘s2, squares to ¼ (readings ±½), is kept at rest, and its turn
+      s1∘s2 turns the x flip into the y flip; its sign sets which way the offset goes round. The offset crossed with
+      the momentum, m·(R_x s_y − R_y s_x), is exactly 2 × spin. Read as a current loop (charge e going round), that
+      is a magnetic moment (e/2m)·2S: Dirac's g = 2. The loop reading is borrowed (Huang 1952; Barut and Zanghi
+      1984); the identity is ours in Lean. For Brennan's propeller edge: a rim at light speed on radius ħ/(2mc)
+      carries r·mc = ħ/2, the spin's size, so no smaller propeller could carry it without its edge passing light
+      (the 1925 objection to a spinning electron); that count is a picture, not the operator statement.
+    - **Grainy ticks, two kinds of turn** (figure, panel B; spin −½ state, 4,000 placements). Let the mass turn act
+      only at random ticks, each multiplying by 1 + (m/λ)·mt, as finding 18 does.
+      1. *Average the four-part value over where the ticks fall, then read the offset:* the circle, exactly in
+         expectation; off it by 0.022, 0.014 and 0.007 at grains 1/4, 1/16 and 1/64 (sampling noise).
+      2. *Read the offset from each placement, then average:* a spiral that closes in, radius after three turns 0.001,
+         0.148 and 0.369 (circle 0.500; the expected e^{−λT(1 − cos 2θ)} gives 0.006, 0.155, 0.372). Finer grains
+         close it more slowly, so it is the smooth circle only in the limit: the same lumpiness as finding 18's
+         probabilities, now visible as a shrinking circle. Kept as the miss that shows the order matters.
+      3. *Plain reversals at the same rate (Kac's telegraph walker):* the walker coasts out (1 − e^{−2mt})/(2m) and
+         stops at 1/(2m) (sampled 0.507 against 0.500). Same grain, same length scale ħ/(2mc), no circle.
+      So the off-centre circle is the grain's coasting length turned round: a plain reversal makes the average
+      settle (the classical spreading of a random walk), the operation's quarter turn (mt∘mt = −1) makes it circle
+      forever. Known: the analytic continuation from Kac's telegraph to Dirac (Gaveau, Jacobson, Kac and Schulman
+      1984).
+    - **What the average keeps** (`flips_mirror`, `mass_skew`, `mass_keeps_size`). The speed flips are mirrors and
+      the mass turn is skew, so the quarter-turn average keeps the sum of squares of the four parts; the reversal
+      walker's rule, m·(swap − 1), keeps the plain sum instead. Sums of squares are what quantum probabilities are
+      made of, and plain sums what ordinary ones are. That the square is the probability (the Born rule) is borrowed;
+      whether the operation forces it is open on [3.3.1](../../../../3__quantum/3_3_1__born-from-law/README.md).
+    - **The spread** (Brennan's "predictions" as averages). Because Rᵢ∘Rᵢ = 1/(4m²) in every state, no state puts
+      the writer nearer its centre than ħ/(2mc) along any direction: the offset is a fixed floor under where the
+      writer can be pinned. Known as the Compton-scale limit on locating a particle (Newton and Wigner 1949).
+    - **In motion: the light-speed budget** (Brennan's propeller near the wall; figure, panel C; checked, not in
+      Lean). With momentum p along x, E = √(p² + m²), the speed flip splits into a steady part of size p/E and a
+      turning part of size m/E, and (p/E)² + (m/E)² = 1 exactly (checked at p = 0, 0.5, 1, 3, 10): the writer's
+      light speed is shared between travel and turning. The crosswise offset shrinks to ħ/(2E) and turns at 2E. As
+      the travel share nears 1 the turning share m/E = 1/γ, the moving clock's rate, goes to 0: at the wall the
+      propeller has nothing left to turn with (finding 8's `wall_writer_centred` and `turning_share_is_clock`, now
+      read off the built rule). Known: the steady and trembling parts of Dirac's velocity (Schrödinger 1930; Barut
+      and Zanghi 1984).
+    - **Caught on the way:** the semiclassical count (rim at light speed on radius ħ/(2mc) gives ħ/2) and the operator
+      statement (loop = 2 × spin) differ by a factor 2; that factor is the g = 2, not a slip, but the "propeller
+      carries the spin" picture is a reading of the first, not a theorem.
+    - **What it doesn't settle:** why the quantum average sums amplitudes rather than picking one placement (still
+      borrowed, finding 18); the Born square itself (3.3.1, open); the moving budget in Lean (it needs the momentum's
+      complex phase, which this four-part form doesn't carry as one real number).
+
+    ![Three panels. A: the averaged writer's offset going round its centre on a circle of radius ħ/2mc, the sense set by the spin. B: the same grainy ticks averaged three ways: average the value then read (the circle, dots on the smooth curve), read each then average (a closing spiral), and plain reversals (a classical walker that coasts out to ħ/2mc and stops). C: the light-speed budget in motion, the steady share p/E rising and the turning share m/E falling, their squares adding to 1](figures/la21_offcentre.png)
 
 ## What it means
 
@@ -492,6 +565,10 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 21's offset, circle, spin and loop identities are in Lean on the built four-part rule at rest; the
+  moving budget and the grainy averages are numerical (numpy, fixed seed). The loop-as-magnetic-moment reading
+  (g = 2), the propeller count r·mc = ħ/2, reading sums of squares as probabilities (Born), and summing grain
+  placements as amplitudes are borrowed from quantum, unproven here. The grainy ticks use finding 18's weight m/λ.
 - Finding 19 works with four real parts (pairs of Gaussian rationals); that a faithful copy fills them is rank–nullity,
   cited. The flips and mass turn are assumed linear over the rationals.
 - Finding 18 is numerical (numpy, fixed seed), in 1+1 with the fine step h = 0.01 standing in for smooth; grains in
@@ -556,6 +633,14 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   symmetry in distribution that a lattice breaks (Bombelli, Henson and Sorkin 2009). **Reframing (ours):** Brennan's
   "grainy, but the average smooth all the way down" as exactly the random-clock case, with the fixed-grid and
   fixed-space-grain cases as the misses.
+- **Known:** zitterbewegung's radius ħ/(2mc) and rate 2mc²/ħ, Dirac velocity eigenvalues ±c (Schrödinger 1930,
+  Breit 1928); spin and the g = 2 moment read from the trembling loop (Huang 1952; Barut and Zanghi 1984; Hestenes
+  1990); steady and trembling velocity parts with squares adding to c²; the telegraph-to-Dirac continuation (Gaveau,
+  Jacobson, Kac and Schulman 1984); the Compton-scale floor on locating a particle (Newton and Wigner 1949); the
+  spinning-electron surface speed objection (Uhlenbeck and Goudsmit 1925, raised by Lorentz). **Reframing (ours):**
+  all of it read off the operation's own built rule, with Lean proofs of the offset, circle, spin and loop; and
+  Brennan's grainy average as the switch between classical settling (plain reversals) and quantum circling (the
+  operation's quarter turn), with the read-each-then-average spiral as the visible cost of picking one placement.
 - **Known:** a real Clifford algebra's module is unique up to relabeling and copies (Lawson and Michelsohn 1989).
   **New in form, small:** the seed-and-intertwiner proof for Cl(3,1) on four real parts written out in core Lean.
 - **Reframing (ours):** the log's zigzag as the line's shadow of that circle, and light speed in every direction as
@@ -596,6 +681,10 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - L. H. Thomas, "The motion of the spinning electron", Nature 117 (1926) 514.
 - D. A. Meyer, "From quantum cellular automata to quantum lattice gases", Journal of Statistical Physics 85 (1996)
   551–574.
+- K. Huang, "On the zitterbewegung of the Dirac electron", American Journal of Physics 20 (1952) 479–484.
+- A. O. Barut and N. Zanghi, "Classical model of the Dirac electron", Physical Review Letters 52 (1984) 2009–2012.
+- T. D. Newton and E. P. Wigner, "Localized states for elementary systems", Reviews of Modern Physics 21 (1949)
+  400–406.
 - M. Kac, "A stochastic model related to the telegrapher's equation", Rocky Mountain Journal of Mathematics 4 (1974)
   497–509.
 - R. P. Feynman and A. R. Hibbs, *Quantum Mechanics and Path Integrals*, McGraw-Hill (1965), problem 2-6.

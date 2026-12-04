@@ -1,0 +1,21 @@
+1. At rest, from the built rule
+   flips square to 1, mass turn to -1, all anticommute: True
+   offset size: R_i^2 = 1/(4m^2) for each i: True
+   spin: S_z^2 = 1/4, kept at rest (commutes with mt): True True
+   velocity turns into offset at rate 2m: [s1, m mt] = 2m s1 mt, [s1 mt, m mt] = -2m s1: True True
+   loop identity m (R_1 s_2 - R_2 s_1) = 2 S_z: True
+2. The averaged offset's path, for the two spin states with s1 u = u
+   spin S_z = -0.50: radius 0.5000 to 0.5000, turning rate -2.0000 (2m = 2.0), offset along the spin 0.0000
+   spin S_z = +0.50: radius 0.5000 to 0.5000, turning rate +2.0000 (2m = 2.0), offset along the spin 0.0000
+3. Grainy ticks at rest (spin -1/2 state), 4000 placements
+   grain 1/4: (a) average the value, then read: off the circle by 0.022; (b) read each, then average: radius after 3 turns 0.001 (circle 0.500, expected 0.006)
+   grain 1/16: (a) average the value, then read: off the circle by 0.014; (b) read each, then average: radius after 3 turns 0.148 (circle 0.500, expected 0.155)
+   grain 1/64: (a) average the value, then read: off the circle by 0.007; (b) read each, then average: radius after 3 turns 0.369 (circle 0.500, expected 0.372)
+   (c) plain reversals at rate m: mean distance at the end 0.507, exact (1 - e^(-2mT))/(2m) = 0.500; largest gap to exact 0.007
+4. In motion: the light-speed budget
+   p =  0.0: steady^2 = (p/E)^2? True, turning^2 = (m/E)^2? True, sum = 1.000; crosswise all turning True, radius 1/(2E) = 0.500? True
+   p =  0.5: steady^2 = (p/E)^2? True, turning^2 = (m/E)^2? True, sum = 1.000; crosswise all turning True, radius 1/(2E) = 0.447? True
+   p =  1.0: steady^2 = (p/E)^2? True, turning^2 = (m/E)^2? True, sum = 1.000; crosswise all turning True, radius 1/(2E) = 0.354? True
+   p =  3.0: steady^2 = (p/E)^2? True, turning^2 = (m/E)^2? True, sum = 1.000; crosswise all turning True, radius 1/(2E) = 0.158? True
+   p = 10.0: steady^2 = (p/E)^2? True, turning^2 = (m/E)^2? True, sum = 1.000; crosswise all turning True, radius 1/(2E) = 0.050? True
+wrote figures/la21_offcentre.png
