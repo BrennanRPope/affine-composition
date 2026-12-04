@@ -1,0 +1,8 @@
+1+1, 400 cells: 1720 links, all below light speed: True, median speed 0.845, share above 0.9: 0.43
+1+1, 1600 cells: 9204 links, all below light speed: True, median speed 0.911, share above 0.9: 0.52
+2+1, 800 cells: 11443 links, all below light speed: True, median speed 0.923, share above 0.9: 0.57
+  link directions in 8 equal sectors of the circle: [1477, 1393, 1357, 1401, 1455, 1466, 1435, 1459]
+  turns between hops (4347), counts in 30-degree bins from 0 to 180: [589, 642, 687, 793, 861, 775]; share that are near-reversals (>150 deg): 0.18
+2+1, 2000 cells: 42310 links, all below light speed: True, median speed 0.949, share above 0.9: 0.66
+  link directions in 8 equal sectors of the circle: [5211, 5083, 5144, 5385, 5487, 5331, 5413, 5256]
+  turns between hops (5595), counts in 30-degree bins from 0 to 180: [896, 874, 853, 928, 970, 1074]; share that are near-reversals (>150 deg): 0.19

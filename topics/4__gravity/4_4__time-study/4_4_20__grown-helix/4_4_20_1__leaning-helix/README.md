@@ -87,6 +87,10 @@ but needs roots to run back, so it has a direction in time built in.
 tick sees the growth; it is the log's own change of units, scaling by 5, which on values is composing each value with
 itself five times. The operation builds that, but undoing it needs fifth roots, so the units drift one way.
 
+**With no grid the writer still moves at light speed, and the zigzag turns out to be a circle seen edge-on** (finding
+14). In open space, in any direction, a measured speed is always light speed, and asking for that forces the turn mass
+makes to be a circle. On a line there is no room to circle, so the same turn shows as the sharp flips of the zigzag.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -299,6 +303,34 @@ itself five times. The operation builds that, but undoing it needs fifth roots, 
     - **Where this leaves the writer-at-light-speed line:** step 3 holds as a zigzag (findings 10–11); in whole-number
       powers it needs a units drift that runs one way (findings 12–13). What stays open is whether 4.4.20's log
       should take this rule, which is a change to a core page and waits for Brennan.
+14. **No grid** (Brennan, 07:17: "Why is is zig zagging? Is there a rectilinear grid being assumed?"; "Check it
+    without a grid"; 07:18 "Zigzag seems wrong to me"; 07:20 "Grids stopped working though when we tried to show a
+    particle keeps moving"). Section L, in `Zigzag`, works in open space: no cells, any direction of the plane.
+    - **Yes, a grid was in the zigzag.** Findings 10 to 13 ran on the log's line of cells. On a line a piece moving
+      at light speed has only two moves, left or right, so any turn can only show as a reversal.
+    - **Light speed survives with no grid.** The speed along a direction (c, s) is c·σx + s·σy (Pauli's matrices, the
+      smallest that work). Along every direction of the circle, not just the axes, it squares to 1, so a measured speed
+      is always ±1 (`speed_one_every_way`). Asking that along two axes and one 3-4-5 diagonal already forces the two
+      speeds to anticommute (`every_way_forces`), which is the rule that lets every direction work.
+    - **The mass turn is a circle, forced.** Add mass as a third anticommuting piece and H² = p² + q² + m², the mass
+      shell (`mass_shell_plane`); a mass that turns hyperbolically gives p² + q² − m², no gap (`hyper_mass_no_gap`),
+      the same miss as finding 10's real turn. The mass turns the speed along x into the y direction
+      (`mass_turns_speed`), and the turn carries it all the way round the circle at light speed
+      (`mass_turn_is_circle`). This is Brennan's helix: the speed circles while the piece drifts.
+    - **The zigzag is the circle's shadow.** A line has no y direction, so the part of the turn that goes into y is
+      lost and only the x part shows, flipping between +1 and −1. The sharp reversals were the line's doing, not the
+      operation's.
+    - **Three directions need four components.** In 2 × 2 nothing anticommutes with σx, σy and σz together
+      (`plane_is_full`), so a mass in full space needs a bigger matrix: Dirac's four components. Not built here.
+    - **Side note, random cells** ([`nogrid.py`](nogrid.py) → [`nogrid_output.txt`](nogrid_output.txt); grids are
+      shelved since the freeze and ring results, so this is only a side check). On randomly sprinkled cells every hop
+      is a little under light speed (median 0.91 at 1600 cells in 1+1, 0.95 at 2000 in 2+1, rising with density, none
+      at or above 1), link directions spread evenly round the circle, and in 2+1 a walker's turns fall at every angle
+      (only about a fifth near a reversal). In 1+1 every turn is a reversal whatever the cells, because a line has only
+      two light directions. So the zigzag goes away with the dimension, not with the grid.
+    - **Not shown:** that the operation itself builds these matrices (the plane case uses the complex numbers of axiom
+      6's reading and two-by-two arrays), and the circle as a path in space rather than a turning of the speed
+      (Schrödinger's zitterbewegung reading). Both are open.
 
 ## What it means
 
@@ -333,6 +365,9 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 14 is in the plane (2+1) with Pauli matrices, which are brought in, not built from the operation; the step
+  to full space with four components is the known Dirac algebra, not in Lean here. The random-cells side check is
+  numerical and seeded.
 - Finding 13 reads a shared scale factor as a change of units; the whole-number fifth-root check is one value, the
   general fact (most whole slopes have no fifth root) is known and not in Lean here.
 - Finding 12's no-growth bound is in Lean for the one-step circle turn only; the general case is an argument on the
@@ -370,6 +405,12 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   (Kac 1974), the circle's turn gives Feynman's checkerboard.
 - **Known:** cyclotomic and Kronecker-type facts (a whole-number trace on the unit circle takes few values);
   Pythagorean angles as rational rotations.
+- **Known:** the speed operator of Dirac's equation has eigenvalues ±c (Breit 1928) and its trembling turn
+  (Schrödinger 1930, zitterbewegung); the Clifford relations as the condition for the mass shell (Dirac 1928); the
+  zigzag as Dirac in 1+1 (Feynman–Hibbs; Gaveau, Jacobson, Kac and Schulman 1984); links in a sprinkling hugging the
+  light cone (Bombelli, Henson and Sorkin 2009). Hestenes reads the turn as a circle.
+- **Reframing (ours):** the log's zigzag as the line's shadow of that circle, and light speed in every direction as
+  what forces the circle.
 - **Known:** additive maps of the whole numbers and rationals are scalings; a formal group's "multiplication by n" map
   is a homomorphism; most whole numbers have no whole fifth root.
 - **New (small, ours):** the growth that whole-number mass needs is a change of units the operation makes forward only.

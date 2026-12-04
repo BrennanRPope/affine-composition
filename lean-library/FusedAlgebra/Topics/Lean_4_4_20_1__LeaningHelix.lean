@@ -72,6 +72,15 @@
      value with itself n times, and that respects the operation. `same_tick_ratio`: a factor shared by every cell drops
      out of every comparison within one tick. `no_fifth_root`: in whole numbers the ×5 can't be undone (no y with
      y⁵ = 2). So the growth is a change of units, one tick to the next, that the operation builds forward only.
+  L. In `Zigzag`, no grid (Brennan, Dec 4: "Check it without a grid"). The speed along a direction (c, s) of the plane
+     is c·σx + s·σy. `speed_one_every_way`: along every direction, not only the grid's axes, it squares to 1, so a
+     measured speed is always ±1. `every_way_forces`: asking that along two axes and one diagonal already forces the
+     two speeds to anticommute (`expand_sq`). `mass_shell_plane`: with a mass term σz, H² = p² + q² + m².
+     `hyper_mass_no_gap`: a mass term squaring to −1 gives p² + q² − m², no gap. `mass_turns_speed`: mass turns the
+     speed along x into the y direction, which a line doesn't have, so on a line the turn shows as a flip.
+     `mass_turn_is_circle`: the turn carries the x speed to the speed along the direction turned by the double angle,
+     still light speed: a circle. `plane_is_full`: with three space directions and a mass, two components can't hold
+     it (anything anticommuting with σx, σy, σz is zero), so space needs four (Dirac).
 -/
 namespace LeaningHelix
 
@@ -835,6 +844,132 @@ theorem same_tick_ratio (H x y : Rat) (hH : H ≠ 0) (hy : y ≠ 0) : (H * x) / 
   have : (H * y)⁻¹ = H⁻¹ * y⁻¹ := by grind
   rw [this]; have := Rat.mul_inv_cancel H hH; grind
 
+
+/-! ### L. No grid: open space, any direction -/
+
+/-- A 2 × 2 matrix with Gaussian-rational entries. -/
+@[ext] structure M2 where
+  a : GQ
+  b : GQ
+  c : GQ
+  d : GQ
+
+instance : Mul M2 := ⟨fun x y => ⟨x.a * y.a + x.b * y.c, x.a * y.b + x.b * y.d, x.c * y.a + x.d * y.c, x.c * y.b + x.d * y.d⟩⟩
+instance : Add M2 := ⟨fun x y => ⟨x.a + y.a, x.b + y.b, x.c + y.c, x.d + y.d⟩⟩
+instance : Sub M2 := ⟨fun x y => ⟨x.a - y.a, x.b - y.b, x.c - y.c, x.d - y.d⟩⟩
+
+@[simp] theorem m_a (x y : M2) : (x * y).a = x.a * y.a + x.b * y.c := rfl
+@[simp] theorem m_b (x y : M2) : (x * y).b = x.a * y.b + x.b * y.d := rfl
+@[simp] theorem m_c (x y : M2) : (x * y).c = x.c * y.a + x.d * y.c := rfl
+@[simp] theorem m_d (x y : M2) : (x * y).d = x.c * y.b + x.d * y.d := rfl
+@[simp] theorem s_a (x y : M2) : (x - y).a = x.a - y.a := rfl
+@[simp] theorem s_b (x y : M2) : (x - y).b = x.b - y.b := rfl
+@[simp] theorem s_c (x y : M2) : (x - y).c = x.c - y.c := rfl
+@[simp] theorem s_d (x y : M2) : (x - y).d = x.d - y.d := rfl
+@[simp] theorem p_a (x y : M2) : (x + y).a = x.a + y.a := rfl
+@[simp] theorem p_b (x y : M2) : (x + y).b = x.b + y.b := rfl
+@[simp] theorem p_c (x y : M2) : (x + y).c = x.c + y.c := rfl
+@[simp] theorem p_d (x y : M2) : (x + y).d = x.d + y.d := rfl
+
+/-- Scale a matrix by a rational. -/
+def sc (r : Rat) (x : M2) : M2 := ⟨⟨r, 0⟩ * x.a, ⟨r, 0⟩ * x.b, ⟨r, 0⟩ * x.c, ⟨r, 0⟩ * x.d⟩
+
+/-- Identity and the three Pauli matrices. -/
+def eye : M2 := ⟨⟨1, 0⟩, ⟨0, 0⟩, ⟨0, 0⟩, ⟨1, 0⟩⟩
+def sx : M2 := ⟨⟨0, 0⟩, ⟨1, 0⟩, ⟨1, 0⟩, ⟨0, 0⟩⟩
+def sy : M2 := ⟨⟨0, 0⟩, ⟨0, -1⟩, ⟨0, 1⟩, ⟨0, 0⟩⟩
+def sz : M2 := ⟨⟨1, 0⟩, ⟨0, 0⟩, ⟨0, 0⟩, ⟨-1, 0⟩⟩
+def zero2 : M2 := ⟨⟨0, 0⟩, ⟨0, 0⟩, ⟨0, 0⟩, ⟨0, 0⟩⟩
+
+/-- The speed along direction (c, s) of the plane. -/
+def dirv (c s : Rat) : M2 := sc c sx + sc s sy
+
+/-- No grid: along every direction of the plane (any point of the circle c² + s² = 1, not only the grid's axes), the
+speed squares to 1: a measured speed is always ±1, light speed. -/
+theorem speed_one_every_way (c s : Rat) (h : c * c + s * s = 1) : dirv c s * dirv c s = eye := by
+  simp only [dirv, sc, sx, sy, eye]; ext <;> simp <;> grind
+
+/-- And light speed in every direction forces it: if speeds A, B along two axes and along the 3-4-5 diagonal all
+square to 1, then A and B anticommute, so the speed along every direction squares to 1 (the Clifford relation). -/
+theorem expand_sq (c s : Rat) (A B : M2) :
+    (sc c A + sc s B) * (sc c A + sc s B) = sc (c * c) (A * A) + sc (s * s) (B * B) + sc (c * s) (A * B + B * A) := by
+  simp only [sc]; ext <;> simp <;> grind
+
+theorem every_way_forces (A B : M2) (hA : A * A = eye) (hB : B * B = eye)
+    (hd : (sc (3/5) A + sc (4/5) B) * (sc (3/5) A + sc (4/5) B) = eye) : A * B + B * A = zero2 := by
+  rw [expand_sq, hA, hB] at hd
+  generalize A * B + B * A = S at hd ⊢
+  have e1 := congrArg (fun x => x.a.re) hd; have e2 := congrArg (fun x => x.a.im) hd
+  have e3 := congrArg (fun x => x.b.re) hd; have e4 := congrArg (fun x => x.b.im) hd
+  have e5 := congrArg (fun x => x.c.re) hd; have e6 := congrArg (fun x => x.c.im) hd
+  have e7 := congrArg (fun x => x.d.re) hd; have e8 := congrArg (fun x => x.d.im) hd
+  simp [sc, eye] at e1 e2 e3 e4 e5 e6 e7 e8
+  ext <;> simp [zero2] <;> grind
+
+/-- The mass shell with no grid: speed parts p, q in the plane and mass m, H = p·σx + q·σy + m·σz squares to
+(p² + q² + m²)·1. -/
+theorem mass_shell_plane (p q m : Rat) :
+    (sc p sx + sc q sy + sc m sz) * (sc p sx + sc q sy + sc m sz) = sc (p * p + q * q + m * m) eye := by
+  simp only [sc, sx, sy, sz, eye]; ext <;> simp <;> grind
+
+/-- A mass that turns hyperbolically (a mass term squaring to −1) gives p² + q² − m² instead: no mass gap, the real
+turn's miss again. -/
+theorem hyper_mass_no_gap (p q m : Rat) :
+    let T : M2 := ⟨⟨0, 1⟩, ⟨0, 0⟩, ⟨0, 0⟩, ⟨0, -1⟩⟩
+    (sc p sx + sc q sy + sc m T) * (sc p sx + sc q sy + sc m T) = sc (p * p + q * q - m * m) eye := by
+  intro T; simp only [T, sc, sx, sy, eye]; ext <;> simp <;> grind
+
+/-- Mass turns the speed off the line: σz·σx − σx·σz = 2i·σy. On a line only σx exists, so the turn into σy shows as
+the speed flipping: the zigzag is the line's shadow of a turn in the plane. -/
+theorem mass_turns_speed : sz * sx - sx * sz = ⟨⟨0, 0⟩, ⟨2, 0⟩, ⟨-2, 0⟩, ⟨0, 0⟩⟩ := by
+  simp only [sz, sx]; ext <;> simp <;> grind
+
+/-- A turn by mass: U = c − i·s·σz and its undo V = c + i·s·σz (c² + s² = 1). -/
+def turnU (c s : Rat) : M2 := ⟨⟨c, -s⟩, ⟨0, 0⟩, ⟨0, 0⟩, ⟨c, s⟩⟩
+def turnV (c s : Rat) : M2 := ⟨⟨c, s⟩, ⟨0, 0⟩, ⟨0, 0⟩, ⟨c, -s⟩⟩
+
+/-- The turn mass makes is a circle in the plane: U carries the speed along x to (c² − s²)·σx + 2cs·σy, the speed
+along the direction turned by the double angle, still light speed (that direction is on the circle). -/
+theorem mass_turn_is_circle (c s : Rat) (h : c * c + s * s = 1) :
+    turnU c s * turnV c s = eye ∧ turnU c s * sx * turnV c s = dirv (c * c - s * s) (2 * c * s) ∧
+      (c * c - s * s) * (c * c - s * s) + (2 * c * s) * (2 * c * s) = 1 := by
+  refine ⟨?_, ?_, ?_⟩
+  · simp only [turnU, turnV, eye]; ext <;> simp <;> grind
+  · simp only [turnU, turnV, sx, dirv, sc, sy]; ext <;> simp <;> grind
+  · have : (c * c - s * s) * (c * c - s * s) + (2 * c * s) * (2 * c * s) = (c * c + s * s) * (c * c + s * s) := by
+      grind
+    rw [this, h]; simp
+
+/-- In three directions of space with a mass, two components are not enough: anything that anticommutes with all
+three of σx, σy, σz is zero, so a mass term needs a bigger matrix (Dirac's four components). -/
+theorem plane_is_full (B : M2) (hx : B * sx + sx * B = zero2) (hy : B * sy + sy * B = zero2)
+    (hz : B * sz + sz * B = zero2) : B = zero2 := by
+  have hxare := congrArg (fun x => x.a.re) hx
+  have hxaim := congrArg (fun x => x.a.im) hx
+  have hxbre := congrArg (fun x => x.b.re) hx
+  have hxbim := congrArg (fun x => x.b.im) hx
+  have hxcre := congrArg (fun x => x.c.re) hx
+  have hxcim := congrArg (fun x => x.c.im) hx
+  have hxdre := congrArg (fun x => x.d.re) hx
+  have hxdim := congrArg (fun x => x.d.im) hx
+  have hyare := congrArg (fun x => x.a.re) hy
+  have hyaim := congrArg (fun x => x.a.im) hy
+  have hybre := congrArg (fun x => x.b.re) hy
+  have hybim := congrArg (fun x => x.b.im) hy
+  have hycre := congrArg (fun x => x.c.re) hy
+  have hycim := congrArg (fun x => x.c.im) hy
+  have hydre := congrArg (fun x => x.d.re) hy
+  have hydim := congrArg (fun x => x.d.im) hy
+  have hzare := congrArg (fun x => x.a.re) hz
+  have hzaim := congrArg (fun x => x.a.im) hz
+  have hzbre := congrArg (fun x => x.b.re) hz
+  have hzbim := congrArg (fun x => x.b.im) hz
+  have hzcre := congrArg (fun x => x.c.re) hz
+  have hzcim := congrArg (fun x => x.c.im) hz
+  have hzdre := congrArg (fun x => x.d.re) hz
+  have hzdim := congrArg (fun x => x.d.im) hz
+  simp [sx, sy, sz, zero2] at hxare hxaim hxbre hxbim hxcre hxcim hxdre hxdim hyare hyaim hybre hybim hycre hycim hydre hydim hzare hzaim hzbre hzbim hzcre hzcim hzdre hzdim
+  ext <;> simp [zero2] <;> grind
 
 end Zigzag
 

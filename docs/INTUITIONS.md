@@ -61,6 +61,11 @@ the idea was already in print, so that nobody reads a match with the literature 
   per tick, a Pythagorean zigzag (3, 4i, 5) has mass in whole numbers, but runs back only with roots: an arrow (Lean).
   Is the growth only units? (07:01): yes at each tick, the log's own scaling by 5 = composing each value with itself 5
   times; undoing it needs fifth roots, so the units drift one way (Lean).
+  07:17-07:20 "Why is is zig zagging? Is there a rectilinear grid being assumed?", "Check it without a grid",
+  "Zigzag seems wrong to me": he was right that the zigzag came from the line. In open space the speed is light speed
+  in every direction and the mass turn is forced to be a circle; the zigzag is its shadow on a line (Lean). Random
+  cells: hops just under light speed, turns at every angle in 2+1 (numbers). Known math (Dirac, Breit,
+  zitterbewegung), reframed.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 
