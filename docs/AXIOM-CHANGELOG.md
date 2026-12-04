@@ -35,7 +35,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   forced fits.
 - **Pages and claims:** AXIOMS.md (words, axiom 5 and 6 entries, assumptions line, open questions), docs/axioms
   picture (the axiom-5 box removed, axiom 6's box says ticks included), 6.2.9.3.1.1 two entries; C113.
-- **Commit:** *unconfirmed* (this push).
+- **Commit:** 6f675d06.
 
 ### 2026-12-04 21:40 · core results sorted into headings and corollaries; one story in section 2
 
