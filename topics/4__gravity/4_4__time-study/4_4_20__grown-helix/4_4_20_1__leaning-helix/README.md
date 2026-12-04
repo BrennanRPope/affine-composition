@@ -101,7 +101,8 @@ every direction of space and the wave rule with a mass gap. One plane alone can'
 
 **Two copies is forced in size, and by known math in form** (finding 17). One, two or three real parts can't carry a
 mass turn with light speed every way (Lean), so four, two planes, is the smallest. Known algebra then says every
-working system is that four-part block, relabeled, or several copies of it.
+working system is that four-part block, relabeled, or several copies of it. On Dec 4 this became 4.4.20's mass rule
+(Brennan: "Swap it"), the old one kept there as a miss.
 
 ## What was found
 
@@ -275,8 +276,8 @@ working system is that four-part block, relabeled, or several copies of it.
       (circular) show up together again, as in finding 6.
     - **The price, kept:** the new rule in lift form is L(t+1)·L(t−1) = (L(i−1)·L(i+1))^cos θ, a power the operation
       doesn't build by composing (it gives whole-number powers), and its entries are complex. So the gap closes for a
-      changed log, not for the old one, and the changed log steps outside what the operation alone writes. Whether to
-      swap 4.4.20's mass rule for this one is open.
+      changed log, not for the old one, and the changed log steps outside what the operation alone writes. 4.4.20 did not
+      take this rule: on Dec 4 it took finding 16's smooth four-part rule instead (Brennan, 14:52: "Swap it").
 12. **Whole-number powers only** (asked on, 06:55; section J, in `Zigzag`).
     - **No growth: no mass.** With whole-number weights the circle's turn has cos θ = ±1 or 0 (`whole_circle_turns`):
       a zigzag that never turns (massless, the old massless log) or one that turns every tick and so never travels
@@ -378,8 +379,8 @@ working system is that four-part block, relabeled, or several copies of it.
       (`one_plane_too_small`), so the second copy is needed, as finding 14's `plane_is_full` said for complex 2 × 2.
     - **What it uses:** the same as finding 15 (axiom 6's flagged reading, the undo applied to every value) and the
       join of two copies. Not shown: that the join is forced (only that it works and that one copy fails), charge or a
-      second kind of i, and anything about how the log would carry four parts. Whether the log should run on this rule
-      is still the open swap question.
+      second kind of i, and anything about how the log would carry four parts. Dec 4: 4.4.20's log now runs on this rule
+      (Brennan, 14:52: "Swap it"); writing it cell by cell is 4.4.20's open item 7.
 17. **Is the join forced?** (Brennan, 13:35: "Check it"; section O, in `Zigzag`).
     - **In size, yes (Lean).** A mass turn has to square to −1. On one real part nothing does (`no_turn_one`); on three,
       the determinant of a square is a square (`det_sq`), never −1 (`no_turn_three`). On two, one plane, nothing

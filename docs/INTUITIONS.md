@@ -72,6 +72,9 @@ the idea was already in print, so that nobody reads a match with the literature 
   rule with a mass gap; one plane is too small (Lean). Known math (Majorana form of Dirac), reached from turns.
   13:35 "Check it" (is two copies forced?): in size yes, one to three real parts can't hold a mass turn (Lean); in form
   yes by known algebra (one block up to relabeling, bigger ones are copies), not in Lean.
+  14:52 "Swap it": 4.4.20's log takes the built four-part rule as its mass rule; the old rule (one more power of the
+  cell's own entry) stays there as a kept miss. No core result changed (the massless rule, C28, is untouched). Open:
+  writing the four-part rule cell by cell and checking it still reads back.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 

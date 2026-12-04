@@ -15,6 +15,9 @@ rationals and integers mod a prime; about half a second). Numbers in [`results.j
 **Dec 1, 2026:** the operation-level pieces are now proved in Lean, in
 [`Lean_4_4_20__GrownHelix.lean`](../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_20__GrownHelix.lean) (11 theorems; claims C27 and C28 in
 [CLAIMS.md](../../../../docs/CLAIMS.md)). See [Round 2: proving it](#round-2-proving-it-in-lean-dec-1).
+**Dec 4, 2026:** the mass rule is swapped for the built four-part rule (Brennan, 14:52: "Swap it"); see
+[the swap](#the-swap-dec-4-a-mass-rule-that-keeps-the-writer-at-light-speed). The massless rule, the core result
+(C28), is unchanged.
 
 ## The result first
 
@@ -50,8 +53,11 @@ but the cone it gives opens to the past as well as the future, and the grid it i
    and rescaling carries any c onto any other.
 9. **A log that writes itself is a light cone (H10 to H12).** Each new row is the operation composition of neighbours with the
    undo of the row before. It reads back exactly from any two rows; a change spreads exactly one cell per tick, both ways in
-   time; and without mass it is the wave equation, all content moving at the write speed. A mass term keeps the front at
-   the write speed and lets things move slower inside.
+   time; and without mass it is the wave equation, all content moving at the write speed. **Mass (swapped Dec 4):** the
+   log's mass rule is now the one built from the operation's turns and their undo
+   ([4.4.20.1](4_4_20_1__leaning-helix/README.md), findings 15 to 17): every piece of the writer moves at light speed in
+   every direction of space, and mass is how it turns, with no grid. The old rule (one more power of the cell's own
+   entry) is kept below as a miss: it let the writer fall behind its own front.
 
 ## How it came up
 
@@ -254,6 +260,11 @@ literally.
 
 ### Try 10: slower things, and the two catches (H12)
 
+> **Kept miss (Dec 4).** This mass rule is no longer the page's. It keeps the front at the write speed but lets the
+> writer fall behind it, and no reweighting of it on a grid fixes that without a power the operation doesn't build
+> ([4.4.20.1](4_4_20_1__leaning-helix/README.md), findings 11 and 12). It is replaced by the built rule in
+> [the swap](#the-swap-dec-4-a-mass-rule-that-keeps-the-writer-at-light-speed). The catches below still hold.
+
 Real things move slower than light. Add a mass term: one more law power of the cell's own entry (in logarithms, the grid
 Klein–Gordon equation). The rule stays reversible and the front still moves at exactly one cell per tick. But inside the
 cone the picture changes: without mass a one-cell change leaves a flat plateau (the same ratio, 2, on every cell it
@@ -271,6 +282,27 @@ Two catches, kept as bounds:
   speed composition (try 8). The two agree on the cone and disagree on whether there is a preferred frame. Causal set
   theory meets exactly this: a regular lattice breaks Lorentz invariance, and a random sprinkling of points restores it
   (Bombelli, Lee, Meyer and Sorkin 1987; Dowker, Henson and Sorkin 2004).
+
+### The swap (Dec 4): a mass rule that keeps the writer at light speed
+
+Brennan, 14:52: "Swap it". The question from [4.4.20.1](4_4_20_1__leaning-helix/README.md) was whether the writer of the
+log can stay at light speed when it has mass. Try 10's rule says no. The rule now used says yes:
+
+- **The rule.** A value has four real parts, two copies of the plane joined. Three speed flips, each an undo followed
+  by a turn, and one mass turn, two flips in a row, make a first-order rule G whose square is
+  ∂ₜ² = ∂ₓ² + ∂ᵧ² + ∂_z² − m², the wave rule with a mass gap (`LeaningHelix.Zigzag.space_wave`). In the plane it is
+  the two-part version (`built_wave`).
+- **Why it fixes the miss.** Along every direction of space a speed flip done twice is nothing
+  (`space_flip_twice`), so every measured speed of the writer is light speed, with no grid; mass makes the parts
+  circle (`space_mass_twice`), and on a line that circle shows as the zigzag. Slower motion is the average of
+  light-speed pieces turning, not pieces that lag.
+- **Forced, not chosen.** Four real parts is the smallest count that works (Lean), and by known algebra every working
+  system is this one relabeled or copies of it (finding 17).
+- **What it costs.** It rests on axiom 6's flagged reading (turns are complex multiplication) and applies the undo to
+  every value as a mirror. It is a rule in smooth space. How the log writes four parts cell by cell, and whether that
+  written log keeps reading back from two rows as C28 does, is not shown: open item 7.
+- **Known.** This is the real (Majorana) form of Dirac's equation, whose signals also never pass light speed; what is
+  ours is building it from the operation's turns and undo.
 
 ### What causal set theory already says
 
@@ -327,7 +359,8 @@ is what only the log remembers (try 6). The bit is not the wall, not the sign of
 (try 5). It is the same bit as the light cone's future half and as a one-carrier second law (try 7).
 
 **Question 2.** Reading the wall as a limit on writes holds up, and more: with the operation's undo, a self-writing log is the
-wave equation, so its light runs at exactly the write speed (try 9) and massive things run slower (try 10). The operation fixes
+wave equation, so its light runs at exactly the write speed (try 9) and massive things run slower, built from
+light-speed pieces that turn (the swap; try 10's rule, kept as a miss, let them lag). The operation fixes
 that the limit exists and is the same for every observer (try 8). It does not fix c's value (units), and the self-writing
 grid needs the operation's speed composition to get observer independence, because the grid alone picks a frame.
 
@@ -354,6 +387,9 @@ question 2 with the arrow added: append rows only at the top and see what change
 6. **The coil count and quantum phase.** Whole coils are what the snapshot drops (try 6); the spin lift keeps one bit of
    them. Whether that bit is the same thing as the half turn of [4.4.17](../4_4_17__four-or-two/) and the time helix's
    winding states is untried.
+7. **Writing the built mass rule as a log** (since the Dec 4 swap). The four-part rule is proved in smooth space. Writing
+   it one row per tick, on a grid or a sprinkle, and checking that the record still reads back from two rows and keeps
+   its front at the write speed is untried.
 
 ## Assumptions
 
@@ -365,8 +401,10 @@ question 2 with the arrow added: append rows only at the top and see what change
 - **Semigroups.** H3's claim covers half-plane rules on the cylinder, checked for 70 angles; the general statement (closed
   subsemigroups of a compact group are groups) is quoted, not proved here. H4 is exact on random Gaussian rationals.
 - **The self-writing log.** A ring of 241 cells, integers mod the prime 1,000,003 standing in for nonzero lifts so every
-  step is exact; the rule uses two rows (a second-order rule), chosen so that the operation's undo makes it reversible. The mass
-  term is one integer law power. "Speed" means cells per tick; the cell size and tick are units.
+  step is exact; the rule uses two rows (a second-order rule), chosen so that the operation's undo makes it reversible. Try
+  10's mass term (kept as a miss) is one integer law power. The page's mass rule since Dec 4 is the built four-part
+  rule, which assumes axiom 6's flagged reading, the undo applied to every value as a mirror, and smooth space (proved
+  in Lean on rationals in 4.4.20.1). "Speed" means cells per tick; the cell size and tick are units.
 - **Speeds.** The s rung's composition is taken from 0.4.4 D4; s = 1/9 and 1/4 are examples.
 - **What is checked how.** H1 to H12 are exact checks on chosen examples, except the turn/climb ratio in H2 and the
   irrational and q-fold turns in H3 (floating point, 10⁻¹²). Round 2 proves H1, H3 (rational turns only) and the
@@ -390,6 +428,7 @@ question 2 with the arrow added: append rows only at the top and see what change
 | The leapfrog wave equation at Courant number 1 is exact (d'Alembert); its multiplicative form is the operation's reversible write rule | known numerics (Courant, Friedrichs and Lewy 1928); the operation reading is new framing | — |
 | A grown order with the light cone as its structure, arrow put in by hand; lattice breaks Lorentz invariance, sprinkling keeps it; order fixes geometry up to scale | known | Bombelli et al. 1987; Rideout and Sorkin 2000; Dowker, Henson and Sorkin 2004; Hawking, King and McCarthy 1976; Malament 1977 |
 | Undo respects the operation; reversed logs of undos; closed sets of rational turns hold their undos; the self-writing log is its own mirror, has a cone, and is solved by f(i − t) ∘ g(i + t) | known math, **proved in Lean** here (claims C27, C28) | Lean_4_4_20__GrownHelix.lean |
+| The writer stays at light speed with mass: four real parts, three flips and a mass turn give the wave rule with a gap (the swap) | known (Majorana form of Dirac's equation; Clifford algebra Cl(3,1) ≅ M₄(ℝ)); built from the operation's turns and undo here, **proved in Lean** | 4.4.20.1, `space_wave` |
 | The cone bound needs no law at all, only locality | known (Lieb and Robinson 1972), proved here for every local rule of this shape | `light_cone` |
 | The arrow is one bit on the climb (same as the cone's future half); light is the self-writing log's write speed | **open readings**, Brennan's questions and framing, Nov 30 | tally row U30 |
 
