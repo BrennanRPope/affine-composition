@@ -72,6 +72,11 @@ log leaves content behind the front, so "the writer never falls behind" holds on
 that always moves at light speed and turns back and forth (Feynman's checkerboard). That reading fits everything
 (its lift is the ratio of its right and left times, its clock is their product), but the operation doesn't force it.
 
+**Closing that gap meant changing the mass rule** (finding 11). The log's old mass rule can never be a light-speed
+zigzag: its mass term is a step that stays put. A rule that weights the two neighbours by cos θ instead is exactly a
+zigzag, and it needs the zigzag to turn by the circle's turn (cos θ, i·sin θ); with a real turn there is no ordinary
+mass.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -227,6 +232,25 @@ that always moves at light speed and turns back and forth (Feynman's checkerboar
       checkerboard's grid equation weights the neighbours by the chance of not turning, while the log subtracts the
       cell's own entry, so they are two grid versions of the same wave equation that agree only without mass. Closing
       that gap (or finding a log rule that is a checkerboard exactly) is what would turn the reading into a proof.
+11. **Closing the gap** (asked on, 06:50; section I, `Zigzag`).
+    - **The old mass rule can't be a zigzag.** Every channel of a light-speed zigzag (keep direction with weight a,
+      turn with weight b, one cell per tick) obeys "next entry plus the entry two rows back equals a times the two
+      neighbours" exactly when a² − b² = 1 (`channel_rule`, `channel_rule_left`). Any rule of that shape keeps a
+      change on the light-speed lattice, one parity of cells per row (`parity`). The log's mass rule breaks that parity
+      two rows on (`log_mass_not_zigzag`), because its mass term feeds a cell from itself in the same row: a step that
+      stays put, slower than light. So no zigzag, however it turns, reproduces it.
+    - **A mass rule that is exactly a zigzag.** Replace "subtract μ times the cell's own entry" with "weight the two
+      neighbours by a": ℓ(t+1) + ℓ(t−1) = a·(ℓ(i−1) + ℓ(i+1)). It is time-reversible like the log, its front still
+      moves one cell per tick, and every channel of a zigzag obeys it, so on it "the writer never falls behind" holds:
+      every piece moves at light speed and the mass is how often it turns back.
+    - **The turn has to be the circle's.** The condition a² − b² = 1 with a = cos θ and b = i·sin θ is cos² + sin² = 1
+      (`circle_turn_fits`): the turn of axiom 6. With a real turn weight, a² = 1 + b² > 1 (`real_turn_grows`), so a
+      field the same everywhere grows instead of turning: no ordinary mass. The lean (hyperbolic) and the turn
+      (circular) show up together again, as in finding 6.
+    - **The price, kept:** the new rule in lift form is L(t+1)·L(t−1) = (L(i−1)·L(i+1))^cos θ, a power the operation
+      doesn't build by composing (it gives whole-number powers), and its entries are complex. So the gap closes for a
+      changed log, not for the old one, and the changed log steps outside what the operation alone writes. Whether to
+      swap 4.4.20's mass rule for this one is open.
 
 ## What it means
 
@@ -261,6 +285,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 11 works with values in the Gaussian rationals (a stand-in for complex numbers with rational parts); its
+  new mass rule uses a weight cos θ, a power the operation doesn't build.
 - Finding 10 uses the self-writing log of 4.4.20 in logarithms of the lifts, with the mass term of H12; its step 2
   reads a lift as the ratio of the log's two signal coordinates; step 3's zigzag is a reading.
 - Everything is proved in Lean on rationals or whole numbers; "a closed circle returns to its start" (finding 1) is
@@ -287,6 +313,11 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - **Known:** a light cone from a local rule (Lieb–Robinson); a particle as a zigzag at light speed whose turning rate
   is its mass (Feynman and Hibbs 1965, the checkerboard; Penrose's zig-zag picture); the two light-cone coordinates
   and the Doppler factor as their stretch (Bondi).
+- **Known:** each component of a two-state quantum walk obeys a second-order rule with the neighbours weighted by the
+  keep amplitude (discrete-time quantum walks; Meyer 1996); a real (probability) turn gives Kac's telegraph instead
+  (Kac 1974), the circle's turn gives Feynman's checkerboard.
+- **New (small, ours):** the log's mass term is a step that stays put, so the log with mass is no zigzag (parity), and
+  the reweighted log is one, needing the circle's turn.
 - **New (small, ours):** in the operation's self-writing log the front carries a change whole at exactly one cell per
   row, with or without mass, and reading lifts off the log's two signal directions makes that front the wall; the
   wall as the one lift the space–time swap leaves alone.
@@ -314,6 +345,10 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - C. Møller, "On the definition of the centre of gravity of an arbitrary closed system in the theory of relativity",
   Communications of the Dublin Institute for Advanced Studies A5 (1949).
 - L. H. Thomas, "The motion of the spinning electron", Nature 117 (1926) 514.
+- D. A. Meyer, "From quantum cellular automata to quantum lattice gases", Journal of Statistical Physics 85 (1996)
+  551–574.
+- M. Kac, "A stochastic model related to the telegrapher's equation", Rocky Mountain Journal of Mathematics 4 (1974)
+  497–509.
 - R. P. Feynman and A. R. Hibbs, *Quantum Mechanics and Path Integrals*, McGraw-Hill (1965), problem 2-6.
 - R. Penrose, *The Road to Reality*, Jonathan Cape (2004), section 25.2.
 - D. Finkelstein and J. Rubinstein, "Connection between spin, statistics, and kinks", Journal of Mathematical Physics

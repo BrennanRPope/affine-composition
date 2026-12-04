@@ -54,6 +54,9 @@ the idea was already in print, so that nobody reads a match with the literature 
   the wall's light speed once lifts are read off the log's two signal directions (Lean). Nothing gets ahead of it,
   but with mass the log leaves content behind the front, so the writer stays on the front only as a light-speed
   zigzag (Feynman's checkerboard): consistent, not forced. Missing: a proof that the log's mass rule is such a zigzag.
+  Closing it (06:50): the old mass rule can never be a zigzag (its mass term stays put; parity, Lean); a rule weighting
+  the neighbours by cos θ is exactly one, if the zigzag turns by the circle's turn (a real turn gives no ordinary mass,
+  Lean). Price: that rule needs a power the operation doesn't build and complex entries.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 

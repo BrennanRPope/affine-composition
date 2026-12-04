@@ -56,6 +56,12 @@
      space and time is s ↦ −s on lifts, and only the wall is left alone. Step 3 as a zigzag, `zigzag_speed`,
      `zigzag_clock`: a writer moving only at light speed, R rows right and L left, has lift R/L, mean speed
      (R − L)/(R + L) and clock rate squared 4RL/(R + L)².
+  I. `Zigzag`: closing the gap. `channel_rule`, `channel_rule_left`: each channel of a light-speed zigzag (keep weight
+     a, turn weight b, values in the Gaussian rationals) obeys next + two-back = a·(both neighbours) exactly when
+     a² − b² = 1, with no same-cell term. `circle_turn_fits`: the circle's turn (a = cos, b = i·sin) meets it.
+     `real_turn_grows`: a real turn weight forces a² > 1, so a uniform field grows instead of turning (no ordinary
+     mass). `parity`: any rule of that shape keeps a change on the light-speed lattice. `log_mass_not_zigzag`: the
+     log's mass rule breaks that parity, so it is not a light-speed zigzag in any form.
 -/
 namespace LeaningHelix
 
@@ -567,5 +573,116 @@ theorem zigzag_clock (R L : Rat) (h : R + L ≠ 0) :
   grind
 
 end Front
+
+/-! ## I. A mass rule that is exactly a light-speed zigzag -/
+
+namespace Zigzag
+
+/-- Gaussian rationals, enough for a complex turn weight. -/
+@[ext] structure GQ where
+  re : Rat
+  im : Rat
+
+instance : Add GQ := ⟨fun x y => ⟨x.re + y.re, x.im + y.im⟩⟩
+instance : Sub GQ := ⟨fun x y => ⟨x.re - y.re, x.im - y.im⟩⟩
+instance : Mul GQ := ⟨fun x y => ⟨x.re * y.re - x.im * y.im, x.re * y.im + x.im * y.re⟩⟩
+instance : Zero GQ := ⟨⟨0, 0⟩⟩
+instance : One GQ := ⟨⟨1, 0⟩⟩
+
+@[simp] theorem add_re (x y : GQ) : (x + y).re = x.re + y.re := rfl
+@[simp] theorem add_im (x y : GQ) : (x + y).im = x.im + y.im := rfl
+@[simp] theorem sub_re (x y : GQ) : (x - y).re = x.re - y.re := rfl
+@[simp] theorem sub_im (x y : GQ) : (x - y).im = x.im - y.im := rfl
+@[simp] theorem mul_re (x y : GQ) : (x * y).re = x.re * y.re - x.im * y.im := rfl
+@[simp] theorem mul_im (x y : GQ) : (x * y).im = x.re * y.im + x.im * y.re := rfl
+@[simp] theorem zero_re : (0 : GQ).re = 0 := rfl
+@[simp] theorem zero_im : (0 : GQ).im = 0 := rfl
+@[simp] theorem one_re : (1 : GQ).re = 1 := rfl
+@[simp] theorem one_im : (1 : GQ).im = 0 := rfl
+
+/-- A light-speed zigzag: every tick each piece hops one cell, right-movers from the left, left-movers from the right,
+keeping their direction with weight `a` or turning with weight `b`. -/
+def Walks (a b : GQ) (R L : Nat → Int → GQ) : Prop :=
+  ∀ n i, R (n + 1) i = a * R n (i - 1) + b * L n (i - 1) ∧ L (n + 1) i = b * R n (i + 1) + a * L n (i + 1)
+
+/-- Each channel of the zigzag obeys one second-order rule: the next entry plus the one two rows back is `a` times the
+two neighbours, exactly when a² − b² = 1 (no same-cell term: nothing stays put). -/
+theorem channel_rule (a b : GQ) (R L : Nat → Int → GQ) (hw : Walks a b R L) (h : a * a - b * b = 1) (n : Nat) (i : Int) :
+    R (n + 2) i + R n i = a * (R (n + 1) (i - 1) + R (n + 1) (i + 1)) := by
+  obtain ⟨r2, _⟩ := hw (n + 1) i
+  obtain ⟨_, l1⟩ := hw n (i - 1)
+  obtain ⟨r1, _⟩ := hw n (i + 1)
+  have e1 : i - 1 + 1 = i := by omega
+  have e2 : i + 1 - 1 = i := by omega
+  rw [e1] at l1; rw [e2] at r1
+  rw [r2, l1, r1]
+  have hr := congrArg GQ.re h; have hi := congrArg GQ.im h
+  simp at hr hi
+  ext <;> simp <;> grind
+
+/-- And the same for the left-movers. -/
+theorem channel_rule_left (a b : GQ) (R L : Nat → Int → GQ) (hw : Walks a b R L) (h : a * a - b * b = 1) (n : Nat) (i : Int) :
+    L (n + 2) i + L n i = a * (L (n + 1) (i - 1) + L (n + 1) (i + 1)) := by
+  obtain ⟨_, l2⟩ := hw (n + 1) i
+  obtain ⟨_, l1⟩ := hw n (i - 1)
+  obtain ⟨r1, _⟩ := hw n (i + 1)
+  have e1 : i - 1 + 1 = i := by omega
+  have e2 : i + 1 - 1 = i := by omega
+  rw [e1] at l1; rw [e2] at r1
+  rw [l2, l1, r1]
+  have hr := congrArg GQ.re h; have hi := congrArg GQ.im h
+  simp at hr hi
+  ext <;> simp <;> grind
+
+/-- With the circle's turn, a = cos, b = i·sin, the condition a² − b² = 1 is cos² + sin² = 1. -/
+theorem circle_turn_fits (c s : Rat) (h : c * c + s * s = 1) :
+    (⟨c, 0⟩ : GQ) * ⟨c, 0⟩ - (⟨0, s⟩ : GQ) * ⟨0, s⟩ = 1 := by
+  ext <;> simp <;> grind
+
+/-- With a real turn weight the keep weight is at least 1 (a² = 1 + b²): a field the same everywhere grows instead
+of turning, so a real zigzag gives no ordinary mass. -/
+theorem real_turn_grows (a b : Rat) (h : a * a - b * b = 1) (hb : b ≠ 0) : 1 < a * a := by
+  have : 0 < b * b := by
+    rcases @Rat.le_total 0 b with h' | h'
+    · have hp : 0 < b := by grind
+      exact Rat.mul_pos hp hp
+    · have hp : 0 < -b := by grind
+      have := Rat.mul_pos hp hp; grind
+  grind
+
+/-- Parity: in any rule that builds a cell from its two neighbours one row back and itself two rows back (the shape of
+the zigzag's channel rule), a change started at row 1, cell 0, never reaches a cell an odd step away from the
+light-speed lattice: at row n + 1 it is zero wherever n + i is odd. -/
+def run {α : Type} (F : α → α → α → α) (r0 r1 : Int → α) : Nat → Int → α
+  | 0, i => r0 i
+  | 1, i => r1 i
+  | n + 2, i => F (run F r0 r1 (n + 1) (i - 1)) (run F r0 r1 (n + 1) (i + 1)) (run F r0 r1 n i)
+
+theorem parity {α : Type} (F : α → α → α → α) (z : α) (hF : F z z z = z) (r1 : Int → α)
+    (hr1 : ∀ i, i ≠ 0 → r1 i = z) :
+    ∀ n : Nat, ∀ i : Int, (n + i) % 2 = 1 → run F (fun _ => z) r1 (n + 1) i = z ∧ run F (fun _ => z) r1 n (i + 1) = z
+  | 0, i, h => by
+    refine ⟨hr1 i (by omega), rfl⟩
+  | n + 1, i, h => by
+    have a := (parity F z hF r1 hr1 n (i - 1) (by omega)).1
+    have b := (parity F z hF r1 hr1 n (i + 1) (by omega)).1
+    have c := (parity F z hF r1 hr1 n (i - 1) (by omega)).2
+    have e : i - 1 + 1 = i := by omega
+    rw [e] at c
+    refine ⟨?_, ?_⟩
+    · show F (run F (fun _ => z) r1 (n + 1) (i - 1)) (run F (fun _ => z) r1 (n + 1) (i + 1)) (run F (fun _ => z) r1 n i) = z
+      rw [a, b, c, hF]
+    · show run F (fun _ => z) r1 (n + 1) (i + 1) = z
+      exact b
+
+/-- The log's mass rule is no rule of the zigzag's shape: any such rule leaves row 2, cell 0 empty after a change at
+row 1, cell 0, while the log with mass puts −μ d there. Its mass term is a step that stays put. -/
+theorem log_mass_not_zigzag (μ d : Int) (h : μ * d ≠ 0) (F : Int → Int → Int → Int) (hF : F 0 0 0 = 0) :
+    run F (fun _ => 0) (Front.bump d) 2 0 ≠ Front.lg μ (fun _ => 0) (Front.bump d) 2 0 := by
+  have p := (parity F 0 hF (Front.bump d) (fun i hi => by simp [Front.bump, hi]) 1 0 (by decide)).1
+  rw [p, Front.mass_stays_behind]
+  intro e; apply h; omega
+
+end Zigzag
 
 end LeaningHelix
