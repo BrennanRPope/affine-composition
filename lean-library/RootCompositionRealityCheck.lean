@@ -24,6 +24,68 @@ namespace RootCompositionCheck
 
 open RealityCheck
 
+/-! ## The model: the pieces Root Composition hands over
+
+Only what the axioms build is handed over. Constants: c = 1 (one cell per tick, C53; c's value is units, C114); the
+theory fixes no ħ or k_B, so they are set to 1 as units only and no goal here leans on them. Kinematics: a velocity is
+named by its Doppler factor D ≥ 0, the element of the operation's dial whose lift is D² (C114), so D = 1 is rest and
+D = 0 is the wall, light. Composing velocities multiplies Doppler factors, which is the operation
+(`LeaningHelix.Doppler.compose_is_operation`). Displacements, influences and histories are not handed over yet: they
+are `Empty` or `False`, so L2, L3, L4 and L6 stay unprovable rather than trivially true. -/
+
+/-- A velocity, named by its Doppler factor D ≥ 0. -/
+structure Vel where
+  D : Rat
+  nonneg : 0 ≤ D
+
+def consts : Constants ratScalars := { c := 1, hbar := 1, kB := 1 }
+
+def kin : Kinematics ratScalars where
+  Vel := Vel
+  add u v := ⟨u.D * v.D, Rat.mul_nonneg u.nonneg v.nonneg⟩
+  speed v := LeaningHelix.Doppler.speed v.D
+  clockRate v := LeaningHelix.Doppler.rate v.D
+  Disp := Empty
+  dadd d _ := d
+  smul _ d := d
+  time d := nomatch d
+  dist d := nomatch d
+  interval d := nomatch d
+  influences _ := False
+  boost _ d := d
+  History := Empty
+  allowed _ := False
+  boostHistory _ h := h
+
+def model : Model := { consts := some consts, kin := some kin }
+
+/-- L1: light has one speed, slower speeds exist, and composing keeps light at light and slow below it. -/
+theorem l1 : Statement .L1 model := by
+  show Goals.L1 consts kin
+  refine ⟨show (0:Rat) < 1 by grind, ⟨⟨0, by grind⟩, ?_⟩, ⟨⟨2, by grind⟩, ?_⟩, ?_, ?_⟩
+  · exact (LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl
+  · exact ⟨LeaningHelix.Doppler.speed_pos 2 (by grind),
+      (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)⟩
+  · intro u v _ hv
+    have hv0 : v.D = 0 := (LeaningHelix.Doppler.light_iff_wall v.D v.nonneg).mp hv
+    show LeaningHelix.Doppler.speed (u.D * v.D) = 1
+    rw [hv0, Rat.mul_zero]
+    exact (LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl
+  · intro u v hu hv
+    have hu0 := (LeaningHelix.Doppler.below_iff u.D u.nonneg).mp hu
+    have hv0 := (LeaningHelix.Doppler.below_iff v.D v.nonneg).mp hv
+    exact (LeaningHelix.Doppler.below_iff (u.D * v.D) (Rat.mul_nonneg u.nonneg v.nonneg)).mpr (Rat.mul_pos hu0 hv0)
+
+/-- L5: a clock moving below light ticks at a positive rate r with r²c² = c² − v². -/
+theorem l5 : Statement .L5 model := by
+  show Goals.L5 consts kin
+  intro v hv
+  have hv0 := (LeaningHelix.Doppler.below_iff v.D v.nonneg).mp hv
+  refine ⟨LeaningHelix.Doppler.rate_pos v.D hv0, ?_⟩
+  show LeaningHelix.Doppler.rate v.D * LeaningHelix.Doppler.rate v.D * (1 * 1) =
+    1 * 1 - LeaningHelix.Doppler.speed v.D * LeaningHelix.Doppler.speed v.D
+  rw [LeaningHelix.Doppler.rate_sq]; grind
+
 def answers : List Answer := [
   -- Matter and particles
   { id := "M1", evidence := .partly,
@@ -35,8 +97,10 @@ def answers : List Answer := [
   { id := "M4", evidence := .forcedFit,
     origin := "the quark model (Gell-Mann and Zweig, 1964)",
     note := "Turn counts are whole by construction; charge in thirds comes from three coils chosen to match (C94, forced fit)." },
-  { id := "M5", evidence := .partly, proofs := [``Whirl.two_pi_lift, ``Whirl.four_pi_lift],
-    note := "A held turn flips at one full turn and returns at two (proved), but there is no lasting particle to carry it (M1)." },
+  { id := "M5", evidence := .partly,
+    proofs := [``Whirl.two_pi_lift, ``Whirl.four_pi_lift, ``LeaningHelix.Zigzag.space_wave, ``LeaningHelix.Zigzag.one_plane_too_small],
+    origin := "Dirac (1928)",
+    note := "A held turn flips at one full turn and returns at two (proved). The light-speed writer's turning arrays, built from the operation's turns and their undo, need four real parts in full space, Dirac's four-part form (proved, Dec 4; built on flagged axiom 6's undo). There is still no lasting particle to carry it (M1)." },
   { id := "M6", evidence := .notYet, note := "Nothing yet on exclusion or bunching." },
   { id := "M7", evidence := .notYet, note := "Waits on a lasting particle (M1)." },
   { id := "M8", evidence := .partly,
@@ -83,8 +147,10 @@ def answers : List Answer := [
     note := "Comes with the Kerr solution (C80)." },
   { id := "G9", evidence := .notYet, note := "Nothing yet." },
   -- Light, the speed limit and moving frames
-  { id := "L1", evidence := .partly, proofs := [``Relativity.dop_vel, ``Relativity.landscape_walls],
-    note := "Velocity addition is the operation, and its walls are the light cone ±c (proved, a reframing). The dial that gives a finite top speed is chosen, not derived." },
+  { id := "L1", evidence := .proved,
+    proofs := [``LeaningHelix.Doppler.below_iff, ``LeaningHelix.Doppler.light_iff_wall, ``Relativity.dop_vel],
+    origin := "Einstein (1905); Bondi's k-calculus (1964)",
+    note := "Met: proved in Lean for the model this sheet hands over. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10): light is exactly at the wall, every element on its near side is slower, and composing (multiplying Doppler factors, which is the operation) keeps light at light and slow below it. c = 1 is a choice of units." },
   { id := "L2", evidence := .unproven,
     origin := "Einstein's general covariance (1915)",
     note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81)." },
@@ -92,8 +158,10 @@ def answers : List Answer := [
     note := "Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7." },
   { id := "L4", evidence := .partly, proofs := [``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],
     note := "In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same axiom-5 write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open)." },
-  { id := "L5", evidence := .partly,
-    note := "Follows from velocity addition at the chosen dial (C10), so it shares L1's gap." },
+  { id := "L5", evidence := .proved,
+    proofs := [``LeaningHelix.Doppler.rate_pos, ``LeaningHelix.Doppler.rate_sq, ``LeaningHelix.Wall.clock_stops_near_wall],
+    origin := "Einstein (1905)",
+    note := "Met: proved in Lean for the model this sheet hands over. The clock rate 2D/(D² + 1) of the leaning clock is positive below light and its square is 1 − speed² (C114)." },
   { id := "L6", evidence := .partly, proofs := [``TwistedBoosts.twist_half_angle],
     origin := "Thomas (1926)",
     note := "Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial." },
@@ -148,7 +216,9 @@ def answers : List Answer := [
   { id := "N5", evidence := .notYet, note := "Nothing yet." }
 ]
 
-def theory : Theory := { name := "Root Composition", answers := answers }
+def theory : Theory :=
+  { name := "Root Composition", answers := answers, model := model,
+    met := [⟨.L1, l1⟩, ⟨.L5, l5⟩] }
 
 end RootCompositionCheck
 

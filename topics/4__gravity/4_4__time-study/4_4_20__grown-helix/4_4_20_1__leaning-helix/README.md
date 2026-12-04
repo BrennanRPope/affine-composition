@@ -396,6 +396,14 @@ working system is that four-part block, relabeled, or several copies of it. On D
       extra kinds of particle). Proving uniqueness in core Lean would need the structure theory of these algebras,
       not attempted.
 
+- **Speeds named by the Doppler factor, for Reality Check (Lean, Dec 4).** Name a velocity by its Doppler factor
+  D ≥ 0, the element with lift D². Then everything stays rational: the speed is the size of (D² − 1)/(D² + 1), and
+  the clock rate is 2D/(D² + 1). Below light exactly when D > 0 (`Doppler.below_iff`); light exactly at the wall
+  D = 0 (`Doppler.light_iff_wall`); rate² = 1 − speed² (`Doppler.rate_sq`); and multiplying Doppler factors is the
+  operation on the elements (D² − 1)/k (`Doppler.compose_is_operation`). This is the velocity kit Root Composition
+  hands to Reality Check, where it meets light's speed limit (L1) and moving clocks (L5); see
+  [docs/REALITY-CHECK.md](../../../../../docs/REALITY-CHECK.md).
+
 ## What it means
 
 His picture holds with one correction (lean the helix, not only its circle) and one requirement (the lean must be
