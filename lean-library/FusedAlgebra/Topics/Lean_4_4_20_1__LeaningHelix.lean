@@ -94,6 +94,9 @@
      done twice is nothing. `space_mass_twice`: the mass turn done twice is −1. `space_wave`: the rule done twice is
      a² + b² + c² − m², the wave rule with mass in full space. `one_plane_too_small`: no map on one plane anticommutes
      with both flips and the quarter turn, so the second copy is needed.
+  O. In `Zigzag`, is the join forced? (Brennan, Dec 4: "Check it"). `no_turn_one`, `no_turn_three`: on one or three
+     real parts nothing squares to −1 (`det_sq`: a 3 × 3 determinant of a square is a square), so no mass turn fits an
+     odd count. With `one_plane_too_small`, four real parts, two planes, is the smallest that works.
 -/
 namespace LeaningHelix
 
@@ -1091,6 +1094,56 @@ theorem one_plane_too_small (α β : GQ)
   obtain ⟨b2r, b2i⟩ := e _ b2; obtain ⟨c1r, c1i⟩ := e _ c1; obtain ⟨c2r, c2i⟩ := e _ c2
   simp [undo, flip, quarter] at a1r a1i a2r a2i b1r b1i b2r b2i c1r c1i c2r c2i
   constructor <;> ext <;> simp <;> grind
+
+/-! ### O. Is the join forced? -/
+
+/-- A 3 × 3 rational matrix. -/
+@[ext] structure M3 where
+  a : Rat
+  b : Rat
+  c : Rat
+  d : Rat
+  e : Rat
+  f : Rat
+  g : Rat
+  h : Rat
+  i : Rat
+
+instance : Mul M3 := ⟨fun x y => ⟨x.a*y.a + x.b*y.d + x.c*y.g, x.a*y.b + x.b*y.e + x.c*y.h, x.a*y.c + x.b*y.f + x.c*y.i,
+  x.d*y.a + x.e*y.d + x.f*y.g, x.d*y.b + x.e*y.e + x.f*y.h, x.d*y.c + x.e*y.f + x.f*y.i,
+  x.g*y.a + x.h*y.d + x.i*y.g, x.g*y.b + x.h*y.e + x.i*y.h, x.g*y.c + x.h*y.f + x.i*y.i⟩⟩
+
+def det3 (x : M3) : Rat :=
+  x.a * (x.e * x.i - x.f * x.h) - x.b * (x.d * x.i - x.f * x.g) + x.c * (x.d * x.h - x.e * x.g)
+
+def negI : M3 := ⟨-1, 0, 0, 0, -1, 0, 0, 0, -1⟩
+
+theorem det_sq (x : M3) : det3 (x * x) = det3 x * det3 x := by
+  obtain ⟨a, b, c, d, e, f, g, h, i⟩ := x
+  show det3 ⟨a*a + b*d + c*g, a*b + b*e + c*h, a*c + b*f + c*i, d*a + e*d + f*g, d*b + e*e + f*h, d*c + e*f + f*i,
+    g*a + h*d + i*g, g*b + h*e + i*h, g*c + h*f + i*i⟩ = det3 ⟨a, b, c, d, e, f, g, h, i⟩ * det3 ⟨a, b, c, d, e, f, g, h, i⟩
+  simp only [det3]; grind
+
+theorem sq_nn3 (r : Rat) : 0 ≤ r * r := by
+  rcases (@Rat.le_total 0 r) with h | h
+  · exact Rat.mul_nonneg h h
+  · have h1 : 0 ≤ -r := by grind
+    have := Rat.mul_nonneg h1 h1
+    grind
+
+/-- No mass turn on three real parts: nothing squares to −1. -/
+theorem no_turn_three (B : M3) : B * B ≠ negI := by
+  intro hB
+  have h1 := det_sq B
+  rw [hB] at h1
+  have : det3 negI = -1 := by simp [det3, negI]; grind
+  have := sq_nn3 (det3 B)
+  grind
+
+/-- Nor on one real part. -/
+theorem no_turn_one (b : Rat) : b * b ≠ -1 := by
+  have := sq_nn3 b; grind
+
 
 end Zigzag
 

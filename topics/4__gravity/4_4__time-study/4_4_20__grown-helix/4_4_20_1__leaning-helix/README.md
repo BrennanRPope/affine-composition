@@ -99,6 +99,10 @@ rule comes out as the wave rule with a mass gap.
 a plane flip or turn inside the copies joined with a sign, a swap or a quarter turn across them, give light speed along
 every direction of space and the wave rule with a mass gap. One plane alone can't hold it.
 
+**Two copies is forced in size, and by known math in form** (finding 17). One, two or three real parts can't carry a
+mass turn with light speed every way (Lean), so four, two planes, is the smallest. Known algebra then says every
+working system is that four-part block, relabeled, or several copies of it.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -376,6 +380,20 @@ every direction of space and the wave rule with a mass gap. One plane alone can'
       join of two copies. Not shown: that the join is forced (only that it works and that one copy fails), charge or a
       second kind of i, and anything about how the log would carry four parts. Whether the log should run on this rule
       is still the open swap question.
+17. **Is the join forced?** (Brennan, 13:35: "Check it"; section O, in `Zigzag`).
+    - **In size, yes (Lean).** A mass turn has to square to −1. On one real part nothing does (`no_turn_one`); on three,
+      the determinant of a square is a square (`det_sq`), never −1 (`no_turn_three`). On two, one plane, nothing
+      fits beside both flips and the quarter turn (`one_plane_too_small`). So four real parts is the smallest count
+      that holds three light-speed flips and a mass turn, and finding 16 shows four works. Any odd count fails the
+      same way (known; only one and three are in Lean here).
+    - **In form, yes by known math (not in Lean).** The rules the flips and mass obey (each flip squares to 1, the mass
+      turn to −1, all pairwise anticommuting) define a real Clifford algebra, Cl(3,1), which is all 4 × 4 real
+      matrices. That algebra has exactly one building block up to relabeling, and every system that works is a stack
+      of copies of it (so its size is 4, 8, 12, …; 6 fails). And 4 × 4 real matrices are exactly two planes joined (2 × 2
+      ⊗ 2 × 2). So finding 16's join is the only one, up to a change of labels, and a bigger one is just several copies.
+    - **What's not forced:** which labels, and whether the world uses one copy or several (several would read as
+      extra kinds of particle). Proving uniqueness in core Lean would need the structure theory of these algebras,
+      not attempted.
 
 ## What it means
 
@@ -410,6 +428,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 17's form part (one block up to relabeling) is known algebra cited, not in Lean; the size part is in Lean for
+  one, two and three parts.
 - Finding 16 adds the join of two copies, written out by hand; it is not derived from 3.3.3.3's tensor product in Lean.
 - Finding 15 rests on axiom 6's flagged reading and applies the undo to every value as the mirror.
 - Finding 14 is in the plane (2+1) with Pauli matrices, which are brought in, not built from the operation; the step
@@ -457,7 +477,9 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   zigzag as Dirac in 1+1 (Feynman–Hibbs; Gaveau, Jacobson, Kac and Schulman 1984); links in a sprinkling hugging the
   light cone (Bombelli, Henson and Sorkin 2009). Hestenes reads the turn as a circle.
 - **Known:** two mirrors make a rotation; the real Majorana forms of Dirac's equation in 2+1 and 3+1 dimensions, and
-  that four real components is the smallest in 3+1 (real Clifford algebra Cl(3,1) ≅ 4 × 4 real matrices).
+  that four real components is the smallest in 3+1 (real Clifford algebra Cl(3,1) ≅ 4 × 4 real matrices, a simple
+  algebra with one irreducible module; Lawson and Michelsohn 1989, Porteous 1995); a complex structure needs an even
+  dimension.
 - **Reframing (ours):** the plane's speed and mass arrays as turns and their undo from the operation.
 - **Reframing (ours):** the log's zigzag as the line's shadow of that circle, and light speed in every direction as
   what forces the circle.

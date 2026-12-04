@@ -70,6 +70,8 @@ the idea was already in print, so that nobody reads a match with the literature 
   flips, the quarter turn; the wave rule with a mass gap comes out (Lean).
   13:13 "Try full space": two copies of the plane joined give light speed along every direction of space and the wave
   rule with a mass gap; one plane is too small (Lean). Known math (Majorana form of Dirac), reached from turns.
+  13:35 "Check it" (is two copies forced?): in size yes, one to three real parts can't hold a mass turn (Lean); in form
+  yes by known algebra (one block up to relabeling, bigger ones are copies), not in Lean.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 
