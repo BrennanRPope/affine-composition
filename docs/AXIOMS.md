@@ -12,8 +12,8 @@ little too muddy." It uses two words instead:
 
 - **Axioms:** the starting assumptions, taken as true without proof (section 1). The first is the operation
   a ∘ₖ b = a + b + k·ab, which older pages call "the operation"; the others are local frames (each point's clock and
-  rulers), their tendency to agree, and three flagged patches (the log reading its last x entries, axiom 5; turns at a cell are multiplications by its values, axiom 6; two cells combine as a product, axiom 7). A fourth patch, long threads (axiom 4), was retired on Dec 2: it follows
-  from axioms 6 and 7 (C95, C98).
+  rulers), their tendency to agree, and two flagged patches (turns at a cell are multiplications by its values, axiom 6, a frame's tick included; two cells combine as a product, axiom 7). Two more patches were retired: long threads (axiom 4) on Dec 2, since it follows
+  from axioms 6 and 7 (C95, C98), and the log reading its last x entries (axiom 5) on Dec 4, folded into axiom 6 (C113).
 - **Core results:** the main path from the axioms to what we observe (section 2). A core result proved in Lean
   is a **core theorem**. Each core result is a heading, and the quicker follow-ons that lean on it sit under it as
   **corollaries** (Dec 4, 2026). Unproven pieces and forced fits stay labelled as such (section 4).
@@ -68,7 +68,15 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   that local turns can't open or close, and such a reading settles the far end and sends nothing (C98,
   [3.3.3.2](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md), Lean for the algebra).
   So entanglement no longer has a patch of its own: it stands on axioms 6 and 7, and their flag now carries it.
-- **Axiom 5, the log reads its last x entries (flagged: a patch, unproven until derived).** Added Dec 2, 2026, 01:05,
+- **Axiom 5, the log reads its last x entries: folded into axiom 6, Dec 4, 2026, 22:42** (Brennan: "Fold it in", to
+  "Should I fold axiom 5 into axiom 6 by counting a frame's tick as one of axiom 6's turns?"). It is no longer an axiom
+  of its own; the number stays empty and axioms 6 and 7 keep theirs. A frame's tick is one of axiom 6's turns, a multiplication by a value of a two-part plane, and such a turn
+  done twice is a mix of once and not at all, which every two-entry tick is and no tick reading three or more entries
+  is (round 5, Lean). Axiom 2's own clocks, with no shared clock and so no built-in rate, ask every steady run at every
+  rate to go on steadily, and on two entries that leaves only the Verlet step y ∘ (y ⊖ y'), with no loss and no time
+  direction, for any rule on the operation (round 4, Lean). So x = 2 and μ = 1 come out, and the pull is the second
+  difference ([6.2.9.3.1.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md), C113). The history below is kept as it was.
+  *Before the fold:* added Dec 2, 2026, 01:05,
   on Brennan's yes, in his words: "Yes please add the read the last x entries as flagged axiom" (after "Add momentum",
   then "this may be another thing we need to add to the to the axioms", then "before you just add it, I just was saying
   maybe"). The rule: **each point's next entry is written from its last x entries, not only its last one.** x = 1 is
@@ -108,6 +116,11 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   the built light-speed rule comes out exactly smooth at every scale, while a fixed grid or fixed space grains get
   there only as the grain shrinks ([4.4.20.1](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md),
   finding 18, checked, not Lean). A pointer, not a change to the rule.
+  *Covers a frame's tick (Dec 4, 22:42, Brennan: "Fold it in"):* a frame's tick, the step that writes its next entry
+  from its last ones, is one of these turns. That widening is what used to be axiom 5: such a tick reads exactly two
+  entries (C115's rule, Lean), and with axiom 2's own clocks it is the lossless Verlet step (C113). The plane a tick
+  turns in is picked by the pull: dual with no pull, complex while frames ring, split when they run away
+  ([6.2.9.3.1.1](../topics/6__big-problems/6_2_9__granularity-dial/6_2_9_3__particles-on-dial/6_2_9_3_1__with-momentum/6_2_9_3_1_1__two-entries/README.md)). So a frame's ticks are not all complex, though a cell's values are.
 - **Axiom 7, two cells combine as a product (flagged: a patch, unproven until derived).** Added with axiom 6, same
   words. The rule: **the joint values of two cells are the product of their values (the real tensor product).** The
   other reading. *What axioms 6 and 7 pay for together:* with axioms 1 to 3 they pick complex values over real,
@@ -133,7 +146,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108;
   [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and its own rulers, synced as one frame; frames tend to agree with their neighbours; each new entry is written from the last x entries (axiom 5, flagged); turns at a cell are multiplications by its values (axiom 6, flagged); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, a frame's tick included, which reads its last two entries (axiom 6, flagged; axiom 5 folded in Dec 4); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
@@ -246,7 +259,7 @@ numbers other pages cite stay put. Nothing here is a core result; each row keeps
 
 | What | Claim | Evidence | Page |
 |---|---|---|---|
-| **A dial chosen cell by cell is only units.** Dials meet by multiplying slopes (the lift forces it), so a value carried round any loop of dials comes back unchanged: a local k gives no curvature and changes no motion. A clock-rate dial (k = iκ) that moves with the sync pull is exactly flagged axiom 5's two-entry write, and read as the price of energy it is the sized cells of C101, whose rings shrink | C107 | proved in Lean (the price reading's runs checked numerically) | [4.4.29.38](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_38__local-k/README.md) |
+| **A dial chosen cell by cell is only units.** Dials meet by multiplying slopes (the lift forces it), so a value carried round any loop of dials comes back unchanged: a local k gives no curvature and changes no motion. A clock-rate dial (k = iκ) that moves with the sync pull is exactly axiom 5's two-entry write (now axiom 6's tick), and read as the price of energy it is the sized cells of C101, whose rings shrink | C107 | proved in Lean (the price reading's runs checked numerically) | [4.4.29.38](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_38__local-k/README.md) |
 | A dial varying only by place can't give non-constant curvature in 3D or 4D (Schur's theorem) | C13 | checked numerically | see CLAIMS.md |
 | The operation cannot braid three strands | C67 | checked numerically | see CLAIMS.md |
 | No derivative rung composes by a power law under boosts | C31 | proved in Lean | see CLAIMS.md |
@@ -301,7 +314,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   (C95, C98; section 1 and section 2.10).
 - **The exponential clock and rulers: retired Dec 2, 2026** (Brennan, 04:28: "Yes" to "Should I retire the exponential
   patch?"). Now in section 6.
-- **Axiom 5, the log reads its last x entries** (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
+- **Axiom 5, the log reads its last x entries: folded into axiom 6, Dec 4, 2026, 22:42** (Brennan: "Fold it in"). Now
+  follows from axiom 6 covering a frame's tick and axiom 2's own clocks (C113; section 1). The rounds that led there:
+  (added flagged, Dec 2, 01:05; 6.2.9.3.1, C78). *Might come from:* the
   append-only log already keeps every past entry (C25), so reading more than the last one costs nothing new; what is
   missing is why an update should read the last two and not one, or three. A start: a frame's pair of last entries is
   its rate, and the clock axiom already makes the rate a physical thing (the price of energy is the clock rate, C70);
@@ -319,7 +334,8 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   step, but a three-entry rule built by the operation alone is fair to every zero, keeps steady runs and has no time
   direction, yet lets a free frame speed up (C113, Lean). What is left is "a frame reads two entries" (6.2.9.3.1.1).
   Round 5 (Dec 4, 22:30): a tick is a turn by a two-part value (C115's rule) exactly when it reads two entries (Lean),
-  so axiom 5 would follow from axiom 6 if a frame's tick counts as one of axiom 6's turns. That reading is Brennan's call.
+  so axiom 5 would follow from axiom 6 if a frame's tick counts as one of axiom 6's turns. Brennan took it (22:42, "Fold
+  it in").
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 - **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as
@@ -360,7 +376,7 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
 - **Does agreeing have momentum?** The axioms say frames tend to agree, not whether that agreement rings. Relaxing sync
   gives gravity's statics but carries no wave; the Hulse–Taylor decay and GW170817 need a ringing sync at light speed
   (4.4.29.23). **Decided, flagged** (Dec 2, 01:05): added as axiom 5, the log reads its last x entries, with x = 2
-  giving momentum (section 1); kept in section 4 as unproven until derived.
+  giving momentum (section 1); kept in section 4 as unproven until derived. Folded into axiom 6 Dec 4, 22:42 (C113).
 - **What puts the clock net at its critical point?** The net the axioms build is the 3D XY model, with one fixed
   point of its flow near temperature 2.23 (4.4.29.33, C84), where agreement spans many cells. It needs one cost per
   cell, which the axioms don't set. A lossless net doesn't drive itself there: it keeps its starting cost (4.4.29.34.2,

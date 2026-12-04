@@ -6,6 +6,11 @@
 > picture". At 20:53: "if we've identified something as central and not proven, I think we can just keep working on it
 > until we run into an answer." At 21:23: "the guideline is both central and low."
 
+**Folded (Dec 4, 22:42, Brennan: "Fold it in"): axiom 5 is no longer an axiom of its own. Axiom 6 now counts a
+frame's tick as one of its turns, and the two-entry, no-loss tick follows from it (rounds 4 and 5). Axiom 6's flag
+stays and now carries the clock too ([AXIOMS.md](../../../../../../docs/AXIOMS.md),
+[change log](../../../../../../docs/AXIOM-CHANGELOG.md)).**
+
 **Round 5 (Dec 4, 22:30): yes, if a frame's tick counts as a turn of the kind axiom 6 names. A turn by a two-part
 value, done twice, is a mix of once and not at all; every two-entry tick does that and no tick reading three or more
 entries does (Lean). So "two entries" is axiom 6 applied to the clock, and with round 3 that is all of axiom 5.
@@ -128,7 +133,7 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
 
    What it leaves: counting a frame's tick as one of axiom 6's turns is a reading, not something axiom 6's words
    already say. If Brennan takes it, axiom 5 stops being an axiom of its own and becomes axiom 6 applied to the clock;
-   that is an axiom change and his call.
+   that is an axiom change and his call. He took it (Dec 4, 22:42, "Fold it in"): axiom 5 is folded into axiom 6.
 
 So "fewest entries" has a plainer reason behind it: **every motion of a frame is set by the pull.** With no time
 direction, that gives exactly two entries (Lean for three; linear algebra beyond).

@@ -15,6 +15,28 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 22:50 · axiom 5 folded into axiom 6
+
+- **What changed:** axiom 5 (the log reads its last x entries) is no longer its own axiom. Axiom 6 (turns at a cell
+  are multiplications by its values) is widened to count a frame's tick as one of its turns. Axiom 6 stays flagged.
+  Axiom 5's old text is kept on AXIOMS.md under "Before the fold".
+- **Why:** Brennan, Dec 4, 2026, 22:42: "Fold it in", answering "Should I fold axiom 5 into axiom 6 by counting a
+  frame's tick as one of axiom 6's turns? That changes the axioms, and I'd add a changelog entry."
+- **Fixed:** one fewer flagged patch. With the tick read as an axiom-6 turn, x = 2 follows (two entries are exactly
+  the ticks that are two-part turns, C115's moves; three- and four-entry ticks are not), and axiom 2's own clocks (no
+  shared clock, so no built-in rate) give steady free runs, which force the Verlet step with μ = 1 and no time
+  direction for any rule on the operation (C113, rounds 4 and 5, Lean `TwoEntries.FromOperation` and
+  `TwoEntries.TwoPart`).
+- **Broke or put at risk:** axiom 6's flag now carries the clock too, so undoing that flag has to cover ticks. "No
+  shared clock" is now read as covering rates, not only zeros. A frame's ticks run in the plane the pull picks (dual,
+  complex or split), so not every tick is complex, though a cell's values are. The operation alone does not force the
+  fold: a three-entry rule built by the operation is fair, keeps steady runs and has no time direction yet lets a free
+  frame speed up (`speedup_runs_faster`), so the fold rests on reading the tick as a turn. Lossy runs (μ < 1) stay
+  forced fits.
+- **Pages and claims:** AXIOMS.md (words, axiom 5 and 6 entries, assumptions line, open questions), docs/axioms
+  picture (the axiom-5 box removed, axiom 6's box says ticks included), 6.2.9.3.1.1 two entries; C113.
+- **Commit:** *unconfirmed* (this push).
+
 ### 2026-12-04 21:40 · core results sorted into headings and corollaries; one story in section 2
 
 - **What changed:** section 2 of AXIOMS.md now tells the core results as one story, lowest first: ten headings (2.1 the
