@@ -67,7 +67,9 @@ the idea was already in print, so that nobody reads a match with the literature 
   cells: hops just under light speed, turns at every angle in 2+1 (numbers). Known math (Dirac, Breit,
   zitterbewegung), reframed.
   08:08 "Yes" to building the arrays from the operation: in the plane a speed is a flip (undo, then turn) and mass is two
-  flips, the quarter turn; the wave rule with a mass gap comes out (Lean). Full space (two copies) not built.
+  flips, the quarter turn; the wave rule with a mass gap comes out (Lean).
+  13:13 "Try full space": two copies of the plane joined give light speed along every direction of space and the wave
+  rule with a mass gap; one plane is too small (Lean). Known math (Majorana form of Dirac), reached from turns.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 

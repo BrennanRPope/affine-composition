@@ -88,6 +88,12 @@
      make the quarter turn. `quarter_flip`, `quarter_twice`: the quarter turn anticommutes with every flip and squares
      to −1. `built_wave`: G = a·flip_x + b·flip_y + m·quarter done twice is a² + b² − m², the wave rule with mass m.
      `speed_is_flip`: the speed along (c, s) is the flip along c + i·s.
+  N. In `Zigzag`, full space from two copies of the plane (Brennan, Dec 4: "Try full space"). A value is a pair of
+     plane values. `s1`, `s2`, `s3`: three speed flips, each a plane flip inside the copies joined with a sign, a swap or
+     nothing across them; `mt`: the mass turn. `space_flip_twice`: along every direction of the sphere the speed flip
+     done twice is nothing. `space_mass_twice`: the mass turn done twice is −1. `space_wave`: the rule done twice is
+     a² + b² + c² − m², the wave rule with mass in full space. `one_plane_too_small`: no map on one plane anticommutes
+     with both flips and the quarter turn, so the second copy is needed.
 -/
 namespace LeaningHelix
 
@@ -1028,6 +1034,63 @@ theorem built_wave (a b m : Rat) (z : GQ) :
 theorem speed_is_flip (c s : Rat) (z : GQ) :
     ⟨c, 0⟩ * flip 1 z + ⟨s, 0⟩ * flip ⟨0, 1⟩ z = flip ⟨c, s⟩ z := by
   simp only [flip, undo]; ext <;> simp <;> grind
+
+/-! ### N. Full space from two copies of the plane -/
+
+/-- Two copies of the plane joined: a pair of values. -/
+@[ext] structure Pair where
+  p : GQ
+  q : GQ
+
+instance : Add Pair := ⟨fun x y => ⟨x.p + y.p, x.q + y.q⟩⟩
+@[simp] theorem pair_add_p (x y : Pair) : (x + y).p = x.p + y.p := rfl
+@[simp] theorem pair_add_q (x y : Pair) : (x + y).q = x.q + y.q := rfl
+
+/-- Scale a pair by a rational. -/
+def psc (r : Rat) (x : Pair) : Pair := ⟨⟨r, 0⟩ * x.p, ⟨r, 0⟩ * x.q⟩
+
+/-- The three speed flips of space and the mass turn, each a plane flip or turn inside the copies joined with a plane
+flip or turn across them: s1 = undo in both; s2 = flip along i, with the second copy negated; s3 = flip along i and
+swap the copies; mass = flip along i and turn the copies a quarter. -/
+def s1 (x : Pair) : Pair := ⟨undo x.p, undo x.q⟩
+def s2 (x : Pair) : Pair := ⟨flip ⟨0, 1⟩ x.p, flip ⟨0, -1⟩ x.q⟩
+def s3 (x : Pair) : Pair := ⟨flip ⟨0, 1⟩ x.q, flip ⟨0, 1⟩ x.p⟩
+def mt (x : Pair) : Pair := ⟨flip ⟨0, -1⟩ x.q, flip ⟨0, 1⟩ x.p⟩
+
+/-- The speed along a direction (a, b, c) of space. -/
+def sp (a b c : Rat) (x : Pair) : Pair := psc a (s1 x) + psc b (s2 x) + psc c (s3 x)
+
+/-- Light speed every way in space, built: along every direction of the sphere a² + b² + c² = 1 the speed flip done
+twice is nothing. -/
+theorem space_flip_twice (a b c : Rat) (h : a * a + b * b + c * c = 1) (x : Pair) : sp a b c (sp a b c x) = x := by
+  simp only [sp, psc, s1, s2, s3, flip, undo]; ext <;> simp <;> grind
+
+/-- The mass turn done twice is −1. -/
+theorem space_mass_twice (x : Pair) : mt (mt x) = psc (-1) x := by
+  simp only [mt, psc, flip, undo]; ext <;> simp <;> grind
+
+/-- The first-order rule in space with mass m, built: G = a·s1 + b·s2 + c·s3 + m·mass, with a, b, c the rates of change
+along the three directions. Done twice it is a² + b² + c² − m²: ∂ₜ² = ∂ₓ² + ∂ᵧ² + ∂_z² − m², Klein–Gordon in full
+space with mass m. -/
+theorem space_wave (a b c m : Rat) (x : Pair) :
+    let G : Pair → Pair := fun v => sp a b c v + psc m (mt v)
+    G (G x) = psc (a * a + b * b + c * c - m * m) x := by
+  intro G; simp only [G, sp, psc, s1, s2, s3, mt, flip, undo]; ext <;> simp <;> grind
+
+/-- One plane is too small: a real map z ↦ α·z + β·undo z that anticommutes with both plane flips and the quarter turn
+is zero. So a mass in full space can't fit in one copy. -/
+theorem one_plane_too_small (α β : GQ)
+    (h1 : ∀ z, α * undo z + β * z + undo (α * z + β * undo z) = 0)
+    (h2 : ∀ z, α * flip ⟨0, 1⟩ z + β * undo (flip ⟨0, 1⟩ z) + flip ⟨0, 1⟩ (α * z + β * undo z) = 0)
+    (h3 : ∀ z, α * quarter z + β * undo (quarter z) + quarter (α * z + β * undo z) = 0) :
+    α = 0 ∧ β = 0 := by
+  have a1 := h1 1; have a2 := h1 ⟨0, 1⟩; have b1 := h2 1; have b2 := h2 ⟨0, 1⟩
+  have c1 := h3 1; have c2 := h3 ⟨0, 1⟩
+  have e : ∀ w : GQ, w = 0 → w.re = 0 ∧ w.im = 0 := fun w hw => ⟨congrArg GQ.re hw, congrArg GQ.im hw⟩
+  obtain ⟨a1r, a1i⟩ := e _ a1; obtain ⟨a2r, a2i⟩ := e _ a2; obtain ⟨b1r, b1i⟩ := e _ b1
+  obtain ⟨b2r, b2i⟩ := e _ b2; obtain ⟨c1r, c1i⟩ := e _ c1; obtain ⟨c2r, c2i⟩ := e _ c2
+  simp [undo, flip, quarter] at a1r a1i a2r a2i b1r b1i b2r b2i c1r c1i c2r c2i
+  constructor <;> ext <;> simp <;> grind
 
 end Zigzag
 

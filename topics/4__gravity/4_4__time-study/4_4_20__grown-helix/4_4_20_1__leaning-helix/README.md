@@ -93,7 +93,11 @@ makes to be a circle. On a line there is no room to circle, so the same turn sho
 
 **In the plane the turning arrays can be built from the operation's own turns and their undo** (finding 15). A speed
 is a flip, a turn done after an undo; mass is the quarter turn, which is two flips in a row. With those pieces alone the
-rule comes out as the wave rule with a mass gap. Full space would need two copies, which is not built.
+rule comes out as the wave rule with a mass gap.
+
+**Full space works too, from two copies of the plane joined** (finding 16). Three speed flips and one mass turn, each
+a plane flip or turn inside the copies joined with a sign, a swap or a quarter turn across them, give light speed along
+every direction of space and the wave rule with a mass gap. One plane alone can't hold it.
 
 ## What was found
 
@@ -353,8 +357,25 @@ rule comes out as the wave rule with a mass gap. Full space would need two copie
     - **What it uses:** axiom 6's reading (turns are complex multiplication, flagged) and one step: the undo, which is
       the inverse for turns on the circle, is applied to every value as the mirror (its only real-linear extension).
     - **Not built:** full space. Three directions plus a mass need four real components, two copies of the plane; the
-      tensor product (3.3.3.3, C107) might give them, not tried. Whether the log should run on this rule is the open
-      swap question.
+      tensor product (3.3.3.3, C107) might give them; finding 16 does it.
+16. **Full space from two copies** (Brennan, 13:13: "Try full space"; section N, in `Zigzag`).
+    - **The join.** A value is a pair of plane values. Each speed flip is a plane flip inside the copies, joined with
+      a plane piece across them: `s1` undoes both; `s2` flips along i and negates the second copy; `s3` flips along i
+      and swaps the copies; the mass turn `mt` flips along i and turns the copies a quarter. Across-the-copies pieces
+      are the plane's own flip and quarter turn acting on "which copy", so the join is the tensor product of two
+      planes (3.3.3.3, C107), written out by hand here rather than taken from that page.
+    - **Light speed every way.** Along every direction (a, b, c) of the sphere a² + b² + c² = 1 the speed flip done
+      twice is nothing (`space_flip_twice`): a measured speed is ±1 in every direction of space.
+    - **Mass is a turn.** The mass turn done twice is −1 (`space_mass_twice`), so mass makes the four parts circle.
+    - **The rule comes out right.** G = a·s1 + b·s2 + c·s3 + m·mass done twice is a² + b² + c² − m² (`space_wave`):
+      ∂ₜ² = ∂ₓ² + ∂ᵧ² + ∂_z² − m², Klein–Gordon in full space, a mass gap. This is the known real four-component
+      (Majorana) form of Dirac's rule; four real parts is the smallest that works.
+    - **One plane is too small.** No real map on one plane anticommutes with both plane flips and the quarter turn
+      (`one_plane_too_small`), so the second copy is needed, as finding 14's `plane_is_full` said for complex 2 × 2.
+    - **What it uses:** the same as finding 15 (axiom 6's flagged reading, the undo applied to every value) and the
+      join of two copies. Not shown: that the join is forced (only that it works and that one copy fails), charge or a
+      second kind of i, and anything about how the log would carry four parts. Whether the log should run on this rule
+      is still the open swap question.
 
 ## What it means
 
@@ -389,6 +410,7 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 16 adds the join of two copies, written out by hand; it is not derived from 3.3.3.3's tensor product in Lean.
 - Finding 15 rests on axiom 6's flagged reading and applies the undo to every value as the mirror.
 - Finding 14 is in the plane (2+1) with Pauli matrices, which are brought in, not built from the operation; the step
   to full space with four components is the known Dirac algebra, not in Lean here. The random-cells side check is
@@ -434,7 +456,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   (Schrödinger 1930, zitterbewegung); the Clifford relations as the condition for the mass shell (Dirac 1928); the
   zigzag as Dirac in 1+1 (Feynman–Hibbs; Gaveau, Jacobson, Kac and Schulman 1984); links in a sprinkling hugging the
   light cone (Bombelli, Henson and Sorkin 2009). Hestenes reads the turn as a circle.
-- **Known:** two mirrors make a rotation; the real Majorana form of Dirac's equation in 2+1 dimensions.
+- **Known:** two mirrors make a rotation; the real Majorana forms of Dirac's equation in 2+1 and 3+1 dimensions, and
+  that four real components is the smallest in 3+1 (real Clifford algebra Cl(3,1) ≅ 4 × 4 real matrices).
 - **Reframing (ours):** the plane's speed and mass arrays as turns and their undo from the operation.
 - **Reframing (ours):** the log's zigzag as the line's shadow of that circle, and light speed in every direction as
   what forces the circle.
