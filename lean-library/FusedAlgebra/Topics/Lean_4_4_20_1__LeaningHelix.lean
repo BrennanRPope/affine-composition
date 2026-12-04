@@ -24,6 +24,29 @@
      element reaches. `forced_hyperbola`: a real lean that stretches one light-cone axis by s and shrinks the other
      by 1/s (as the operation multiplies lifts) keeps no circle, only the hyperbola P·M (s² ≠ 1).
      Composition is velocity addition: Relativity.dop_vel.
+  E. `Spin`: a spinning particle that moves, with its spin axis at any angle (Brennan, Dec 4). `boost_keeps`,
+     `turn_keeps`: one form, t² − x² − y² − z², is kept by the hyperbolic lean (time with space) and by a circular
+     turn (space with space): one minus sign holds both. `propeller_commutes`: a turn about the direction of motion
+     and the lean commute (a clean helix). `wheel_fails`: a turn across the motion and the lean don't commute; order
+     matters. `loops_iff`: the path loops backward exactly when the rim speed's share along the motion, c = R·w·sin
+     (tilt), reaches the travel speed v. `lift_sizes_multiply`, `turns_stay_turns`: a complex lift's size multiplies
+     (the lean, C114) while its unit part stays a turn: one complex value carries a lean and a turn about one axis.
+     `centre_writer_ignores_turn`: a writer at the centre can't show the turn in its path; only an offset can.
+     `light_writer_stays_light`, `light_rim_always_loops`: a writer circling at light speed (zitterbewegung's rim)
+     moves at light in every frame and, with a crosswise axis, always loops.
+     `moller_shift`, `moller_inside`: a spinning body's centre of energy, seen leaning across its spin at speed v, sits
+     v·S/M off its centre, inside Møller's disc of radius S/M (Møller 1949); for spin ħ/2 that radius is ħ/(2mc),
+     zitterbewegung's offset.
+  F. In `Spin`, at the wall (Brennan, Dec 4: "that's why light is light"). `rest_any_axis`: at rest any turn keeps the
+     motion. `light_keeps_along`, `light_moved_across`: at light speed only a turn about the motion keeps it.
+     `wall_writer_centred`: a writer turning off the centre of something moving at light would pass light, whatever
+     the axis, so at the wall the offset is zero. `turning_share_is_clock`: a light-speed writer's turning share is
+     the clock rate 1/γ.
+  G. `Shape`: does a particle's shape set the writer's offset? (Brennan, Dec 4). `disc_inside`: a body turning with
+     no part past light has spin at most M·R·c, so its spin disc S/(M c) fits inside it (Møller's minimum size).
+     `edge_iff`: the writer sits on the edge only for a ring, all its mass at the rim, rim at light speed.
+     `mass_times_size`: a knot held by a stretch cost A·L and a twist cost B/L has mass times size 2B, set by the
+     twist strength alone. `twist_floor`: so the spin disc fitting inside puts a floor S·c ≤ 2B on the twist strength.
 -/
 namespace LeaningHelix
 
@@ -153,5 +176,242 @@ theorem forced_hyperbola (s α β γ : Rat) (hs : s ≠ 0) (h1 : s * s ≠ 1)
     · exact absurd (by grind) h1
 
 end Wall
+
+/-! ## E. The spin axis at any angle: one form holds the circle and the hyperbola -/
+
+namespace Spin
+
+/-- An event: time and three space directions (light = 1). -/
+structure Ev where
+  t : Rat
+  x : Rat
+  y : Rat
+  z : Rat
+
+/-- The hyperbolic lean along x, (a, b) with a² − b² = 1 for a real lean. -/
+def boost (a b : Rat) (p : Ev) : Ev := ⟨a * p.t + b * p.x, b * p.t + a * p.x, p.y, p.z⟩
+/-- A turn about the direction of motion x (a propeller), (c, s) with c² + s² = 1. -/
+def turnAlong (c s : Rat) (p : Ev) : Ev := ⟨p.t, p.x, c * p.y - s * p.z, s * p.y + c * p.z⟩
+/-- A turn about z, across the motion (a wheel rolling along x). -/
+def turnAcross (c s : Rat) (p : Ev) : Ev := ⟨p.t, c * p.x - s * p.y, s * p.x + c * p.y, p.z⟩
+/-- The one form both keep: t² − x² − y² − z². -/
+def interval (p : Ev) : Rat := p.t * p.t - p.x * p.x - p.y * p.y - p.z * p.z
+
+/-- A turn about the direction of motion commutes with the lean: the path is a clean helix. -/
+theorem propeller_commutes (a b c s : Rat) (p : Ev) :
+    boost a b (turnAlong c s p) = turnAlong c s (boost a b p) := by
+  simp only [boost, turnAlong]
+
+/-- A turn across the motion does not commute with the lean (b ≠ 0, s ≠ 0): order matters. -/
+theorem wheel_fails (a b c s : Rat) (hb : b ≠ 0) (hs : s ≠ 0) :
+    boost a b (turnAcross c s ⟨0, 0, 1, 0⟩) ≠ turnAcross c s (boost a b ⟨0, 0, 1, 0⟩) := by
+  intro h
+  have := congrArg Ev.t h
+  simp only [boost, turnAcross] at this
+  have : b * s = 0 := by grind
+  rcases Rat.mul_eq_zero.mp this with h | h
+  · exact hb h
+  · exact hs h
+
+/-- The lean keeps the form (time with space: a hyperbola). -/
+theorem boost_keeps (a b : Rat) (h : a * a - b * b = 1) (p : Ev) : interval (boost a b p) = interval p := by
+  simp only [interval, boost]
+  have e : (a * p.t + b * p.x) * (a * p.t + b * p.x) - (b * p.t + a * p.x) * (b * p.t + a * p.x)
+      = (a * a - b * b) * (p.t * p.t - p.x * p.x) := by grind
+  rw [h] at e; grind
+
+/-- The turn keeps the same form (space with space: a circle). -/
+theorem turn_keeps (c s : Rat) (h : c * c + s * s = 1) (p : Ev) : interval (turnAcross c s p) = interval p := by
+  simp only [interval, turnAcross]
+  have e : (c * p.x - s * p.y) * (c * p.x - s * p.y) + (s * p.x + c * p.y) * (s * p.x + c * p.y)
+      = (c * c + s * s) * (p.x * p.x + p.y * p.y) := by grind
+  rw [h] at e; grind
+
+/-- The path runs backward somewhere (a loop) exactly when the rim's share along the motion reaches the travel speed: some u in [−1, 1] gives v − c·u ≤ 0 iff v ≤ c. -/
+theorem loops_iff (v c : Rat) (hc : 0 ≤ c) :
+    (∃ u : Rat, -1 ≤ u ∧ u ≤ 1 ∧ v - c * u ≤ 0) ↔ v ≤ c := by
+  constructor
+  · rintro ⟨u, -, hu, h⟩
+    have := Rat.mul_le_mul_of_nonneg_left hu hc
+    grind
+  · intro h; exact ⟨1, by decide, by decide, by grind⟩
+
+/-- A complex lift's size squared multiplies: the size part composes as the lean does. -/
+theorem lift_sizes_multiply (p q r w : Rat) :
+    (p * r - q * w) * (p * r - q * w) + (p * w + q * r) * (p * w + q * r)
+      = (p * p + q * q) * (r * r + w * w) := by grind
+
+/-- Unit complex lifts compose to unit lifts: the angle part stays a turn. -/
+theorem turns_stay_turns (p q r w : Rat) (h₁ : p * p + q * q = 1) (h₂ : r * r + w * w = 1) :
+    (p * r - q * w) * (p * r - q * w) + (p * w + q * r) * (p * w + q * r) = 1 := by
+  rw [lift_sizes_multiply, h₁, h₂]; grind
+
+/-- The writer's place at one moment: the centre has moved vt along x, the writer sits R off it on the turn (c, s). -/
+def writer (vt R c s : Rat) : Ev := ⟨0, vt + R * c, R * s, 0⟩
+
+/-- A writer at the centre (R = 0) is where it is whatever the turn: the turn can't show in the path. -/
+theorem centre_writer_ignores_turn (vt c s c' s' : Rat) : writer vt 0 c s = writer vt 0 c' s' := by
+  simp only [writer, Rat.zero_mul, Rat.add_zero]
+
+/-- A writer circling at light speed in the particle's own frame (rim velocity (1, −s, c, 0) with c² + s² = 1) moves at
+light speed in every frame: its path is a light-speed helix around the centre's slower path. -/
+theorem light_writer_stays_light (a b c s : Rat) (h : a * a - b * b = 1) (hcs : c * c + s * s = 1) :
+    interval (boost a b ⟨1, -s, c, 0⟩) = 0 := by
+  rw [boost_keeps a b h]; simp only [interval]; grind
+
+/-- With the rim at light speed (c = 1) and any travel speed below light, a crosswise axis always loops. -/
+theorem light_rim_always_loops (v : Rat) (hv : v < 1) : ∃ u : Rat, -1 ≤ u ∧ u ≤ 1 ∧ v - 1 * u ≤ 0 :=
+  (loops_iff v 1 (by decide)).mpr (by grind)
+
+/-- A body's energy E, momentum p along x, and angular momentum in 1 + 2 dimensions: J⁰ˣ, J⁰ʸ (minus energy times the
+centre of energy, at t = 0) and Jˣʸ (the spin). -/
+structure Body where
+  E : Rat
+  p : Rat
+  j0x : Rat
+  j0y : Rat
+  jxy : Rat
+
+/-- The hyperbolic lean along x acting on a body (the tensor rule J'^{μν} = Λ^μ_α Λ^ν_β J^{αβ}, with a² − b² = 1). -/
+def leanBody (a b : Rat) (B : Body) : Body :=
+  ⟨a * B.E + b * B.p, b * B.E + a * B.p, (a * a - b * b) * B.j0x, a * B.j0y + b * B.jxy, b * B.j0y + a * B.jxy⟩
+
+/-- **The centre of mass moves off centre (Møller's shift).** A body at rest with its centre of energy at the origin and
+spin S, seen leaning at speed v = b / a across its spin, has its centre of energy at y = −v·S/M: the offset that the
+writer of finding 7 carries. -/
+theorem moller_shift (a b M S : Rat) (ha : a ≠ 0) (hM : M ≠ 0) :
+    -(leanBody a b ⟨M, 0, 0, 0, S⟩).j0y / (leanBody a b ⟨M, 0, 0, 0, S⟩).E = -(b / a) * (S / M) := by
+  simp only [leanBody]
+  have : a * M ≠ 0 := by intro h; rcases Rat.mul_eq_zero.mp h with h | h <;> contradiction
+  grind
+
+/-- A nonzero square is positive. -/
+theorem sq_pos' (x : Rat) (h : x ≠ 0) : 0 < x * x := by
+  rcases @Rat.le_total 0 x with h' | h'
+  · have hx : 0 < x := by grind
+    exact Rat.mul_pos hx hx
+  · have hx : 0 < -x := by grind
+    have := Rat.mul_pos hx hx; grind
+
+/-- The shift stays inside the disc of radius S / M (Møller's radius, S/(Mc)): at speeds below light it is smaller. -/
+theorem moller_inside (a b M S : Rat) (h : b * b < a * a) (ha : a ≠ 0) :
+    (b / a) * (S / M) * ((b / a) * (S / M)) < (S / M) * (S / M) ∨ S / M = 0 := by
+  by_cases hS : S / M = 0
+  · exact Or.inr hS
+  · left
+    have hq : (b / a) * (b / a) < 1 := by
+      have e : (b / a) * (b / a) = (b * b) / (a * a) := by grind
+      have ha2 : 0 < a * a := sq_pos' a ha
+      rw [e, Rat.div_lt_iff ha2]; grind
+    have hs2 : 0 < (S / M) * (S / M) := sq_pos' _ hS
+    have := Rat.mul_lt_mul_of_pos_right hq hs2
+    grind
+
+/-- At rest (momentum (1, 0, 0, 0)) every turn keeps the motion as it is: the spin axis can point any way. -/
+theorem rest_any_axis (c s c' s' : Rat) :
+    turnAlong c s ⟨1, 0, 0, 0⟩ = ⟨1, 0, 0, 0⟩ ∧ turnAcross c' s' ⟨1, 0, 0, 0⟩ = ⟨1, 0, 0, 0⟩ := by
+  simp only [turnAlong, turnAcross, Rat.mul_zero, Rat.sub_self, Rat.add_zero]; trivial
+
+/-- At light speed (momentum (1, 1, 0, 0)) a turn about the direction of motion keeps the motion: a propeller. -/
+theorem light_keeps_along (c s : Rat) : turnAlong c s ⟨1, 1, 0, 0⟩ = ⟨1, 1, 0, 0⟩ := by
+  simp only [turnAlong, Rat.mul_zero, Rat.sub_self, Rat.add_zero]
+
+/-- At light speed a turn across the motion swings the motion itself: no wheel or Frisbee. -/
+theorem light_moved_across (c s : Rat) (hs : s ≠ 0) : turnAcross c s ⟨1, 1, 0, 0⟩ ≠ ⟨1, 1, 0, 0⟩ := by
+  intro h
+  have := congrArg Ev.y h
+  simp only [turnAcross] at this
+  exact hs (by grind)
+
+/-- A square is never negative. -/
+theorem sqn (x : Rat) : 0 ≤ x * x := by
+  rcases @Rat.le_total 0 x with h | h
+  · exact Rat.mul_nonneg h h
+  · have := Rat.mul_nonneg (show 0 ≤ -x by grind) (show 0 ≤ -x by grind); grind
+
+/-- **At the wall the writer has to sit at the centre.** If the centre moves at light speed (1 along x) and the writer adds a turning velocity u, then u and its half-turn opposite −u can't both keep the writer at or below light unless u = 0, for every axis, propeller included. -/
+theorem wall_writer_centred (ux uy uz : Rat)
+    (h₁ : (1 + ux) * (1 + ux) + uy * uy + uz * uz ≤ 1)
+    (h₂ : (1 - ux) * (1 - ux) + uy * uy + uz * uz ≤ 1) :
+    ux = 0 ∧ uy = 0 ∧ uz = 0 := by
+  have a := sqn ux
+  have b := sqn uy
+  have c := sqn uz
+  have hx : ux * ux = 0 := by grind
+  have hy : uy * uy = 0 := by grind
+  have hz : uz * uz = 0 := by grind
+  refine ⟨?_, ?_, ?_⟩
+  · rcases Rat.mul_eq_zero.mp hx with h | h <;> exact h
+  · rcases Rat.mul_eq_zero.mp hy with h | h <;> exact h
+  · rcases Rat.mul_eq_zero.mp hz with h | h <;> exact h
+
+/-- A writer at light speed splits its speed between travel v and turning: the turning share squared, 1 − v², is the moving clock's rate squared, 1/a² (a = γ). At rest it all turns (the rim at light speed); at the wall nothing is left to turn. -/
+theorem turning_share_is_clock (a b : Rat) (h : a * a - b * b = 1) (ha : a ≠ 0) :
+    1 - (b / a) * (b / a) = 1 / (a * a) := by
+  have : a * a ≠ 0 := by intro h'; rcases Rat.mul_eq_zero.mp h' with h' | h' <;> contradiction
+  grind
+
+end Spin
+
+/-! ## G. The shape holds the spin disc -/
+
+namespace Shape
+
+/-- Møller's minimum size: a body of mass `M`, outer radius `R`, turning at rate `w` with no part
+past light (`R * w ≤ c`) and moment `I ≤ M R²`, has spin `S = I w` with `S ≤ M R c`, so its spin
+disc `S / (M c)` fits inside it. -/
+theorem disc_inside (I M R w c : Rat) (hR : 0 ≤ R) (hM : 0 ≤ M) (hw : 0 ≤ w)
+    (hI : I ≤ M * R * R) (hRw : R * w ≤ c) : I * w ≤ M * R * c := by
+  have h1 : I * w ≤ (M * R * R) * w := Rat.mul_le_mul_of_nonneg_right hI hw
+  have hMR : 0 ≤ M * R := Rat.mul_nonneg hM hR
+  have h2 : (M * R) * (R * w) ≤ (M * R) * c := Rat.mul_le_mul_of_nonneg_left hRw hMR
+  have e : (M * R * R) * w = (M * R) * (R * w) := by grind
+  grind
+
+/-- The writer sits on the body's edge (spin disc as wide as the body) only for a ring, all of
+its mass at the rim (`I = M R²`), turning with its rim at light speed (`R w = c`). -/
+theorem edge_iff (I M R w c : Rat) (hR : 0 < R) (hM : 0 < M) (hc : 0 < c) (hw : 0 ≤ w)
+    (hI : I ≤ M * R * R) (hRw : R * w ≤ c) :
+    I * w = M * R * c ↔ (I = M * R * R ∧ R * w = c) := by
+  constructor
+  · intro h
+    have hMR : 0 < M * R := Rat.mul_pos hM hR
+    have h1 : I * w ≤ (M * R * R) * w := Rat.mul_le_mul_of_nonneg_right hI hw
+    have h2 : (M * R) * (R * w) ≤ (M * R) * c := Rat.mul_le_mul_of_nonneg_left hRw (by grind)
+    have e : (M * R * R) * w = (M * R) * (R * w) := by grind
+    have tight2 : (M * R) * (R * w) = (M * R) * c := by grind
+    have hrw : R * w = c := by
+      have z : (M * R) * (R * w - c) = 0 := by grind
+      rcases Rat.mul_eq_zero.mp z with h' | h' <;> grind
+    have wpos : 0 < w := by
+      rcases Rat.le_iff_lt_or_eq.mp hw with h' | h'
+      · exact h'
+      · subst h'; grind
+    have tight1 : I * w = (M * R * R) * w := by grind
+    have hi : I = M * R * R := by
+      have z : (I - M * R * R) * w = 0 := by grind
+      rcases Rat.mul_eq_zero.mp z with h' | h' <;> grind
+    exact ⟨hi, hrw⟩
+  · rintro ⟨hi, hrw⟩
+    subst hi
+    have e : (M * R * R) * w = (M * R) * (R * w) := by grind
+    rw [e, hrw]
+
+/-- A knot whose size `L` is held by a stretch cost `A L` and a twist cost `B / L` (Derrick's
+balance, `A L = B / L`) has mass times size `E L = 2 B`: the twist strength alone sets it. -/
+theorem mass_times_size (A B L E : Rat) (hL : L ≠ 0) (bal : A * L = B / L)
+    (hE : E = A * L + B / L) : E * L = 2 * B := by
+  subst hE
+  have : B / L * L = B := Rat.div_mul_cancel hL
+  grind
+
+/-- So the spin disc fitting inside the knot (`S ≤ E L / c`, units with mass `E / c²`) puts a
+floor on the twist strength: `S c ≤ 2 B`. -/
+theorem twist_floor (A B L E S c : Rat) (hL : L ≠ 0) (bal : A * L = B / L)
+    (hE : E = A * L + B / L) (inside : S * c ≤ E * L) : S * c ≤ 2 * B := by
+  rw [mass_times_size A B L E hL bal hE] at inside
+  exact inside
+
+end Shape
 
 end LeaningHelix

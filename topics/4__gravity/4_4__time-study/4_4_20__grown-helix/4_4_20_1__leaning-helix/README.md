@@ -5,7 +5,13 @@
 > Brennan, Dec 4, 2026, 03:46 UTC: "I wonder if the helix rotation is really the path a particle took and particles
 > are rotating, but not always perpendicular to the flow of time." Told that a tilt could be speed, with a limit where
 > the turn lies flat along time, at 03:48: "Have it checked". On the open question this left, at 04:52: "Check the
-> wall".
+> wall". On the open question that left, on a call at 06:24, his picture of a spin axis that can point any way (a
+> propeller, a rolling wheel, a Frisbee), and "Yes" to checking it against the lean. At 06:29: "imagine all particles
+> kind of have this sphere of influence, and then the writers what writes its place in time is not always right in the
+> center." At 06:30: "It might be a center of mass, perhaps." At 06:33, on light: "the little loops can't go faster
+> than light. So then it just becomes a propeller. So that's why light is light", and "Yes" to checking it. At 06:34:
+> "I'd be interested to see if... the off-centeredness might be due to the shape... the underlying shape of
+> particles. And if those are quantized in any way."
 
 ## The result first
 
@@ -24,6 +30,38 @@ velocity addition, the lean is hyperbolic, and the wall is exactly where the spe
 stops. On the real line the operation can only lean hyperbolically; a circle can't be kept. Two catches: the wall is
 light going one way only (the other way sits at infinity, which the operation never reaches either), and across the
 wall speeds pass light. A core result since Dec 4, 05:01 (Brennan: "Add to core"), claim C114.
+
+**And the spin axis can point any way** (finding 6). A spin axis along the motion (a propeller) traces a clean helix;
+across it (a wheel, a Frisbee) traces loops, cusps or waves; any angle in between blends the two. That is Brennan's
+picture, and it holds. It also answers why a particle needs both a circular turn and a hyperbolic lean: one form,
+t² − x² − y² − z², with one minus sign, is kept by both, turning in circles between two space directions and leaning
+hyperbolically between time and space. A propeller's turn and lean commute (one complex value of the operation
+carries both: its size is the lean, its angle the turn); a wheel's don't, so order matters there.
+
+**What makes the shapes is the writer sitting off the centre** (finding 7). A writer at the centre traces a straight
+line whatever the turn; set it off by R and the turn shows: waves inside the rolling radius (travel speed over turn
+rate), cusps at it, loops beyond. This is known: it is zitterbewegung, where the electron's charge circles its centre
+of mass at light speed, offset by half its reduced Compton wavelength. With the rim at light speed, the writer itself
+always moves at light and a crosswise axis always loops. And Brennan's guess that the off-centre point is the centre
+of mass is right in a precise, known sense: a spinning body's centre of mass depends on who is looking, sliding
+sideways by v·S/(Mc²) when seen moving across its spin, never past a disc of radius S/(Mc). For spin ħ/2 that rim is
+exactly zitterbewegung's offset ħ/(2mc), so the offset is set by spin over mass, with nothing to tune.
+
+**And light can only be a propeller** (finding 8). At rest a spin axis can point any way; at light speed only a turn
+about the direction of motion leaves the motion as it is, and a writer turning off the centre would pass light,
+whatever its axis. So at the wall the offset shrinks to zero and the turn survives only as a twist about the
+direction of travel, along it or against it: light's two helicities. A writer that always moves at light splits its
+speed between travel and turning, and the turning share is the moving clock's rate: all turning at rest (the rim at
+light speed), none left at the wall.
+
+**The shape doesn't set the offset, but it has to hold it** (finding 9). Spin and mass set the offset, S/(Mc); the
+shape only caps it: any body turning with no part past light is at least as wide as its spin disc, and the writer
+sits right on the edge only for a thin ring whose rim moves at light speed (zitterbewegung's picture is that extreme
+shape). Measured in each particle's own Compton length ħ/(Mc), the offset comes in half steps because spin does; in
+metres it doesn't, since masses aren't in steps. For the soup knot (4.4.29.37) the fit runs the other way: its mass
+times its size is set by the twist strength alone, so the spin disc fitting inside puts a floor under that free knob.
+Closing the shape gives the steps: a whole turn of the field gives whole spins, and a knot with an odd count is
+allowed to take the half step, though nothing here forces it to.
 
 ## What was found
 
@@ -63,6 +101,96 @@ wall speeds pass light. A core result since Dec 4, 05:01 (Brennan: "Add to core"
    the lift's multiplication into a lean is this one up to units (speed as tanh of a multiple of ln s), and in every
    one the wall s = 0 is light, since ln s runs to −∞ there. The value of c stays a choice of units (H9).
 
+6. **A spin axis at any angle** (section E, `Spin`; [`spin_axis.py`](spin_axis.py), output in
+   [`spin_axis_output.txt`](spin_axis_output.txt)). A point circles in the particle's own frame around an axis
+   tilted from the direction of motion, and the particle moves by the hyperbolic lean.
+   - **Propeller** (axis along the motion): the turn and the lean commute (`propeller_commutes`), and the point traces
+     a clean helix, turning more slowly as seen from outside (time dilation).
+   - **Wheel or Frisbee** (axis across): they don't commute (`wheel_fails`), and the point traces a trochoid. It loops
+     only while the rim's share along the motion, R·w·sin(tilt), outruns the travel speed, makes cusps (a cycloid)
+     when the two are equal, and is only wavy beyond (`loops_iff`). The rim can't pass light, so a particle moving
+     near light traces waves, not loops.
+   - **In between:** the share of the orbit along the motion grows as sin(tilt), so the shapes blend.
+   - **Why both:** the lean keeps t² − x² − y² − z² (`boost_keeps`) and so does a turn (`turn_keeps`). Between two
+     space directions the form has the same sign twice, so what keeps it is a circle; between time and space the signs
+     differ, so it is a hyperbola. One form with one minus sign holds both. In the operation's terms, a complex lift's
+     size multiplies like the lean (`lift_sizes_multiply`, C114) while its unit part stays a turn
+     (`turns_stay_turns`): one complex value is a lean along an axis and a turn about the same axis, the propeller.
+     A tilted axis needs two values that don't commute: the order-mattering core (0.4.4), not one dial.
+
+7. **The writer off the centre** (Brennan, 06:29: "the writers what writes its place in time is not always right in
+   the center"). The point that traces the shapes in finding 6 is a writer set R off the particle's centre.
+   - **At the centre** the turn can't show (`centre_writer_ignores_turn`): the path is the centre's straight leaning
+     line, and the turn stays internal, a phase only.
+   - **Off the centre**, with a crosswise axis, the path is a trochoid: waves while R is inside the rolling radius
+     v / w (travel speed over turn rate), cusps at it, loops beyond (`loops_iff` with c = R·w·sin(tilt); figure,
+     bottom row). So the offset does real work: it is what turns the internal turn into a shape in space.
+   - **Known match: zitterbewegung.** Schrödinger (1930) found the free electron's position trembling at frequency
+     2mc²/ħ with amplitude ħ/(2mc); Hestenes (1990) read it as the charge circling the centre of mass on a helix
+     whose rim moves at light speed (R·w = ħ/(2mc) · 2mc²/ħ = c). With the rim at light speed the writer moves at
+     light in every frame (`light_writer_stays_light`) and, with a crosswise axis, always loops
+     (`light_rim_always_loops`). The frequency is twice finding 4's clock rate mc²/ħ, which nothing here explains.
+   - **The centre of mass** (Brennan, 06:30: "It might be a center of mass, perhaps"). A spinning body has no single
+     centre of mass: where its energy is centred depends on the frame. Seen leaning at speed v across its spin S, the
+     centre of energy sits v·S/M off the rest-frame centre (`moller_shift`, from how angular momentum transforms
+     under the lean), and at every speed below light it stays inside a disc of radius S/M, S/(Mc) in ordinary units
+     (`moller_inside`). This is Møller's result (1949), and S/(Mc) is the smallest a spinning body can be. For an
+     electron, S = ħ/2 makes the disc's rim ħ/(2mc): exactly zitterbewegung's offset. So the off-centre writer sits
+     where the centre of mass would be seen from a frame moving at light speed across the spin, on the rim. Along
+     the spin (the propeller) there is no shift at all, matching finding 6's clean helix. What it buys: the offset is
+     spin over mass, not a free number.
+   - **A miss on the way:** a first numerical try, a ring of free points spinning and moving, gave a shift 5 to 15%
+     off v·S/M. A ring of free points isn't a closed body (nothing holds it together, and the holding stresses carry
+     energy too), so its points alone don't follow the rule; the exact result comes from the body's total angular
+     momentum, which Lean checks.
+   - **What it doesn't settle:** why the rim is at light speed, why the spin is ħ/2, and whether the writer of the
+     operation's log (4.4.19, 4.4.20) is this point. Those are readings, not proved.
+
+   ![A point on a spinning, moving particle. Top: axis along the motion gives a helix, a tilted or crosswise axis gives looping paths. Bottom: a crosswise axis with the writer set off the centre: at the centre a straight line, inside the rolling radius waves, at it cusps, beyond it loops](figures/la1_spin_axis.png)
+
+8. **At the wall, light is a propeller** (Brennan, 06:33: "that's why light is light").
+   - At rest every turn keeps the motion (`rest_any_axis`), so the spin axis can point any way. At light speed a
+     turn about the motion keeps it (`light_keeps_along`) and a turn across it swings the motion itself
+     (`light_moved_across`). This is the known little-group fact: a massless particle's spin points only along or
+     against its motion, its two helicities (Wigner 1939).
+   - His mechanism holds and is stricter than he said: if the centre moves at light speed, a writer turning off the
+     centre would pass light at some point of its turn, whatever the axis, propeller included
+     (`wall_writer_centred`). So at the wall the offset is zero and the helix collapses to a straight light-speed
+     line; the propeller survives only as a twist about the line (a phase), not a visible corkscrew.
+   - **The rim question, tied:** a writer that always moves at light splits its speed between travel v and turning,
+     and the turning share squared, 1 − v², is the moving clock's rate squared (`turning_share_is_clock`). At rest all
+     of it turns: the rim at light speed of finding 7. At the wall none is left: finding 8. So "why does the rim move
+     at light speed" becomes "why does the writer always move at light speed", and the operation's self-writing log
+     (4.4.20, H10 and H11) already has its write front moving at exactly the write speed. That is a reading, not a
+     proof.
+   - **Caught:** a massless particle has no rest frame and no sharp position (Newton and Wigner 1949); the centre-of-
+     mass disc of finding 7, radius S/(Mc), grows without bound as the mass goes to zero. So "the offset is zero at
+     the wall" is about the writer's motion, not a claim that light has a sharp centre.
+
+9. **Does the shape set the offset, and is it quantized?** (Brennan, 06:34; section G, `Shape`.)
+   - **The offset in steps, corrected.** The offset is spin over mass times c, S/(Mc), not spin over mass. With spin
+     in half steps of ħ (taken, not derived), it is a half-whole number of the particle's own Compton length ħ/(Mc):
+     half of it for the electron, a whole one for a spin-one particle. Masses aren't in steps here, so offsets in
+     metres aren't.
+   - **The shape holds the disc.** A body of mass M and outer radius R, turning at rate w with no part past light
+     (R·w ≤ c) and moment of inertia at most M·R², has spin at most M·R·c (`disc_inside`), so its spin disc
+     S/(Mc) fits inside it: Møller's minimum size for a spinning body. The writer sits on the very edge exactly when
+     all the mass is at the rim and the rim moves at light speed (`edge_iff`). So the shape doesn't choose the offset;
+     it bounds it, and the light-speed ring of finding 7 is the one shape where the two agree.
+   - **The soup knot, run backwards.** A knot held by a stretch cost A·L and a twist cost B/L (Derrick's balance,
+     4.4.29.37) has mass times size 2B, set by the twist strength alone (`mass_times_size`). So spin's disc fitting
+     inside gives a floor, S·c ≤ 2B (`twist_floor`). With the saved charge-one knot (energy 279.6 and radius about 1.2
+     in the soup page's units, k₂ = k₄ = 1), mass times size is about 340 k₄/c, so spin ħ/2 needs k₄ of at least about
+     ħc/700. That turns the free knob into a bounded one, weakly: a thick knot with tails is far from the thin ring
+     that would pin it, and where its edge lies is a judgement call.
+   - **Steps from closing the shape.** As on the whirl page (4.4.29.19): a whole turn of the field (a whirl) gives
+     whole spins, and a knot with an odd count may take a half step, because turning it once round is a loop that
+     can't be shrunk away while turning it twice can (Finkelstein and Rubinstein 1968; for knots of this kind,
+     Krusch and Speight 2006). The topology allows the half; nothing in the operation yet forces a given knot to take
+     it, so why spin ½ stays open.
+   - **Caught:** if the writer had to sit on the knot's edge, the offset would fix the twist strength in units of ħ,
+     removing the forced fit. It can't: the knot isn't a thin light-speed ring, so the edge rule gives only the floor.
+
 ## What it means
 
 His picture holds with one correction (lean the helix, not only its circle) and one requirement (the lean must be
@@ -74,9 +202,11 @@ finding 5 closes the question it left: on the real line the operation's multipli
 its wall is that lean's light speed, and a circular lean can't come from it. "Speed is the clock's lean" is then a
 statement about the operation, with one ruler choice (lift = Doppler factor squared) that only sets units. Most of
 this was already on main (4.1.1, Nov 25; 4.4.20 H9); what the check adds is the tie to the leaning clock, the clock
-stopping exactly at the wall, the one-sidedness, and that no circle can be kept. The open fork is now elsewhere: the
-turns at a cell are circular (complex, axiom 7) while the lean is hyperbolic (real), and nothing here says why a
-particle needs both.
+stopping exactly at the wall, the one-sidedness, and that no circle can be kept. The fork this left, why a particle needs both
+circular turns and a hyperbolic lean, finding 6 answers with Brennan's spin axis: both are what keeps one form with
+one minus sign, and one complex value of the operation carries both at once for the propeller case. What it doesn't
+answer is why the form has that one minus sign (one time, three space): that is C47's checked claim and C23's
+readouts, not derived here, and the turns at a cell (axiom 6) being complex is still axiom 7's reading.
 
 ## Assumptions
 
@@ -86,6 +216,14 @@ particle needs both.
   operation's real multiplication gives it, once its lift is read as the Doppler factor squared (a ruler choice that
   sets units).
 - Units with the speed limit equal to 1.
+- Finding 6 takes the form t² − x² − y² − z² (one time, three space) as given (C47, checked; C23); the loop picture
+  is a point on a rigid circle in the particle's own frame, computed numerically in `spin_axis.py`.
+- Finding 7 reads the writer of a particle's place as a point set off its centre; the zitterbewegung numbers are
+  Schrödinger's and Hestenes', unproven here. The Møller shift is proved for a body described by its total energy,
+  momentum and angular momentum in 1 + 2 dimensions; the spin ħ/2 is taken.
+- Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
+  and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
+  not proved here.
 - Everything is proved in Lean on rationals or whole numbers; "a closed circle returns to its start" (finding 1) is
   stated, not proved.
 
@@ -98,6 +236,26 @@ particle needs both.
   the clock, and the check that a circular lean (the turns of axiom 6) can't be the lean.
 - **Known:** the Doppler factor multiplies as speeds compose (Bondi's k-calculus, 1964), and a real squeeze keeps
   only hyperbolas (linear algebra). That velocity addition is the circle operation was shown here in 4.1.1.
+- **Known:** rotations and boosts as the two halves of the Lorentz group, kept by one form with one minus sign; a
+  boost and a rotation about the same axis commute (in SL(2, C) a single complex number does both, a loxodromic map),
+  while a rotation across the boost does not (Thomas 1926, Wigner 1939 on helicity); the trochoid and cycloid.
+- **Known:** the off-centre point as zitterbewegung, a light-speed helix of radius ħ/(2mc) around the mean path
+  (Schrödinger 1930, Hestenes 1990); the curtate, common and prolate trochoids.
+- **Known:** the frame-dependent centre of mass of a spinning body and its disc of radius S/(Mc) (Møller 1949), and
+  that a body with positive energy must be at least that wide (Møller's minimum size).
+- **Known:** spin ½ allowed for a soliton with an odd count (Finkelstein and Rubinstein 1968; Hopf knots, Krusch and
+  Speight 2006); Derrick's scaling balance.
+- **New (small, ours):** the soup knot's mass times size set by the twist strength alone, so spin's disc puts a floor
+  under the twist strength's free knob (about ħc/700 for the charge-one knot, rough).
+- **Known:** massless particles have only two helicity states, the spin along or against the motion (Wigner 1939);
+  no sharp position for them (Newton and Wigner 1949); "everything moves through spacetime at c", the turning share
+  as the clock rate, is a common teaching picture.
+- **Reframing (ours):** light as the case where the writer's whole light-speed budget goes into travel, leaving no
+  offset and no turning but a twist about the motion (Brennan's "that's why light is light").
+- **Reframing (ours):** the writer of a particle's place in time sitting off its centre (Brennan), as what makes the
+  internal turn show as a shape in space.
+- **Reframing (ours):** Brennan's spin axis at any angle as the answer to why both a turn and a lean; the propeller
+  case as one complex value of the operation, size the lean and angle the turn.
 - **Reframing (ours):** the operation's wall as the leaning clock's light speed, where the clock stops; the wall being
   one light speed only, with the other at infinity.
 
@@ -108,4 +266,13 @@ particle needs both.
 - E. Schrödinger, "Über die kräftefreie Bewegung in der relativistischen Quantenmechanik", Sitzungsber. Preuss. Akad.
   Wiss. (1930) 418–428.
 - H. Bondi, *Relativity and Common Sense*, Doubleday (1964), the k-calculus.
+- C. Møller, "On the definition of the centre of gravity of an arbitrary closed system in the theory of relativity",
+  Communications of the Dublin Institute for Advanced Studies A5 (1949).
+- L. H. Thomas, "The motion of the spinning electron", Nature 117 (1926) 514.
+- D. Finkelstein and J. Rubinstein, "Connection between spin, statistics, and kinks", Journal of Mathematical Physics
+  9 (1968) 1762–1779.
+- S. Krusch and J. M. Speight, "Fermionic quantization of Hopf solitons", Communications in Mathematical Physics 264
+  (2006) 391–410.
+- T. D. Newton and E. P. Wigner, "Localized states for elementary systems", Reviews of Modern Physics 21 (1949) 400–406.
+- E. Wigner, "On unitary representations of the inhomogeneous Lorentz group", Annals of Mathematics 40 (1939) 149–204.
 - D. Hestenes, "The zitterbewegung interpretation of quantum mechanics", Foundations of Physics 20 (1990) 1213–1232.

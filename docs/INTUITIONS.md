@@ -11,6 +11,45 @@ the idea was already in print, so that nobody reads a match with the literature 
 
 ## Dec 4, 2026
 
+### A spin axis that can point any way: "like a propeller ... like a rolling wheel or a Frisbee"
+
+- *His words (06:24 UTC, on a call; recorded by the voice assistant, so wording may be off):* a particle spins around
+  an orb while moving, and its path through time is a helix; the spin axis can point any way in 3D. Like a propeller
+  (axis along the motion) it traces a clean helix; like a rolling wheel or a Frisbee (axis across) it traces
+  cycloid-like loops; any angle in between blends them. Offered as the answer to why a particle needs both circular
+  turns and a hyperbolic lean. "Yes" to having it checked.
+- *Context:* the leaning-helix check (above) had just left that question open. *(guess)* The propeller and the wheel
+  come from picturing the leaning helix with the circle tilted different ways.
+- *Tried:* finding 6 of [4.4.20.1](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md):
+  Lean (section E) and a numerical picture.
+- *Came out:* **holds, and answers the question.** Axis along the motion: a clean helix, and the turn and the lean
+  commute. Axis across: loops while the rim outruns the travel, cusps when equal, waves beyond (so near light only
+  waves). Why both: one form t² − x² − y² − z² is kept by circles between space directions and hyperbolas between
+  time and space; one complex value of the operation carries a lean and a turn about one axis. Not answered: why one
+  time and three space.
+- *Known math:* yes (the Lorentz group's rotations and boosts; helicity, Wigner 1939; Thomas 1926; the trochoid).
+  The spin-axis picture as the answer is his.
+- *Then (06:29, on the call):* "imagine all particles kind of have this sphere of influence, and then the writers what
+  writes its place in time is not always right in the center." Checked as finding 7: a writer at the centre traces a
+  straight line whatever the turn; off the centre the turn shows as waves, cusps or loops, set by the offset against
+  the rolling radius (Lean). Known as zitterbewegung (Schrödinger 1930, Hestenes 1990): the charge circles the centre
+  of mass at light speed, offset ħ/(2mc). At 06:30: "It might be a center of mass, perhaps." Checked: yes, in
+  Møller's sense (1949): a spinning body's centre of mass shifts v·S/(Mc²) sideways when seen moving across its spin,
+  inside a disc of radius S/(Mc), and for spin ħ/2 that rim is zitterbewegung's ħ/(2mc) (Lean). A first numerical
+  try with a ring of free points missed by 5 to 15% (no holding stresses). Not settled: why the rim moves at light
+  speed and why spin ħ/2.
+- *Then (06:33, on the call):* "the little loops can't go faster than light. So then it just becomes a propeller. So
+  that's why light is light." Checked as finding 8: at light speed only a turn about the motion keeps it (light's two
+  helicities, Wigner 1939), and a writer turning off the centre would pass light whatever its axis, so at the wall the
+  offset is zero (Lean). A light-speed writer's turning share is the clock rate, so the rim at light speed at rest and
+  no turning at the wall are one picture; why the writer always moves at light stays a reading (the log's write front).
+- *Then (06:34, on the call):* "I'd be interested to see if... the off-centeredness might be due to the shape... the
+  underlying shape of particles. And if those are quantized in any way." Checked as finding 9: the shape doesn't set
+  the offset (spin over mass times c does) but must hold it, Møller's minimum size (Lean); the writer sits on the edge
+  only for a light-speed ring. The offset comes in half steps of each particle's own Compton length because spin does.
+  Run backwards on the soup knot, it puts a weak floor under the twist strength (Lean plus the saved run). Half steps
+  from closing a knot are allowed, not forced (Finkelstein and Rubinstein, known).
+
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 
 - *His words (03:46 UTC, typed):* "I wonder if the helix rotation is really the path a particle took and particles are

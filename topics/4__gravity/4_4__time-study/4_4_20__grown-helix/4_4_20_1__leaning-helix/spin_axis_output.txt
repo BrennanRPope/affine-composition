@@ -1,0 +1,7 @@
+tilt    0 deg, v = 0.5: loops = False; threshold R*w*sin(tilt) = 0.000
+tilt   45 deg, v = 0.5: loops = True; threshold R*w*sin(tilt) = 0.566
+tilt   90 deg, v = 0.5: loops = True; threshold R*w*sin(tilt) = 0.800
+wheel (tilt 90 deg), v = 0.6, offset R = 0.0 (rolling radius 0.75): loops = False
+wheel (tilt 90 deg), v = 0.6, offset R = 0.4 (rolling radius 0.75): loops = False
+wheel (tilt 90 deg), v = 0.6, offset R = 0.75 (rolling radius 0.75): loops = False
+wheel (tilt 90 deg), v = 0.6, offset R = 1.1 (rolling radius 0.75): loops = True
