@@ -15,6 +15,25 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 05:01 · core result added: the wall is light speed (C114)
+
+- **Why:** asked whether "the wall is light speed" should go into the core results, Brennan: "Add to core" (05:01). It
+  came from checking his leaning-helix hunch (03:46: particles "rotating, but not always perpendicular to the flow of
+  time") and his "Check the wall" (04:52).
+- **Fixed:** the operation's wall now has a reading on the main path: with the lift read as the Doppler factor squared,
+  speed is light exactly at the wall, the moving clock stops there and nowhere before, and the lean is hyperbolic
+  (`LeaningHelix.Wall.*`, Lean). It also shows that on real values the operation can't keep a circle, so axiom 6's
+  circular turns need axiom 7's complex values.
+- **Broke or put at risk:** rests on one reading, "lift = Doppler factor squared", a choice of ruler (any smooth one
+  gives the same wall, up to units). The wall is light going one way only; the other way sits at infinity. Past the
+  wall speeds pass light, which nothing observed does. c's value is not fixed (units). Open: why a particle needs both
+  circular turns and a hyperbolic lean.
+- **Pages and claims:** AXIOMS.md (section 2), C114 (new, uses C04, C10), 4.4.20.1, docs/axioms/axioms_map.py and
+  axioms_tree.py and their pictures.
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-04 03:19 · reading weakened, still flagged: axiom 6 now rests on "a turn can be undone"
 
 - **Why:** shown that finite order asks more than axiom 6 needs, Brennan: "let's go ahead and go with the weaker

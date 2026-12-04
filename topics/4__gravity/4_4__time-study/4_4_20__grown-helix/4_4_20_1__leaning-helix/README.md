@@ -23,7 +23,7 @@ factor squared, as [4.1.1](../../../4_1_1__relativity/README.md) did on Nov 25: 
 velocity addition, the lean is hyperbolic, and the wall is exactly where the speed reaches light and the moving clock
 stops. On the real line the operation can only lean hyperbolically; a circle can't be kept. Two catches: the wall is
 light going one way only (the other way sits at infinity, which the operation never reaches either), and across the
-wall speeds pass light.
+wall speeds pass light. A core result since Dec 4, 05:01 (Brennan: "Add to core"), claim C114.
 
 ## What was found
 

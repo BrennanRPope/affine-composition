@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 24 at 1 (restates), 68 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 74 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 24 at 1 (restates), 69 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 75 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -59,12 +59,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 41 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 42 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 16 known, 83 known results read through the operation, 8 not found in print, 6 unsure. 60 are bounds. Write-ups: 108 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 16 known, 84 known results read through the operation, 8 not found in print, 6 unsure. 60 are bounds. Write-ups: 109 ready, 5 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -137,6 +137,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C106 | theorem | 2 | ready | reframing, bound | The commutator gives a turn but no shared i: a ∘ₖ b − b ∘ₖ a = k·(ab − ba), one dial's line maps commute, two dials … | C02, C104 |
 | C107 | theorem | 1 | ready | reframing, bound | A dial chosen cell by cell is units: the lift forces dials to combine by multiplying slopes, so a value carried round … | C02, C03 |
 | C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, once a built turn can be undone … | C02, C104, C111 |
+| C114 | theorem | 2 | ready | reframing | Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the … | C04, C10 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -328,6 +329,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
             C26 [open, unsure] Open: shifting a non-spinning black hole's source along its axis by i·a (the …
         C25 [open, unsure] Hypothesis: the universe is an append-only log of steps of the operation, so information …   (also uses C05, C27, C28, C29)
         C46 [checked result, unsure, bound] The operation adds no length unit to spin networks: Penrose's chances depend only on …   (also uses C44)
+        C114 [theorem, reframing] Read the lift as the Doppler factor squared and the operation's wall is light speed: …   (also uses C10)
     C05 [theorem, known] The element a on dial k is the line y = mx + b with slope m = 1 + k·a and intercept b = …   (also uses C02, C04)
         C06 [theorem, known] Two lines on dials k₁ and k₂ give composites whose intercepts differ by a·b·(k₁ − k₂) in …
         C13 [checked result, reframing, bound] A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's …   (also uses C12)
@@ -834,6 +836,16 @@ Flagged axiom 5's form follows with x = 2 once every motion of a frame is set by
 - **Importance 2 (unifies):** Base 2 (a sharp edge: turns axiom 5's chosen window and memory dial into consequences of time having no direction, up to one reading, fewest entries; and shows the lossy runs carry a time direction; bounds stop at 2). *Hinges on:* Rises if 'every motion of a frame is set by the pull' follows from the axioms (for instance from a clock's state being its reading and its rate), taking axiom 5's flag off; falls if the particle results that needed a small loss can't be redone without it. Windows beyond three rest on standard linear algebra, not Lean.
 - **Uses:** C35, C78
 - **Sources and notes:** Time-reversible (symmetric) integrators, the Verlet step, one-step reversible maps as involutions (Verlet 1967; Hairer, Lubich and Wanner 2006, ch. V). Ours: axiom 5 read through C35's no time direction, with Lean proofs that one entry can't hold a pull and two force no loss.
+
+### C114 · theorem · reframing
+
+Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the wall and below it only on its near side, the moving clock stops there and nowhere before, the lean is hyperbolic and no real squeeze keeps a circle; the wall is light one way only (the other sits at infinity), past it speeds pass light, and c's value is units.
+
+- **Page:** [4.4.20.1-S](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md) A leaning helix: is a particle's speed the tilt of its clock? (write-up ready)
+- **Lean:** `LeaningHelix.Wall.light_iff_wall`, `LeaningHelix.Wall.below_light_iff`, `LeaningHelix.Wall.past_wall`, `LeaningHelix.Wall.lean_hyperbola`, `LeaningHelix.Wall.clock_stops_near_wall`, `LeaningHelix.Wall.undo_flips`, `LeaningHelix.Wall.forced_hyperbola`, `Relativity.dop_lift`, `Relativity.dop_vel`
+- **Importance 2 (unifies):** Base 2: the operation's wall, the light-speed limit and time dilation as one picture, the leaning clock; known physics, with a sharp edge (one-sided, faster than light past the wall). *Hinges on:* Rises if the operation says why a particle needs both circular turns (complex, axiom 7) and this hyperbolic lean (real).
+- **Uses:** C04, C10
+- **Sources and notes:** Minkowski 1908 (speed as hyperbolic tilt); Bondi's k-calculus 1964 (Doppler factors multiply); a real squeeze keeps only hyperbolas (linear algebra). Ours: the wall as the leaning clock's light speed, one-sided, read through the lift as Doppler factor squared.
 
 ### C71 · theorem · known · bound
 
