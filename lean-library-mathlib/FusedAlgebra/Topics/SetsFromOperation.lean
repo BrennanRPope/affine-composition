@@ -146,7 +146,8 @@ theorem card_units :
 /-! ## 3. Power sets: the lift from dial 0 to dial 1 -/
 
 /-- Subsets of a disjoint union are pairs of subsets. -/
-def powEquiv : Set (α ⊕ β) ≃ Set α × Set β := Equiv.sumArrowEquivProdArrow α β Prop
+def powEquiv : (α ⊕ β → Prop) ≃ (α → Prop) × (β → Prop) :=
+  Equiv.sumArrowEquivProdArrow α β Prop
 
 /-- **Nonempty subsets combine by `∘₁`:** with `s(n) = 2ⁿ − 1`, `s(a + b) = s(a) ∘₁ s(b)`. -/
 theorem card_nonempty_subsets (a b : ℕ) :
@@ -159,7 +160,7 @@ theorem card_nonempty_subsets (a b : ℕ) :
   omega
 
 /-- The power set count of a disjoint union, from the bijection. -/
-theorem card_pow_sum [DecidableEq α] [DecidableEq β] :
+theorem card_pow_sum :
     Fintype.card (Finset (α ⊕ β)) = Fintype.card (Finset α) * Fintype.card (Finset β) := by
   simp [Fintype.card_finset, Fintype.card_sum, pow_add]
 
@@ -192,22 +193,23 @@ theorem card_inter_cyl (hA : A ⊆ U) (hB : B ⊆ V) :
 `A × V` and `U × B`. -/
 theorem card_union_cyl (hA : A ⊆ U) (hB : B ⊆ V) (hN : (#U : ℚ) * #V ≠ 0) :
     (#((A ×ˢ V) ∪ (U ×ˢ B)) : ℚ) =
-      op (-1 / (#U * #V)) (#(A ×ˢ V) : ℚ) (#(U ×ˢ B) : ℚ) := by
+      op (-1 / ((#U : ℚ) * #V)) (#(A ×ˢ V) : ℚ) (#(U ×ˢ B) : ℚ) := by
   have h := card_union_add_card_inter (A ×ˢ V) (U ×ˢ B)
   rw [cyl_inter U V A B hA hB] at h
   have h' : (#((A ×ˢ V) ∪ (U ×ˢ B)) : ℚ) + #(A ×ˢ B) = #(A ×ˢ V) + #(U ×ˢ B) := by
     exact_mod_cast h
   simp only [card_product, Nat.cast_mul] at h' ⊢
+  have h1 : ((#U : ℚ) * #V) * ((#U : ℚ) * #V)⁻¹ = 1 := mul_inv_cancel₀ hN
   have key : (-1 / ((#U : ℚ) * #V)) * (#A * #V) * (#U * #B) = -((#A : ℚ) * #B) := by
-    field_simp
+    linear_combination (-((#A : ℚ) * #B)) * h1
   rw [op, key]; linarith
 
 /-- **Symmetric difference is the operation at the dial `−2/N`.** -/
 theorem card_symmDiff_cyl (hA : A ⊆ U) (hB : B ⊆ V) (hN : (#U : ℚ) * #V ≠ 0) :
     (#(symmDiff (A ×ˢ V) (U ×ˢ B)) : ℚ) =
-      op (-2 / (#U * #V)) (#(A ×ˢ V) : ℚ) (#(U ×ˢ B) : ℚ) := by
+      op (-2 / ((#U : ℚ) * #V)) (#(A ×ˢ V) : ℚ) (#(U ×ˢ B) : ℚ) := by
   have hs : symmDiff (A ×ˢ V) (U ×ˢ B) = ((A ×ˢ V) ∪ (U ×ˢ B)) \ ((A ×ˢ V) ∩ (U ×ˢ B)) :=
-    symmDiff_eq_sup_sdiff_inf
+    symmDiff_eq_sup_sdiff_inf _ _
   have hsub : (A ×ˢ V) ∩ (U ×ˢ B) ⊆ (A ×ˢ V) ∪ (U ×ˢ B) := inter_subset_union
   have h := card_union_add_card_inter (A ×ˢ V) (U ×ˢ B)
   have hc : (#(symmDiff (A ×ˢ V) (U ×ˢ B)) : ℚ) =
@@ -218,22 +220,23 @@ theorem card_symmDiff_cyl (hA : A ⊆ U) (hB : B ⊆ V) (hN : (#U : ℚ) * #V �
     exact_mod_cast h
   rw [cyl_inter U V A B hA hB] at hc h'
   simp only [card_product, Nat.cast_mul] at hc h' ⊢
+  have h1 : ((#U : ℚ) * #V) * ((#U : ℚ) * #V)⁻¹ = 1 := mul_inv_cancel₀ hN
   have key : (-2 / ((#U : ℚ) * #V)) * (#A * #V) * (#U * #B) = -2 * ((#A : ℚ) * #B) := by
-    field_simp
+    linear_combination (-2 * ((#A : ℚ) * #B)) * h1
   rw [hc, op, key]; linarith
 
 /-- **The slope is the complement's share:** `1 + k·x = |complement| / N` at `k = −1/N`, and the
 complement of a union of cylinders is the product of the complements. -/
-theorem compl_cyl (hA : A ⊆ U) (hB : B ⊆ V) :
+theorem compl_cyl :
     (U ×ˢ V) \ ((A ×ˢ V) ∪ (U ×ˢ B)) = (U \ A) ×ˢ (V \ B) := by
   ext ⟨x, y⟩; simp only [mem_sdiff, mem_union, mem_product]; tauto
 
 theorem slope_is_share (hN : (#U : ℚ) * #V ≠ 0) (hA : A ⊆ U) :
-    1 + (-1 / (#U * #V)) * (#(A ×ˢ V) : ℚ) = #((U \ A) ×ˢ V) / (#U * #V) := by
+    1 + (-1 / ((#U : ℚ) * #V)) * (#(A ×ˢ V) : ℚ) = #((U \ A) ×ˢ V) / ((#U : ℚ) * #V) := by
   simp only [card_product, card_sdiff_of_subset hA, Nat.cast_mul]
   rw [Nat.cast_sub (card_le_card hA)]
-  field_simp
-  ring
+  have h1 : ((#U : ℚ) * #V) * ((#U : ℚ) * #V)⁻¹ = 1 := mul_inv_cancel₀ hN
+  linear_combination (-1 : ℚ) * h1
 
 /-- **The wall is the universe:** at the dial `−1/N` the wall `−1/k = N` absorbs everything. -/
 theorem wall_is_universe (N y : ℚ) (hN : N ≠ 0) : op (-1 / N) N y = N := by
@@ -255,14 +258,15 @@ theorem op_infinite (k : ℕ) {a b : Cardinal} (ha : ℵ₀ ≤ a) :
     op (k : Cardinal) a b = max a b := by
   unfold op
   rcases Nat.eq_zero_or_pos k with rfl | hk
-  · simp only [Nat.cast_zero, zero_mul, add_zero]; exact add_eq_max ha
+  · simp only [Nat.cast_zero, zero_mul, add_zero]; exact Cardinal.add_eq_max ha
   rcases eq_or_ne b 0 with rfl | hb
-  · simp only [mul_zero, add_zero]; exact (max_eq_left (zero_le a)).symm
+  · simp only [mul_zero, add_zero]; exact (max_eq_left (zero_le ..)).symm
   have hk0 : (k : Cardinal) ≠ 0 := by exact_mod_cast hk.ne'
   have hka : (k : Cardinal) * a = a := by
-    rw [mul_comm]; exact mul_eq_left ha (le_trans (nat_lt_aleph0 k).le ha) hk0
+    rw [mul_comm]; exact Cardinal.mul_eq_left ha (le_trans (Cardinal.nat_lt_aleph0 k).le ha) hk0
   have hmax : ℵ₀ ≤ max a b := le_trans ha (le_max_left _ _)
-  rw [hka, mul_eq_max_of_aleph0_le_left ha hb, add_eq_max ha, add_eq_max hmax, max_self]
+  rw [hka, Cardinal.mul_eq_max_of_aleph0_le_left ha hb, Cardinal.add_eq_max ha,
+    Cardinal.add_eq_max hmax, max_self]
 
 /-! ## 6. Tie to the tensor product -/
 
