@@ -1,0 +1,278 @@
+/-
+  0.4.4.1 What each number system is for, and how the problem picks one
+  ======================================================================
+
+  Companion: topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md, checks.py and
+  figures.py. Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. `grind` does the ring arithmetic,
+  `decide` the integer octonion witness.
+
+  Brennan (Dec 4, 2026, 15:25): "what would they all be good for?"; 15:27: picking the right number
+  system "needs to be one of the ... something that falls out of doing the work ... part of the main
+  workflow"; 15:30: "Number systems are extremely core."
+
+  What is proved here:
+
+    A. The move picks the plane system. Take any move u whose square is a mix of itself and a number,
+       u·u = p·u + q, and keep the plane of values x + y·u. Then v = 2u − p squares to the number
+       Δ = p² + 4q (`move_square`), and the sign of Δ alone says which system the plane is:
+         Δ < 0: no value but 0 divides 0, sizes multiply: the complex plane (`move_complex`);
+         Δ = 0: v is a nonzero value that squares to 0: the dual plane (`move_dual`);
+         Δ = t², t ≠ 0: two nonzero values multiply to 0: the split plane (`move_split`).
+       On every plane the operation groups and is order-free (`plane_assoc`, `plane_comm`).
+       Δ is the discriminant that already splits the two-dial plane along k² = 4d (C07).
+
+    B. One home holds them all: the four-part join already built from the operation's turns and
+       their undo (4.4.20.1, findings 15 to 19). Inside it:
+         the mass turn squares to −1 (complex),
+         a speed flip squares to +1 (split),
+         a speed flip plus the mass turn squares to 0 (dual: a light ray) (`dual_in_join`),
+         the products of two speed flips are Hamilton's i, j, k (`quaternions_in_join`),
+         the three speed flips multiply to a quarter turn that commutes with all three (`space_i`),
+         and two square-zero values anticommute with a nonzero product: Grassmann numbers on two
+         generators (`grassmann_in_join`).
+
+    C. The octonions have no such home. Their product does not group (`oct_not_grouped`), so no
+       faithful copy of them sits inside any system whose composition groups (`no_grouped_home`),
+       in particular not among maps that compose (`no_octonions_among_maps`), the join included.
+
+  What is not proved here: that every 2-dimensional system is one of the three up to a change of
+  variable over the reals (known: the classification of quadratic algebras, cited), that the join
+  holds every real 4 × 4 map (the 16 products are independent, checked in checks.py; the Clifford
+  algebra Cl(3,1) is the real 4 × 4 matrices, cited), and the sedenions' extra walls (0.4.4, N3).
+-/
+import FusedAlgebra.Lean_0_1__Base
+import FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix
+
+namespace NumberJobs.Z
+export LeaningHelix.Zigzag (mt flip)
+end NumberJobs.Z
+
+namespace NumberJobs
+
+open CircleOp
+open Lean.Grind
+
+set_option linter.unusedSectionVars false
+
+/-! ### A. The move picks the plane system -/
+
+section Plane
+
+variable {R : Type} [CommRing R]
+
+/-- A value x + y·u of the plane made by a move u with u·u = p·u + q. -/
+@[ext] structure Pl (R : Type) where
+  x : R
+  y : R
+
+/-- Multiplying in the plane of the move u·u = p·u + q. -/
+def pmul (p q : R) (a b : Pl R) : Pl R :=
+  ⟨a.x * b.x + q * a.y * b.y, a.x * b.y + a.y * b.x + p * a.y * b.y⟩
+
+/-- The operation on the plane, a real dial k: a ∘ b = a + b + k·ab. -/
+def pcirc (p q k : R) (a b : Pl R) : Pl R :=
+  ⟨a.x + b.x + k * (pmul p q a b).x, a.y + b.y + k * (pmul p q a b).y⟩
+
+/-- On every plane the operation groups. -/
+theorem plane_assoc (p q k : R) (a b c : Pl R) :
+    pcirc p q k (pcirc p q k a b) c = pcirc p q k a (pcirc p q k b c) := by
+  simp only [pcirc, pmul]; ext <;> simp <;> grind
+
+/-- On every plane the operation is order-free. -/
+theorem plane_comm (p q k : R) (a b : Pl R) : pcirc p q k a b = pcirc p q k b a := by
+  simp only [pcirc, pmul]; ext <;> simp <;> grind
+
+/-- The lift: 1 + k·(a ∘ b) = (1 + k·a)(1 + k·b), on every plane. -/
+theorem plane_lift (p q k : R) (a b : Pl R) :
+    (⟨1 + k * (pcirc p q k a b).x, k * (pcirc p q k a b).y⟩ : Pl R)
+      = pmul p q ⟨1 + k * a.x, k * a.y⟩ ⟨1 + k * b.x, k * b.y⟩ := by
+  simp only [pcirc, pmul]; ext <;> simp <;> grind
+
+/-- The centred move v = 2u − p squares to the plain number Δ = p² + 4q: the move's own discriminant. -/
+theorem move_square (p q : R) :
+    pmul p q ⟨-p, 2⟩ ⟨-p, 2⟩ = ⟨p * p + 4 * q, 0⟩ := by
+  simp only [pmul]; ext <;> simp <;> grind
+
+/-- The size of a value: x² + p·x·y − q·y², the value times its mirror. -/
+def psize (p q : R) (a : Pl R) : R := a.x * a.x + p * a.x * a.y - q * a.y * a.y
+
+/-- Sizes multiply, on every plane. -/
+theorem psize_mul (p q : R) (a b : Pl R) :
+    psize p q (pmul p q a b) = psize p q a * psize p q b := by
+  simp only [psize, pmul]; grind
+
+/-- Four times the size is a square minus Δ times a square. -/
+theorem psize_four (p q : R) (a : Pl R) :
+    4 * psize p q a = (2 * a.x + p * a.y) * (2 * a.x + p * a.y) - (p * p + 4 * q) * (a.y * a.y) := by
+  simp only [psize]; grind
+
+end Plane
+
+private theorem sq_nonneg' (a : Int) : 0 ≤ a * a := by
+  rcases Int.le_total 0 a with h | h
+  · exact Int.mul_nonneg h h
+  · have h' : 0 ≤ -a := by omega
+    have := Int.mul_nonneg h' h'
+    rw [Int.neg_mul_neg] at this; exact this
+
+/-- **Δ < 0: the complex plane.** With a negative discriminant only the zero value has size zero, so no
+    two nonzero values multiply to zero: one wall, a point. -/
+theorem move_complex (p q : Int) (hΔ : p * p + 4 * q < 0) (a b : Pl Int)
+    (h : pmul p q a b = ⟨0, 0⟩) : a = ⟨0, 0⟩ ∨ b = ⟨0, 0⟩ := by
+  have zero_size : ∀ c : Pl Int, psize p q c = 0 → c = ⟨0, 0⟩ := by
+    intro c hc
+    have h4 := psize_four p q c
+    rw [hc] at h4
+    have hy : c.y = 0 := by
+      apply Classical.byContradiction; intro hy
+      have hyy : 0 < c.y * c.y := by
+        rcases Int.lt_or_gt_of_ne hy with h1 | h1
+        · have := Int.mul_pos (show 0 < -c.y by omega) (show 0 < -c.y by omega)
+          rw [Int.neg_mul_neg] at this; exact this
+        · exact Int.mul_pos h1 h1
+      have hpos : 0 < -(p * p + 4 * q) * (c.y * c.y) := Int.mul_pos (by omega) hyy
+      have hs := sq_nonneg' (2 * c.x + p * c.y)
+      have : -(p * p + 4 * q) * (c.y * c.y) = -((p * p + 4 * q) * (c.y * c.y)) := Int.neg_mul _ _
+      omega
+    have hx : c.x * c.x = 0 := by
+      have : psize p q c = c.x * c.x := by simp only [psize, hy]; grind
+      omega
+    have hx0 : c.x = 0 := by
+      rcases Int.mul_eq_zero.mp hx with h1 | h1 <;> exact h1
+    ext <;> simp [hx0, hy]
+  have hs : psize p q a * psize p q b = 0 := by
+    rw [← psize_mul, h]; simp [psize]
+  rcases Int.mul_eq_zero.mp hs with h1 | h1
+  · exact Or.inl (zero_size a h1)
+  · exact Or.inr (zero_size b h1)
+
+/-- **Δ = 0: the dual plane.** The centred move is a nonzero value that squares to zero. -/
+theorem move_dual (p q : Int) (hΔ : p * p + 4 * q = 0) :
+    (⟨-p, 2⟩ : Pl Int) ≠ ⟨0, 0⟩ ∧ pmul p q ⟨-p, 2⟩ ⟨-p, 2⟩ = ⟨0, 0⟩ := by
+  refine ⟨?_, ?_⟩
+  · intro h; have := congrArg Pl.y h; simp at this
+  · rw [move_square]; ext <;> simp [hΔ]
+
+/-- **Δ = t², t ≠ 0: the split plane.** (v − t)(v + t) = 0 with both factors nonzero: two walls, a light cone. -/
+theorem move_split (p q t : Int) (hΔ : p * p + 4 * q = t * t) (ht : t ≠ 0) :
+    (⟨-p - t, 2⟩ : Pl Int) ≠ ⟨0, 0⟩ ∧ (⟨-p + t, 2⟩ : Pl Int) ≠ ⟨0, 0⟩ ∧
+      (⟨-p - t, 2⟩ : Pl Int) ≠ ⟨-p + t, 2⟩ ∧ pmul p q ⟨-p - t, 2⟩ ⟨-p + t, 2⟩ = ⟨0, 0⟩ := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro h; have := congrArg Pl.y h; simp at this
+  · intro h; have := congrArg Pl.y h; simp at this
+  · intro h; have := congrArg Pl.x h; simp at this; omega
+  · simp only [pmul]; ext
+    · simp; grind
+    · simp; grind
+
+/-! ### B. One home holds them all: the built four-part join -/
+
+section Join
+
+open LeaningHelix.Zigzag hiding mt flip
+
+/-- The zero pair. -/
+def z0 : Pair := ⟨0, 0⟩
+
+/-- A speed Z.flip squares to +1: the split unit is in the join. -/
+theorem split_in_join (x : Pair) : s1 (s1 x) = x := by
+  simp only [s1, undo]; ext <;> simp
+
+/-- The mass turn squares to −1: the complex unit is in the join (finding 16's `space_mass_twice`). -/
+theorem complex_in_join (x : Pair) : Z.mt (Z.mt x) = psc (-1) x := space_mass_twice x
+
+/-- A light ray: a speed Z.flip plus the mass turn. -/
+def ray (x : Pair) : Pair := s1 x + Z.mt x
+
+/-- **The dual unit is in the join:** the light ray squares to zero, and it is not zero. -/
+theorem dual_in_join : (∀ x, ray (ray x) = z0) ∧ ray ⟨1, 0⟩ ≠ z0 := by
+  refine ⟨?_, ?_⟩
+  · intro x; simp only [ray, s1, Z.mt, Z.flip, undo, z0]; ext <;> simp <;> grind
+  · intro h; have := congrArg (fun w => w.p.re) h; simp [ray, s1, Z.mt, Z.flip, undo, z0] at this; grind
+
+/-- Hamilton's units as products of two speed flips (turns of space). -/
+def qi (x : Pair) : Pair := s3 (s2 x)
+def qj (x : Pair) : Pair := s1 (s3 x)
+def qk (x : Pair) : Pair := s2 (s1 x)
+
+/-- **The quaternions are in the join:** i² = j² = k² = −1, ij = k, jk = i, ki = j. -/
+theorem quaternions_in_join (x : Pair) :
+    qi (qi x) = psc (-1) x ∧ qj (qj x) = psc (-1) x ∧ qk (qk x) = psc (-1) x ∧
+    qi (qj x) = qk x ∧ qj (qk x) = qi x ∧ qk (qi x) = qj x := by
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+  simp only [qi, qj, qk, s1, s2, s3, psc, Z.flip, undo] <;> ext <;> simp <;> grind
+
+/-- The three speed flips multiplied: a quarter turn of space. -/
+def spaceI (x : Pair) : Pair := s1 (s2 (s3 x))
+
+/-- **Space carries its own complex unit:** the product of the three speed flips squares to −1, commutes
+    with every speed Z.flip, and anticommutes with the mass turn. -/
+theorem space_i (x : Pair) :
+    spaceI (spaceI x) = psc (-1) x ∧ spaceI (s1 x) = s1 (spaceI x) ∧ spaceI (s2 x) = s2 (spaceI x) ∧
+    spaceI (s3 x) = s3 (spaceI x) ∧ spaceI (Z.mt x) = psc (-1) (Z.mt (spaceI x)) := by
+  refine ⟨?_, ?_, ?_, ?_, ?_⟩ <;>
+  simp only [spaceI, s1, s2, s3, Z.mt, psc, Z.flip, undo] <;> ext <;> simp <;> grind
+
+/-- Two square-zero values of the join. -/
+def th1 (x : Pair) : Pair := s1 x + Z.mt x
+def th2 (x : Pair) : Pair := s2 x + s1 (s2 (s3 (Z.mt x)))
+
+/-- **Grassmann numbers on two generators are in the join:** each squares to zero, they anticommute, and
+    their product is not zero. -/
+theorem grassmann_in_join :
+    (∀ x, th1 (th1 x) = z0) ∧ (∀ x, th2 (th2 x) = z0) ∧
+    (∀ x, th1 (th2 x) + th2 (th1 x) = z0) ∧ th1 (th2 ⟨⟨0, 1⟩, 0⟩) ≠ z0 := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro x; simp only [th1, s1, Z.mt, Z.flip, undo, z0]; ext <;> simp <;> grind
+  · intro x; simp only [th2, s1, s2, s3, Z.mt, Z.flip, undo, z0]; ext <;> simp <;> grind
+  · intro x; simp only [th1, th2, s1, s2, s3, Z.mt, Z.flip, undo, z0]; ext <;> simp <;> grind
+  · intro h
+    have h1 := congrArg (fun w => w.p.re) h
+    simp [th1, th2, s1, s2, s3, Z.mt, Z.flip, undo, z0] at h1; grind
+
+end Join
+
+/-! ### C. The octonions have no such home -/
+
+/-- Integer quaternions (w, x, y, z). -/
+abbrev Q4 := Int × Int × Int × Int
+
+def qm (p q : Q4) : Q4 :=
+  let (a, b, c, d) := p; let (e, f, g, h) := q
+  (a * e - b * f - c * g - d * h, a * f + b * e + c * h - d * g,
+   a * g - b * h + c * e + d * f, a * h + b * g - c * f + d * e)
+
+def qa (p q : Q4) : Q4 := let (a, b, c, d) := p; let (e, f, g, h) := q; (a + e, b + f, c + g, d + h)
+def qs (p q : Q4) : Q4 := let (a, b, c, d) := p; let (e, f, g, h) := q; (a - e, b - f, c - g, d - h)
+def qc (p : Q4) : Q4 := let (a, b, c, d) := p; (a, -b, -c, -d)
+
+/-- Integer octonions, pairs of quaternions doubled by Cayley and Dickson: (a, b)(c, d) = (ac − d̄b, da + bc̄). -/
+abbrev Oct := Q4 × Q4
+
+def om (x y : Oct) : Oct := (qs (qm x.1 y.1) (qm (qc y.2) x.2), qa (qm y.2 x.1) (qm x.2 (qc y.1)))
+
+/-- The operation on octonions at k = 1. -/
+def ocirc (x y : Oct) : Oct := (qa (qa x.1 y.1) (om x y).1, qa (qa x.2 y.2) (om x y).2)
+
+def e1 : Oct := ((0, 1, 0, 0), (0, 0, 0, 0))
+def e2 : Oct := ((0, 0, 1, 0), (0, 0, 0, 0))
+def e4 : Oct := ((0, 0, 0, 0), (1, 0, 0, 0))
+
+/-- **The octonion operation does not group:** (e1 ∘ e2) ∘ e4 and e1 ∘ (e2 ∘ e4) differ in the last place. -/
+theorem oct_not_grouped : ocirc (ocirc e1 e2) e4 ≠ ocirc e1 (ocirc e2 e4) := by decide
+
+/-- **No grouped home holds the octonions.** If a system's composition groups, no map that loses nothing
+    can carry the octonion operation into it. -/
+theorem no_grouped_home {H : Type} (op : H → H → H) (hassoc : ∀ a b c, op (op a b) c = op a (op b c))
+    (f : Oct → H) (hinj : ∀ a b, f a = f b → a = b) (hop : ∀ a b, f (ocirc a b) = op (f a) (f b)) : False := by
+  apply oct_not_grouped
+  apply hinj
+  rw [hop, hop, hop, hop, hassoc]
+
+/-- In particular, no faithful copy of the octonions sits among maps that compose, so none in the join:
+    map composition always groups. -/
+theorem no_octonions_among_maps {X : Type} (f : Oct → (X → X)) (hinj : ∀ a b, f a = f b → a = b)
+    (hop : ∀ a b, f (ocirc a b) = f a ∘ f b) : False :=
+  no_grouped_home (fun g h => g ∘ h) (fun _ _ _ => rfl) f hinj hop
+
+end NumberJobs

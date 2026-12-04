@@ -1176,6 +1176,26 @@ FusedAlgebra.Topics.Lean_0_4_2__NumberPlane	SimpleLaws.sq_nonneg	propext
 FusedAlgebra.Topics.Lean_0_4_2__NumberPlane	SimpleLaws.tilted_re	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_0_4_2__NumberPlane	SimpleLaws.tilted_u	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_0_4_2__NumberPlane	SimpleLaws.unit_circle_is_hyperbola	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.Pl.ext	
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.Pl.ext_iff	
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.complex_in_join	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.dual_in_join	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.grassmann_in_join	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.move_complex	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.move_dual	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.move_split	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.move_square	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.no_grouped_home	
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.no_octonions_among_maps	
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.oct_not_grouped	
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.plane_assoc	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.plane_comm	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.plane_lift	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.psize_four	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.psize_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.quaternions_in_join	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.space_i	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_0_4_4_1__NumberJobs	NumberJobs.split_in_join	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_0_4_4__LawNonComm	CircleOp.LawNonComm.assoc	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_0_4_4__LawNonComm	CircleOp.LawNonComm.circ_zero	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_0_4_4__LawNonComm	CircleOp.LawNonComm.full_turn_home	propext, Classical.choice, Quot.sound
