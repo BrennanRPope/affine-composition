@@ -101,6 +101,11 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   undoing is what no time direction (C35) asks of every step, the same source as axiom 5's two entries. Values that wrap
   round escape (mod p, m ↦ m^p is the identity). Replaces Dec 3, 22:18's "a turn has finite order (Tⁿ = id)", which
   asked more: a turn of finite order is undone by its remaining ticks.
+  *Grainy steps (Dec 4, 19:57, Brennan: "Yes"):* this doesn't assume smooth space; steps may be grainy. Smoothness, if
+  any, belongs to the average over possibilities, including where the grains fall: averaged over random ticks in time,
+  the built light-speed rule comes out exactly smooth at every scale, while a fixed grid or fixed space grains get
+  there only as the grain shrinks ([4.4.20.1](../topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md),
+  finding 18, checked, not Lean). A pointer, not a change to the rule.
 - **Axiom 7, two cells combine as a product (flagged: a patch, unproven until derived).** Added with axiom 6, same
   words. The rule: **the joint values of two cells are the product of their values (the real tensor product).** The
   other reading. *What axioms 6 and 7 pay for together:* with axioms 1 to 3 they pick complex values over real,

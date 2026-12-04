@@ -109,7 +109,7 @@ too** (finding 18). On the built light-speed writer in 1+1, a fixed grid's avera
 its grain and is smooth only as the grain shrinks. If the mass turns happen only at random ticks, the average over
 where the ticks fall is exactly the smooth rule at every grain size (known: Kac's random-clock picture of Dirac's rule).
 Grains fixed in space get there only as they shrink. What comes out smooth is the averaged amplitude; each single
-placement's probabilities stay lumpy. A proposed note for axiom 6, not applied.
+placement's probabilities stay lumpy. Axiom 6's note now points here (Brennan: "Yes", 19:57).
 
 **The join is the only one: every working system holds the standard one** (finding 19, Lean). Any four maps of four
 real parts that work as three light-speed flips and a mass turn carry the same standard system, a fixed set of signed
@@ -433,7 +433,7 @@ swaps, placed faithfully. That this copy fills all four parts is rank–nullity,
       on them. It needs: grains in time independent from tick to tick, the mass weight set to m times the grain, and
       the average taken over amplitudes. It breaks for grains fixed in space (only a limit), for a fixed grid (half
       empty), and for anything read off one placement.
-    - **Proposed note for axiom 6 (not applied; Brennan's call):** "This doesn't assume smooth space: steps may be
+    - **Note for axiom 6 (added Dec 4, 19:57, Brennan: "Yes"; a pointer, the rule unchanged):** "This doesn't assume smooth space: steps may be
       grainy. Smoothness, if any, belongs to the average over possibilities, including where the grains fall; taken
       that way the built light-speed rule comes out exactly smooth at every scale (4.4.20.1, finding 18)." Axiom 6
       itself doesn't use smoothness, so the note is a pointer, not a change to the rule.

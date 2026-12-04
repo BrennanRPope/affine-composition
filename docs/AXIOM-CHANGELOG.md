@@ -15,6 +15,22 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 19:57 · axiom 6's note: grainy steps, smooth average (pointer only)
+
+- **Why:** on a call Brennan said "I think space is grainy underneath, so we definitely don't wanna assume that it's
+  smooth" and "What we might say is that the average is smooth all the way down" (the probability idea); asked whether
+  to add the pointer to axiom 6's note, he said "Yes" (19:57).
+- **Fixed:** says plainly that axiom 6 assumes no smooth space, and where smoothness can live: on the built light-speed
+  writer, the average over random ticks in time is exactly the smooth rule at every grain size (4.4.20.1 finding 18).
+- **Broke or put at risk:** nothing in the rule itself; axiom 6 stays flagged on the undo reading. The smooth average
+  is checked numerically in 1+1, not in Lean; it needs ticks independent in time and the average taken over
+  amplitudes (borrowed from quantum, unproven); fixed grids and fixed space grains reach it only as a limit, and each
+  single placement's probabilities stay lumpy.
+- **Pages and claims:** AXIOMS.md (axiom 6's note), 4.4.20.1 finding 18, INTUITIONS.md. No claim row changes.
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-04 16:04 · core result widened: the Grassmann numbers join C115
 
 - **Why:** asked whether the Grassmann numbers, proved in Lean inside the four-part join, should join core results,

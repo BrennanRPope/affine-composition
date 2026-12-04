@@ -118,7 +118,8 @@ the idea was already in print, so that nobody reads a match with the literature 
   "the probability idea"; then "borrow ideas from quantum". Checked on the built light-speed writer in 1+1: averaged
   over where random ticks fall, the amplitude is exactly the smooth rule at every grain size (known: Kac's Poisson
   picture of Dirac's rule); grains fixed in space only get there as they shrink; a fixed grid stays half empty
-  below its grain; and each single placement's probabilities stay lumpy. A proposal for him, axioms untouched.
+  below its grain; and each single placement's probabilities stay lumpy. 19:57 "Yes": axiom 6's note now points
+  to it, the rule unchanged.
   "let's prove that" (15:07, the join's uniqueness): every working four-part system holds the standard one,
   faithfully (Lean); that it fills all four parts is rank-nullity, cited.
 
