@@ -815,7 +815,7 @@ No tear at the wall, C108's one reading, is independent of the operation, no fra
 
 ### C112 · theorem · reframing · bound
 
-Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial per cell and values that never wrap, once a turn can be undone by the operation (finite order is one case): a built turn is C·(slope)^d, and undoing forces d = 1, a multiplication; the reading rules out the split swap, and the cube is no step.
+Flagged axiom 6 follows from axiom 7's reading (made only by the operation), one dial per cell and values that never wrap, once a turn can be undone by a turn built by the operation (finite order is one case): a built turn is C·(slope)^d, and undoing forces d = 1, a multiplication; the reading rules out the split swap, and the cube is no step.
 
 - **Page:** [4.4.29.32.1.1-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md) Turns built by the operation: axiom 7's reading gives axiom 6 once a turn uses the value once (write-up ready)
 - **Lean:** `TurnsBuilt.slope_circ`, `TurnsBuilt.once_is_mult`, `TurnsBuilt.place_by_place`, `TurnsBuilt.swap_not_built`, `TurnsBuilt.cube_slope`, `TurnsBuilt.cube_keeps_op`, `TurnsBuilt.cube_not_mult`, `TurnsBuilt.Clock.one_dial_form`, `TurnsBuilt.Clock.home_forces_degree_one`, `TurnsBuilt.Clock.subst_deg`, `TurnsBuilt.Clock.ticks_deg`, `TurnsBuilt.Clock.home_turn_is_mult`, `TurnsBuilt.Clock.undone_turn_is_mult`

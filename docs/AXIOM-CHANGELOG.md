@@ -15,6 +15,21 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 03:19 · reading weakened, still flagged: axiom 6 now rests on "a turn can be undone"
+
+- **Why:** shown that finite order asks more than axiom 6 needs, Brennan: "let's go ahead and go with the weaker
+  assumption... we wanna have assumptions that require less" (03:19, on a call).
+- **Fixed:** finite order (Tⁿ = id) didn't follow from axiom 2's clock: a clock that ticks by a step that isn't a whole
+  fraction of a turn never comes home. Undoing is enough: any turn that a built turn undoes is a multiplication
+  (`TurnsBuilt.Clock.undone_turn_is_mult`, C112, Lean), and no time direction (C35, proved) asks that every step can be
+  undone, the same source as axiom 5's two entries.
+- **Broke or put at risk:** the flag stays: undoing, and that the undoing turn is itself built by the operation (axiom
+  7's reading), are choices. Values that wrap round still escape (mod p). Commuting values only, one dial per cell.
+- **Pages and claims:** AXIOMS.md (axiom 6 note), docs/axioms/axioms_map.py and its picture, 4.4.29.32.1.1 (C112).
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-03 23:57 · reading swapped, still flagged: axiom 5 now rests on "every motion is set by the pull"
 
 - **Why:** asked whether axiom 5's note should rest on "every motion of a frame is set by the pull" instead of "the

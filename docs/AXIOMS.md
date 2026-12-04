@@ -92,14 +92,15 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   of that axiom the 2 things we found that would make it fall right out." The rule: **the ways a cell's value can turn
   are multiplication by values of the same kind.** It is one of the two readings the derivation of complex values
   needed ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md)).
-  *Now rests on one reading (Dec 3, 22:18, Brennan: "Swap it", and "Please use the plainest and most precise way to say
-  it since it is a core axiom"):* **a turn has finite order: repeating it some number of times returns every value to
-  itself (Tⁿ = id). Values don't wrap round.** With axiom 7's reading (a turn is built from the cell's value by the
-  operation itself, on the cell's one dial), this gives axiom 6: such a turn is C·(1 + v)^d on the slope, and Tⁿ = id
-  forces d = 1, a multiplication by a value ([4.4.29.32.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md), C112, Lean, commuting values). The
-  reading also rules out the split rung's quarter swap. Still flagged: finite order and axiom 7's reading are choices.
-  Values that wrap round escape (mod p, m ↦ m^p is the identity). Replaces 22:05's "uses the value once", which finite
-  order now gives.
+  *Now rests on one reading (Dec 4, 03:19, Brennan, choosing the weaker assumption: "we wanna have assumptions that
+  require less"):* **a turn can be undone: another turn built by the operation returns every value to itself. Values
+  don't wrap round.** With axiom 7's reading (a turn is built from the cell's value by the operation itself, on the
+  cell's one dial), this gives axiom 6: such a turn is C·(1 + v)^d on the slope, degrees multiply when turns are
+  chained, so undoing forces d = 1, a multiplication by a value ([4.4.29.32.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md), C112, Lean, commuting values). The
+  reading also rules out the split rung's quarter swap. Still flagged: undoing and axiom 7's reading are choices, though
+  undoing is what no time direction (C35) asks of every step, the same source as axiom 5's two entries. Values that wrap
+  round escape (mod p, m ↦ m^p is the identity). Replaces Dec 3, 22:18's "a turn has finite order (Tⁿ = id)", which
+  asked more: a turn of finite order is undone by its remaining ticks.
 - **Axiom 7, two cells combine as a product (flagged: a patch, unproven until derived).** Added with axiom 6, same
   words. The rule: **the joint values of two cells are the product of their values (the real tensor product).** The
   other reading. *What axioms 6 and 7 pay for together:* with axioms 1 to 3 they pick complex values over real,
