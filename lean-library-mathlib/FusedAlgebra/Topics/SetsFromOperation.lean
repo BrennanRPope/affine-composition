@@ -263,7 +263,12 @@ theorem op_infinite (k : ℕ) {a b : Cardinal} (ha : ℵ₀ ≤ a) :
   · simp only [mul_zero, add_zero]; exact (max_eq_left (zero_le ..)).symm
   have hk0 : (k : Cardinal) ≠ 0 := by exact_mod_cast hk.ne'
   have hka : (k : Cardinal) * a = a := by
-    rw [mul_comm]; exact Cardinal.mul_eq_left ha (le_trans (Cardinal.nat_lt_aleph0 k).le ha) hk0
+    have hkl : (k : Cardinal) < ℵ₀ := by
+      first
+        | exact Cardinal.natCast_lt_aleph0
+        | exact Cardinal.natCast_lt_aleph0 k
+        | simp
+    rw [mul_comm]; exact Cardinal.mul_eq_left ha (le_trans hkl.le ha) hk0
   have hmax : ℵ₀ ≤ max a b := le_trans ha (le_max_left _ _)
   rw [hka, Cardinal.mul_eq_max_of_aleph0_le_left ha hb, Cardinal.add_eq_max ha,
     Cardinal.add_eq_max hmax, max_self]
