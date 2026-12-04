@@ -2297,6 +2297,13 @@ FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.tphi_bloc
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.two_pn_miss	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.two_velocity_spin_factor	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_2_4_4__SpinningRiver	CircleOp.SpinningRiver.velocity_addition	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.circ_clock_fast	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.circ_speed_unbounded	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.hyper_clock_slow	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.hyper_compose	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.hyper_speed_below_one	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.mass_shell	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_20_1__LeaningHelix	LeaningHelix.tilted_phase	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.copies_mem	
 FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.copies_val	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_20__GrownHelix	GrownHelix.fold_append	propext

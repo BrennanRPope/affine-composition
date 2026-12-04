@@ -9,6 +9,24 @@ them, what led to it as far as we can tell, what we tried, and how it came out, 
 the idea was already in print, so that nobody reads a match with the literature as a discovery. Context marked
 *(guess)* is our reconstruction, not something he said. Newest first; add an entry whenever a hunch steers the work.
 
+## Dec 4, 2026
+
+### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
+
+- *His words (03:46 UTC, typed):* "I wonder if the helix rotation is really the path a particle took and particles are
+  rotating, but not always perpendicular to the flow of time." Told a tilt could be speed, with a limit where the turn
+  lies flat along time, at 03:48: "Have it checked".
+- *Context:* on the call he had just set apart a turn's angle, which can come back round, from the forward climb up the
+  time helix, which can't (4.4.20). *(guess)* The helix of 4.4.20 is a clock at rest; tilting it was the next picture.
+- *Tried:* [4.4.20.1](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix/README.md), Lean on rationals.
+- *Came out:* **yes, with one correction and one requirement.** The whole helix must lean, not only its circle (a
+  tilted circle with an upright climb only wobbles in time). And the lean must be hyperbolic: then every speed stays
+  below one limit, moving clocks run slow, and the leaning clock read from the frame is de Broglie's matter wave on the
+  mass shell. A circular lean, the way axiom 6's turns turn, has no speed limit and makes moving clocks run fast. The
+  "limit where it lies flat" holds for the hyperbolic lean only as an asymptote, never reached.
+- *Known math:* yes (Minkowski 1908, de Broglie 1924, the zitterbewegung helix of Schrödinger 1930 and Hestenes
+  1990). The reading as the time helix leaning is his.
+
 ## Dec 3, 2026
 
 ### Particles as knots in a smooth "quantum soup"

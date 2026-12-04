@@ -240,6 +240,7 @@ code	status	path	title	also_at	fit
 4.4.18	S	topics/4__gravity/4_4__time-study/4_4_18__winding-twist	Does the helix's winding force horizon steps to twist?		
 4.4.19	O	topics/4__gravity/4_4__time-study/4_4_19__append-only-log	Is the universe an append-only log? Information kept, entropy as scattering, time's arrow as hard reading	1.8, 7.5	
 4.4.20	O	topics/4__gravity/4_4__time-study/4_4_20__grown-helix	Does the time helix have to grow one way? And is the speed of light how long it takes to write the log?	0.4.4, 0.7	
+4.4.20.1	O	topics/4__gravity/4_4__time-study/4_4_20__grown-helix/4_4_20_1__leaning-helix	A leaning helix: is a particle's speed the tilt of its clock?		
 4.4.21	O	topics/4__gravity/4_4__time-study/4_4_21__written-edge	Can the operation give the log's written edge a direction, with every write undoable and nothing erased? (and what causal set theory offers)	0.4.4	
 4.4.22	O	topics/4__gravity/4_4__time-study/4_4_22__written-dial	Can the dial be written by the log, so the geometry moves with the dynamics? (yes, but the climb drives the dial one way)	0.7	
 4.4.23	O	topics/4__gravity/4_4__time-study/4_4_23__two-way-dial	Does a dial that pushes back give time a direction? (no, as in general relativity; and the operation's two-way rule does not clump)	0.7	
