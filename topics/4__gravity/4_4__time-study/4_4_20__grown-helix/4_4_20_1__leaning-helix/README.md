@@ -77,6 +77,12 @@ zigzag: its mass term is a step that stays put. A rule that weights the two neig
 zigzag, and it needs the zigzag to turn by the circle's turn (cos θ, i·sin θ); with a real turn there is no ordinary
 mass.
 
+**With whole-number powers only, mass comes with an arrow** (finding 12). If nothing may grow, whole numbers allow only
+a zigzag that never turns (massless) or one that turns every tick (it stands still): no mass in between. If the whole
+log may grow by a steady whole factor each tick, a mass is possible in whole numbers: keep weight 3 and turn weight 4i
+give a zigzag with cos θ = 3/5 once the growth of 5 per tick is divided out. That rule runs forward in whole numbers
+but needs roots to run back, so it has a direction in time built in.
+
 ## What was found
 
 1. **The helix must lean, not just its circle.** If only the plane of the turn tilts while the helix still climbs
@@ -251,6 +257,28 @@ mass.
       doesn't build by composing (it gives whole-number powers), and its entries are complex. So the gap closes for a
       changed log, not for the old one, and the changed log steps outside what the operation alone writes. Whether to
       swap 4.4.20's mass rule for this one is open.
+12. **Whole-number powers only** (asked on, 06:55; section J, in `Zigzag`).
+    - **No growth: no mass.** With whole-number weights the circle's turn has cos θ = ±1 or 0 (`whole_circle_turns`):
+      a zigzag that never turns (massless, the old massless log) or one that turns every tick and so never travels
+      (`always_turning_still`). A mass needs cos θ strictly between 0 and 1, and whole numbers skip that gap. Lean
+      covers the one-step circle turn; that no other whole-number rule (any turn weights, several hops per tick) does
+      better is a short Fourier argument written out here, not in Lean: a rule that neither grows nor shrinks needs
+      the two channels' growth factors to multiply to 1, which forces equal keep weights of size at most 1, and the
+      trace of any whole-number rule's step, a bounded sum of cosines with whole coefficients, can only be 0, ±1, ±2
+      or ±2·cos(nk), none of which has a mass gap.
+    - **Steady growth: mass in whole numbers.** For any keep and turn weights, each channel obeys next + (a² − b²)·(two
+      back) = a·(neighbours) (`channel_rule_any`). Keep 3 and turn 4i are whole numbers and give next + 25·(two back)
+      = 3·(neighbours) (`pythagorean_rule`): in lift form L(t+1)·L(t−1)²⁵ = (L(i−1)·L(i+1))³, whole powers the
+      operation builds by composing. Writing the log as 5 to the tick times a field and dividing out that steady
+      growth leaves exactly the time-symmetric zigzag of finding 11 with cos θ = 3/5 (`divide_growth`). Any
+      Pythagorean triple gives its own mass angle the same way.
+    - **The cost is an arrow.** Run forward, whole numbers stay whole. Run back, the rule divides by 25: from rows "1
+      at cell 0" and "all zero", the row before needs 25·x = 3 at cells ±1, which no whole number solves
+      (`back_needs_roots`). So the whole-number zigzag with mass runs one way only: forward with powers, back only with
+      roots, which the operation doesn't build. That is the log's append-only direction showing up from mass, but it
+      is a reading: the growth is a steady change of scale shared by every cell, and whether that is physical (a
+      change of units, as the local k work suggests) is open.
+    - **Not changed:** no axiom or core result; 4.4.20's log keeps its rule. Both zigzag rules are on this page.
 
 ## What it means
 
@@ -285,6 +313,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - Finding 9 takes spin in half steps of ħ, Møller's picture of a body turning as a whole with no part past light,
   and the soup knot's numbers from its saved run (4.4.29.37, itself a forced fit); the half-step topology is cited,
   not proved here.
+- Finding 12's no-growth bound is in Lean for the one-step circle turn only; the general case is an argument on the
+  page. Its growth factor is read as a steady change of scale.
 - Finding 11 works with values in the Gaussian rationals (a stand-in for complex numbers with rational parts); its
   new mass rule uses a weight cos θ, a power the operation doesn't build.
 - Finding 10 uses the self-writing log of 4.4.20 in logarithms of the lifts, with the mass term of H12; its step 2
@@ -316,6 +346,10 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - **Known:** each component of a two-state quantum walk obeys a second-order rule with the neighbours weighted by the
   keep amplitude (discrete-time quantum walks; Meyer 1996); a real (probability) turn gives Kac's telegraph instead
   (Kac 1974), the circle's turn gives Feynman's checkerboard.
+- **Known:** cyclotomic and Kronecker-type facts (a whole-number trace on the unit circle takes few values);
+  Pythagorean angles as rational rotations.
+- **New (small, ours):** a whole-number zigzag with mass exists only with a steady growth per tick, and that growth
+  makes it run one way (forward with powers, back with roots).
 - **New (small, ours):** the log's mass term is a step that stays put, so the log with mass is no zigzag (parity), and
   the reweighted log is one, needing the circle's turn.
 - **New (small, ours):** in the operation's self-writing log the front carries a change whole at exactly one cell per

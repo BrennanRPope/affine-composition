@@ -62,6 +62,11 @@
      `real_turn_grows`: a real turn weight forces a² > 1, so a uniform field grows instead of turning (no ordinary
      mass). `parity`: any rule of that shape keeps a change on the light-speed lattice. `log_mass_not_zigzag`: the
      log's mass rule breaks that parity, so it is not a light-speed zigzag in any form.
+  J. In `Zigzag`, whole-number powers only. `whole_circle_turns`: with whole-number weights the circle's turn has
+     cos θ = ±1 (never turn) or 0 (always turn). `always_turning_still`: always turning, a piece never travels.
+     `channel_rule_any`: next + (a² − b²)·(two back) = a·(neighbours) for any weights. `pythagorean_rule`: keep 3,
+     turn 4i gives next + 25·(two back) = 3·(neighbours), whole numbers. `divide_growth`: dividing out the steady
+     growth 5 per tick leaves the time-symmetric zigzag with cos θ = 3/5. `back_needs_roots`: run back, it divides by 25.
 -/
 namespace LeaningHelix
 
@@ -682,6 +687,96 @@ theorem log_mass_not_zigzag (μ d : Int) (h : μ * d ≠ 0) (F : Int → Int →
   have p := (parity F 0 hF (Front.bump d) (fun i hi => by simp [Front.bump, hi]) 1 0 (by decide)).1
   rw [p, Front.mass_stays_behind]
   intro e; apply h; omega
+
+/-! ### J. Whole-number powers only -/
+
+/-- With whole-number weights the circle's turn has only cos θ = ±1 (never turn) or 0 (turn every tick). -/
+theorem whole_circle_turns (a s : Int) (h : a * a + s * s = 1) :
+    (s = 0 ∧ (a = 1 ∨ a = -1)) ∨ (a = 0 ∧ (s = 1 ∨ s = -1)) := by
+  have sqn' : ∀ x : Int, 0 ≤ x * x := by
+    intro x
+    rcases Int.le_total 0 x with h | h
+    · exact Int.mul_nonneg h h
+    · have h' : 0 ≤ -x := by omega
+      have := Int.mul_nonneg h' h'
+      have e : -x * -x = x * x := by grind
+      omega
+  have ha : 0 ≤ a * a := sqn' a
+  have hs : 0 ≤ s * s := sqn' s
+  have sq_big : ∀ x : Int, (x ≤ -2 ∨ 2 ≤ x) → 4 ≤ x * x := by
+    intro x hx
+    rcases hx with hx | hx
+    · have : 2 ≤ -x := by omega
+      have := Int.mul_le_mul this this (by omega) (by omega)
+      have e : -x * -x = x * x := by grind
+      omega
+    · have := Int.mul_le_mul hx hx (by omega) (by omega)
+      omega
+  have ab : -1 ≤ a ∧ a ≤ 1 := by
+    rcases (show a ≤ -2 ∨ 2 ≤ a ∨ (-1 ≤ a ∧ a ≤ 1) by omega) with h' | h' | h'
+    · have := sq_big a (Or.inl h'); omega
+    · have := sq_big a (Or.inr h'); omega
+    · exact h'
+  have sb : -1 ≤ s ∧ s ≤ 1 := by
+    rcases (show s ≤ -2 ∨ 2 ≤ s ∨ (-1 ≤ s ∧ s ≤ 1) by omega) with h' | h' | h'
+    · have := sq_big s (Or.inl h'); omega
+    · have := sq_big s (Or.inr h'); omega
+    · exact h'
+  have : a = -1 ∨ a = 0 ∨ a = 1 := by omega
+  have : s = -1 ∨ s = 0 ∨ s = 1 := by omega
+  rcases ‹a = -1 ∨ a = 0 ∨ a = 1› with rfl | rfl | rfl <;>
+    rcases ‹s = -1 ∨ s = 0 ∨ s = 1› with rfl | rfl | rfl <;> simp_all
+
+/-- Turning every tick (a = 0), each channel comes back to its own cell every two ticks, R(n + 2) = b²·R(n) (for
+the circle's turn b = i, a sign flip). It never travels: a particle that only turns sits still. -/
+theorem always_turning_still (b : GQ) (R L : Nat → Int → GQ) (hw : Walks 0 b R L) (n : Nat) (i : Int) :
+    R (n + 2) i = (b * b) * R n i := by
+  obtain ⟨r2, _⟩ := hw (n + 1) i
+  obtain ⟨_, l1⟩ := hw n (i - 1)
+  have e1 : i - 1 + 1 = i := by omega
+  rw [e1] at l1
+  rw [r2, l1]
+  ext <;> simp <;> grind
+
+/-- The channel rule for any keep and turn weights: next + (a² − b²)·(two back) = a·(both neighbours). -/
+theorem channel_rule_any (a b : GQ) (R L : Nat → Int → GQ) (hw : Walks a b R L) (n : Nat) (i : Int) :
+    R (n + 2) i + (a * a - b * b) * R n i = a * (R (n + 1) (i - 1) + R (n + 1) (i + 1)) := by
+  obtain ⟨r2, _⟩ := hw (n + 1) i
+  obtain ⟨_, l1⟩ := hw n (i - 1)
+  obtain ⟨r1, _⟩ := hw n (i + 1)
+  have e1 : i - 1 + 1 = i := by omega
+  have e2 : i + 1 - 1 = i := by omega
+  rw [e1] at l1; rw [e2] at r1
+  rw [r2, l1, r1]
+  ext <;> simp <;> grind
+
+/-- A Pythagorean zigzag: keep weight 3, turn weight 4i, whole numbers. Its channel rule has whole-number powers,
+next + 25·(two back) = 3·(both neighbours). -/
+theorem pythagorean_rule (R L : Nat → Int → GQ) (hw : Walks ⟨3, 0⟩ ⟨0, 4⟩ R L) (n : Nat) (i : Int) :
+    R (n + 2) i + ⟨25, 0⟩ * R n i = ⟨3, 0⟩ * (R (n + 1) (i - 1) + R (n + 1) (i + 1)) := by
+  have := channel_rule_any ⟨3, 0⟩ ⟨0, 4⟩ R L hw n i
+  have e : (⟨3, 0⟩ * ⟨3, 0⟩ - ⟨0, 4⟩ * ⟨0, 4⟩ : GQ) = ⟨25, 0⟩ := by ext <;> simp <;> grind
+  rw [e] at this; exact this
+
+/-- Divide out the steady growth: if ψ = H·φ with H = hⁿ obeys next + h²·(two back) = a·(neighbours), then φ obeys the
+time-symmetric zigzag rule with keep weight a / h (for 3, 4, 5: cos θ = 3/5). -/
+theorem divide_growth (a h H p0 p1l p1r p2 : Rat) (hh : h ≠ 0) (hH : H ≠ 0)
+    (hψ : (H * h * h) * p2 + h * h * (H * p0) = a * ((H * h) * p1l + (H * h) * p1r)) :
+    p2 + p0 = (a / h) * (p1l + p1r) := by
+  have hq : a / h * h = a := Rat.div_mul_cancel hh
+  have z : (H * h) * ((p2 + p0) * h - a * (p1l + p1r)) = 0 := by grind
+  rcases Rat.mul_eq_zero.mp z with z | z
+  · rcases Rat.mul_eq_zero.mp z with z | z
+    · exact absurd z hH
+    · exact absurd z hh
+  · rcases Rat.mul_eq_zero.mp (show ((p2 + p0) - (a / h) * (p1l + p1r)) * h = 0 by grind) with w | w
+    · grind
+    · exact absurd w hh
+
+/-- The arrow: run forward, the whole-number rule stays in whole numbers; run back it divides by 25. From rows
+"1 at cell 0" and "all zero", the row before needs 25·x = 3 at cells ±1, which no whole number solves. -/
+theorem back_needs_roots : ∀ m : Int, 25 * m ≠ 3 * (1 + 0) - 0 := by
+  intro m; omega
 
 end Zigzag
 
