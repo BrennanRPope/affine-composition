@@ -1,6 +1,6 @@
 # Reality Check: Root Composition
 
-**0 of 60 targets met (derived).** A target counts only when the theory proves it in Lean from its own starting points (and any number it predicts lands in the measured range). The targets and their sources are in [TARGETS.md](https://github.com/BrennanRPope/reality-check/blob/main/TARGETS.md). This page is written by Reality Check's workflow on every run.
+**2 of 60 targets met (derived).** A target counts only when the theory proves it in Lean from its own starting points (and any number it predicts lands in the measured range). The targets and their sources are in [TARGETS.md](https://github.com/BrennanRPope/reality-check/blob/main/TARGETS.md). This page is written by Reality Check's workflow on every run.
 
 ![A progress bar split by label, then one square per target in its label's colour](reality-check.svg)
 
@@ -8,8 +8,8 @@
 
 | | Label | Targets | Means | Answers |
 |---|---|---|---|---|
-| ![](fit-derived.svg) | **Derived** | 0 | fully proved in Lean from the theory's own starting points; the only label that counts |  |
-| ![](fit-partlyDerived.svg) | **Partly derived** | 18 | some steps are the theory's own (in Lean, or checked by a script); the rest is open | 18 partly shown |
+| ![](fit-derived.svg) | **Derived** | 2 | fully proved in Lean from the theory's own starting points; the only label that counts | 2 proved in Lean |
+| ![](fit-partlyDerived.svg) | **Partly derived** | 16 | some steps are the theory's own (in Lean, or checked by a script); the rest is open | 16 partly shown |
 | ![](fit-adapted.svg) | **Adapted** | 5 | made to fit: an outside idea reworked into the theory's terms, or a piece chosen to match | 1 adapted, 4 forced fit |
 | ![](fit-unproven.svg) | **Unproven** | 9 | leaned on without proof here: another theory's result, data processed through another theory, or an unproved guess | 9 unproven |
 | ![](fit-ruledOut.svg) | **Ruled out** | 0 | the theory as it stands predicts something else |  |
@@ -23,7 +23,7 @@
 | M2 | Unstable particles decay at random, each kind with its own fixed half-life, so a sample falls off exponentially. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | The cheapest kept turn cannot decay (proved). No half-lives or exponential decay yet. Lean: `KeptTurns.cheapest_cannot_decay`. |
 | M3 | Particles come in a few discrete kinds, and every particle of a kind has the same mass. | ![](fit-notYet.svg) Not yet | The axioms fix no mass: a lone turn's cost grows without limit, and the only gap comes from an unproven knob (C89). |
 | M4 | Charge comes in whole steps of the electron's charge; quarks carry thirds and are never seen alone. | ![](fit-adapted.svg) Adapted (forced fit) | Turn counts are whole by construction; charge in thirds comes from three coils chosen to match (C94, forced fit). Originally from the quark model (Gell-Mann and Zweig, 1964). |
-| M5 | Matter particles have spin one half: a full turn flips their sign and only two full turns bring them back. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | A held turn flips at one full turn and returns at two (proved), but there is no lasting particle to carry it (M1). Lean: `Whirl.two_pi_lift`, `Whirl.four_pi_lift`. |
+| M5 | Matter particles have spin one half: a full turn flips their sign and only two full turns bring them back. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | A held turn flips at one full turn and returns at two (proved). The light-speed writer's turning arrays, built from the operation's turns and their undo, need four real parts in full space, Dirac's four-part form (proved, Dec 4; built on flagged axiom 6's undo). There is still no lasting particle to carry it (M1). Originally from Dirac (1928). Lean: `Whirl.two_pi_lift`, `Whirl.four_pi_lift`, `LeaningHelix.Zigzag.space_wave`, `LeaningHelix.Zigzag.one_plane_too_small`. |
 | M6 | Two identical spin-½ particles never share a state (exclusion), while whole-spin particles bunch. | ![](fit-notYet.svg) Not yet | Nothing yet on exclusion or bunching. |
 | M7 | Particles of one kind are exactly identical: swapping two changes nothing measurable. | ![](fit-notYet.svg) Not yet | Waits on a lasting particle (M1). |
 | M8 | Every particle has an antiparticle with the same mass and opposite charge, and a pair can annihilate into light. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Every kept turn has an opposite at the same cost (C89), and on a warm net a pair always meets and unwinds (4.4.29.33.3.1). Light from it, and masses to compare, wait on M1. |
@@ -60,11 +60,11 @@
 
 | Id | What reality shows | Label | Where it stands |
 |---|---|---|---|
-| L1 | There is one top speed, the same for every observer. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Velocity addition is the operation, and its walls are the light cone ±c (proved, a reframing). The dial that gives a finite top speed is chosen, not derived. Lean: `Relativity.dop_vel`, `Relativity.landscape_walls`. |
+| L1 | There is one top speed, the same for every observer. | ![](fit-derived.svg) **Derived** (met) | Met: proved in Lean for the model this sheet hands over. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10): light is exactly at the wall, every element on its near side is slower, and composing (multiplying Doppler factors, which is the operation) keeps light at light and slow below it. c = 1 is a choice of units. Originally from Einstein (1905); Bondi's k-calculus (1964). Lean: `LeaningHelix.Doppler.below_iff`, `LeaningHelix.Doppler.light_iff_wall`, `Relativity.dop_vel`. |
 | L2 | The laws are the same in every moving frame: there is no preferred frame. | ![](fit-unproven.svg) Unproven | Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81). Originally from Einstein's general covariance (1915). |
 | L3 | Space has three directions and time has one. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7. |
 | L4 | Nothing outruns light, and causes come before their effects. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same axiom-5 write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open). Lean: `GrownHelix.light_cone`, `AppendOnly.readBack_is_write`. |
-| L5 | Moving clocks run slow and moving rulers shorten. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Follows from velocity addition at the chosen dial (C10), so it shares L1's gap. |
+| L5 | Moving clocks run slow and moving rulers shorten. | ![](fit-derived.svg) **Derived** (met) | Met: proved in Lean for the model this sheet hands over. The clock rate 2D/(D² + 1) of the leaning clock is positive below light and its square is 1 − speed² (C114). Originally from Einstein (1905). Lean: `LeaningHelix.Doppler.rate_pos`, `LeaningHelix.Doppler.rate_sq`, `LeaningHelix.Wall.clock_stops_near_wall`. |
 | L6 | Two boosts in different directions leave a rotation (Thomas precession). | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial. Originally from Thomas (1926). Lean: `TwistedBoosts.twist_half_angle`. |
 
 ## Quantum behaviour
