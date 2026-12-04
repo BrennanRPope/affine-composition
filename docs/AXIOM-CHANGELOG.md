@@ -15,6 +15,21 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-04 16:04 · core result widened: the Grassmann numbers join C115
+
+- **Why:** asked whether the Grassmann numbers, proved in Lean inside the four-part join, should join core results,
+  Brennan: "Add Grassmann" (16:04).
+- **Fixed:** the number-system core result now covers anticommuting quantities: two rays in the join, th1 = s1 + mt and
+  th2 = s2 + s1s2s3·mt, each square to zero, anticommute, and multiply to something non-zero
+  (`NumberJobs.grassmann_in_join`, Lean). Their job is matter that can't share a state (Pauli exclusion).
+- **Broke or put at risk:** like the rest of the join it is only partly derived: it rests on flagged axiom 6's reading
+  (the undo applied to every value) and on finding 16's join written by hand. Two generators only; more Grassmann
+  generators need a bigger join, not built. That they describe real fermions is a reading, not shown here.
+- **Pages and claims:** AXIOMS.md (section 2, C115's row), C115 (sources note), 0.4.4.1, LEADS.md.
+- **Commit:** the push that adds this entry.
+
+---
+
 ### 2026-12-04 15:30 · core result added: the problem's moves pick the number system (C115)
 
 - **Why:** on a call, Brennan asked what each number system is good for and whether to switch between them; picking one
@@ -30,7 +45,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   applied to every value) and on finding 16's join written by hand, not derived from the tensor product. The octonions
   have no grouped home (C116, Limits), so the workflow stops before them. Tropical, p-adic and surreal numbers do jobs
   in our pages but stay unproven; p-adic values wrap round, which axiom 6 rules out. The Grassmann pair proved in the
-  same file is not added; it waits on Brennan's yes.
+  same file was not added at first; it joined at 16:04 (entry above).
 - **Pages and claims:** AXIOMS.md (section 2 and Limits; section 1 untouched), C115 (new, uses C02, C07, C10, C33,
   C114), C116 (new, a bound), 0.4.4.1 (new page), README core section, CONTRIBUTING.md workflow step.
 - **Commit:** the push that adds this entry.

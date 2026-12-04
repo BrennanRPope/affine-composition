@@ -53,7 +53,7 @@ flagged axiom or a hand-built piece), **unproven** (used, not proved here).
 | Split | speed, boosts, the light wall | C10 (velocity addition, 4.1.1); C114 (the wall is light speed, 4.4.20.1) | a move done twice puts you back (Δ > 0) | derived here (`move_split`); in the join partly derived |
 | Dual | rates, derivatives, first-order change; Galileo at s = 0 | C33 (jets, 7.2.9); the light ray s1 + mt | a move done twice is nothing (Δ = 0) | derived here (`move_dual`); in the join partly derived |
 | Quaternions | spin, turns in 3D, the half turn | `LawNonComm` (0.4.4); the Dirac four-part form (4.4.20.1, findings 16 to 19); 3.2 | moves stop commuting but still group | partly derived (`quaternions_in_join`) |
-| Grassmann | matter that can't share a state (Pauli exclusion); anticommuting rays | new here: two rays in the join, each squares to zero, they anticommute | swapping two moves flips the sign and repeating one kills it | partly derived (`grassmann_in_join`), **new, not yet core: Brennan's call** |
+| Grassmann | matter that can't share a state (Pauli exclusion); anticommuting rays | new here: two rays in the join, each squares to zero, they anticommute | swapping two moves flips the sign and repeating one kills it | partly derived (`grassmann_in_join`), new here; core since Dec 4, 16:04 (Brennan: "Add Grassmann") |
 | Octonions | no job inside the operation; outside it, 9 + 1 directions (G3 in 0.4.4) and Hopf invariant one (7.3.1) | 0.4.4 N1 (they fail to group) | your moves stop grouping: you have left the operation | bound, proved (`no_grouped_home`) |
 | Sedenions | extra walls (two non-zero values combine to the wall) | 0.4.4 N3 | never inside the operation | checked numerically (0.4.4) |
 | Tropical | the coldest view: sums become max or min | 9.3.2 (Maslov dequantization: ∘ₖ with a + b + 1/k is a semiring at every k); 8.3.4 (Liebig's law of the minimum); 3.4.1 | only the biggest term matters | unproven here (known math: Maslov, Litvinov) |
@@ -107,7 +107,6 @@ Worked examples, all from results we already have:
 ## Open
 
 - Prove a tropical slice in Lean (Maslov's semiring at the cold end of the dial, 9.3.2) so it can move to derived.
-- Grassmann into core results: proved here (partly derived), waiting on Brennan's yes.
 - The surreal numbers have no route from the operation yet; say so wherever they come up.
 
 ## Assumptions
