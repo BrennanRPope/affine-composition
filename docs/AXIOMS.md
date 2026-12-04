@@ -315,6 +315,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   by the same amount each tick, any rate allowed). That alone forces the two-entry Verlet step with no loss, makes the
   pull the second difference, and gives three entries a motion no pull set (C113, Lean). It is a statement about axiom
   2's clock; whether axiom 2 already says it is Brennan's call.
+  Round 4 (Dec 4, 22:18): the operation alone doesn't force it. For any rule, every steady rate pins the two-entry
+  step, but a three-entry rule built by the operation alone is fair to every zero, keeps steady runs and has no time
+  direction, yet lets a free frame speed up (C113, Lean). What is left is "a frame reads two entries" (6.2.9.3.1.1).
 - **Every mass slows its clock the same way.** Needed for the sync pull to attract every pair (4.4.29.18); opposite
   offsets repel. *Might come from:* a knot holding turns always lagging the sea (untested).
 - **The Riemann hypothesis, treated as proved** (Dec 2, 2026; Brennan: "I want to drop it as a goal. Treat it as

@@ -26,6 +26,17 @@
      and then whatever departs from steady is the pull. A three-entry rule that keeps steady clocks also runs
      1, c, c², … (steady only if c = 1) or, when c = 1, the squares: a motion no pull set, unless it ignores its oldest
      entry (c = 0).
+  E. (round 4, Dec 4) `fair_one_entry`, `fair_one_entry_one_rate`, `steady_forces_verlet`, `verlet_keeps_step`,
+     `verlet_reverses`, `verlet_fair`, `speedup_fair`, `speedup_keeps_steady`, `speedup_reverses`,
+     `speedup_runs_faster`, `faster_not_steady`, `squares_on_dial0`: on the operation itself, for any rule (no
+     linearity). A one-entry update fair to every zero of turn is composing with one built-in value, so it has one
+     rate. A two-entry update that continues every steady run, at every rate, must be y ∘ (y ⊖ y'), and then every
+     run is steady, it has no time direction and it is fair. But a three-entry rule built by the operation alone is
+     fair, keeps every steady run, has no time direction, and also runs a frame that speeds up with no pull. So the
+     operation (with fair zeros, undo and no time direction) doesn't force axiom 5; what is left is "two entries".
+  F. (round 4) `moving_squares`, `tick_keeps_area`: the two-entry step with a linear pull w keeps area, and its moving
+     part squares to w(w − 4): dual numbers with no pull (and at the grain's edge w = 4), complex for 0 < w < 4,
+     split outside. The pull picks the number system.
 -/
 open Lean.Grind
 namespace TwoEntries
@@ -171,3 +182,194 @@ theorem three_steady_squares (a b : Int)
   subst ea; subst eb; grind
 
 end TwoEntries.Steady
+
+set_option linter.unusedSimpArgs false
+/-! ## E. (round 4) From the operation alone: what it forces, and what it leaves open -/
+namespace TwoEntries.FromOperation
+
+/-- What is used about the operation: it groups, commutes, has a do-nothing value (0 for a + b + k·ab), and every
+value has an undo (axiom 6). The operation a + b + k·ab has all four wherever 1 + k·a isn't 0. -/
+structure Ops (R : Type) where
+  e : R
+  op : R → R → R
+  undo : R → R
+  assoc : ∀ a b c, op (op a b) c = op a (op b c)
+  comm : ∀ a b, op a b = op b a
+  e_op : ∀ a, op e a = a
+  op_undo : ∀ a, op a (undo a) = e
+
+variable {R : Type} (O : Ops R)
+
+theorem op_e (a : R) : O.op a O.e = a := by rw [O.comm]; exact O.e_op a
+
+theorem undo_op (a : R) : O.op (O.undo a) a = O.e := by rw [O.comm]; exact O.op_undo a
+
+/-- Composing with a value and then with its undo gives back what you started with. -/
+theorem cancel (a b : R) : O.op (O.op a b) (O.undo b) = a := by
+  rw [O.assoc, O.op_undo, op_e]
+
+theorem undo_unique (a b : R) (h : O.op a b = O.e) : b = O.undo a := by
+  have : O.op (O.undo a) (O.op a b) = O.op (O.undo a) O.e := by rw [h]
+  rw [← O.assoc, undo_op, O.e_op, op_e] at this; exact this
+
+theorem undo_undo (a : R) : O.undo (O.undo a) = a :=
+  (undo_unique O (O.undo a) a (undo_op O a)).symm
+
+theorem undo_op_op (a b : R) : O.undo (O.op a b) = O.op (O.undo a) (O.undo b) := by
+  symm; apply undo_unique
+  calc O.op (O.op a b) (O.op (O.undo a) (O.undo b))
+      = O.op (O.op a (O.undo a)) (O.op b (O.undo b)) := by
+        rw [O.assoc, O.assoc]; congr 1; rw [← O.assoc, ← O.assoc, O.comm b (O.undo a)]
+    _ = O.e := by rw [O.op_undo, O.op_undo, O.e_op]
+
+theorem lc (a b c : R) : O.op a (O.op b c) = O.op b (O.op a c) := by
+  rw [← O.assoc, O.comm a b, O.assoc]
+
+theorem cancel_l (a b : R) : O.op a (O.op (O.undo a) b) = b := by rw [← O.assoc, O.op_undo, O.e_op]
+
+theorem cancel_l' (a b : R) : O.op (O.undo a) (O.op a b) = b := by rw [← O.assoc, undo_op, O.e_op]
+
+theorem skip1 (a b : R) : O.op a (O.op b (O.undo a)) = b := by rw [lc O, O.op_undo, op_e]
+
+theorem skip1' (a b c : R) : O.op a (O.op b (O.op (O.undo a) c)) = O.op b c := by rw [lc O, cancel_l]
+
+theorem skip2 (a b c : R) : O.op a (O.op b (O.op c (O.undo a))) = O.op b c := by rw [lc O, skip1]
+
+theorem skip2' (a b c d : R) : O.op a (O.op b (O.op c (O.op (O.undo a) d))) = O.op b (O.op c d) := by
+  rw [lc O, skip1']
+
+theorem skip3 (a b c d : R) : O.op a (O.op b (O.op c (O.op d (O.undo a)))) = O.op b (O.op c d) := by
+  rw [lc O, skip2]
+
+theorem skip3' (a b c d f : R) :
+    O.op a (O.op b (O.op c (O.op d (O.op (O.undo a) f)))) = O.op b (O.op c (O.op d f)) := by
+  rw [lc O, skip2']
+
+/-- The step from one entry to the next, read by the operation: `b ⊖ a`. -/
+def step (a b : R) : R := O.op b (O.undo a)
+
+/-- A steady run: each entry is the last one composed with the same step r. -/
+def steady (p r : R) : Nat → R
+  | 0 => p
+  | n + 1 => O.op (steady p r n) r
+
+/-- **Fair to zeros forces the operation.** A one-entry update that treats every zero of turn alike (relabelling all
+readings by composing with c relabels the result the same way, axiom 2) is composing with one fixed value. -/
+theorem fair_one_entry (T : R → R) (hT : ∀ c y, T (O.op c y) = O.op c (T y)) (y : R) :
+    T y = O.op y (T O.e) := by
+  have := hT y O.e; rwa [op_e] at this
+
+/-- So a one-entry update can't keep every steady rate: it composes with one built-in step. -/
+theorem fair_one_entry_one_rate (T : R → R) (hT : ∀ c y, T (O.op c y) = O.op c (T y)) (p r : R)
+    (hs : T p = O.op p r) : r = T O.e := by
+  have h := fair_one_entry O T hT p
+  rw [hs] at h
+  have := congrArg (fun x => O.op (O.undo p) x) h
+  simp only [← O.assoc, undo_op, O.e_op] at this; exact this
+
+/-- **Two entries, any rule at all.** If a two-entry update (newest first) continues every steady run steadily,
+at every rate, it is the operation's Verlet step y ∘ (y ⊖ y'). No linearity, no memory dial, no fairness assumed. -/
+theorem steady_forces_verlet (T : R → R → R) (hS : ∀ p r, T (O.op p r) p = O.op (O.op p r) r) (y y' : R) :
+    T y y' = O.op y (step O y' y) := by
+  have hy : O.op y' (step O y' y) = y := by
+    unfold step; rw [O.comm y (O.undo y'), ← O.assoc, O.op_undo, O.e_op]
+  have := hS y' (step O y' y); rwa [hy] at this
+
+/-- The Verlet step of the operation. -/
+def verlet (y y' : R) : R := O.op y (step O y' y)
+
+/-- With two entries every run is steady: any start is already a steady run, and the step never changes. -/
+theorem verlet_keeps_step (y y' : R) : step O y (verlet O y y') = step O y' y := by
+  unfold verlet step
+  simp only [O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1', skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- It has no time direction: read backwards, the run obeys the same rule. -/
+theorem verlet_reverses (y y' : R) : verlet O y (verlet O y y') = y' := by
+  unfold verlet step
+  simp only [undo_op_op, undo_undo, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1', skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- It treats every zero of turn alike. -/
+theorem verlet_fair (c y y' : R) : verlet O (O.op c y) (O.op c y') = O.op c (verlet O y y') := by
+  unfold verlet step
+  simp only [undo_op_op, undo_undo, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1', skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- **What the operation leaves open.** A three-entry update built by the operation alone: compose the last entry with
+its last step and with the change of step, y ∘ (y ⊖ y') ∘ ((y ⊖ y') ⊖ (y' ⊖ y'')). -/
+def speedup (y y' y'' : R) : R := O.op (O.op y (step O y' y)) (step O (step O y'' y') (step O y' y))
+
+/-- It treats every zero of turn alike (axiom 2). -/
+theorem speedup_fair (c y y' y'' : R) :
+    speedup O (O.op c y) (O.op c y') (O.op c y'') = O.op c (speedup O y y' y'') := by
+  unfold speedup step
+  simp only [undo_op_op, undo_undo, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1',
+    skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- It keeps every steady run steady, at every rate. -/
+theorem speedup_keeps_steady (p r : R) :
+    speedup O (O.op (O.op p r) r) (O.op p r) p = O.op (O.op (O.op p r) r) r := by
+  unfold speedup step
+  simp only [undo_op_op, undo_undo, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1',
+    skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- It has no time direction: read backwards, the run obeys the same rule (so every step can be undone). -/
+theorem speedup_reverses (y y' y'' : R) : speedup O y' y (speedup O y y' y'') = y'' := by
+  unfold speedup step
+  simp only [undo_op_op, undo_undo, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1',
+    skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- But with no pull it also runs a frame that speeds up: steps r, r ∘ d, r ∘ d ∘ d, … for any d. -/
+theorem speedup_runs_faster (p r d : R) :
+    speedup O (O.op (O.op p r) (O.op r d)) (O.op p r) p
+      = O.op (O.op (O.op p r) (O.op r d)) (O.op (O.op r d) d) := by
+  unfold speedup step
+  simp only [undo_op_op, undo_undo, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1',
+    skip2, skip2', skip3, skip3', O.e_op, op_e]
+
+/-- Such a run is steady only if d does nothing. -/
+theorem faster_not_steady (p r d : R) (h : step O (O.op p r) (O.op (O.op p r) (O.op r d)) = step O p (O.op p r)) :
+    d = O.e := by
+  unfold step at h
+  simp only [undo_op_op, O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1',
+    skip2, skip2', skip3, skip3', O.e_op, op_e] at h
+  have := congrArg (fun x => O.op x (O.undo r)) h
+  simp only [O.assoc, O.comm, lc O, O.op_undo, undo_op, cancel_l, cancel_l', skip1, skip1', skip2, skip2', skip3,
+    skip3', O.e_op, op_e] at this
+  exact this
+
+/-- The plain dial (k = 0, a + b) as a case of the operation. -/
+def dial0 : Ops Int where
+  e := 0
+  op a b := a + b
+  undo a := -a
+  assoc a b c := by omega
+  comm a b := by omega
+  e_op a := by omega
+  op_undo a := by omega
+
+/-- On the plain dial the free run 0, 1, 4 goes on to 9: the squares, a motion no pull set. -/
+theorem squares_on_dial0 : speedup dial0 4 1 0 = 9 := by decide
+
+end TwoEntries.FromOperation
+
+/-! ## F. (round 4) The pull picks the number system -/
+namespace TwoEntries.PullSystem
+
+/-- The two-entry step with a linear pull w (per tick², toward 0): (newest, last) ↦ ((2 − w)·newest − last, newest). -/
+def tick {R : Type} [CommRing R] (w : R) (v : R × R) : R × R := ((2 - w) * v.1 - v.2, v.1)
+
+/-- Its moving part J = 2·tick − (2 − w), which squares to w(w − 4) times what it acts on. -/
+def moving {R : Type} [CommRing R] (w : R) (v : R × R) : R × R :=
+  (2 * (tick w v).1 - (2 - w) * v.1, 2 * (tick w v).2 - (2 - w) * v.2)
+
+/-- **The pull picks the number system.** The moving part squares to w(w − 4): zero with no pull (dual numbers, a
+steady clock), negative for 0 < w < 4 (complex, ringing), positive for w < 0 or w > 4 (split, running away). -/
+theorem moving_squares {R : Type} [CommRing R] (w : R) (v : R × R) :
+    moving w (moving w v) = ((w * w - 4 * w) * v.1, (w * w - 4 * w) * v.2) := by
+  simp only [moving, tick]; ext <;> simp <;> grind
+
+/-- The step keeps area (determinant 1): no loss, so no time direction (C35). -/
+theorem tick_keeps_area {R : Type} [CommRing R] (w a b c d : R) :
+    (tick w (a, b)).1 * (tick w (c, d)).2 - (tick w (a, b)).2 * (tick w (c, d)).1 = a * d - b * c := by
+  simp only [tick]; grind
+
+end TwoEntries.PullSystem

@@ -6,6 +6,11 @@
 > picture". At 20:53: "if we've identified something as central and not proven, I think we can just keep working on it
 > until we run into an answer." At 21:23: "the guideline is both central and low."
 
+**Round 4 (Dec 4, 22:18): the operation alone doesn't force axiom 5, but it forces all of it except one choice: that a
+frame reads two entries, its reading and its last step. A three-entry rule built by the operation alone passes every
+other test and lets a free frame speed up (Lean). On the way: the pull picks the number system, dual numbers with no
+pull, complex while the frames ring, split past the grain's edge.**
+
 **Round 2 (Dec 3, 22:20): "fewest entries" comes down to "every motion of a frame is set by the pull": a three-entry
 rule with no time direction always carries a motion the pull doesn't set (Lean).**
 
@@ -54,6 +59,44 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
    its oldest entry (c = 0, two entries after all). So "every motion is set by the pull" and "a free clock runs steady"
    say the same thing, and the second is about axiom 2's clock alone.
 
+6. **Round 4: from the operation alone** (`TwoEntries.FromOperation`, `TwoEntries.PullSystem`; Dec 4, 22:10, Brennan
+   picked axiom 5 next). Rounds 1 to 3 worked with linear rules. This round asks the operation itself, for any rule at
+   all, using only that it groups, commutes, has a do-nothing value and an undo (axiom 6).
+
+   ![Round 4: with no pull, steady clocks against a frame that speeds up; with a pull, the number system the pull picks](figures/pullsystem.png)
+
+   *Left: with no pull, a two-entry frame can only run steady (blue, any rate), but a three-entry rule built by the
+   operation alone also runs frames that speed up (orange). Right: with a pull w, the step's moving part squares to
+   w(w − 4), so the pull picks the number system.*
+
+   - **Fair to zeros makes an update the operation** (`fair_one_entry`, `fair_one_entry_one_rate`). If relabelling
+     every reading by composing with c relabels the result the same way (each frame's zero is its own, axiom 2), a
+     one-entry update is y ↦ y ∘ a for one built-in a. So one entry gives every frame the same rate: a shared clock rate.
+   - **Two entries: one rule, and every run steady** (`steady_forces_verlet`, `verlet_keeps_step`, `verlet_reverses`,
+     `verlet_fair`). Ask only that every steady run goes on steadily, at every rate. Then the update must be
+     y ∘ (y ⊖ y'), the operation's own Verlet step: no linearity, memory dial or fairness assumed. Since any two
+     entries start some steady run, every run of it is steady; it has no time direction and treats every zero alike.
+   - **Three entries: the operation doesn't stop them** (`speedup_fair`, `speedup_keeps_steady`, `speedup_reverses`,
+     `speedup_runs_faster`, `faster_not_steady`, `squares_on_dial0`). The rule y ∘ (y ⊖ y') ∘ ((y ⊖ y') ⊖ (y' ⊖ y''))
+     is built by the operation and its undo alone. It treats every zero alike, keeps every steady run steady, and read
+     backwards obeys itself, so every step can be undone. Yet with no pull it runs a frame whose step grows by the same
+     d each tick, for any d; on the plain dial, 0, 1, 4, 9, 16, 25. So the operation, axiom 2's own zeros, axiom 6's
+     undo and C35's no time direction together don't force axiom 5. Axiom 5 is the same as "a frame reads two
+     entries": its reading and its last step, nothing older.
+   - **The pull picks the number system** (`moving_squares`, `tick_keeps_area`). With a linear pull w per tick², the
+     two-entry step keeps area (no loss) and its moving part squares to w(w − 4) times what it acts on. That is the
+     number-system rule ([0.4.4.1](../../../../../0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md)) read
+     off the step: square 0 is dual numbers, a steady clock (no pull) or a steady flip (w = 4, the grain's edge,
+     `verlet_flip`); negative is complex, frames that ring (0 < w < 4); positive is split, frames that run away
+     (w < 0, a push) or flip and run away (w > 4, a pull too strong for the grain). The free clock is the dial-0 member
+     of the family, the plain sum a + b. [pullsystem.py](pullsystem.py) checks all of this numerically on dial 1
+     (saved output [pullsystem_output.txt](pullsystem_output.txt)).
+
+   What it leaves: the flag stays. The choice is now as small as it can be stated in the operation's terms: **a frame
+   carries its reading and its last step, nothing more.** Whether that already follows from what a cell holds (axiom 6:
+   turns are multiplications by values of the same kind; a value has two parts, so a frame's turn acts on two
+   entries) is the next thing to try; it is a lead, not a proof.
+
 So "fewest entries" has a plainer reason behind it: **every motion of a frame is set by the pull.** With no time
 direction, that gives exactly two entries (Lean for three; linear algebra beyond).
 
@@ -77,9 +120,18 @@ Brennan's call.
 - Section A's pull is linear; section B's pull F is any function of the last entry; values in a commutative ring with
   no zero divisors where a step needs it.
 - Checks: a ring of 20 frames with a linear pull, numerically only.
+- Round 4: the operation is used only through grouping, commuting, a do-nothing value and an undo, so it holds on any
+  dial where 1 + k·a isn't 0; "fair to zeros" reads axiom 2's own zero of turn as relabelling by composition; part F's
+  pull is linear in the reading with a fixed tick; pullsystem.py's dial-1 runs are numerical.
 
 ## Known vs new
 
+- Known: a 2×2 real matrix generates complex, dual or split numbers by the sign of its discriminant (Harkin and
+  Harkin, Math. Magazine 77 (2004) 118); the leapfrog step is stable for ω²Δt² < 4 (standard). Translation-equivariant
+  maps on a group are translations (standard).
+- Ours (round 4): that the operation and the other axioms leave axiom 5 open (the three-entry rule built by the
+  operation, in Lean), that for any rule "every steady rate" pins the two-entry step, and reading the pull's strength
+  as the choice of number system.
 - Known: time-reversible integrators and the Verlet (leapfrog) step are reversible; one-step reversible maps are
   involutions (standard; Hairer, Lubich and Wanner, *Geometric Numerical Integration*, 2006, ch. V).
 - Ours (reframing): reading axiom 5 through C35's "no time direction", the Lean proofs that one entry can't hold a pull
@@ -92,6 +144,7 @@ Lean: [Lean_6_2_9_3_1_1__TwoEntries.lean](../../../../../../lean-library/FusedAl
 
 ## Sources
 
+- A. A. Harkin, J. B. Harkin, Geometry of generalized complex numbers, Mathematics Magazine 77 (2004) 118.
 - E. Hairer, C. Lubich, G. Wanner, *Geometric Numerical Integration*, Springer 2006, chapter V (symmetric methods).
 - L. Verlet, Phys. Rev. 159 (1967) 98, for the step.
 - 6.2.9.3.1 (momentum on the clock net), 4.4.23 (C35, the two-way dial) in this repo.

@@ -1,0 +1,12 @@
+A1 Verlet on dial 1, start 0, 0.05: largest change of step over 20 ticks = 2.98e-16
+A2 three-entry rule from a steady start (step 0.05): largest change of step = 1.29e-15
+A3 three-entry rule read backwards: largest miss returning to the start = 1.39e-13
+A4 three-entry rule from a speeding start (d = 0.01): change of step each tick = 0.010000 to 0.010000
+A5 plain dial, free run from 0, 1, 4: [0, 1, 4, 9, 16, 25]
+B  pull w, moving part squared (w(w-4)), system, |reading| after 60 ticks from (1, 1):
+   w = -0.3:   1.29  split    |reading| = 7.95e+13
+   w =  0.0:   0.00  dual     |reading| = 4
+   w =  1.0:  -3.00  complex  |reading| = 1
+   w =  3.0:  -3.00  complex  |reading| = 1
+   w =  4.0:   0.00  dual     |reading| = 1
+   w =  4.3:   1.29  split    |reading| = 3.01e+14
