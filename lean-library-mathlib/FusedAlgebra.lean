@@ -52,6 +52,7 @@ public import FusedAlgebra.Topics.QuantumNoise
 public import FusedAlgebra.Topics.Relativity
 public import FusedAlgebra.Topics.Rulecraft
 public import FusedAlgebra.Topics.RungShape
+public import FusedAlgebra.Topics.SetsFromOperation
 public import FusedAlgebra.Topics.ShapeDirections
 public import FusedAlgebra.Topics.SolitonsRungs
 public import FusedAlgebra.Topics.Statistics
