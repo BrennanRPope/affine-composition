@@ -4,7 +4,7 @@
 
 Reality Check is a public, theory-neutral list of things we know about reality, from particles to the whole universe, kept in its own repo so any theory of everything can be run against it: [github.com/BrennanRPope/reality-check](https://github.com/BrennanRPope/reality-check) (Brennan, Dec 2, 2026: "anything we know about reality that we're trying to match to this theory of everything"). A target counts as met only when it is proved in Lean from the theory's own starting points.
 
-**The live score** is on the [score page](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md): every target with Root Composition's answer and its coloured label, a progress bar split by label, and this picture. On Dec 3, 2026 it is 0 of 60 derived: 18 partly derived, 5 adapted, 9 unproven, 28 not yet.
+**The live score** is on the [score page](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md): every target with Root Composition's answer and its coloured label, a progress bar split by label, and this picture. On Dec 4, 2026 it is 2 of 60 derived (light's speed limit L1 and moving clocks L5): 16 partly derived, 5 adapted, 9 unproven, 28 not yet. On Dec 3 it was 0 of 60.
 
 ## The labels
 
@@ -39,13 +39,16 @@ Brennan, Dec 3, 2026: "I'm wanting to be able to see at a glance ... where we're
 - **The append-only log (Dec 3, 2026).** Brennan: "Append-only log", the gap behind "causes before effects" (L4) and "information is preserved" (T4). With flagged axiom 5 the last two entries fix the whole past, so nothing is erased off the wall, and reading back costs ln(1/μ) per clock per step when the memory dial μ < 1 (proved; C102, [4.4.30](../topics/4__gravity/4_4__time-study/4_4_30__append-only-from-axioms/README.md)). But reading back is the same write with dial 1/μ, so which way is the future stays one bit outside the axioms. Both targets stay partly: the proofs rest on flagged axiom 5, and the arrow isn't derived.
 - **The labels (Dec 3, 2026).** Every answer got a coloured label and, where the idea came from elsewhere, a credit note. Energy as a turning rate (Q7) moved from unproven to adapted: E = ħω is Planck's and Einstein's rule reworked into the operation's quantum dial (C14, a reading we hold), not taken over as it stands. The four forced fits (M4, M10, F3, Q4) show as adapted. Nothing else moved.
 
-After these rounds the score is still 0 of 60 derived (18 partly derived, 5 adapted, 9 unproven, 28 not yet).
+- **The first two met (Dec 4, 2026).** Brennan: "I feel like there's still a lot we could do to write lean proofs". The sheet had no model, so no goal could be proved for it. It now hands over two pieces: units (c = 1; c's value is units, C114) and a velocity kit, a velocity named by its Doppler factor D ≥ 0 with lift D², composed by multiplying, which is the operation (`LeaningHelix.Doppler.compose_is_operation`). With the wall = light speed core result (C114), light's speed limit (L1) and moving clocks (L5) are proved for that model in Lean, the goal's own statement checked by Lean, so both count as derived, credited to Einstein (1905) and Bondi's k-calculus. C114 rests on no flagged axiom. Displacements, influences and histories are not handed over yet, so L2, L3, L4 and L6 stay open: a velocity on one line can't show Thomas's twist (L6), and which way causes run is still one bit outside the axioms (L4, C102). Spin as the Dirac four-part form on the light-speed writer (findings 14 to 17) adds to M5's note but needs a lasting particle (M1), so it stays partly.
+
+After these rounds the score is 2 of 60 derived (16 partly derived, 5 adapted, 9 unproven, 28 not yet).
 
 ## Assumptions
 
 - An answer is labelled by the claims it cites in docs/claims.csv; where a claim rests on flagged axioms or a working assumption, the note says so. Anything resting on a flagged axiom is at most partly derived, since flagged axioms are unproven until derived.
 - Credit notes (`origin`) name where an idea first appeared, from general knowledge of the history; they are citations for readers, not evidence.
-- Proved means a named Lean theorem exists in the library. The run checks the names, not that each theorem means what the note says; that is for a reader to judge.
+- A met target (L1, L5) carries a Lean proof of Reality Check's own goal for the model the sheet hands over, so Lean checks what is proved. For the other answers the run checks only that the named theorems exist, not that each means what the note says; that is for a reader to judge.
+- The model's velocity kit reads the lift as the Doppler factor squared (C114). That reading is a choice of ruler; a reader who rejects it rejects L1 and L5 with it.
 - The target list is not finished and lives in the Reality Check repo, where ids are permanent. The score page always uses its latest version.
 
 ## Known vs new

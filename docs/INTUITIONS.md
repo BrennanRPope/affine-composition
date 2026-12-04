@@ -95,6 +95,14 @@ the idea was already in print, so that nobody reads a match with the literature 
   14:52 "Swap it": 4.4.20's log takes the built four-part rule as its mass rule; the old rule (one more power of the
   cell's own entry) stays there as a kept miss. No core result changed (the massless rule, C28, is untouched). Open:
   writing the four-part rule cell by cell and checking it still reads back.
+  Grainy space, smooth average (call, 15:02-15:04, relayed): "I think space is grainy underneath, so we definitely
+  don't wanna assume that it's smooth"; "What we might say is that the average is smooth all the way down", meaning
+  "the probability idea"; then "borrow ideas from quantum". Checked on the built light-speed writer in 1+1: averaged
+  over where random ticks fall, the amplitude is exactly the smooth rule at every grain size (known: Kac's Poisson
+  picture of Dirac's rule); grains fixed in space only get there as they shrink; a fixed grid stays half empty
+  below its grain; and each single placement's probabilities stay lumpy. A proposal for him, axioms untouched.
+  "let's prove that" (15:07, the join's uniqueness): every working four-part system holds the standard one,
+  faithfully (Lean); that it fills all four parts is rank-nullity, cited.
 
 ### A particle's helix leans: "rotating, but not always perpendicular to the flow of time"
 
