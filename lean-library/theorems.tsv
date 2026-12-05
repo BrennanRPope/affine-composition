@@ -2657,16 +2657,22 @@ FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.rezero_iff
 FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.rezero_is_mult	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.rezero_undone	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_2__NoSharedZero	NoSharedZero.square_moves_zero	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.conj_not_idem	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.cube_mul	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.grouping_idem	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.grouping_keeps_is_op	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.joint_from_zero	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.meet_zero	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.nrm_mul	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.numbers_joint	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.numbers_joint_adds	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.pair_not_one_zero	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.pair_two_zeros	
+FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.place_zero	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.product_one_zero	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.triple_keeps_reals	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.triple_mult	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.triple_not_idem	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.triple_witness	
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.J_sq	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1__ReadingsFromCore	ReadingsFromCore.circ_order_gap	propext, Classical.choice, Quot.sound

@@ -5,6 +5,9 @@
 2. The side-by-side pair (a, b) fails that and passes the two-zero version.
 3. Complex cells: rho_n(z) = |z|·(z/|z|)^n multiplies for every n, keeps every real number exactly when n is odd,
    and adds only for n = 1 and n = -1 (the value and its conjugate).
+4. Round 2, grouping: the joint J_n(a, b) = rho_n(a)·rho_n(b) groups (J(J(a,b),c) = J(a,J(b,c))) only for n = 1, and
+   rho_n is idempotent only for n = 1. Keeping information is needed too: on a grain of 12 turns, the map that keeps
+   each turn's 2-power part is idempotent, multiplies and keeps -1 and i, but loses information and doesn't add.
 """
 import cmath
 import itertools
@@ -63,5 +66,27 @@ for n in range(-5, 6):
 
 check("n=3 witness: rho(1+i) = -1+i, rho(1)+rho(i) = 1-i",
       abs(rho(3, 1 + 1j) - (-1 + 1j)) < 1e-12 and abs(rho(3, 1) + rho(3, 1j) - (1 - 1j)) < 1e-12)
+
+# 4. grouping
+for n in range(-5, 6):
+    if n == 0:
+        continue
+    J = lambda a, b: rho(n, a) * rho(n, b)
+    groups = all(abs(J(J(a, b), c) - J(a, J(b, c))) < 1e-9 for a, b, c in zip(zs, zs[1:], zs[2:]))
+    idem = all(abs(rho(n, rho(n, z)) - rho(n, z)) < 1e-9 for z in zs)
+    check(f"n={n:+d}: joining groups is {groups}, idempotent is {idem}, expected {n == 1}",
+          groups == (n == 1) and idem == (n == 1))
+
+# the 2-power-part projection on the grain of 12 turns: k -> k * e mod 12 with e = 9 (9 = 1 mod 4, 0 mod 3)
+N, E = 12, 9
+proj = lambda k: (k * E) % N
+check("grain 12: 2-part projection is idempotent", all(proj(proj(k)) == proj(k) for k in range(N)))
+check("grain 12: it multiplies (adds turn counts)", all(proj((j + k) % N) == (proj(j) + proj(k)) % N
+                                                         for j in range(N) for k in range(N)))
+check("grain 12: it keeps the half turn and the quarter turn", proj(6) == 6 and proj(3) == 3)
+check("grain 12: it loses information (third turns go to zero)", proj(4) == 0 and len({proj(k) for k in range(N)}) < N)
+z = lambda k: cmath.exp(2j * cmath.pi * k / N)
+check("grain 12: it doesn't add: place(w)+place(w^2) != place(w+w^2)",
+      abs(z(proj(4)) + z(proj(8)) - z(proj(6))) > 1e-9)
 
 print("ALL PASS" if ok else "SOME FAILED")

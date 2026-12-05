@@ -35,4 +35,19 @@ PASS n=+5: multiplies
 PASS n=+5: keeps reals is True, expected True
 PASS n=+5: adds is False, expected False
 PASS n=3 witness: rho(1+i) = -1+i, rho(1)+rho(i) = 1-i
+PASS n=-5: joining groups is False, idempotent is False, expected False
+PASS n=-4: joining groups is False, idempotent is False, expected False
+PASS n=-3: joining groups is False, idempotent is False, expected False
+PASS n=-2: joining groups is False, idempotent is False, expected False
+PASS n=-1: joining groups is False, idempotent is False, expected False
+PASS n=+1: joining groups is True, idempotent is True, expected True
+PASS n=+2: joining groups is False, idempotent is False, expected False
+PASS n=+3: joining groups is False, idempotent is False, expected False
+PASS n=+4: joining groups is False, idempotent is False, expected False
+PASS n=+5: joining groups is False, idempotent is False, expected False
+PASS grain 12: 2-part projection is idempotent
+PASS grain 12: it multiplies (adds turn counts)
+PASS grain 12: it keeps the half turn and the quarter turn
+PASS grain 12: it loses information (third turns go to zero)
+PASS grain 12: it doesn't add: place(w)+place(w^2) != place(w+w^2)
 ALL PASS

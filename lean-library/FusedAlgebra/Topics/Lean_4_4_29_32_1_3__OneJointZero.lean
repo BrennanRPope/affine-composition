@@ -20,6 +20,11 @@
      (written N(z)·ρ(z) = z³ to stay on Gaussian integers) multiplies, keeps every real number and size, triples each
      turn, and doesn't add. So for cells of two entries the one-zero reading leaves exactly one piece: the placement of a
      cell's turns must add, which is the old floor on a smaller stage.
+  E. Round 2: `place_zero`, `meet_zero`, `grouping_idem`, `grouping_keeps_is_op`: when the record is a value of the
+     same kind as a cell's and the same placement serves both slots, grouping (meeting a with b, then c, equals meeting
+     a with b-then-c) makes the placement idempotent, and keeping information then makes it the value itself, so the
+     joint is the operation. `triple_not_idem`, `conj_not_idem`: the tripling placement and conjugation both fail
+     grouping.
 -/
 namespace OneJointZero
 
@@ -112,4 +117,54 @@ theorem triple_mult (z w rz rw : Int × Int) (hz : cube z = sm (nrm z) rz) (hw :
 theorem triple_witness :
     cube (1, 0) = sm (nrm (1, 0)) (1, 0) ∧ cube (0, 1) = sm (nrm (0, 1)) (0, -1) ∧
     cube (1, 1) = sm (nrm (1, 1)) (-1, 1) ∧ ((-1, 1) : Int × Int) ≠ va (1, 0) (0, -1) := by decide
+
+/-! ## E. Round 2: meetings group and keep information
+
+The tick idea ("the pair's tick is its cells' ticks") is circular: the pair's clock can only be read through the
+placement. What closes the gap instead is grouping. Here the record of a meeting is a value of the same kind as a
+cell's, so it can meet a third cell, and the same placement ρ serves both slots. -/
+section Grouping
+variable {X : Type} (op : X → X → X) (e : X)
+
+/-- Placing the zero gives the zero. -/
+theorem place_zero (op_e : ∀ a, op a e = a) (ρ : X → X) (J : X → X → X) (hJe : J e e = e)
+    (hA : ∀ c a b, J (op c a) b = op (ρ c) (J a b)) : ρ e = e := by
+  have h := hA e e e
+  rw [op_e, hJe, op_e] at h
+  exact h.symm
+
+/-- Meeting an untouched cell records the placement. -/
+theorem meet_zero (op_e : ∀ a, op a e = a) (ρ : X → X) (J : X → X → X) (hJe : J e e = e)
+    (hA : ∀ c a b, J (op c a) b = op (ρ c) (J a b)) (a : X) : J a e = ρ a := by
+  have h := hA a e e
+  rw [op_e, hJe, op_e] at h
+  exact h
+
+/-- **Grouping makes the placement idempotent.** If meeting (a with b) then c equals meeting a with (b then c),
+placing twice is placing once. -/
+theorem grouping_idem (op_e : ∀ a, op a e = a) (ρ : X → X) (J : X → X → X) (hJe : J e e = e)
+    (hA : ∀ c a b, J (op c a) b = op (ρ c) (J a b))
+    (assoc : ∀ a b c, J (J a b) c = J a (J b c)) (a : X) : ρ (ρ a) = ρ a := by
+  have h := assoc a e e
+  rw [hJe, meet_zero op e op_e ρ J hJe hA a, meet_zero op e op_e ρ J hJe hA (ρ a)] at h
+  exact h
+
+/-- **Grouping and keeping information make the placement the value itself**, and the joint the operation. -/
+theorem grouping_keeps_is_op (op_e : ∀ a, op a e = a) (ρ : X → X) (J : X → X → X) (hJe : J e e = e)
+    (hA : ∀ c a b, J (op c a) b = op (ρ c) (J a b)) (hB : ∀ d a b, J a (op d b) = op (ρ d) (J a b))
+    (assoc : ∀ a b c, J (J a b) c = J a (J b c)) (keeps : ∀ a b, ρ a = ρ b → a = b) :
+    (∀ a, ρ a = a) ∧ ∀ a b, J a b = op a (op b e) := by
+  have hρ : ∀ a, ρ a = a := fun a => keeps _ _ (grouping_idem op e op_e ρ J hJe hA assoc a)
+  refine ⟨hρ, fun a b => ?_⟩
+  rw [joint_from_zero op op e e op_e op_e (fun c v => op (ρ c) v) (fun d v => op (ρ d) v) J hA hB a b, hJe, hρ, hρ]
+
+/-- The tripling placement isn't idempotent: ρ(1+i) = −1+i but ρ(−1+i) = 1+i. -/
+theorem triple_not_idem :
+    cube (1, 1) = sm (nrm (1, 1)) (-1, 1) ∧ cube (-1, 1) = sm (nrm (-1, 1)) (1, 1) ∧
+    ((1, 1) : Int × Int) ≠ (-1, 1) := by decide
+
+def conj (z : Int × Int) : Int × Int := (z.1, -z.2)
+/-- Nor is conjugation: placing twice gives i back, placing once gives −i. -/
+theorem conj_not_idem : conj (conj (0, 1)) ≠ conj (0, 1) := by decide
+end Grouping
 end OneJointZero
