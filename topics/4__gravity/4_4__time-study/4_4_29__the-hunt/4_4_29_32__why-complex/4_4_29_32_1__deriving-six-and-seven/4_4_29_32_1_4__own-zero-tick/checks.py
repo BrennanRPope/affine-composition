@@ -177,4 +177,65 @@ for t in range(12):
     x, y = strength_ring(2, x, y), x
 check("strength 2: the same bump blows up", max(abs(v) for v in x) > 10 ** 4)
 
+# Part 7 (round 3): do the rules in hand force a pull to be a meeting?
+import math
+def sine_ring(w, x, y):
+    N = len(x)
+    return [2 * x[i] - y[i] + w * (math.sin(x[(i + 1) % N] - x[i]) + math.sin(x[i - 1] - x[i])) for i in range(N)]
+random.seed(7)
+N = 9
+zero = back = mirror = True
+for _ in range(100):
+    x = [random.uniform(-2, 2) for _ in range(N)]; y = [random.uniform(-2, 2) for _ in range(N)]
+    c = random.uniform(-3, 3)
+    a = sine_ring(0.3, x, y)
+    b = sine_ring(0.3, [v + c for v in x], [v + c for v in y])
+    zero &= all(abs(b[i] - a[i] - c) < 1e-9 for i in range(N))
+    z = sine_ring(0.3, a, x)  # run on: next-next
+    prev = [2 * a[i] - z[i] + 0.3 * (math.sin(a[(i + 1) % N] - a[i]) + math.sin(a[i - 1] - a[i])) for i in range(N)]
+    back &= all(abs(prev[i] - x[i]) < 1e-9 for i in range(N))
+    m = lambda v: [v[(-i) % N] for i in range(N)]
+    mirror &= all(abs(u - v) < 1e-9 for u, v in zip(sine_ring(0.3, m(x), m(y)), m(a)))
+check("sine sync (Kuramoto-type agreement) keeps the frame's own zero (100 random rings of 9)", zero)
+check("its tick is undone exactly by running it backwards", back)
+check("it favours neither neighbour (mirror the ring, the tick mirrors)", mirror)
+x = [0.0] * 31; y = [0.0] * 31; x[15] = 1.0
+reach = []
+for t in range(6):
+    x, y = sine_ring(0.3, x, y), x
+    reach.append(max([abs(i - 15) for i in range(31) if abs(x[i]) > 0] or [0]))
+check("it stays inside the wall: one cell per tick at most", all(r <= t + 1 for t, r in enumerate(reach)))
+s = lambda d: math.sin(d)
+check("but it isn't a meeting: sin(1) + sin(1) != sin(2), so it isn't a whole-number mix", abs(2 * s(1) - s(2)) > 0.1)
+
+# Part 8 (round 4): rates or phases?
+def lin_ring(w, x, y):
+    N = len(x)
+    return [2 * x[i] - y[i] + w * ((x[(i + 1) % N] - x[i]) + (x[i - 1] - x[i])) for i in range(N)]
+random.seed(8)
+N = 9
+zero = back = mirror = True
+for _ in range(100):
+    x = [random.uniform(-2, 2) for _ in range(N)]; y = [random.uniform(-2, 2) for _ in range(N)]
+    c = random.uniform(-3, 3)
+    a = lin_ring(0.3, x, y)
+    b = lin_ring(0.3, [v + c for v in x], [v + c for v in y])
+    zero &= all(abs(b[i] - a[i] - c) < 1e-9 for i in range(N))
+    z = lin_ring(0.3, a, x)
+    prev = [2 * a[i] - z[i] + 0.3 * ((a[(i + 1) % N] - a[i]) + (a[i - 1] - a[i])) for i in range(N)]
+    back &= all(abs(prev[i] - x[i]) < 1e-9 for i in range(N))
+    m = lambda v: [v[(-i) % N] for i in range(N)]
+    mirror &= all(abs(u - v) < 1e-9 for u, v in zip(lin_ring(0.3, m(x), m(y)), m(a)))
+check("a linear rate sync passes the same rules (own zero, undo, mirror; 100 random rings), so the rules pick neither form",
+      zero and back and mirror)
+T = 2 * math.pi
+ds = [random.uniform(-4, 4) for _ in range(200)]
+check("a pull added to a phase must repeat every full turn: sine does", all(abs(math.sin(d + T) - math.sin(d)) < 1e-9 for d in ds))
+check("a linear pull doesn't, so phase sync is never linear (phase_pull_not_linear)", all(abs((d + T) - d) > 6 for d in ds))
+check("near agreement sine is linear to first order: |sin d - d| <= |d|^3/6 for |d| < 0.3",
+      all(abs(math.sin(d) - d) <= abs(d) ** 3 / 6 + 1e-15 for d in [random.uniform(-0.3, 0.3) for _ in range(200)]))
+n = 12
+check("on a clock of 12 grains a phase meeting a*d mod 12 repeats every full turn (built_phase)",
+      all((a * (d + n)) % n == (a * d) % n for a in range(-3, 4) for d in range(-30, 30)))
+
 print("ALL PASS" if ok else "SOME FAIL")

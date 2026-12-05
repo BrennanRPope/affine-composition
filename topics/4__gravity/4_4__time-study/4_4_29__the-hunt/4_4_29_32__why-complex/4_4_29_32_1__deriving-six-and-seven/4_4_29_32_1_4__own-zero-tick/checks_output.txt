@@ -15,4 +15,14 @@ PASS the wall: a cubic pull still moves a bump at most one cell per tick
 PASS dial 1/3: every built pull is lift(d1)^a · lift(d2)^b on the lift (50 random words)
 PASS strength 1: a bump splits and moves exactly one cell per tick each way
 PASS strength 2: the same bump blows up
+PASS sine sync (Kuramoto-type agreement) keeps the frame's own zero (100 random rings of 9)
+PASS its tick is undone exactly by running it backwards
+PASS it favours neither neighbour (mirror the ring, the tick mirrors)
+PASS it stays inside the wall: one cell per tick at most
+PASS but it isn't a meeting: sin(1) + sin(1) != sin(2), so it isn't a whole-number mix
+PASS a linear rate sync passes the same rules (own zero, undo, mirror; 100 random rings), so the rules pick neither form
+PASS a pull added to a phase must repeat every full turn: sine does
+PASS a linear pull doesn't, so phase sync is never linear (phase_pull_not_linear)
+PASS near agreement sine is linear to first order: |sin d - d| <= |d|^3/6 for |d| < 0.3
+PASS on a clock of 12 grains a phase meeting a*d mod 12 repeats every full turn (built_phase)
 ALL PASS

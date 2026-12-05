@@ -44,7 +44,10 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   clock (its own zero of turn), there is no shared clock, and a sync process pulls neighbouring clocks toward the
   same value. Lean makes the assumption explicit as `ClockSync.LocalClocks`. The sync process's form (a soft sync of
   rates, or Kuramoto-style phase sync) is part of the axioms' stated content but still open; 4.4.29.18 found that only
-  a rate sync gives clocks that run slow near a mass.
+  a rate sync gives clocks that run slow near a mass. The axioms here don't pick one (both pass every rule), but axiom 6's adopted reading
+  that a pull is a meeting does: a pull added to a phase must repeat every full turn, so it can't be linear, and a
+  meeting is linear, so that reading means rate sync, unless phases turn by whole numbers round the clock (untested) (round 4 of [4.4.29.32.1.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/README.md), Lean). The two
+  questions stand or fall together.
   **Widened to frames (22:05).** Asked "Should each point's clock become a whole frame?", Brennan answered "Make it a
   frame". So each point's clock is a whole frame: a clock and rulers (three of them: the 1 + 3 that one complex dial already
   has, C47), synced with its neighbours as one piece. The stretch then follows if the sync takes the cheapest cost that doesn't
@@ -118,7 +121,9 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   (step, now); a pull that is a meeting is built from the steps to the neighbours by the operation, so it is a
   whole-number mix of them on dial 0 and a multiplication on the lift on any dial, and each wave's tick is a turn,
   circular for a pull and hyperbolic for a push ([4.4.29.32.1.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/README.md), C121, Lean). Losing nothing and the light-speed
-  wall don't give this: a cubic pull passes both. Built pulls come in whole strengths, and at strength 1 a wave rides
+  wall don't give this: a cubic pull passes both. Nor do the other axioms (round 3, Dec 5): a cubic pull toward both
+  neighbours and axiom 3's agreement written as sine sync keep own zero, mirror symmetry, undoing and the wall, and
+  neither is a meeting (Lean, checks); the flag would come off if axiom 3's agreement were shown linear in the differences. Built pulls come in whole strengths, and at strength 1 a wave rides
   the wall exactly. The reading replaces "a frame's last two entries are one two-part value", which own zero now
   supplies.
   *Before (Dec 4, 03:19 to Dec 5, 02:18):* it rested on axiom 7's reading plus undoing, Brennan choosing the weaker
