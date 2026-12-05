@@ -33,7 +33,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   frame's last two entries as one two-part value, so the flag stays. C112's route is kept as history.
 - **Pages and claims:** AXIOMS.md (axiom 6 entry, assumptions line, section 4 rounds), docs/axioms picture (axiom 6's
   box), 4.4.29.32.1.2, LEADS, INDEX; C119, C112.
-- **Commit:** *unconfirmed* (this push).
+- **Commit:** f129f644.
 
 ### 2026-12-04 22:50 · axiom 5 folded into axiom 6
 
