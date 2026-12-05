@@ -96,10 +96,14 @@ def kin : Kinematics ratScalars where
 
 /-! ## The log as a closed system (Dec 5, 2026)
 
-For T4 the sheet hands over the same log as a closed system. A state is two consecutive rows of values on one dial,
-all off the wall; one step writes the next row by the operation's self-writing rule, next ∘ prev = left ∘ right
-(`GrownHelix.writes`, C28), and drops the older row. No entropy, records or erasing heat are handed over, so T1, T2
-and T3 stay unprovable. -/
+For T4 the sheet hands over the log as a closed system. A state is two consecutive rows of values on one dial, all
+off the wall, together with the pull the cells feel. One tick writes each cell's next entry from its last two and
+the pull read off the current row, next = now ∘ step ∘ pull with step = now ∘ undo(before): the form axiom 2's own
+zero and own rest give a two-entry tick (`OwnZeroTick.tick_from_zero`, `tick_from_rest`, C121). The pull is any
+function of the current row that stays off the wall; it is not asked to be a meeting, so nothing here uses that
+reading. The operation's self-writing rule next ∘ prev = left ∘ right (`GrownHelix.writes`, C28) is the case where
+the pull is one meeting with the two neighbours (`meeting_tick_writes`). No entropy, records or erasing heat are
+handed over, so T1, T2 and T3 stay unprovable. -/
 
 /-- The undo of `a` on dial `k`: the element whose slope is the reciprocal of a's. -/
 def undoK (k a : Rat) : Rat := -a / (1 + k * a)
@@ -110,64 +114,94 @@ theorem undoK_undoes (k a : Rat) (h : 1 + k * a ≠ 0) : CircleOp.circK k a (und
 theorem undoK_lift (k a : Rat) (h : 1 + k * a ≠ 0) : (1 + k * undoK k a) * (1 + k * a) = 1 := by
   unfold undoK; grind
 
-/-- The entry the self-writing rule writes: next = left ∘ right ∘ undo prev. -/
-def writeNext (k l r p : Rat) : Rat := CircleOp.circK k (CircleOp.circK k l r) (undoK k p)
+theorem undoK_off (k a : Rat) (h : 1 + k * a ≠ 0) : 1 + k * undoK k a ≠ 0 := by
+  have := undoK_lift k a h
+  intro z; rw [z, Rat.zero_mul] at this; grind
 
-/-- It is the library's rule: next ∘ prev = left ∘ right. -/
-theorem writeNext_writes (k l r p : Rat) (h : 1 + k * p ≠ 0) :
-    GrownHelix.writes k (writeNext k l r p) p l r := by
-  unfold GrownHelix.writes writeNext
-  rw [CircleOp.circK_assoc, CircleOp.circK_comm k (undoK k p) p, undoK_undoes k p h, CircleOp.circK_zero]
+theorem circK_off (k a b : Rat) (ha : 1 + k * a ≠ 0) (hb : 1 + k * b ≠ 0) : 1 + k * CircleOp.circK k a b ≠ 0 := by
+  rw [CircleOp.circK_lift]
+  intro z; rcases Rat.mul_eq_zero.mp z with z | z
+  · exact ha z
+  · exact hb z
+
+/-- One cell's tick: next = now ∘ now ∘ pull ∘ undo(before), which is now ∘ step ∘ pull with step = now ∘ undo(before). -/
+def tickNext (k now before w : Rat) : Rat :=
+  CircleOp.circK k (CircleOp.circK k (CircleOp.circK k now now) w) (undoK k before)
+
+/-- The tick in the library's undo-free form: next ∘ before = (now ∘ now) ∘ pull. -/
+theorem tickNext_writes (k now before w : Rat) (h : 1 + k * before ≠ 0) :
+    GrownHelix.writes k (tickNext k now before w) before (CircleOp.circK k now now) w := by
+  unfold GrownHelix.writes tickNext
+  rw [CircleOp.circK_assoc, CircleOp.circK_comm k (undoK k before) before, undoK_undoes k before h,
+    CircleOp.circK_zero]
 
 /-- Off the wall stays off the wall: the slopes multiply. -/
-theorem writeNext_off (k l r p : Rat) (hl : 1 + k * l ≠ 0) (hr : 1 + k * r ≠ 0) (hp : 1 + k * p ≠ 0) :
-    1 + k * writeNext k l r p ≠ 0 := by
-  unfold writeNext
-  rw [CircleOp.circK_lift, CircleOp.circK_lift]
-  have := undoK_lift k p hp
-  intro z
-  rcases Rat.mul_eq_zero.mp z with z | z
-  · rcases Rat.mul_eq_zero.mp z with z | z
-    · exact hl z
-    · exact hr z
-  · rw [z, Rat.zero_mul] at this; grind
+theorem tickNext_off (k now before w : Rat) (hn : 1 + k * now ≠ 0) (hb : 1 + k * before ≠ 0)
+    (hw : 1 + k * w ≠ 0) : 1 + k * tickNext k now before w ≠ 0 :=
+  circK_off k _ _ (circK_off k _ _ (circK_off k _ _ hn hn) hw) (undoK_off k before hb)
 
-/-- The rule is its own mirror (`GrownHelix.writes_mirror`), so writing from the new entry gives back the old one
-(`GrownHelix.writes_prev_unique`). -/
-theorem writeNext_back (k l r p : Rat) (hl : 1 + k * l ≠ 0) (hr : 1 + k * r ≠ 0) (hp : 1 + k * p ≠ 0) :
-    writeNext k l r (writeNext k l r p) = p := by
-  have hn := writeNext_off k l r p hl hr hp
-  have w1 := writeNext_writes k l r p hp
-  have w2 := writeNext_writes k l r (writeNext k l r p) hn
-  have m := (GrownHelix.writes_mirror k _ _ l r).mp w2
-  exact GrownHelix.writes_prev_unique k (writeNext k l r p) (undoK k (writeNext k l r p)) _ _ l r
-    (undoK_undoes k _ hn) m w1
+/-- The tick is its own mirror (`GrownHelix.writes_mirror`): run from the new entry it gives back the old one
+(`GrownHelix.writes_prev_unique`), whatever the pull. -/
+theorem tickNext_back (k now before w : Rat) (hn : 1 + k * now ≠ 0) (hb : 1 + k * before ≠ 0)
+    (hw : 1 + k * w ≠ 0) : tickNext k now (tickNext k now before w) w = before := by
+  have hx := tickNext_off k now before w hn hb hw
+  have w1 := tickNext_writes k now before w hb
+  have w2 := tickNext_writes k now (tickNext k now before w) w hx
+  have m := (GrownHelix.writes_mirror k _ _ _ w).mp w2
+  exact GrownHelix.writes_prev_unique k (tickNext k now before w) (undoK k (tickNext k now before w)) _ _ _ w
+    (undoK_undoes k _ hx) m w1
 
-/-- A closed system: two consecutive rows of the log on dial `k`, every entry off the wall. -/
+/-- With the pull one meeting with the two neighbours, (left ∘ undo now) ∘ (right ∘ undo now), the tick is the
+operation's self-writing rule next ∘ before = left ∘ right (C28). -/
+theorem meeting_tick_writes (k now before l r : Rat) (hn : 1 + k * now ≠ 0) (hb : 1 + k * before ≠ 0) :
+    GrownHelix.writes k
+      (tickNext k now before (CircleOp.circK k (CircleOp.circK k l (undoK k now)) (CircleOp.circK k r (undoK k now))))
+      before l r := by
+  have h := tickNext_writes k now before
+    (CircleOp.circK k (CircleOp.circK k l (undoK k now)) (CircleOp.circK k r (undoK k now))) hb
+  unfold GrownHelix.writes at h ⊢
+  rw [h]
+  have u := undoK_undoes k now hn
+  have e : CircleOp.circK k (CircleOp.circK k now now)
+      (CircleOp.circK k (CircleOp.circK k l (undoK k now)) (CircleOp.circK k r (undoK k now)))
+      = CircleOp.circK k (CircleOp.circK k l r)
+          (CircleOp.circK k (CircleOp.circK k now (undoK k now)) (CircleOp.circK k now (undoK k now))) := by
+    unfold CircleOp.circK; grind
+  rw [e, u, CircleOp.circK_zero, CircleOp.circK_zero]
+
+/-- A closed system: two consecutive rows of the log on dial `k`, every entry off the wall, and the pull each cell
+feels, read off the current row and staying off the wall. -/
 structure LogState where
   k : Rat
+  pull : (Int → Rat) → Int → Rat
   prev : Int → Rat
   cur : Int → Rat
+  pullOff : ∀ c, (∀ i, 1 + k * c i ≠ 0) → ∀ i, 1 + k * pull c i ≠ 0
   prevOff : ∀ i, 1 + k * prev i ≠ 0
   curOff : ∀ i, 1 + k * cur i ≠ 0
 
-theorem LogState.ext' (a b : LogState) (hk : a.k = b.k) (hp : a.prev = b.prev) (hc : a.cur = b.cur) : a = b := by
-  cases a; cases b; simp only at hk hp hc; subst hk; subst hp; subst hc; rfl
+theorem LogState.ext' (a b : LogState) (hk : a.k = b.k) (hf : a.pull = b.pull) (hp : a.prev = b.prev)
+    (hc : a.cur = b.cur) : a = b := by
+  cases a; cases b; simp only at hk hf hp hc; subst hk; subst hf; subst hp; subst hc; rfl
 
 /-- One tick: write the next row, drop the oldest. -/
 def logStep (s : LogState) : LogState where
   k := s.k
+  pull := s.pull
   prev := s.cur
-  cur := fun i => writeNext s.k (s.cur (i - 1)) (s.cur (i + 1)) (s.prev i)
+  cur := fun i => tickNext s.k (s.cur i) (s.prev i) (s.pull s.cur i)
+  pullOff := s.pullOff
   prevOff := s.curOff
-  curOff := fun i => writeNext_off s.k _ _ _ (s.curOff _) (s.curOff _) (s.prevOff i)
+  curOff := fun i => tickNext_off s.k _ _ _ (s.curOff i) (s.prevOff i) (s.pullOff s.cur s.curOff i)
 
-/-- The same rule run the other way: write the row before, drop the newest. -/
+/-- The same tick run the other way: write the row before, drop the newest. -/
 def logBack (s : LogState) : LogState where
   k := s.k
-  prev := fun i => writeNext s.k (s.prev (i - 1)) (s.prev (i + 1)) (s.cur i)
+  pull := s.pull
+  prev := fun i => tickNext s.k (s.prev i) (s.cur i) (s.pull s.prev i)
   cur := s.prev
-  prevOff := fun i => writeNext_off s.k _ _ _ (s.prevOff _) (s.prevOff _) (s.curOff i)
+  pullOff := s.pullOff
+  prevOff := fun i => tickNext_off s.k _ _ _ (s.prevOff i) (s.curOff i) (s.pullOff s.prev s.prevOff i)
   curOff := s.prevOff
 
 def thermo : Thermo ratScalars where
@@ -238,16 +272,16 @@ theorem l4 : Statement .L4 model := by
     have := (Rat.intCast_lt_intCast (a := 0) (b := ((2 : Nat) : Int))).mpr (by omega)
     simpa using this
 
-/-- T4: one tick of the log is undone exactly, by the same rule run the other way. -/
+/-- T4: one tick of the log is undone exactly, by the same tick run the other way, for every pull. -/
 theorem t4 : Statement .T4 model := by
   show Goals.T4 thermo
   refine ⟨logBack, fun x => ⟨?_, ?_⟩⟩
-  · refine LogState.ext' (logBack (logStep x)) x rfl ?_ rfl
+  · refine LogState.ext' (logBack (logStep x)) x rfl rfl ?_ rfl
     funext i
-    exact writeNext_back x.k _ _ _ (x.curOff _) (x.curOff _) (x.prevOff i)
-  · refine LogState.ext' (logStep (logBack x)) x rfl rfl ?_
+    exact tickNext_back x.k _ _ _ (x.curOff i) (x.prevOff i) (x.pullOff x.cur x.curOff i)
+  · refine LogState.ext' (logStep (logBack x)) x rfl rfl rfl ?_
     funext i
-    exact writeNext_back x.k _ _ _ (x.prevOff _) (x.prevOff _) (x.curOff i)
+    exact tickNext_back x.k _ _ _ (x.prevOff i) (x.curOff i) (x.pullOff x.prev x.prevOff i)
 
 def answers : List Answer := [
   -- Matter and particles
@@ -357,8 +391,8 @@ def answers : List Answer := [
   { id := "T2", evidence := .notYet, note := "Carnot's step is a step of the operation (C18), but the second law isn't derived." },
   { id := "T3", evidence := .notYet, note := "Nothing yet." },
   { id := "T4", evidence := .partly,
-    proofs := [``t4, ``GrownHelix.writes_mirror, ``GrownHelix.writes_prev_unique, ``NoSharedZero.rezero_undone, ``OwnZeroTick.any_pull_undone, ``AppendOnly.history_from_two],
-    note := "Proved in Lean for the closed system this sheet hands over (`t4`, Dec 5): two rows of the log on any dial, off the wall, written by the operation's own rule next ∘ prev = left ∘ right, are undone exactly by the same rule run the other way (C28, C29). Partly derived, not derived: that rule is axiom 6's tick, a two-entry write with a pull, whose flag is still on (C113, C121), and that the universe is such a log is a hypothesis (C25). The part with nothing flagged under it is narrower: any turn at one cell that can't tell where its zero sits is undone (C119), which covers a cell turning alone and no pull between cells, so it is not the theory's whole evolution and isn't offered as met. Once the tick's flag comes off by derivation, the proof stands as it is." },
+    proofs := [``t4, ``tickNext_back, ``meeting_tick_writes, ``OwnZeroTick.tick_from_zero, ``OwnZeroTick.tick_from_rest, ``GrownHelix.writes_mirror, ``GrownHelix.writes_prev_unique, ``NoSharedZero.rezero_undone, ``AppendOnly.history_from_two],
+    note := "Proved in Lean for the closed system this sheet hands over (`t4`, Dec 5): two rows of the log on any dial, off the wall, ticking by next = now ∘ step ∘ pull, are undone exactly by the same tick run the other way, for every pull read off the current row, a meeting or not; the operation's self-writing rule (C28) is the case of one meeting with the neighbours. Partly derived, not derived: the proof doesn't use the flagged reading that a pull is a meeting, but it does use that a frame's tick reads its last two entries and the pull only the current row. That two-entry form is axiom 6's tick part, whose flag is still on (C113, C121): its reason for two entries, that the tick is a turn, holds only when the pull is a meeting. And that the universe is such a log is a hypothesis (C25). The part with nothing flagged under it is narrower: any turn at one cell that can't tell where its zero sits is undone (C119), which covers a cell turning alone and no pull between cells, so it is not the theory's whole evolution and isn't offered as met." },
   -- What is conserved
   { id := "C1", evidence := .partly, note := "A lossless net keeps its starting cost (C91). No energy tied to time yet." },
   { id := "C2", evidence := .notYet, note := "Nothing yet." },
