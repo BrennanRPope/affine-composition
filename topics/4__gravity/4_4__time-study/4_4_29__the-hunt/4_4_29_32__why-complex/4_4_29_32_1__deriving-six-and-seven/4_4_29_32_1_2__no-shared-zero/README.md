@@ -6,6 +6,8 @@
 > wanna have assumptions that require less"; (Dec 4, 09:02) "I think space is grainy underneath, so we definitely don't
 > wanna assume that it's smooth".
 
+**Adopted (Dec 5, 02:18, Brennan: "1. yes"): axiom 6 now rests on this.**
+
 **Result. Yes, once axiom 2's "each point keeps its own zero" covers a value's size as well as its turn. A turn whose
 rule can't tell where a cell's zero sits is multiplication by one fixed value. Nothing else is assumed: not "built by
 the operation", not undoing, not smoothness. The proof works on any set, grainy or finite included (Lean). Undoing then
@@ -72,8 +74,9 @@ it, a turn that depends on a value's size is out: the linearity of turns comes f
 The folded part (a frame's tick counts as one of axiom 6's turns, Dec 4, 22:42) still rests on reading a frame's last
 two entries as one two-part value. Given that, the same theorem makes the tick a multiplication.
 
-Axiom 6's note on [AXIOMS.md](../../../../../../../docs/AXIOMS.md) is unchanged here and its flag stands; swapping the
-note to this reading is Brennan's call.
+Brennan took this reading (Dec 5, 02:18, in the main chat: "1. yes"). Axiom 6's note on
+[AXIOMS.md](../../../../../../../docs/AXIOMS.md) now rests on axiom 2's own zero, turn and size both, and the two old
+readings drop ([change log](../../../../../../../docs/AXIOM-CHANGELOG.md)). The flag stays for the tick part only.
 
 ## Assumptions
 

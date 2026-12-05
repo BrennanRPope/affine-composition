@@ -32,6 +32,26 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   No claim rows.
 - **Commit:** the push that adds this entry.
 
+### 2026-12-05 02:25 · axiom 6 now rests on axiom 2's own zero
+
+- **What changed:** axiom 6's note no longer rests on two readings (a turn is built by the operation, axiom 7's reading;
+  a turn can be undone by a built turn). It rests on axiom 2: each point keeps its own zero, its turn and its size
+  both, so a turn's rule can't tell where a cell's zero sits, and such a turn is a multiplication by one fixed value.
+  The rule itself is unchanged. The flag stays, for the tick part only.
+- **Why:** Brennan, Dec 5, 2026, 02:18, in the main chat: "1. yes", to "Axiom 6: let its note rest on axiom 2's "own
+  zero"? It's an axiom change, so it waits on you." Behind it, his Dec 3 wish: "we wanna have assumptions that require
+  less", and Dec 4: "space is grainy underneath, so we definitely don't wanna assume that it's smooth".
+- **Fixed:** two assumptions drop and nothing new is added; the step is proved on any set, grainy or finite, with no
+  smoothness, no wrap-round rule and no "built by the operation" (C119, Lean `NoSharedZero`), and undoing comes out
+  as a consequence. Axiom 6 no longer leans on axiom 7's reading.
+- **Broke or put at risk:** it now needs axiom 2's own zero to cover a value's size, read as a frame's own rulers
+  setting a cell's own unit; if a zero could move only by a turn, size-dependent (Kerr-type) turns and conjugation
+  would be allowed. The tick part (a frame's tick is one of axiom 6's turns, folded in Dec 4) still rests on reading a
+  frame's last two entries as one two-part value, so the flag stays. C112's route is kept as history.
+- **Pages and claims:** AXIOMS.md (axiom 6 entry, assumptions line, section 4 rounds), docs/axioms picture (axiom 6's
+  box), 4.4.29.32.1.2, LEADS, INDEX; C119, C112.
+- **Commit:** f129f644.
+
 ### 2026-12-04 22:50 · axiom 5 folded into axiom 6
 
 - **What changed:** axiom 5 (the log reads its last x entries) is no longer its own axiom. Axiom 6 (turns at a cell
