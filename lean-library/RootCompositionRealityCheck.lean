@@ -15,7 +15,7 @@ reality-check-results branch, on every push to main and once a day. A target cou
 proved in Lean from the axioms; partly shown, checked, adapted, unproven and forced-fit answers stay open. Since the
 Dec 5 review none is met: L1 and L5 are proved for the pieces handed over here, but those pieces are special
 relativity's Doppler-factor algebra read onto the operation, not derived from it, so they are labelled adapted. L4 is
-proved for the log's displacements but rests on axiom 6's tick, still flagged, so it is partly derived. Labels follow docs/claims.csv; the claim ids are in the notes.
+proved for the log's displacements, and T4 for the log as a closed system, but both rest on axiom 6's tick, still flagged, so they are partly derived. Labels follow docs/claims.csv; the claim ids are in the notes.
 
 Each answer shows on the score page with a coloured label (Brennan, Dec 3, 2026): Derived (proved in Lean from
 the axioms, the only one that counts), Partly derived (`.partly`, `.checked`), Adapted (`.adapted`, and
@@ -94,7 +94,92 @@ def kin : Kinematics ratScalars where
   allowed _ := True
   boostHistory _ h := h
 
-def model : Model := { consts := some consts, kin := some kin }
+/-! ## The log as a closed system (Dec 5, 2026)
+
+For T4 the sheet hands over the same log as a closed system. A state is two consecutive rows of values on one dial,
+all off the wall; one step writes the next row by the operation's self-writing rule, next ∘ prev = left ∘ right
+(`GrownHelix.writes`, C28), and drops the older row. No entropy, records or erasing heat are handed over, so T1, T2
+and T3 stay unprovable. -/
+
+/-- The undo of `a` on dial `k`: the element whose slope is the reciprocal of a's. -/
+def undoK (k a : Rat) : Rat := -a / (1 + k * a)
+
+theorem undoK_undoes (k a : Rat) (h : 1 + k * a ≠ 0) : CircleOp.circK k a (undoK k a) = 0 := by
+  unfold CircleOp.circK undoK; grind
+
+theorem undoK_lift (k a : Rat) (h : 1 + k * a ≠ 0) : (1 + k * undoK k a) * (1 + k * a) = 1 := by
+  unfold undoK; grind
+
+/-- The entry the self-writing rule writes: next = left ∘ right ∘ undo prev. -/
+def writeNext (k l r p : Rat) : Rat := CircleOp.circK k (CircleOp.circK k l r) (undoK k p)
+
+/-- It is the library's rule: next ∘ prev = left ∘ right. -/
+theorem writeNext_writes (k l r p : Rat) (h : 1 + k * p ≠ 0) :
+    GrownHelix.writes k (writeNext k l r p) p l r := by
+  unfold GrownHelix.writes writeNext
+  rw [CircleOp.circK_assoc, CircleOp.circK_comm k (undoK k p) p, undoK_undoes k p h, CircleOp.circK_zero]
+
+/-- Off the wall stays off the wall: the slopes multiply. -/
+theorem writeNext_off (k l r p : Rat) (hl : 1 + k * l ≠ 0) (hr : 1 + k * r ≠ 0) (hp : 1 + k * p ≠ 0) :
+    1 + k * writeNext k l r p ≠ 0 := by
+  unfold writeNext
+  rw [CircleOp.circK_lift, CircleOp.circK_lift]
+  have := undoK_lift k p hp
+  intro z
+  rcases Rat.mul_eq_zero.mp z with z | z
+  · rcases Rat.mul_eq_zero.mp z with z | z
+    · exact hl z
+    · exact hr z
+  · rw [z, Rat.zero_mul] at this; grind
+
+/-- The rule is its own mirror (`GrownHelix.writes_mirror`), so writing from the new entry gives back the old one
+(`GrownHelix.writes_prev_unique`). -/
+theorem writeNext_back (k l r p : Rat) (hl : 1 + k * l ≠ 0) (hr : 1 + k * r ≠ 0) (hp : 1 + k * p ≠ 0) :
+    writeNext k l r (writeNext k l r p) = p := by
+  have hn := writeNext_off k l r p hl hr hp
+  have w1 := writeNext_writes k l r p hp
+  have w2 := writeNext_writes k l r (writeNext k l r p) hn
+  have m := (GrownHelix.writes_mirror k _ _ l r).mp w2
+  exact GrownHelix.writes_prev_unique k (writeNext k l r p) (undoK k (writeNext k l r p)) _ _ l r
+    (undoK_undoes k _ hn) m w1
+
+/-- A closed system: two consecutive rows of the log on dial `k`, every entry off the wall. -/
+structure LogState where
+  k : Rat
+  prev : Int → Rat
+  cur : Int → Rat
+  prevOff : ∀ i, 1 + k * prev i ≠ 0
+  curOff : ∀ i, 1 + k * cur i ≠ 0
+
+theorem LogState.ext' (a b : LogState) (hk : a.k = b.k) (hp : a.prev = b.prev) (hc : a.cur = b.cur) : a = b := by
+  cases a; cases b; simp only at hk hp hc; subst hk; subst hp; subst hc; rfl
+
+/-- One tick: write the next row, drop the oldest. -/
+def logStep (s : LogState) : LogState where
+  k := s.k
+  prev := s.cur
+  cur := fun i => writeNext s.k (s.cur (i - 1)) (s.cur (i + 1)) (s.prev i)
+  prevOff := s.curOff
+  curOff := fun i => writeNext_off s.k _ _ _ (s.curOff _) (s.curOff _) (s.prevOff i)
+
+/-- The same rule run the other way: write the row before, drop the newest. -/
+def logBack (s : LogState) : LogState where
+  k := s.k
+  prev := fun i => writeNext s.k (s.prev (i - 1)) (s.prev (i + 1)) (s.cur i)
+  cur := s.prev
+  prevOff := fun i => writeNext_off s.k _ _ _ (s.prevOff _) (s.prevOff _) (s.curOff i)
+  curOff := s.prevOff
+
+def thermo : Thermo ratScalars where
+  Hist := LogRun
+  fromStart _ := True
+  entropy _ _ := 0
+  record _ _ _ := False
+  eraseHeat _ := 0
+  Micro := LogState
+  step := logStep
+
+def model : Model := { consts := some consts, kin := some kin, thermo := some thermo }
 
 /-- L1: light has one speed, slower speeds exist, and composing keeps light at light and slow below it. -/
 theorem l1 : Statement .L1 model := by
@@ -152,6 +237,17 @@ theorem l4 : Statement .L4 model := by
   · show (0 : Rat) < ((2 : Nat) : Int)
     have := (Rat.intCast_lt_intCast (a := 0) (b := ((2 : Nat) : Int))).mpr (by omega)
     simpa using this
+
+/-- T4: one tick of the log is undone exactly, by the same rule run the other way. -/
+theorem t4 : Statement .T4 model := by
+  show Goals.T4 thermo
+  refine ⟨logBack, fun x => ⟨?_, ?_⟩⟩
+  · refine LogState.ext' (logBack (logStep x)) x rfl ?_ rfl
+    funext i
+    exact writeNext_back x.k _ _ _ (x.curOff _) (x.curOff _) (x.prevOff i)
+  · refine LogState.ext' (logStep (logBack x)) x rfl rfl ?_
+    funext i
+    exact writeNext_back x.k _ _ _ (x.prevOff _) (x.prevOff _) (x.curOff i)
 
 def answers : List Answer := [
   -- Matter and particles
@@ -260,8 +356,9 @@ def answers : List Answer := [
     note := "The operation gives no arrow of time (proved; C27, C35). An arrow comes only from the log being append-only (C25), a hypothesis." },
   { id := "T2", evidence := .notYet, note := "Carnot's step is a step of the operation (C18), but the second law isn't derived." },
   { id := "T3", evidence := .notYet, note := "Nothing yet." },
-  { id := "T4", evidence := .partly, proofs := [``WrittenEdge.write_reads_back, ``AppendOnly.history_from_two],
-    note := "Every write of the log reads back exactly (proved; C29), and with axiom 5's two-entry write the last two entries fix the whole past for every pull, so overwriting loses nothing (proved; C102). Partly: that rests on flagged axiom 5, and that the universe is such a log is a hypothesis (C25)." },
+  { id := "T4", evidence := .partly,
+    proofs := [``t4, ``GrownHelix.writes_mirror, ``GrownHelix.writes_prev_unique, ``NoSharedZero.rezero_undone, ``OwnZeroTick.any_pull_undone, ``AppendOnly.history_from_two],
+    note := "Proved in Lean for the closed system this sheet hands over (`t4`, Dec 5): two rows of the log on any dial, off the wall, written by the operation's own rule next ∘ prev = left ∘ right, are undone exactly by the same rule run the other way (C28, C29). Partly derived, not derived: that rule is axiom 6's tick, a two-entry write with a pull, whose flag is still on (C113, C121), and that the universe is such a log is a hypothesis (C25). The part with nothing flagged under it is narrower: any turn at one cell that can't tell where its zero sits is undone (C119), which covers a cell turning alone and no pull between cells, so it is not the theory's whole evolution and isn't offered as met. Once the tick's flag comes off by derivation, the proof stands as it is." },
   -- What is conserved
   { id := "C1", evidence := .partly, note := "A lossless net keeps its starting cost (C91). No energy tied to time yet." },
   { id := "C2", evidence := .notYet, note := "Nothing yet." },
@@ -287,7 +384,8 @@ def answers : List Answer := [
 
 def theory : Theory :=
   { name := "Root Composition", answers := answers, model := model,
-    -- L1 and L5 are proved for the handed-over pieces (`l1`, `l5`) but labelled adapted, so they are not offered as met.
+    -- L1 and L5 are proved for the handed-over pieces (`l1`, `l5`) but labelled adapted, and L4 and T4 (`l4`, `t4`) rest on
+    -- axiom 6's flagged tick, so none is offered as met.
     met := [] }
 
 end RootCompositionCheck
