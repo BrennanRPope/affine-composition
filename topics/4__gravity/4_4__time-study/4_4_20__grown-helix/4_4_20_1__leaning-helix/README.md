@@ -532,6 +532,24 @@ splits, (travel)² + (turning)² = 1, so the propeller shrinks and stops turning
 
     ![Three panels. A: the averaged writer's offset going round its centre on a circle of radius ħ/2mc, the sense set by the spin. B: the same grainy ticks averaged three ways: average the value then read (the circle, dots on the smooth curve), read each then average (a closing spiral), and plain reversals (a classical walker that coasts out to ħ/2mc and stops). C: the light-speed budget in motion, the steady share p/E rising and the turning share m/E falling, their squares adding to 1](figures/la21_offcentre.png)
 
+22. **The massive writer lasts and moves, for Reality Check** (Dec 5; section S, `Walker`; asked for Reality Check's
+    target "something that lasts and moves", which seven targets wait on). Put finding 11's light-speed writer on a line
+    with a turn weight: each cell holds a right part and a left part, a tick turns them (keep c, turn s, c² + s² = 1,
+    the circle's turn of finding 11) and steps the right part right and the left part left.
+    - **It lasts** (`coin_keeps`, `step_keeps`). The turn keeps each cell's sum of squares, and one tick keeps the total
+      over a ring of any size: nothing is lost or made, tick after tick.
+    - **It moves, below light speed** (`tick_square`, `speed_below`, `speed_top`, `speed_rest`, `massless_light`). A
+      plane wave with e^{ik} = p + iq has a tick U with U² = 2cp·U − 1, so its frequency ω has cos ω = c·cos k. Its
+      squared group speed c²(1 − p²)/(1 − c²p²) never passes c², and c² < 1 whenever there is a turn weight; it is
+      exactly c at cos k = 0 and 0 at cos k = 1. With no turn weight (c² = 1) every wave that moves at all moves at
+      light speed. So the turn weight is what lets the writer go slower than light, as finding 21's light-speed budget
+      says in full space.
+    - **What it doesn't settle:** the shape spreads, as a free electron's does, so "lasts" here is a kept total, not a
+      held bump (C100 still stands: no travelling bump keeps its shape). It rests on axiom 6's turns, so it is partly
+      derived, and nothing yet bars it from decaying into lighter things, which is what Reality Check's M1 asks. One
+      dimension only. Known math: the Feynman checkerboard (Feynman and Hibbs 1965) and the one-dimensional quantum walk
+      (Meyer 1996; Bialynicki-Birula 1994); the identities are standard, ours only in core Lean from the operation's turn.
+
 ## What it means
 
 His picture holds with one correction (lean the helix, not only its circle) and one requirement (the lean must be
@@ -592,6 +610,9 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
   reads a lift as the ratio of the log's two signal coordinates; step 3's zigzag is a reading.
 - Everything is proved in Lean on rationals or whole numbers; "a closed circle returns to its start" (finding 1) is
   stated, not proved.
+- Finding 22 works with Gaussian-rational values and rational turn weights (c = 3/5 after dividing out the growth, as in
+  finding 12), on a ring so the total is finite. The squared group speed c²(1 − p²)/(1 − c²p²) is (dω/dk)² from cos ω =
+  c·cos k, differentiated by hand; Lean proves the frequency rule and the bounds on that formula, not the derivative.
 
 ## Known vs new
 
@@ -614,6 +635,8 @@ readouts, not derived here, and the turns at a cell (axiom 6) being complex is s
 - **Known:** a light cone from a local rule (Lieb–Robinson); a particle as a zigzag at light speed whose turning rate
   is its mass (Feynman and Hibbs 1965, the checkerboard; Penrose's zig-zag picture); the two light-cone coordinates
   and the Doppler factor as their stretch (Bondi).
+- **Known:** a quantum walk with a coin keeps its total weight and its waves obey cos ω = c·cos k, so their group
+  speed stays at or below c < 1 (Meyer 1996; Bialynicki-Birula 1994); finding 22 proves these in core Lean (Lean, ours).
 - **Known:** each component of a two-state quantum walk obeys a second-order rule with the neighbours weighted by the
   keep amplitude (discrete-time quantum walks; Meyer 1996); a real (probability) turn gives Kac's telegraph instead
   (Kac 1974), the circle's turn gives Feynman's checkerboard.

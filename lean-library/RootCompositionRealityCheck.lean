@@ -89,7 +89,9 @@ theorem l5 : Statement .L5 model := by
 def answers : List Answer := [
   -- Matter and particles
   { id := "M1", evidence := .partly,
-    note := "Kept turns last on a cold net but never move (C75, C99); on a warm net they move but none lasts, and no travelling bump keeps its shape (4.4.29.33, C100). No thing yet both lasts and moves." },
+    proofs := [``LeaningHelix.Walker.step_keeps, ``LeaningHelix.Walker.tick_square, ``LeaningHelix.Walker.speed_below],
+    origin := "the Feynman checkerboard (Feynman and Hibbs 1965) and quantum walks (Meyer 1996)",
+    note := "Kept turns last on a cold net but never move (C75, C99); on a warm net they move but none lasts, and no travelling bump keeps its shape (4.4.29.33, C100). The light-speed writer with a turn weight both lasts and moves in a counted sense (Dec 5): one tick keeps its total weight on a ring, and every wave in it moves below light speed (proved). Its shape spreads, as a free electron's does, it rests on flagged axiom 6's turns, and nothing yet bars it from decaying into lighter things, so not yet derived." },
   { id := "M2", evidence := .partly, proofs := [``KeptTurns.cheapest_cannot_decay],
     note := "The cheapest kept turn cannot decay (proved). No half-lives or exponential decay yet." },
   { id := "M3", evidence := .notYet,
@@ -100,7 +102,7 @@ def answers : List Answer := [
   { id := "M5", evidence := .partly,
     proofs := [``Whirl.two_pi_lift, ``Whirl.four_pi_lift, ``LeaningHelix.Zigzag.space_wave, ``LeaningHelix.Zigzag.one_plane_too_small],
     origin := "Dirac (1928)",
-    note := "A held turn flips at one full turn and returns at two (proved). The light-speed writer's turning arrays, built from the operation's turns and their undo, need four real parts in full space, Dirac's four-part form (proved, Dec 4; built on flagged axiom 6's undo). There is still no lasting particle to carry it (M1)." },
+    note := "A held turn flips at one full turn and returns at two (proved). The light-speed writer's turning arrays, built from the operation's turns and their undo, need four real parts in full space, Dirac's four-part form (proved, Dec 4; built on flagged axiom 6's undo). A writer that lasts and moves exists in one dimension (M1), not yet in full space." },
   { id := "M6", evidence := .notYet, note := "Nothing yet on exclusion or bunching." },
   { id := "M7", evidence := .notYet, note := "Waits on a lasting particle (M1)." },
   { id := "M8", evidence := .partly,

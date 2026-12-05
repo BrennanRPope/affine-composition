@@ -118,6 +118,13 @@
      `spin_kept` (kept at rest), `spin_turns_flips`. `loop_twice_spin`: m·(R_x s_y − R_y s_x) = 2·spinZ, which read
      as a current loop is g = 2 (reading borrowed). `dot`, `flips_mirror`, `mass_skew`, `mass_keeps_size`: the
      flips are mirrors and the mass turn is skew, so the rest rule keeps the sum of squares.
+  S. `Walker`: the massive writer lasts and moves (finding 22; Reality Check's M1, "something that lasts and moves").
+     Each cell holds a right part and a left part; one tick turns them (keep c, turn s, c² + s² = 1) and steps them
+     apart. `coin_keeps`: the turn keeps each cell's weight; `step_keeps`: one tick keeps the total weight on a ring of
+     any size (it lasts). `tick_square`: a plane wave's tick obeys U² = 2·c·cos k·U − 1, so cos ω = c·cos k.
+     `speed_below`: with a turn weight (c² < 1) no wave's squared group speed c²(1 − p²)/(1 − c²p²) passes c² < 1;
+     `speed_top`: it reaches c at cos k = 0; `speed_rest`: 0 at cos k = 1; `massless_light`: with no turn weight every
+     moving wave goes at light speed. Known: Feynman checkerboard, quantum walks. Rests on axiom 6's turns.
 -/
 namespace LeaningHelix
 
@@ -1604,5 +1611,176 @@ theorem mass_keeps_size (x : Pair) : dot (mt x) x = 0 := by
   grind
 
 end Zigzag
+
+/-! ## S. The massive writer lasts and moves (finding 22, for Reality Check's "something that lasts and moves")
+
+The light-speed writer with a turn weight, on a line: each cell holds a right-moving and a left-moving part (Gaussian
+rationals); one tick turns them (keep weight c, turn weight s, c² + s² = 1, the circle's turn of `Zigzag`) and steps the
+right part right, the left part left. Known math: the Feynman checkerboard and the one-dimensional quantum walk (Meyer
+1996; Bialynicki-Birula 1994). It rests on axiom 6's turns, so it is partly derived. -/
+namespace Walker
+
+/-- One cell of the writer: the right-moving part a and the left-moving part b, each a complex value written out
+(re, im). -/
+structure Cell where
+  aR : Rat
+  aI : Rat
+  bR : Rat
+  bI : Rat
+
+def norm (z : Cell) : Rat := z.aR * z.aR + z.aI * z.aI + z.bR * z.bR + z.bI * z.bI
+
+/-- The turn at a cell: keep weight c, turn weight s (a' = c·a − i·s·b, b' = −i·s·a + c·b). -/
+def coin (c s : Rat) (z : Cell) : Cell :=
+  { aR := c * z.aR + s * z.bI, aI := c * z.aI - s * z.bR,
+    bR := s * z.aI + c * z.bR, bI := c * z.bI - s * z.aR }
+
+def normA (z : Cell) : Rat := z.aR * z.aR + z.aI * z.aI
+def normB (z : Cell) : Rat := z.bR * z.bR + z.bI * z.bI
+
+theorem coin_keeps (c s : Rat) (h : c * c + s * s = 1) (z : Cell) : norm (coin c s z) = norm z := by
+  unfold norm coin; simp only
+  have : (c * z.aR + s * z.bI) * (c * z.aR + s * z.bI) + (c * z.aI - s * z.bR) * (c * z.aI - s * z.bR) +
+      (s * z.aI + c * z.bR) * (s * z.aI + c * z.bR) + (c * z.bI - s * z.aR) * (c * z.bI - s * z.aR) =
+      (c * c + s * s) * (z.aR * z.aR + z.aI * z.aI + z.bR * z.bR + z.bI * z.bI) := by grind
+  rw [this, h]; grind
+
+/-- Total over the first n sites. -/
+def tot (n : Nat) (f : Nat → Rat) : Rat := ((List.range n).map f).sum
+
+theorem tot_succ (n : Nat) (f : Nat → Rat) : tot (n + 1) f = tot n f + f n := by
+  unfold tot; rw [List.range_succ, List.map_append, List.sum_append]; simp; grind
+
+theorem tot_shift (n : Nat) (f : Nat → Rat) : tot (n + 1) f = f 0 + tot n (fun x => f (x + 1)) := by
+  induction n generalizing f with
+  | zero => simp [tot]
+  | succ m ih =>
+    rw [tot_succ, ih, tot_succ]; grind
+
+theorem tot_congr (n : Nat) (f g : Nat → Rat) (h : ∀ x, x < n → f x = g x) : tot n f = tot n g := by
+  induction n with
+  | zero => rfl
+  | succ m ih =>
+    rw [tot_succ, tot_succ, ih (fun x hx => h x (by omega)), h m (by omega)]
+
+/-- Rolling a ring by one site keeps the total. -/
+theorem tot_roll (m : Nat) (f : Nat → Rat) : tot (m + 1) (fun x => f ((x + 1) % (m + 1))) = tot (m + 1) f := by
+  rw [tot_succ, Nat.mod_self, tot_shift m f]
+  have : tot m (fun x => f ((x + 1) % (m + 1))) = tot m (fun x => f (x + 1)) :=
+    tot_congr m _ _ (fun x hx => by rw [Nat.mod_eq_of_lt (by omega)])
+  rw [this]; grind
+
+theorem tot_roll_back (m : Nat) (f : Nat → Rat) : tot (m + 1) (fun x => f ((x + m) % (m + 1))) = tot (m + 1) f := by
+  have h := tot_roll m (fun y => f ((y + m) % (m + 1)))
+  rw [← h]
+  apply tot_congr; intro x hx
+  congr 1
+  rcases Nat.lt_or_ge (x + 1) (m + 1) with h1 | h1
+  · rw [Nat.mod_eq_of_lt h1]
+    have : x + 1 + m = x + (m + 1) := by omega
+    rw [this, Nat.add_mod_right, Nat.mod_eq_of_lt hx]
+  · have hx' : x = m := by omega
+    subst hx'
+    rw [Nat.mod_self]; simp [Nat.mod_eq_of_lt (show x < x + 1 by omega)]
+
+theorem tot_add (n : Nat) (f g : Nat → Rat) : tot n (fun x => f x + g x) = tot n f + tot n g := by
+  induction n with
+  | zero => simp [tot]; grind
+  | succ m ih => rw [tot_succ, tot_succ, tot_succ, ih]; grind
+
+/-- One tick on a ring of m + 1 sites: turn at every cell, then the right part moves one site right and the left
+part one site left. -/
+def step (m : Nat) (c s : Rat) (ψ : Nat → Cell) (x : Nat) : Cell :=
+  let r := coin c s (ψ ((x + m) % (m + 1)))
+  let l := coin c s (ψ ((x + 1) % (m + 1)))
+  { aR := r.aR, aI := r.aI, bR := l.bR, bI := l.bI }
+
+/-- The writer lasts: one tick keeps the total weight on the ring. -/
+theorem step_keeps (m : Nat) (c s : Rat) (h : c * c + s * s = 1) (ψ : Nat → Cell) :
+    tot (m + 1) (fun x => norm (step m c s ψ x)) = tot (m + 1) (fun x => norm (ψ x)) := by
+  have e : ∀ x, norm (step m c s ψ x) =
+      normA (coin c s (ψ ((x + m) % (m + 1)))) + normB (coin c s (ψ ((x + 1) % (m + 1)))) := by
+    intro x; unfold norm normA normB step; simp only; grind
+  rw [show (fun x => norm (step m c s ψ x)) = fun x =>
+      normA (coin c s (ψ ((x + m) % (m + 1)))) + normB (coin c s (ψ ((x + 1) % (m + 1)))) from funext e]
+  rw [tot_add, tot_roll_back m (fun y => normA (coin c s (ψ y))), tot_roll m (fun y => normB (coin c s (ψ y))),
+    ← tot_add]
+  apply tot_congr; intro x _
+  have := coin_keeps c s h (ψ x)
+  unfold norm normA normB at *; grind
+
+/-- Complex values written out. -/
+structure G where
+  re : Rat
+  im : Rat
+
+def G.mul (x y : G) : G := ⟨x.re * y.re - x.im * y.im, x.re * y.im + x.im * y.re⟩
+def G.add (x y : G) : G := ⟨x.re + y.re, x.im + y.im⟩
+
+/-- A 2 × 2 array of complex values. -/
+structure M2 where
+  a : G
+  b : G
+  c : G
+  d : G
+
+def M2.mul (x y : M2) : M2 :=
+  ⟨(x.a.mul y.a).add (x.b.mul y.c), (x.a.mul y.b).add (x.b.mul y.d),
+   (x.c.mul y.a).add (x.d.mul y.c), (x.c.mul y.b).add (x.d.mul y.d)⟩
+
+/-- One tick on a plane wave with wave factor e^{ik} = p + iq: the turn (keep c, turn s), then the right part picks
+up e^{−ik} and the left part e^{ik}. -/
+def tick (c s p q : Rat) : M2 :=
+  ⟨⟨c * p, -(c * q)⟩, ⟨-(s * q), -(s * p)⟩, ⟨s * q, -(s * p)⟩, ⟨c * p, c * q⟩⟩
+
+/-- The wave's tick obeys U² = 2·c·cos k·U − 1, so its two frequencies ω have cos ω = c·cos k. -/
+theorem tick_square (c s p q : Rat) (hcs : c * c + s * s = 1) (hpq : p * p + q * q = 1) :
+    let U := tick c s p q
+    let W := U.mul U
+    W.a = ⟨2 * c * p * U.a.re - 1, 2 * c * p * U.a.im⟩ ∧ W.b = ⟨2 * c * p * U.b.re, 2 * c * p * U.b.im⟩ ∧
+    W.c = ⟨2 * c * p * U.c.re, 2 * c * p * U.c.im⟩ ∧ W.d = ⟨2 * c * p * U.d.re - 1, 2 * c * p * U.d.im⟩ := by
+  simp only [tick, M2.mul, G.mul, G.add, G.mk.injEq]
+  refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨?_, ?_⟩⟩ <;> grind
+
+/-- Squared group speed of the wave with cos k = p: c²(1 − p²)/(1 − c²p²). -/
+def speedSq (c p : Rat) : Rat := c * c * (1 - p * p) / (1 - c * c * p * p)
+
+/-- With a turn weight (s ≠ 0, so c² < 1), no wave outruns c: speed² ≤ c² < 1. -/
+theorem speed_below (c p : Rat) (hc : c * c < 1) (hp : p * p ≤ 1) : speedSq c p ≤ c * c := by
+  have h0 := Doppler.sq_nn c
+  have hd : 0 < 1 - c * c * p * p := by
+    have : c * c * (p * p) ≤ c * c * 1 := Rat.mul_le_mul_of_nonneg_left hp h0
+    grind
+  have hm : speedSq c p * (1 - c * c * p * p) = c * c * (1 - p * p) := by
+    unfold speedSq; exact Rat.div_mul_cancel (by grind)
+  have key : c * c * (1 - p * p) ≤ c * c * (1 - c * c * p * p) := by
+    have h1 : 0 ≤ c * c * (p * p) := Rat.mul_nonneg h0 (Doppler.sq_nn p)
+    have h2 : c * c * (p * p) * (c * c) ≤ c * c * (p * p) * 1 :=
+      Rat.mul_le_mul_of_nonneg_left (Rat.le_of_lt hc) h1
+    grind
+  have ht : speedSq c p ≤ c * c ∨ c * c ≤ speedSq c p := Rat.le_total
+  cases ht with
+  | inl h => exact h
+  | inr h =>
+    cases Classical.em (speedSq c p = c * c) with
+    | inl e => rw [e]; exact Rat.le_refl
+    | inr ne =>
+      have hlt : c * c < speedSq c p := by grind
+      have := Rat.mul_lt_mul_of_pos_right hlt hd
+      grind
+
+/-- The fastest wave (cos k = 0) moves at exactly c. -/
+theorem speed_top (c : Rat) : speedSq c 0 = c * c := by unfold speedSq; grind
+
+/-- The wave that doesn't vary along the line (cos k = 1) stands still. -/
+theorem speed_rest (c : Rat) (_hc : c * c < 1) : speedSq c 1 = 0 := by unfold speedSq; grind
+
+/-- With no turn weight (s = 0, c² = 1) every wave that moves at all moves at light speed. -/
+theorem massless_light (p : Rat) (hp : p * p < 1) : speedSq 1 p = 1 := by
+  unfold speedSq
+  have hd : (1:Rat) - 1 * 1 * p * p = 1 * 1 * (1 - p * p) := by grind
+  rw [hd, Rat.div_def]; exact Rat.mul_inv_cancel _ (by grind)
+
+end Walker
 
 end LeaningHelix
