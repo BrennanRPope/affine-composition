@@ -20,10 +20,12 @@ Brennan's ask (Dec 4, 2026, by voice): "I would love for sets to fall out of our
 | Dial k | yes, as units | k kinds of "both"; k(a ∘ₖ b) = (ka) ∘₁ (kb) | `allTheseK_length`, `unitsIso`, `card_units` |
 | Power set | yes | P(A ⊔ B) = P(A) × P(B); nonempty counts compose by ∘₁ | `powIso`, `nonempty_subsets`, `ones_compose` |
 | Union, intersection, symmetric difference, complement | only for independent (product-shaped) sets in a universe | dials −1/N and −2/N; the cross term is the intersection; the wall is the universe | `card_union_cyl`, `card_inter_cyl`, `card_symmDiff_cyl`, `compl_cyl`, `slope_is_share`, `wall_is_universe` |
-| Union of freely overlapping sets | **no** | the size of A ∪ B is not a function of the sizes | `union_not_of_sizes` |
+| Union of freely overlapping sets | **not from the sizes alone**; yes at the overlap dial | the size of A ∪ B is not a function of the sizes, but every union is a ∘ₖ b at k = −\|A ∩ B\|/(ab): disjoint at 0, nested at −1/max with the bigger set as the wall | `union_not_of_sizes`, `card_union_overlap`, `overlapDial_disjoint`, `overlapDial_nested`, `overlap_window` |
+| Three freely overlapping sets at one dial | **no** | chaining at one dial needs the triple overlap to be k²abc | `three_way_miss`, `op_chain3` |
 | Division (quotient by a shared label) | yes, when the groups come out even | a ∘ x = c iff (1+a)(1+x) = 1+c | `undo_iff`, `undo_exists_iff`, `undo_unique`, `fibre` |
 | Division when the groups don't come out even | **no** whole answer | 1 ∘ x = 2 has none | `undo_miss` |
-| Infinite sets | **the dial drops out** | with choice, a ∘ₖ b = max(a, b) | `op_infinite` |
+| Infinite sets, counted | **the dial drops out** | with choice, a ∘ₖ b = max(a, b) | `op_infinite` |
+| Infinite sets, measured | yes | independent sets in a space of total measure N unite at dial −1/N (−1 for probability) | `measure_union_indep` |
 | Tie to the tensor product | yes, a count | dim((F×V) ⊗ (F×W)) = 1 + (v ∘₁ w) | `finrank_slope_joint` |
 
 ## The pictures
@@ -35,6 +37,8 @@ Brennan's ask (Dec 4, 2026, by voice): "I would love for sets to fall out of our
 ![Three panels. 6: a 3 by 4 grid of pointed pairs with the corner empty, its four columns coloured by label: c = 11 things and a = 2 split into groups that are each a copy of 1 + A, 3 cells, so c + 1 = 12 makes 4 groups and x = 3, with no choosing of elements. 7: three cells, one empty, boxed in red into groups of two: the second group is left half empty, so 1 ∘ x = 2 has no whole answer. 8: a 5 by 5 grid of the natural numbers on two sides, edges blue and inside orange, numbered 0, 1, 2, ... along the diagonals: one walk counts the edges and the inside together, so ℵ₀ ∘ₖ ℵ₀ = ℵ₀, and with choice a ∘ₖ b = max(a, b) once either is infinite](figures/sf3_division_infinite.png)
 
 Made by [figures.py](figures.py); every number drawn is one a Lean theorem proves.
+
+![Three panels. 10: a set A of 4 cells (blue) and a set B of 6 cells (orange) in a universe of 8, shown three ways. Overlapping in 2 cells (as far apart as the universe allows) they sit at dial −1/12 with wall 12 and union 8; overlapping in 3 (independent) at dial −1/8 with wall 8, the universe, and union 7; nested, overlapping in 4, at dial −1/6 with wall 6, the bigger set, and union 6. 11: four points 0 to 3 with three sets {0,1}, {0,2}, {0,3} drawn as spokes from 0: each pair shares one point, so each pair sits at dial −1/4, but the union has 4 points while chaining at −1/4 gives 7/2. 12: a unit square with a vertical strip A of area 0.4 and a horizontal strip B of area 0.3; the union has area 0.58 = 0.4 ∘ 0.3 at dial −1, although both strips hold infinitely many points](figures/sf4_overlap_measure.png)
 
 ## The journey
 
@@ -51,6 +55,10 @@ Made by [figures.py](figures.py); every number drawn is one a Lean theorem prove
 **Round 6: division.** Brennan asked whether multiplication has a division. On sizes, a ∘ x = c exactly when (1+a)(1+x) = 1+c (`undo_iff`), so there is an answer exactly when 1+a divides 1+c (`undo_exists_iff`), and it is unique (`undo_unique`). On sets the answer needs no choosing of elements: group the pointed pairs by their second part (their label), and each group is a copy of 1 + A (`fibre`). That is the quotient by a shared property, which is what "division" means in relational algebra too (Codd's division). Third miss, kept: 1 ∘ x = 2 has no whole answer (`undo_miss`), because 3 cells don't split into groups of 2.
 
 **Round 7: the tie to the tensor product.** The core result's joint, the tensor product of two slope spaces (page [3.3.3.3](../../../3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md)), has dimension 1 + (v ∘₁ w) (`finrank_slope_joint`): the same count as the pointed product, one level up. So the set product and the tensor joint are one count; the tensor result still rests on axiom 7's reading, and this page doesn't change that.
+
+**Round 8: the two gaps, overlap first (Dec 5).** Round 4 left unions of freely overlapping sets out: no rule on sizes gives them. Turned around, the question becomes what dial a given union sits at, and the answer is always one: |A ∪ B| = a ∘ₖ b with k = −|A ∩ B|/(ab) (`card_union_overlap`), picture 10. The dial is not a constant of the operation here; it is a reading of how much the two sets share. Disjoint sets sit at 0 (`overlapDial_disjoint`); nested sets at −1/b, where the bigger set is the wall and absorbs the smaller (`overlapDial_nested`); in a universe of N the dial is held in Fréchet's window, from −1/max(a, b) up to −max(0, a + b − N)/(ab) (`overlap_window`). The wall −1/k = ab/|A ∩ B| has a plain meaning: it is the size of the universe in which these two sets would look independent. For cylinders that is N (round 4); for nested sets it is the bigger set. This is the known "observed over expected" overlap (lift in association rules, Fréchet 1951), read on the dial. The miss, kept: one dial cannot chain three sets that overlap freely. {0,1}, {0,2}, {0,3} share one point pairwise, so every pair sits at −1/4, but their union has 4 points while chaining at −1/4 gives 7/2 (`three_way_miss`, picture 11). Chaining at one dial is inclusion–exclusion only when the triple overlap is k²abc (`op_chain3`), which is what independence means. So grouping, the operation's associativity, is independence.
+
+**Round 9: infinite sets, measured.** Round 5's miss is a fact about counting: with choice, a ∘ₖ b = max(a, b) once either size is infinite. Counting is too coarse there, so measure instead. In a space of total measure N, two independent sets (μ(A ∩ B)·N = μA·μB) have μ(A ∪ B) = μA ∘ₖ μB at k = −1/N (`measure_union_indep`), the same dial as round 4's finite cylinders, however many points the sets hold. In a probability space N = 1 and the dial is −1: P(A or B) = p + q − pq, picture 12. The geometric footing is area: a vertical and a horizontal strip in the unit square. The wall is again the whole space. As N grows without bound the dial goes to 0, plain adding. Known (the measure of a union, independence); the reading that the dial returns under measure, at the universe's −1/N, is ours. Ordinals, where adding is not order-free, were not tried.
 
 ## Can the operation add to set theory?
 
@@ -70,7 +78,7 @@ Brennan's words: "the sets with properties actually might be a really important 
 
 ## Assumptions
 
-- Finite sets throughout, except `op_infinite`, which works in ZFC (Mathlib's cardinals use choice).
+- Finite sets throughout, except `op_infinite`, which works in ZFC (Mathlib's cardinals use choice), and `measure_union_indep`, which works in any finite measure space with B measurable.
 - The tagged count needs k ≥ 0 a whole number (a set of k labels). Negative dials need a fixed universe of N cells and sets of product shape (cylinders); outside that, union is not given by sizes.
 - Division is over whole numbers; there is an answer only when 1+a divides 1+c.
 - The tensor tie is over a field and finite dimensions; it is a count, and the tensor product's role in the theory still rests on axiom 7's reading (page 3.3.3.3).
@@ -82,15 +90,17 @@ Brennan's words: "the sets with properties actually might be a really important 
 - Power set of a disjoint union, inclusion–exclusion for independent events, max(a, b) for infinite cardinals (Tarski, Hessenberg), dimension of a tensor product: known.
 - Codd's relational division as a quotient: known (Codd 1972).
 - Product as the gap between dial 1 and dial 0; dial k as units on sets; negative dials as unions in a universe with the wall at the universe; division as the operation's undo by grouping: reframings, ours. None is deep; their value is that one operation carries them all.
-- The three misses (free overlap, uneven groups, the dial vanishing at infinity) are known facts, kept as bounds.
+- The overlap dial is the known observed-over-expected overlap (lift in association rules) with Fréchet's bounds (1951); the measure of a union of independent sets is known probability. Ours: reading them on the dial, the wall as the universe in which two sets look independent, grouping as independence, and the dial returning for infinite sets under measure.
+- The misses (sizes alone don't fix a union, one dial can't chain three free sets, uneven groups, the dial vanishing when infinite sets are counted) are known facts, kept as bounds.
 
 ## Lean
 
 - Core Lean: [Lean_7_1_5_1__SetsFromOperation.lean](../../../../lean-library/FusedAlgebra/Topics/Lean_7_1_5_1__SetsFromOperation.lean) (tagged counts, product as dial gap, units, power sets, division).
-- Mathlib: [SetsFromOperation.lean](../../../../lean-library-mathlib/FusedAlgebra/Topics/SetsFromOperation.lean) (the same with Fintype, unions in a universe, the union miss, infinite sizes, the tensor tie).
+- Mathlib: [SetsFromOperation.lean](../../../../lean-library-mathlib/FusedAlgebra/Topics/SetsFromOperation.lean) (the same with Fintype, unions in a universe, the union miss, the overlap dial and the three-set miss, infinite sizes counted and measured, the tensor tie).
 
 ## Sources
 
+- M. Fréchet, "Sur les tableaux de corrélation dont les marges sont données" (1951), the overlap window.
 - E. F. Codd, "Relational completeness of data base sublanguages" (1972), relational division.
 - H. Hamacher, "Über logische Verknüpfungen unscharfer Aussagen und deren zugehörige Bewertungsfunktionen" (1978).
 - S. Schanuel, "Negative sets have Euler characteristic and dimension" (1991).

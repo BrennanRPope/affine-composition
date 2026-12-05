@@ -102,15 +102,23 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   of that axiom the 2 things we found that would make it fall right out." The rule: **the ways a cell's value can turn
   are multiplication by values of the same kind.** It is one of the two readings the derivation of complex values
   needed ([4.4.29.32](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/README.md)).
-  *Now rests on one reading (Dec 4, 03:19, Brennan, choosing the weaker assumption: "we wanna have assumptions that
-  require less"):* **a turn can be undone: another turn built by the operation returns every value to itself. Values
-  don't wrap round.** With axiom 7's reading (a turn is built from the cell's value by the operation itself, on the
-  cell's one dial), this gives axiom 6: such a turn is C·(1 + v)^d on the slope, degrees multiply when turns are
-  chained, so undoing forces d = 1, a multiplication by a value ([4.4.29.32.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md), C112, Lean, commuting values). The
-  reading also rules out the split rung's quarter swap. Still flagged: undoing and axiom 7's reading are choices, though
-  undoing is what no time direction (C35) asks of every step, the same source as axiom 5's two entries. Values that wrap
-  round escape (mod p, m ↦ m^p is the identity). Replaces Dec 3, 22:18's "a turn has finite order (Tⁿ = id)", which
-  asked more: a turn of finite order is undone by its remaining ticks.
+  *Now rests on axiom 2's own zero (Dec 5, 02:18, Brennan: "1. yes", in the main chat, to "Axiom 6: let its note rest
+  on axiom 2's "own zero"?"):* each point keeps its own zero, **its turn and its size both**, so a turn's rule can't
+  tell where a cell's zero sits: moving the zero by any value c and then turning gives the same as turning and then
+  moving it, T(c ∘ v) = c ∘ T(v). Then T(v) = v ∘ T(e), composition with one fixed value, which multiplies the slope by
+  1 + k·T(e): axiom 6's form ([4.4.29.32.1.2](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_2__no-shared-zero/README.md), C119, Lean). The proof works on any
+  set, grainy or finite included: it needs no smoothness, no "built by the operation" and no undoing, and undoing comes
+  out for free. The two old readings (a turn is built by the operation; a turn can be undone) drop. The condition: the
+  zero must move by a size as well as a turn, which reads axiom 2's own rulers as a cell's own unit of size; if the
+  zero could move only by a turn, turns whose rate depends on a value's size (the Kerr type) and conjugation would get
+  through (Lean). **Still flagged**, for the tick part only: that a frame's tick is one of these turns (below) rests on
+  reading a frame's last two entries as one two-part value, which nothing derives yet. Given that reading, the same
+  theorem makes the tick a multiplication.
+  *Before (Dec 4, 03:19 to Dec 5, 02:18):* it rested on axiom 7's reading plus undoing, Brennan choosing the weaker
+  assumption ("we wanna have assumptions that require less"): **a turn can be undone: another turn built by the
+  operation returns every value to itself. Values don't wrap round.** With axiom 7's reading this gave axiom 6 (degrees
+  multiply when turns are chained, so undoing forces d = 1; [4.4.29.32.1.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_1__turns-built/README.md), C112, Lean). That replaced Dec 3,
+  22:18's "a turn has finite order (Tⁿ = id)", which asked more.
   *Grainy steps (Dec 4, 19:57, Brennan: "Yes"):* this doesn't assume smooth space; steps may be grainy. Smoothness, if
   any, belongs to the average over possibilities, including where the grains fall: averaged over random ticks in time,
   the built light-speed rule comes out exactly smooth at every scale, while a fixed grid or fixed space grains get
@@ -146,7 +154,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108;
   [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, a frame's tick included, which reads its last two entries (axiom 6, flagged; axiom 5 folded in Dec 4); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, which follows from each point's own zero, turn and size both, and a frame's tick is one of them, reading its last two entries (axiom 6, flagged for the tick; axiom 5 folded in Dec 4); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
@@ -204,6 +212,8 @@ A core result since Dec 4, 19:59 (Brennan, asked whether to add it: "yes"). Pick
 
 - **Power sets compose by the operation at dial 1** (C118 · Lean; a core result from Dec 4, 21:19, Brennan, asked whether to add it: "Yes let's!"): the subsets of A ⊔ B are pairs of subsets, so the nonempty-subset counts give 2^(a+b) − 1 = (2^a − 1) ∘₁ (2^b − 1), and n single items compose to 2^n − 1, the nonempty corners of the n-cube. Derived from axiom 1 alone, at the same dial as the product (C117). *Originally from* the power set of a disjoint union (2^(a+b) = 2^a·2^b); first read through the operation on 7.5.1. Not included: Cantor's theorem (no set maps onto its power set) is not attempted. Lean: `SetsFromOperation.nonempty_subsets`, `ones_compose`, `Combinatorics.nonempty_subsets_lift`. Page: same.
 - **Unions inside a universe are negative dials** (no claim id yet · Lean, Mathlib build): inside a universe of N cells, independent (product-shaped) sets have |X ∪ Y| = x ∘ y at dial −1/N, the intersection is the cross term xy/N alone, the symmetric difference is dial −2/N, and the wall −1/k is N, the whole universe (`SetsFromOperation.card_union_cyl`, `card_inter_cyl`, `card_symmDiff_cyl`, `wall_is_universe`, in lean-library-mathlib). Placed here in the Dec 4 sort. *Originally from* inclusion–exclusion for independent events; the dial reading is ours. Not included: unions of freely overlapping sets, which no rule on sizes gives (`union_not_of_sizes`). Page: 7.1.5.1.
+- **Every union is the operation at its overlap dial** (no claim id yet · Lean, Mathlib build; placed Dec 5): for any two finite sets, |A ∪ B| = a ∘ₖ b with k = −|A ∩ B|/(ab) (`SetsFromOperation.card_union_overlap`). Disjoint sets sit at dial 0, nested sets at −1/b with the bigger set as the wall (`overlapDial_disjoint`, `overlapDial_nested`), and in a universe of N the dial stays in Fréchet's window (`overlap_window`). The wall ab/|A ∩ B| is the size of the universe in which the two sets would look independent. *Originally from* inclusion–exclusion and Fréchet's bounds (1951); the dial reading is ours. Not included: three or more freely overlapping sets at one dial; chaining matches inclusion–exclusion only when the triple overlap is k²abc, as for independent sets (`three_way_miss`, `op_chain3`). Page: 7.1.5.1.
+- **Infinite sets, measured, unite at the universe's dial** (no claim id yet · Lean, Mathlib build; placed Dec 5): in a space of total measure N, independent sets have μ(A ∪ B) = μA ∘ₖ μB at k = −1/N (`SetsFromOperation.measure_union_indep`), −1 in a probability space, however many points the sets hold. *Originally from* the measure of a union and independence in probability; the reading that measuring brings back the dial that counting loses is ours. Not included: infinite sets counted, where with choice a ∘ₖ b = max(a, b) and the dial drops out (`op_infinite`), kept as a bound. Page: 7.1.5.1.
 
 ### 2.5 Fourier: waves turn the operation into a product (C109 · Lean; the integral form checked)
 
@@ -307,6 +317,9 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   no wrap-round or complex values (C112, Lean on rationals): a power is flat at the wall, so its undo is infinitely
   steep there. It rests on the wall, a cousin of "no tear at the wall" (independent, C111), so it is a new reading, not
   a derivation; on built turns it says the same as undoing.
+  Round 6 (Dec 4, 23:00; adopted Dec 5, 02:18, "1. yes"): a turn that can't tell where a cell's zero sits is a
+  multiplication, on any set (C119, Lean), so axiom 2's own zero, turn and size both, gives axiom 6 with neither
+  reading above. Moves by turn alone let size-dependent turns through. What stays open is the tick part (section 1).
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).
