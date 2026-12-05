@@ -91,7 +91,7 @@ def answers : List Answer := [
   { id := "M1", evidence := .partly,
     proofs := [``LeaningHelix.Walker.step_keeps, ``LeaningHelix.Walker.tick_square, ``LeaningHelix.Walker.speed_below],
     origin := "the Feynman checkerboard (Feynman and Hibbs 1965) and quantum walks (Meyer 1996)",
-    note := "Kept turns last on a cold net but never move (C75, C99); on a warm net they move but none lasts, and no travelling bump keeps its shape (4.4.29.33, C100). The light-speed writer with a turn weight both lasts and moves in a counted sense (Dec 5): one tick keeps its total weight on a ring, and every wave in it moves below light speed (proved). Its shape spreads, as a free electron's does, it rests on flagged axiom 6's turns, and nothing yet bars it from decaying into lighter things, so not yet derived." },
+    note := "Kept turns last on a cold net but never move (C75, C99); on a warm net they move but none lasts, and no travelling bump keeps its shape (4.4.29.33, C100). The light-speed writer with a turn weight both lasts and moves in a counted sense (Dec 5): one tick keeps its total weight on a ring, and every wave in it moves below light speed (proved). Its shape spreads, as a free electron's does, it rests on axiom 6's tick and axiom 7's complex values (both flagged), and nothing yet bars it from decaying into lighter things, so not yet derived." },
   { id := "M2", evidence := .partly, proofs := [``KeptTurns.cheapest_cannot_decay],
     note := "The cheapest kept turn cannot decay (proved). No half-lives or exponential decay yet." },
   { id := "M3", evidence := .notYet,

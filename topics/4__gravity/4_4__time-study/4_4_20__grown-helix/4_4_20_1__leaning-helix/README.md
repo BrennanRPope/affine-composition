@@ -545,8 +545,8 @@ splits, (travel)² + (turning)² = 1, so the propeller shrinks and stops turning
       light speed. So the turn weight is what lets the writer go slower than light, as finding 21's light-speed budget
       says in full space.
     - **What it doesn't settle:** the shape spreads, as a free electron's does, so "lasts" here is a kept total, not a
-      held bump (C100 still stands: no travelling bump keeps its shape). It rests on axiom 6's turns, so it is partly
-      derived, and nothing yet bars it from decaying into lighter things, which is what Reality Check's M1 asks. One
+      held bump (C100 still stands: no travelling bump keeps its shape). Its turn now follows from axiom 2's own zero (C119), but
+      it rests on axiom 6's tick and axiom 7's complex values, both still flagged, so it is partly derived, and nothing yet bars it from decaying into lighter things, which is what Reality Check's M1 asks. One
       dimension only. Known math: the Feynman checkerboard (Feynman and Hibbs 1965) and the one-dimensional quantum walk
       (Meyer 1996; Bialynicki-Birula 1994); the identities are standard, ours only in core Lean from the operation's turn.
 

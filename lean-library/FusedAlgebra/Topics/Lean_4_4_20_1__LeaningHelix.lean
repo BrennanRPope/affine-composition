@@ -124,7 +124,7 @@
      any size (it lasts). `tick_square`: a plane wave's tick obeys U² = 2·c·cos k·U − 1, so cos ω = c·cos k.
      `speed_below`: with a turn weight (c² < 1) no wave's squared group speed c²(1 − p²)/(1 − c²p²) passes c² < 1;
      `speed_top`: it reaches c at cos k = 0; `speed_rest`: 0 at cos k = 1; `massless_light`: with no turn weight every
-     moving wave goes at light speed. Known: Feynman checkerboard, quantum walks. Rests on axiom 6's turns.
+     moving wave goes at light speed. Known: Feynman checkerboard, quantum walks. Rests on axiom 6's tick and axiom 7 (flagged).
 -/
 namespace LeaningHelix
 
@@ -1617,7 +1617,8 @@ end Zigzag
 The light-speed writer with a turn weight, on a line: each cell holds a right-moving and a left-moving part (Gaussian
 rationals); one tick turns them (keep weight c, turn weight s, c² + s² = 1, the circle's turn of `Zigzag`) and steps the
 right part right, the left part left. Known math: the Feynman checkerboard and the one-dimensional quantum walk (Meyer
-1996; Bialynicki-Birula 1994). It rests on axiom 6's turns, so it is partly derived. -/
+1996; Bialynicki-Birula 1994). Its turn follows from axiom 2's own zero (C119); it rests on axiom 6's tick and axiom 7's complex values, both
+flagged, so it is partly derived. -/
 namespace Walker
 
 /-- One cell of the writer: the right-moving part a and the left-moving part b, each a complex value written out
