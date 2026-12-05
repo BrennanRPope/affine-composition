@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 25 at 1 (restates), 73 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 79 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 25 at 1 (restates), 74 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 80 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -62,12 +62,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 47 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 48 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 17 known, 88 known results read through the operation, 8 not found in print, 6 unsure. 62 are bounds. Write-ups: 112 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 17 known, 89 known results read through the operation, 8 not found in print, 6 unsure. 63 are bounds. Write-ups: 113 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -144,6 +144,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C112 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 7's reading on one dial for values that never wrap, once a built turn can be undone … | C02, C104, C111 |
 | C114 | theorem | 2 | ready | reframing | Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the … | C04, C10 |
 | C119 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose rule can't tell where the zero … | C02, C112 |
+| C120 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 mostly follows from axiom 2's own zero, with a meeting's record as one point with one zero: the joint … | C02, C111, C119 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -325,6 +326,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
         C117 [theorem, reframing, write-up draft] The Cartesian product is the operation's cross term: picking from A, from B or from both …   (also uses C03)
             C118 [theorem, reframing, write-up draft] Power sets compose by the operation at dial 1: the subsets of A ⊔ B are pairs of …   (also uses C02)
         C119 [theorem, reframing, bound] Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose …   (also uses C112)
+        C120 [theorem, reframing, bound] Flagged axiom 7 mostly follows from axiom 2's own zero, with a meeting's record as one …   (also uses C111, C119)
     C03 [theorem, known] At k = 0 the operation is plain addition, and for every k, k·(a ∘ₖ b) = (k·a) ∘₁ (k·b), …
         C48 [checked result, reframing] Stam's graphics fluid is Navier–Stokes with the grain as a viscosity: on Burgers every …   (also uses C04)
             C49 [checked result, known, bound] The grain is not one viscosity in 2D: graphics runs of a shear layer match Navier–Stokes …
@@ -892,6 +894,17 @@ Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn
 - **Importance 2 (unifies):** Base 2 (a sharp edge: replaces axiom 6's two readings, built by the operation and undoing, with a reading of axiom 2 already in place, needs no smoothness, and names exactly what escapes without moves by size; bounds stop at 2). *Hinges on:* Axiom 6 now rests on it (Dec 5, 02:18, "1. yes"); its flag would come off if the tick part (a frame's last two entries as one two-part value) were derived. Falls if a cell's zero can be moved only by turns, since then Kerr-type turns stand.
 - **Uses:** C02, C112
 - **Sources and notes:** Maps of a group commuting with every left shift are the right shifts (standard; Cayley); antiunitary conjugation (Wigner 1931); phase-equivariant nonlinear turns (Kerr; Weinberg 1989) and their signalling (Gisin 1990; Polchinski 1991). Ours: axiom 2's own zero read as a symmetry of turns, giving axiom 6 on any set, and the bound that moves by size are needed.
+
+### C120 · theorem · reframing · bound
+
+Flagged axiom 7 mostly follows from axiom 2's own zero, with a meeting's record as one point with one zero: the joint is then one record moved by the two cells' placements, the product a·b for cells of numbers with no floor, while the side-by-side pair keeps two zeros; complex cells still need the turn placement to add, since z ↦ z³/|z|² multiplies, keeps reals and sizes, and doesn't.
+
+- **Page:** [4.4.29.32.1.3-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_3__one-joint-zero/README.md) One joint zero: if the pair's record has one zero, the joint is one record moved by the two cells' placements, the product for number cells with no floor; complex cells still need the turn placement to add (a tripling placement escapes) (write-up ready)
+- **Lean:** `OneJointZero.joint_from_zero`, `OneJointZero.numbers_joint`, `OneJointZero.numbers_joint_adds`, `OneJointZero.pair_not_one_zero`, `OneJointZero.pair_two_zeros`, `OneJointZero.product_one_zero`, `OneJointZero.cube_mul`, `OneJointZero.nrm_mul`, `OneJointZero.triple_keeps_reals`, `OneJointZero.triple_mult`, `OneJointZero.triple_witness`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_3__one-joint-zero/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_3__one-joint-zero/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: replaces axiom 7's floor for cells of numbers with a reading of axiom 2 already in place, and names the one piece complex cells still need, the turn placement adding; bounds stop at 2). *Hinges on:* Would carry axiom 7 if the turn placement of a complex cell were shown to turn once (n = ±1), for instance from the joint's tick being its cells' ticks with energy as a turning rate (C70); falls if a meeting's record can keep two zeros.
+- **Uses:** C02, C111, C119
+- **Sources and notes:** Bilinear maps on one-dimensional spaces and the tensor product's universal property (standard); continuous characters of the circle are z^n (Pontryagin); z³/|z|² as a multiplicative non-additive map (standard). Ours: the one-zero reading of a meeting's record, its Lean proof for any sets, and the bound for complex cells.
 
 ### C71 · theorem · known · bound
 
