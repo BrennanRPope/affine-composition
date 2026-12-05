@@ -1,6 +1,6 @@
 # Reality Check: Root Composition
 
-**2 of 60 targets met (derived).** A target counts only when the theory proves it in Lean from its own starting points (and any number it predicts lands in the measured range). The targets and their sources are in [TARGETS.md](https://github.com/BrennanRPope/reality-check/blob/main/TARGETS.md). This page is written by Reality Check's workflow on every run.
+**0 of 60 targets met (derived).** A target counts only when the theory proves it in Lean from its own starting points (and any number it predicts lands in the measured range). The targets and their sources are in [TARGETS.md](https://github.com/BrennanRPope/reality-check/blob/main/TARGETS.md). This page is written by Reality Check's workflow on every run.
 
 ![A progress bar split by label, then one square per target in its label's colour](reality-check.svg)
 
@@ -8,9 +8,9 @@
 
 | | Label | Targets | Means | Answers |
 |---|---|---|---|---|
-| ![](fit-derived.svg) | **Derived** | 2 | fully proved in Lean from the theory's own starting points; the only label that counts | 2 proved in Lean |
+| ![](fit-derived.svg) | **Derived** | 0 | fully proved in Lean from the theory's own starting points; the only label that counts |  |
 | ![](fit-partlyDerived.svg) | **Partly derived** | 16 | some steps are the theory's own (in Lean, or checked by a script); the rest is open | 16 partly shown |
-| ![](fit-adapted.svg) | **Adapted** | 5 | made to fit: an outside idea reworked into the theory's terms, or a piece chosen to match | 1 adapted, 4 forced fit |
+| ![](fit-adapted.svg) | **Adapted** | 7 | made to fit: an outside idea reworked into the theory's terms, or a piece chosen to match | 3 adapted, 4 forced fit |
 | ![](fit-unproven.svg) | **Unproven** | 9 | leaned on without proof here: another theory's result, data processed through another theory, or an unproved guess | 9 unproven |
 | ![](fit-ruledOut.svg) | **Ruled out** | 0 | the theory as it stands predicts something else |  |
 | ![](fit-notYet.svg) | **Not yet** | 28 | nothing yet | 28 not yet |
@@ -60,11 +60,11 @@
 
 | Id | What reality shows | Label | Where it stands |
 |---|---|---|---|
-| L1 | There is one top speed, the same for every observer. | ![](fit-derived.svg) **Derived** (met) | Met: proved in Lean for the model this sheet hands over. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10): light is exactly at the wall, every element on its near side is slower, and composing (multiplying Doppler factors, which is the operation) keeps light at light and slow below it. c = 1 is a choice of units. Originally from Einstein (1905); Bondi's k-calculus (1964). Lean: `LeaningHelix.Doppler.below_iff`, `LeaningHelix.Doppler.light_iff_wall`, `Relativity.dop_vel`. |
+| L1 | There is one top speed, the same for every observer. | ![](fit-adapted.svg) Adapted | Adapted (Dec 5 review): `l1` proves the goal for the pieces this sheet hands over, but the proof is special relativity's Doppler-factor algebra line for line, and the step that ties it to the operation (composing velocities is the operation, compose_is_operation) isn't used in it. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10); deriving the velocity kit from the axioms, rather than reading it, is what would make this derived. c = 1 is a choice of units. Originally from Einstein (1905); Bondi's k-calculus (1964). Lean: `RootCompositionCheck.l1`, `LeaningHelix.Doppler.below_iff`, `LeaningHelix.Doppler.light_iff_wall`, `LeaningHelix.Doppler.compose_is_operation`. |
 | L2 | The laws are the same in every moving frame: there is no preferred frame. | ![](fit-unproven.svg) Unproven | Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81). Originally from Einstein's general covariance (1915). |
 | L3 | Space has three directions and time has one. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7. |
-| L4 | Nothing outruns light, and causes come before their effects. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same axiom-5 write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open). Lean: `GrownHelix.light_cone`, `AppendOnly.readBack_is_write`. |
-| L5 | Moving clocks run slow and moving rulers shorten. | ![](fit-derived.svg) **Derived** (met) | Met: proved in Lean for the model this sheet hands over. The clock rate 2D/(D² + 1) of the leaning clock is positive below light and its square is 1 − speed² (C114). Originally from Einstein (1905). Lean: `LeaningHelix.Doppler.rate_pos`, `LeaningHelix.Doppler.rate_sq`, `LeaningHelix.Wall.clock_stops_near_wall`. |
+| L4 | Nothing outruns light, and causes come before their effects. | ![](fit-partlyDerived.svg) Partly derived (partly shown) | In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open). Lean: `GrownHelix.light_cone`, `AppendOnly.readBack_is_write`. |
+| L5 | Moving clocks run slow and moving rulers shorten. | ![](fit-adapted.svg) Adapted | Adapted (Dec 5 review): `l5` proves the goal for the pieces this sheet hands over, but the clock rate 2D/(D² + 1) is put in as the kit's clock rather than derived from the axioms, and the proof is special relativity's algebra line for line (C114). The leaning clock's rate is positive below light and its square is 1 − speed². Originally from Einstein (1905). Lean: `RootCompositionCheck.l5`, `LeaningHelix.Doppler.rate_pos`, `LeaningHelix.Doppler.rate_sq`, `LeaningHelix.Wall.clock_stops_near_wall`. |
 | L6 | Two boosts in different directions leave a rotation (Thomas precession). | ![](fit-partlyDerived.svg) Partly derived (partly shown) | Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial. Originally from Thomas (1926). Lean: `TwistedBoosts.twist_half_angle`. |
 
 ## Quantum behaviour
