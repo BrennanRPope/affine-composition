@@ -38,9 +38,17 @@ and is built with `lean-library-mathlib/`. Its core-Lean half is
    `dim ((F × V) ⊗ (F × W)) = 1 + (v ∘₁ w)` (`finrank_slope_joint`): the joint of two slope
    spaces (one unit plus the values) has size one plus the operation of the value sizes, the
    same count as the pointed product in 1.
+8. **Freely overlapping sets.** Every union is the operation at the overlap dial
+   `k = −|A ∩ B|/(|A|·|B|)` (`card_union_overlap`): disjoint sets sit at dial 0, nested sets at
+   `−1/|B|` with the bigger set as the wall (`overlapDial_disjoint`, `overlapDial_nested`), and the
+   dial is held in Fréchet's window (`overlap_window`). The miss: one dial cannot chain three sets
+   that overlap freely (`three_way_miss`).
+9. **Infinite sets, measured.** In a finite measure space of size `N`, independent sets have union
+   `μ A ∘ₖ μ B` at `k = −1/N` (`measure_union_indep`): measuring instead of counting brings the
+   dial back for infinite sets.
 
 All of this is known mathematics (counting, inclusion–exclusion for independent events, cardinal
-arithmetic, the dimension of a tensor product). The readings on the dial (units, the negative dial
+arithmetic, the dimension of a tensor product, Fréchet's bounds, measure of a union). The readings on the dial (units, the negative dial
 as one over the universe size, the wall as the universe) are ours.
 -/
 
@@ -283,5 +291,113 @@ theorem finrank_slope_joint (F V W : Type*) [Field F] [AddCommGroup V] [Module F
   rw [Module.finrank_tensorProduct, Module.finrank_prod, Module.finrank_prod,
     Module.finrank_self, op]
   ring
+
+/-! ## 7. Freely overlapping sets: the dial reads the overlap -/
+
+section Overlap
+
+variable {σ : Type*} [DecidableEq σ]
+
+/-- The overlap dial of two finite sets: `k = −|A ∩ B| / (|A|·|B|)`. -/
+def overlapDial (A B : Finset σ) : ℚ := -(#(A ∩ B) : ℚ) / ((#A : ℚ) * #B)
+
+/-- **Every union is the operation at the overlap dial:** `|A ∪ B| = |A| ∘ₖ |B|` with
+`k = −|A ∩ B| / (|A|·|B|)`. The dial is not fixed by the sizes; it measures how much the sets
+share. -/
+theorem card_union_overlap (A B : Finset σ) (hA : A.Nonempty) (hB : B.Nonempty) :
+    (#(A ∪ B) : ℚ) = op (overlapDial A B) (#A : ℚ) (#B : ℚ) := by
+  have h := card_union_add_card_inter A B
+  have h' : (#(A ∪ B) : ℚ) + #(A ∩ B) = #A + #B := by exact_mod_cast h
+  have ha : (#A : ℚ) ≠ 0 := by exact_mod_cast hA.card_pos.ne'
+  have hb : (#B : ℚ) ≠ 0 := by exact_mod_cast hB.card_pos.ne'
+  have hab : (#A : ℚ) * #B ≠ 0 := mul_ne_zero ha hb
+  have key : overlapDial A B * #A * #B = -(#(A ∩ B) : ℚ) := by
+    calc overlapDial A B * #A * #B
+        = (-(#(A ∩ B) : ℚ) / ((#A : ℚ) * #B)) * ((#A : ℚ) * #B) := by
+          unfold overlapDial; ring
+      _ = -(#(A ∩ B) : ℚ) := div_mul_cancel₀ _ hab
+  rw [op, key]; linarith
+
+/-- **Disjoint sets sit at dial 0:** plain adding. -/
+theorem overlapDial_disjoint (A B : Finset σ) (h : Disjoint A B) : overlapDial A B = 0 := by
+  simp [overlapDial, disjoint_iff_inter_eq_empty.mp h]
+
+/-- **Nested sets sit at dial `−1/|B|`:** the bigger set is the wall, and it absorbs the smaller
+(`wall_is_universe`). -/
+theorem overlapDial_nested (A B : Finset σ) (hA : A.Nonempty) (h : A ⊆ B) :
+    overlapDial A B = -1 / (#B : ℚ) := by
+  have ha : (#A : ℚ) ≠ 0 := by exact_mod_cast hA.card_pos.ne'
+  have hb : (#B : ℚ) ≠ 0 := by exact_mod_cast (hA.mono h).card_pos.ne'
+  rw [overlapDial, inter_eq_left.mpr h, div_eq_div_iff (mul_ne_zero ha hb) hb]
+  ring
+
+/-- **The window the overlap can sit in** (Fréchet's bounds): inside a universe `U`,
+`|A| + |B| − |U| ≤ |A ∩ B| ≤ min |A| |B|`. So the dial runs from `−1/max(|A|, |B|)` (nested) up
+to `−max(0, |A| + |B| − |U|) / (|A|·|B|)` (as far apart as the universe allows). -/
+theorem overlap_window (U A B : Finset σ) (hA : A ⊆ U) (hB : B ⊆ U) :
+    #A + #B ≤ #U + #(A ∩ B) ∧ #(A ∩ B) ≤ min #A #B := by
+  constructor
+  · have h := card_union_add_card_inter A B
+    have hu : #(A ∪ B) ≤ #U := card_le_card (union_subset hA hB)
+    omega
+  · exact le_min (card_le_card inter_subset_left) (card_le_card inter_subset_right)
+
+/-- Chaining three sizes at one dial: `a + b + c + k(ab + bc + ca) + k²abc`. -/
+theorem op_chain3 (k a b c : ℚ) :
+    op k (op k a b) c = a + b + c + k * (a * b + b * c + c * a) + k ^ 2 * (a * b * c) := by
+  unfold op; ring
+
+/-- **A miss, kept: one dial cannot chain three freely overlapping sets.** In a universe of four,
+`{0,1}`, `{0,2}`, `{0,3}` overlap pairwise in one point, so every pair sits at dial `−1/4`, yet the
+union has 4 points while chaining at `−1/4` gives `7/2`. Chaining at one dial matches
+inclusion–exclusion only when the triple overlap is `k²abc`, as for independent sets. -/
+theorem three_way_miss :
+    #(({0, 1} : Finset (Fin 4)) ∪ {0, 2} ∪ {0, 3}) = 4 ∧
+    overlapDial ({0, 1} : Finset (Fin 4)) {0, 2} = -1 / 4 ∧
+    overlapDial ({0, 1} : Finset (Fin 4)) {0, 3} = -1 / 4 ∧
+    overlapDial ({0, 2} : Finset (Fin 4)) {0, 3} = -1 / 4 ∧
+    op (-1 / 4 : ℚ) (op (-1 / 4) 2 2) 2 = 7 / 2 := by
+  have c2a : #({0, 1} : Finset (Fin 4)) = 2 := by decide
+  have c2b : #({0, 2} : Finset (Fin 4)) = 2 := by decide
+  have c2c : #({0, 3} : Finset (Fin 4)) = 2 := by decide
+  have i1 : #(({0, 1} : Finset (Fin 4)) ∩ {0, 2}) = 1 := by decide
+  have i2 : #(({0, 1} : Finset (Fin 4)) ∩ {0, 3}) = 1 := by decide
+  have i3 : #(({0, 2} : Finset (Fin 4)) ∩ {0, 3}) = 1 := by decide
+  refine ⟨by decide, ?_, ?_, ?_, ?_⟩
+  · rw [overlapDial, i1, c2a, c2b]; norm_num
+  · rw [overlapDial, i2, c2a, c2c]; norm_num
+  · rw [overlapDial, i3, c2b, c2c]; norm_num
+  · unfold op; norm_num
+
+end Overlap
+
+/-! ## 8. Infinite sets: measuring brings the dial back -/
+
+section Measure
+
+open MeasureTheory
+
+/-- **Measured, not counted, the dial comes back.** In a finite measure space of total size `N`,
+two independent sets (`μ(A ∩ B) · N = μ A · μ B`) have union of size `μ A ∘ₖ μ B` at `k = −1/N`,
+the same dial as finite cylinders (`card_union_cyl`), however infinite the sets are. In a
+probability space `N = 1` and the dial is `−1`. -/
+theorem measure_union_indep {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
+    {A B : Set Ω} (hB : MeasurableSet B) (hN : (μ Set.univ).toReal ≠ 0)
+    (hind : μ (A ∩ B) * μ Set.univ = μ A * μ B) :
+    (μ (A ∪ B)).toReal =
+      op (-1 / (μ Set.univ).toReal) (μ A).toReal (μ B).toReal := by
+  have h := measure_union_add_inter A hB (μ := μ)
+  have h2 := congrArg ENNReal.toReal h
+  rw [ENNReal.toReal_add (measure_ne_top _ _) (measure_ne_top _ _),
+    ENNReal.toReal_add (measure_ne_top _ _) (measure_ne_top _ _)] at h2
+  have h3 := congrArg ENNReal.toReal hind
+  rw [ENNReal.toReal_mul, ENNReal.toReal_mul] at h3
+  have key : (-1 / (μ Set.univ).toReal) * (μ A).toReal * (μ B).toReal = -(μ (A ∩ B)).toReal := by
+    rw [show (-1 / (μ Set.univ).toReal) * (μ A).toReal * (μ B).toReal =
+        -((μ A).toReal * (μ B).toReal) / (μ Set.univ).toReal by ring, ← h3, neg_div,
+      mul_div_assoc, div_self hN, mul_one]
+  rw [op, key]; linarith
+
+end Measure
 
 end SetsFromOperation
