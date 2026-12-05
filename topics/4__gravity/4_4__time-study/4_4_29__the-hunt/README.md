@@ -49,14 +49,15 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
   turn, comes from running the operation on quaternions; both are proved in Lean. The two different stiffnesses do not come
   out: the operation gives both coils one stiffness, and then the held electron has no size of its own. Coils on the links
   alone can't hold a tangle. Local turns: **folded in** (20:08, as local clocks). Quaternions are already a level of the operation (0.4.4), so the second coil needs no fold.
-- **Brainstorm pictures** (made by Brennan with Gemini; brainstorm images, not results):
+- **Brainstorm pictures** (made by Brennan with an image model, Dec 1, 2026; brainstorm only, not results). The pictures
+  themselves are not kept in the repo, since AI-made images stay out of it; here is what each showed:
 
-  ![A woven rope of coils (Gemini, by Brennan)](figures/ob3_gemini_woven_rope.jpg)
-  ![A woven net with a heavy knot denting it (Gemini, by Brennan)](figures/ob4_gemini_woven_net.jpg)
-  ![A yarn black hole: a whirlpool of strands, with a twist-plus-writhe inset (Gemini, by Brennan)](figures/ob5_gemini_yarn_black_hole.png)
-  ![Strands spiralling in toward a knot (Gemini, by Brennan)](figures/ob6_gemini_yarn_spiral.png)
+  1. A rope woven from coils, with the coils sitting on the links between points.
+  2. A woven net with an electron, a quark and one heavy knot pressing a dent into it.
+  3. A "yarn black hole": a whirlpool of strands wound into a heavy knot, with a small inset of twist trading for writhe.
+  4. Strands of the net spiralling in toward a spinning knot.
 
-  The second one starts the next test: a heavy knot that draws in the net's slack, and whether the net tightens as
+  The second one started the next test: a heavy knot that draws in the net's slack, and whether the net tightens as
   1/r² around it. Brennan's spring framing (19:50): treat the coils as springs and start from Hooke's law.
 - **Just found:** where quantum probability physically comes from ([4.4.29.2](4_4_29_2__where-odds-come-from/README.md)).
   The best fit is the pilot wave: the odds are not knowing where it started, its own steering (our pull) mixes them
@@ -617,7 +618,6 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_19__whirl/](4_4_29_19__whirl/README.md): the skipping-rope whirl and spin ½ (4.4.29.19)
 - [4_4_29_20__does-space-curve/](4_4_29_20__does-space-curve/README.md): does space curve from the axioms alone (4.4.29.20)
 - [4_4_29_21__sync-stretch/](4_4_29_21__sync-stretch/README.md): can the stretch come free from clock sync (4.4.29.21)
-- `figures/ob5_gemini_yarn_black_hole.png`, `figures/ob6_gemini_yarn_spiral.png`: Brennan's Gemini pictures (brainstorm)
 - [4_4_29_5__gravity-from-energy/](4_4_29_5__gravity-from-energy/README.md): gravity from a tangle's energy (4.4.29.5)
 - [4_4_29_6__tangles-in-3d/](4_4_29_6__tangles-in-3d/README.md): tangles in 3D (4.4.29.6)
 - [4_4_29_7__particle-list/](4_4_29_7__particle-list/README.md): the particle list (4.4.29.7)
@@ -629,4 +629,3 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
 - [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)
 - [4_4_29_15__rope-from-law/](4_4_29_15__rope-from-law/README.md): what the operation gives the rope, and the coils-on-links picture (4.4.29.15)
-- [figures/ob3_gemini_woven_rope.jpg](figures/ob3_gemini_woven_rope.jpg), [figures/ob4_gemini_woven_net.jpg](figures/ob4_gemini_woven_net.jpg): Brennan's Gemini brainstorm pictures (not results)

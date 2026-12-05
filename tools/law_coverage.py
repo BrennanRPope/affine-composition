@@ -55,17 +55,17 @@ PIECES = [
     ("identity", "0 does nothing (the identity)", "C01"),
     ("commute", "order doesn't matter on one dial", "C01"),
     ("assoc", "grouping doesn't matter", "C01"),
-    ("lift", "the lift m = 1 + k·a turns the law into multiplying", "C02"),
+    ("lift", "the lift m = 1 + k·a turns the operation into multiplying", "C02"),
     ("flat", "k = 0 is plain adding", "C03"),
     ("units", "every nonzero dial is k = 1 in other units", "C03"),
     ("wall", "the wall −1/k absorbs", "C04"),
     ("wayback", "the way back −a/(1 + k·a)", "C04"),
     ("line", "the element as the line y = mx + b, dial k = (m − 1)/b", "C05 C30"),
     ("twodials", "two dials don't commute: gap b₁b₂(k₁ − k₂)", "C06"),
-    ("plane", "the two-dial law (a + b + k·ab)/(1 − d·ab)", "C07 C10"),
-    ("levels", "the law on matrices, quaternions, tensors", "C23"),
-    ("power", "repeating the law: its power, the first rung up", "C08"),
-    ("jets", "the step-k jet (ε² = k·ε) and the law as a time step", "C33 C34 C39"),
+    ("plane", "the two-dial rule (a + b + k·ab)/(1 − d·ab)", "C07 C10"),
+    ("levels", "the operation on matrices, quaternions, tensors", "C23"),
+    ("power", "repeating the operation: its power, the first rung up", "C08"),
+    ("jets", "the step-k jet (ε² = k·ε) and the operation as a time step", "C33 C34 C39"),
     ("write", "the write rule next = last ∘ₖ old", "C27 C28 C29"),
 ]
 PIECE_IDS = [p[0] for p in PIECES]
@@ -732,7 +732,7 @@ def render_md(examples, claims, jet_rows, jet_steps):
             t = t if len(t) <= 110 else t[:109].rsplit(" ", 1)[0] + " …"
             a(f"- {cid} (branch {branch[cid]}): {t}")
         a("")
-    a("A gap is not a fault in the law. It says where a worked example would add the most: a piece or claim that "
+    a("A gap is not a fault in the theory. It says where a worked example would add the most: a piece or claim that "
       "only proofs and unit tests touch, with nothing a reader can run through and watch.")
     a("")
     a("## Pieces")
@@ -771,7 +771,7 @@ def render_md(examples, claims, jet_rows, jet_steps):
     a("- **The tracer** (`sys.setprofile`) sees every Python call while an example runs. A call of the operation (`circ`, "
       "`law`) is read by its values: k = 0 is the flat dial, an argument at −1/k is the wall, a result of 0 from a nonzero "
       "input is a way back, the same pair in both orders is commutativity, both groupings of three is associativity, "
-      "a result fed back in with the same step is the law's power, a new entry written from the last result and an "
+      "a result fed back in with the same step is the operation's power, a new entry written from the last result and an "
       "earlier one is the write rule, and the same step at two dials with every value scaled by the dials is the units "
       "piece. Named moves (`law_inv`, `forward`, `backward`, "
       "`symmetric`, the jet's `D`, `S`, `solve`, a line's `as_line` and `stack`, `two_dial`, `lawq`) count for the "

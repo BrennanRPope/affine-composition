@@ -2,6 +2,8 @@
 
 **Tree [0.8-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.8 Knocking out axioms · also at 6.2.9.3 (particles on the granularity dial)
 
+> **Since then:** This page walks the axioms as they stood on Dec 2, 2026. Since then axiom 4 was retired (Dec 2, C98), axiom 5 was folded into axiom 6's tick (Dec 4, C113), and axioms 6 and 7 now rest on new readings (Dec 4 and 5). The page is kept as it was written; the current axioms are only on [docs/AXIOMS.md](../../../docs/AXIOMS.md).
+
 > **Names:** a "kept turn" is a turn held around a loop of the clock net, the particle of
 > [4.4.29.18](../../4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md) (charge +1 or −1);
 > "stuck" means a pair that stops moving before it meets; "knock out" means running the same test with one axiom

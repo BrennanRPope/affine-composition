@@ -37,7 +37,7 @@ body:
     attributes:
       label: Where it would go
       options:
-        - framework (the law, its dials, the cube, the rungs)
+        - framework (the operation, its dials, the cube, the rungs)
         - shapes
         - physics
         - big-problems

@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24539304.svg)](https://doi.org/10.5281/zenodo.24539304)
 [![CI](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml/badge.svg)](https://github.com/BrennanRPope/root-composition/actions/workflows/ci.yml)
-[![Lean axioms: standard 3](https://img.shields.io/badge/Lean%20axioms-standard%203-blue)](ASSUMPTIONS.md)
+[![Lean kernel axioms: standard only](https://img.shields.io/badge/Lean%20kernel%20axioms-standard%20only-blue)](ASSUMPTIONS.md)
 [![sorry: 0](https://img.shields.io/badge/sorry-0-brightgreen)](ASSUMPTIONS.md)
 [![Reality Check](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBrennanRPope%2Froot-composition%2Freality-check-results%2Fbadge.json)](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md)
 
@@ -15,6 +15,8 @@ Root Composition is an open-source mathematics project. It starts from the strai
 and follows that rule through mathematics and physics to see how much it explains and where it stops. Most of the pieces turn out to be known mathematics, and the project says so wherever they are. Proofs are checked by computer in [Lean](https://lean-lang.org/), calculations are scripts anyone can rerun, and the results that failed are kept beside the ones that worked.
 
 > *"This work is all about changing perspective in a way that is repeatable and consistent and deterministic."* (Brennan Pope, Nov 30, 2026)
+
+**First time here?** Read this page, then [docs/AXIOMS.md](docs/AXIOMS.md), the one-page picture of the starting assumptions and what follows from them. (The Lean badge above counts the proof checker's own built-in axioms, not the theory's; the theory's axioms are listed only on that page.)
 
 ## Contents
 
@@ -85,20 +87,28 @@ The same results are drawn two ways, side by side: from above as rings, and from
 
 ## What the axioms give, and what they don't
 
-### Derived
+The results are grouped by how each one is backed, using Reality Check's labels ([docs/REALITY-CHECK.md](docs/REALITY-CHECK.md)): **derived** means proved in Lean from the axioms, with no flagged axiom or unproven piece in the chain.
+
+### Derived: proved in Lean from the axioms
+
+- **Relativity's velocity addition is the operation,** and the half turn of spin ½ falls out when the values are quaternions or 2 × 2 matrices. Both are proved in Lean.
+- **Set theory's product is in the operation.** Pick from one set, from another, or from both: that is (1 + a)(1 + b) − 1 = a ∘₁ b choices, so the Cartesian product is exactly what dial 1 adds over dial 0, and power sets compose at the same dial: (2^a − 1) ∘₁ (2^b − 1) = 2^(a+b) − 1. Proved in Lean; unions of freely overlapping sets and infinite sets don't come out ([sets from the operation](topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md)).
+- **The operation alone gives time no direction,** and a record that writes itself can always be read back and erases nothing (proved in Lean; [grown helix](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/)).
+
+### Partly derived: proved in Lean, but resting on a flagged axiom
+
+- **The problem's moves pick the number system.** Do a move twice and see what you get: if it turns you round the problem is complex (clocks, waves), if it puts you back it is split (speed, the light wall), if it vanishes it is dual (rates). One home the theory already built holds them all, the quaternions and the Grassmann numbers (matter that can't share a state) included, so switching systems is just looking along another move; the octonions are the one system that can't come in. Proved in Lean; the home part rests on a flagged axiom ([number jobs](topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md)).
+- **Entanglement follows from the flagged rules that make values complex.** A pair that has met holds one shared record that local turns can't undo, and reading one end settles the other without sending anything. Some steps are proved in Lean and the rest checked by script ([threads from products](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md)).
+
+### Checked numerically, resting on an unproven piece
 
 - **Space stretches as much as clocks slow.** With frames that tend to agree, light grazing the Sun bends by 1.751 arcseconds and Mercury's orbit turns by 42.98 arcseconds a century, matching the measured values (about 1.75 and 43) with nothing tuned. The derivation rests on one working assumption, stated on its page: syncing frames charges nothing for merely relabelling points. Kept fair at every order, that assumption gives Einstein's equation (C80), and both measured values are fitted through general relativity's PPN framework, so by the testing rule these comparisons count as unproven ([Reality Check](docs/REALITY-CHECK.md)) ([sync and stretch](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_21__sync-stretch/README.md)).
-- **The price of energy at a place is its clock rate.** One more unit of energy is worth more where clocks run fast, which is the gravitational redshift measured by Pound and Rebka and corrected for in every GPS satellite. It uses one unproven piece: that energy couples to clocks ([price](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)).
-- **Relativity's velocity addition is the operation,** and the half turn of spin ½ falls out when the values are quaternions or 2 × 2 matrices. Both are proved in Lean.
-- **The problem's moves pick the number system.** Do a move twice and see what you get: if it turns you round the problem is complex (clocks, waves), if it puts you back it is split (speed, the light wall), if it vanishes it is dual (rates). One home the theory already built holds them all, the quaternions and the Grassmann numbers (matter that can't share a state) included, so switching systems is just looking along another move; the octonions are the one system that can't come in. Proved in Lean; the home part rests on a flagged axiom ([number jobs](topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md)).
-- **Set theory's product is in the operation.** Pick from one set, from another, or from both: that is (1 + a)(1 + b) − 1 = a ∘₁ b choices, so the Cartesian product is exactly what dial 1 adds over dial 0, and power sets compose at the same dial: (2^a − 1) ∘₁ (2^b − 1) = 2^(a+b) − 1. Proved in Lean; unions of freely overlapping sets and infinite sets don't come out ([sets from the operation](topics/7__pure-math/7_1_5__category-theory/7_1_5_1__sets-from-operation/README.md)).
 - **Frames kept fair at every order give Einstein's equation,** so a spinning black hole is Kerr's and rings as the GW250114 signal did, with no recipe added for spin. This is checked by script, not yet in Lean, and leans on one unproven piece: fairness to smooth relabelling, which a grid of cells has only approximately. Whether it joins the core results is still to be decided ([ruler check](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_30__ruler-check/README.md)).
-- **Entanglement follows from the flagged rules that make values complex.** A pair that has met holds one shared record that local turns can't undo, and reading one end settles the other without sending anything ([threads from products](topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md)).
-- **The operation alone gives time no direction,** and a record that writes itself can always be read back and erases nothing (proved in Lean; [grown helix](topics/4__gravity/4_4__time-study/4_4_20__grown-helix/)).
+- **The price of energy at a place is its clock rate.** One more unit of energy is worth more where clocks run fast, which is the gravitational redshift measured by Pound and Rebka and corrected for in every GPS satellite. Its exact pieces are proved in Lean and the full statement is checked numerically, using one unproven piece: that energy couples to clocks ([price](topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_25__budget-price/README.md)).
 
 ### Unproven
 
-- **The flagged axioms** named above.
+- **The flagged axioms**, marked on [docs/AXIOMS.md](docs/AXIOMS.md).
 - **A particle's width.** The axioms' own costs give particles no width at all; only an unproven cost from superconductivity theory (Ginzburg and Landau's) does.
 - **The sizes of Planck's constant ħ, Newton's G and the particle masses.** The axioms fix only one ratio, the smallest step in space over the smallest step in time, which is the speed of light.
 
@@ -142,7 +152,7 @@ Settled results, with no more work planned, that became easy to see once the pie
 - **One plane holds the composition laws.** Every law (a + b + k·ab)/(1 − d·ab) is a point (k, d) on one plane, which is Coleman and McGuinness's 1991 classification of rational formal group laws; more than 44 known laws are placed on it, from velocity addition to Hirzebruch's genera. 65 checks, 27 Lean theorems. ([landscape](topics/0__trunk/0_4_1__landscape/))
 - **One roundness dial reaches every angular shape.** Aimed at a polytope's faces, the ℓp dial gives a ball at p = 2 and the exact shape at p = ∞, for every regular polytope in 2D to 6D, permutohedra, associahedra and more. Checked, with Lean against Mathlib. ([shape-dials](topics/2__shapes/2_2_4__shape-dials/README.md))
 - **The hyperoperation ladder's laws, for every rung.** Read through x ↦ 1 + x, Goodstein's 1947 ladder gets a fused twin at every rung, and which laws each rung keeps is proved in Lean. ([hyperoperation-ladder](topics/0__trunk/0_2_1__hyperoperation-ladder/))
-- **Riemann's zeros under heat flow are shock waves.** They are the poles of a Burgers gas, through Cole's and Hopf's 1950–51 transform, and a pair of zeros landing on the line is a shock forming. Classical; kept as a finding about how the zeros move, not as a lead on the Riemann hypothesis, which this work treats as proved (unproven). 13 checks. ([physical-model](topics/6__big-problems/6_1_1__riemann/6_1_1_11__physical-model/README.md))
+- **Riemann's zeros under heat flow are shock waves.** They are the poles of a Burgers gas, through Cole's and Hopf's 1950–51 transform, and a pair of zeros landing on the line is a shock forming. Classical; kept as a finding about how the zeros move, not as a lead on the Riemann hypothesis, which this project no longer pursues as a goal: it takes the hypothesis as proved elsewhere and does not prove it here. 13 checks. ([physical-model](topics/6__big-problems/6_1_1__riemann/6_1_1_11__physical-model/README.md))
 
 ## Leads worth a first look
 
@@ -182,7 +192,7 @@ bash lean-library/build.sh                                             # needs L
 
 ## Finding your way around
 
-- **New here:** read this page, then [docs/AXIOMS.md](docs/AXIOMS.md) for the one-page picture and [the Boolean lattice](topics/0__trunk/0_1_2__boolean-lattice/README.md) for the theory's shape, short and picture-led.
+- **First time here:** read this page, then [docs/AXIOMS.md](docs/AXIOMS.md) for the one-page picture and [the Boolean lattice](topics/0__trunk/0_1_2__boolean-lattice/README.md) for the theory's shape, short and picture-led.
 - **Reviewing:** start with [docs/CLAIMS.md](docs/CLAIMS.md), then [docs/FOR-MATHEMATICIANS.md](docs/FOR-MATHEMATICIANS.md#reviewing-the-work). AI agents can start from [llms.txt](llms.txt).
 - **Every page:** [INDEX.md](INDEX.md) lists them all as a tree, with each page's folder. The operation is the trunk,
   [0](topics/0__trunk/), and there are nine main branches: [1 dials](topics/1__dials/), [2 shapes](topics/2__shapes/),

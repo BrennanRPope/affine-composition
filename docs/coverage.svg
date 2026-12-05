@@ -218,7 +218,7 @@
 <rect x="1044" y="254" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="1062" y="254" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <text x="1086" y="267" fill="#1f2328">3</text>
-<text x="322" y="285" text-anchor="end" fill="#1f2328">the lift m = 1 + k·a turns the law into multiplying</text>
+<text x="322" y="285" text-anchor="end" fill="#1f2328">the lift m = 1 + k·a turns the operation into multiplying</text>
 <rect x="330" y="272" width="16" height="16" fill="#9cc7f5" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="348" y="272" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="366" y="272" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
@@ -512,7 +512,7 @@
 <rect x="1044" y="380" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="1062" y="380" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <text x="1086" y="393" fill="#1f2328">1</text>
-<text x="322" y="411" text-anchor="end" fill="#1f2328">the two-dial law (a + b + k·ab)/(1 − d·ab)</text>
+<text x="322" y="411" text-anchor="end" fill="#1f2328">the two-dial rule (a + b + k·ab)/(1 − d·ab)</text>
 <rect x="330" y="398" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="348" y="398" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="366" y="398" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
@@ -554,7 +554,7 @@
 <rect x="1044" y="398" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="1062" y="398" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <text x="1086" y="411" fill="#1f2328">1</text>
-<text x="322" y="429" text-anchor="end" fill="#1f2328">the law on matrices, quaternions, tensors</text>
+<text x="322" y="429" text-anchor="end" fill="#1f2328">the operation on matrices, quaternions, tensors</text>
 <rect x="330" y="416" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="348" y="416" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="366" y="416" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
@@ -596,7 +596,7 @@
 <rect x="1044" y="416" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="1062" y="416" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <text x="1086" y="429" fill="#1f2328">1</text>
-<text x="322" y="447" text-anchor="end" fill="#1f2328">repeating the law: its power, the first rung up</text>
+<text x="322" y="447" text-anchor="end" fill="#1f2328">repeating the operation: its power, the first rung up</text>
 <rect x="330" y="434" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="348" y="434" width="16" height="16" fill="#0969da" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="366" y="434" width="16" height="16" fill="#0969da" stroke="#d0d7de" stroke-width="0.5"/>
@@ -638,7 +638,7 @@
 <rect x="1044" y="434" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="1062" y="434" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <text x="1086" y="447" fill="#1f2328">5</text>
-<text x="322" y="465" text-anchor="end" fill="#1f2328">the step-k jet (ε² = k·ε) and the law as a time step</text>
+<text x="322" y="465" text-anchor="end" fill="#1f2328">the step-k jet (ε² = k·ε) and the operation as a time step</text>
 <rect x="330" y="452" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="348" y="452" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>
 <rect x="366" y="452" width="16" height="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.5"/>

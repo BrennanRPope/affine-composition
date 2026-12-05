@@ -52,7 +52,7 @@ The check integrates the EIH equations with the switch s, after confirming the c
 
 ## Assumptions
 
-- The exponential clock and rulers (the flagged patch C74) give the test-body motion.
+- The exponential clock and rulers (the flagged patch C74, since retired, Dec 2, 04:28, after the spin check; see [AXIOMS.md](../../../../../docs/AXIOMS.md) section 6) give the test-body motion.
 - The linear part of gravity, moving and accelerating sources with retardation, is assumed to be linearized general relativity's, which the ringing sync (4.4.29.23) would have to supply; nothing here derives it.
 - Bodies are points; no spin, no tides, no radiation reaction (2.5PN), no 2PN terms.
 - "Bare" means each body's field is built from its mass alone; "clock-weighted" multiplies it by e^(−U) at the body, kept to first order.

@@ -2,6 +2,8 @@
 
 **Tree [4.4.29.38-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · follows [4.4.29.36](../4_4_29_36__vortex-ring/README.md) · also at 4.2 (gravity bridges) and 5.4 (waves and solitons)
 
+> **Since then:** Axiom 5, which this page uses, was folded into axiom 6 on Dec 4, 2026 (a frame's tick is one of axiom 6's turns, C113), so read "axiom 5" below as axiom 6's tick. The page is kept as it was written. Current axioms: [docs/AXIOMS.md](../../../../../docs/AXIOMS.md).
+
 > **Names:** "local k" means a **dial field**: every cell of the clock net has its own k instead of one k for the whole
 > net. The **slope** of a value a on dial k is m = 1 + k·a (axiom 1's lift). A **rate reading** takes k = iκ, so κ is the
 > cell's turn per entry, its clock rate. A **price reading** takes κ as the price of one more unit of a kept amount n at

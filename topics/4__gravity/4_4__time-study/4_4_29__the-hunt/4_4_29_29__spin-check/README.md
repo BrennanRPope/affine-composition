@@ -69,7 +69,7 @@ The raw version is a fit of the public GW250114 strain itself: damped sinusoids 
 
 ## Assumptions
 
-- The flagged exponential clock and rulers (C74), isotropic coordinates.
+- The exponential clock and rulers (C74, flagged when this was written and retired on this page's result, Dec 2, 04:28), isotropic coordinates.
 - **The spinning metric is the Newman–Janis recipe in Azreg-Aïnou's form**, applied in the coordinates where the exponential metric has g_tt g_rr = −1. It is not derived from the axioms, and a different spinning extension would change the numbers near the throat. It matches Kerr when fed Schwarzschild, and general relativity's frame dragging far away. The ruler bound c ≥ 1/3 doesn't use it.
 - Ringdown in the eikonal limit (light-ring frequency and Lyapunov exponent), scaled to ℓ = 2 by the zero-spin WKB ratio. That is good to a few percent of the shift, not exact. No field equation for perturbations is used (the axioms don't give one yet). As on the throat page, the ringing is that of a test field.
 - Equal treatment of mass in both models when comparing at "the same mass": the mass seen far away.
@@ -78,7 +78,7 @@ The raw version is a fit of the public GW250114 strain itself: damped sinusoids 
 
 ## Forced fit
 
-- **Tuned:** the spinning extension is an unproven recipe chosen because it gives Kerr from Schwarzschild, not derived. The page also stands on the flagged exponential clock and rulers (C74). The scaling to ℓ = 2 borrows the throat page's zero-spin ratio.
+- **Tuned:** the spinning extension is an unproven recipe chosen because it gives Kerr from Schwarzschild, not derived. The page also stands on the exponential clock and rulers (C74), flagged then and retired since. The scaling to ℓ = 2 borrows the throat page's zero-spin ratio.
 - **Against:** GW250114's ringdown (δf₂₂₀, δτ₂₂₀, and the cycles they imply) and the EHT's Sgr A* shadow.
 - **Where it broke:** the ringdown. Spin widens the tone gap to about 15%, and the ringing's length misses by about a third at any spin, so no reading of mass and spin repairs it. The shadow passes. The miss sits in the rulers' second-order term (c = 0 against c ≥ 1/3 needed).
 

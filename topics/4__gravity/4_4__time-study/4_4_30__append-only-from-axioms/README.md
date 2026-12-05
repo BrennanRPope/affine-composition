@@ -2,6 +2,8 @@
 
 **Tree [4.4.30-O](../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study · follows [4.4.19](../4_4_19__append-only-log/README.md), [4.4.20](../4_4_20__grown-helix/README.md) and [4.4.21](../4_4_21__written-edge/README.md)
 
+> **Since then:** Axiom 5, which this page uses, was folded into axiom 6 on Dec 4, 2026 (a frame's tick is one of axiom 6's turns, C113), so read "axiom 5" below as axiom 6's tick. The page is kept as it was written. Current axioms: [docs/AXIOMS.md](../../../../docs/AXIOMS.md).
+
 > **Names:** "log" is a record that only grows, as in computing, not a logarithm; ln is the logarithm. The "memory dial"
 > μ is axiom 5's (see [AXIOMS.md](../../../../docs/AXIOMS.md)), not a measure. "The wall" is where a write can't be
 > undone. See [NAMING-COLLISIONS.md](../../../../docs/NAMING-COLLISIONS.md).

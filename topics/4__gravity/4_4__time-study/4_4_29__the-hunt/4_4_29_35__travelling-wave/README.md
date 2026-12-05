@@ -2,6 +2,8 @@
 
 **Tree [4.4.29.35-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · also at 5.4 (waves and solitons)
 
+> **Since then:** Axiom 5, which this page uses, was folded into axiom 6 on Dec 4, 2026 (a frame's tick is one of axiom 6's turns, C113), so read "axiom 5" below as axiom 6's tick. The page is kept as it was written. Current axioms: [docs/AXIOMS.md](../../../../../docs/AXIOMS.md).
+
 > **Names:** a "bump" here is a bump in the *clock step*, the difference between two neighbouring clocks (the
 > quantity sync sees, C69); "the row" is one line of cells of the clock net; a "soliton" is a wave that travels without
 > changing shape; "tore" means a link between two cells slipped by a whole turn. See

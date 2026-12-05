@@ -2,6 +2,8 @@
 
 **Tree [6.2.9.3.1-O](../../../../../docs/TREE.md)** · open · 6 Big open problems › 6.2 Navier–Stokes › 6.2.9 The granularity dial › 6.2.9.3 Particles on the dial · follows [6.2.9.3](../README.md) · also at 4.4 (the hunt's clock net) · **forced fit**
 
+> **Since then:** Axiom 5, which this page uses, was folded into axiom 6 on Dec 4, 2026 (a frame's tick is one of axiom 6's turns, C113), so read "axiom 5" below as axiom 6's tick. The page is kept as it was written. Current axioms: [docs/AXIOMS.md](../../../../../docs/AXIOMS.md).
+
 > **Names:** "kept turn", "stuck" and "sync alone" as on [6.2.9.3](../README.md). "Momentum" here means each clock
 > keeps a rate of turning, and sync pulls on that rate; "loss" is how fast the rates fade (γ); "motion" is the mean
 > squared rate per cell. See [NAMING-COLLISIONS.md](../../../../../docs/NAMING-COLLISIONS.md).
