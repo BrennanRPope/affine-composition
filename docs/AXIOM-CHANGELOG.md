@@ -35,7 +35,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   by numbers only. C108 and C111 (the old route) are kept as history; section 2.10 still cites them.
 - **Pages and claims:** AXIOMS.md (axiom 7 entry, assumptions line, section 2.10, section 4), docs/axioms picture
   (axiom 7's box), 4.4.29.32.1.3, LEADS, INDEX; C120, C108, C111.
-- **Commit:** the push that adds this entry.
+- **Commit:** c127707a.
 
 ### 2026-12-05 02:40 · two corollaries placed under Sets: the overlap dial and measured infinite unions
 
