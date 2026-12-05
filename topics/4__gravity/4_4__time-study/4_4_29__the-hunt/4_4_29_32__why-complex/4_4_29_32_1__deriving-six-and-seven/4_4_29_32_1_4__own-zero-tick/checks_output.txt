@@ -1,0 +1,13 @@
+PASS mod 3: 27 of 19683 ticks move with the frame's zero
+PASS mod 3: exactly 3 also move with its rest, each next = 2 now - before + w
+PASS units mod 7: the 6 step rules that move with the rest are the 6 multiplications
+PASS dial 0: (step + w, next) = (step + w, now)·(1 + eps) on 500 random triples
+PASS a spring with a centre breaks the own zero
+PASS a pull toward neighbours keeps the own zero (200 random rings of 5)
+PASS the size-free pull keeps the own zero
+PASS and the own size (scale by -2.5)
+PASS but isn't linear: pull(1,0) + pull(0,1) != pull(1,1)
+PASS ring of 12, pull w = 0.2: every wave's tick is a circular turn of size 1
+PASS push w = -0.2: every wave's tick is hyperbolic
+PASS no pull: every wave's tick is the dual turn
+ALL PASS

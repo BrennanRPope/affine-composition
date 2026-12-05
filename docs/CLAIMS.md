@@ -41,7 +41,7 @@ Rigor says how sure we are; importance says how much a row matters (Brennan, Dec
 |---|---|---|---|---|---|
 | C38 | checked result | bound | On 0/1 bits the operation stays a bit only at k = −1 (union) and k = −2 (symmetric difference), with no path between … | Base 2 (union at k = −1 and symmetric difference at k = −2 on one dial, with the method's barrier as an equation of the operation) + famous-problem lift (Frankl's union-closed sets). | The lift counts the reading, not progress: it does not move past 0.382. A dial-based method that does would make it a result, not a reading. |
 
-By importance: 8 at 0 (foundation), 25 at 1 (restates), 74 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 80 scores hinge on open work; each says how in its entry below.
+By importance: 8 at 0 (foundation), 25 at 1 (restates), 75 at 2 (unifies), 13 at 3 (core). 8 of the 13 rows at 3 are bounds. Rows at 3 on their own reach, without the famous-problem step: C25, C26. 81 scores hinge on open work; each says how in its entry below.
 
 ## Headlines
 
@@ -62,12 +62,12 @@ Every row sits on one rung, strongest first, so a reader knows how much weight e
 
 | Rung | Rows | Means | Set by |
 |---|---|---|---|
-| **theorem** | 48 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
+| **theorem** | 49 | proved in Lean, with no sorry and only the three standard axioms | evidence proven |
 | **checked result** | 68 | checked by a runnable script (numeric or exact), not proved | evidence checked |
 | **position** | 2 | a reading we stand behind but haven't proved through the operation | kind position |
 | **open** | 2 | a conjecture or unsettled question; its checks cover only pieces of it | evidence hypothesis |
 
-By novelty: 17 known, 89 known results read through the operation, 8 not found in print, 6 unsure. 63 are bounds. Write-ups: 113 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
+By novelty: 17 known, 90 known results read through the operation, 8 not found in print, 6 unsure. 64 are bounds. Write-ups: 114 ready, 7 draft. No row uses a position, and only open rows use open rows. A theorem's rung says its proof is checked by machine, not that its sentence says what the Lean says; that is still the reviewer's job.
 
 ## The table
 
@@ -145,6 +145,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C114 | theorem | 2 | ready | reframing | Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the … | C04, C10 |
 | C119 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose rule can't tell where the zero … | C02, C112 |
 | C120 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 follows if every record is a value in one set under the operation, a record has one zero (axiom 2), … | C02, C105, C111, C119 |
+| C121 | theorem | 2 | ready | reframing, bound | Flagged axiom 6's tick part holds with no pull if a frame's last two entries and its rest carry the frame's own zero … | C113, C115, C119, C120 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -383,6 +384,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
         C113 [theorem, reframing, bound] Axiom 5's form (folded into axiom 6) follows with x = 2 once a frame with no pull runs …   (also uses C78)
+            C121 [theorem, reframing, bound] Flagged axiom 6's tick part holds with no pull if a frame's last two entries and its …   (also uses C115, C119, C120)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
             C42 [checked result, reframing, bound] The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential …
@@ -905,6 +907,17 @@ Flagged axiom 7 follows if every record is a value in one set under the operatio
 - **Importance 2 (unifies):** Base 2 (a sharp edge: swaps axiom 7's floor for axiom 2's own zero, grouping and keeping information, all near the axioms, with the tripling and grain-12 escapes named; bounds stop at 2). *Hinges on:* Would take axiom 7's flag off if Brennan adopts the readings (every record a value under the one operation, one zero per record, meetings group and keep information); falls if a meeting's record can keep two zeros or lose information.
 - **Uses:** C02, C105, C111, C119
 - **Sources and notes:** Bilinear maps on one-dimensional spaces and the tensor product's universal property (standard); continuous characters of the circle are z^n (Pontryagin); z³/|z|² as a multiplicative non-additive map (standard). Ours: the one-zero reading of a meeting's record, its Lean proof for any sets, and the bound for complex cells.
+
+### C121 · theorem · reframing · bound
+
+Flagged axiom 6's tick part holds with no pull if a frame's last two entries and its rest carry the frame's own zero (axiom 2): the tick sees only the step, built by the operation, and is the dual turn 1 + ε on (step, now); a centred pull breaks the own zero, a neighbour pull keeps it, but own zero and own size don't make a pull linear.
+
+- **Page:** [4.4.29.32.1.4-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/README.md) Own-zero tick: with a frame's own zero on its last two entries and its rest, the tick sees only the step and with no pull is the dual turn on (step, now); centred pulls are out, neighbour pulls give circular or hyperbolic waves, but nothing forces a pull to be linear (write-up ready)
+- **Lean:** `OwnZeroTick.tick_from_zero`, `OwnZeroTick.tick_from_rest`, `OwnZeroTick.dial0_tick`, `OwnZeroTick.tick0_zero`, `OwnZeroTick.tick0_rest`, `OwnZeroTick.dual_tick`, `OwnZeroTick.meeting_loses`, `OwnZeroTick.spring_moves_zero`, `OwnZeroTick.ring3_zero`, `OwnZeroTick.cubic2_zero`, `OwnZeroTick.cubic2_not_linear`
+- **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/checks.py) (by hand)
+- **Importance 2 (unifies):** Base 2 (a sharp edge: derives the no-pull half of axiom 6's flagged tick from axiom 2 and names exactly what is left, a pull's linearity, with the cubic and size-free escapes; bounds stop at 2). *Hinges on:* Would narrow axiom 6's tick flag to the pull's linearity if Brennan adopts it; would take the flag off if a pull's linearity is derived.
+- **Uses:** C113, C115, C119, C120
+- **Sources and notes:** Maps commuting with every shift are shifts (Cayley); Verlet's step (1967); the lattice wave equation with determinant-1 transfer matrices (standard). Ours: own zero read on a frame's record and rate, the Lean proof for the no-pull tick, and the bound on pulls.
 
 ### C71 · theorem · known · bound
 

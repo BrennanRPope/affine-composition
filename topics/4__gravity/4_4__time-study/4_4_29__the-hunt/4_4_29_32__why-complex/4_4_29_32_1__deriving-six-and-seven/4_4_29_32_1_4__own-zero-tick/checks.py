@@ -1,0 +1,115 @@
+"""4.4.29.32.1.4 Own-zero tick: checks for the page's claims (see README.md).
+
+1. Integers mod 3, brute force over all 3^9 ticks T(now, before): exactly 27 move with the frame's zero, and exactly 3
+   of those also move with the frame's rest: next = 2·now − before + w, w = 0, 1, 2.
+2. Units mod 7 (a finite group, no smoothness): the step rules h with h(c·s) = c·h(s) are exactly the 6
+   multiplications, so next = now·step·w there too.
+3. The dial-0 tick is the dual turn: (step + w, next) = (step + w, now)·(1 + ε), on random integers.
+4. Misses: a spring with a centre breaks the own zero; a pull toward neighbours keeps it; so do a cubic pull and the
+   odd, size-free pull d1³/(d1² + d2²), and neither is linear.
+5. With a pull toward neighbours on a ring of 12, each wave's tick is a turn of size 1 (determinant 1): a pull toward
+   the neighbours (w > 0, small) gives a circular turn, a push (w < 0) a hyperbolic one, no pull the dual one.
+"""
+import itertools
+import random
+import numpy as np
+
+ok = True
+
+
+def check(name, cond):
+    global ok
+    print(("PASS " if cond else "FAIL ") + name)
+    ok = ok and cond
+
+
+# 1. brute force mod 3
+n = 3
+cells = [(x, y) for x in range(n) for y in range(n)]
+zero_ok, both_ok = [], []
+for vals in itertools.product(range(n), repeat=len(cells)):
+    T = dict(zip(cells, vals))
+    if all(T[((c + x) % n, (c + y) % n)] == (c + T[(x, y)]) % n for c in range(n) for (x, y) in cells):
+        zero_ok.append(T)
+        # rest: step s = now - before; moving the rest by c moves the step by c
+        if all((T[(x, (x - c - s) % n)] - x) % n == (c + T[(x, (x - s) % n)] - x) % n
+               for c in range(n) for s in range(n) for x in range(n)):
+            both_ok.append(T)
+check("mod 3: 27 of 19683 ticks move with the frame's zero", len(zero_ok) == 27)
+forms = sorted({tuple((T[(x, y)] - (2 * x - y)) % n for (x, y) in cells) for T in both_ok})
+check("mod 3: exactly 3 also move with its rest, each next = 2 now - before + w",
+      len(both_ok) == 3 and all(len(set(f)) == 1 for f in forms))
+
+# 2. units mod 7: h(c s) = c h(s) only for multiplications
+G = [1, 2, 3, 4, 5, 6]
+passing = []
+for vals in itertools.product(G, repeat=6):
+    h = dict(zip(G, vals))
+    if all(h[(c * s) % 7] == (c * h[s]) % 7 for c in G for s in G):
+        passing.append(h)
+check("units mod 7: the 6 step rules that move with the rest are the 6 multiplications",
+      len(passing) == 6 and all(all(h[s] == (s * h[1]) % 7 for s in G) for h in passing))
+
+
+# 3. dual tick
+def dmul(a, b):
+    return (a[0] * b[0], a[0] * b[1] + a[1] * b[0])
+
+
+random.seed(1)
+good = True
+for _ in range(500):
+    w, s, x = (random.randint(-50, 50) for _ in range(3))
+    nxt = x + s + w
+    good &= (s + w, nxt) == dmul((s + w, x), (1, 1))
+check("dial 0: (step + w, next) = (step + w, now)·(1 + eps) on 500 random triples", good)
+
+# 4. misses
+spring = lambda w, x, y: 2 * x - y - w * x
+check("a spring with a centre breaks the own zero", spring(1, 1 + 0, 1 + 0) != 1 + spring(1, 0, 0))
+
+
+def ring(w, x, y):
+    N = len(x)
+    return [2 * x[i] - y[i] + w * (x[(i + 1) % N] - 2 * x[i] + x[i - 1]) for i in range(N)]
+
+
+good = True
+for _ in range(200):
+    x = [random.randint(-9, 9) for _ in range(5)]; y = [random.randint(-9, 9) for _ in range(5)]
+    c = random.randint(-9, 9); w = random.randint(-3, 3)
+    good &= ring(w, [c + v for v in x], [c + v for v in y]) == [c + v for v in ring(w, x, y)]
+check("a pull toward neighbours keeps the own zero (200 random rings of 5)", good)
+
+
+def oddpull(d1, d2):
+    return 0.0 if d1 == d2 == 0 else d1 ** 3 / (d1 ** 2 + d2 ** 2)
+
+
+def tick_odd(x, y):  # three cells in a row, middle one pulled by its two differences
+    d1, d2 = x[0] - x[1], x[2] - x[1]
+    return 2 * x[1] - y[1] + oddpull(d1, d2)
+
+
+x, y, c, lam = np.array([0.3, 1.1, -0.4]), np.array([0.2, 0.9, -0.1]), 0.7, -2.5
+check("the size-free pull keeps the own zero", abs(tick_odd(x + c, y + c) - (c + tick_odd(x, y))) < 1e-12)
+check("and the own size (scale by -2.5)", abs(tick_odd(lam * x, lam * y) - lam * tick_odd(x, y)) < 1e-12)
+check("but isn't linear: pull(1,0) + pull(0,1) != pull(1,1)", abs(oddpull(1, 0) + oddpull(0, 1) - oddpull(1, 1)) > 0.1)
+
+# 5. waves on a ring of 12
+N = 12
+kinds = {}
+for w in (0.2, 0.0, -0.2):
+    seen = set()
+    for q in range(1, N):
+        lam_q = w * (2 - 2 * np.cos(2 * np.pi * q / N))
+        M = np.array([[2 - lam_q, -1.0], [1.0, 0.0]])
+        tr = np.trace(M)
+        assert abs(np.linalg.det(M) - 1) < 1e-12
+        seen.add("circular" if abs(tr) < 2 - 1e-12 else "hyperbolic" if abs(tr) > 2 + 1e-12 else "dual")
+    kinds[w] = seen
+check("ring of 12, pull w = 0.2: every wave's tick is a circular turn of size 1", kinds[0.2] == {"circular"})
+check("push w = -0.2: every wave's tick is hyperbolic", kinds[-0.2] == {"hyperbolic"})
+check("no pull: every wave's tick is the dual turn", kinds[0.0] == {"dual"})
+
+print("ALL PASS" if ok else "SOME FAIL")
