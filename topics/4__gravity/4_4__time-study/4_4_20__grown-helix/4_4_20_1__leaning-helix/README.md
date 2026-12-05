@@ -465,7 +465,9 @@ splits, (travel)² + (turning)² = 1, so the propeller shrinks and stops turning
     the clock rate is 2D/(D² + 1). Below light exactly when D > 0 (`Doppler.below_iff`); light exactly at the wall
     D = 0 (`Doppler.light_iff_wall`); rate² = 1 − speed² (`Doppler.rate_sq`); and multiplying Doppler factors is the
     operation on the elements (D² − 1)/k (`Doppler.compose_is_operation`). This is the velocity kit Root Composition
-    hands to Reality Check, where it meets light's speed limit (L1) and moving clocks (L5); see
+    hands to Reality Check, where it proves the goals for light's speed limit (L1) and moving clocks (L5). Since a Dec 5
+    review both are labelled adapted, not derived: the proofs are special relativity's algebra line for line and don't
+    use `compose_is_operation`, so the operation gives the reading, not the proof; see
     [docs/REALITY-CHECK.md](../../../../../docs/REALITY-CHECK.md).
 21. **The off-centre spin and the quantum, from the built rule and the grainy average** (Brennan, call, 21:34,
     relayed: "can we take a look at that and see if we can figure out how to do that?", on tying finding 7's off-centre

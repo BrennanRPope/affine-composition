@@ -4,7 +4,7 @@
 
 Reality Check is a public, theory-neutral list of things we know about reality, from particles to the whole universe, kept in its own repo so any theory of everything can be run against it: [github.com/BrennanRPope/reality-check](https://github.com/BrennanRPope/reality-check) (Brennan, Dec 2, 2026: "anything we know about reality that we're trying to match to this theory of everything"). A target counts as met only when it is proved in Lean from the theory's own starting points.
 
-**The live score** is on the [score page](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md): every target with Root Composition's answer and its coloured label, a progress bar split by label, and this picture. On Dec 4, 2026 it is 2 of 60 derived (light's speed limit L1 and moving clocks L5): 16 partly derived, 5 adapted, 9 unproven, 28 not yet. On Dec 3 it was 0 of 60.
+**The live score** is on the [score page](https://github.com/BrennanRPope/root-composition/blob/reality-check-results/REALITY-CHECK.md): every target with Root Composition's answer and its coloured label, a progress bar split by label, and this picture. On Dec 5, 2026 it is 0 of 60 derived: 16 partly derived, 7 adapted, 9 unproven, 28 not yet. It read 2 of 60 on Dec 4 until a review found those two (L1 and L5) were adapted, not derived (see the rounds below).
 
 ## The labels
 
@@ -43,14 +43,16 @@ Brennan, Dec 3, 2026: "I'm wanting to be able to see at a glance ... where we're
 
 - **Something that lasts and moves (Dec 5, 2026).** Brennan, 8:17 PM CT Dec 4: "please do your best to advance all projects". The light-speed writer of findings 11 to 17, given a turn weight, is the Feynman checkerboard (a one-dimensional quantum walk). Lean now proves it lasts, one tick keeps its total weight on a ring (`LeaningHelix.Walker.step_keeps`), and moves below light, every plane wave obeys cos ω = c·cos k and its group speed stays at or below c < 1 (`tick_square`, `speed_below`). That is the first object on the sheet that does both, but its shape spreads like a free electron's (a kept total, not a held bump), it rests on axiom 6's tick and axiom 7 (both flagged), it is one dimension only, and the decay bar M1 asks for is not touched. M1 stays partly derived; the score doesn't move.
 
-After these rounds the score is 2 of 60 derived (16 partly derived, 5 adapted, 9 unproven, 28 not yet).
+- **Closing the scoring holes (Dec 5, 2026).** Brennan: "All three", taking a review's fixes, the fourth of which closed Reality Check's scoring holes and dropped the score to 0. In Reality Check, a goal that is only a predicted number now caps at adapted (any theory can write a number in), the shared kits hand over no ready-made model (citing one scored four targets for anyone), and every sheet is audited so that no proof rests on `sorry`, `native_decide` or an axiom of its own; several weak goals were tightened. Here, L1 and L5 were relabelled adapted: their proofs are special relativity's Doppler-factor algebra line for line, and the step that ties it to the operation (`compose_is_operation`) is not used in them, so the operation supplies the reading, not the proof. Both proofs stay on the sheet (`l1`, `l5`); deriving the velocity kit from the axioms is what would make them count. This sheet passes the new audit.
+
+After these rounds the score is 0 of 60 derived (16 partly derived, 7 adapted, 9 unproven, 28 not yet).
 
 ## Assumptions
 
 - An answer is labelled by the claims it cites in docs/claims.csv; where a claim rests on flagged axioms or a working assumption, the note says so. Anything resting on a flagged axiom is at most partly derived, since flagged axioms are unproven until derived.
 - Credit notes (`origin`) name where an idea first appeared, from general knowledge of the history; they are citations for readers, not evidence.
-- A met target (L1, L5) carries a Lean proof of Reality Check's own goal for the model the sheet hands over, so Lean checks what is proved. For the other answers the run checks only that the named theorems exist, not that each means what the note says; that is for a reader to judge.
-- The model's velocity kit reads the lift as the Doppler factor squared (C114). That reading is a choice of ruler; a reader who rejects it rejects L1 and L5 with it.
+- No target is met. L1 and L5 carry Lean proofs of Reality Check's own goals for the model the sheet hands over, but are labelled adapted because that model is special relativity's algebra read onto the operation, not derived from it. For the other answers the run checks only that the named theorems exist, not that each means what the note says; that is for a reader to judge.
+- The model's velocity kit reads the lift as the Doppler factor squared (C114). That reading is a choice of ruler; a reader who rejects it rejects the L1 and L5 proofs with it.
 - The target list is not finished and lives in the Reality Check repo, where ids are permanent. The score page always uses its latest version.
 
 ## Known vs new

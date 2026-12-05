@@ -12,7 +12,9 @@ It is not part of `build.sh` (it needs the Reality Check sources). The workflow
 `.github/workflows/reality-check.yml` hands it to Reality Check's reusable workflow, which builds the library,
 compiles Reality Check next to it, runs `main` and publishes the score page, picture and badge to the
 reality-check-results branch, on every push to main and once a day. A target counts as met only when it is
-proved in Lean; partly shown, checked, unproven and forced-fit answers stay open. Labels follow docs/claims.csv; the claim ids are in the notes.
+proved in Lean from the axioms; partly shown, checked, adapted, unproven and forced-fit answers stay open. Since the
+Dec 5 review none is met: L1 and L5 are proved for the pieces handed over here, but those pieces are special
+relativity's Doppler-factor algebra read onto the operation, not derived from it, so they are labelled adapted. Labels follow docs/claims.csv; the claim ids are in the notes.
 
 Each answer shows on the score page with a coloured label (Brennan, Dec 3, 2026): Derived (proved in Lean from
 the axioms, the only one that counts), Partly derived (`.partly`, `.checked`), Adapted (`.adapted`, and
@@ -149,21 +151,21 @@ def answers : List Answer := [
     note := "Comes with the Kerr solution (C80)." },
   { id := "G9", evidence := .notYet, note := "Nothing yet." },
   -- Light, the speed limit and moving frames
-  { id := "L1", evidence := .proved,
-    proofs := [``LeaningHelix.Doppler.below_iff, ``LeaningHelix.Doppler.light_iff_wall, ``Relativity.dop_vel],
+  { id := "L1", evidence := .adapted,
+    proofs := [``l1, ``LeaningHelix.Doppler.below_iff, ``LeaningHelix.Doppler.light_iff_wall, ``LeaningHelix.Doppler.compose_is_operation],
     origin := "Einstein (1905); Bondi's k-calculus (1964)",
-    note := "Met: proved in Lean for the model this sheet hands over. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10): light is exactly at the wall, every element on its near side is slower, and composing (multiplying Doppler factors, which is the operation) keeps light at light and slow below it. c = 1 is a choice of units." },
+    note := "Adapted (Dec 5 review): `l1` proves the goal for the pieces this sheet hands over, but the proof is special relativity's Doppler-factor algebra line for line, and the step that ties it to the operation (composing velocities is the operation, compose_is_operation) isn't used in it. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10); deriving the velocity kit from the axioms, rather than reading it, is what would make this derived. c = 1 is a choice of units." },
   { id := "L2", evidence := .unproven,
     origin := "Einstein's general covariance (1915)",
     note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81)." },
   { id := "L3", evidence := .partly,
     note := "Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7." },
   { id := "L4", evidence := .partly, proofs := [``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],
-    note := "In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same axiom-5 write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open)." },
-  { id := "L5", evidence := .proved,
-    proofs := [``LeaningHelix.Doppler.rate_pos, ``LeaningHelix.Doppler.rate_sq, ``LeaningHelix.Wall.clock_stops_near_wall],
+    note := "In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open)." },
+  { id := "L5", evidence := .adapted,
+    proofs := [``l5, ``LeaningHelix.Doppler.rate_pos, ``LeaningHelix.Doppler.rate_sq, ``LeaningHelix.Wall.clock_stops_near_wall],
     origin := "Einstein (1905)",
-    note := "Met: proved in Lean for the model this sheet hands over. The clock rate 2D/(D² + 1) of the leaning clock is positive below light and its square is 1 − speed² (C114)." },
+    note := "Adapted (Dec 5 review): `l5` proves the goal for the pieces this sheet hands over, but the clock rate 2D/(D² + 1) is put in as the kit's clock rather than derived from the axioms, and the proof is special relativity's algebra line for line (C114). The leaning clock's rate is positive below light and its square is 1 − speed²." },
   { id := "L6", evidence := .partly, proofs := [``TwistedBoosts.twist_half_angle],
     origin := "Thomas (1926)",
     note := "Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial." },
@@ -220,7 +222,8 @@ def answers : List Answer := [
 
 def theory : Theory :=
   { name := "Root Composition", answers := answers, model := model,
-    met := [⟨.L1, l1⟩, ⟨.L5, l5⟩] }
+    -- L1 and L5 are proved for the handed-over pieces (`l1`, `l5`) but labelled adapted, so they are not offered as met.
+    met := [] }
 
 end RootCompositionCheck
 
