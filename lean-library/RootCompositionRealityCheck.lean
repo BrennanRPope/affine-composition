@@ -215,10 +215,17 @@ def thermo : Thermo ratScalars where
 
 def model : Model := { consts := some consts, kin := some kin, thermo := some thermo }
 
-/-- L1: light has one speed, slower speeds exist, and composing keeps light at light and slow below it. -/
+/-- L1: light has one speed, slower speeds exist, composing keeps light at light and slow below it, and two
+boosts by D = 2 compose to one faster than either. -/
 theorem l1 : Statement .L1 model := by
   show Goals.L1 consts kin
-  refine ⟨show (0:Rat) < 1 by grind, ⟨⟨0, by grind⟩, ?_⟩, ⟨⟨2, by grind⟩, ?_⟩, ?_, ?_⟩
+  have below2 : LeaningHelix.Doppler.speed 2 < 1 := (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)
+  -- Speeds add up (Reality Check's L1 since Dec 5, 2026): D = 2 twice makes D = 4, faster than either. The
+  -- comparison is the shared kit's `RealityCheck.Lorentz.speed_lt_speed`, whose speed is the same function.
+  have faster : LeaningHelix.Doppler.speed 2 < LeaningHelix.Doppler.speed (2 * 2) :=
+    RealityCheck.Lorentz.speed_lt_speed 2 (2 * 2) (by grind) (by grind)
+  refine ⟨show (0:Rat) < 1 by grind, ⟨⟨0, by grind⟩, ?_⟩, ⟨⟨2, by grind⟩, ?_⟩, ?_, ?_,
+    ⟨⟨2, by grind⟩, ⟨2, by grind⟩, below2, below2, faster, faster⟩⟩
   · exact (LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl
   · exact ⟨LeaningHelix.Doppler.speed_pos 2 (by grind),
       (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)⟩
@@ -235,6 +242,8 @@ theorem l1 : Statement .L1 model := by
 /-- L5: a clock moving below light ticks at a positive rate r with r²c² = c² − v². -/
 theorem l5 : Statement .L5 model := by
   show Goals.L5 consts kin
+  refine ⟨show (0:Rat) < 1 by grind, ⟨⟨2, by grind⟩, LeaningHelix.Doppler.speed_pos 2 (by grind),
+    (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)⟩, ?_⟩
   intro v hv
   have hv0 := (LeaningHelix.Doppler.below_iff v.D v.nonneg).mp hv
   refine ⟨LeaningHelix.Doppler.rate_pos v.D hv0, ?_⟩
@@ -253,8 +262,8 @@ theorem cast_bounds (n : Nat) (i : Int) (a : i ≤ n) (b : -i ≤ n) :
 row 1 reaches cell 1 in row 2. -/
 theorem l4 : Statement .L4 model := by
   show Goals.L4 consts kin
-  refine ⟨?_, ⟨⟨((2 : Nat) : Int), ((1 : Int) : Rat)⟩, ⟨2, 1, rfl, Rat, fun a _ _ => a, fun _ => 0, fun _ => 0,
-    fun _ => 0, fun c => if c = 0 then 1 else 0, fun _ _ => rfl, fun c hc => by simp [hc], ?_⟩, ?_⟩⟩
+  refine ⟨show (0:Rat) < 1 by grind, ?_, ⟨⟨((2 : Nat) : Int), ((1 : Int) : Rat)⟩, ⟨2, 1, rfl, Rat, fun a _ _ => a, fun _ => 0, fun _ => 0,
+    fun _ => 0, fun c => if c = 0 then 1 else 0, fun _ _ => rfl, fun c hc => by simp [hc], ?_⟩, ?_, ?_⟩⟩
   · intro d ⟨n, i, hd, α, F, r0, r1, s0, s1, h0, h1, hne⟩
     subst hd
     have hz : (0 : Rat) ≤ ((n : Int) : Rat) := by
@@ -271,11 +280,33 @@ theorem l4 : Statement .L4 model := by
   · show (0 : Rat) < ((2 : Nat) : Int)
     have := (Rat.intCast_lt_intCast (a := 0) (b := ((2 : Nat) : Int))).mpr (by omega)
     simpa using this
+  · -- the change covers distance: one cell (Reality Check's L4 since Dec 5, 2026)
+    show (0 : Rat) < LeaningHelix.Doppler.mag ((1 : Int) : Rat)
+    have e : ((1 : Int) : Rat) = 1 := rfl
+    rw [e]; unfold LeaningHelix.Doppler.mag; split <;> grind
+
+/-- A log whose tick changes it: dial 0, no pull, the row before all 0 and the current row all 1. -/
+def movingLog : LogState where
+  k := 0
+  pull := fun _ _ => 0
+  prev := fun _ => 0
+  cur := fun _ => 1
+  pullOff := fun _ _ _ => by grind
+  prevOff := fun _ => by grind
+  curOff := fun _ => by grind
+
+/-- Its tick moves the current row into the row before, so the state changes (Reality Check's T4 asks for a step
+that does something, since Dec 5, 2026). -/
+theorem movingLog_moves : logStep movingLog ≠ movingLog := by
+  intro e
+  have h := congrFun (congrArg LogState.prev e) 0
+  have : (1 : Rat) = 0 := h
+  grind
 
 /-- T4: one tick of the log is undone exactly, by the same tick run the other way, for every pull. -/
 theorem t4 : Statement .T4 model := by
   show Goals.T4 thermo
-  refine ⟨logBack, fun x => ⟨?_, ?_⟩⟩
+  refine ⟨⟨movingLog, movingLog_moves⟩, logBack, fun x => ⟨?_, ?_⟩⟩
   · refine LogState.ext' (logBack (logStep x)) x rfl rfl ?_ rfl
     funext i
     exact tickNext_back x.k _ _ _ (x.curOff i) (x.prevOff i) (x.pullOff x.cur x.curOff i)
