@@ -14,7 +14,8 @@ compiles Reality Check next to it, runs `main` and publishes the score page, pic
 reality-check-results branch, on every push to main and once a day. A target counts as met only when it is
 proved in Lean from the axioms; partly shown, checked, adapted, unproven and forced-fit answers stay open. Since the
 Dec 5 review none is met: L1 and L5 are proved for the pieces handed over here, but those pieces are special
-relativity's Doppler-factor algebra read onto the operation, not derived from it, so they are labelled adapted. Labels follow docs/claims.csv; the claim ids are in the notes.
+relativity's Doppler-factor algebra read onto the operation, not derived from it, so they are labelled adapted. L4 is
+proved for the log's displacements but rests on axiom 6's tick, still flagged, so it is partly derived. Labels follow docs/claims.csv; the claim ids are in the notes.
 
 Each answer shows on the score page with a coloured label (Brennan, Dec 3, 2026): Derived (proved in Lean from
 the axioms, the only one that counts), Partly derived (`.partly`, `.checked`), Adapted (`.adapted`, and
@@ -32,13 +33,47 @@ Only what the axioms build is handed over. Constants: c = 1 (one cell per tick, 
 theory fixes no ħ or k_B, so they are set to 1 as units only and no goal here leans on them. Kinematics: a velocity is
 named by its Doppler factor D ≥ 0, the element of the operation's dial whose lift is D² (C114), so D = 1 is rest and
 D = 0 is the wall, light. Composing velocities multiplies Doppler factors, which is the operation
-(`LeaningHelix.Doppler.compose_is_operation`). Displacements, influences and histories are not handed over yet: they
-are `Empty` or `False`, so L2, L3, L4 and L6 stay unprovable rather than trivially true. -/
+(`LeaningHelix.Doppler.compose_is_operation`).
+
+Displacements, influences and histories come from the log (Dec 5, 2026). A displacement between two events of the
+log is so many rows (ticks) and so many cells, kept in rationals so it can be scaled; its time is the rows, its
+distance the cells, c = 1 cell per row. One event influences another when a change at the first, in a log written by
+a local rule (each cell's next entry from its two neighbours' latest entries and its own entry one row back,
+`GrownHelix.run`), changes the second. A history is such a log. Boosts are not handed over: the grid has no exact
+boosts (smooth motion is the average over where the ticks fall, finding 18, checked, not in Lean), so a boost leaves
+displacements and histories alone, and L2 and L6, which need a boost that changes something, stay unprovable rather
+than trivially true; with two directions only, so does L3. -/
 
 /-- A velocity, named by its Doppler factor D ≥ 0. -/
 structure Vel where
   D : Rat
   nonneg : 0 ≤ D
+
+/-- A displacement between two events of the log: rows (ticks) and cells, in rationals so it can be scaled. -/
+structure Pt where
+  t : Rat
+  x : Rat
+
+def ptTime (d : Pt) : Rat := d.t
+def ptDist (d : Pt) : Rat := LeaningHelix.Doppler.mag d.x
+def ptInterval (d : Pt) : Rat := -(d.t * d.t) + d.x * d.x
+
+/-- One event influences another `n` rows later and `i` cells along: in some log written by a local rule, a change
+at one cell of the first two rows changes that later cell. -/
+def logInfluences (d : Pt) : Prop :=
+  ∃ (n : Nat) (i : Int), d = ⟨((n : Int) : Rat), (i : Rat)⟩ ∧
+    ∃ (α : Type) (F : α → α → α → α) (r0 r1 s0 s1 : Int → α),
+      (∀ c, c ≠ 0 → r0 c = s0 c) ∧ (∀ c, c ≠ 0 → r1 c = s1 c) ∧
+      GrownHelix.run F r0 r1 n i ≠ GrownHelix.run F s0 s1 n i
+
+/-- A history: a log of numbers written by a local rule from its first two rows. -/
+structure LogRun where
+  F : Rat → Rat → Rat → Rat
+  r0 : Int → Rat
+  r1 : Int → Rat
+
+def ptAdd (a b : Pt) : Pt := ⟨a.t + b.t, a.x + b.x⟩
+def ptScale (r : Rat) (d : Pt) : Pt := ⟨r * d.t, r * d.x⟩
 
 def consts : Constants ratScalars := { c := 1, hbar := 1, kB := 1 }
 
@@ -47,16 +82,16 @@ def kin : Kinematics ratScalars where
   add u v := ⟨u.D * v.D, Rat.mul_nonneg u.nonneg v.nonneg⟩
   speed v := LeaningHelix.Doppler.speed v.D
   clockRate v := LeaningHelix.Doppler.rate v.D
-  Disp := Empty
-  dadd d _ := d
-  smul _ d := d
-  time d := nomatch d
-  dist d := nomatch d
-  interval d := nomatch d
-  influences _ := False
+  Disp := Pt
+  dadd := ptAdd
+  smul := ptScale
+  time := ptTime
+  dist := ptDist
+  interval := ptInterval
+  influences := logInfluences
   boost _ d := d
-  History := Empty
-  allowed _ := False
+  History := LogRun
+  allowed _ := True
   boostHistory _ h := h
 
 def model : Model := { consts := some consts, kin := some kin }
@@ -87,6 +122,36 @@ theorem l5 : Statement .L5 model := by
   show LeaningHelix.Doppler.rate v.D * LeaningHelix.Doppler.rate v.D * (1 * 1) =
     1 * 1 - LeaningHelix.Doppler.speed v.D * LeaningHelix.Doppler.speed v.D
   rw [LeaningHelix.Doppler.rate_sq]; grind
+
+theorem cast_bounds (n : Nat) (i : Int) (a : i ≤ n) (b : -i ≤ n) :
+    (i : Rat) ≤ ((n : Int) : Rat) ∧ -(i : Rat) ≤ ((n : Int) : Rat) := by
+  refine ⟨Rat.intCast_le_intCast.mpr a, ?_⟩
+  have := (Rat.intCast_le_intCast (a := -i) (b := (n : Int))).mpr b
+  rw [Rat.intCast_neg] at this; exact this
+
+/-- L4: an influence in the log goes forward in rows and no more cells than rows (the log's light cone,
+`GrownHelix.light_cone`), and a change does travel: under the rule "copy the left neighbour", a change at cell 0 in
+row 1 reaches cell 1 in row 2. -/
+theorem l4 : Statement .L4 model := by
+  show Goals.L4 consts kin
+  refine ⟨?_, ⟨⟨((2 : Nat) : Int), ((1 : Int) : Rat)⟩, ⟨2, 1, rfl, Rat, fun a _ _ => a, fun _ => 0, fun _ => 0,
+    fun _ => 0, fun c => if c = 0 then 1 else 0, fun _ _ => rfl, fun c hc => by simp [hc], ?_⟩, ?_⟩⟩
+  · intro d ⟨n, i, hd, α, F, r0, r1, s0, s1, h0, h1, hne⟩
+    subst hd
+    have hz : (0 : Rat) ≤ ((n : Int) : Rat) := by
+      have := (Rat.intCast_le_intCast (a := 0) (b := (n : Int))).mpr (by omega)
+      simpa using this
+    have cone : i ≤ n ∧ -i ≤ n := by
+      refine Classical.byContradiction fun hc => hne ?_
+      exact GrownHelix.light_cone F r0 r1 s0 s1 0 h0 h1 n i (by omega)
+    have hb := cast_bounds n i cone.1 cone.2
+    show 0 ≤ ((n : Int) : Rat) ∧ LeaningHelix.Doppler.mag (i : Rat) ≤ 1 * ((n : Int) : Rat)
+    refine ⟨hz, ?_⟩
+    unfold LeaningHelix.Doppler.mag; split <;> grind
+  · simp [GrownHelix.run]
+  · show (0 : Rat) < ((2 : Nat) : Int)
+    have := (Rat.intCast_lt_intCast (a := 0) (b := ((2 : Nat) : Int))).mpr (by omega)
+    simpa using this
 
 def answers : List Answer := [
   -- Matter and particles
@@ -160,8 +225,8 @@ def answers : List Answer := [
     note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81)." },
   { id := "L3", evidence := .partly,
     note := "Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7." },
-  { id := "L4", evidence := .partly, proofs := [``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],
-    note := "In the log a change spreads at most one cell per step, a light cone (proved; C56). Which way causes run is not set: reading back is the same write with memory dial 1/μ, so the future's side is one bit the axioms don't fix (proved; C102; C25 open)." },
+  { id := "L4", evidence := .partly, proofs := [``l4, ``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],
+    note := "Proved in Lean for the displacements this sheet hands over (`l4`, Dec 5): in the log a change spreads at most one cell per row, so every influence stays inside the light cone, and one does travel (C56). Partly derived, not derived: the log's local two-row write is axiom 6's tick, whose flag is still on (C113, C121), and forward in time means forward in rows, since reading back is the same write with memory dial 1/μ and which side is the future is one bit the axioms don't fix (C102; C25 open). Once the tick's flag comes off by derivation, the proof stands as it is, and what is left is whether counting rows forward is enough for causes before effects (C102)." },
   { id := "L5", evidence := .adapted,
     proofs := [``l5, ``LeaningHelix.Doppler.rate_pos, ``LeaningHelix.Doppler.rate_sq, ``LeaningHelix.Wall.clock_stops_near_wall],
     origin := "Einstein (1905)",
