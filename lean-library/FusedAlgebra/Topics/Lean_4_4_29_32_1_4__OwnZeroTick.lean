@@ -194,4 +194,23 @@ theorem cring3_mirror (x y : Int × Int × Int) : cring3 (mirror3 x) (mirror3 y)
 theorem cring3_back (x y : Int × Int × Int) :
     2 * x.1 - (cring3 x y).1 + ((x.2.1 - x.1) ^ 3 + (x.2.2 - x.1) ^ 3) = y.1 := by
   simp only [cring3]; grind
+/-! ## G. Round 4: rates or phases? -/
+/-- A pull added to a phase difference must push the same for differences a whole turn n apart. A pull linear in the
+    difference can't, unless it is zero: so a phase sync that adds to the phase is never linear. -/
+theorem phase_pull_not_linear (n c : Int) (hn : n ≠ 0) (f : Int → Int) (hper : ∀ d, f (d + n) = f d)
+    (hlin : ∀ d, f d = c * d) : c = 0 := by
+  have h := hper 0
+  rw [hlin, hlin, Int.zero_add, Int.mul_zero] at h
+  rcases Int.mul_eq_zero.mp h with h | h
+  · exact h
+  · exact absurd h hn
+
+/-- On a clock of n grains, a meeting of phases is a whole number of turns of each difference, counted round the
+    clock: it gives the same answer for differences a whole turn apart, so it is a pull on phases that is linear
+    round the circle (a whole-number turn), not a sine. -/
+theorem built_phase (n d1 d2 : Int) (t : Built) : (t.eval (d1 + n) d2) % n = (t.eval d1 d2) % n := by
+  rw [built_linear, built_linear]
+  have : t.count.1 * (d1 + n) + t.count.2 * d2 = (t.count.1 * d1 + t.count.2 * d2) + n * t.count.1 := by
+    rw [Int.mul_add, Int.mul_comm t.count.1 n]; omega
+  rw [this, Int.add_mul_emod_self_left]
 end OwnZeroTick
