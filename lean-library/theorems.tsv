@@ -2684,11 +2684,15 @@ FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.triple_not_ide
 FusedAlgebra.Topics.Lean_4_4_29_32_1_3__OneJointZero	OneJointZero.triple_witness	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.any_pull_undone	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.built_linear	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.cring3_back	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.cring3_mirror	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.cring3_zero	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.cubic2_not_linear	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.cubic2_zero	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.cubic_not_built	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.dial0_tick	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.dual_tick	propext, Classical.choice, Quot.sound
+FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.lone_rezero_const	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.magic_step	propext, Classical.choice, Quot.sound
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.meeting_loses	
 FusedAlgebra.Topics.Lean_4_4_29_32_1_4__OwnZeroTick	OwnZeroTick.ring3_zero	propext, Classical.choice, Quot.sound

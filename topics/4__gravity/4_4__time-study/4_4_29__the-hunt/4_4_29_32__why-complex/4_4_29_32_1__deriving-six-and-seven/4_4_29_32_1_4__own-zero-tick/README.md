@@ -8,12 +8,17 @@
 
 **Adopted (Dec 5, 03:06, Brennan: "Both"): axiom 6's tick part now rests on "a pull is a meeting with the neighbours".**
 
-**Result (round 2). A pull is linear once it is a meeting: a pull built from a cell's displacements to its neighbours
+**Result (round 3). "A pull is a meeting" doesn't follow from the operation and the other axioms, so it stays
+flagged. A cubic pull toward both neighbours keeps the frame's own zero, favours neither neighbour, runs backwards
+exactly and stays inside the light-speed wall (Lean), and so does axiom 3's agreement written as sine sync (checks.py);
+neither is a meeting. The two-part value itself is already derived (round 1).**
+
+*Round 2. A pull is linear once it is a meeting: a pull built from a cell's displacements to its neighbours
 by the operation, its undo and its zero is a whole-number mix of them on dial 0, and a product of their powers on the
 lift on any dial, so it is linear (Lean) and the cubic isn't built. Keeping information and the light-speed wall don't
 do it: a cubic pull's tick is undone exactly and still moves one cell per tick at most. Built pulls come in whole
 strengths; at strength 1 a wave rides the wall exactly, and at 2 it blows up. With axiom 7 now resting on meetings,
-axiom 6's tick part rests on one reading: a pull is a meeting of a cell with its neighbours.**
+axiom 6's tick part rests on one reading: a pull is a meeting of a cell with its neighbours.*
 
 *Round 1. Partly. Read as one record with the frame's own zero, a frame's last two entries make a tick that sees only
 the step between them, which the operation builds. Add the frame's own rest and the tick with no pull is the dual turn
@@ -97,6 +102,32 @@ strength 1, splits the bump into two that ride the wall exactly. Right: strength
     between, so a wave slower than the wall doesn't come from one tick; that would have to come from averaging over
     grains (finding 18 of 4.4.20.1), untested here.
 
+## Round 3: can "a pull is a meeting" be derived?
+
+> Coordinator relay, Dec 5, 04:12, after Brennan's "Both" to waiting on the clock flag: clear axiom 6's remaining flag
+> on the clock part from the operation and existing axioms, in Lean, and ask before any axiom change. The "two-part
+> value" part of that flag was already settled in round 1; what's left is the reading that a pull is a meeting.
+
+12. **Built by the operation: yes, but that's the old axiom 7.** If every value a cell computes had to be built by the
+    operation from what it reads, the pull would be a meeting at once (`built_linear`). That was axiom 7's floor before
+    the Dec 5 swap to four rules, and the swap took it away on purpose, so it can't be used.
+13. **Each cell keeps its own zero, separately: too strong.** If a neighbour could move its zero on its own and the cell
+    couldn't tell, the pull couldn't read the neighbour's place at all and would be a constant (`lone_rezero_const`).
+    So the zeros of neighbouring cells have to be in step before any pull exists, which is axiom 3's agreement, not
+    something that shapes the pull.
+14. **Axiom 3's agreement: miss.** Agreement is itself a pull toward the neighbours, but axiom 3 doesn't say its form;
+    "rates or phases?" is still open on [AXIOMS.md](../../../../../../../docs/AXIOMS.md). The standard model of sync,
+    Kuramoto's, pulls by the sine of the difference. Its tick keeps the frame's own zero, runs backwards exactly,
+    favours neither neighbour and stays inside the wall, and sin 1 + sin 1 ≠ sin 2, so it isn't a meeting (checks.py).
+15. **All the rules at once: miss.** On a ring of three, a cubic pull toward both neighbours keeps the own zero
+    (`cring3_zero`), favours neither neighbour (`cring3_mirror`), runs backwards exactly (`cring3_back`) and reads only
+    neighbours, so it stays inside the wall; it isn't built (`cubic_not_built`). Round 6's own size does rule the cubic
+    out, but not the size-free pull of item 7.
+
+So the reading is independent of the operation and the axioms in hand: every rule tried keeps a pull that isn't a
+meeting. It stays the one flag on axiom 6's tick part. What would settle it is a reason for axiom 3's agreement to be
+linear in the differences, which is the same open question as "rates or phases?".
+
 ## What it means
 
 Axiom 6's tick part now rests on readings of axioms already in place plus one new one. Own zero for a frame's record
@@ -107,7 +138,7 @@ planes come from. This also answers the Reality Check lead that the axioms don't
 own zero builds the displacement as the one thing a tick may read, and meetings build the pull from displacements.
 
 The one new reading is that **a pull is a meeting of a cell with its neighbours**. Nothing forces that: a cubic pull
-keeps every rule tried here except it. It is the natural reading once axiom 7 says cells combine only by meeting, so
+and sine sync keep every rule tried here except it (round 3). It is the natural reading once axiom 7 says cells combine only by meeting, so
 Brennan moved axiom 6's tick flag to that reading (Dec 5, 03:06, "Both"; [AXIOMS.md](../../../../../../../docs/AXIOMS.md), [change log](../../../../../../../docs/AXIOM-CHANGELOG.md)).
 
 ## Assumptions
@@ -119,6 +150,7 @@ Brennan moved axiom 6's tick flag to that reading (Dec 5, 03:06, "Both"; [AXIOMS
   checked numerically only.
 - Section E: dial 0 over the integers; dial k, the blow-up at strength 2 and the cubic's reach are checked
   numerically only.
+- Section F: integers, a ring of three; sine sync and its reach are checked numerically only.
 - Modelling readings: a pull on a cell is its meeting with its neighbours' displacements, built by the operation
   (round 2); a frame's history entries share the frame's zero (axiom 2 on a record, as in C120); the frame's
   zero of rate is its own too (axiom 2 on the step); a tick reads only the last two entries (C113).
@@ -129,10 +161,11 @@ Brennan moved axiom 6's tick flag to that reading (Dec 5, 03:06, "Both"; [AXIOMS
   the lattice wave equation (a discretised Laplacian, waves of determinant-1 transfer matrices, elliptic or hyperbolic
   by trace); every two-entry step is time-reversible whatever the force (Verlet; symplectic integrators); words in a
   commutative group are whole-number mixes (the free abelian group); the leapfrog wave equation at Courant number 1 is
-  exact, the "magic time step"; translation invariance forcing interactions to depend on differences (Noether's setting, standard).
+  exact, the "magic time step"; the Kuramoto model of sync (Kuramoto 1975) and its sine coupling; translation invariance forcing interactions to depend on differences (Noether's setting, standard).
 - Ours (reframing): reading axiom 2's own zero on a frame's record and rate, the Lean proof that it makes the no-pull
   tick the dual turn on (step, now), the bound that it can't make a pull linear, and the round 2 reading of a pull as a
-  meeting, which makes it linear while keeping information and the wall don't.
+  meeting, which makes it linear while keeping information and the wall don't, and the round 3 bound that the
+  operation and the other axioms don't force that reading.
 
 ## Checks
 
@@ -143,4 +176,5 @@ Figures: [figure.py](figure.py), [figure_pull.py](figure_pull.py). Lean:
 ## Sources
 
 - L. Verlet, "Computer experiments on classical fluids", Phys. Rev. 159 (1967) 98.
+- Y. Kuramoto, "Self-entrainment of a population of coupled non-linear oscillators", Lecture Notes in Physics 39 (1975) 420.
 - 4.4.29.32.1.2 (C119), 4.4.29.32.1.3 (C120), 6.2.9.3.1.1 (C113) and 0.4.4.1 (C115) in this repo.

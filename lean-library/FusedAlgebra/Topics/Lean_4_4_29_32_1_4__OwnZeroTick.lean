@@ -164,4 +164,34 @@ theorem magic_step (f g : Int → Int) (i t : Int) :
   have a4 : i + 1 + t = i + (t + 1) := by omega
   rw [a1, a2, a3, a4]
   omega
+/-! ## F. Round 3: can "a pull is a meeting" be derived? -/
+/-- If a neighbour's zero could move alone and the cell's tick couldn't see it, the pull couldn't use the neighbour's
+    place at all: it would be constant. So neighbours' zeros have to be synced (axiom 3) before a pull exists. -/
+theorem lone_rezero_const (P : Int → Int) (h : ∀ c d, P (c + d) = P d) : ∀ d, P d = P 0 := by
+  intro d
+  have := h d 0
+  rw [Int.add_zero] at this
+  exact this
+
+/-- A cubic pull toward both neighbours on a ring of three: keeps the frame's own zero ... -/
+def cring3 (x y : Int × Int × Int) : Int × Int × Int :=
+  (2 * x.1 - y.1 + ((x.2.1 - x.1) ^ 3 + (x.2.2 - x.1) ^ 3),
+   2 * x.2.1 - y.2.1 + ((x.2.2 - x.2.1) ^ 3 + (x.1 - x.2.1) ^ 3),
+   2 * x.2.2 - y.2.2 + ((x.1 - x.2.2) ^ 3 + (x.2.1 - x.2.2) ^ 3))
+theorem cring3_zero (c : Int) (x y : Int × Int × Int) :
+    cring3 (shift3 c x) (shift3 c y) = shift3 c (cring3 x y) := by
+  simp only [cring3, shift3, Prod.mk.injEq]
+  refine ⟨?_, ?_, ?_⟩ <;> grind
+
+/-- ... favours neither neighbour (mirror the ring and the tick mirrors) ... -/
+def mirror3 (x : Int × Int × Int) : Int × Int × Int := (x.1, x.2.2, x.2.1)
+theorem cring3_mirror (x y : Int × Int × Int) : cring3 (mirror3 x) (mirror3 y) = mirror3 (cring3 x y) := by
+  simp only [cring3, mirror3, Prod.mk.injEq]
+  refine ⟨?_, ?_, ?_⟩ <;> grind
+
+/-- ... and is undone by running it backwards (shown for the first cell; the others are the same), yet isn't a meeting
+    (`cubic_not_built`). -/
+theorem cring3_back (x y : Int × Int × Int) :
+    2 * x.1 - (cring3 x y).1 + ((x.2.1 - x.1) ^ 3 + (x.2.2 - x.1) ^ 3) = y.1 := by
+  simp only [cring3]; grind
 end OwnZeroTick
