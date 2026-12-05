@@ -13,9 +13,14 @@ It is not part of `build.sh` (it needs the Reality Check sources). The workflow
 compiles Reality Check next to it, runs `main` and publishes the score page, picture and badge to the
 reality-check-results branch, on every push to main and once a day. A target counts as met only when it is
 proved in Lean from the axioms; partly shown, checked, adapted, unproven and forced-fit answers stay open. Since the
-Dec 5 review none is met: L1 and L5 are proved for the pieces handed over here, but those pieces are special
-relativity's Doppler-factor algebra read onto the operation, not derived from it, so they are labelled adapted. L4 is
-proved for the log's displacements, and T4 for the log as a closed system, but both rest on axiom 6's tick, still flagged, so they are partly derived. Labels follow docs/claims.csv; the claim ids are in the notes.
+Dec 5 review none is met. Reality Check audited and restated its targets later on Dec 5 (56 now count; M3, L6,
+Q4 and T1 were merged into M7, L3, Q5 and T2, so this sheet no longer answers them). L1 is proved for the pieces
+handed over here against the restated goal (on squared speeds), but those pieces are special relativity's
+Doppler-factor algebra read onto the operation, not derived from it, so it is labelled adapted. T4 is proved for the
+log as a closed system, but rests on axiom 6's tick, still flagged, so it is partly derived. The restated L4 and L5
+ask for more than this sheet's pieces give (an influence travelling exactly at c; a clock rate that boosts give), so
+the proofs of the old goals were taken off the sheet and those two goals are not proved here any more; their labels
+did not move. Labels follow docs/claims.csv; the claim ids are in the notes.
 
 Each answer shows on the score page with a coloured label (Brennan, Dec 3, 2026): Derived (proved in Lean from
 the axioms, the only one that counts), Partly derived (`.partly`, `.checked`), Adapted (`.adapted`, and
@@ -41,8 +46,9 @@ distance the cells, c = 1 cell per row. One event influences another when a chan
 a local rule (each cell's next entry from its two neighbours' latest entries and its own entry one row back,
 `GrownHelix.run`), changes the second. A history is such a log. Boosts are not handed over: the grid has no exact
 boosts (smooth motion is the average over where the ticks fall, finding 18, checked, not in Lean), so a boost leaves
-displacements and histories alone, and L2 and L6, which need a boost that changes something, stay unprovable rather
-than trivially true; with two directions only, so does L3. -/
+displacements and histories alone, and L2, which needs a boost that changes something, stays unprovable rather
+than trivially true; with two directions only, so does L3. Speeds and distances are handed over squared, as the
+kit asks since Dec 5, 2026. -/
 
 /-- A velocity, named by its Doppler factor D ≥ 0. -/
 structure Vel where
@@ -75,22 +81,25 @@ structure LogRun where
 def ptAdd (a b : Pt) : Pt := ⟨a.t + b.t, a.x + b.x⟩
 def ptScale (r : Rat) (d : Pt) : Pt := ⟨r * d.t, r * d.x⟩
 
-def consts : Constants ratScalars := { c := 1, hbar := 1, kB := 1 }
+/-- `year` is the length of a year in the theory's unit of time; the theory fixes none, so it is 1 as a unit only
+and no goal here leans on it. -/
+def consts : Constants ratScalars := { c := 1, hbar := 1, kB := 1, year := 1 }
 
 def kin : Kinematics ratScalars where
   Vel := Vel
   add u v := ⟨u.D * v.D, Rat.mul_nonneg u.nonneg v.nonneg⟩
-  speed v := LeaningHelix.Doppler.speed v.D
+  speedSq v := LeaningHelix.Doppler.speed v.D * LeaningHelix.Doppler.speed v.D
   clockRate v := LeaningHelix.Doppler.rate v.D
   Disp := Pt
   dadd := ptAdd
   smul := ptScale
   time := ptTime
-  dist := ptDist
+  distSq d := ptDist d * ptDist d
   interval := ptInterval
   influences := logInfluences
   boost _ d := d
   History := LogRun
+  steps _ := []
   allowed _ := True
   boostHistory _ h := h
 
@@ -102,8 +111,8 @@ the pull read off the current row, next = now ∘ step ∘ pull with step = now 
 zero and own rest give a two-entry tick (`OwnZeroTick.tick_from_zero`, `tick_from_rest`, C121). The pull is any
 function of the current row that stays off the wall; it is not asked to be a meeting, so nothing here uses that
 reading. The operation's self-writing rule next ∘ prev = left ∘ right (`GrownHelix.writes`, C28) is the case where
-the pull is one meeting with the two neighbours (`meeting_tick_writes`). No entropy, records or erasing heat are
-handed over, so T1, T2 and T3 stay unprovable. -/
+the pull is one meeting with the two neighbours (`meeting_tick_writes`). No finite list of states, coarse cells or
+erasing heat are handed over (the list is empty), so T2 and T3 stay unprovable. -/
 
 /-- The undo of `a` on dial `k`: the element whose slope is the reciprocal of a's. -/
 def undoK (k a : Rat) : Rat := -a / (1 + k * a)
@@ -205,85 +214,86 @@ def logBack (s : LogState) : LogState where
   curOff := s.prevOff
 
 def thermo : Thermo ratScalars where
-  Hist := LogRun
-  fromStart _ := True
-  entropy _ _ := 0
-  record _ _ _ := False
-  eraseHeat _ := 0
   Micro := LogState
   step := logStep
+  micros := []
+  cell _ := 0
+  startCell := 0
+  eraseHeat _ := 0
 
 def model : Model := { consts := some consts, kin := some kin, thermo := some thermo }
 
-/-- L1: light has one speed, slower speeds exist, composing keeps light at light and slow below it, and two
-boosts by D = 2 compose to one faster than either. -/
+/-! Squares and speeds: a speed is not negative, so comparing squares is comparing speeds. The speed here is the
+same function as the shared kit's `RealityCheck.Lorentz.speed`. -/
+
+theorem speed_nn (D : Rat) : 0 ≤ LeaningHelix.Doppler.speed D := RealityCheck.Lorentz.mag_nn _
+
+theorem sq_lt_sq' {a b : Rat} (ha : 0 ≤ a) (hab : a < b) : a * a < b * b := by
+  have : 0 < (b - a) * (b + a) := Rat.mul_pos (by grind) (by grind)
+  grind
+
+theorem sq_lt_one {s : Rat} (h0 : 0 ≤ s) : s * s < 1 * 1 ↔ s < 1 := by
+  constructor
+  · intro h
+    have : s < 1 ∨ s = 1 ∨ 1 < s := by grind
+    rcases this with h1 | h1 | h1
+    · exact h1
+    · rw [h1] at h; grind
+    · have := sq_lt_sq' (show (0:Rat) ≤ 1 by grind) h1; grind
+  · intro h; exact sq_lt_sq' h0 h
+
+theorem sq_eq_one {s : Rat} (h0 : 0 ≤ s) : s * s = 1 * 1 ↔ s = 1 := by
+  constructor
+  · intro h
+    have : s < 1 ∨ s = 1 ∨ 1 < s := by grind
+    rcases this with h1 | h1 | h1
+    · have := sq_lt_sq' h0 h1; grind
+    · exact h1
+    · have := sq_lt_sq' (show (0:Rat) ≤ 1 by grind) h1; grind
+  · intro h; rw [h]
+
+theorem below {v : Vel} (h : kin.speedSq v < consts.c * consts.c) : 0 < v.D :=
+  (LeaningHelix.Doppler.below_iff v.D v.nonneg).mp ((sq_lt_one (speed_nn v.D)).mp h)
+
+theorem below_of {D : Rat} (h0 : 0 ≤ D) (h : 0 < D) :
+    LeaningHelix.Doppler.speed D * LeaningHelix.Doppler.speed D < 1 * 1 :=
+  (sq_lt_one (speed_nn D)).mpr ((LeaningHelix.Doppler.below_iff D h0).mpr h)
+
+/-- L1 (as restated Dec 5, 2026, on squared speeds): light has one speed, slower speeds exist, composing keeps
+light at light and slow below it, and two boosts by D = 2 compose to one faster than either. -/
 theorem l1 : Statement .L1 model := by
   show Goals.L1 consts kin
-  have below2 : LeaningHelix.Doppler.speed 2 < 1 := (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)
-  -- Speeds add up (Reality Check's L1 since Dec 5, 2026): D = 2 twice makes D = 4, faster than either. The
-  -- comparison is the shared kit's `RealityCheck.Lorentz.speed_lt_speed`, whose speed is the same function.
+  -- Speeds add up: D = 2 twice makes D = 4, faster than either. The comparison is the shared kit's
+  -- `RealityCheck.Lorentz.speed_lt_speed`, whose speed is the same function.
   have faster : LeaningHelix.Doppler.speed 2 < LeaningHelix.Doppler.speed (2 * 2) :=
     RealityCheck.Lorentz.speed_lt_speed 2 (2 * 2) (by grind) (by grind)
   refine ⟨show (0:Rat) < 1 by grind, ⟨⟨0, by grind⟩, ?_⟩, ⟨⟨2, by grind⟩, ?_⟩, ?_, ?_,
-    ⟨⟨2, by grind⟩, ⟨2, by grind⟩, below2, below2, faster, faster⟩⟩
-  · exact (LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl
-  · exact ⟨LeaningHelix.Doppler.speed_pos 2 (by grind),
-      (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)⟩
+    ⟨⟨2, by grind⟩, ⟨2, by grind⟩, ?_, ?_, ?_, ?_⟩⟩
+  · exact (sq_eq_one (speed_nn 0)).mpr ((LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl)
+  · exact ⟨Rat.mul_pos (LeaningHelix.Doppler.speed_pos 2 (by grind)) (LeaningHelix.Doppler.speed_pos 2 (by grind)),
+      below_of (by grind) (by grind)⟩
   · intro u v _ hv
-    have hv0 : v.D = 0 := (LeaningHelix.Doppler.light_iff_wall v.D v.nonneg).mp hv
-    show LeaningHelix.Doppler.speed (u.D * v.D) = 1
+    have hv0 : v.D = 0 :=
+      (LeaningHelix.Doppler.light_iff_wall v.D v.nonneg).mp ((sq_eq_one (speed_nn v.D)).mp hv)
+    show LeaningHelix.Doppler.speed (u.D * v.D) * LeaningHelix.Doppler.speed (u.D * v.D) = 1 * 1
     rw [hv0, Rat.mul_zero]
-    exact (LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl
+    exact (sq_eq_one (speed_nn 0)).mpr ((LeaningHelix.Doppler.light_iff_wall 0 (by grind)).mpr rfl)
   · intro u v hu hv
-    have hu0 := (LeaningHelix.Doppler.below_iff u.D u.nonneg).mp hu
-    have hv0 := (LeaningHelix.Doppler.below_iff v.D v.nonneg).mp hv
-    exact (LeaningHelix.Doppler.below_iff (u.D * v.D) (Rat.mul_nonneg u.nonneg v.nonneg)).mpr (Rat.mul_pos hu0 hv0)
+    exact below_of (Rat.mul_nonneg u.nonneg v.nonneg) (Rat.mul_pos (below hu) (below hv))
+  · exact below_of (by grind) (by grind)
+  · exact below_of (by grind) (by grind)
+  · exact sq_lt_sq' (speed_nn 2) faster
+  · exact sq_lt_sq' (speed_nn 2) faster
 
-/-- L5: a clock moving below light ticks at a positive rate r with r²c² = c² − v². -/
-theorem l5 : Statement .L5 model := by
-  show Goals.L5 consts kin
-  refine ⟨show (0:Rat) < 1 by grind, ⟨⟨2, by grind⟩, LeaningHelix.Doppler.speed_pos 2 (by grind),
-    (LeaningHelix.Doppler.below_iff 2 (by grind)).mpr (by grind)⟩, ?_⟩
-  intro v hv
-  have hv0 := (LeaningHelix.Doppler.below_iff v.D v.nonneg).mp hv
-  refine ⟨LeaningHelix.Doppler.rate_pos v.D hv0, ?_⟩
-  show LeaningHelix.Doppler.rate v.D * LeaningHelix.Doppler.rate v.D * (1 * 1) =
-    1 * 1 - LeaningHelix.Doppler.speed v.D * LeaningHelix.Doppler.speed v.D
-  rw [LeaningHelix.Doppler.rate_sq]; grind
+/-! L4 and L5 (Dec 5, 2026). Reality Check restated both goals, and this sheet's pieces no longer prove them, so
+the two proofs of the old goals (`l4`, `l5`) were taken off the sheet; nothing is claimed for them here.
 
-theorem cast_bounds (n : Nat) (i : Int) (a : i ≤ n) (b : -i ≤ n) :
-    (i : Rat) ≤ ((n : Int) : Rat) ∧ -(i : Rat) ≤ ((n : Int) : Rat) := by
-  refine ⟨Rat.intCast_le_intCast.mpr a, ?_⟩
-  have := (Rat.intCast_le_intCast (a := -i) (b := (n : Int))).mpr b
-  rw [Rat.intCast_neg] at this; exact this
-
-/-- L4: an influence in the log goes forward in rows and no more cells than rows (the log's light cone,
-`GrownHelix.light_cone`), and a change does travel: under the rule "copy the left neighbour", a change at cell 0 in
-row 1 reaches cell 1 in row 2. -/
-theorem l4 : Statement .L4 model := by
-  show Goals.L4 consts kin
-  refine ⟨show (0:Rat) < 1 by grind, ?_, ⟨⟨((2 : Nat) : Int), ((1 : Int) : Rat)⟩, ⟨2, 1, rfl, Rat, fun a _ _ => a, fun _ => 0, fun _ => 0,
-    fun _ => 0, fun c => if c = 0 then 1 else 0, fun _ _ => rfl, fun c hc => by simp [hc], ?_⟩, ?_, ?_⟩⟩
-  · intro d ⟨n, i, hd, α, F, r0, r1, s0, s1, h0, h1, hne⟩
-    subst hd
-    have hz : (0 : Rat) ≤ ((n : Int) : Rat) := by
-      have := (Rat.intCast_le_intCast (a := 0) (b := (n : Int))).mpr (by omega)
-      simpa using this
-    have cone : i ≤ n ∧ -i ≤ n := by
-      refine Classical.byContradiction fun hc => hne ?_
-      exact GrownHelix.light_cone F r0 r1 s0 s1 0 h0 h1 n i (by omega)
-    have hb := cast_bounds n i cone.1 cone.2
-    show 0 ≤ ((n : Int) : Rat) ∧ LeaningHelix.Doppler.mag (i : Rat) ≤ 1 * ((n : Int) : Rat)
-    refine ⟨hz, ?_⟩
-    unfold LeaningHelix.Doppler.mag; split <;> grind
-  · simp [GrownHelix.run]
-  · show (0 : Rat) < ((2 : Nat) : Int)
-    have := (Rat.intCast_lt_intCast (a := 0) (b := ((2 : Nat) : Int))).mpr (by omega)
-    simpa using this
-  · -- the change covers distance: one cell (Reality Check's L4 since Dec 5, 2026)
-    show (0 : Rat) < LeaningHelix.Doppler.mag ((1 : Int) : Rat)
-    have e : ((1 : Int) : Rat) = 1 := rfl
-    rw [e]; unfold LeaningHelix.Doppler.mag; split <;> grind
+- The restated L5 also asks that the clock rate be the one boosts give (a resting tick, boosted, lasts 1/rate as
+  long). This sheet hands over no boosts, since the grid has no exact ones, so that clause fails for it. The
+  leaning clock's own facts stay proved in the library (`LeaningHelix.Doppler.rate_pos`, `rate_sq`).
+- The restated L4 also asks for an influence that travels exactly at c. Counted from the log's first row, the
+  sheet's example covers one cell in two rows, so that clause is not shown. The cone itself, one cell per row,
+  stays proved in the library (`GrownHelix.light_cone`). -/
 
 /-- A log whose tick changes it: dial 0, no pull, the row before all 0 and the current row all 1. -/
 def movingLog : LogState where
@@ -322,8 +332,6 @@ def answers : List Answer := [
     note := "Kept turns last on a cold net but never move (C75, C99); on a warm net they move but none lasts, and no travelling bump keeps its shape (4.4.29.33, C100). The light-speed writer with a turn weight both lasts and moves in a counted sense (Dec 5): one tick keeps its total weight on a ring, and every wave in it moves below light speed (proved). Its shape spreads, as a free electron's does, it rests on axiom 6's tick and axiom 7's complex values (both flagged), and nothing yet bars it from decaying into lighter things, so not yet derived." },
   { id := "M2", evidence := .partly, proofs := [``KeptTurns.cheapest_cannot_decay],
     note := "The cheapest kept turn cannot decay (proved). No half-lives or exponential decay yet." },
-  { id := "M3", evidence := .notYet,
-    note := "The axioms fix no mass: a lone turn's cost grows without limit, and the only gap comes from an unproven knob (C89)." },
   { id := "M4", evidence := .forcedFit,
     origin := "the quark model (Gell-Mann and Zweig, 1964)",
     note := "Turn counts are whole by construction; charge in thirds comes from three coils chosen to match (C94, forced fit)." },
@@ -380,21 +388,18 @@ def answers : List Answer := [
   { id := "L1", evidence := .adapted,
     proofs := [``l1, ``LeaningHelix.Doppler.below_iff, ``LeaningHelix.Doppler.light_iff_wall, ``LeaningHelix.Doppler.compose_is_operation],
     origin := "Einstein (1905); Bondi's k-calculus (1964)",
-    note := "Adapted (Dec 5 review): `l1` proves the goal for the pieces this sheet hands over, but the proof is special relativity's Doppler-factor algebra line for line, and the step that ties it to the operation (composing velocities is the operation, compose_is_operation) isn't used in it. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10); deriving the velocity kit from the axioms, rather than reading it, is what would make this derived. c = 1 is a choice of units." },
+    note := "Adapted (Dec 5 review): `l1` proves the goal (as restated Dec 5, on squared speeds) for the pieces this sheet hands over, but the proof is special relativity's Doppler-factor algebra line for line, and the step that ties it to the operation (composing velocities is the operation, compose_is_operation) isn't used in it. Read the lift as the Doppler factor squared and the operation's wall is light speed (C114, C10); deriving the velocity kit from the axioms, rather than reading it, is what would make this derived. c = 1 is a choice of units." },
   { id := "L2", evidence := .unproven,
     origin := "Einstein's general covariance (1915)",
     note := "Fairness to turning frames comes from the axioms; fairness to sliding points in 4D stays unproven (C81)." },
   { id := "L3", evidence := .partly,
     note := "Complex values give one time and three space directions (C47, C82), but only with flagged axioms 6 and 7." },
-  { id := "L4", evidence := .partly, proofs := [``l4, ``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],
-    note := "Proved in Lean for the displacements this sheet hands over (`l4`, Dec 5): in the log a change spreads at most one cell per row, so every influence stays inside the light cone, and one does travel (C56). Partly derived, not derived: the log's local two-row write is axiom 6's tick, whose flag is still on (C113, C121), and forward in time means forward in rows, since reading back is the same write with memory dial 1/μ and which side is the future is one bit the axioms don't fix (C102; C25 open). Once the tick's flag comes off by derivation, the proof stands as it is, and what is left is whether counting rows forward is enough for causes before effects (C102)." },
+  { id := "L4", evidence := .partly, proofs := [``GrownHelix.light_cone, ``AppendOnly.readBack_is_write],
+    note := "In the log a change spreads at most one cell per row, so every influence stays inside the light cone (proved; C56). The goal as restated on Dec 5 also asks for an influence that travels exactly at c, which this sheet's example (one cell in two rows, counted from the log's first row) doesn't show, so the goal is not proved for these pieces any more. Partly derived either way: the log's local two-row write is axiom 6's tick, whose flag is still on (C113, C121)." },
   { id := "L5", evidence := .adapted,
-    proofs := [``l5, ``LeaningHelix.Doppler.rate_pos, ``LeaningHelix.Doppler.rate_sq, ``LeaningHelix.Wall.clock_stops_near_wall],
+    proofs := [``LeaningHelix.Doppler.rate_pos, ``LeaningHelix.Doppler.rate_sq, ``LeaningHelix.Wall.clock_stops_near_wall],
     origin := "Einstein (1905)",
-    note := "Adapted (Dec 5 review): `l5` proves the goal for the pieces this sheet hands over, but the clock rate 2D/(D² + 1) is put in as the kit's clock rather than derived from the axioms, and the proof is special relativity's algebra line for line (C114). The leaning clock's rate is positive below light and its square is 1 − speed²." },
-  { id := "L6", evidence := .partly, proofs := [``TwistedBoosts.twist_half_angle],
-    origin := "Thomas (1926)",
-    note := "Two boosts leave the Thomas twist with tan(ω/2) from the operation's cross term (proved, a reframing; C11). Shares L1's chosen dial." },
+    note := "Adapted (Dec 5 review): the clock rate 2D/(D² + 1) is put in as the kit's clock rather than derived from the axioms (C114). It is positive below light and its square is 1 − speed² (proved). The goal as restated on Dec 5 also asks that the rate be the one boosts give, and this sheet hands over no boosts, so the goal is not proved for these pieces any more." },
   -- Quantum behaviour
   { id := "Q1", evidence := .partly, proofs := [``CircleOp.LawNonComm.order_gap, ``CircleOp.LawNonComm.quat_order_matters],
     note := "Maps on different dials don't commute (proved; C06). Measurement itself isn't built from the axioms." },
@@ -403,9 +408,6 @@ def answers : List Answer := [
     note := "Feynman's path sum is the operation at k = i (C15, C61, C65); a single particle to interfere waits on M1." },
   { id := "Q3", evidence := .partly, proofs := [``Entanglement.half_turn_trades_nothing],
     note := "For a pair read at two ends, the rule is forced to the half turn (1 + cos θ)/2 (C72), on flagged axioms 6 and 7. Not shown in general." },
-  { id := "Q4", evidence := .forcedFit,
-    origin := "quantum mechanics' complex amplitudes (Schrödinger, 1926)",
-    note := "Complex values are picked out by axioms 1 to 3 together with flagged axioms 6 and 7 (C82, checked numerically). FORCED FIT: axioms 6 and 7 are the two readings found to make complex values fall out, so using them to get complex values is a fit to this target, not a derivation." },
   { id := "Q5", evidence := .partly, proofs := [``Entanglement.chshFixed_pm, ``Entanglement.half_turn_never_more, ``Entanglement.half_turn_reaches, ``Entanglement.half_turn_no_signal],
     origin := "Bell (1964) and Tsirelson (1980)",
     note := "The axioms alone stay within Bell's 2 (proved; C71). The half-turn rule reaches exactly 2√2, never more, and sends no signal (proved Dec 2; C72). Getting the half-turn rule still needs flagged axioms 6 and 7 (C98) and the append-only log (C25, a hypothesis), so it can't count yet." },
@@ -417,8 +419,6 @@ def answers : List Answer := [
   { id := "Q8", evidence := .notYet, note := "Nothing yet." },
   { id := "Q9", evidence := .notYet, note := "Nothing yet." },
   -- Time, heat and information
-  { id := "T1", evidence := .notYet, proofs := [``GrownHelix.undo_comp, ``TwoWayDial.time_symmetric],
-    note := "The operation gives no arrow of time (proved; C27, C35). An arrow comes only from the log being append-only (C25), a hypothesis." },
   { id := "T2", evidence := .notYet, note := "Carnot's step is a step of the operation (C18), but the second law isn't derived." },
   { id := "T3", evidence := .notYet, note := "Nothing yet." },
   { id := "T4", evidence := .partly,
@@ -449,8 +449,8 @@ def answers : List Answer := [
 
 def theory : Theory :=
   { name := "Root Composition", answers := answers, model := model,
-    -- L1 and L5 are proved for the handed-over pieces (`l1`, `l5`) but labelled adapted, and L4 and T4 (`l4`, `t4`) rest on
-    -- axiom 6's flagged tick, so none is offered as met.
+    -- L1 is proved for the handed-over pieces (`l1`) but labelled adapted, and T4 (`t4`) rests on axiom 6's flagged
+    -- tick, so neither is offered as met.
     met := [] }
 
 end RootCompositionCheck
