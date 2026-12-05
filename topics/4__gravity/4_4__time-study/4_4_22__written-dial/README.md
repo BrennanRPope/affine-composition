@@ -35,7 +35,7 @@ reversal always works.**
 1. **The dial of a composite is a mean (D1).** Do f (dial k1, value a1), then g (dial k2, value a2). The composite's dial
    is (k1·w1 + k2·w2)/(w1 + w2), with w1 = m2·a1 and w2 = a2, the parts of the composite's intercept each value put in.
    The dials average, weighted by content. Equal dials give the same dial back. (The same fact about walls is on
-   [1.5.5](../../../1__dials/1_5_5__fractals-through-the-law/); it is the fixed point of a composed affine map, known.)
+   [1.5.5](../../../1__dials/1_5_5__fractals-through-the-operation/); it is the fixed point of a composed affine map, known.)
 2. **What a dial rule may look like (D2).** Changing the unit of value is a symmetry of the operation, so a dial update can only
    be k times a function of lifts. The first guess, "compose k with the entry under the law", fails this test.
 3. **A miss: the record's own dial freezes (D3).** Taking each new entry on the dial of what is written so far leaves the
@@ -268,7 +268,7 @@ shows exactly which piece (the determinant) would still be one-way.
 - Reversible cellular automata: T. Toffoli and N. Margolus, *Cellular Automata Machines* (MIT Press, 1987).
 - Scalar gravity: G. Nordström (1913); its failure to bend light, see the [gravity bridges page](../../4_2_2__gr-bridges/).
 - CPT and time reversal: R. G. Sachs, *The Physics of Time Reversal* (Univ. of Chicago Press, 1987).
-- In this repo: [0.7](../../../0__trunk/0_7__slope-intercept/), [1.5.5](../../../1__dials/1_5_5__fractals-through-the-law/),
+- In this repo: [0.7](../../../0__trunk/0_7__slope-intercept/), [1.5.5](../../../1__dials/1_5_5__fractals-through-the-operation/),
   [4.2.2](../../4_2_2__gr-bridges/), [4.4.20](../4_4_20__grown-helix/), [4.4.21](../4_4_21__written-edge/).
 
 ## Files

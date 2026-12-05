@@ -81,7 +81,7 @@ triangle grows, the same way the scalar wall −1/k moves out as k → 0.
 
 ### Step 5. The s dial: SU(3) to every real form of A2
 
-Round 3 of [0.4.4](../../0_4_4__law-at-levels/README.md) found the 1→2 dial s = ε² takes rotations (s > 0) through
+Round 3 of [0.4.4](../../0_4_4__operation-at-levels/README.md) found the 1→2 dial s = ε² takes rotations (s > 0) through
 Galileo (s = 0) to Lorentz (s < 0). On SU(3) the same move needs a split of the eight generators into "kept" and
 "scaled by ε". SU(3) has two such splits (its two symmetric spaces), and the operation's dial runs on both (checks 13 to 20):
 

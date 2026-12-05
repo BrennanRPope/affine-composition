@@ -2,7 +2,7 @@
   0.4.4.1 What each number system is for, and how the problem picks one
   ======================================================================
 
-  Companion: topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md, checks.py and
+  Companion: topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/README.md, checks.py and
   figures.py. Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. `grind` does the ring arithmetic,
   `decide` the integer octonion witness.
 

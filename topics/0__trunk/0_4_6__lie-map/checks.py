@@ -47,7 +47,7 @@ odd = [r["id"] for r in rows if (r["status"] == "U") == bool(r["evidence"])]
 say(not odd, "L3", "reached rows cite evidence, untouched rows cite none", ", ".join(odd))
 
 pages = [f for f in (ROOT / "topics").rglob("*.md")
-         if "0_4_6__lie-map" not in str(f) and not str(f).endswith("0_4_5__law-across-lie-families/README.md")]
+         if "0_4_6__lie-map" not in str(f) and not str(f).endswith("0_4_5__operation-across-lie-families/README.md")]
 corpus = {f: f.read_text(encoding="utf-8", errors="ignore") for f in pages}
 hits = []
 for r in rows:

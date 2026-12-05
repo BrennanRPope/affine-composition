@@ -37,12 +37,12 @@ Page: [0.2.2-S](../topics/0__trunk/0_2_2__fractional-rungs/README.md) · no clai
 
 ### 0.6 · a history of the operation a ∘ₖ b = a + b + k·ab, before this repo
 
-Page: [0.6-O](../topics/0__trunk/0_6__law-history/README.md) · no claim row names this page · first added 2026-11-30 · 2 pictures
+Page: [0.6-O](../topics/0__trunk/0_6__operation-history/README.md) · no claim row names this page · first added 2026-11-30 · 2 pictures
 
 | Picture | What it shows |
 |---|---|
-| <img src="../topics/0__trunk/0_6__law-history/figures/fig1-timeline.svg" width="260" alt="Figure 1. Where a + b + k·ab turned up, and when."> | Figure 1. Where a + b + k·ab turned up, and when. `fig1-timeline.svg` |
-| <img src="../topics/0__trunk/0_6__law-history/figures/fig2-k-on-one-dial.svg" width="260" alt="Figure 2. Each field sits at its own k on one dial."> | Figure 2. Each field sits at its own k on one dial. `fig2-k-on-one-dial.svg` |
+| <img src="../topics/0__trunk/0_6__operation-history/figures/fig1-timeline.svg" width="260" alt="Figure 1. Where a + b + k·ab turned up, and when."> | Figure 1. Where a + b + k·ab turned up, and when. `fig1-timeline.svg` |
+| <img src="../topics/0__trunk/0_6__operation-history/figures/fig2-k-on-one-dial.svg" width="260" alt="Figure 2. Each field sits at its own k on one dial."> | Figure 2. Each field sits at its own k on one dial. `fig2-k-on-one-dial.svg` |
 
 ### 1.1.4.1 · The wall at Re s = 0, and the Lee–Yang comparison (Nov 25, 2026)
 

@@ -20,7 +20,7 @@ the idea was already in print, so that nobody reads a match with the literature 
 - *Context:* he had asked what quaternions, octonions and the rest are good for, given that the systems already fall
   out of the theory. *(guess)* It ties to his reason for the whole project, that things get simpler when looked at in
   a different way (Dec 3, 20:56).
-- *Tried:* [0.4.4.1](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md): a rule in Lean that
+- *Tried:* [0.4.4.1](../topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/README.md): a rule in Lean that
   reads the system off the problem's moves (the sign of p² + 4q), and a check that the theory's built four-part join
   holds every associative system as a slice.
 - *Came out:* **holds.** The moves pick complex, dual or split; one home holds them all with the quaternions and a
@@ -567,7 +567,7 @@ the stretch come free from clock sync?**
 **An image model as a brainstorm partner**
 - *Context:* 19:25 and 19:45: Brennan made two pictures with Gemini of the woven rope and a net with a heavy knot ("Oh,
   this is wild. This picture's crazy.") and asked to try what they suggest.
-- *Tried:* the first picture's ideas in [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/) (coils on links, shared arms, a
+- *Tried:* the first picture's ideas in [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-operation/) (coils on links, shared arms, a
   stiff-one-way grid); the second starts the slack test. Both pictures are on the hunt page, credited and marked as
   brainstorm images, not results.
 - *Came out:* **mixed, as a brainstorm should.** Coils on links alone: miss (the flux spreads). Shared arms: hit (the
@@ -580,7 +580,7 @@ the stretch come free from clock sync?**
   encompass those in the law. and see if we can figure out a way to derive those." 19:36: once something is proved in
   Lean, "How can that be incorporated into the law, or should it be incorporated in the law? And I do want to be asked
   if it should be."
-- *Tried:* [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/): local re-zeroing of the turn, the operation on quaternions, and the
+- *Tried:* [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-operation/): local re-zeroing of the turn, the operation on quaternions, and the
   electron's size with one stiffness against two.
 - *Came out:* **two of three.** The link turn and the second coil come out (seven Lean theorems); the stiffness pair
   doesn't. Folding in local turns was put to Brennan as a question; he decided at 20:08 to fold it in as local clocks

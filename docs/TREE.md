@@ -65,7 +65,7 @@ is a separate question, answered in each page's "Known vs new" section: a page c
   `**Tree [3.3.1-O](../../../docs/TREE.md)** · open · 3 Quantum › 3.3 Born rule and probability · also at 0.5`
   (the link climbs from the page's folder to this file).
 - **On the folder,** with underscores for dots and a double underscore before a short name:
-  `topics/3__quantum/3_3_1__born-from-law/`. The README inside keeps the name README.md so GitHub shows it with the
+  `topics/3__quantum/3_3_1__born-from-operation/`. The README inside keeps the name README.md so GitHub shows it with the
   folder. Folders sort in tree order.
 - **On Lean files,** as `Lean_3_3_1__BornFromLaw.lean`: Lean needs a module name to start with a letter, so the code
   follows the word Lean, and the descriptive name keeps the file readable on its own. The shared library's modules carry

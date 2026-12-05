@@ -1,5 +1,5 @@
 # DRAFT. Round 19: the time helix chain run on two axes. Does its twist peak where the flips anticommute?
-# The helix (bridges-study/helix-from-law) is a self-composition on the two-dial law a o b = (a + b + k ab)/(1 - d ab)
+# The helix (bridges-study/helix-from-operation) is a self-composition on the two-dial law a o b = (a + b + k ab)/(1 - d ab)
 # at k = 0, d = +1: tangent addition. Here the values become spin matrices: a step of angle th about axis n is
 # the "tangent" g = tan(th/2) n, and the step itself is U(g) = (I - i g.sigma)/sqrt(1 + |g|^2) = exp(-i th n.sigma/2).
 import json, numpy as np

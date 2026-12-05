@@ -4,7 +4,7 @@
 
 **Not versioned, not proved in Lean, not pushed.** Brennan, Nov 28, after `../4_4_2_5__quantum/` said the operation gives the multiplying
 but not the adding: "That would be quite an insight if that were true"; he gave it the strongest go-ahead and added "Order does matter".
-Builds on `../4_4_2_5__quantum/` (Q4, Q7), `../../../../3__quantum/3_2__spin-i-tie/3_2_9__interference-law/`, `../../../../3__quantum/3_2__spin-i-tie/3_2_20__matrix-law/` and `helix-two-axes/`.
+Builds on `../4_4_2_5__quantum/` (Q4, Q7), `../../../../3__quantum/3_2__spin-i-tie/3_2_9__interference-law/`, `../../../../3__quantum/3_2__spin-i-tie/3_2_20__matrix-operation/` and `helix-two-axes/`.
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **5 of 5 pass** (seconds; numpy, sympy). Numbers in
 [`results.json`](results.json). Picture: [`figures.py`](figures.py) → [`figures/ad1_law_adds.png`](figures/ad1_law_adds.png).
@@ -28,7 +28,7 @@ corrects `../4_4_2_5__quantum/`, which said the adding came from outside.**
    gives interference between pairs only, which is quantum mechanics' rule (Sorkin). The operation used directly on odds would give a
    three-path term k²abc, which experiments rule out (`spin-i-tie/interference-law`, `three-slit-cap`).
 5. **When order isn't known, the two orders average to plain adding (P5).** (A∘B + B∘A)/2 = A + B + k·cos(angle), so exactly at 90°,
-   where the two flips anticommute, the order-averaged law is plain addition (matches `matrix-law` R3).
+   where the two flips anticommute, the order-averaged law is plain addition (matches `matrix-operation` R3).
 
 **What still comes from outside:** squaring to get odds (the Born rule), though `../4_4_2_5__quantum/` Q6 reads it as two half turns; and
 when to add at all, which needs the histories to be ones nobody can tell apart (otherwise decoherence leaves plain odds, the operation at

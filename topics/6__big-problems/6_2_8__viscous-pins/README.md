@@ -60,7 +60,7 @@ one.**
 
 **Does this open a lead?** Not for the Navier–Stokes problem itself: 2D Navier–Stokes is already known to stay smooth,
 and the 3D difficulty (vortex stretching) is untouched except for the one stretched vortex Burgers wrote down. It does
-open a narrow lead for the "field of walls" that 6.2.7 and [1.5.5](../../1__dials/1_5_5__fractals-through-the-law/README.md)
+open a narrow lead for the "field of walls" that 6.2.7 and [1.5.5](../../1__dials/1_5_5__fractals-through-the-operation/README.md)
 left open: any rule that makes the dial vary from place to place now has a spec to meet. Its walls must move as each
 other's charts say, widen at 4ν, and fuse at the spin-weighted mean with spins adding, and that spec is testable with
 this page's runs. The φ = ψ^i reading is a clean way to say how far "reverse Wick" goes, and where it stops.

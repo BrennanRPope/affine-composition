@@ -89,7 +89,7 @@ Bth = sp.cos(th)*A + sp.sin(th)*B
 avg_th = sp.simplify(((lawM(A, Bth) + lawM(Bth, A))/2 - (A + Bth)))
 ok5 = avg == sp.zeros(2) and sp.simplify(avg_th - k*sp.cos(th)*sp.eye(2)) == sp.zeros(2)
 report("P5", ok5, "averaging A o B and B o A gives A + B + k cos(angle): plain adding exactly at 90 deg, where the flips anticommute "
-       "(matches spin-i-tie/matrix-law R3)")
+       "(matches spin-i-tie/matrix-operation R3)")
 
 npass = sum(v["pass"] for v in R.values() if isinstance(v, dict) and "pass" in v)
 ntot = sum(1 for v in R.values() if isinstance(v, dict) and "pass" in v)

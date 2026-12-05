@@ -1,11 +1,11 @@
 """Writes lie_map.tsv, the chart's data: one row per Lie algebra, its status and the evidence for it.
 Kept as a script so the rows read as code review. Run: python3 build_tsv.py"""
 import csv
-P45 = "topics/0__trunk/0_4_5__law-across-lie-families/checks_output.txt"
-P451 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/checks_output.txt"
-P45R = "topics/0__trunk/0_4_5__law-across-lie-families/README.md"
+P45 = "topics/0__trunk/0_4_5__operation-across-lie-families/checks_output.txt"
+P451 = "topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_2__symplectic/checks_output.txt"
+P45R = "topics/0__trunk/0_4_5__operation-across-lie-families/README.md"
 R36 = "topics/4__gravity/4_2_5__forces-as-curvature/4_2_5_32__round36/checks_output.txt"
-P44 = "topics/0__trunk/0_4_4__law-at-levels/README.md"
+P44 = "topics/0__trunk/0_4_4__operation-at-levels/README.md"
 TB = "lean-library-mathlib/FusedAlgebra/Topics/TwistedBoosts.lean"
 ES3 = "lean-library-mathlib/FusedAlgebra/Topics/EllipticS3.lean"
 PB = "topics/4__gravity/4_5_2__physics-bridges/README.md"
@@ -22,10 +22,10 @@ WI = "topics/3__quantum/3_1__why-i/README.md"
 FM = "topics/4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md"
 ST = "topics/4__gravity/4_5_3__string-theory/README.md"
 DEP = "topics/9__reviews/9_5_1__dependency-map/README.md"
-SU3 = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/checks_output.txt"
-EX = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_output.txt"
-SUN = "topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n/checks_output.txt"
-EX8 = "topics/0__trunk/0_4_7__law-on-exceptionals/checks_e8_output.txt"
+SU3 = "topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_1__su3/checks_output.txt"
+EX = "topics/0__trunk/0_4_7__operation-on-exceptionals/checks_output.txt"
+SUN = "topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_3__su-n/checks_output.txt"
+EX8 = "topics/0__trunk/0_4_7__operation-on-exceptionals/checks_e8_output.txt"
 
 SPHERE = (R36, "all of SO(n-1) on the sphere S^(n-1)")
 CAYLEY_OK = (P45R, "it works for the rotation, unitary and symplectic groups")

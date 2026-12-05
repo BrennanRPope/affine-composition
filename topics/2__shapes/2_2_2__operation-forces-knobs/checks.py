@@ -1,4 +1,4 @@
-"""DRAFT checks: the leftovers from law-reaches-shapes. Several k's at once, the holes knob between whole counts,
+"""DRAFT checks: the leftovers from operation-reaches-shapes. Several k's at once, the holes knob between whole counts,
 K3's signature from the law, and whether the law forces the number-system knob. Writes checks_output.txt, results.json."""
 import os, json, math, random
 from fractions import Fraction as F

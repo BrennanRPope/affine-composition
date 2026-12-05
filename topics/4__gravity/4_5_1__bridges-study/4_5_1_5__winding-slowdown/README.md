@@ -13,7 +13,7 @@ Gravity's clock slowdown comes out as slower winding. The same composition also 
   - Its imaginary part over its real part, 2v/(1 − v²), is the helix's turns per loop.
 - Real time uses x = i·v. Imaginary time turns this into velocity addition and tanh u.
 
-This also closes the gap left in ../4_5_1_3__helix-from-law/: the squared 1/γ² in the horizon's surface gravity is now derived, not taken from Kerr.
+This also closes the gap left in ../4_5_1_3__helix-from-operation/: the squared 1/γ² in the horizon's surface gravity is now derived, not taken from Kerr.
 
 1. **No spin (W1).** Seen from far, a clock winds at (E/ħ)·N, with N² = Re(1 + x∘x) and x = i·(river speed). Winding stops where the river reaches light speed, at r = 2M.
 2. **Kerr (W2).** The shifted source 1/(r − ia) carries both pieces. Its real part gives the shells' clock factor Δ/(r²+a²), which is zero at the horizon. Its imaginary part is the shells' turn rate a/(r²+a²).
@@ -22,7 +22,7 @@ This also closes the gap left in ../4_5_1_3__helix-from-law/: the squared 1/γ²
 5. **Bigger mass winds faster (W6, known).** A mass's own phase per imaginary-time loop is M·β = 2S without spin, and β(M − 2Ω_H J) = 2S with spin (Smarr). The winding rate grows with M and the loop gets longer, so the phase per loop grows as M².
 6. **Where G enters (W7).** The source's own winding rate gives the river speed only once the Planck length (so G) is put in. So the slowdown follows from winding plus the river speed, but the river speed still needs G. That's the same open item as ../../4_3__newton-g
 
-## Correction to ../4_5_1_3__helix-from-law/
+## Correction to ../4_5_1_3__helix-from-operation/
 
 The "added dial c" there is not new. It is the repo's d dial, from the two-dial law (x + y + kxy)/(1 − d·xy) of Coleman and McGuinness 1991 (see ../../../0__trunk/0_1_2__boolean-lattice/, ../../../action/, ../../../2__shapes/2_1_4__affine-sphere/). At k = 0 it is the landscape q of ../../4_1_2__twisted-boosts/ (d = −1 relativity, 0 Galilean, +1 rotations, on half-velocities). The write-up now calls it d. The rim speed t = tanh(u/2) found there is that project's half-velocity, and helix = t⊕t is its "half a kick, doubled". Seen this way, no extension of the operation was needed: an imaginary argument does the same job.
 

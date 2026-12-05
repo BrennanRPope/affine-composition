@@ -186,7 +186,7 @@ caution that the append-only universe is a hypothesis (C25).
 
 1. **Can a hidden writer make quantum odds?** A scalar writer composes what lies below, so it is local and stays within
    Bell's bound. Quantum odds need writes that fail to commute or reach outside the cone. Is there a write rule, from the
-   law at the matrix level (where the repo's quantum results live: one mixing turn for the Born square, [3.3.1](../../../3__quantum/3_3_1__born-from-law/)),
+   law at the matrix level (where the repo's quantum results live: one mixing turn for the Born square, [3.3.1](../../../3__quantum/3_3_1__born-from-operation/)),
    whose order is still gauge for everything a reader can measure? That would be a writer that is hidden and quantum at
    once. Narrowed on [4.4.26.1](4_4_26_1__hidden-order-bell/): not as a hidden writer of the scalar law (a finite-speed
    bit shows its speed); what's left is the operation's matrix form commuting across sites and not within one.
@@ -248,7 +248,7 @@ caution that the append-only universe is a hypothesis (C25).
   3rd ed. 2005), ch. 4 (numerical dispersion).
 - In this repo: [4.4.19](../4_4_19__append-only-log/), [4.4.20](../4_4_20__grown-helix/),
   [4.4.21](../4_4_21__written-edge/), [4.4.22](../4_4_22__written-dial/), [4.4.23](../4_4_23__two-way-dial/),
-  [3.3.1](../../../3__quantum/3_3_1__born-from-law/).
+  [3.3.1](../../../3__quantum/3_3_1__born-from-operation/).
 
 ## Files
 

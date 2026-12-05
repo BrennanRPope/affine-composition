@@ -18,6 +18,6 @@
  },
  "P5": {
   "pass": true,
-  "detail": "averaging A o B and B o A gives A + B + k cos(angle): plain adding exactly at 90 deg, where the flips anticommute (matches spin-i-tie/matrix-law R3)"
+  "detail": "averaging A o B and B o A gives A + B + k cos(angle): plain adding exactly at 90 deg, where the flips anticommute (matches spin-i-tie/matrix-operation R3)"
  }
 }

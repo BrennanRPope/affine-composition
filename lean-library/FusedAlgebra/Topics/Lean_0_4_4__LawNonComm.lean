@@ -2,7 +2,7 @@
   0.4.4 The operation at more levels: the core facts where order matters (quaternions, matrices)
   ========================================================================================
 
-  Companion: topics/0__trunk/0_4_4__law-at-levels/README.md. Core Lean only (no mathlib), no `sorry`.
+  Companion: topics/0__trunk/0_4_4__operation-at-levels/README.md. Core Lean only (no mathlib), no `sorry`.
 
   Base proves the operation a ∘ₖ b = a + b + k·a·b over commuting numbers. Brennan, Dec 1, 2026: the operation already runs
   on quaternions and other number systems (0.4.4), so its core facts should be proved there too. Here the values

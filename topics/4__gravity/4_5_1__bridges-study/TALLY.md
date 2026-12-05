@@ -12,7 +12,7 @@ Kept up to date with each round. Tags follow ../../9__reviews/9_5_1__dependency-
 | Kerr T and S = A/4 from the source shifted by i·a | candidates/ | shift known (Newman–Janis); river reading ours |
 | Moved mass with all moments from the exact shift | c2-one-body/ | known (Hansen 1974); river reading ours |
 | River horizon shell rate = Kerr horizon rate, every angle | c2-one-body/ | ours |
-| Helix = horizon rim composed with itself (d dial = ±1) | helix-from-law/ | two-dial law known (Coleman–McGuinness 1991, in the repo); helix reading ours |
+| Helix = horizon rim composed with itself (d dial = ±1) | helix-from-operation/ | two-dial law known (Coleman–McGuinness 1991, in the repo); helix reading ours |
 | Surface gravity's (1 − v²) from the slope of 1/(r − ia) | winding-slowdown/ | ours |
 | Clock slowdown and helix as Re and Im/Re of (1 + iv)² | winding-slowdown/ | ours |
 
@@ -22,8 +22,8 @@ Kept up to date with each round. Tags follow ../../9__reviews/9_5_1__dependency-
 |---|---|---|
 | G's value; the river speed v² = 2GM/rc² needs it | winding-slowdown/, all horizons | input (open, see ../4_3__newton-g/) |
 | ħ's value and the rule that phase winds at E/ħ | winding-slowdown/ | input |
-| The shift by i·a itself (why spin is an imaginary displacement) | candidates/, c2-*, helix-from-law/ | known (Newman–Janis), not derived from the axioms |
-| Horizon smoothness fixes β = 2π/κ | c2-one-body/, helix-from-law/ | known (Gibbons–Hawking) |
+| The shift by i·a itself (why spin is an imaginary displacement) | candidates/, c2-*, helix-from-operation/ | known (Newman–Janis), not derived from the axioms |
+| Horizon smoothness fixes β = 2π/κ | c2-one-body/, helix-from-operation/ | known (Gibbons–Hawking) |
 | Phase per loop = 2S | winding-slowdown/ | known (Smarr) |
 
 ## Failed or ruled out

@@ -1,6 +1,6 @@
 # Penrose's spin networks: from angles to distances (Dec 1, 2026)
 
-**Tree [4.5.5-O](../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.5 Bridges · follows [0.4.8, perspective maps](../../0__trunk/0_4_8__perspective-maps/README.md) and [3.3.1, the Born rule](../../3__quantum/3_3_1__born-from-law/README.md) · neighbours: [0.4.4, levels](../../0__trunk/0_4_4__law-at-levels/README.md) (the operation picks no signature), [0.4.5.3, SU(n)](../../0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md), [4.5.3, string theory](../4_5_3__string-theory/README.md) (G as an input) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [4.5.5-O](../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.5 Bridges · follows [0.4.8, perspective maps](../../0__trunk/0_4_8__perspective-maps/README.md) and [3.3.1, the Born rule](../../3__quantum/3_3_1__born-from-operation/README.md) · neighbours: [0.4.4, levels](../../0__trunk/0_4_4__operation-at-levels/README.md) (the operation picks no signature), [0.4.5.3, SU(n)](../../0__trunk/0_4_5__operation-across-lie-families/0_4_5_3__su-n/README.md), [4.5.3, string theory](../4_5_3__string-theory/README.md) (G as an input) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 > **Names:** "spin network" is Penrose's: a graph whose edges carry spins and whose nodes say how they combine. "Unit"
 > is one spin-½ strand of a network, Penrose's word. "Lift" is the law's 1 + k·a, not anything in Penrose. "Dial" is
@@ -82,7 +82,7 @@ flight: A has given it (its length is (a − ½) + ½ = a), B hasn't taken it ye
 (`transfer_sum`, `transfer_geometry`, `half_turn`); that the 6j symbol gives these chances is checked, not proved.
 
 **The half turn.** (1 + cos θ)/2 = cos²(θ/2), the chance that a spin-½ pointing one way is found pointing along a
-direction at angle θ (P3). The half-angle is the "half turn" the [Born page](../../3__quantum/3_3_1__born-from-law/README.md)
+direction at angle θ (P3). The half-angle is the "half turn" the [Born page](../../3__quantum/3_3_1__born-from-operation/README.md)
 had to take as given (its A2). Here it isn't an extra input: it is what a single unit does, and Penrose's whole
 construction is built from units.
 
@@ -154,7 +154,7 @@ directly in twistors. What is ours is only the reading: the boost half is the op
 
 ## Step 5. The signature
 
-[0.4.4](../../0__trunk/0_4_4__law-at-levels/README.md) found that the operation alone picks no signature (claim C23), and
+[0.4.4](../../0__trunk/0_4_4__operation-at-levels/README.md) found that the operation alone picks no signature (claim C23), and
 0.4.8 asked whether "over one complex number" smuggles one in. Check B1 makes the question exact. It computes, for
 every rotation-and-boost algebra so(p, q) with p + q from 2 to 5, its centroid: the maps that commute with the whole
 algebra. An algebra is secretly one complex algebra exactly when its centroid holds an i (a J with J² = −1).

@@ -70,7 +70,7 @@ Nothing below is redone; this page builds on it.
   with q = n, and orders below 1 empty in finite time. Here that is the dial at k = 1 − n, with the run-out time read as
   the wall.
 - **Shape dials** ([2.2.10](../../2__shapes/2_2_10__cube-simplex-sphere/), [2.2.11](../../2__shapes/2_2_11__shape-space/))
-  turn k between shapes (cube to simplex), and the levels page ([0.4.4](../../0__trunk/0_4_4__law-at-levels/)) turns it
+  turn k between shapes (cube to simplex), and the levels page ([0.4.4](../../0__trunk/0_4_4__operation-at-levels/)) turns it
   across number systems. Those are dials between shapes; this one is a dial between functions of time.
 
 ## How we got there

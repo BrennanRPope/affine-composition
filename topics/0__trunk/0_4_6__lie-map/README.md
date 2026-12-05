@@ -1,6 +1,6 @@
 # The Lie map: where the operation has gone, and where it hasn't (Nov 30, 2026)
 
-**Tree [0.4.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.5](../0_4_5__law-across-lie-families/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.6-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.5](../0_4_5__operation-across-lie-families/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, on a call: "I want to understand where my law is missing. Which spots, if we just compare all of the
 known Lie algebras ... have a color coding for what we've looked at so far, is there anything where we find out, oh, we
@@ -14,11 +14,11 @@ there, and every "untouched" algebra really is absent from every other topic pag
 ## The result first
 
 **The biggest holes are the non-compact forms sl(n, R) for n ≥ 4 and the larger su(p,q).** The unitary family from
-SU(5) up was a hole too, until [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) ran it: on every
+SU(5) up was a hole too, until [0.4.5.3](../0_4_5__operation-across-lie-families/0_4_5_3__su-n/README.md) ran it: on every
 SU(n) the operation misses by one phase set by the odd Casimirs, so the whole row is now a measured bound like SU(3). F4, E6, E7, E8 and the conformal so(2,4)
-were holes when this map was first drawn; [0.4.7](../0_4_7__law-on-exceptionals/README.md) has since tied them, E8 and G2
+were holes when this map was first drawn; [0.4.7](../0_4_7__operation-on-exceptionals/README.md) has since tied them, E8 and G2
 by stacking the operation twice (items 9 and 10). The rotation families B and D are the best-covered part of the map, the kinematical groups from de
-Sitter down to Galilei are all in, and the symplectic family, tied only at its first two ranks when the map was made, is now run through rank 8 ([0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md)).
+Sitter down to Galilei are all in, and the symplectic family, tied only at its first two ranks when the map was made, is now run through rank 8 ([0.4.5.2](../0_4_5__operation-across-lie-families/0_4_5_2__symplectic/README.md)).
 
 ![The compact simple Lie algebras by family and rank, coloured by how far the operation has reached](figures/1-compact-families.png)
 
@@ -41,7 +41,7 @@ Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
    turn on a sphere, has exactly SO(n−1) as its symmetry on S^(n−1), checked on S² up to S¹⁰. So so(2), so(3), so(4),
    so(5), so(7) and so(10) are tied by a check, and every other so(n) by the same statement. The guess had missed this.
 4. **The second: the symplectic family is less of a gap than guessed, but still thin.** 0.4.5 shows the operation's Cayley lands
-   in Sp(4, R), and sp(2) is so(5). Past rank 2 nothing was run; the claim that it works rested on the cited theorem. (Later the same day, [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md) ran it to rank 8.)
+   in Sp(4, R), and sp(2) is so(5). Past rank 2 nothing was run; the claim that it works rested on the cited theorem. (Later the same day, [0.4.5.2](../0_4_5__operation-across-lie-families/0_4_5_2__symplectic/README.md) ran it to rank 8.)
 5. **The two measured failures.** SU(3) and G2 aren't untouched, they're bounded: 0.4.5 checks that the operation's construction
    leaves SU(3) (the determinant drifts off 1) and leaves G2 (the miss grows like k³), and round 36 checks that the operation on
    the octonions' 7-sphere sees SO(7), not G2. These stay on the map in orange, because a place the operation fails is part of
@@ -54,21 +54,21 @@ Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
    [2.1.6](../../2__shapes/2_1_6__exceptional-shapes/README.md) and split under SO(10) × SU(4) in
    [4.5.2](../../4__gravity/4_5_2__physics-bridges/README.md), but the operation never acts on e8 itself.
 8. **The map moved while it was being drawn.** A parallel round on SU(3) landed on main mid-way
-   ([0.4.5.1](../0_4_5__law-across-lie-families/0_4_5_1__su3/README.md)): the operation's miss on SU(3) is exactly its cubic
+   ([0.4.5.1](../0_4_5__operation-across-lie-families/0_4_5_1__su3/README.md)): the operation's miss on SU(3) is exactly its cubic
    Casimir, and the operation's s dial runs su(3) to su(2,1) and sl(3, R), and su(4) to su(3,1). Four boxes changed colour (su(4),
    su(2,1), su(3,1), sl(3, R) went to tied). Redrawing also caught a miss in this page's own check: the absence search had
    skipped every page under 0.4.5, sub-pages included, so it couldn't see 0.4.5.1. It now skips only 0.4.5's literature page.
-9. **And again: the exceptionals.** [0.4.7](../0_4_7__law-on-exceptionals/README.md) put the operation on the Albert algebra: its
+9. **And again: the exceptionals.** [0.4.7](../0_4_7__operation-on-exceptionals/README.md) put the operation on the Albert algebra: its
    wall's symmetries are E6(−26), those fixing the identity F4, and shift + multiply + the operation's undo generate E7; on 2 × 2
    values the same moves give the conformal algebras so(3,2), so(4,2) = su(2,2), so(6,2), so(10,2), and the wall keepers
    rebuild so(1,9) from octonion matrices. Five rows changed (F4, E6, E7, so(2,4) to tied; so(1,9) from brushed to tied).
    The data, tally and both figures are updated.
-10. **And E8.** [0.4.7](../0_4_7__law-on-exceptionals/README.md#6-e8-no-foothold-round-1-then-stacking-the-operation-twice-round-2)'s
+10. **And E8.** [0.4.7](../0_4_7__operation-on-exceptionals/README.md#6-e8-no-foothold-round-1-then-stacking-the-operation-twice-round-2)'s
    round 2 stacked the operation twice: E7 (the operation's moves on the Albert algebra) acting on the 56 cubic polynomials of the
    law's wall, next to the operation on a line, joined in the one way Jacobi allows. That closes at 248 dimensions, E8(−24), and
    the same stack gives G2, F4, E6, E7 down the column; binary quintics fail as a control. Two rows changed: E8 from
    brushed to tied, G2 from bounded to tied (its k³ bound on the octonions is kept in the note).
-11. **And the unitary row.** [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) ran SU(4) to SU(9):
+11. **And the unitary row.** [0.4.5.3](../0_4_5__operation-across-lie-families/0_4_5_3__su-n/README.md) ran SU(4) to SU(9):
    the operation's lift always lands in U(n), off SU(n) by one phase, 2·atan2(−k³e₃ + k⁵e₅ − …, 1 − k²e₂ + …), a function of
    the odd Casimirs; it lands in SU(n) only on ± spectra, which are the so(n) directions up to a change of basis. Five
    rows changed (su(5) from brushed, su(6) to su(9) from "bounded by the cited theorem", all to bounded with the miss
@@ -79,14 +79,14 @@ Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
 - **Unitary A.** su(2) tied many ways (0.4.4's half turn, 0.4.5, round 36's S³, Lean `TwistedBoosts` and `EllipticS3`).
   su(3) bounded, with the miss's exact size (0.4.5, 0.4.5.1). su(4) = so(6) tied by 0.4.5.1's s dial; in its own 4-dim
   form the Cayley route still fails as for su(3). su(5) to su(9) bounded, each with its miss known exactly
-  ([0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md)): one phase, a function of the odd Casimirs, zero
+  ([0.4.5.3](../0_4_5__operation-across-lie-families/0_4_5_3__su-n/README.md)): one phase, a function of the odd Casimirs, zero
   only on ± spectra (the so(n) directions up to a change of basis). su(5) was brushed before that, by a running-coupling
   number in [4.4.1.2](../../4__gravity/4_4__time-study/4_4_1__g-weakness/4_4_1_2__forces-meet/README.md).
 - **Rotations B and D.** so(3), so(4), so(5), so(7), so(10) tied (round 36; so(10) also carries one Standard Model
   generation); the rest by the same statement. so(8)'s triality, the doorway to the octonions and the exceptionals, is
   never touched.
 - **Symplectic C.** sp(1) and sp(2) tied (they are su(2) and so(5)); sp(4, R) checked; sp(3) to sp(8) and sp(2n, R) for n = 3 to 8 run
-  in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md) (before that, only by the cited theorem).
+  in [0.4.5.2](../0_4_5__operation-across-lie-families/0_4_5_2__symplectic/README.md) (before that, only by the cited theorem).
 - **Exceptional.** All five tied: F4, E6, E7 through the Albert algebra, G2 and E8 by stacking the operation twice (0.4.7), though the operation itself stops grouping there and misses G2 on the octonions at order k³.
 - **Physics' real forms.** sl(2, R) = so(2,1) tied (Lean bracket and Killing form in 7.1.3, Cayley with boosts in 0.4.5);
   Lorentz so(1,3), so(2,2) and the other signatures tied in 0.4.4; so(1,5) = sl(2, H) tied by the quaternion signature
@@ -98,15 +98,15 @@ Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
 
 ## The biggest untouched areas, and a first test for each
 
-1. **F4, E6, E7 (and E8 itself).** (Since done for F4, E6, E7 and E8 in [0.4.7](../0_4_7__law-on-exceptionals/README.md).) Why it matters: E6 is a classic unified-theory group, E8 × E8 is the heterotic string,
+1. **F4, E6, E7 (and E8 itself).** (Since done for F4, E6, E7 and E8 in [0.4.7](../0_4_7__operation-on-exceptionals/README.md).) Why it matters: E6 is a classic unified-theory group, E8 × E8 is the heterotic string,
    and all four come from the octonions through the Freudenthal–Tits magic square. Cayley in the group is known to fail
    (0.4.5), so the honest first test is one level up: run the operation on 3 × 3 octonion Hermitian matrices (the Albert algebra,
    whose symmetry is F4) and measure how far the operation's lift strays from keeping its Jordan product, the same way 0.4.5
    measured G2's k³ miss.
-2. **SU(5) and up (done in [0.4.5.3](../0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md): yes, one formula for the whole A row, the odd Casimirs set the miss).** Why: SU(5) is the first grand unified group, and the unitary family is where the operation's Cayley lift
+2. **SU(5) and up (done in [0.4.5.3](../0_4_5__operation-across-lie-families/0_4_5_3__su-n/README.md): yes, one formula for the whole A row, the odd Casimirs set the miss).** Why: SU(5) is the first grand unified group, and the unitary family is where the operation's Cayley lift
    starts to fail. 0.4.5.1 found SU(3)'s miss is its cubic Casimir. First test: does the SU(4) and SU(5) miss stay a
    function of the Casimirs (C2, C3, C4, ...), so that the operation's border along the whole A family has one formula?
-3. **Symplectic past rank 2 (done in [0.4.5.2](../0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md): Cayley lands for n = 3 to 8 and keeps a 3-degree-of-freedom energy exactly).** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).
+3. **Symplectic past rank 2 (done in [0.4.5.2](../0_4_5__operation-across-lie-families/0_4_5_2__symplectic/README.md): Cayley lands for n = 3 to 8 and keeps a 3-degree-of-freedom energy exactly).** Why: Hamiltonian mechanics with many degrees of freedom (the three-body pages need nine).
    First test: the Cayley transform is the implicit midpoint rule, a known symplectic integrator. Run the operation-built Cayley
    on a linear Hamiltonian with three or more degrees of freedom and check it keeps the symplectic form exactly.
 4. **Conformal so(2,4) and the other non-compact forms.** (so(2,4) since tied in 0.4.7 as the operation's shift, multiply and undo on 2 × 2 complex values.) Why: conformal symmetry governs massless physics, twistors and
@@ -132,4 +132,4 @@ Tally: T 41, N 6, Tp 11, Np 0, B 3, U 2
 - Known: the classification itself (Killing, Cartan), every isomorphism used (so(3) = su(2), so(6) = su(4), so(1,3) =
   sl(2, C) and so on), and every cited result's own status on its page.
 - New: only the map: which parts of the classification this repo's law has reached, with its evidence, as of Nov 30, 2026.
-  Not a mathematical claim. For prior work on the operation across the families, see [0.4.5](../0_4_5__law-across-lie-families/README.md).
+  Not a mathematical claim. For prior work on the operation across the families, see [0.4.5](../0_4_5__operation-across-lie-families/README.md).

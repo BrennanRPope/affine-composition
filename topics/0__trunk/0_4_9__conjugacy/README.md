@@ -1,6 +1,6 @@
 # Conjugacy: changing the view until a curved map is the operation (Nov 30, 2026)
 
-**Tree [0.4.9-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.8, perspective maps](../0_4_8__perspective-maps/README.md) · also at [1.5.5.1](../../1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) (Mandelbrot), [6.2.8](../../6__big-problems/6_2_8__viscous-pins/README.md) (vortex ovals), [1.6.4](../../1__dials/1_6_4__chaos-composition/README.md) (chaos) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.9-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.8, perspective maps](../0_4_8__perspective-maps/README.md) · also at [1.5.5.1](../../1__dials/1_5_5__fractals-through-the-operation/1_5_5_1__mandelbrot/README.md) (Mandelbrot), [6.2.8](../../6__big-problems/6_2_8__viscous-pins/README.md) (vortex ovals), [1.6.4](../../1__dials/1_6_4__chaos-composition/README.md) (chaos) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, on a call, after hearing that the ladder of view changes stops at perspective (0.4.8): "Wow. I uh,
 definitely want to study this bridge between curved maps and affine maps." Then: "I want to do a full study of all the

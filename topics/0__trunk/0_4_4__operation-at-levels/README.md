@@ -68,8 +68,8 @@ complex numbers, a light cone for split-complex numbers, and a line for dual num
 Two earlier rounds had already put matrices into the axioms.
 [3.2.16 spin-3d](../../3__quantum/3_2__spin-i-tie/3_2_16__spin-3d/README.md) (round 16) showed that two of the operation's flips glue into
 3D spin if they anticommute, and found the 720° return as a matrix fact.
-[3.2.20 matrix-law](../../3__quantum/3_2__spin-i-tie/3_2_20__matrix-law/README.md) (round 18) found that with matrix values the operation
-stays associative but order matters by k·(AB − BA). And the [Born page](../../3__quantum/3_3_1__born-from-law/README.md) left the half
+[3.2.20 matrix-operation](../../3__quantum/3_2__spin-i-tie/3_2_20__matrix-operation/README.md) (round 18) found that with matrix values the operation
+stays associative but order matters by k·(AB − BA). And the [Born page](../../3__quantum/3_3_1__born-from-operation/README.md) left the half
 turn as "a fact about spin, not about the law". The voice assistant on Brennan's call added three unchecked claims: the
 matrix wall is "A has an eigenvalue −1/k", tensoring two lifts gives the operation with A ⊗ I and I ⊗ B, and quaternions might give
 the half turn directly. This round checks those claims and goes level by level.

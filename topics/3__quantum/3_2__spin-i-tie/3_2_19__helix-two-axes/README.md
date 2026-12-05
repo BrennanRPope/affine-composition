@@ -19,7 +19,7 @@
 - H6: on two axes whose flips commute (two separate bits), the twist is zero for every pair of steps.
 
 ## Ours vs known
-- Known: the composition rule (Rodrigues 1840; Gibbs's vector form), and that its cross term comes from the quaternion/Pauli product. The helix law itself is the Coleman–McGuinness two-dial law (bridges-study/helix-from-law).
+- Known: the composition rule (Rodrigues 1840; Gibbs's vector form), and that its cross term comes from the quaternion/Pauli product. The helix law itself is the Coleman–McGuinness two-dial law (bridges-study/helix-from-operation).
 - Ours: running the helix chain on two axes and asking where its twist peaks.
 
 ## Lead?

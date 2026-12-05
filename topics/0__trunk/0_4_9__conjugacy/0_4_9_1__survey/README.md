@@ -1,6 +1,6 @@
 # The conjugacy survey: every kind of view change, and the space of dials (Nov 30, 2026)
 
-**Tree [0.4.9.1-O](../../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws › 0.4.9 Conjugacy · round 2 of [0.4.9](../README.md) · follows [0.4.8, perspective maps](../../0_4_8__perspective-maps/README.md) · also at [2.2.11](../../../2__shapes/2_2_11__shape-space/README.md) (the shape space), [1.5.5.1](../../../1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) (Mandelbrot) · names: [collisions](../../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.9.1-O](../../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws › 0.4.9 Conjugacy · round 2 of [0.4.9](../README.md) · follows [0.4.8, perspective maps](../../0_4_8__perspective-maps/README.md) · also at [2.2.11](../../../2__shapes/2_2_11__shape-space/README.md) (the shape space), [1.5.5.1](../../../1__dials/1_5_5__fractals-through-the-operation/1_5_5_1__mandelbrot/README.md) (Mandelbrot) · names: [collisions](../../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, on a call: "I want to do a full study of all the conjugacy that we could think of. And how it might
 relate to a graphics engine ... I guess really more like what how could it relate to view changes?" Round 1 (0.4.9)

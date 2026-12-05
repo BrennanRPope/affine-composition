@@ -513,7 +513,7 @@ splits, (travel)² + (turning)² = 1, so the propeller shrinks and stops turning
       the mass turn is skew, so the quarter-turn average keeps the sum of squares of the four parts; the reversal
       walker's rule, m·(swap − 1), keeps the plain sum instead. Sums of squares are what quantum probabilities are
       made of, and plain sums what ordinary ones are. That the square is the probability (the Born rule) is borrowed;
-      whether the operation forces it is open on [3.3.1](../../../../3__quantum/3_3_1__born-from-law/README.md).
+      whether the operation forces it is open on [3.3.1](../../../../3__quantum/3_3_1__born-from-operation/README.md).
     - **The spread** (Brennan's "predictions" as averages). Because Rᵢ∘Rᵢ = 1/(4m²) in every state, no state puts
       the writer nearer its centre than ħ/(2mc) along any direction: the offset is a fixed floor under where the
       writer can be pinned. Known as the Compton-scale limit on locating a particle (Newton and Wigner 1949).

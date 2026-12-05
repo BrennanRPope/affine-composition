@@ -1,4 +1,4 @@
-# Figures for born-from-law (DRAFT). Reads results.json from checks.py. Run: python3 -I figures.py
+# Figures for born-from-operation (DRAFT). Reads results.json from checks.py. Run: python3 -I figures.py
 import json, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt, numpy as np
 R = json.load(open("results.json"))
 EPS = 0.2

@@ -1,6 +1,6 @@
 # Why only one complex dial? (Dec 1, 2026)
 
-**Tree [4.5.5.1-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.5 Bridges › 4.5.5 Penrose's spin networks · follows [4.5.5](../README.md) · neighbours: [0.4.4, levels](../../../0__trunk/0_4_4__law-at-levels/README.md) (round 4: what picks one time and three space), [4.2.5.17, round 21](../../4_2_5__forces-as-curvature/4_2_5_17__round21/README.md) (why Lorentzian), [3.1.8, rotations force i](../../../3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md) · names: [collisions](../../../../docs/NAMING-COLLISIONS.md)
+**Tree [4.5.5.1-O](../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.5 Bridges › 4.5.5 Penrose's spin networks · follows [4.5.5](../README.md) · neighbours: [0.4.4, levels](../../../0__trunk/0_4_4__operation-at-levels/README.md) (round 4: what picks one time and three space), [4.2.5.17, round 21](../../4_2_5__forces-as-curvature/4_2_5_17__round21/README.md) (why Lorentzian), [3.1.8, rotations force i](../../../3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md) · names: [collisions](../../../../docs/NAMING-COLLISIONS.md)
 
 > **Names:** the "sky" is the sphere of directions a moving observer sees, as on [0.4.8](../../../0__trunk/0_4_8__perspective-maps/README.md).
 > An "axis" here is one direction and its opposite, two points of the sky, not 0.4.8's axis of a perspective map.
@@ -46,7 +46,7 @@ summary: "single" is not derived, but it is now three plain requirements, each w
 unexplained fact.
 
 A correction to 4.5.5: that page said "single" was not derived and did not say that
-[0.4.4's round 4](../../../0__trunk/0_4_4__law-at-levels/README.md) and
+[0.4.4's round 4](../../../0__trunk/0_4_4__operation-at-levels/README.md) and
 [round 21](../../4_2_5__forces-as-curvature/4_2_5_17__round21/README.md) had already picked one time direction (by
 convexity and by no time loops) and three space directions (0.4.4, by local tomography, inside a fixed four
 dimensions in round 21). This page adds a second route to three space directions and ties both to the single dial.
@@ -146,7 +146,7 @@ after for every write), needs the two pieces kept apart. So one wall, one time, 
 and they meet only at the tip. Right: two times and one space. Timelike directions are everything outside the grey
 cone, all in one piece, and the red circle stays timelike while it turns "future" into "past".*
 
-This is not new in the repo. [0.4.4 round 4](../../../0__trunk/0_4_4__law-at-levels/README.md) reached it as
+This is not new in the repo. [0.4.4 round 4](../../../0__trunk/0_4_4__operation-at-levels/README.md) reached it as
 convexity ("mixing two values on the identity's side never lands on the wall") and
 [round 21](../../4_2_5__forces-as-curvature/4_2_5_17__round21/README.md) as "no closed time loops". All three are the
 same theorem about cones (Koecher, Vinberg). What this page adds is the operation-side picture: the split dial is literally
@@ -238,7 +238,7 @@ also picks complex. Two different routes land on the same number system.
   cones", Trans. Moscow Math. Soc. 12 (1963).
 - M. Tegmark, "On the dimensionality of spacetime", Class. Quantum Grav. 14 (1997) L69.
 - R. Penrose, "Angular momentum: an approach to combinatorial space-time" (1971), for spin ½ as the starting point.
-- In the repo: [0.4.4](../../../0__trunk/0_4_4__law-at-levels/README.md) round 4,
+- In the repo: [0.4.4](../../../0__trunk/0_4_4__operation-at-levels/README.md) round 4,
   [4.2.5.17](../../4_2_5__forces-as-curvature/4_2_5_17__round21/README.md),
   [3.1.8](../../../3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md), [4.5.5](../README.md).
 

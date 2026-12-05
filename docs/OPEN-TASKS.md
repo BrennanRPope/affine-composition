@@ -10,7 +10,7 @@ Each is checked by a script, and every claim it uses is already proved in Lean, 
 
 - **C13** ([4.2.2](TREE.md)): A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest addition that reaches Einstein's equations is a dial on each pair of directions, which is a metric. Check: `topics/4__gravity/4_2_2__gr-bridges/checks.py`.
 - **C15** ([3.1.2](TREE.md)): One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerboard at k = −i and Kac's telegraph walk at k = −1. Check: `topics/3__quantum/3_1__why-i/3_1_2__checkerboard/checks.py`.
-- **C23** ([0.4.4](TREE.md)): The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only the readouts and mixing pick a single time direction, (1, n). Check: `topics/0__trunk/0_4_4__law-at-levels/checks.py`.
+- **C23** ([0.4.4](TREE.md)): The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only the readouts and mixing pick a single time direction, (1, n). Check: `topics/0__trunk/0_4_4__operation-at-levels/checks.py`.
 - **C24** ([9.2.3](TREE.md)): Proofs through the operation are not shorter: on six known results, the route through the operation never beat a control with the same proof plan and the operation taken out, and Mathlib's own proof was shortest every time. Check: `topics/9__reviews/9_2_3__proof-complexity/checks.py`.
 - **C32** ([4.1.4](TREE.md)): In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab rung dⁿx/dtⁿ transforms as y ↦ wⁿ⁺¹y + b with w = dt/dt′ = 1/(γ(1 + uv)) and b built from lower rungs: lab acceleration multiplies (b = 0) and jerk and every higher rung multiply-and-shift, on no fixed dial. Check: `topics/4__gravity/4_1_4__derivative-rungs/checks.py`.
 - **C37** ([4.4.24](TREE.md)): In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the lines y = px and y = (1 − p)x + p, run from one even seed, writes transitive percolation exactly (so covariance and Bell causality hold), spending n(n − 1)/2 seed digits for n elements; chaotic sources pass and regular ones fail. Check: `topics/4__gravity/4_4__time-study/4_4_24__down-set-growth/checks.py`.
@@ -64,17 +64,17 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [0.2.6](../topics/0__trunk/0_2_6__decrement-paths/README.md) Decrement paths: a timing assumption is a path through the cube
 - [0.3.5](../topics/0__trunk/0_3_5__named-functions/README.md) Named functions: the hypernatural pair, what each shape carries, and the names that already exist
 - [0.4.3](../topics/0__trunk/0_4_3__semiring-audit/README.md) Semiring audit: where our proofs already use semirings without naming them
-- [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) The operation at more levels: matrices, number systems, tensors (Nov 30, 2026)
-- [0.4.5](../topics/0__trunk/0_4_5__law-across-lie-families/README.md) The operation across the Lie families: what is already known (Nov 30, 2026)
-- [0.4.5.1](../topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3/README.md) The operation on SU(3), the strong-force symmetry (Nov 30, 2026)
-- [0.4.5.2](../topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic/README.md) The operation on the symplectic family Sp(2n) (Nov 30, 2026)
-- [0.4.5.3](../topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n/README.md) The operation on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)
+- [0.4.4](../topics/0__trunk/0_4_4__operation-at-levels/README.md) The operation at more levels: matrices, number systems, tensors (Nov 30, 2026)
+- [0.4.5](../topics/0__trunk/0_4_5__operation-across-lie-families/README.md) The operation across the Lie families: what is already known (Nov 30, 2026)
+- [0.4.5.1](../topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_1__su3/README.md) The operation on SU(3), the strong-force symmetry (Nov 30, 2026)
+- [0.4.5.2](../topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_2__symplectic/README.md) The operation on the symplectic family Sp(2n) (Nov 30, 2026)
+- [0.4.5.3](../topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_3__su-n/README.md) The operation on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)
 - [0.4.6](../topics/0__trunk/0_4_6__lie-map/README.md) The Lie map: where the operation has gone, and where it hasn't (Nov 30, 2026)
-- [0.4.7](../topics/0__trunk/0_4_7__law-on-exceptionals/README.md) The operation on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)
+- [0.4.7](../topics/0__trunk/0_4_7__operation-on-exceptionals/README.md) The operation on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)
 - [0.4.8](../topics/0__trunk/0_4_8__perspective-maps/README.md) Perspective maps and the operation: the top of the ladder of view changes (Nov 30, 2026)
 - [0.4.9](../topics/0__trunk/0_4_9__conjugacy/README.md) Conjugacy: changing the view until a curved map is the operation (Nov 30, 2026)
 - [0.4.9.1](../topics/0__trunk/0_4_9__conjugacy/0_4_9_1__survey/README.md) The conjugacy survey: every kind of view change, and the space of dials (Nov 30, 2026)
-- [0.6](../topics/0__trunk/0_6__law-history/README.md) a history of the operation a ∘ₖ b = a + b + k·ab, before this repo
+- [0.6](../topics/0__trunk/0_6__operation-history/README.md) a history of the operation a ∘ₖ b = a + b + k·ab, before this repo
 - [0.8](../topics/0__trunk/0_8__knock-out/README.md) Knock out the axioms one at a time: what freezes the particles, and what each result needs
 
 </details>
@@ -94,8 +94,8 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [1.4.3](../topics/1__dials/1_4_3__corner-weights/README.md) Corner weights: size, pairs, and where the pairs come from
 - [1.4.4](../topics/1__dials/1_4_4__cube-weights/README.md) Which parts of the cube can carry a weight? (Nov 25, 2026)
 - [1.5.1](../topics/1__dials/1_5_1__ratio-dial-survey/README.md) Similarity-ratio survey: which proved laws slide into one another
-- [1.5.5](../topics/1__dials/1_5_5__fractals-through-the-law/README.md) Fractals through the operation: where they collapse, what they need, and the bridges to chaos and turbulence
-- [1.5.5.1](../topics/1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) The Mandelbrot set through the operation: two dials per step (Nov 30, 2026)
+- [1.5.5](../topics/1__dials/1_5_5__fractals-through-the-operation/README.md) Fractals through the operation: where they collapse, what they need, and the bridges to chaos and turbulence
+- [1.5.5.1](../topics/1__dials/1_5_5__fractals-through-the-operation/1_5_5_1__mandelbrot/README.md) The Mandelbrot set through the operation: two dials per step (Nov 30, 2026)
 - [1.7.1](../topics/1__dials/1_7_1__height-flow/README.md) Height flow: entropy family, running coupling and invariants
 - [1.7.2](../topics/1__dials/1_7_2__height-running-coupling/README.md) the height flow read as a running coupling
 - [1.8.2](../topics/1__dials/1_8_2__entropy-topology/README.md) Entropy plus topology: do they find zeros or stable orbits?
@@ -111,8 +111,8 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [2.1.5](../topics/2__shapes/2_1_5__beyond-the-cube/README.md) Shapes beyond the hypercube: which ones close our gaps?
 - [2.1.6](../topics/2__shapes/2_1_6__exceptional-shapes/README.md) The missing shapes: the 24-cell, the 600-cell and E8
 - [2.2.1](../topics/2__shapes/2_2_1__shape-knobs/README.md) One system of knobs for the useful shapes
-- [2.2.2](../topics/2__shapes/2_2_2__law-forces-knobs/README.md) The operation forces all four knobs
-- [2.2.3](../topics/2__shapes/2_2_3__law-reaches-shapes/README.md) The operation reaches the shapes the knobs missed
+- [2.2.2](../topics/2__shapes/2_2_2__operation-forces-knobs/README.md) The operation forces all four knobs
+- [2.2.3](../topics/2__shapes/2_2_3__operation-reaches-shapes/README.md) The operation reaches the shapes the knobs missed
 - [2.2.5](../topics/2__shapes/2_2_5__shape-dial-survey/README.md) Shape-dial survey: which proved laws slide into one another
 - [2.2.6](../topics/2__shapes/2_2_6__sphere-to-torus-dial/README.md) A dial from the sphere to the doughnut
 - [2.2.10](../topics/2__shapes/2_2_10__cube-simplex-sphere/README.md) Cube, simplex and sphere on one dial: what each step gives up
@@ -144,9 +144,9 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [3.2.15](../topics/3__quantum/3_2__spin-i-tie/3_2_15__smooth-turns/README.md) Round 14: can the operation's flip be built from smooth turns?
 - [3.2.16](../topics/3__quantum/3_2__spin-i-tie/3_2_16__spin-3d/README.md) Round 16: do two of the operation's flips glue into full 3D spin?
 - [3.2.19](../topics/3__quantum/3_2__spin-i-tie/3_2_19__helix-two-axes/README.md) Round 19: the time helix chain run on two axes
-- [3.2.20](../topics/3__quantum/3_2__spin-i-tie/3_2_20__matrix-law/README.md) Round 18: the operation with spin-matrix values and the anticommuting sign
+- [3.2.20](../topics/3__quantum/3_2__spin-i-tie/3_2_20__matrix-operation/README.md) Round 18: the operation with spin-matrix values and the anticommuting sign
 - [3.2.21](../topics/3__quantum/3_2__spin-i-tie/3_2_21__summary-13-17/README.md) summary of rounds 13 to 17, where spin and i meet
-- [3.3.1](../topics/3__quantum/3_3_1__born-from-law/README.md) Does the whole Born rule fall out of the operation? (Nov 30, 2026)
+- [3.3.1](../topics/3__quantum/3_3_1__born-from-operation/README.md) Does the whole Born rule fall out of the operation? (Nov 30, 2026)
 - [3.3.2](../topics/3__quantum/3_3_2__probability-entanglement/README.md) Is probability entanglement? Time, small loops, the helix, and our union rule
 - [3.3.3.1](../topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads/README.md) Why long threads can't sync: axiom 4's no-sync part follows from its thread part plus 3D space and one light cone (axiom 4 since retired)
 - [3.3.3.2](../topics/3__quantum/3_3_3__entanglement/3_3_3_2__threads-from-products/README.md) Why meetings leave threads and reading one end settles both: axiom 4's last two parts from axioms 6 and 7, which retired axiom 4
@@ -249,7 +249,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [4.4.29.12](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_12__braid-words-and-kicks/README.md) Braid-word orbits of three held tangles, and kicks: the figure-eight dies before the tangles' pull is a tenth on, the orbits that close never change order (empty word) and are unstable; the held electron sits in a happy valley whose edge is energy (no kick under 0.288 breaks it, just above it leaks out after a delay), not topology
 - [4.4.29.13](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_13__the-suspect/README.md) The suspect, defined: a woven rope, two of the operation's coils per point (one stiff, one stretchy) joined by a shared turn on every link, particles as its tangles; what it already shows, its gaps with the test for each, and what would rule it out
 - [4.4.29.14](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_14__stability-and-decay/README.md) Why the held electron lasts and what a decay looks like: the rope keeps two turn counts through splits and noise, the held electron is the cheapest arrangement with its counts (no lock needed, as for the real electron), heavier tangles with an open channel split, half a strand is held in by a rising cost; in the point model a small jiggle gives exponential escape with an Arrhenius half-life. Misses: no beta-decay twist flip, thermal hopping not tunnelling
-- [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md) What the operation gives the rope: the link turn is forced once each point sets its own zero of turn (gauge principle, Lean), the second coil with a shared turn comes from the axioms on quaternions (Lean), but the quaternion's one width gives equal stiffness, and the electron then has no size of its own, so the stiffness pair stays unproven; coils on links alone can't hold a tangle; shared arms are the stretchy coil; a one-way grid splits colour 1+2
+- [4.4.29.15](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-operation/README.md) What the operation gives the rope: the link turn is forced once each point sets its own zero of turn (gauge principle, Lean), the second coil with a shared turn comes from the axioms on quaternions (Lean), but the quaternion's one width gives equal stiffness, and the electron then has no size of its own, so the stiffness pair stays unproven; coils on links alone can't hold a tangle; shared arms are the stretchy coil; a one-way grid splits colour 1+2
 - [4.4.29.16](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs/README.md) Slack and springs: a plain spring net with knots that draw in slack does not pull (Eshelby); the loose coil as a spring mattress gives a universal 1/r^2 pull only if it has no spring of its own (with one it is Yukawa); a fully drawn region grows linearly with slack, like a horizon; a twisted knot drags a 3D spring net in the Lense-Thirring pattern, and joins page 4.2.4
 - [4.4.29.17](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_17__literature/README.md) Literature check for the suspect: slack gravity, scalar pulls, twist as charge, colour as the odd strand, semilocal strings and spin one half are all in print, with the reasons they fell short; what could still be new is narrow
 - [4.4.29.18](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync/README.md) Local clocks that tend to agree: the sync pull is 1/r^2, attracts like offsets in proportion to the product, its next rung is tidal 1/r^3; a shared clock screens it; rate sync gives time dilation, phase sync does not; the operation ladder gives beta = 1 but a clock field alone leaves space flat (light bending and perihelion fail); two-knot network view equals the field view
@@ -288,7 +288,7 @@ Each page marked O on the [tree](TREE.md) says what is missing near its top. Any
 - [4.5.1](../topics/4__gravity/4_5_1__bridges-study/README.md) All the quantum–gravity bridges as one study, ours included (Nov 28, 2026)
 - [4.5.1.1](../topics/4__gravity/4_5_1__bridges-study/4_5_1_1__c2-two-body/README.md) C2 follow-up: does the river's two-body rule rebuild Kerr? (Nov 28, 2026)
 - [4.5.1.2](../topics/4__gravity/4_5_1__bridges-study/4_5_1_2__candidates/README.md) Bridges study, candidates C1 to C3 (Nov 28, 2026)
-- [4.5.1.3](../topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-law/README.md) Deriving the Kerr helix from the axioms (on the d dial)
+- [4.5.1.3](../topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-operation/README.md) Deriving the Kerr helix from the axioms (on the d dial)
 - [4.5.2](../topics/4__gravity/4_5_2__physics-bridges/README.md) Bridges between Root Composition Theory and the major physics theories
 - [4.5.4](../topics/4__gravity/4_5_4__holographic-entropy-cube/README.md) Free exploration: spacetime is the entanglement pattern that passes a hypercube test
 - [4.5.5](../topics/4__gravity/4_5_5__spin-networks/README.md) Penrose's spin networks: from angles to distances

@@ -1,6 +1,6 @@
 # The operation across the Lie families: what is already known (Nov 30, 2026)
 
-**Tree [0.4.5-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.4](../0_4_4__law-at-levels/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.5-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.4](../0_4_4__operation-at-levels/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, on a call: "I need to adapt the law to all of these families, not just one." The families are the simple
 Lie algebras: A, B, C, D (unitary, odd and even rotations, symplectic) and the five exceptionals G2, F4, E6, E7, E8. Then,

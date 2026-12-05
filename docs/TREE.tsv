@@ -22,19 +22,19 @@ code	status	path	title	also_at	fit
 0.4.1	S	topics/0__trunk/0_4_1__landscape	Landscape map of fused laws		
 0.4.2	S	topics/0__trunk/0_4_2__simple-laws	The landscape from the simplest laws up		
 0.4.3	O	topics/0__trunk/0_4_3__semiring-audit	Semiring audit: where our proofs already use semirings without naming them		
-0.4.4	O	topics/0__trunk/0_4_4__law-at-levels	The operation at more levels: matrices, number systems, tensors (Nov 30, 2026)	3.2, 3.3, 4.1	
-0.4.4.1	S	topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs	Number jobs: the problem's moves pick the number system (Dec 4, 2026)	7.1.4	
-0.4.5	O	topics/0__trunk/0_4_5__law-across-lie-families	The operation across the Lie families: what is already known (Nov 30, 2026)	7.1.3	
-0.4.5.1	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_1__su3	The operation on SU(3), the strong-force symmetry (Nov 30, 2026)		
-0.4.5.2	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_2__symplectic	The operation on the symplectic family Sp(2n) (Nov 30, 2026)	7.1.3, 3.4	
-0.4.5.3	O	topics/0__trunk/0_4_5__law-across-lie-families/0_4_5_3__su-n	The operation on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)		
+0.4.4	O	topics/0__trunk/0_4_4__operation-at-levels	The operation at more levels: matrices, number systems, tensors (Nov 30, 2026)	3.2, 3.3, 4.1	
+0.4.4.1	S	topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs	Number jobs: the problem's moves pick the number system (Dec 4, 2026)	7.1.4	
+0.4.5	O	topics/0__trunk/0_4_5__operation-across-lie-families	The operation across the Lie families: what is already known (Nov 30, 2026)	7.1.3	
+0.4.5.1	O	topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_1__su3	The operation on SU(3), the strong-force symmetry (Nov 30, 2026)		
+0.4.5.2	O	topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_2__symplectic	The operation on the symplectic family Sp(2n) (Nov 30, 2026)	7.1.3, 3.4	
+0.4.5.3	O	topics/0__trunk/0_4_5__operation-across-lie-families/0_4_5_3__su-n	The operation on SU(5) and up: the miss is the odd Casimirs (Nov 30, 2026)		
 0.4.6	O	topics/0__trunk/0_4_6__lie-map	The Lie map: where the operation has gone, and where it hasn't (Nov 30, 2026)		
-0.4.7	O	topics/0__trunk/0_4_7__law-on-exceptionals	The operation on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)	7.1.3	
+0.4.7	O	topics/0__trunk/0_4_7__operation-on-exceptionals	The operation on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)	7.1.3	
 0.4.8	O	topics/0__trunk/0_4_8__perspective-maps	Perspective maps and the operation: the top of the ladder of view changes (Nov 30, 2026)	1.5.5.1, 6.2.8, 4.1.1	
 0.4.9	O	topics/0__trunk/0_4_9__conjugacy	Conjugacy: changing the view until a curved map is the operation (Nov 30, 2026)	1.5.5.1, 6.2.8, 1.6.4	
 0.4.9.1	O	topics/0__trunk/0_4_9__conjugacy/0_4_9_1__survey	The conjugacy survey: every kind of view change, and the space of dials (Nov 30, 2026)	2.2.11, 0.4.8, 1.5.5.1	
 0.5	S	topics/0__trunk/0_5__known-math-gallery	Known math in the axioms: a gallery, and the repo's end-to-end tests (Nov 30, 2026)		
-0.6	O	topics/0__trunk/0_6__law-history	a history of the operation a ∘ₖ b = a + b + k·ab, before this repo		
+0.6	O	topics/0__trunk/0_6__operation-history	a history of the operation a ∘ₖ b = a + b + k·ab, before this repo		
 0.7	S	topics/0__trunk/0_7__slope-intercept	The operation in the letters of y = mx + b, and its polar view		
 0.8	O	topics/0__trunk/0_8__knock-out	Knock out the axioms one at a time: what freezes the particles, and what each result needs	6.2.9.3	
 1.1.1	S	topics/1__dials/1_1_1__dial-map	The dial map: where the theory sits in the order of maths, and what each dial drives		
@@ -64,8 +64,8 @@ code	status	path	title	also_at	fit
 1.5.2	S	topics/1__dials/1_5_2__zoom-dial	The zoom dial (FHA 1.0 checklist, item 2) — Nov 25, 2026		
 1.5.3	S	topics/1__dials/1_5_3__fractal-boxes	Fractal boxes: does a box of fractional dimension give a fractional power set? (Nov 25, 2026)		
 1.5.4	S	topics/1__dials/1_5_4__fractal-dials	Hidden dials of a half box		
-1.5.5	O	topics/1__dials/1_5_5__fractals-through-the-law	Fractals through the operation: where they collapse, what they need, and the bridges to chaos and turbulence	1.6, 6.2, 1.9	
-1.5.5.1	O	topics/1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot	The Mandelbrot set through the operation: two dials per step (Nov 30, 2026)	1.6	
+1.5.5	O	topics/1__dials/1_5_5__fractals-through-the-operation	Fractals through the operation: where they collapse, what they need, and the bridges to chaos and turbulence	1.6, 6.2, 1.9	
+1.5.5.1	O	topics/1__dials/1_5_5__fractals-through-the-operation/1_5_5_1__mandelbrot	The Mandelbrot set through the operation: two dials per step (Nov 30, 2026)	1.6	
 1.6.1	S	topics/1__dials/1_6_1__order-dial	Composition, order and the collection laws (Nov 25, 2026)		
 1.6.2	S	topics/1__dials/1_6_2__order-dial-survey	Order-dial survey: which proved laws slide into one another		
 1.6.3	X	topics/1__dials/1_6_3__torsion-dial	Torsion: a new dial, or derived?		
@@ -84,8 +84,8 @@ code	status	path	title	also_at	fit
 2.1.5	O	topics/2__shapes/2_1_5__beyond-the-cube	Shapes beyond the hypercube: which ones close our gaps?		
 2.1.6	O	topics/2__shapes/2_1_6__exceptional-shapes	The missing shapes: the 24-cell, the 600-cell and E8		
 2.2.1	O	topics/2__shapes/2_2_1__shape-knobs	One system of knobs for the useful shapes		
-2.2.2	O	topics/2__shapes/2_2_2__law-forces-knobs	The operation forces all four knobs		
-2.2.3	O	topics/2__shapes/2_2_3__law-reaches-shapes	The operation reaches the shapes the knobs missed		
+2.2.2	O	topics/2__shapes/2_2_2__operation-forces-knobs	The operation forces all four knobs		
+2.2.3	O	topics/2__shapes/2_2_3__operation-reaches-shapes	The operation reaches the shapes the knobs missed		
 2.2.4	S	topics/2__shapes/2_2_4__shape-dials	Shape dials: every angular shape as a first-class citizen, reached by dials		
 2.2.5	O	topics/2__shapes/2_2_5__shape-dial-survey	Shape-dial survey: which proved laws slide into one another		
 2.2.6	O	topics/2__shapes/2_2_6__sphere-to-torus-dial	A dial from the sphere to the doughnut		
@@ -137,9 +137,9 @@ code	status	path	title	also_at	fit
 3.2.17	S	topics/3__quantum/3_2__spin-i-tie/3_2_17__three-slit-cap	A three-slit cap on the operation's k		
 3.2.18	S	topics/3__quantum/3_2__spin-i-tie/3_2_18__uncertainty-sign	Round 17: does the uncertainty rule for 50/50 readings bring out the flips' sign?		
 3.2.19	O	topics/3__quantum/3_2__spin-i-tie/3_2_19__helix-two-axes	Round 19: the time helix chain run on two axes		
-3.2.20	O	topics/3__quantum/3_2__spin-i-tie/3_2_20__matrix-law	Round 18: the operation with spin-matrix values and the anticommuting sign		
+3.2.20	O	topics/3__quantum/3_2__spin-i-tie/3_2_20__matrix-operation	Round 18: the operation with spin-matrix values and the anticommuting sign		
 3.2.21	O	topics/3__quantum/3_2__spin-i-tie/3_2_21__summary-13-17	summary of rounds 13 to 17, where spin and i meet		
-3.3.1	O	topics/3__quantum/3_3_1__born-from-law	Does the whole Born rule fall out of the operation? (Nov 30, 2026)		
+3.3.1	O	topics/3__quantum/3_3_1__born-from-operation	Does the whole Born rule fall out of the operation? (Nov 30, 2026)		
 3.3.2	O	topics/3__quantum/3_3_2__probability-entanglement	Is probability entanglement? Time, small loops, the helix, and our union rule		
 3.3.3	W	topics/3__quantum/3_3_3__entanglement	Entanglement: one cell in two places (Dec 1, 2026)		F
 3.3.3.1	O	topics/3__quantum/3_3_3__entanglement/3_3_3_1__no-sync-threads	Why long threads can't sync: axiom 4's no-sync part follows from its thread part plus 3D space and one light cone (axiom 4 since retired)	4.4	
@@ -272,7 +272,7 @@ code	status	path	title	also_at	fit
 4.4.29.12	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_12__braid-words-and-kicks	Braid-word orbits of three held tangles, and kicks: the figure-eight dies before the tangles' pull is a tenth on, the orbits that close never change order (empty word) and are unstable; the held electron sits in a happy valley whose edge is energy (no kick under 0.288 breaks it, just above it leaks out after a delay), not topology	6.4	F
 4.4.29.13	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_13__the-suspect	The suspect, defined: a woven rope, two of the operation's coils per point (one stiff, one stretchy) joined by a shared turn on every link, particles as its tangles; what it already shows, its gaps with the test for each, and what would rule it out	3.3	F
 4.4.29.14	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_14__stability-and-decay	Why the held electron lasts and what a decay looks like: the rope keeps two turn counts through splits and noise, the held electron is the cheapest arrangement with its counts (no lock needed, as for the real electron), heavier tangles with an open channel split, half a strand is held in by a rising cost; in the point model a small jiggle gives exponential escape with an Arrhenius half-life. Misses: no beta-decay twist flip, thermal hopping not tunnelling		F
-4.4.29.15	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law	What the operation gives the rope: the link turn is forced once each point sets its own zero of turn (gauge principle, Lean), the second coil with a shared turn comes from the axioms on quaternions (Lean), but the quaternion's one width gives equal stiffness, and the electron then has no size of its own, so the stiffness pair stays unproven; coils on links alone can't hold a tangle; shared arms are the stretchy coil; a one-way grid splits colour 1+2		
+4.4.29.15	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-operation	What the operation gives the rope: the link turn is forced once each point sets its own zero of turn (gauge principle, Lean), the second coil with a shared turn comes from the axioms on quaternions (Lean), but the quaternion's one width gives equal stiffness, and the electron then has no size of its own, so the stiffness pair stays unproven; coils on links alone can't hold a tangle; shared arms are the stretchy coil; a one-way grid splits colour 1+2		
 4.4.29.16	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_16__slack-and-springs	Slack and springs: a plain spring net with knots that draw in slack does not pull (Eshelby); the loose coil as a spring mattress gives a universal 1/r^2 pull only if it has no spring of its own (with one it is Yukawa); a fully drawn region grows linearly with slack, like a horizon; a twisted knot drags a 3D spring net in the Lense-Thirring pattern, and joins page 4.2.4		F
 4.4.29.17	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_17__literature	Literature check for the suspect: slack gravity, scalar pulls, twist as charge, colour as the odd strand, semilocal strings and spin one half are all in print, with the reasons they fell short; what could still be new is narrow		
 4.4.29.18	O	topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_18__clock-sync	Local clocks that tend to agree: the sync pull is 1/r^2, attracts like offsets in proportion to the product, its next rung is tidal 1/r^3; a shared clock screens it; rate sync gives time dilation, phase sync does not; the operation ladder gives beta = 1 but a clock field alone leaves space flat (light bending and perihelion fail); two-knot network view equals the field view		F
@@ -314,7 +314,7 @@ code	status	path	title	also_at	fit
 4.5.1	O	topics/4__gravity/4_5_1__bridges-study	All the quantum–gravity bridges as one study, ours included (Nov 28, 2026)		
 4.5.1.1	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_1__c2-two-body	C2 follow-up: does the river's two-body rule rebuild Kerr? (Nov 28, 2026)		
 4.5.1.2	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_2__candidates	Bridges study, candidates C1 to C3 (Nov 28, 2026)		
-4.5.1.3	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-law	Deriving the Kerr helix from the axioms (on the d dial)		
+4.5.1.3	O	topics/4__gravity/4_5_1__bridges-study/4_5_1_3__helix-from-operation	Deriving the Kerr helix from the axioms (on the d dial)		
 4.5.1.4	S	topics/4__gravity/4_5_1__bridges-study/4_5_1_4__c2-one-body	One spinning body: do the river's rules give the moved mass and the helix?		
 4.5.1.5	S	topics/4__gravity/4_5_1__bridges-study/4_5_1_5__winding-slowdown	Phase winding at E/ħ and gravity's clock slowdown		
 4.5.2	O	topics/4__gravity/4_5_2__physics-bridges	Bridges between Root Composition Theory and the major physics theories		

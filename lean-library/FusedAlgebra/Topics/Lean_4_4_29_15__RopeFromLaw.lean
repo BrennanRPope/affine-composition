@@ -2,7 +2,7 @@
   4.4.29.15 What the operation gives the rope: the exact pieces, proved
   ===============================================================
 
-  Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-law/README.md and its
+  Companion: topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_15__rope-from-operation/README.md and its
   checks.py. Core Lean 4.37.0-rc1 only (no mathlib), no `sorry`. Imports Base only.
 
   The suspect rope (4.4.29.13) unproven three pieces: a second coil, a turn on every link, and two stiffness

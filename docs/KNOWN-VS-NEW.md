@@ -71,7 +71,7 @@ Rules for sorting:
 | K1 | Core law a+b+kab | Perlis 1942, Jacobson 1945; Mathlib PreQuasiregular. The dial k is new framing | `mathlib-map` | 2026-11-28 |
 | K2 | Every k != 0 gives the same monoid | one-line rescaling | `mathlib-map` | 2026-11-28 |
 | K3 | Two-dial law (a+b+kab)/(1-d ab) | Coleman-McGuinness 1991 rational formal group laws; Todd genus | `why-i/cayley-klein` | 2026-11-28 |
-| K4 | Extended law with c (helix round) | same family as K3: c is the repo's existing d dial, not a new dial | `bridges-study/helix-from-law` | 2026-11-28 |
+| K4 | Extended law with c (helix round) | same family as K3: c is the repo's existing d dial, not a new dial | `bridges-study/helix-from-operation` | 2026-11-28 |
 | K5 | Every (k,d) law is the tangent law, kappa = -Delta/4 | new framing; C-M classify by k^2-4d | `why-i/cayley-klein` | 2026-11-28 |
 | K6 | Kerr helix in imaginary time | Gibbons-Hawking 1977 | `bridges-study/c2-one-body` | 2026-11-28 |
 | K7 | Kerr T and S = A/4 | Bekenstein 1973, Hawking 1975 | `bridges-study` | 2026-11-28 |
@@ -177,7 +177,7 @@ Rules for sorting:
 | P173 | Helical toy blow-up | nothing found, but the search was thin | `prior-art-audit` | 2026-11-27 |
 | P174 | Homochiral NS question | thin search | `prior-art-audit` | 2026-11-27 |
 | P24 | Figure-eight on Fock arc | nothing found, but the search was thin | `prior-art-audit` | 2026-11-27 |
-| U1 | Helix = rim speed composed with itself at d = +-1 | reading not lit-checked | `bridges-study/helix-from-law` | 2026-11-28 |
+| U1 | Helix = rim speed composed with itself at d = +-1 | reading not lit-checked | `bridges-study/helix-from-operation` | 2026-11-28 |
 | U2 | Unrelated coin scales leftover by 1 + kS (mixing forces k = 0) | page: may be written somewhere | `spin-i-tie/linear-mixing` | 2026-11-28 |
 | U3 | Law at k != 0 interferes at every Sorkin order | page: as far as found | `spin-i-tie/interference-law` | 2026-11-28 |
 | U4 | Reflection positivity on the real dial; RP gives the energy-zero step | page: link not found, short step | `why-i/reflection-positivity` | 2026-11-28 |

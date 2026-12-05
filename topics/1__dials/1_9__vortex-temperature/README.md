@@ -185,7 +185,7 @@ deterministic rotation instead of being put in?** Mapping 3 is the natural place
 along a shared rotation is where a square could appear. Until then the Bell part is a clean re-reading of known quantum
 mechanics in the operation's terms, not a derivation of it.
 
-*Follow-up, Nov 30:* [`../../3__quantum/3_3_1__born-from-law/`](../../3__quantum/3_3_1__born-from-law/README.md) takes this up. The Born square (A3) comes from the
+*Follow-up, Nov 30:* [`../../3__quantum/3_3_1__born-from-operation/`](../../3__quantum/3_3_1__born-from-operation/README.md) takes this up. The Born square (A3) comes from the
 law's composition plus plain probability, with one assumption left (chance looks only at its own amplitude, weakened to
 no-signalling); the half turn (A2) comes from "opposite settings exclude", a fact about spin, not the operation.
 

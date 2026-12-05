@@ -868,9 +868,9 @@ Read the lift as the Doppler factor squared and the operation's wall is light sp
 
 The problem's moves pick the number system: a move with u² = p·u + q carries the operation in a plane that is complex if p² + 4q < 0, dual if it is 0 and split if it is a non-zero square; and the built four-part join holds every associative system the theory uses as a slice along one move: split, complex, dual, the quaternions and a Grassmann pair.
 
-- **Page:** [0.4.4.1-S](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md) Number jobs: the problem's moves pick the number system (Dec 4, 2026) (write-up ready)
+- **Page:** [0.4.4.1-S](../topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/README.md) Number jobs: the problem's moves pick the number system (Dec 4, 2026) (write-up ready)
 - **Lean:** `NumberJobs.plane_assoc`, `NumberJobs.plane_lift`, `NumberJobs.move_square`, `NumberJobs.psize_mul`, `NumberJobs.move_complex`, `NumberJobs.move_dual`, `NumberJobs.move_split`, `NumberJobs.split_in_join`, `NumberJobs.complex_in_join`, `NumberJobs.dual_in_join`, `NumberJobs.quaternions_in_join`, `NumberJobs.space_i`, `NumberJobs.grassmann_in_join`
-- **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py) (by hand)
+- **Checks:** [`topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/checks.py`](../topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/checks.py) (by hand)
 - **Importance 2 (unifies):** Base 2 (unifies): one rule picks complex, dual or split from the moves, and one built home holds every associative system the theory uses, which also answers why it has both circular turns and a hyperbolic lean. *Hinges on:* Would rise if the join were derived from the tensor product (3.3.3.3) in Lean and a tropical slice proved, so every system's job came from the axioms.
 - **Uses:** C02, C07, C10, C33, C114
 - **Sources and notes:** Classical sorting of 2D real algebras by a discriminant (Kantor and Solodovnikov 1989); Cl(3,1) ≅ M4(R) (Lounesto 2001); Frobenius 1878, Hurwitz 1898. The join is 4.4.20.1's (findings 15 to 19), whose pieces rest on flagged axiom 6's reading and a hand-written join: in the join the systems are partly derived. Ours: the operation's lift running through each plane, the tie to C07's wall split, and the reading of 'which number system' as a workflow step picked by the moves. Core result since Dec 4, 15:30 (Brennan: "Number systems are extremely core"); the Grassmann pair, new here, joined the core result Dec 4, 16:04 (Brennan: "Add Grassmann"), resting on flagged axiom 6 like the rest of the join.
@@ -879,9 +879,9 @@ The problem's moves pick the number system: a move with u² = p·u + q carries t
 
 No grouped home holds the octonions: the operation at k = 1 fails to group on the octonion units e1, e2, e4, so no faithful map that keeps the operation sends them into any associative structure, maps under composition included.
 
-- **Page:** [0.4.4.1-S](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md) Number jobs: the problem's moves pick the number system (Dec 4, 2026) (write-up ready)
+- **Page:** [0.4.4.1-S](../topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/README.md) Number jobs: the problem's moves pick the number system (Dec 4, 2026) (write-up ready)
 - **Lean:** `NumberJobs.oct_not_grouped`, `NumberJobs.no_grouped_home`, `NumberJobs.no_octonions_among_maps`
-- **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/checks.py) (by hand)
+- **Checks:** [`topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/checks.py`](../topics/0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/checks.py) (by hand)
 - **Importance 1 (restates):** Base 1 (bound, known): the edge of the hybrid; everything up to the quaternions and Grassmann fits one home, the octonions cannot.
 - **Uses:** C115
 - **Sources and notes:** Octonions are not associative (Graves 1843, Cayley 1845); a faithful copy inside an associative algebra would be associative. Ours: stated for the operation and used as the edge of the number-system workflow (moves that fail to group leave the operation).
@@ -979,8 +979,8 @@ One ordered matrix chain, whose lift is (1 + kX)(1 + kY), is Feynman's checkerbo
 
 The operation runs unchanged on matrices, number systems and tensors, and allows every signature without choosing one; only the readouts and mixing pick a single time direction, (1, n).
 
-- **Page:** [0.4.4-O](../topics/0__trunk/0_4_4__law-at-levels/README.md) The operation at more levels: matrices, number systems, tensors (Nov 30, 2026) (write-up ready)
-- **Checks:** [`topics/0__trunk/0_4_4__law-at-levels/checks.py`](../topics/0__trunk/0_4_4__law-at-levels/checks.py) (by hand)
+- **Page:** [0.4.4-O](../topics/0__trunk/0_4_4__operation-at-levels/README.md) The operation at more levels: matrices, number systems, tensors (Nov 30, 2026) (write-up ready)
+- **Checks:** [`topics/0__trunk/0_4_4__operation-at-levels/checks.py`](../topics/0__trunk/0_4_4__operation-at-levels/checks.py) (by hand)
 - **Importance 3 (core):** Base 2 (sharp edge: the operation allows every signature) + famous-problem lift (why 3+1): the operation alone does not pick one time direction; readouts and mixing do. *Hinges on:* Checked, not proved; a proof would not move the score, a counterexample would.
 - **Uses:** C05, C06, C07
 - **Sources and notes:** The Lorentz group as the symmetries of the dial diag(1, −1, −1, −1) is textbook; which pieces are new is not settled

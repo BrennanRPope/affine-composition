@@ -44,7 +44,7 @@ you can kick, is [visual-map/index.html](visual-map/index.html).*
   loose coil pulls as 1/r² only with no spring of its own (unproven). A horizon grows with the slack drawn in, and a
   spinning knot drags the net in the Lense–Thirring pattern, joining the frame-dragging page 4.2.4. Literature for all
   of this: [4.4.29.17](4_4_29_17__literature/README.md).
-- **What the operation gives the rope** ([4.4.29.15](4_4_29_15__rope-from-law/README.md)): two of its three unproven pieces.
+- **What the operation gives the rope** ([4.4.29.15](4_4_29_15__rope-from-operation/README.md)): two of its three unproven pieces.
   The turn on every link comes from letting each point set its own zero of turn, and the second coil, sharing that
   turn, comes from running the operation on quaternions; both are proved in Lean. The two different stiffnesses do not come
   out: the operation gives both coils one stiffness, and then the held electron has no size of its own. Coils on the links
@@ -480,7 +480,7 @@ point model a small jiggle gives exponential escape (one half-life) that grows a
 decay needs a carrier the rope doesn't have, and the hop is thermal, not tunnelling.
 
 **19:50–20:00.** Brennan's "Yes, try it" (coils on links, from his Gemini picture) and "I'd like to try to encompass
-those in the law" ([4.4.29.15](4_4_29_15__rope-from-law/README.md)). Five checks pass. The link turn and the second coil
+those in the law" ([4.4.29.15](4_4_29_15__rope-from-operation/README.md)). Five checks pass. The link turn and the second coil
 come from the axioms and are proved in Lean (seven theorems), with the 4.4.29.14 turn counts in Lean too (five theorems).
 The stiffness pair stays unproven: with one stiffness the electron merges, or keeps whatever size it started at. A
 square grid with a direction rule splits the three colour slots one plus two. Asked Brennan whether to fold local turns
@@ -628,4 +628,4 @@ and the reading of the operation at k = −1 as "chances compose, information is
 - [4_4_29_12__braid-words-and-kicks/](4_4_29_12__braid-words-and-kicks/README.md): braid-word orbits and the happy valley (4.4.29.12)
 - [4_4_29_13__the-suspect/](4_4_29_13__the-suspect/README.md): the suspect, defined, with its tests and kill list (4.4.29.13)
 - [4_4_29_14__stability-and-decay/](4_4_29_14__stability-and-decay/README.md): why the held electron lasts, and radioactivity (4.4.29.14)
-- [4_4_29_15__rope-from-law/](4_4_29_15__rope-from-law/README.md): what the operation gives the rope, and the coils-on-links picture (4.4.29.15)
+- [4_4_29_15__rope-from-operation/](4_4_29_15__rope-from-operation/README.md): what the operation gives the rope, and the coils-on-links picture (4.4.29.15)

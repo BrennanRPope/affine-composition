@@ -132,7 +132,7 @@ Sixth release, the same day as v0.5.0 (Nov 30, 2026). A notation release: Brenna
 
 ### Also new since v0.5.0
 
-- The law at more levels (topics/0__trunk/0_4_4__law-at-levels/, 0.4.4-O): matrices (the wall grows into a surface, and a matrix dial keeps only its rank), the number-system ladder up to the sedenions, the half turn from 2×2 or quaternion values, tensors that join by the law but never entangle, the dial as a signature, and the 1 → 2 step where s = 1/c².
+- The law at more levels (topics/0__trunk/0_4_4__operation-at-levels/, 0.4.4-O): matrices (the wall grows into a surface, and a matrix dial keeps only its rank), the number-system ladder up to the sedenions, the half turn from 2×2 or quaternion values, tensors that join by the law but never entangle, the dial as a signature, and the 1 → 2 step where s = 1/c².
 
 ### The library and the build
 
@@ -150,7 +150,7 @@ Brennan asked for "something like a Dewey Decimal System ... a simple string of 
 - **Codes** (docs/TREE.md): every page has a permanent code, `main branch . branch line . page`, with rounds and follow-ups going deeper (`6.1.1.2` is Riemann round 3). Branch 0 is the trunk, the law itself; 1 dials, 2 shapes, 3 quantum, 4 gravity, spacetime and time, 5 fields and matter, 6 big open problems, 7 pure-math branches, 8 applied fields, 9 tools, maps and reviews. Numbers are never reused; a new page takes the next free number.
 - **Status marks replace DRAFT.** W working, O open (saved with a named gap), S solid (settled), X dead end kept (a bound of the law, kept because it is instructive). The first marks: 174 O, 192 S, 16 X. They were sorted once from the old labels (DRAFT became O, finished or unlabeled became S, closed negative results became X); a page's mark moves as the work does.
 - **Registry and check**: docs/TREE.tsv lists every page (code, mark, folder, title, other branches it touches), and `tools/tree.py` (standard library only, run in CI) checks that every code is well formed and used once, that its parent exists, that every coded folder is registered and named after its code, and that each page's header agrees with the registry.
-- **Folders carry the codes**, with underscores for dots and a double underscore before a short name: `topics/3__quantum/3_3_1__born-from-law/`. Each page opens with a tree line under its title, for example `Tree 3.3.1-O · open · 3 Quantum › 3.3 Born rule and probability`. Every folder keeps its README.md, so GitHub still shows the page when the folder opens. Dots appear only in text.
+- **Folders carry the codes**, with underscores for dots and a double underscore before a short name: `topics/3__quantum/3_3_1__born-from-operation/`. Each page opens with a tree line under its title, for example `Tree 3.3.1-O · open · 3 Quantum › 3.3 Born rule and probability`. Every folder keeps its README.md, so GitHub still shows the page when the folder opens. Dots appear only in text.
 - **Lean files carry the codes** too, as `Lean_<code>__<Name>.lean` (`Lean_3_1__WhyI.lean`, `Lean_0_1__Base.lean`), so a downloaded file still says where it sits and what it is. The Mathlib side (lean-library-mathlib, and topic files that import Mathlib) keeps Mathlib-style names. The library is unchanged: 3,960 theorems.
 - **INDEX.md is now the tree**: one section per branch, one table per branch line, rounds indented under their page.
 - **The README now opens with y = mx + b**, read as a move you make on a number: two moves compose to another of the same kind and the order matters, lines sharing a centre commute, and their intercepts combine by a ∘ₖ b = a + b + k·ab with the slope 1 + k·a as the lift. Known geometry (affine maps and homotheties), with a picture (docs/y-mx-b.svg, drawn by docs/y_mx_b_figure.py).
@@ -158,8 +158,8 @@ Brennan asked for "something like a Dewey Decimal System ... a simple string of 
 
 ### Also new since v0.4.0 (marked O unless settled)
 
-- Where the law appeared before this repo (topics/0__trunk/0_6__law-history/), as a journey: Pascal and Fermat (1654), ring theory's circle operation (1940s), Tsallis (1988), quantum gravity's deformed addition (1990s), and a lead in the Gołąb–Schinzel equation and Popa groups.
-- Does the whole Born rule fall out of the law? (topics/3__quantum/3_3_1__born-from-law/): partly; one assumption is left open.
+- Where the law appeared before this repo (topics/0__trunk/0_6__operation-history/), as a journey: Pascal and Fermat (1654), ring theory's circle operation (1940s), Tsallis (1988), quantum gravity's deformed addition (1990s), and a lead in the Gołąb–Schinzel equation and Popa groups.
+- Does the whole Born rule fall out of the law? (topics/3__quantum/3_3_1__born-from-operation/): partly; one assumption is left open.
 - The law mapped onto a vortex crowd, with Bell at the heart (topics/1__dials/1_9__vortex-temperature/), written as the journey.
 - Known math put through the law as end-to-end tests (topics/0__trunk/0_5__known-math-gallery/), and the fluid lens and fluid substrate pages.
 
@@ -170,8 +170,8 @@ Fourth release, one day after v0.3.0 (Nov 28 to Nov 29, 2026). Checked by its ow
 ### Headline: the law reaches every useful shape (DRAFT)
 
 - One system of knobs (topics/2__shapes/2_2_1__shape-knobs/): five topological knobs (rungs, holes, twists, gluing twist, cell attaching), combined by a + b + k·ab, plus the geometry dials, reach the useful shapes; Q⁵, K3 and exotic spheres were left outside.
-- The law reaches the ones the knobs missed (topics/2__shapes/2_2_3__law-reaches-shapes/): with k read as the degree of the equation that cuts a shape out, −1 composed n + 2 times at k = d gives its Euler number (all 64 shapes with n, d up to 8), and dimension and degree fix Q⁵'s twist list and K3's −E8 ⊕ −E8 ⊕ 3H grid.
-- The law forces all four knobs (topics/2__shapes/2_2_2__law-forces-knobs/): several equations are divided differences of the same law power (330 shapes; K3 = 24 three ways), cone pinches fill the holes knob between whole counts, Hirzebruch's χ_y gives K3's signature with the plane law, and commuting Adams steps limit the number systems to four. Every useful shape on the list is reached.
+- The law reaches the ones the knobs missed (topics/2__shapes/2_2_3__operation-reaches-shapes/): with k read as the degree of the equation that cuts a shape out, −1 composed n + 2 times at k = d gives its Euler number (all 64 shapes with n, d up to 8), and dimension and degree fix Q⁵'s twist list and K3's −E8 ⊕ −E8 ⊕ 3H grid.
+- The law forces all four knobs (topics/2__shapes/2_2_2__operation-forces-knobs/): several equations are divided differences of the same law power (330 shapes; K3 = 24 three ways), cone pinches fill the holes knob between whole counts, Hirzebruch's χ_y gives K3's signature with the plane law, and commuting Adams steps limit the number systems to four. Every useful shape on the list is reached.
 - Along the way: a dial from the sphere to the doughnut (topics/2__shapes/2_2_6__sphere-to-torus-dial/), where the Euler number moves smoothly from 2 to 0 and composes by the law, and the 120-cell as the unwrapped form of Poincaré's dodecahedral space (topics/2__shapes/2_2_4__shape-dials/ section 8), now compiled in the Mathlib map.
 
 ### Also new since v0.3.0 (all DRAFT unless settled)

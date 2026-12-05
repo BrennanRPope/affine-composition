@@ -109,7 +109,7 @@ across a horizon (Dou and Sorkin 2003). This is a bound on the log as written, k
 ## Step 5. What fixes the size
 
 Nothing in the axioms or the log (check S1). The log's rule has no step in it: one cell per tick sets the speed, cell/tick
-= c, and nothing else. The operation's dial rescales away, λ·(a ∘ₖ b) = λa ∘_{k/λ} λb, as on [0.4.4](../../../0__trunk/0_4_4__law-at-levels/). A size
+= c, and nothing else. The operation's dial rescales away, λ·(a ∘ₖ b) = λa ∘_{k/λ} λb, as on [0.4.4](../../../0__trunk/0_4_4__operation-at-levels/). A size
 in metres needs ħ and G: ℓ_P = √(ħG/c³) = 1.616·10⁻³⁵ m. That is claim C46 from the other side.
 
 What the spacetime reading adds is a count. If each cell is a fixed spacetime volume, the universe so far holds

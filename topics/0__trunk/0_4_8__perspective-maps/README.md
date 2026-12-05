@@ -1,6 +1,6 @@
 # Perspective maps and the operation: the top of the ladder of view changes (Nov 30, 2026)
 
-**Tree [0.4.8-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.1, the plane of laws](../0_4_1__landscape/README.md), [0.4.4, levels](../0_4_4__law-at-levels/README.md) and the [Lie map, 0.4.6](../0_4_6__lie-map/README.md) · also at [1.5.5.1](../../1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) (Mandelbrot), [6.2.8](../../6__big-problems/6_2_8__viscous-pins/README.md) (vortex ovals), [4.1.1](../../4__gravity/4_1_1__relativity/) (relativity) · next: [0.4.9, conjugacy](../0_4_9__conjugacy/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.8-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.1, the plane of laws](../0_4_1__landscape/README.md), [0.4.4, levels](../0_4_4__operation-at-levels/README.md) and the [Lie map, 0.4.6](../0_4_6__lie-map/README.md) · also at [1.5.5.1](../../1__dials/1_5_5__fractals-through-the-operation/1_5_5_1__mandelbrot/README.md) (Mandelbrot), [6.2.8](../../6__big-problems/6_2_8__viscous-pins/README.md) (vortex ovals), [4.1.1](../../4__gravity/4_1_1__relativity/) (relativity) · next: [0.4.9, conjugacy](../0_4_9__conjugacy/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30, on a call: "This is getting really hard for me to know where to draw the line on the law." Told that
 perspective maps close up as neatly as the operation's: "Yeah. I feel like it absolutely would." Then, asked to test it:
@@ -36,7 +36,7 @@ changing the view).
 **Does it open a lead?** One, small and worth following: over one complex number the top of the ladder (perspective
 maps of the complex line) is exactly the Lorentz group of 3 + 1 spacetime, and the operation's own maps are the Lorentz
 transformations that keep one light ray. With the quarter turn i forced ([3.1.8](../../3__quantum/3_1__why-i/3_1_8__rotations-force-i/README.md)),
-that is a route to signature (1, 3) that [0.4.4](../0_4_4__law-at-levels/README.md) did not have. The isomorphism is
+that is a route to signature (1, 3) that [0.4.4](../0_4_4__operation-at-levels/README.md) did not have. The isomorphism is
 textbook; whether the route counts as a derivation is the open part.
 
 ![The ladder of view changes that close up](figures/1-the-ladder.png)
@@ -164,7 +164,7 @@ nothing to affine.
 mirror through the wall, −2/k − x, square to the same thing (Q2): squaring forgets which side of the wall a point was
 on. It can't be undone, so it is not a change of view at all, and the Mandelbrot step u ↦ u² + c does not close: its
 degree doubles every step (Q3). It is a labelled step beyond the ladder, as
-[1.5.5.1](../../1__dials/1_5_5__fractals-through-the-law/1_5_5_1__mandelbrot/README.md) proposed ("a step may mix
+[1.5.5.1](../../1__dials/1_5_5__fractals-through-the-operation/1_5_5_1__mandelbrot/README.md) proposed ("a step may mix
 dials").
 
 The ladder still tells us something about it. A change of view by the operation turns every quadratic az² + bz + e into

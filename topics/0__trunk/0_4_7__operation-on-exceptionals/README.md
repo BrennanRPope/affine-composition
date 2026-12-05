@@ -1,10 +1,10 @@
 # The operation on the exceptional Lie algebras: F4, E6, E7, E8 (Nov 30, 2026)
 
-**Tree [0.4.7-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.4](../0_4_4__law-at-levels/README.md), [0.4.5](../0_4_5__law-across-lie-families/README.md) and the [Lie map, 0.4.6](../0_4_6__lie-map/README.md) · also at [7.1.3](../../7__pure-math/7_1_3__groups-lie/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
+**Tree [0.4.7-O](../../../docs/TREE.md)** · open · 0 Trunk: the operation › 0.4 The landscape of fused laws · follows [0.4.4](../0_4_4__operation-at-levels/README.md), [0.4.5](../0_4_5__operation-across-lie-families/README.md) and the [Lie map, 0.4.6](../0_4_6__lie-map/README.md) · also at [7.1.3](../../7__pure-math/7_1_3__groups-lie/README.md) · names: [collisions](../../../docs/NAMING-COLLISIONS.md)
 
 Brennan, Nov 30: "I want to understand where my law ... is missing ... if we just compare all of the known Lie algebras",
 then "let's start a couple threads on the pieces that we know we haven't touched." This page takes the exceptionals;
-SU(3) is [0.4.5.1](../0_4_5__law-across-lie-families/0_4_5_1__su3/README.md), and the map of all of them is [0.4.6](../0_4_6__lie-map/README.md).
+SU(3) is [0.4.5.1](../0_4_5__operation-across-lie-families/0_4_5_1__su3/README.md), and the map of all of them is [0.4.6](../0_4_6__lie-map/README.md).
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **29 of 29 pass**, and round 2,
 [`checks_e8.py`](checks_e8.py) → [`checks_e8_output.txt`](checks_e8_output.txt), **8 of 8 pass** (each script under a
@@ -30,7 +30,7 @@ multiplications, its undo, and the operation on a line), not looked up.
 
 ### 1. Why not just drop the operation into E8?
 
-The literature check ([0.4.5](../0_4_5__law-across-lie-families/README.md)) found that "1 + k·a" turned into a group
+The literature check ([0.4.5](../0_4_5__operation-across-lie-families/README.md)) found that "1 + k·a" turned into a group
 element is the Cayley transform, and Cayley fails for every exceptional group. So we didn't try that again. The
 exceptionals are not groups of ordinary matrices you can put a dial on. They are symmetries of something: G2 of the
 octonions, F4 and E6 of the **Albert algebra**, the 27-dimensional space of 3 × 3 Hermitian matrices with octonion
@@ -70,7 +70,7 @@ det(I + kA) = 0, with N in place of det.
 
 A second miss: N(1 + k(a ∘ b)) is not N(1 + k·a)·N(1 + k·b) (C3), so the wall is not kept by the operation's composition. What
 does keep it is Jordan's quadratic map U_x y = 2x·(x·y) − x²·y: N(U_x y) = N(x)² N(y), and U_x moves the identity to x²
-(C3). That is the boost the levels page found ([0.4.4](../0_4_4__law-at-levels/README.md), E5), still working at 3 × 3.
+(C3). That is the boost the levels page found ([0.4.4](../0_4_4__operation-at-levels/README.md), E5), still working at 3 × 3.
 
 ### 4. What keeps the wall: E6. What also fixes the identity: F4
 

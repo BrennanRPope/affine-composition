@@ -41,7 +41,7 @@ area by k²·det A. Hold on to that number; it comes back in step 4 as an energy
 
 The operation doesn't keep sp(2n) closed either (A ∘ B leaves it, check 4), but its commutator does:
 A ∘ B − B ∘ A = k[A, B], and [A, B] is back in sp(2n) (check 5). So the operation sees the Lie algebra through its commutator,
-the same way it did for rotations in [0.4.4](../../0_4_4__law-at-levels/README.md). In the group, the commutator of two
+the same way it did for rotations in [0.4.4](../../0_4_4__operation-at-levels/README.md). In the group, the commutator of two
 Cayley images is I + 4k²[A, B] plus terms of order k³ (check 18).
 
 ### 2. The fix is the operation's own: compose with the undo of the mirror
@@ -67,7 +67,7 @@ a² + u² − v² = 1/k² (check 16): only squeezes reach it. Right: what each k
   of the repo these are two different walls; in this family they coincide.
 - **Turns never hit the wall** (check 12). Cayley turns by 2·arctan(kω), not kω (check 15): the angle bends and reaches a
   half turn only as k → ∞. This is the same arctan that breaks SU(3) in 0.4.5.
-- **Squeezes hit the wall at k = ±1/λ** (check 13), the light-cone wall of [0.4.4](../../0_4_4__law-at-levels/README.md)
+- **Squeezes hit the wall at k = ±1/λ** (check 13), the light-cone wall of [0.4.4](../../0_4_4__operation-at-levels/README.md)
   round 2 again.
 - **Shears have no wall, and there Cayley is exact:** (I + kA)(I − kA)⁻¹ = I + 2kA = exp(2kA) (check 14).
 

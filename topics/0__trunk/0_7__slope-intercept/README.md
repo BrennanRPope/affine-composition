@@ -117,7 +117,7 @@ the side.
 ## Step 6: three root kinds of angle
 
 Going from one number to two needs a rule for ε², and that rule is a second dial, s = ε² (round 3 of the levels page,
-[0.4.4](../0_4_4__law-at-levels/README.md)). A lift U + V·ε then has a size U² − s·V², which multiplies (F1), and a slope v = V/U, which stacks by
+[0.4.4](../0_4_4__operation-at-levels/README.md)). A lift U + V·ε then has a size U² − s·V², which multiplies (F1), and a slope v = V/U, which stacks by
 (v₁ + v₂)/(1 + s·v₁v₂) (F2). The sign of s picks the kind of angle:
 
 | s | numbers | size = 1 is | what adds | picture |
@@ -153,7 +153,7 @@ size 0) is a point, a line and a light cone.*
 | The second dial d (plane law) | fits with a third letter | (a + b + k·ab)/(1 − d·ab) is x ↦ (m·x + b)/(c·x + 1) with c = −d·a: a bottom row, projective not affine (D1, D2) |
 | Matrices | fits | X ↦ (I + kA)X + A: m and b are matrices, and the order gap is k[A, B] (D3, D4); every map fixes −I/k (D5), and the wall becomes a surface |
 | Quaternions | fits | same letters; order matters (D6) |
-| Tensors | fits once a product is chosen | joining two systems multiplies the slopes, (I + kA) ⊗ (I + kB) ([0.4.4](../0_4_4__law-at-levels/README.md)); the joint intercept is A ⊗ I + I ⊗ B + k·A ⊗ B, not b ⊗ b |
+| Tensors | fits once a product is chosen | joining two systems multiplies the slopes, (I + kA) ⊗ (I + kB) ([0.4.4](../0_4_4__operation-at-levels/README.md)); the joint intercept is A ⊗ I + I ⊗ B + k·A ⊗ B, not b ⊗ b |
 | The polar view | fits with limits | needs m ≠ 0; the wall is the origin; on the real line the angle is only 0 or π |
 | Higher rungs (rung 3 and up), fractional rungs, the ℓp shape dials, the q-deformation | does not apply | these are not affine maps of the line; their pages keep their own letters |
 
@@ -163,7 +163,7 @@ map view beside them and Base's header points to it.
 
 ## What's open
 
-- Whether the (b, m) picture helps with the matrix dial K of the levels page, [0.4.4](../0_4_4__law-at-levels/README.md), where one dial grows into many.
+- Whether the (b, m) picture helps with the matrix dial K of the levels page, [0.4.4](../0_4_4__operation-at-levels/README.md), where one dial grows into many.
 - The plane law's polar form is on [2.3.1](../../2__shapes/2_3_1__polar-coordinates/README.md) (the sign of k² − 4d); what is
   open is drawing it in the (b, m) picture, where its maps x ↦ (m·x + b)/(c·x + 1) need a third letter c.
 

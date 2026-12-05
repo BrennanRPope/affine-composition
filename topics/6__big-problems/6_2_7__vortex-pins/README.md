@@ -12,7 +12,7 @@ coordinates it didn't help because we'd had a lot of vortexes right around the o
 coordinates with um, 2 different maps, um in tandem then we could see or 3 different maps, you know, like, basically
 just more than one then we could see a clearer picture of what's really happening." Then: "think it was part of the
 Navier Stokes work." It came right after the call's point that giving each map its own k gives each map its own wall,
-"its own pin" (the same finding as [fractals through the operation, 1.5.5](../../1__dials/1_5_5__fractals-through-the-law/README.md)).
+"its own pin" (the same finding as [fractals through the operation, 1.5.5](../../1__dials/1_5_5__fractals-through-the-operation/README.md)).
 
 Checks: [`checks.py`](checks.py) → [`checks_output.txt`](checks_output.txt), **28 of 28 pass** in about a second
 (numpy). Helpers: [`pins.py`](pins.py). Pictures: [`figures.py`](figures.py) → [`figures/`](figures/) (matplotlib,

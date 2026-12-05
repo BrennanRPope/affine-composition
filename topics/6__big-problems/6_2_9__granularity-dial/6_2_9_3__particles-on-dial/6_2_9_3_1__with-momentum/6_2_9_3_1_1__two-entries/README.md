@@ -95,7 +95,7 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
      entries": its reading and its last step, nothing older.
    - **The pull picks the number system** (`moving_squares`, `tick_keeps_area`). With a linear pull w per tick², the
      two-entry step keeps area (no loss) and its moving part squares to w(w − 4) times what it acts on. That is the
-     number-system rule ([0.4.4.1](../../../../../0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md)) read
+     number-system rule ([0.4.4.1](../../../../../0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/README.md)) read
      off the step: square 0 is dual numbers, a steady clock (no pull) or a steady flip (w = 4, the grain's edge,
      `verlet_flip`); negative is complex, frames that ring (0 < w < 4); positive is split, frames that run away
      (w < 0, a push) or flip and run away (w > 4, a pull too strong for the grain). The free clock is the dial-0 member
@@ -108,7 +108,7 @@ direction (C35: a dial that pushes back gives time no direction, proved in Lean)
    entries) is the next thing to try; it is a lead, not a proof.
 
 7. **Round 5: do two-part values force two entries?** (`TwoEntries.TwoPart`; Dec 4, 22:27, Brennan: "Yes, test
-   that"). The number-systems rule ([0.4.4.1](../../../../../0__trunk/0_4_4__law-at-levels/0_4_4_1__number-jobs/README.md),
+   that"). The number-systems rule ([0.4.4.1](../../../../../0__trunk/0_4_4__operation-at-levels/0_4_4_1__number-jobs/README.md),
    C115) asks one thing of a move u: doing it twice is p·u + q, a mix of once and not at all. That is what makes u a
    value of one of the operation's two-part planes, and the sign of p² + 4q picks the plane. So test each tick.
 

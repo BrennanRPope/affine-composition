@@ -46,7 +46,7 @@ but the cone it gives opens to the past as well as the future, and the grid it i
    is its mirror), not the sign of k (a → −a turns dial k into dial −k), not the light cone (it has two halves and undoing
    swaps them), not the scattering of [4.4.19](../4_4_19__append-only-log/) (L7 there).
 6. **Coils are kept only by the log (H6).** A snapshot of turns forgets whole coils; the spin lift of
-   [0.4.4](../../../0__trunk/0_4_4__law-at-levels/) keeps the count mod 2; a shear block keeps every coil.
+   [0.4.4](../../../0__trunk/0_4_4__operation-at-levels/) keeps the count mod 2; a shear block keeps every coil.
 7. **The climb is the single carrier's entropy change (H7).** Each step scales areas by |m|², so "only climb up" means
    "no step shrinks a blob": a second law for one carrier, which is exactly the input, not a consequence.
 8. **c is a wall, same for everyone, value open (H9).** On the s rung, c ∘ v = c for every v, nothing composes past c,
@@ -175,7 +175,7 @@ Each candidate, checked:
 - **The sign of k.** The wall sits on one side of zero, at −1/k, and that side looks like a direction. But a → −a carries
   the operation on dial k exactly onto the operation on dial −k: the sign of k is an orientation of the number line, a convention.
   **Miss.**
-- **The light cone.** On the s = +1 rung ([0.4.4](../../../0__trunk/0_4_4__law-at-levels/) round 3), lifts written in null
+- **The light cone.** On the s = +1 rung ([0.4.4](../../../0__trunk/0_4_4__operation-at-levels/) round 3), lifts written in null
   coordinates p, q multiply separately, and the quarter {p ≥ 1, q ≥ 1} is closed under the operation with only the identity
   reversible: a causal future. But its mirror {p ≤ 1, q ≤ 1} is the past, and undoing swaps them (H8). The cone is in the
   law; which half is the future is not. **Miss, but a useful one:** the cone is where the bit would be *stored*, the same
@@ -196,7 +196,7 @@ Take half turns. Two half turns are one coil.
 | What is kept | 0 coils | 1 coil | 2 coils |
 |---|---|---|---|
 | the snapshot, the complex lift m (one number) | 1 | 1 | 1 |
-| the spin lift of [0.4.4](../../../0__trunk/0_4_4__law-at-levels/) (2×2) | I | −I | I |
+| the spin lift of [0.4.4](../../../0__trunk/0_4_4__operation-at-levels/) (2×2) | I | −I | I |
 | a shear block, a law element at k = 1 on matrices | climb 0 | climb 1 | climb 2 |
 
 The one-number snapshot forgets every coil, the spin lift keeps one bit (odd or even, the half turn), and only a block
@@ -219,7 +219,7 @@ L14).
 ### Question 2, try 8: the operation's own speed limit (H9)
 
 On the second rung the slopes of lifts compose by v₁ ⊕ v₂ = (v₁ + v₂)/(1 + s·v₁v₂)
-([0.4.4](../../../0__trunk/0_4_4__law-at-levels/) D4). With s = 1/c²:
+([0.4.4](../../../0__trunk/0_4_4__operation-at-levels/) D4). With s = 1/c²:
 
 - speeds below c compose to speeds below c (2000 exact pairs);
 - c ⊕ v = c for every v: whatever your speed, light still comes at c. That is "the same for every observer", and it is a

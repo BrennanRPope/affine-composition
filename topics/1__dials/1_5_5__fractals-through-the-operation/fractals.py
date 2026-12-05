@@ -1,4 +1,4 @@
-"""Small helpers for the fractals-through-the-law page (1.5.5).
+"""Small helpers for the fractals-through-the-operation page (1.5.5).
 
 A law element a at dial k acts on x as  a o_k x = a + x + k*a*x = (1 + k*a)*x + a,
 an affine map with slope m = 1 + k*a (the lift) and shift b = a. Every such map fixes the
