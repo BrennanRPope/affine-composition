@@ -139,7 +139,18 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   1 + 3 (2×2 Hermitian values have determinant t² − x² − y² − z² and the operation's wall on them is the light cone;
   [0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md) G3, G4; C47) and quantum's complex amplitudes (C61). The
   derivation also reads axiom 3's "tend to agree" as settling to exact agreement of neighbouring quarter turns (section 5).
-  *Now rests on one reading (Dec 3, 21:23, swapped from round 4's "no tear at the wall"):* for finite cells, the product
+  *Now rests on four rules (Dec 5, 02:51, Brennan: "Swap it", to the swap from "built by the operation itself" to
+  four rules):* **every record is a value the operation acts on, in one set; each record has one zero; meetings group;
+  and meetings lose nothing.** One zero per record (axiom 2 read on a meeting's record) fixes the joint as one record
+  moved by the two cells' placements, the product for cells of numbers, adding with no floor; grouping and losing
+  nothing make each placement the value itself, so the joint is the operation, and the tripling z³/|z|² and
+  conjugation fail; with every record in one set, losing nothing picks the four-product record, since every reading
+  that adds in each cell is a mix of the four products and a·b or a·b̄ alone lose pairs
+  ([4.4.29.32.1.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_3__one-joint-zero/README.md), C120, Lean on any sets and two-part cells). The first two rules read axioms 1 and 2 on
+  records; "meetings group" and "meetings lose nothing" are new readings. **Still flagged**, for those two readings
+  and for records of three or more cells, which are checked by numbers only (eight products of three cells span all
+  eight directions), not in Lean. The old reading below drops.
+  *Before (Dec 3, 21:23 to Dec 5, 02:51, swapped from round 4's "no tear at the wall"):* for finite cells, the product
   follows once **the joint is built from a cell's entries and numbers by the operation itself**, on its dials, with no
   log. Dial 0 adds and dial 1 multiplies after a shift by one, so this is the same as "built by adding and multiplying"
   (Lean, both ways), and then a copy that multiplies and keeps numbers adds, at any degree and cell size (Lean). Round 4's
@@ -154,7 +165,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108;
   [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, which follows from each point's own zero, turn and size both, and a frame's tick is one of them, reading its last two entries (axiom 6, flagged for the tick; axiom 5 folded in Dec 4); two cells combine as a product (axiom 7, flagged). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, which follows from each point's own zero, turn and size both, and a frame's tick is one of them, reading its last two entries (axiom 6, flagged for the tick; axiom 5 folded in Dec 4); two cells combine as a product, which follows from every record being a value with one zero and meetings that group and lose nothing (axiom 7, flagged for the last two and for three or more cells). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
@@ -249,7 +260,7 @@ Values are complex: axioms 1 to 3 with flagged axioms 6 and 7 rule out real, qua
 
 ### 2.10 Two cells combine as the tensor product, partly derived (C108, C111 · checked; the step to adding in Lean)
 
-A core result since Dec 3, 20:40 (Brennan: "That feels like something we need to have as part of our core results"). For finite cells, the product is forced once the joint is built from a cell's entries and numbers by the operation itself (no log); no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading (it replaced "no tear at the wall", which is independent of the operation, on Dec 3, 21:23), and it fails for infinite cells; the step from the reading to adding is in Lean for every finite cell. Page: [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md).
+A core result since Dec 3, 20:40 (Brennan: "That feels like something we need to have as part of our core results"). For finite cells, the product is forced once the joint is built from a cell's entries and numbers by the operation itself (no log); no order between cells follows from local frames, the wall rules out the side-by-side joint, and sync picks the complex half. Partly derived until that reading is derived: it is axiom 7's own reading (it replaced "no tear at the wall", which is independent of the operation, on Dec 3, 21:23), and it fails for infinite cells; the step from the reading to adding is in Lean for every finite cell. Since Dec 5, 02:51 axiom 7 rests on four rules instead (every record a value with one zero, meetings that group and lose nothing; C120), which give the product, and the four-product record, for two cells in Lean. Page: [3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md).
 
 - **Entanglement from flagged axioms 6 and 7** (C98 · checked; the algebra in Lean): any meeting beyond local turns leaves a thread that local turns can't open or close, and a reading that keeps its entry settles the far end and sends nothing; with C95 this replaces axiom 4 (retired Dec 2, 19:36, Brennan: "Retire it"); the algebra is in Lean. Page: 3.3.3.2.
 
@@ -320,6 +331,10 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   Round 6 (Dec 4, 23:00; adopted Dec 5, 02:18, "1. yes"): a turn that can't tell where a cell's zero sits is a
   multiplication, on any set (C119, Lean), so axiom 2's own zero, turn and size both, gives axiom 6 with neither
   reading above. Moves by turn alone let size-dependent turns through. What stays open is the tick part (section 1).
+  Axiom 7, round 7 (Dec 5, 02:30 to 02:43; adopted 02:51, "Swap it"): one zero per record, meetings that group and
+  lose nothing, and every record a value in one set give the product and the four-product record (C120, Lean for two
+  cells), replacing "built by the operation itself". What stays open is why meetings group and lose nothing, and three
+  or more cells in Lean (section 1).
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
   or the sync pull of local clocks (4.4.29.18).

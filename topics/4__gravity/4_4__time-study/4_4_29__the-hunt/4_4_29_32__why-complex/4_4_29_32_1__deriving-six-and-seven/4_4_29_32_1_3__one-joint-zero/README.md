@@ -6,6 +6,8 @@
 > best to advance all projects". Earlier, on what the axioms should ask (Dec 3, 21:19): "we wanna have assumptions that
 > require less".
 
+**Adopted (Dec 5, 02:51, Brennan: "Swap it"): axiom 7 now rests on these four rules.**
+
 **Result. Yes, given one reading of axiom 1: every record, of any size, is a value in one set with the one
 operation on it. If the pair has one zero, so that moving either cell's zero by a value moves the whole joint record by
 that value, the joint is fixed by one record and the two cells' placements (Lean, on any sets). For cells of numbers

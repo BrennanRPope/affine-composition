@@ -15,6 +15,28 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-05 02:55 · axiom 7 now rests on four rules
+
+- **What changed:** axiom 7's note (two cells combine as a product) no longer rests on "the joint is built from a
+  cell's entries and numbers by the operation itself". It rests on four rules: every record is a value the operation
+  acts on, in one set; each record has one zero; meetings group; meetings lose nothing. The rule itself is unchanged.
+  The flag stays, for the last two rules and for records of three or more cells.
+- **Why:** Brennan, Dec 5, 2026, 02:51, in the main chat: "Swap it", to "So the swap now takes axiom 7 from "built by
+  the operation itself" to four rules: every record is a value under the operation, each record has one zero, meetings
+  group, and meetings lose nothing. Should I make that swap, with a change log entry?" Behind it, his Dec 3 wish: "we
+  wanna have assumptions that require less".
+- **Fixed:** one zero per record gives the product for cells of numbers with no floor; grouping and losing nothing make
+  the placement the value itself, so the joint is the operation, ruling out the tripling z³/|z|² and conjugation; with
+  every record in one set, losing nothing picks the four-product record (C120, Lean `OneJointZero`, 23 theorems). The
+  old reading's needs (no log, the flat dial besides a curved one, failing for infinite cells) no longer carry the
+  axiom; the first two rules are axioms 1 and 2 read on records.
+- **Broke or put at risk:** "meetings group" and "meetings lose nothing" are new readings, not derived; if a meeting's
+  record could keep two zeros or lose information, the derivation falls. Records of three or more cells are checked
+  by numbers only. C108 and C111 (the old route) are kept as history; section 2.10 still cites them.
+- **Pages and claims:** AXIOMS.md (axiom 7 entry, assumptions line, section 2.10, section 4), docs/axioms picture
+  (axiom 7's box), 4.4.29.32.1.3, LEADS, INDEX; C120, C108, C111.
+- **Commit:** the push that adds this entry.
+
 ### 2026-12-05 02:40 · two corollaries placed under Sets: the overlap dial and measured infinite unions
 
 - **Why:** Brennan, via the main chat (Dec 4, 8:17 PM CT): "please do your best to advance all projects"; the
