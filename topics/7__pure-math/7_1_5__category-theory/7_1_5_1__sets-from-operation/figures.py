@@ -194,8 +194,74 @@ def fig_division_infinite():
     fig.savefig("figures/sf3_division_infinite.png", dpi=130)
 
 
+def op(k, a, b):
+    return a + b + k * a * b
+
+
+def fig_overlap_measure():
+    from fractions import Fraction as Fr
+    fig, axs = plt.subplots(1, 3, figsize=(14, 4.8), gridspec_kw={"width_ratios": [1.5, 1, 1.1]})
+    # 10. the overlap dial: |A| = 4, |B| = 6 in a universe of 8, overlap 2, 3 or 4
+    ax = axs[0]
+    N, a, b = 8, 4, 6
+    cases = [(range(0, 4), range(2, 8), "as far apart as N allows"),
+             (range(0, 4), range(1, 7), "independent"),
+             (range(0, 4), range(0, 6), "nested")]
+    for r, (A, B, name) in enumerate(cases):
+        y0 = 7.5 - 3.4 * r
+        c = len(set(A) & set(B))
+        for x in range(N):
+            inA, inB = x in A, x in B
+            cell(ax, x, y0 + 1, BLUE if inA else "#f2f2f2", ec="#999999")
+            cell(ax, x, y0, ORANGE if inB else "#f2f2f2", ec="#999999")
+            if inA and inB:
+                ax.add_patch(Rectangle((x, y0), 1, 2, fill=False, ec=GREEN, lw=2.5))
+        k = Fr(-c, a * b)
+        wall = Fr(a * b, c)
+        ax.text(N + .4, y0 + 1.55, f"{name}: overlap {c}", fontsize=9, va="center")
+        ax.text(N + .4, y0 + .55, f"dial k = {k}, wall = {wall}", fontsize=9, va="center")
+        ax.text(N + .4, y0 - .4, f"|A ∪ B| = 4 ∘ 6 = {op(k, a, b)}", fontsize=9, va="center")
+    ax.text(-.2, 9.9, "A (blue, 4) and B (orange, 6) in a universe of 8; green = shared", fontsize=9)
+    ax.set_xlim(-.5, 17)
+    ax.set_ylim(0, 10.5)
+    tidy(ax, "10. Every union is the operation at the overlap dial")
+    # 11. three-way miss
+    ax = axs[1]
+    pts = {0: (1.5, 1.5), 1: (0, 3), 2: (3, 3), 3: (1.5, -0.2)}
+    for i, (x, y) in pts.items():
+        ax.add_patch(Rectangle((x, y), 1, 1, fc="#f2f2f2", ec="#555555"))
+        ax.text(x + .5, y + .5, str(i), ha="center", va="center", fontsize=11)
+    for j, col in zip((1, 2, 3), (BLUE, ORANGE, GREEN)):
+        (x0, y0), (x1, y1) = pts[0], pts[j]
+        ax.plot([x0 + .5, x1 + .5], [y0 + .5, y1 + .5], color=col, lw=6, alpha=.45, solid_capstyle="round")
+    ax.text(2, -1.3, "{0,1}, {0,2}, {0,3}: each pair shares one point,\nso each pair sits at dial −1/4",
+            ha="center", fontsize=9)
+    ax.text(2, -2.9, "union: 4 points\nchained at −1/4: (2 ∘ 2) ∘ 2 = 7/2", ha="center", fontsize=9, color=RED)
+    ax.set_xlim(-1, 5)
+    ax.set_ylim(-3.6, 4.6)
+    tidy(ax, "11. Miss: one dial can't chain three sets")
+    # 12. measured, the dial comes back
+    ax = axs[2]
+    p, q = .4, .3
+    ax.add_patch(Rectangle((0, 0), 1, 1, fc="#f2f2f2", ec="#555555"))
+    ax.add_patch(Rectangle((0, 0), p, 1, fc=BLUE, alpha=.55, ec="none"))
+    ax.add_patch(Rectangle((0, 0), 1, q, fc=ORANGE, alpha=.55, ec="none"))
+    ax.text(p / 2, .7, f"A: area {p}", ha="center", fontsize=9, rotation=90)
+    ax.text(.72, q / 2, f"B: area {q}", ha="center", va="center", fontsize=9)
+    ax.text(.5, -.13, f"area of A ∪ B = {p} ∘ {q} at dial −1 = {op(-1, p, q):.2f}",
+            ha="center", fontsize=9)
+    ax.text(.5, -.25, "counted, both sets are infinite and a ∘ b = max(a, b);\nmeasured, the dial is back",
+            ha="center", fontsize=9, va="top")
+    ax.set_xlim(-.05, 1.05)
+    ax.set_ylim(-.45, 1.05)
+    tidy(ax, "12. Infinite sets: measure them and the dial returns")
+    fig.tight_layout()
+    fig.savefig("figures/sf4_overlap_measure.png", dpi=130)
+
+
 if __name__ == "__main__":
     fig_finite()
     fig_universe()
     fig_division_infinite()
-    print("wrote figures/sf1_finite.png, sf2_universe.png, sf3_division_infinite.png")
+    fig_overlap_measure()
+    print("wrote figures/sf1_finite.png, sf2_universe.png, sf3_division_infinite.png, sf4_overlap_measure.png")

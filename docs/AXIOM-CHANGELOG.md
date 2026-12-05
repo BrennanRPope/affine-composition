@@ -15,6 +15,23 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-05 02:40 · two corollaries placed under Sets: the overlap dial and measured infinite unions
+
+- **Why:** Brennan, via the main chat (Dec 4, 8:17 PM CT): "please do your best to advance all projects"; the
+  coordinator asked this thread to close set theory's two open gaps (freely overlapping unions, infinite sets) and
+  place any result as a corollary under the Sets heading. He had already left core-versus-corollary placement to
+  Claude (Dec 4, 21:31, by voice: "I'm actually fine with you just managing it").
+- **Fixed:** every union of two finite sets is the operation at its overlap dial k = −|A ∩ B|/(ab)
+  (`SetsFromOperation.card_union_overlap`), with disjoint at 0, nested at −1/b (the bigger set is the wall) and
+  Fréchet's window (`overlapDial_disjoint`, `overlapDial_nested`, `overlap_window`); infinite sets, measured instead
+  of counted, unite at the universe's dial −1/N (`measure_union_indep`). Both in the Mathlib build.
+- **Broke or put at risk:** none known yet. Kept as bounds: one dial cannot chain three freely overlapping sets
+  (`three_way_miss`), and counted infinite sets still lose the dial (`op_infinite`). No axiom and no core result
+  changed; C117 and C118 stand as they were.
+- **Pages and claims:** AXIOMS.md (section 2.4, two corollary bullets), 7.1.5.1 (rounds 8 and 9, picture 10 to 12).
+  No claim rows.
+- **Commit:** the push that adds this entry.
+
 ### 2026-12-04 22:50 · axiom 5 folded into axiom 6
 
 - **What changed:** axiom 5 (the log reads its last x entries) is no longer its own axiom. Axiom 6 (turns at a cell
