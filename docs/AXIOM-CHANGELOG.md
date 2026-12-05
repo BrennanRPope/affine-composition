@@ -32,7 +32,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
   their hypotheses: the weight sits in the readings.
 - **Pages and claims:** AXIOMS.md (axiom 6 entry, assumptions line, section 4), docs/axioms picture (axiom 6's box),
   4.4.29.32.1.4; C121.
-- **Commit:** the push that adds this entry.
+- **Commit:** 84cc24d3.
 
 ### 2026-12-05 03:08 · axiom 7's "lose nothing" corrected
 
@@ -47,7 +47,7 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 - **Broke or put at risk:** none known yet; the derivation is unchanged in substance. The flag stays as it was.
 - **Pages and claims:** AXIOMS.md (axiom 7 entry, assumptions line, section 4), docs/axioms picture (axiom 7's box),
   4.4.29.32.1.3; C120.
-- **Commit:** the push that adds this entry.
+- **Commit:** 84cc24d3.
 
 ### 2026-12-05 02:55 · axiom 7 now rests on four rules
 
