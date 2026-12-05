@@ -15,6 +15,40 @@ write "none known yet" rather than leaving one out. Times are UTC. Anything not 
 
 ---
 
+### 2026-12-05 03:10 · axiom 6's tick part rests on "a pull is a meeting"
+
+- **What changed:** the tick part of axiom 6 (a frame's tick is one of its turns), its one flagged part, no longer
+  rests on "a frame's last two entries are one two-part value". It rests on one reading: a pull on a cell is that cell
+  meeting its neighbours. The rule is unchanged and the flag stays, now on that reading.
+- **Why:** Brennan, Dec 5, 2026, 03:06, in this thread: "Both", answering "Is it 1, 2 or both?" where 2 was "Add the
+  pull reading: "a pull is a meeting with the neighbours" would become axiom 6's assumption." The coordinator had
+  advised holding off, since it is one more reading; Brennan chose to add it.
+- **Fixed:** axiom 2's own zero on a frame's last two entries and its rest gives the no-pull tick as the dual turn on
+  (step, now), so the two-part value is supplied; a pull that is a meeting is a whole-number mix of the steps to the
+  neighbours, so linear, and each wave's tick is a turn (C121, Lean `OwnZeroTick`). Ties axiom 6's last gap to axiom 7.
+- **Broke or put at risk:** it is a new reading, not derived. A cubic pull keeps own zero, losing nothing and the
+  light-speed wall, and is ruled out only by this reading. Built pulls come in whole strengths only, so slower waves
+  are unexplained (averaging over grains untested). A review (Fable, Dec 5) found the Lean lemmas here mostly restate
+  their hypotheses: the weight sits in the readings.
+- **Pages and claims:** AXIOMS.md (axiom 6 entry, assumptions line, section 4), docs/axioms picture (axiom 6's box),
+  4.4.29.32.1.4; C121.
+- **Commit:** the push that adds this entry.
+
+### 2026-12-05 03:08 · axiom 7's "lose nothing" corrected
+
+- **What changed:** in axiom 7's note, "meetings lose nothing" now means each cell's placement keeps its value. The
+  four-product record is picked because every adding record can be read off it, not because it keeps the pair.
+- **Why:** Brennan, Dec 5, 2026, 03:06: "Both", answering "Is it 1, 2 or both?" where 1 was "Correct axiom 7's note:
+  "lose nothing" would mean each placement keeps everything." A review (Fable, Dec 5, commit 27522a9) found the word
+  used in two senses and that four a b = four (−a) (−b).
+- **Fixed:** the note no longer claims something false. No record that adds in each cell can tell (a, b) from
+  (−a, −b) (`OneJointZero.four_flip`, `adding_flip`, Lean), so the pair itself can't be kept; the placement sense is the
+  one round 2 used and the one that holds.
+- **Broke or put at risk:** none known yet; the derivation is unchanged in substance. The flag stays as it was.
+- **Pages and claims:** AXIOMS.md (axiom 7 entry, assumptions line, section 4), docs/axioms picture (axiom 7's box),
+  4.4.29.32.1.3; C120.
+- **Commit:** the push that adds this entry.
+
 ### 2026-12-05 02:55 · axiom 7 now rests on four rules
 
 - **What changed:** axiom 7's note (two cells combine as a product) no longer rests on "the joint is built from a

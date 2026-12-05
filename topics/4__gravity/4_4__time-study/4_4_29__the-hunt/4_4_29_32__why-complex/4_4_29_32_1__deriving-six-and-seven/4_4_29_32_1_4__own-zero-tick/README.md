@@ -6,6 +6,8 @@
 > your best to advance all projects". Earlier (Dec 3, 20:53): "if we've identified something as central and not proven,
 > I think we can just keep working on it until we run into an answer."
 
+**Adopted (Dec 5, 03:06, Brennan: "Both"): axiom 6's tick part now rests on "a pull is a meeting with the neighbours".**
+
 **Result (round 2). A pull is linear once it is a meeting: a pull built from a cell's displacements to its neighbours
 by the operation, its undo and its zero is a whole-number mix of them on dial 0, and a product of their powers on the
 lift on any dial, so it is linear (Lean) and the cubic isn't built. Keeping information and the light-speed wall don't
@@ -106,8 +108,7 @@ own zero builds the displacement as the one thing a tick may read, and meetings 
 
 The one new reading is that **a pull is a meeting of a cell with its neighbours**. Nothing forces that: a cubic pull
 keeps every rule tried here except it. It is the natural reading once axiom 7 says cells combine only by meeting, so
-axiom 6's tick flag could move from "the last two entries are one two-part value" to that reading; the change to
-[AXIOMS.md](../../../../../../../docs/AXIOMS.md) waits for Brennan.
+Brennan moved axiom 6's tick flag to that reading (Dec 5, 03:06, "Both"; [AXIOMS.md](../../../../../../../docs/AXIOMS.md), [change log](../../../../../../../docs/AXIOM-CHANGELOG.md)).
 
 ## Assumptions
 

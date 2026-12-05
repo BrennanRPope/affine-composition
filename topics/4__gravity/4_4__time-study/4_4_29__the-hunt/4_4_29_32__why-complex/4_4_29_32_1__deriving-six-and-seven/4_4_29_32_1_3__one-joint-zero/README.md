@@ -119,6 +119,11 @@ own zero with no such reading. Can the same move carry axiom 7?
    tensor product, C105's record, and a·b and a·b̄ together carry the same as the four (the table is invertible). C105
    reached them from each cell's own turning direction; here keeping information reaches them too. Checked: the
    eight products of three cells span all eight directions, and a·b·c loses (i, i, −1) against (1, 1, 1).
+   *Correction (Dec 5, after a review):* "keep it all" overstated this. The four can't tell both cells from both
+   flipped, (a, b) against (−a, −b) (`four_flip`), and no reading that scales in each cell can (`adding_flip`). So a
+   meeting's record can't keep the pair itself; what the four keep is everything any adding reading can tell, and
+   every other such record can be read off them. That is the sense in which they are picked. "Keeping information"
+   in step 10 means the placement of each cell keeps its value, a different sense, and the one that holds.
 16. **What carries it now.** One reading: every record is a value in one set with the one operation on it (axiom 1
    on records), alongside axiom 2's own zero for a record, meetings grouping and meetings keeping information. Step 15
    is the textbook universal property of the tensor product, proved here for two-part cells over the integers; larger
@@ -129,7 +134,7 @@ own zero with no such reading. Can the same move carry axiom 7?
 Axiom 7's floor ("built by the operation itself") can be swapped for things already near the axioms: axiom 1's one
 operation acting on every record, axiom 2's own zero applied to a meeting's record (one zero for the pair), the
 operation's grouping applied to meetings, and a meeting keeping information (the theme of the whole project). Together
-they give the joint as the operation, and the four-product record as the one that keeps everything. Axiom 7 stays
+they give the joint as the operation, and the four-product record as the one every other adding record can be read from (not one that keeps the pair: flipping both cells gives the same record). Axiom 7 stays
 flagged; no axiom has changed.
 
 ## Assumptions

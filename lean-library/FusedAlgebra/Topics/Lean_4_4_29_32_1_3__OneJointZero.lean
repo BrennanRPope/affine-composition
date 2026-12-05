@@ -28,7 +28,9 @@
   F. Round 3: `bilinear_factors`: every reading of two two-entry cells that adds and scales in each cell is a fixed mix
      of the four products, so the four-product record keeps all such readings can tell. `shared_is_mix`,
      `conj_is_mix`, `shared_loses`, `conj_loses`, `four_keeps_witnesses`: the one-turn products a·b and a·b̄ are mixes
-     that lose information, and the four don't.
+     that lose information, and the four don't lose any pair those two lose. Correction (Dec 5): `four_flip`,
+     `adding_flip`: the four can't tell both cells from both flipped, and no reading that scales in each cell can, so
+     a meeting's record can't keep the pair; it keeps everything any such reading can tell.
 -/
 namespace OneJointZero
 
@@ -225,5 +227,19 @@ theorem conj_loses : gm (0, 1) (conj (0, 1)) = gm (1, 0) (conj (1, 0)) := by dec
 /-- The four products tell all three pairs apart. -/
 theorem four_keeps_witnesses :
     four (0, 1) (0, -1) ≠ four (1, 0) (1, 0) ∧ four (0, 1) (0, 1) ≠ four (1, 0) (1, 0) := by decide
+
+/-- Correction (Dec 5): the four products don't keep the pair. Flipping both cells' signs gives the same record. -/
+theorem four_flip (a b : Int × Int) : four (-a.1, -a.2) (-b.1, -b.2) = four a b := by
+  simp only [four, Prod.mk.injEq]; refine ⟨?_, ?_, ?_, ?_⟩ <;> grind
+
+/-- And no reading that scales in each cell can do better: every one gives both flipped cells the same value. -/
+theorem adding_flip (J : Int × Int → Int × Int → Int)
+    (sclL : ∀ t a b, J (t * a.1, t * a.2) b = t * J a b)
+    (sclR : ∀ t a b, J a (t * b.1, t * b.2) = t * J a b) (a b : Int × Int) :
+    J (-a.1, -a.2) (-b.1, -b.2) = J a b := by
+  have h1 := sclL (-1) a (-b.1, -b.2)
+  have h2 := sclR (-1) a b
+  simp only [Int.neg_one_mul] at h1 h2
+  rw [h1, h2]; grind
 end Records
 end OneJointZero

@@ -111,9 +111,16 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   out for free. The two old readings (a turn is built by the operation; a turn can be undone) drop. The condition: the
   zero must move by a size as well as a turn, which reads axiom 2's own rulers as a cell's own unit of size; if the
   zero could move only by a turn, turns whose rate depends on a value's size (the Kerr type) and conjugation would get
-  through (Lean). **Still flagged**, for the tick part only: that a frame's tick is one of these turns (below) rests on
-  reading a frame's last two entries as one two-part value, which nothing derives yet. Given that reading, the same
-  theorem makes the tick a multiplication.
+  through (Lean). **Still flagged**, for the tick part only, which now rests on one reading (Dec 5, 03:06, Brennan:
+  "Both", to adding "a pull is a meeting with the neighbours" as axiom 6's assumption): **a pull on a cell is that
+  cell meeting its neighbours.** Axiom 2's own zero, read on a frame's last two entries and on its rest, makes the tick
+  see only the step between them, built by the operation, and with no pull the tick is the dual turn 1 + ε on
+  (step, now); a pull that is a meeting is built from the steps to the neighbours by the operation, so it is a
+  whole-number mix of them on dial 0 and a multiplication on the lift on any dial, and each wave's tick is a turn,
+  circular for a pull and hyperbolic for a push ([4.4.29.32.1.4](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/README.md), C121, Lean). Losing nothing and the light-speed
+  wall don't give this: a cubic pull passes both. Built pulls come in whole strengths, and at strength 1 a wave rides
+  the wall exactly. The reading replaces "a frame's last two entries are one two-part value", which own zero now
+  supplies.
   *Before (Dec 4, 03:19 to Dec 5, 02:18):* it rested on axiom 7's reading plus undoing, Brennan choosing the weaker
   assumption ("we wanna have assumptions that require less"): **a turn can be undone: another turn built by the
   operation returns every value to itself. Values don't wrap round.** With axiom 7's reading this gave axiom 6 (degrees
@@ -141,11 +148,13 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   derivation also reads axiom 3's "tend to agree" as settling to exact agreement of neighbouring quarter turns (section 5).
   *Now rests on four rules (Dec 5, 02:51, Brennan: "Swap it", to the swap from "built by the operation itself" to
   four rules):* **every record is a value the operation acts on, in one set; each record has one zero; meetings group;
-  and meetings lose nothing.** One zero per record (axiom 2 read on a meeting's record) fixes the joint as one record
+  and meetings lose nothing, meaning each cell's placement keeps its value.** One zero per record (axiom 2 read on a meeting's record) fixes the joint as one record
   moved by the two cells' placements, the product for cells of numbers, adding with no floor; grouping and losing
   nothing make each placement the value itself, so the joint is the operation, and the tripling z³/|z|² and
-  conjugation fail; with every record in one set, losing nothing picks the four-product record, since every reading
-  that adds in each cell is a mix of the four products and a·b or a·b̄ alone lose pairs
+  conjugation fail; with every record in one set, the four-product record is picked because every reading that adds
+  in each cell is a mix of the four products, so every other record can be read off it, while a·b or a·b̄ alone lose
+  pairs. *Corrected Dec 5, 03:06 (Brennan: "Both"):* "lose nothing" doesn't mean the record keeps the pair; no record
+  that adds in each cell can, since (a, b) and (−a, −b) give the same one (`OneJointZero.four_flip`, `adding_flip`)
   ([4.4.29.32.1.3](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_3__one-joint-zero/README.md), C120, Lean on any sets and two-part cells). The first two rules read axioms 1 and 2 on
   records; "meetings group" and "meetings lose nothing" are new readings. **Still flagged**, for those two readings
   and for records of three or more cells, which are checked by numbers only (eight products of three cells span all
@@ -165,7 +174,7 @@ The element a on dial k is the line y = mx + b with m = 1 + k·a and b = a (C05)
   ([3.3.3.3](../topics/3__quantum/3_3_3__entanglement/3_3_3_3__product-forced/README.md), C108;
   [4.4.29.32.1](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/README.md)).
 - **Assumptions:** k is a number (the dial). Values a, b can be any of the levels below. Each point has its own clock,
-  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, which follows from each point's own zero, turn and size both, and a frame's tick is one of them, reading its last two entries (axiom 6, flagged for the tick; axiom 5 folded in Dec 4); two cells combine as a product, which follows from every record being a value with one zero and meetings that group and lose nothing (axiom 7, flagged for the last two and for three or more cells). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
+  and its own rulers, synced as one frame; frames tend to agree with their neighbours; turns at a cell are multiplications by its values, which follows from each point's own zero, turn and size both, and a frame's tick is one of them, reading its last two entries (axiom 6, flagged for the tick, which rests on a pull being a meeting with the neighbours; axiom 5 folded in Dec 4); two cells combine as a product, which follows from every record being a value with one zero and meetings that group and whose placements keep each value (axiom 7, flagged for the last two and for three or more cells). Complex values and the number of dimensions follow (C82). Nothing else is assumed: no length unit, no time direction, no
   shared clock.
 - **Levels it runs on, unchanged** ([0.4.4](../topics/0__trunk/0_4_4__law-at-levels/README.md), C23): real numbers,
   complex numbers, **quaternions**, matrices and tensors. On quaternions and matrices order matters, by exactly
@@ -331,9 +340,13 @@ where it broke; claims carry the same flag in the claims table's `forced-fit` co
   Round 6 (Dec 4, 23:00; adopted Dec 5, 02:18, "1. yes"): a turn that can't tell where a cell's zero sits is a
   multiplication, on any set (C119, Lean), so axiom 2's own zero, turn and size both, gives axiom 6 with neither
   reading above. Moves by turn alone let size-dependent turns through. What stays open is the tick part (section 1).
+  Round 7 on the tick (Dec 5, 02:45 to 03:00; adopted 03:06, "Both"): own zero on a frame's record and rest gives the
+  no-pull tick as the dual turn; a pull that is a meeting is linear (C121, Lean). What stays open is why a pull is a
+  meeting; a cubic pull keeps every other rule tried.
   Axiom 7, round 7 (Dec 5, 02:30 to 02:43; adopted 02:51, "Swap it"): one zero per record, meetings that group and
   lose nothing, and every record a value in one set give the product and the four-product record (C120, Lean for two
-  cells), replacing "built by the operation itself". What stays open is why meetings group and lose nothing, and three
+  cells), replacing "built by the operation itself". "Lose nothing" means each placement keeps its value (corrected
+  Dec 5, 03:06: no adding record keeps the pair itself). What stays open is why meetings group and lose nothing, and three
   or more cells in Lean (section 1).
 - **The sizes ħ and G.** The log's cell fixes only cell/tick = c (C53).
 - **Newton's static pull** in 4.2.4's frame dragging. *Might come from:* the slack test's width field (4.4.29.16),
