@@ -8,6 +8,8 @@
 4. Round 2, grouping: the joint J_n(a, b) = rho_n(a)·rho_n(b) groups (J(J(a,b),c) = J(a,J(b,c))) only for n = 1, and
    rho_n is idempotent only for n = 1. Keeping information is needed too: on a grain of 12 turns, the map that keeps
    each turn's 2-power part is idempotent, multiplies and keeps -1 and i, but loses information and doesn't add.
+5. Round 3, records with more parts: the four products of two complex cells span all 4 directions and the eight of
+   three span all 8 (no fixed mix is lost), while the one-turn products a·b and a·b̄ and the triple a·b·c lose pairs.
 """
 import cmath
 import itertools
@@ -88,5 +90,24 @@ check("grain 12: it loses information (third turns go to zero)", proj(4) == 0 an
 z = lambda k: cmath.exp(2j * cmath.pi * k / N)
 check("grain 12: it doesn't add: place(w)+place(w^2) != place(w+w^2)",
       abs(z(proj(4)) + z(proj(8)) - z(proj(6))) > 1e-9)
+
+# 5. records with more parts
+import numpy as np
+rng = np.random.default_rng(2)
+def prods(*cells):
+    out = np.array([1.0])
+    for c in cells:
+        out = np.kron(out, np.array([c.real, c.imag]))
+    return out
+rows2 = np.array([prods(complex(*rng.normal(size=2)), complex(*rng.normal(size=2))) for _ in range(20)])
+rows3 = np.array([prods(*[complex(*rng.normal(size=2)) for _ in range(3)]) for _ in range(40)])
+check("four products of two cells span 4 directions", np.linalg.matrix_rank(rows2) == 4)
+check("eight products of three cells span 8 directions", np.linalg.matrix_rank(rows3) == 8)
+check("a*b can't tell (i,-i) from (1,1); the four can",
+      1j * -1j == 1 * 1 and not np.allclose(prods(1j, -1j), prods(1, 1)))
+check("a*conj(b) can't tell (i,i) from (1,1); the four can",
+      1j * (1j).conjugate() == 1 and not np.allclose(prods(1j, 1j), prods(1, 1)))
+check("a*b*c can't tell (i,i,-1) from (1,1,1); the eight can",
+      1j * 1j * -1 == 1 and not np.allclose(prods(1j, 1j, -1), prods(1, 1, 1)))
 
 print("ALL PASS" if ok else "SOME FAILED")

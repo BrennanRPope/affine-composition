@@ -25,6 +25,10 @@
      a with b-then-c) makes the placement idempotent, and keeping information then makes it the value itself, so the
      joint is the operation. `triple_not_idem`, `conj_not_idem`: the tripling placement and conjugation both fail
      grouping.
+  F. Round 3: `bilinear_factors`: every reading of two two-entry cells that adds and scales in each cell is a fixed mix
+     of the four products, so the four-product record keeps all such readings can tell. `shared_is_mix`,
+     `conj_is_mix`, `shared_loses`, `conj_loses`, `four_keeps_witnesses`: the one-turn products a·b and a·b̄ are mixes
+     that lose information, and the four don't.
 -/
 namespace OneJointZero
 
@@ -167,4 +171,59 @@ def conj (z : Int × Int) : Int × Int := (z.1, -z.2)
 /-- Nor is conjugation: placing twice gives i back, placing once gives −i. -/
 theorem conj_not_idem : conj (conj (0, 1)) ≠ conj (0, 1) := by decide
 end Grouping
+
+/-! ## F. Round 3: records with more parts
+
+Put every record in one set, with the cells' values as one-cell records; rounds 1 and 2 then make the joining the set's
+own operation, which adds in each cell. Which set? For two complex cells, `four` is the record of the four real
+products. Every reading of a pair that adds and scales in each cell is a fixed mix of the four (`bilinear_factors`),
+so the four keep all such a reading can tell. The shared-turn product a·b and the conjugate product a·b̄ are such mixes
+(`shared_is_mix`, `conj_is_mix`), and both lose information (`shared_loses`, `conj_loses`) where the four don't
+(`four_keeps_witnesses`). -/
+section Records
+def four (a b : Int × Int) : Int × Int × Int × Int := (a.1 * b.1, a.1 * b.2, a.2 * b.1, a.2 * b.2)
+
+/-- Any reading of a pair of two-entry cells that adds and scales in each cell is a fixed mix of the four products. -/
+theorem bilinear_factors (J : Int × Int → Int × Int → Int)
+    (addL : ∀ a a' b, J (a.1 + a'.1, a.2 + a'.2) b = J a b + J a' b)
+    (addR : ∀ a b b', J a (b.1 + b'.1, b.2 + b'.2) = J a b + J a b')
+    (sclL : ∀ t a b, J (t * a.1, t * a.2) b = t * J a b)
+    (sclR : ∀ t a b, J a (t * b.1, t * b.2) = t * J a b) (a b : Int × Int) :
+    J a b = (four a b).1 * J (1, 0) (1, 0) + (four a b).2.1 * J (1, 0) (0, 1)
+      + (four a b).2.2.1 * J (0, 1) (1, 0) + (four a b).2.2.2 * J (0, 1) (0, 1) := by
+  have ha : a = (a.1 * 1 + a.2 * 0, a.1 * 0 + a.2 * 1) := by
+    simp only [Int.mul_one, Int.mul_zero, Int.add_zero, Int.zero_add]
+  have hb : b = (b.1 * 1 + b.2 * 0, b.1 * 0 + b.2 * 1) := by
+    simp only [Int.mul_one, Int.mul_zero, Int.add_zero, Int.zero_add]
+  have splitL : ∀ y, J a y = a.1 * J (1, 0) y + a.2 * J (0, 1) y := by
+    intro y
+    rw [ha, addL (a.1 * 1, a.1 * 0) (a.2 * 0, a.2 * 1) y, sclL a.1 (1, 0) y, sclL a.2 (0, 1) y]
+    simp only [Int.mul_one, Int.mul_zero, Int.add_zero, Int.zero_add]
+  have splitR : ∀ x, J x b = b.1 * J x (1, 0) + b.2 * J x (0, 1) := by
+    intro x
+    rw [hb, addR x (b.1 * 1, b.1 * 0) (b.2 * 0, b.2 * 1), sclR b.1 x (1, 0), sclR b.2 x (0, 1)]
+    simp only [Int.mul_one, Int.mul_zero, Int.add_zero, Int.zero_add]
+  rw [splitL, splitR, splitR]
+  simp only [four]
+  grind
+
+/-- The shared-turn product (both cells using one quarter turn) is a mix of the four. -/
+theorem shared_is_mix (a b : Int × Int) :
+    gm a b = ((four a b).1 - (four a b).2.2.2, (four a b).2.1 + (four a b).2.2.1) := by
+  simp only [gm, four]
+
+/-- So is the conjugate product a·b̄. -/
+theorem conj_is_mix (a b : Int × Int) :
+    gm a (conj b) = ((four a b).1 + (four a b).2.2.2, (four a b).2.2.1 - (four a b).2.1) := by
+  simp only [gm, conj, four, Prod.mk.injEq]
+  constructor <;> grind
+
+/-- The shared-turn product can't tell (i, −i) from (1, 1). -/
+theorem shared_loses : gm (0, 1) (0, -1) = gm (1, 0) (1, 0) := by decide
+/-- The conjugate product can't tell (i, i) from (1, 1). -/
+theorem conj_loses : gm (0, 1) (conj (0, 1)) = gm (1, 0) (conj (1, 0)) := by decide
+/-- The four products tell all three pairs apart. -/
+theorem four_keeps_witnesses :
+    four (0, 1) (0, -1) ≠ four (1, 0) (1, 0) ∧ four (0, 1) (0, 1) ≠ four (1, 0) (1, 0) := by decide
+end Records
 end OneJointZero

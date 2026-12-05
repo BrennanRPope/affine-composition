@@ -6,15 +6,15 @@
 > best to advance all projects". Earlier, on what the axioms should ask (Dec 3, 21:19): "we wanna have assumptions that
 > require less".
 
-**Result. Yes, with one model choice left. If the pair has one zero, so that moving either cell's zero by a value moves
-the whole joint record by that value, the joint is fixed by one record and the two cells' placements (Lean, on any
-sets). For cells whose values are numbers that is the product a·b, adding in each cell with nothing assumed about how
-it is built. For complex cells round 1 left one gap: a placement that triples each turn multiplies, keeps every real
-number and size, and doesn't add. Round 2 closes it: meetings must group (meet a with b and then c, or a with b-then-c,
-and get the same record), and a meeting keeps information. Together these force the placement to be the value itself,
-so the joint is the operation (Lean). Tripling and conjugation both fail grouping. The model choice: the record is a
-value of the same kind as a cell's, with one placement for both slots. Records with more entries (C105's four products)
-need the same placement at every level, checked only. The tick idea was circular and is kept as a miss.**
+**Result. Yes, given one reading of axiom 1: every record, of any size, is a value in one set with the one
+operation on it. If the pair has one zero, so that moving either cell's zero by a value moves the whole joint record by
+that value, the joint is fixed by one record and the two cells' placements (Lean, on any sets). For cells of numbers
+that is the product a·b. Round 1 left a gap for complex cells: a placement that triples each turn passes everything
+but adding. Round 2 closes it: meetings group and keep information, so the placement is the value itself and the joint
+is the operation (Lean). Round 3 handles records with more parts: with all records in one set, rounds 1 and 2 apply to
+it directly, and keeping information picks the set. Every reading of two complex cells that adds in each cell is a
+fixed mix of the four real products (Lean), so the four-product record (C105's) keeps all such readings can tell,
+while the one-turn products a·b and a·b̄ each lose pairs (Lean). The tick idea was circular and is kept as a miss.**
 
 ![Three panels: the product's record, the pair's two zeros, and a tripling placement](figures/one_joint_zero.png)
 
@@ -29,6 +29,12 @@ of 1 and i (purple).*
 *Round 2. The same turns met in two orders. Meeting a with (b then c) places a's turn once (dots); meeting (a with b)
 and then c places it twice (rings), when b and c are left untouched. Placing once (left) lands each ring beside its dot
 on the same ray. Tripling (middle) and conjugating (right) send them apart, so neither groups.*
+
+![A mixing table and bars for three pairs](figures/records.png)
+
+*Round 3. Left: each one-turn product is a fixed mix of the four real products x₁y₁, x₁y₂, x₂y₁, x₂y₂. Right: three
+pairs read by the four products (left of the dashed line) and by the one-turn products (right). The four tell all three
+pairs apart; a·b can't tell (i, −i) from (1, 1), and a·b̄ can't tell (i, i) from (1, 1).*
 
 ## The question
 
@@ -94,13 +100,35 @@ own zero with no such reading. Can the same move carry axiom 7?
    rule at every level: if a cell's turn is placed n times into a pair and the pair's n times into a triple, grouping
    asks n·n = n, so n = 1. That step is argued, not in Lean.
 
+**Round 3 (Dec 5): records with more parts.**
+
+13. **The level step dissolves.** Round 2 needed the record to be a value of the same kind as a cell's, and records of
+   two complex cells have four parts. Instead of asking for one placement rule at every level, put every record, of any
+   size, in one set, with a cell's value as a one-cell record and the empty record as the zero. That is axiom 1 read
+   on records: one operation for everything. Then rounds 1 and 2 apply to that set as it stands: the joining is the
+   set's own operation, and it adds in each cell wherever the operation adds.
+14. **Which set? Keeping information picks it.** Several sets fit. If both cells share one quarter turn, the record is
+   the complex product a·b; with one turn reversed, a·b̄. Both add in each cell and have one zero, and both lose pairs:
+   a·b can't tell (i, −i) from (1, 1) (`shared_loses`), and a·b̄ can't tell (i, i) from (1, 1) (`conj_loses`).
+15. **The four products keep it all** (`bilinear_factors`). Every reading of two two-part cells that adds and scales
+   in each cell is a fixed mix of the four products x₁y₁, x₁y₂, x₂y₁, x₂y₂, so a record of the four keeps everything
+   any such reading can tell. The one-turn products are two such mixes (`shared_is_mix`, `conj_is_mix`; table in the
+   third figure), and the four tell apart the pairs they lose (`four_keeps_witnesses`). The four products are the real
+   tensor product, C105's record, and a·b and a·b̄ together carry the same as the four (the table is invertible). C105
+   reached them from each cell's own turning direction; here keeping information reaches them too. Checked: the
+   eight products of three cells span all eight directions, and a·b·c loses (i, i, −1) against (1, 1, 1).
+16. **What carries it now.** One reading: every record is a value in one set with the one operation on it (axiom 1
+   on records), alongside axiom 2's own zero for a record, meetings grouping and meetings keeping information. Step 15
+   is the textbook universal property of the tensor product, proved here for two-part cells over the integers; larger
+   cells and three or more cells are checked numerically only.
+
 ## What it means
 
-Axiom 7's floor ("built by the operation itself") can be swapped for three things already near the axioms: axiom 2's
-own zero applied to a meeting's record (one zero for the pair), the operation's grouping applied to meetings, and a
-meeting keeping information (the theme of the whole project). Together they make the joint the operation itself, for
-cells of any kind in the model where a record is a value like a cell's. What's left to check is the model choice: that a
-record with more entries uses the same placement rule at every level. Axiom 7 stays flagged; no axiom has changed.
+Axiom 7's floor ("built by the operation itself") can be swapped for things already near the axioms: axiom 1's one
+operation acting on every record, axiom 2's own zero applied to a meeting's record (one zero for the pair), the
+operation's grouping applied to meetings, and a meeting keeping information (the theme of the whole project). Together
+they give the joint as the operation, and the four-product record as the one that keeps everything. Axiom 7 stays
+flagged; no axiom has changed.
 
 ## Assumptions
 
@@ -113,6 +141,9 @@ record with more entries uses the same placement rule at every level. Axiom 7 st
   serves both slots, the joint of two zeros is the zero, meetings group, and the placement keeps information. The
   level-by-level step (n·n = n) for records with more entries is argued only; the n survey and the grain-12 escape are
   checked numerically only.
+- Section F (round 3): two-part cells over the integers in Lean. Reading: every record is a value in one set with the
+  one operation on it, a cell's value being a one-cell record. "Keeps the most information" is taken as keeping every
+  difference that some reading which adds in each cell can see. Three cells and the spans are checked numerically.
 
 ## Known vs new
 
@@ -126,11 +157,14 @@ record with more entries uses the same placement rule at every level. Axiom 7 st
   keeping information make the placement the value itself, and the grain-12 escape showing grouping alone isn't enough.
 - Known for round 2: an idempotent injective map is the identity (standard); the idempotent endomorphisms of the circle's
   roots of unity are the projections onto prime-power parts (standard, via the profinite integers).
+- Known for round 3: the tensor product's universal property (every bilinear map factors through it), and that the
+  tensor product of commutative algebras is their coproduct; C ⊗_R C ≅ C × C. Ours: reaching C105's four-product record
+  from keeping information, with the one-turn products as named losers.
 
 ## Checks
 
 `python3 tools/run_checks.py` runs [checks.py](checks.py); saved output in [checks_output.txt](checks_output.txt).
-Figures: [figure.py](figure.py), [figure_grouping.py](figure_grouping.py). Lean:
+Figures: [figure.py](figure.py), [figure_grouping.py](figure_grouping.py), [figure_records.py](figure_records.py). Lean:
 [Lean_4_4_29_32_1_3__OneJointZero.lean](../../../../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_29_32_1_3__OneJointZero.lean).
 
 ## Sources

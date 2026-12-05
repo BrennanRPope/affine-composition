@@ -50,4 +50,9 @@ PASS grain 12: it multiplies (adds turn counts)
 PASS grain 12: it keeps the half turn and the quarter turn
 PASS grain 12: it loses information (third turns go to zero)
 PASS grain 12: it doesn't add: place(w)+place(w^2) != place(w+w^2)
+PASS four products of two cells span 4 directions
+PASS eight products of three cells span 8 directions
+PASS a*b can't tell (i,-i) from (1,1); the four can
+PASS a*conj(b) can't tell (i,i) from (1,1); the four can
+PASS a*b*c can't tell (i,i,-1) from (1,1,1); the eight can
 ALL PASS
