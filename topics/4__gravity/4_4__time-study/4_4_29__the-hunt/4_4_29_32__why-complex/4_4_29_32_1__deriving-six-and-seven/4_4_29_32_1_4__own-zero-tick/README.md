@@ -6,11 +6,18 @@
 > your best to advance all projects". Earlier (Dec 3, 20:53): "if we've identified something as central and not proven,
 > I think we can just keep working on it until we run into an answer."
 
-**Result. Partly. Read as one record with the frame's own zero, a frame's last two entries make a tick that sees only
+**Result (round 2). A pull is linear once it is a meeting: a pull built from a cell's displacements to its neighbours
+by the operation, its undo and its zero is a whole-number mix of them on dial 0, and a product of their powers on the
+lift on any dial, so it is linear (Lean) and the cubic isn't built. Keeping information and the light-speed wall don't
+do it: a cubic pull's tick is undone exactly and still moves one cell per tick at most. Built pulls come in whole
+strengths; at strength 1 a wave rides the wall exactly, and at 2 it blows up. With axiom 7 now resting on meetings,
+axiom 6's tick part rests on one reading: a pull is a meeting of a cell with its neighbours.**
+
+*Round 1. Partly. Read as one record with the frame's own zero, a frame's last two entries make a tick that sees only
 the step between them, which the operation builds. Add the frame's own rest and the tick with no pull is the dual turn
 1 + ε on the two-part value (step, now), on any set (Lean). A pull with a fixed centre breaks the own zero; a pull
-toward neighbours keeps it and gives each wave a circular or hyperbolic turn, but nothing here makes a pull linear, so
-axiom 6's tick flag stays, narrowed to the pull.**
+toward neighbours keeps it and gives each wave a circular or hyperbolic turn, but own zero alone doesn't make a pull
+linear.*
 
 ![Three panels: two histories that differ by their zero, the dual turn as a shear, and a wave's tick in three planes](figures/own_zero_tick.png)
 
@@ -57,15 +64,50 @@ as a value with one zero. A frame's last two entries are a record. Does that clo
    d₁³/(d₁² + d₂²), which keeps both the own zero and the own size and still isn't linear (checks.py). So a wave's
    tick is a turn only if the pull is linear in the neighbour differences, and nothing here forces that.
 
+## Round 2: does anything already in hand make a pull linear?
+
+> Coordinator relay, Dec 5, 02:50: try to force it from rules already in hand, axiom 7's meetings, every record being a
+> value, or the light-speed wall, and see whether a cubic pull breaks any of them. At 02:51 Brennan swapped axiom 7 to
+> rest on four rules ("Swap it"), so meetings that group and lose nothing are now in hand.
+
+![Three panels: a cubic pull staying inside the wall, a built pull riding it, a strength-2 pull blowing up](figures/pull_meeting.png)
+
+*Each row is one tick, each column a cell, starting from one bump. Left: a cubic pull keeps every entry (its tick runs
+backwards exactly) and stays inside the dashed wall, so neither rules it out. Middle: a pull built as a meeting, at
+strength 1, splits the bump into two that ride the wall exactly. Right: strength 2 blows up.*
+
+8. **Losing nothing: miss.** A two-entry tick with any pull F, next = 2·now − before + F(now), is undone by running it
+   backwards, before = 2·now − next + F(now) (`any_pull_undone`). That holds for the cubic too (checks.py), so
+   "meetings lose nothing" says nothing about the pull's shape. This is the known fact that every such step is
+   time-reversible and keeps phase-space volume, whatever the force.
+9. **The wall: miss.** A tick that reads only its neighbours can't move anything more than one cell per tick, linear
+   or not. The cubic stays inside the wall (left panel), so the wall doesn't rule it out either.
+10. **Meetings: yes.** Axiom 7 now says cells combine only by meeting, and C120 showed a meeting that groups and loses
+    nothing is the operation itself. Read the pull on a cell as that cell meeting its neighbours' displacements: the
+    pull is then built from the two displacements by the operation, its undo and its zero. Every such value is a
+    whole-number mix of the displacements, a·d₁ + b·d₂, on dial 0 (`built_linear`), and on dial k the lift of a built
+    pull is lift(d₁)ᵃ·lift(d₂)ᵇ, a multiplication of values, axiom 6's own form (50 random words on dial 1/3, checked).
+    The cubic d₁³ is no such mix (`cubic_not_built`), nor is the size-free d₁³/(d₁² + d₂²).
+11. **Whole strengths only, and the wall picks one.** With neither neighbour favoured, the built pull is n times the
+    sum of the two displacements, for a whole number n. At n = 1 the tick is next = left + right − before, which moves
+    any shape exactly one cell per tick each way (`magic_step`): waves ride the wall (middle panel). At n = 2 the same
+    bump blows up (right panel). A push (n = −1) is the hyperbolic plane. What the built pulls don't give is a strength
+    between, so a wave slower than the wall doesn't come from one tick; that would have to come from averaging over
+    grains (finding 18 of 4.4.20.1), untested here.
+
 ## What it means
 
-The tick part of axiom 6 now splits in two. With no pull it's derived: own zero for a frame's record and its rest
-makes the last two entries one two-part value, built from the displacement, and the tick is the dual turn on it. This
-also answers the Reality Check lead that the axioms don't build displacements or histories: the own zero builds the
-displacement as the one thing a tick may read. With a pull it isn't: own zero forces the pull to come from
-neighbours, which is where the circular and hyperbolic planes come from, but not that the pull is linear. The flag
-could be narrowed from "the last two entries are one two-part value" to "a pull is linear in the neighbour
-differences"; that change to [AXIOMS.md](../../../../../../../docs/AXIOMS.md) waits for Brennan.
+Axiom 6's tick part now rests on readings of axioms already in place plus one new one. Own zero for a frame's record
+and its rest (axiom 2) makes the last two entries one two-part value built from the displacement, and the no-pull tick
+the dual turn on it. A pull that is a meeting (axiom 7, as swapped on Dec 5) is linear, a multiplication on the lift,
+so each wave's tick is one of axiom 6's turns, circular for a pull and hyperbolic for a push, which is where C115's
+planes come from. This also answers the Reality Check lead that the axioms don't build displacements or histories: the
+own zero builds the displacement as the one thing a tick may read, and meetings build the pull from displacements.
+
+The one new reading is that **a pull is a meeting of a cell with its neighbours**. Nothing forces that: a cubic pull
+keeps every rule tried here except it. It is the natural reading once axiom 7 says cells combine only by meeting, so
+axiom 6's tick flag could move from "the last two entries are one two-part value" to that reading; the change to
+[AXIOMS.md](../../../../../../../docs/AXIOMS.md) waits for Brennan.
 
 ## Assumptions
 
@@ -74,21 +116,27 @@ differences"; that change to [AXIOMS.md](../../../../../../../docs/AXIOMS.md) wa
 - Section C: dial 0 over the integers.
 - Section D: integers in Lean; the size-free pull d₁³/(d₁² + d₂²), the ring of 12 and the brute-force counts are
   checked numerically only.
-- Modelling readings: a frame's history entries share the frame's zero (axiom 2 on a record, as in C120); the frame's
+- Section E: dial 0 over the integers; dial k, the blow-up at strength 2 and the cubic's reach are checked
+  numerically only.
+- Modelling readings: a pull on a cell is its meeting with its neighbours' displacements, built by the operation
+  (round 2); a frame's history entries share the frame's zero (axiom 2 on a record, as in C120); the frame's
   zero of rate is its own too (axiom 2 on the step); a tick reads only the last two entries (C113).
 
 ## Known vs new
 
 - Known: maps commuting with every shift are shifts (Cayley; the centralizer of the regular action); Verlet's step and
   the lattice wave equation (a discretised Laplacian, waves of determinant-1 transfer matrices, elliptic or hyperbolic
-  by trace); translation invariance forcing interactions to depend on differences (Noether's setting, standard).
+  by trace); every two-entry step is time-reversible whatever the force (Verlet; symplectic integrators); words in a
+  commutative group are whole-number mixes (the free abelian group); the leapfrog wave equation at Courant number 1 is
+  exact, the "magic time step"; translation invariance forcing interactions to depend on differences (Noether's setting, standard).
 - Ours (reframing): reading axiom 2's own zero on a frame's record and rate, the Lean proof that it makes the no-pull
-  tick the dual turn on (step, now), and the bound that it can't make a pull linear.
+  tick the dual turn on (step, now), the bound that it can't make a pull linear, and the round 2 reading of a pull as a
+  meeting, which makes it linear while keeping information and the wall don't.
 
 ## Checks
 
 `python3 tools/run_checks.py` runs [checks.py](checks.py); saved output in [checks_output.txt](checks_output.txt).
-Figure: [figure.py](figure.py). Lean:
+Figures: [figure.py](figure.py), [figure_pull.py](figure_pull.py). Lean:
 [Lean_4_4_29_32_1_4__OwnZeroTick.lean](../../../../../../../lean-library/FusedAlgebra/Topics/Lean_4_4_29_32_1_4__OwnZeroTick.lean).
 
 ## Sources

@@ -145,7 +145,7 @@ Every row, grouped by branch of the tree, and within a branch sorted by strength
 | C114 | theorem | 2 | ready | reframing | Read the lift as the Doppler factor squared and the operation's wall is light speed: speed is light exactly at the … | C04, C10 |
 | C119 | theorem | 2 | ready | reframing, bound | Flagged axiom 6 follows from axiom 2 read as 'a frame's zero is its own': a turn whose rule can't tell where the zero … | C02, C112 |
 | C120 | theorem | 2 | ready | reframing, bound | Flagged axiom 7 follows if every record is a value in one set under the operation, a record has one zero (axiom 2), … | C02, C105, C111, C119 |
-| C121 | theorem | 2 | ready | reframing, bound | Flagged axiom 6's tick part holds with no pull if a frame's last two entries and its rest carry the frame's own zero … | C113, C115, C119, C120 |
+| C121 | theorem | 2 | ready | reframing, bound | Flagged axiom 6's tick part follows if a frame's last two entries and its rest carry its own zero (axiom 2) and a pull … | C113, C115, C119, C120 |
 | C13 | checked result | 3 | ready | reframing, bound | A dial that varies only by place cannot give non-constant curvature in 3D or 4D (Schur's theorem), so the smallest … | C05, C12 |
 | C32 | checked result | 1 | ready | known, bound | In 1+1 dimensions a boost adds to the rapidity and leaves every proper-time rung dⁿθ/dτⁿ unchanged, while each lab … | C10 |
 | C37 | checked result | 2 | ready | reframing, bound | In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, yet a writer made of the … | C36 |
@@ -384,7 +384,7 @@ C01 [theorem, known] The operation a ∘ₖ b = a + b + k·ab is commutative and
     C34 [theorem, reframing, bound] An explicit step of y′ = λy multiplies by its lift 1 + kλ and, for a real rate, neither …   (also uses C33)
     C35 [theorem, new, bound] A dial that pushes back gives time no direction: carrying values between dials and …   (also uses C30)
         C113 [theorem, reframing, bound] Axiom 5's form (folded into axiom 6) follows with x = 2 once a frame with no pull runs …   (also uses C78)
-            C121 [theorem, reframing, bound] Flagged axiom 6's tick part holds with no pull if a frame's last two entries and its …   (also uses C115, C119, C120)
+            C121 [theorem, reframing, bound] Flagged axiom 6's tick part follows if a frame's last two entries and its rest carry its …   (also uses C115, C119, C120)
     C36 [theorem, reframing] Counting the down-sets of a causal set with weights, pieces side by side multiply and …
         C37 [checked result, reframing, bound] In Rideout and Sorkin's generic growth the only deterministic case is the dust universe, …
             C42 [checked result, reframing, bound] The operation's step on whole numbers, x ← a ∘ₖ x mod 2^w, is a linear congruential …
@@ -910,14 +910,14 @@ Flagged axiom 7 follows if every record is a value in one set under the operatio
 
 ### C121 · theorem · reframing · bound
 
-Flagged axiom 6's tick part holds with no pull if a frame's last two entries and its rest carry the frame's own zero (axiom 2): the tick sees only the step, built by the operation, and is the dual turn 1 + ε on (step, now); a centred pull breaks the own zero, a neighbour pull keeps it, but own zero and own size don't make a pull linear.
+Flagged axiom 6's tick part follows if a frame's last two entries and its rest carry its own zero (axiom 2) and a pull is a meeting with the neighbours (axiom 7): the no-pull tick is the dual turn on (step, now), and a built pull is a whole-number mix of displacements, so linear; losing nothing and the wall don't force it (the cubic passes both).
 
-- **Page:** [4.4.29.32.1.4-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/README.md) Own-zero tick: with a frame's own zero on its last two entries and its rest, the tick sees only the step and with no pull is the dual turn on (step, now); centred pulls are out, neighbour pulls give circular or hyperbolic waves, but nothing forces a pull to be linear (write-up ready)
-- **Lean:** `OwnZeroTick.tick_from_zero`, `OwnZeroTick.tick_from_rest`, `OwnZeroTick.dial0_tick`, `OwnZeroTick.tick0_zero`, `OwnZeroTick.tick0_rest`, `OwnZeroTick.dual_tick`, `OwnZeroTick.meeting_loses`, `OwnZeroTick.spring_moves_zero`, `OwnZeroTick.ring3_zero`, `OwnZeroTick.cubic2_zero`, `OwnZeroTick.cubic2_not_linear`
+- **Page:** [4.4.29.32.1.4-O](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/README.md) Own-zero tick: with a frame's own zero on its last two entries and its rest, the tick sees only the step and with no pull is the dual turn on (step, now); centred pulls are out, neighbour pulls give circular or hyperbolic waves, and a pull that is a meeting is linear (losing nothing and the wall don't force it) (write-up ready)
+- **Lean:** `OwnZeroTick.tick_from_zero`, `OwnZeroTick.tick_from_rest`, `OwnZeroTick.dial0_tick`, `OwnZeroTick.tick0_zero`, `OwnZeroTick.tick0_rest`, `OwnZeroTick.dual_tick`, `OwnZeroTick.meeting_loses`, `OwnZeroTick.spring_moves_zero`, `OwnZeroTick.ring3_zero`, `OwnZeroTick.cubic2_zero`, `OwnZeroTick.cubic2_not_linear`, `OwnZeroTick.any_pull_undone`, `OwnZeroTick.built_linear`, `OwnZeroTick.cubic_not_built`, `OwnZeroTick.magic_step`
 - **Checks:** [`topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/checks.py`](../topics/4__gravity/4_4__time-study/4_4_29__the-hunt/4_4_29_32__why-complex/4_4_29_32_1__deriving-six-and-seven/4_4_29_32_1_4__own-zero-tick/checks.py) (by hand)
-- **Importance 2 (unifies):** Base 2 (a sharp edge: derives the no-pull half of axiom 6's flagged tick from axiom 2 and names exactly what is left, a pull's linearity, with the cubic and size-free escapes; bounds stop at 2). *Hinges on:* Would narrow axiom 6's tick flag to the pull's linearity if Brennan adopts it; would take the flag off if a pull's linearity is derived.
+- **Importance 2 (unifies):** Base 2 (a sharp edge: reduces axiom 6's flagged tick to one reading, a pull is a meeting, tied to axiom 7, with the cubic and size-free escapes and whole strengths named; bounds stop at 2). *Hinges on:* Would move axiom 6's tick flag to 'a pull is a meeting' if Brennan adopts it; would take it off if that reading is derived.
 - **Uses:** C113, C115, C119, C120
-- **Sources and notes:** Maps commuting with every shift are shifts (Cayley); Verlet's step (1967); the lattice wave equation with determinant-1 transfer matrices (standard). Ours: own zero read on a frame's record and rate, the Lean proof for the no-pull tick, and the bound on pulls.
+- **Sources and notes:** Maps commuting with every shift are shifts (Cayley); Verlet (1967) and reversible steps; the free abelian group; the leapfrog magic time step (Courant number 1). Ours: own zero on a frame's record and rate, a pull as a meeting, the Lean proofs, and the bounds (cubic, size-free pulls).
 
 ### C71 · theorem · known · bound
 

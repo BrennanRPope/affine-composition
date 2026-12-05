@@ -21,6 +21,10 @@
      the zero sits, so a pull has to come from relative places. `ring3_zero`: a pull toward neighbours keeps the own
      zero. `cubic2_zero`, `cubic2_not_linear`: so does a cubic pull, which isn't linear, so own zero alone doesn't make
      a pull linear.
+  E. Round 2. `any_pull_undone`: keeping information doesn't force linearity, since a two-entry tick with any pull is
+     undone. `built_linear`, `cubic_not_built`: a pull built from the neighbour displacements by the operation (a
+     meeting) is a whole-number mix of them, so it is linear, and the cubic isn't built. `magic_step`: at strength 1
+     a wave moves exactly one cell per tick.
 -/
 namespace OwnZeroTick
 
@@ -102,4 +106,62 @@ theorem cubic2_zero (w c : Int) (x y : Int × Int) :
   refine ⟨?_, ?_⟩ <;> grind
 theorem cubic2_not_linear :
     cubic2 1 (2, 0) (0, 0) ≠ ((cubic2 1 (1, 0) (0, 0)).1 * 2, (cubic2 1 (1, 0) (0, 0)).2 * 2) := by decide
+
+/-! ## E. Round 2: a pull that is a meeting is linear -/
+/-- Keeping information doesn't help: a two-entry tick with any pull F is undone by the same tick run backwards. -/
+theorem any_pull_undone (F : Int → Int) (now before : Int) :
+    2 * now - (2 * now - before + F now) + F now = before := by grind
+
+/-- Values built from a cell's two neighbour displacements by the operation, its undo and its zero. -/
+inductive Built where
+  | left | right | zero
+  | meet (a b : Built)
+  | undo (a : Built)
+
+/-- On dial 0 the operation is +, the undo is −, the zero is 0. -/
+def Built.eval (d1 d2 : Int) : Built → Int
+  | .left => d1
+  | .right => d2
+  | .zero => 0
+  | .meet a b => a.eval d1 d2 + b.eval d1 d2
+  | .undo a => -(a.eval d1 d2)
+
+/-- How many times each displacement is used, counting undos as −1. -/
+def Built.count : Built → Int × Int
+  | .left => (1, 0)
+  | .right => (0, 1)
+  | .zero => (0, 0)
+  | .meet a b => (a.count.1 + b.count.1, a.count.2 + b.count.2)
+  | .undo a => (-a.count.1, -a.count.2)
+
+/-- Every built pull is a whole-number mix of the two displacements: linear. -/
+theorem built_linear (d1 d2 : Int) (t : Built) : t.eval d1 d2 = t.count.1 * d1 + t.count.2 * d2 := by
+  induction t with
+  | left => simp [Built.eval, Built.count]
+  | right => simp [Built.eval, Built.count]
+  | zero => simp [Built.eval, Built.count]
+  | meet a b ha hb => simp only [Built.eval, Built.count, ha, hb]; grind
+  | undo a ha => simp only [Built.eval, Built.count, ha]; grind
+
+/-- The cubic pull is not built: no meeting of the displacements gives d1³. -/
+theorem cubic_not_built : ¬ ∃ t : Built, ∀ d1 d2, t.eval d1 d2 = d1 ^ 3 := by
+  intro ⟨t, ht⟩
+  have h1 := ht 1 0
+  have h2 := ht 2 0
+  rw [built_linear] at h1 h2
+  simp at h1 h2
+  omega
+
+/-- With pull strength 1 (one meeting of the two displacements) a wave moves exactly one cell per tick: any shape
+    f moving right plus any shape g moving left solves the tick exactly (the magic step). -/
+theorem magic_step (f g : Int → Int) (i t : Int) :
+    let x := fun (j s : Int) => f (j - s) + g (j + s)
+    2 * x i t - x i (t - 1) + ((x (i + 1) t - x i t) + (x (i - 1) t - x i t)) = x i (t + 1) := by
+  simp only
+  have a1 : i + 1 - t = i - (t - 1) := by omega
+  have a2 : i - 1 + t = i + (t - 1) := by omega
+  have a3 : i - 1 - t = i - (t + 1) := by omega
+  have a4 : i + 1 + t = i + (t + 1) := by omega
+  rw [a1, a2, a3, a4]
+  omega
 end OwnZeroTick

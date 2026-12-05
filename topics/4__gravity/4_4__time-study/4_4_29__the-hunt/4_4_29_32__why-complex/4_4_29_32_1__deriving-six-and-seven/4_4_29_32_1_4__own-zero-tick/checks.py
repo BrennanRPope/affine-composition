@@ -9,6 +9,10 @@
    odd, size-free pull d1³/(d1² + d2²), and neither is linear.
 5. With a pull toward neighbours on a ring of 12, each wave's tick is a turn of size 1 (determinant 1): a pull toward
    the neighbours (w > 0, small) gives a circular turn, a push (w < 0) a hyperbolic one, no pull the dual one.
+6. Round 2. Keeping information and the light-speed wall don't force a linear pull: a cubic pull's tick is undone
+   exactly and still moves nothing more than one cell per tick. A pull that is a meeting, built from the neighbour
+   displacements by the operation on dial k, is a product of powers on the lift (linear in its log), with whole
+   strengths only; strength 1 moves a bump exactly one cell per tick, strength 2 blows up.
 """
 import itertools
 import random
@@ -111,5 +115,66 @@ for w in (0.2, 0.0, -0.2):
 check("ring of 12, pull w = 0.2: every wave's tick is a circular turn of size 1", kinds[0.2] == {"circular"})
 check("push w = -0.2: every wave's tick is hyperbolic", kinds[-0.2] == {"hyperbolic"})
 check("no pull: every wave's tick is the dual turn", kinds[0.0] == {"dual"})
+
+# 6. round 2
+from fractions import Fraction as Fr
+
+
+def cubic_ring(x, y):
+    N = len(x)
+    return [2 * x[i] - y[i] + (x[(i + 1) % N] - x[i]) ** 3 + (x[i - 1] - x[i]) ** 3 for i in range(N)]
+
+
+def cubic_back(x, nxt):  # run the same tick backwards: before = 2 now - next + pull(now)
+    N = len(x)
+    return [2 * x[i] - nxt[i] + (x[(i + 1) % N] - x[i]) ** 3 + (x[i - 1] - x[i]) ** 3 for i in range(N)]
+
+
+good = True
+for _ in range(100):
+    x = [random.randint(-3, 3) for _ in range(7)]; y = [random.randint(-3, 3) for _ in range(7)]
+    good &= cubic_back(x, cubic_ring(x, y)) == y
+check("keeping information: a cubic pull's tick is undone exactly (100 random rings)", good)
+
+N = 21
+y = [0] * N; x = [0] * N; x[10] = 1; y[10] = 1
+reach = []
+for t in range(6):
+    x, y = cubic_ring(x, y), x
+    reach.append(max(abs(i - 10) for i in range(N) if x[i] != 0))
+check("the wall: a cubic pull still moves a bump at most one cell per tick", all(r <= t + 1 for t, r in enumerate(reach)))
+
+k = Fr(1, 3)
+op = lambda a, b: a + b + k * a * b
+inv = lambda a: -a / (1 + k * a)
+lift = lambda a: 1 + k * a
+good = True
+for _ in range(50):
+    d1, d2 = Fr(random.randint(-2, 6), 5), Fr(random.randint(-2, 6), 5)
+    # a random word: d1 ∘ d1 ∘ d2⁻¹ ∘ d2 ∘ d2 ... built at random
+    val, a, b = Fr(0), 0, 0
+    for _ in range(random.randint(1, 6)):
+        pick = random.choice(["l", "r", "L", "R"])
+        val = op(val, {"l": d1, "r": d2, "L": inv(d1), "R": inv(d2)}[pick])
+        a += {"l": 1, "L": -1}.get(pick, 0); b += {"r": 1, "R": -1}.get(pick, 0)
+    good &= lift(val) == lift(d1) ** a * lift(d2) ** b
+check("dial 1/3: every built pull is lift(d1)^a · lift(d2)^b on the lift (50 random words)", good)
+
+
+def strength_ring(n, x, y):
+    N = len(x)
+    return [2 * x[i] - y[i] + n * (x[(i + 1) % N] - 2 * x[i] + x[i - 1]) for i in range(N)]
+
+
+N = 31; x = [0] * N; y = [0] * N; x[15] = 2; y[14] = y[16] = 1  # a right mover plus a left mover
+exact = True
+for t in range(1, 8):
+    x, y = strength_ring(1, x, y), x
+    exact &= x[15 - t] == 1 and x[15 + t] == 1 and sum(abs(v) for v in x) == 2
+check("strength 1: a bump splits and moves exactly one cell per tick each way", exact)
+x, y = [0] * N, [0] * N; x[15] = 1
+for t in range(12):
+    x, y = strength_ring(2, x, y), x
+check("strength 2: the same bump blows up", max(abs(v) for v in x) > 10 ** 4)
 
 print("ALL PASS" if ok else "SOME FAIL")
