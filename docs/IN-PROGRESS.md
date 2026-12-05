@@ -4,6 +4,8 @@
 > copied in from other sessions. It is kept as a record and is no longer updated. Main is the record now: new work
 > arrives as commits, each release is described in [CHANGELOG.md](../CHANGELOG.md), and [INDEX.md](../INDEX.md) says
 > which topics are still DRAFT.
+>
+> Written before Dec 1, 2026, when the project stopped calling the theory "the law": where this log says "the law", read the operation, a ∘ₖ b = a + b + k·ab (see [AXIOMS.md](AXIOMS.md)). Folder names keep the old word.
 
 This repo is a snapshot. Work carries on in other sessions, so any folder may get newer results after the last sync. These were written to in the 20 minutes before it:
 

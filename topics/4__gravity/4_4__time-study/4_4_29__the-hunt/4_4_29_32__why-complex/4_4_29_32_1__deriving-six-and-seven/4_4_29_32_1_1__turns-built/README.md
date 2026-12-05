@@ -1,5 +1,7 @@
 **Tree [4.4.29.32.1.1-O](../../../../../../../docs/TREE.md)** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../../../README.md) › [4.4.29.32 why complex](../../README.md) › [4.4.29.32.1 deriving axioms 6 and 7](../README.md)
 
+> **Since then:** This was an earlier route to axiom 6. Since Dec 5, 2026 axiom 6 rests on axiom 2's own zero (C119), and axiom 7 on four rules (C120). The page is kept as it was written. Current axioms: [docs/AXIOMS.md](../../../../../../../docs/AXIOMS.md).
+
 # Turns built by the operation: does axiom 7's reading also give axiom 6?
 
 > Brennan, Dec 3, 2026, 20:38 UTC: "Let's keep hammering away at the law from a purely mathematical approach. No

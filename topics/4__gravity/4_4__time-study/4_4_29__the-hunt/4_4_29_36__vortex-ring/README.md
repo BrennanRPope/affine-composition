@@ -2,6 +2,8 @@
 
 **Tree [4.4.29.36-O](../../../../../docs/TREE.md)** · **forced fit** · open · 4 Gravity, spacetime, time › 4.4 The time study › [4.4.29 the hunt](../README.md) · follows [4.4.29.35](../4_4_29_35__travelling-wave/README.md) · also at 5.4 (waves and solitons)
 
+> **Since then:** Axiom 5, which this page uses, was folded into axiom 6 on Dec 4, 2026 (a frame's tick is one of axiom 6's turns, C113), so read "axiom 5" below as axiom 6's tick. The page is kept as it was written. Current axioms: [docs/AXIOMS.md](../../../../../docs/AXIOMS.md).
+
 > **Names:** a "ring" here is a **vortex ring**: a closed loop of kept turn in the 3D clock net, so that walking once
 > around the loop's tube the clocks turn once (the kept turn of
 > [4.4.29.18](../4_4_29_18__clock-sync/README.md), closed on itself). It is not a ring in the algebra sense (a set with +

@@ -62,7 +62,8 @@ is a separate question, answered in each page's "Known vs new" section: a page c
 ## Where the code shows
 
 - **On the page.** Each page's README opens, under its title, with a line like
-  `**Tree [3.3.1-O](...)** · open · 3 Quantum › 3.3 Born rule and probability · also at ...`.
+  `**Tree [3.3.1-O](../../../docs/TREE.md)** · open · 3 Quantum › 3.3 Born rule and probability · also at 0.5`
+  (the link climbs from the page's folder to this file).
 - **On the folder,** with underscores for dots and a double underscore before a short name:
   `topics/3__quantum/3_3_1__born-from-law/`. The README inside keeps the name README.md so GitHub shows it with the
   folder. Folders sort in tree order.
